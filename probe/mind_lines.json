@@ -8,7 +8,7 @@
 },
 {
 "id": "n2",
-"text": "Italy, over two thousand years ago. Hannibal has crushed Rome... twice.",
+"text": "Ancient Italy. Hannibal has crushed Rome... twice.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -22,7 +22,7 @@
 },
 {
 "id": "n4",
-"text": "It works. Rome recovers. They nickname him... the Delayer.",
+"text": "It works. Rome survives. They nickname him... the Delayer.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -71,14 +71,14 @@
 },
 {
 "id": "n9",
-"text": "That's his deeper point. A people of many temperaments adapts... better than one ruler can.",
+"text": "His deeper point? A people of many temperaments adapts... better than one ruler can.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "You don't need a new personality. You need people near you... who see the season you can't.",
+"text": "You need people near you... who see the season you can't.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -92,7 +92,7 @@
 },
 {
 "id": "n12",
-"text": "Fabius or Scipio... which one are you? Tell us below.",
+"text": "Fabius or Scipio... which are you? Tell us below.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
