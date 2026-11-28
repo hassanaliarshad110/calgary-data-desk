@@ -1,0 +1,3 @@
+# Check gate — independent agent, Nov 29 2026 (morning)
+Round 1: VERDICT: APPROVED. q1 and q2 word for word in Thomson III.9 (leading "For" / "And hence it results that" dropped at the start only); cite "Discourses, Book III, Ch. 9 (tr. Thomson)" correct; quotes 22 of 205 words (~11%); n6/n9 marked "in essence" and faithful; n8 supported ("produced a Fabius ... gave birth to a Scipio"); history checked (two defeats before Fabius's 217 dictatorship, Cunctator = delayer, Scipio's Africa plan opposed in 205, Rome won the war); tone practical, no religion (Julius II left out), no banned stock phrases; structure complete.
+Optional notes: length (trim if over 60 s); "Rome recovers" simplifies (Cannae 216) but is supported by Britannica's wording.

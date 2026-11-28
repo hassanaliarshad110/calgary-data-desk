@@ -1,0 +1,217 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.301
+},
+{
+"id": "sc2",
+"start": 2.301,
+"lines": [
+"n2"
+],
+"dur": 3.004
+},
+{
+"id": "sc3",
+"start": 5.305,
+"lines": [
+"n3"
+],
+"dur": 5.988
+},
+{
+"id": "sc4",
+"start": 11.293,
+"lines": [
+"n4"
+],
+"dur": 3.745
+},
+{
+"id": "sc5",
+"start": 15.038,
+"lines": [
+"n5"
+],
+"dur": 5.596
+},
+{
+"id": "sc6",
+"start": 20.634,
+"lines": [
+"q1"
+],
+"dur": 3.342
+},
+{
+"id": "sc7",
+"start": 23.976,
+"lines": [
+"n6"
+],
+"dur": 3.885
+},
+{
+"id": "sc8",
+"start": 27.861,
+"lines": [
+"n7"
+],
+"dur": 5.653
+},
+{
+"id": "sc9",
+"start": 33.514,
+"lines": [
+"q2"
+],
+"dur": 4.836
+},
+{
+"id": "sc10",
+"start": 38.35,
+"lines": [
+"n8"
+],
+"dur": 4.746
+},
+{
+"id": "sc11",
+"start": 43.096,
+"lines": [
+"n9"
+],
+"dur": 4.219
+},
+{
+"id": "sc12",
+"start": 47.315,
+"lines": [
+"n10"
+],
+"dur": 2.722
+},
+{
+"id": "sc13",
+"start": 50.037,
+"lines": [
+"n11"
+],
+"dur": 4.84
+},
+{
+"id": "sc14",
+"start": 54.877,
+"lines": [
+"n12"
+],
+"dur": 2.943
+},
+{
+"id": "sc15",
+"start": 57.82,
+"lines": [
+"n13"
+],
+"dur": 2.299
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.281,
+"kind": "N",
+"cap": "What if your best habit... is your next mistake?"
+},
+"n2": {
+"start": 2.361,
+"dur": 2.974,
+"kind": "N",
+"cap": "Ancient Italy. Hannibal has crushed Rome... twice."
+},
+"n3": {
+"start": 5.365,
+"dur": 5.958,
+"kind": "N",
+"cap": "So Rome picks a careful general... Fabius Maximus. No big battles. Just patience... and time."
+},
+"n4": {
+"start": 11.353,
+"dur": 3.715,
+"kind": "N",
+"cap": "It works. Rome survives. They nickname him... the Delayer."
+},
+"n5": {
+"start": 15.098,
+"dur": 5.536,
+"kind": "N",
+"cap": "Years later, young Scipio wants to take the war to Africa... and end it. Fabius... fights the plan."
+},
+"q1": {
+"start": 20.694,
+"dur": 3.312,
+"kind": "Q",
+"cap": "Machiavelli's verdict... \"he perceived not that the times had changed.\""
+},
+"n6": {
+"start": 24.036,
+"dur": 3.855,
+"kind": "N",
+"cap": "In essence... had it rested with Fabius, Hannibal might never have left Italy."
+},
+"n7": {
+"start": 27.921,
+"dur": 5.593,
+"kind": "N",
+"cap": "At work, you're the careful one. Double checks earned you trust... then the deadline jumps, and careful becomes slow."
+},
+"q2": {
+"start": 33.574,
+"dur": 4.806,
+"kind": "Q",
+"cap": "He puts it plainly... \"a man's fortunes vary, because times change and he does not change with them.\""
+},
+"n8": {
+"start": 38.41,
+"dur": 4.716,
+"kind": "N",
+"cap": "Yet Rome didn't lose. It had a Fabius for the waiting years... and a Scipio for the finish."
+},
+"n9": {
+"start": 43.156,
+"dur": 4.189,
+"kind": "N",
+"cap": "His deeper point? A people of many temperaments adapts... better than one ruler can."
+},
+"n10": {
+"start": 47.375,
+"dur": 2.692,
+"kind": "N",
+"cap": "You need people near you... who see the season you can't."
+},
+"n11": {
+"start": 50.097,
+"dur": 4.81,
+"kind": "N",
+"cap": "Today, take one problem you're stuck on... to the person least like you. Ask how they'd move."
+},
+"n12": {
+"start": 54.937,
+"dur": 2.913,
+"kind": "N",
+"cap": "Fabius or Scipio... which are you? Tell us below."
+},
+"n13": {
+"start": 57.88,
+"dur": 2.089,
+"kind": "N",
+"cap": "Follow Awazzzz... and read the season."
+}
+},
+"total": 60.119
+}
