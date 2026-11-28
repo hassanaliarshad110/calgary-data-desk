@@ -4769,9 +4769,15 @@
      "youtube short"
     ],
     "publish_at": "2026-11-27T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "published",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "confirmed": "2026-11-28 (next run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1149128621443442",
+     "instagram": "https://www.instagram.com/reel/DgQ-S2co8BB/",
+     "youtube": "https://www.youtube.com/shorts/4L2L4ySPR6I"
+    }
    }
   ]
  },
@@ -4812,6 +4818,66 @@
     "traffic_incidents_today_so_far": "14 (feed latest 22:12 UTC); prior 365-day max 111, p99 58: not rare",
     "news": "web search 16:42: no confirmed rare Calgary event today",
     "verdict": "nothing qualifies"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary mall was once a drive-in movie theatre",
+  "topic_used": "Chinook Centre stands on the site of the Chinook Drive-In (opened May 12, 1949 on Macleod Trail; 600-650 cars; last show Sept 13, 1958; demolished six days later, Sept 19, 1958); first section of Chinook Centre opened Aug 16, 1960 on the site",
+  "changed_from_calendar": "Kept the calendar subject (Chinook Centre) but changed the angle: 'the mall named after a wind' fails the 0b.7b twist test (every Calgarian knows the chinook) and leans on the chinook wind, the Nov 21 flagship exactly 7 days earlier. New verified twist: the mall stands where a drive-in movie theatre was. The Nov 28 AM row (Bowness name) is not made: one fun fact a day, and Bowness was the Nov 23 flagship.",
+  "topic_test": "twist (a mall everyone knows was a drive-in, torn down six days after its last show); hook line; no Chinook Centre/drive-in post in log or calendar Nov 21-Dec 5; fits the day (no other posts today)",
+  "central_figure": "Chinook Drive-In 1949-1958, demolished six days after its last show; Chinook Centre opened 1960 on the site (Daily Hive Sep 9, 2025; Cinema Treasures; Wikipedia)",
+  "sources": [
+   "https://dailyhive.com/calgary/calgary-chinook-drive-in-theatre",
+   "https://cinematreasures.org/theaters/36063",
+   "https://en.wikipedia.org/wiki/Chinook_Centre",
+   "https://shoppingmallmuseum.blogspot.com/2011/11/newspaper-advert-announcing-calgarys.html"
+  ],
+  "length_s": 21.85,
+  "video_path": "studio-videos/2026-11-28-PM/chinook-drive-in.mp4",
+  "thumbnail": "studio-videos/2026-11-28-PM/chinook-drive-in-thumb.jpg",
+  "package": "packages/2026-11-28-PM-chinook-drive-in.md",
+  "scene": "production/2026-11-28-PM/scene.js",
+  "identity": "Data Explainer lead (kinetic hook, year slams, chips, stamp) + Storyteller 3D map dive over south Calgary onto the Chinook Centre pin on Macleod Trail (geo pack) + Civic before/after wipe (drive-in to mall on the same ground line) + cumulative timeline 1949/1958/1960; stylised drive-in as continuity anchor",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=chinook-drive-in",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); /communities/ confirmed from the site generator on main (web/seo_pages.py writes OUT/communities/; linked from the home page) and used in earlier posts.",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-28-PM.md",
+   "note": "auditor's non-blocking note applied to the post caption only: 'Six days after its last show' -> 'Within a week of its last show' (no number in the caption); narration and on-screen text unchanged"
+  },
+  "narration": {
+   "lines": 5,
+   "asr_mean_acc": 1.0,
+   "asr_check": [],
+   "lexicon_added": [],
+   "note": "Chinook and Macleod spoken from the voice list (Shinook / Muhcloud). Last line: inner pause 0.54 s shortened by 0.24 s and atempo 1.04 to keep the ending under 4 s; words unchanged"
+  },
+  "qc": {
+   "stills": "pass (fixed: Macleod Trail label overlapped the hook, drive-in overlapped the name in S1, screen topple read as flat)",
+   "final": "pass (contact sheet, 21.85 s, -14.5 LUFS, 7.8 MB, captions == narration, ending 3.97 s, no end card)",
+   "scores": "all 2"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 445929277,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8728621984721845173",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-11-28T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
    }
   ]
  }
