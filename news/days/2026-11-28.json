@@ -74,7 +74,18 @@
    "id": "2026-11-28-smith-tells-ucp-members-the-party-could-fracture-and-lose-government-a",
    "date": "2026-11-28",
    "published_at": "2026-11-28T23:41:32Z",
-   "words": 427
+   "words": 427,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BMO_Centre%2C_Calgary%2C_south_view_20240819_1.jpg/1280px-BMO_Centre%2C_Calgary%2C_south_view_20240819_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BMO_Centre,_Calgary,_south_view_20240819_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "BMO Centre, Calgary, south view 20240819 1",
+    "query": "BMO Centre Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "BMO Centre Calgary"
   },
   {
    "title": "Budget hearing paused for more than an hour as council works out how to accommodate a speaker with Tourette syndrome",
@@ -116,7 +127,18 @@
    "id": "2026-11-28-budget-hearing-paused-for-more-than-an-hour-as-council-works-out-how-t",
    "date": "2026-11-28",
    "published_at": "2026-11-28T23:41:32Z",
-   "words": 422
+   "words": 422,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg/1280px-%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Balancing_Act%22_by_Roy_Leadbeater,_Calgary_Municipal_Building,_Calgary,_Alberta,_2025-07-14_01.jpg",
+    "credit": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "\"Balancing Act\" by Roy Leadbeater, Calgary Municipal Building, Calgary, Alberta, 2025-07-14 01",
+    "query": "Calgary Municipal Building",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Municipal Building"
   },
   {
    "title": "Cold, cloudy Sunday gives way to a warming trend, with a high near 10 C forecast by Friday",
@@ -192,7 +214,18 @@
    "id": "2026-11-28-cold-cloudy-sunday-gives-way-to-a-warming-trend-with-a-high-near-10-c-",
    "date": "2026-11-28",
    "published_at": "2026-11-28T23:41:32Z",
-   "words": 269
+   "words": 269,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bridgeland_calgary_winter.jpg/1280px-Bridgeland_calgary_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bridgeland_calgary_winter.jpg",
+    "credit": "Unknown author",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Bridgeland calgary winter",
+    "query": "Calgary skyline winter",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary skyline winter"
   }
  ]
 }
