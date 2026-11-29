@@ -222,9 +222,9 @@ def fix_flow(a, text):
     for raw_w in text.split():
         ws = norm_words(raw_w)
         for j, w in enumerate(ws): toks.append((w, j == len(ws) - 1 and bool(re.search(r'[,.;:!?—–…)"”]$', raw_w))))
-    heard, hend = [], []
+    heard, hend, hst = [], [], []
     for ws, st, en in hw:
-        for w in ws: heard.append(w); hend.append(en)
+        for w in ws: heard.append(w); hend.append(en); hst.append(st)
     sm = difflib.SequenceMatcher(None, [t[0] for t in toks], heard, autojunk=False)
     h2s = {}
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
@@ -238,7 +238,8 @@ def fix_flow(a, text):
         if j not in h2s: continue
         si = h2s[j]
         if si >= len(toks) - 1 or toks[si][1]: continue          # natural pause at punctuation or line end
-        fixes.append({'after': toks[si][0], 'before': toks[si + 1][0], 'at': round(st, 2), 'was': round(du, 2)})
+        fixes.append({'after': toks[si][0], 'before': toks[si + 1][0], 'at': round(st, 2), 'was': round(du, 2),
+                      'words': [(heard[x], round(hst[x], 2), round(hend[x], 2)) for x in range(max(0, j - 1), min(len(heard), j + 3))]})
         cuts.append((st, du))
     for st, du in sorted(cuts, reverse=True):
         s0 = int((st + FLOW_KEEP / 2) * SR); s1 = int((st + du - FLOW_KEEP / 2) * SR)
