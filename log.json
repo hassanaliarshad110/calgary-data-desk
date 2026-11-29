@@ -4961,5 +4961,81 @@
     "state": "scheduled"
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "HISTORY",
+  "type": "today-in-history",
+  "category": "Today in Calgary History",
+  "series_episode": 3,
+  "title": "Today in Calgary History: Dec 1, 1910. Calgary's lost college name?",
+  "topic_used": "Claresholm Review, Dec 1, 1910, front page article 'The Calgary College': plans accepted, excavation under way, temporary building of red brick and stone facing Mewata Park, classes to open September First 1911, courses, Principal Rev. G. W. Kerby; follow-up: Dec 16, 1910 charter, name already taken so Mount Royal College, opened 1911, today Mount Royal University",
+  "central_figure": "Claresholm Review, Claresholm, Alta., Dec. 1st 1910, Vol. 6, No. 40 (Peel's Prairie Provinces, University of Alberta Library / Internet Archive CHR_1910120101)",
+  "sources": [
+   "https://archive.org/details/CHR_1910120101",
+   "https://en.wikipedia.org/wiki/Mount_Royal_University",
+   "https://www.thereflector.ca/?p=6891",
+   "https://www.mtroyal.ca/AboutMountRoyal/FastFacts/History/index.htm",
+   "https://searcharchives.ucalgary.ca/kerby-lt-george-w"
+  ],
+  "audit": "APPROVED (round 2)",
+  "length_s": 70.41,
+  "video_path": "studio-videos/2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01.mp4",
+  "thumbnail": "studio-videos/2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01-thumb.jpg"
+  },
+  "package": "packages/2026-12-01-HISTORY-1910-calgary-college.md",
+  "scene": "production/2026-12-01-HISTORY-1910-calgary-college/scene.js",
+  "identity": "Storyteller lead (real newspaper scan as torn clippings in 2.5D, old-film finish, B&W pocket-watch hook then sepia) + Civic word-by-word highlight on the scan + Explainer kinetic key lines, chips and a drawn timeline; sepia typeset cards for the two follow-up lines",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pre_voiced": "/home/claude/vo3 (TTS lane not run in this build)",
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box tune in G, crackle, projector hum; -14 LUFS"
+  },
+  "link": "https://calgaryinsight.ca/?utm_source=social&utm_medium=reel&utm_campaign=today_in_history",
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+   ],
+   "notes": [
+    "Sound measured (-14.2 LUFS) but not listened to by a person before posting"
+   ]
+  },
+  "status": "scheduled",
+  "providers": [
+   "instagram REEL",
+   "facebook REEL"
+  ],
+  "posted": [
+   {
+    "metricool_id": 446289186,
+    "uuid": "3855882151735413102",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3855882151735413102",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-01T11:00:00 America/Edmonton",
+    "state": "scheduled"
+   }
+  ]
  }
 ]
