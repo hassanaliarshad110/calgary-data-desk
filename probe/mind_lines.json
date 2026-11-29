@@ -8,7 +8,7 @@
 },
 {
 "id": "n1",
-"text": "More than fifteen hundred years ago, an army was packing up to go home. The city it attacked... had won.",
+"text": "More than fifteen hundred years ago, Machiavelli tells us, an army was packing up to go home. The city it attacked... thought it had won.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -22,7 +22,7 @@
 },
 {
 "id": "n3",
-"text": "Within days, the city had fallen. Not because of a new weapon... but because of words.",
+"text": "Within days, he writes, the city had fallen. Not because of a new weapon... but because of words.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,7 +64,7 @@
 },
 {
 "id": "c1c",
-"text": "Then he tells a story. A Persian commander, whom he calls Gabade, has been besieging the city of Amida for a long time.",
+"text": "Then he tells a story. A Persian commander, whom he calls Gabade, has been besieging the city of Amida for a long time. Historians know the Persian leader as King Kavadh.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -92,7 +92,7 @@
 },
 {
 "id": "c1g",
-"text": "Historians tell some details differently. But they do record the defenders shouting insults at the Persian king from the walls. And in January, five oh three, after about three months, Amida fell.",
+"text": "In the historical record, Kavadh was not leaving. He was bargaining. But the defenders really did shout insults at him from the walls. And in January of the year five hundred and three, after about three months, Amida fell.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -253,7 +253,7 @@
 },
 {
 "id": "c3c",
-"text": "Someone asks what he is looking for. A man, he says. The other laughs. The bazaar is full of men!",
+"text": "Someone asks what he is looking for. A man, he says. The other replies... the bazaar is full of men!",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -281,7 +281,7 @@
 },
 {
 "id": "c3f",
-"text": "He calls anger a road. Something you will walk on. Everyone does.",
+"text": "He calls anger a road... and desire another. Roads you will walk on. Everyone does.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -316,7 +316,7 @@
 },
 {
 "id": "c4b",
-"text": "Rumi is talking about the secret thoughts we carry inside. Then he says this.",
+"text": "Rumi is talking about the secrets of the heart... even hidden wrongs... and how they find a way out. Then he says this.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -344,7 +344,7 @@
 },
 {
 "id": "c4e",
-"text": "Machiavelli warned that threats only make your opponent more careful. Rumi adds that angry talk shows him your cards.",
+"text": "Machiavelli warned that threats only make your opponent more careful. Rumi adds that angry talk gives away what is hidden inside you.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -372,7 +372,7 @@
 },
 {
 "id": "c5c",
-"text": "His story even hints that anger can be fuel. The insulted side didn't shout back. It went quiet... and went to work. What that army did to the city is no model for anyone. But the pattern holds. Anger spent on words is wasted. Anger turned into work... moves things.",
+"text": "Still, Machiavelli never says the feeling itself is the enemy. Anger is energy. Spent on insults, it's wasted. Put into practice, preparation, your own work... it moves things.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -435,7 +435,7 @@
 },
 {
 "id": "c6e",
-"text": "So, the angriest message you're glad you never sent. Give us just the first few words of it, in the comments.",
+"text": "So tell us. What's one angry message you're glad you never sent? No names. Just tell us what stopped you.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -449,35 +449,35 @@
 },
 {
 "id": "sH",
-"text": "The city had already won. Then it opened its mouth.",
+"text": "The city thought it had already won. Then it opened its mouth.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "sA",
-"text": "An enemy army was packing up to leave. So the people of Amida climbed onto their walls... and mocked them. Cowards!",
+"text": "In Machiavelli's telling, an enemy army was packing up to leave. Then the people of Amida climbed onto their walls... and mocked them. Cowards!",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "sB",
-"text": "Stung, the commander changed his mind. Machiavelli writes that within a few days... the city fell.",
+"text": "Stung, the commander changed his mind. Within days, Machiavelli writes... the city fell.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "sR",
-"text": "Rumi goes deeper. In his story, a monk with a lantern searches a crowded market for one rare person... someone who walks straight, even on the road of anger.",
+"text": "Rumi goes deeper. His monk with a lantern searches a crowded market for one rare person... someone who walks straight on the road of anger.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "sT",
-"text": "So tonight... that message you want to send angry? Let it wait until morning.",
+"text": "So tonight... that message you want to send in anger? Let it wait until morning.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
