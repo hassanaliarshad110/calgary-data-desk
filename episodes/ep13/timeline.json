@@ -1,0 +1,316 @@
+{
+ "scenes": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "dur": 4.973
+  },
+  {
+   "id": "why",
+   "start": 4.973,
+   "dur": 29.289
+  },
+  {
+   "id": "gag",
+   "start": 34.262,
+   "dur": 14.891
+  },
+  {
+   "id": "power",
+   "start": 49.153,
+   "dur": 7.827
+  },
+  {
+   "id": "rescue",
+   "start": 56.98,
+   "dur": 22.428
+  },
+  {
+   "id": "secret",
+   "start": 79.409,
+   "dur": 15.756
+  },
+  {
+   "id": "tv",
+   "start": 95.165,
+   "dur": 12.627
+  },
+  {
+   "id": "cliff",
+   "start": 107.792,
+   "dur": 3.682
+  },
+  {
+   "id": "endcard",
+   "start": 111.474,
+   "dur": 14.549
+  }
+ ],
+ "lines": {
+  "x2": {
+   "scene": "cold",
+   "s": 0.25,
+   "d": 2.527,
+   "abs": 0.25,
+   "sp": "DADI",
+   "txt": "Arre arre!|Mera cake gir raha hai!"
+  },
+  "bb1": {
+   "scene": "cold",
+   "s": 2.877,
+   "d": 0.946,
+   "abs": 2.877,
+   "sp": "BABA",
+   "txt": "Main pakadta hoon!"
+  },
+  "bb2": {
+   "scene": "why",
+   "s": 0.1,
+   "d": 4.687,
+   "abs": 5.073,
+   "sp": "BABA",
+   "txt": "Bach gaya! Par mera munh cake ban gaya...|munh dho ke aata hoon!"
+  },
+  "d1": {
+   "scene": "why",
+   "s": 5.037,
+   "d": 4.024,
+   "abs": 10.01,
+   "sp": "DADI",
+   "txt": "Basim! Maine kaha tha,|aangan mein ball mat khelo!"
+  },
+  "s1": {
+   "scene": "why",
+   "s": 9.31,
+   "d": 2.871,
+   "abs": 14.284,
+   "sp": "BASIM",
+   "txt": "Uff Dadi! Aap to bas|purani baatein karti ho!"
+  },
+  "m1": {
+   "scene": "why",
+   "s": 12.432,
+   "d": 2.506,
+   "abs": 17.405,
+   "sp": "MAMA",
+   "txt": "Basim! Badon se|aise baat nahi karte!"
+  },
+  "d2": {
+   "scene": "why",
+   "s": 15.188,
+   "d": 4.046,
+   "abs": 20.161,
+   "sp": "DADI",
+   "txt": "Koi baat nahi...|Main chhat se apna purana sandook laati hoon."
+  },
+  "d3": {
+   "scene": "why",
+   "s": 20.934,
+   "d": 4.879,
+   "abs": 25.907,
+   "sp": "DADI",
+   "txt": "Haaye! Jangla toot gaya!|Mere ghutne... main hil nahi sakti!"
+  },
+  "q1": {
+   "scene": "why",
+   "s": 26.112,
+   "d": 2.877,
+   "abs": 31.086,
+   "sp": "QASIM",
+   "txt": "Dadi upar phans gayi...|aur sandook bhi gir raha hai!"
+  },
+  "qs": {
+   "scene": "gag",
+   "s": 0.3,
+   "d": 1.276,
+   "abs": 34.562,
+   "sp": "QASIM",
+   "txt": "Mama! Suusuu aayi hai!"
+  },
+  "pf": {
+   "scene": "gag",
+   "s": 1.776,
+   "d": 1.736,
+   "abs": 36.038,
+   "sp": "MAMA",
+   "txt": "Phir se?! Abhi to gaye the!"
+  },
+  "a2": {
+   "scene": "gag",
+   "s": 3.711,
+   "d": 2.027,
+   "abs": 37.974,
+   "sp": "MAMA",
+   "txt": "Abhi?!|Chalo, main saath chalti hoon!"
+  },
+  "k2": {
+   "scene": "gag",
+   "s": 6.138,
+   "d": 3.214,
+   "abs": 40.4,
+   "sp": "SAKINA",
+   "txt": "Mamaaa... Baba ko bulaooo...|Dadi ko bachaooo..."
+  },
+  "a3": {
+   "scene": "gag",
+   "s": 9.852,
+   "d": 2.717,
+   "abs": 44.115,
+   "sp": "MAMA",
+   "txt": "Achha achha, rona band!|Baba ko bulati hoon!"
+  },
+  "jj": {
+   "scene": "gag",
+   "s": 12.819,
+   "d": 0.972,
+   "abs": 47.081,
+   "sp": "SAKINA",
+   "txt": "Jaa jaldi!"
+  },
+  "n2": {
+   "scene": "power",
+   "s": 0.6,
+   "d": 3.628,
+   "abs": 49.753,
+   "sp": "NARR",
+   "txt": "Sirf Sakina jaanti hai...|har flush ke saath Qasim ban jata hai..."
+  },
+  "qp": {
+   "scene": "power",
+   "s": 5.028,
+   "d": 1.599,
+   "abs": 54.181,
+   "sp": "QASIM",
+   "txt": "SUUU-SUUU-MAN!"
+  },
+  "q3": {
+   "scene": "rescue",
+   "s": 0.8,
+   "d": 1.588,
+   "abs": 57.78,
+   "sp": "QASIM",
+   "txt": "Daro mat Dadi!|Main aa gaya!"
+  },
+  "b4": {
+   "scene": "rescue",
+   "s": 4.8,
+   "d": 1.213,
+   "abs": 61.78,
+   "sp": "BASIM",
+   "txt": "Dadi gir rahi hain!"
+  },
+  "q4": {
+   "scene": "rescue",
+   "s": 7.8,
+   "d": 0.744,
+   "abs": 64.78,
+   "sp": "QASIM",
+   "txt": "Pakad liya!"
+  },
+  "k3": {
+   "scene": "rescue",
+   "s": 10.7,
+   "d": 3.186,
+   "abs": 67.68,
+   "sp": "SAKINA",
+   "txt": "Sandook khul gaya!|Dadi ki tasveerein ud rahi hain!"
+  },
+  "q5": {
+   "scene": "rescue",
+   "s": 14.2,
+   "d": 1.628,
+   "abs": 71.18,
+   "sp": "QASIM",
+   "txt": "Ek bhi tasveer|nahi khoyegi!"
+  },
+  "bb3": {
+   "scene": "secret",
+   "s": 0.5,
+   "d": 2.038,
+   "abs": 79.909,
+   "sp": "BABA",
+   "txt": "Arre!|Ye sab kaise hua?!"
+  },
+  "d5": {
+   "scene": "secret",
+   "s": 2.888,
+   "d": 3.522,
+   "abs": 82.297,
+   "sp": "DADI",
+   "txt": "Koi SUPERHERO aaya tha...|mujhe hawa mein thaam liya!"
+  },
+  "kt": {
+   "scene": "secret",
+   "s": 6.911,
+   "d": 1.615,
+   "abs": 86.32,
+   "sp": "MAMA",
+   "txt": "Qasim! Kahan the tum?"
+  },
+  "kn": {
+   "scene": "secret",
+   "s": 8.726,
+   "d": 1.102,
+   "abs": 88.135,
+   "sp": "QASIM",
+   "txt": "Kuch nahi Mama!"
+  },
+  "q6": {
+   "scene": "secret",
+   "s": 10.128,
+   "d": 1.707,
+   "abs": 89.537,
+   "sp": "QASIM",
+   "txt": "Achha?|Mujhe to suusuu aayi thi!"
+  },
+  "s2": {
+   "scene": "secret",
+   "s": 12.735,
+   "d": 2.522,
+   "abs": 92.143,
+   "sp": "BASIM",
+   "txt": "Sorry Dadi!|Ab aapki kahani sunao na!"
+  },
+  "d6": {
+   "scene": "tv",
+   "s": 0.3,
+   "d": 3.701,
+   "abs": 95.465,
+   "sp": "DADI",
+   "txt": "Aao bachcho, baitho!|Jab main tumhare jitni thi..."
+  },
+  "v1": {
+   "scene": "tv",
+   "s": 4.501,
+   "d": 4.013,
+   "abs": 99.666,
+   "sp": "DANIEL",
+   "txt": "Breaking news! Mystery hero ne|Dadi ko seedhiyon par bachaya!"
+  },
+  "v2": {
+   "scene": "tv",
+   "s": 8.714,
+   "d": 2.513,
+   "abs": 103.879,
+   "sp": "AMARA",
+   "txt": "Aur unki saari|purani tasveerein bhi!"
+  },
+  "m2": {
+   "scene": "cliff",
+   "s": 0.3,
+   "d": 2.482,
+   "abs": 108.092,
+   "sp": "MAMA",
+   "txt": "Ye sunehri roshni kaisi?!|Andar kaun hai?"
+  },
+  "n3": {
+   "scene": "endcard",
+   "s": 0.8,
+   "d": 6.149,
+   "abs": 112.274,
+   "sp": "NARR",
+   "txt": "Bachcho, badon ki izzat karo,|unki baat suno aur unki madad karo!~Video achhi lagi to|LIKE aur SUBSCRIBE karo!"
+  }
+ },
+ "total": 126.023
+}
