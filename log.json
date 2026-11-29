@@ -5,7 +5,7 @@
   "type": "quick-insight",
   "category": "Population",
   "title": "Calgary's migration boom cooled fast",
-  "topic_used": "City of Calgary net migration: 80,200 (Apr 2023\u2013Mar 2024, est.) \u2192 40,500 (Apr 2024\u2013Mar 2025, est.) \u2192 15,500 forecast (Apr 2025\u2013Mar 2026, made Jan 2026)",
+  "topic_used": "City of Calgary net migration: 80,200 (Apr 2023–Mar 2024, est.) → 40,500 (Apr 2024–Mar 2025, est.) → 15,500 forecast (Apr 2025–Mar 2026, made Jan 2026)",
   "changed_from_calendar": null,
   "central_figure": "Net migration to the City of Calgary fell from about 80,200 (year to April 2024) to about 40,500 (year to April 2025), City estimates",
   "sources": [
@@ -111,8 +111,8 @@
   "type": "civic",
   "category": "Civic intelligence",
   "title": "Calgary's 2027 budget: what the preliminary numbers say",
-  "topic_used": "Preliminary 2027\u20132030 budget figures Council released Sept 29, 2026 (C2026-0749 Rev. Att. 1): 2027 new ongoing operating requests $528M, available funding $144M, remaining $384M paired with a 15% tax revenue increase (council's July 28 guidance); City scenarios hold 4.2\u20135.0%/yr, improve 20.2% in 2027; +$36/month City property tax on the $706,000 median home; proposed budget out Nov 10, deliberations Nov 23",
-  "changed_from_calendar": "Calendar asked for 2027 'budget adjustments \u2026 by service'. 2027 starts a new four-year cycle, and the proposed budget with service-level detail is only released Nov 10, 2026 (the day after this run); the only official figures public today (Sept 29 released deck) have no per-service breakdown, so the angle became the 2027 operating numbers, scenarios and typical-home impact.",
+  "topic_used": "Preliminary 2027–2030 budget figures Council released Sept 29, 2026 (C2026-0749 Rev. Att. 1): 2027 new ongoing operating requests $528M, available funding $144M, remaining $384M paired with a 15% tax revenue increase (council's July 28 guidance); City scenarios hold 4.2–5.0%/yr, improve 20.2% in 2027; +$36/month City property tax on the $706,000 median home; proposed budget out Nov 10, deliberations Nov 23",
+  "changed_from_calendar": "Calendar asked for 2027 'budget adjustments … by service'. 2027 starts a new four-year cycle, and the proposed budget with service-level detail is only released Nov 10, 2026 (the day after this run); the only official figures public today (Sept 29 released deck) have no per-service breakdown, so the angle became the 2027 operating numbers, scenarios and typical-home impact.",
   "central_figure": "2027: $528M in new ongoing operating requests, $144M available funding, remaining $384M paired with a 15% property tax revenue increase (City of Calgary C2026-0749 Rev. Att. 1, slide 28, Sept 29, 2026)",
   "sources": [
    "https://www.calgary.ca/our-finances/2027-budget.html",
@@ -157,9 +157,9 @@
   "type": "quick-insight",
   "category": "Housing",
   "title": "A one-bedroom in the Calgary area: 2020 vs 2025",
-  "topic_used": "CMHC Rental Market Survey, Calgary CMA, row & apartment, October: average one-bedroom rent $1,086 (2020) \u2192 $1,111 \u2192 $1,222 \u2192 $1,463 \u2192 $1,584 \u2192 $1,581 (2025)",
+  "topic_used": "CMHC Rental Market Survey, Calgary CMA, row & apartment, October: average one-bedroom rent $1,086 (2020) → $1,111 → $1,222 → $1,463 → $1,584 → $1,581 (2025)",
   "changed_from_calendar": null,
-  "central_figure": "Average one-bedroom rent, Calgary CMA: $1,086 (Oct 2020) \u2192 $1,581 (Oct 2025), +$495/month, +45.6% (CMHC HMIP Table 2.2.11)",
+  "central_figure": "Average one-bedroom rent, Calgary CMA: $1,086 (Oct 2020) → $1,581 (Oct 2025), +$495/month, +45.6% (CMHC HMIP Table 2.2.11)",
   "sources": [
    "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=2.2.11&GeographyId=0140&GeographyTypeId=3&DisplayAs=Table",
    "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/Dashboard/Print?geographyId=0140"
@@ -200,9 +200,9 @@
   "type": "quick-insight",
   "category": "Construction",
   "title": "Calgary's permit value is up. Homes aren't why.",
-  "topic_used": "City of Calgary Building Permit Application Statement (period ending 2026/09/30), YTD estimated value: total $6,396,842,039 vs $5,798,100,988 (+10.3%); residential $3,828,082,150 vs $4,377,246,714 (\u2212$549.2M, \u221212.5%); non-residential $2,515,244,773 vs $1,397,934,631 (+$1,117.3M, +79.9%)",
+  "topic_used": "City of Calgary Building Permit Application Statement (period ending 2026/09/30), YTD estimated value: total $6,396,842,039 vs $5,798,100,988 (+10.3%); residential $3,828,082,150 vs $4,377,246,714 (−$549.2M, −12.5%); non-residential $2,515,244,773 vs $1,397,934,631 (+$1,117.3M, +79.9%)",
   "changed_from_calendar": null,
-  "central_figure": "Jan\u2013Sep 2026 building permit applications listed $6.40B in estimated construction value (+10% vs Jan\u2013Sep 2025); residential \u2212$549M, non-residential +$1.12B (+80%) (City of Calgary, Building Permit Application Statement, Sept 2026)",
+  "central_figure": "Jan–Sep 2026 building permit applications listed $6.40B in estimated construction value (+10% vs Jan–Sep 2025); residential −$549M, non-residential +$1.12B (+80%) (City of Calgary, Building Permit Application Statement, Sept 2026)",
   "sources": [
    "https://www.calgary.ca/content/dam/www/pda/pd/documents/building/2026-09-Building-Permit-Application-Statement.pdf",
    "https://www.calgary.ca/planning/application-statistics.html"
@@ -444,7 +444,7 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "This Calgary drill hall was finished too late for the war of its day.\nMewata Armoury, a Depression-era army base and a school turned museum: Calgary's military story, hiding in plain sight.\nWhich one would you visit first? Drop your thoughts below \ud83d\udc47",
+    "caption_without_link": "This Calgary drill hall was finished too late for the war of its day.\nMewata Armoury, a Depression-era army base and a school turned museum: Calgary's military story, hiding in plain sight.\nWhich one would you visit first? Drop your thoughts below 👇",
     "hashtags": "#Calgary #yyc #RemembranceDay #CalgaryHistory",
     "post_at": "2026-11-11T21:00",
     "link_to": 424705605,
@@ -467,7 +467,7 @@
   "type": "civic",
   "category": "Calgary news",
   "title": "Calgary's proposed budget: what it means for a typical home",
-  "topic_used": "News explained: City released its proposed 2027\u20132030 Budget on Nov 10, 2026 (15% increase in municipal property tax revenue from existing properties in 2027; City estimate for a typical single residential property +$53/month = +$37 municipal property tax + $16 water, waste & recycling; CAO cites growth, rising cost, aging assets; some councillors want proposed tax hikes brought down; public submissions and deliberations from the week of Nov 23; approval expected December 2026)",
+  "topic_used": "News explained: City released its proposed 2027–2030 Budget on Nov 10, 2026 (15% increase in municipal property tax revenue from existing properties in 2027; City estimate for a typical single residential property +$53/month = +$37 municipal property tax + $16 water, waste & recycling; CAO cites growth, rising cost, aging assets; some councillors want proposed tax hikes brought down; public submissions and deliberations from the week of Nov 23; approval expected December 2026)",
   "changed_from_calendar": null,
   "repeat_note": "Follow-up to 2026-11-09 CIVIC (preliminary Sept 29 figures). New since then: the proposed budget itself was released Nov 10, with a combined typical-home estimate incl. utilities and approval now listed for December.",
   "central_figure": "City estimate: typical single residential property pays about $53 more a month in 2027 ($37 municipal property tax + $16 water, waste and recycling)",
@@ -775,10 +775,10 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "Calgary's Chinatown was forced to move. Twice.\nDisplacement and discrimination forced the community to move, until Chinese merchants bought their own land and built a block that still stands.\nHave you been to Chinatown? Yes or no? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd17 Link in the first comment\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca",
+    "caption_without_link": "Calgary's Chinatown was forced to move. Twice.\nDisplacement and discrimination forced the community to move, until Chinese merchants bought their own land and built a block that still stands.\nHave you been to Chinatown? Yes or no? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca",
     "hashtags": "#Calgary #yyc #Chinatown #CalgaryHistory",
-    "first_comment": "\ud83d\udd17 Explore Chinatown and every Calgary community: https://calgaryinsight.ca/communities/chinatown/?utm_source=facebook&utm_medium=social&utm_campaign=chinatown-forced-out-twice",
-    "first_comment_note": "PLAYBOOK 7b Facebook rule: firstCommentText = '\u25b6 Full film: https://youtu.be/<id>' on the first line, then the first_comment line",
+    "first_comment": "🔗 Explore Chinatown and every Calgary community: https://calgaryinsight.ca/communities/chinatown/?utm_source=facebook&utm_medium=social&utm_campaign=chinatown-forced-out-twice",
+    "first_comment_note": "PLAYBOOK 7b Facebook rule: firstCommentText = '▶ Full film: https://youtu.be/<id>' on the first line, then the first_comment line",
     "post_at": "2026-11-13T20:00",
     "link_to": 427262064,
     "scheduled": true,
@@ -956,7 +956,7 @@
   "title": "Almost fourteen degrees in mid-November: tied 5th since 1926",
   "topic_used": "Today's Calgary airport high vs every Nov 14 since 1926 (requested by Hassan)",
   "changed_from_calendar": "Extra video requested by Hassan on Nov 14, 2026; not a calendar slot",
-  "central_figure": "13.9 \u00b0C today (preliminary, ECCC SWOB); only 4 Nov 14ths 1926-2025 warmer; tied with 1940 and 1949",
+  "central_figure": "13.9 °C today (preliminary, ECCC SWOB); only 4 Nov 14ths 1926-2025 warmer; tied with 1940 and 1949",
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261114/CYYC/",
    "https://climate.weather.gc.ca/ (bulk daily, stations 2205 and 50430)",
@@ -1137,7 +1137,7 @@
   ],
   "package": "packages/2026-11-15-FLAGSHIP-why-its-called-calgary.md",
   "production": "production/2026-11-15-FLAGSHIP/",
-  "identity": "Storyteller lead (dusk drone over the real confluence, 1875 world without modern roads or towers, night crane over downtown, letterbox on wide); Data Explainer kinetic hook, stamps and 150-year counter; Civic Analyst document card (Irvine's letter) and popular-story vs record cards; Natural Earth map flights (Calgary\u2192Ottawa, Calgary\u2192Mull) from the studio animation library",
+  "identity": "Storyteller lead (dusk drone over the real confluence, 1875 world without modern roads or towers, night crane over downtown, letterbox on wide); Data Explainer kinetic hook, stamps and 150-year counter; Civic Analyst document card (Irvine's letter) and popular-story vs record cards; Natural Earth map flights (Calgary→Ottawa, Calgary→Mull) from the studio animation library",
   "audit": {
    "rounds": 2,
    "claims_checked": 18,
@@ -1217,8 +1217,8 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "Calgary was almost called Fort Brisebois.\nThe officer in charge named the new fort after himself, until the Mounted Police cancelled it and a colonel put forward a name from a Scottish island.\nCalgary or Brisebois? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd17 Link in the first comment\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #FortCalgary",
-    "first_comment": "\ud83c\udf0a Visit the spot where the Bow meets the Elbow, where the fort stood: https://calgaryinsight.ca/visit/river/?utm_source=facebook&utm_medium=social&utm_campaign=why-its-called-calgary",
+    "caption_without_link": "Calgary was almost called Fort Brisebois.\nThe officer in charge named the new fort after himself, until the Mounted Police cancelled it and a colonel put forward a name from a Scottish island.\nCalgary or Brisebois? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #FortCalgary",
+    "first_comment": "🌊 Visit the spot where the Bow meets the Elbow, where the fort stood: https://calgaryinsight.ca/visit/river/?utm_source=facebook&utm_medium=social&utm_campaign=why-its-called-calgary",
     "post_at": "2026-11-15T20:00",
     "link_to": 429105037,
     "scheduled": true,
@@ -1306,7 +1306,7 @@
   "type": "moment",
   "category": "Same-day moment (weather)",
   "title": "Thirteen warm days in the first half of November: tied most since 1926",
-  "topic_used": "Days with a high of 10 \u00b0C or warmer at Calgary airport, Nov 1-15: 2026 = 13 (Nov 7 daily max missing, hourly peak 13.7; Nov 15 preliminary 14.2 so far), tied with 2016 for the most since 1926; next 11 (1954, 1962, 1981, 1999, 2001, 2004)",
+  "topic_used": "Days with a high of 10 °C or warmer at Calgary airport, Nov 1-15: 2026 = 13 (Nov 7 daily max missing, hourly peak 13.7; Nov 15 preliminary 14.2 so far), tied with 2016 for the most since 1926; next 11 (1954, 1962, 1981, 1999, 2001, 2004)",
   "detection": {
    "today_high_so_far_c": 14.2,
    "today_high_rank_nov15": "9th of 99 (8 warmer) - not top 5",
@@ -1317,7 +1317,7 @@
    "traffic_365d_max": 110,
    "traffic_365d_p99": 63
   },
-  "central_figure": "13 of 15 days >= 10 \u00b0C, Nov 1-15, 2026; ties 2016 (1926-2025 series)",
+  "central_figure": "13 of 15 days >= 10 °C, Nov 1-15, 2026; ties 2016 (1926-2025 series)",
   "sources": [
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2026&Month=11&Day=15&timeframe=2&submit=Download+Data",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=<y>&Month=11&Day=15&timeframe=2&submit=Download+Data",
@@ -1506,7 +1506,7 @@
   "title": "A provincial park inside Calgary: Fish Creek",
   "topic_used": "Fish Creek Provincial Park: within Calgary city limits; one of the largest urban parks in Canada (Alberta Parks); First Nations in the valley for thousands of years (people 6500 BC, bison pounds 2500 BC to 1800s); Pat Burns bought the Bow Valley Ranch in 1902; the province bought the ranch (1972); park opened 1975.",
   "changed_from_calendar": null,
-  "why_this_angle": "Calendar topic kept but told as a mini-story (bison valley \u2192 ranch \u2192 park) with a number-free place hook; no size or visitor figure narrated.",
+  "why_this_angle": "Calendar topic kept but told as a mini-story (bison valley → ranch → park) with a number-free place hook; no size or visitor figure narrated.",
   "central_figure": "One of the largest urban parks in Canada (Alberta Parks, Park Research & Management page)",
   "sources": [
    "https://albertaparks.ca/parks/kananaskis/fish-creek-pp/information-facilities/",
@@ -1764,8 +1764,8 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "Calgary's avenues once had names, not numbers.\nA bylaw swapped them for numbers. And in theory, Centre Street and Centre Avenue meet somewhere you might not expect.\nNames or numbers? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd17 Link in the first comment\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #StephenAvenue",
-    "first_comment": "\ud83d\udeb6 Walk Stephen Avenue with our downtown guide: https://calgaryinsight.ca/visit/downtown/?utm_source=facebook&utm_medium=social&utm_campaign=avenues-had-names",
+    "caption_without_link": "Calgary's avenues once had names, not numbers.\nA bylaw swapped them for numbers. And in theory, Centre Street and Centre Avenue meet somewhere you might not expect.\nNames or numbers? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #StephenAvenue",
+    "first_comment": "🚶 Walk Stephen Avenue with our downtown guide: https://calgaryinsight.ca/visit/downtown/?utm_source=facebook&utm_medium=social&utm_campaign=avenues-had-names",
     "post_at": "2026-11-17T20:00",
     "link_to": 431794423,
     "scheduled": true,
@@ -1855,13 +1855,13 @@
       ]
      }
     ],
-    "caption_without_link": "Calgary's cattle boom took off with grass rented for almost nothing.\nPart 1 of 4: the buffalo vanished, Ottawa opened the range to giant leases, and Montreal money rode west.\nWould you have bet on cattle here? Yes or no? Drop your thoughts below \ud83d\udc47",
+    "caption_without_link": "Calgary's cattle boom took off with grass rented for almost nothing.\nPart 1 of 4: the buffalo vanished, Ottawa opened the range to giant leases, and Montreal money rode west.\nWould you have bet on cattle here? Yes or no? Drop your thoughts below 👇",
     "hashtags": "#Calgary #yyc #CalgaryHistory #Ranching",
-    "first_comment": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part1",
-    "first_comment_instagram": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part1",
+    "first_comment": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part1",
+    "first_comment_instagram": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part1",
     "post_at": "2026-11-18T10:00",
     "link_to": 432179277,
-    "note": "Section 7b layout: Instagram/YouTube caption gets '\u25b6 Full film: https://youtu.be/<id>'; Facebook is its own post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>'; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "scheduled": true,
     "metricool_ids": {
      "instagram_youtube": 433017074,
@@ -1874,7 +1874,7 @@
     "publish_at": "2026-11-18T10:00",
     "status": "scheduled",
     "link_used": "https://youtu.be/a8albnvDFMg",
-    "link_placement": "Instagram/YouTube caption '\u25b6 Full film: <link>'; Facebook is a separate post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
+    "link_placement": "Instagram/YouTube caption '▶ Full film: <link>'; Facebook is a separate post with '▶ Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
     "scheduled_by": "link-up task 2026-11-18 09:41 run"
    },
    {
@@ -1905,13 +1905,13 @@
       ]
      }
     ],
-    "caption_without_link": "Alberta's first big ranch was battered by its first hard winters.\nPart 2 of 4: a cattle drive from Montana, heavy losses on the Cochrane Ranche, and the rise of the Bar U.\nCochrane or the Bar U: which ranch would you have ridden for? Drop your thoughts below \ud83d\udc47",
+    "caption_without_link": "Alberta's first big ranch was battered by its first hard winters.\nPart 2 of 4: a cattle drive from Montana, heavy losses on the Cochrane Ranche, and the rise of the Bar U.\nCochrane or the Bar U: which ranch would you have ridden for? Drop your thoughts below 👇",
     "hashtags": "#Calgary #yyc #CalgaryHistory #Ranching",
-    "first_comment": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part2",
-    "first_comment_instagram": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part2",
+    "first_comment": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part2",
+    "first_comment_instagram": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part2",
     "post_at": "2026-11-19T10:00",
     "link_to": 432179277,
-    "note": "Section 7b layout: Instagram/YouTube caption gets '\u25b6 Full film: https://youtu.be/<id>'; Facebook is its own post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>'; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "scheduled": true,
     "metricool_ids": {
      "instagram_youtube": 433018011,
@@ -1924,7 +1924,7 @@
     "publish_at": "2026-11-19T10:00",
     "status": "scheduled",
     "link_used": "https://youtu.be/a8albnvDFMg",
-    "link_placement": "Instagram/YouTube caption '\u25b6 Full film: <link>'; Facebook is a separate post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
+    "link_placement": "Instagram/YouTube caption '▶ Full film: <link>'; Facebook is a separate post with '▶ Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
     "scheduled_by": "link-up task 2026-11-18 09:41 run"
    },
    {
@@ -1955,13 +1955,13 @@
       ]
      }
     ],
-    "caption_without_link": "Calgary's first millionaire built his fortune on beef.\nPart 3 of 4: the railway arrives, cattle ship to Britain, and Pat Burns becomes the beef king of the West.\nDid you know this? Yes or no? Drop your thoughts below \ud83d\udc47",
+    "caption_without_link": "Calgary's first millionaire built his fortune on beef.\nPart 3 of 4: the railway arrives, cattle ship to Britain, and Pat Burns becomes the beef king of the West.\nDid you know this? Yes or no? Drop your thoughts below 👇",
     "hashtags": "#Calgary #yyc #CalgaryHistory #Ranching",
-    "first_comment": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part3",
-    "first_comment_instagram": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part3",
+    "first_comment": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part3",
+    "first_comment_instagram": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part3",
     "post_at": "2026-11-20T10:00",
     "link_to": 432179277,
-    "note": "Section 7b layout: Instagram/YouTube caption gets '\u25b6 Full film: https://youtu.be/<id>'; Facebook is its own post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>'; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "scheduled": true,
     "metricool_ids": {
      "instagram_youtube": 433018118,
@@ -1974,7 +1974,7 @@
     "publish_at": "2026-11-20T10:00",
     "status": "scheduled",
     "link_used": "https://youtu.be/a8albnvDFMg",
-    "link_placement": "Instagram/YouTube caption '\u25b6 Full film: <link>'; Facebook is a separate post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
+    "link_placement": "Instagram/YouTube caption '▶ Full film: <link>'; Facebook is a separate post with '▶ Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
     "scheduled_by": "link-up task 2026-11-18 09:41 run"
    },
    {
@@ -2005,13 +2005,13 @@
       ]
      }
     ],
-    "caption_without_link": "The winter the chinook never came.\nPart 4 of 4: homesteaders move in, a hard winter ends the era of the big ranches, and a group of ranchers back the first Stampede.\nIs Calgary still a cattle town at heart? Yes or no? Drop your thoughts below \ud83d\udc47",
+    "caption_without_link": "The winter the chinook never came.\nPart 4 of 4: homesteaders move in, a hard winter ends the era of the big ranches, and a group of ranchers back the first Stampede.\nIs Calgary still a cattle town at heart? Yes or no? Drop your thoughts below 👇",
     "hashtags": "#Calgary #yyc #CalgaryHistory #Ranching",
-    "first_comment": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part4",
-    "first_comment_instagram": "\ud83d\udd17 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part4",
+    "first_comment": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ranch-era-part4",
+    "first_comment_instagram": "🔗 The Stampede those ranchers backed, today: https://calgaryinsight.ca/visit/stampede/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ranch-era-part4",
     "post_at": "2026-11-21T10:00",
     "link_to": 432179277,
-    "note": "Section 7b layout: Instagram/YouTube caption gets '\u25b6 Full film: https://youtu.be/<id>'; Facebook is its own post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>'; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as the first line of firstCommentText, then first_comment. No AI labels (isAiGenerated/isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "scheduled": true,
     "metricool_ids": {
      "instagram_youtube": 433018234,
@@ -2024,7 +2024,7 @@
     "publish_at": "2026-11-21T10:00",
     "status": "scheduled",
     "link_used": "https://youtu.be/a8albnvDFMg",
-    "link_placement": "Instagram/YouTube caption '\u25b6 Full film: <link>'; Facebook is a separate post with '\u25b6 Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
+    "link_placement": "Instagram/YouTube caption '▶ Full film: <link>'; Facebook is a separate post with '▶ Full film on our YouTube channel: Calgary Insight' and the link as line 1 of firstCommentText",
     "scheduled_by": "link-up task 2026-11-18 09:41 run"
    }
   ],
@@ -2097,7 +2097,7 @@
   "audit": {
    "rounds": 4,
    "claims_checked": 9,
-   "verdict": "APPROVED (round 4: line 3 changed to the round-3 auditor's fix 'Over short distances\u2026' on Hassan's request; rounds 1-2 approved earlier wording, round 3 variant not approved)",
+   "verdict": "APPROVED (round 4: line 3 changed to the round-3 auditor's fix 'Over short distances…' on Hassan's request; rounds 1-2 approved earlier wording, round 3 variant not approved)",
    "report": "audits/2026-11-17-PM.md"
   },
   "narration": {
@@ -2591,11 +2591,11 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "Long before the CTrain, Calgary had streetcars.\nThey rolled for decades, then vanished. When rail came back, retired streetcar motor-conductors rode the very first run.\nStreetcars or the CTrain? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd17 Link in the first comment\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #CTrain",
-    "first_comment": "\ud83d\ude8b See the last streetcar: find Heritage Park on our Calgary map: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=forgotten-streetcars-teaser",
+    "caption_without_link": "Long before the CTrain, Calgary had streetcars.\nThey rolled for decades, then vanished. When rail came back, retired streetcar motor-conductors rode the very first run.\nStreetcars or the CTrain? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #CTrain",
+    "first_comment": "🚋 See the last streetcar: find Heritage Park on our Calgary map: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=forgotten-streetcars-teaser",
     "post_at": "2026-11-19T20:00",
     "link_to": 434513228,
-    "note": "Section 7b Facebook layout: own Facebook-only post; caption keeps '\u25b6 Full film on our YouTube channel: Calgary Insight' with no URL; firstCommentText = '\u25b6 Full film: https://youtu.be/<id>' on the first line, then first_comment. No AI labels; videoThumbnailUrl = thumbnail_url.",
+    "note": "Section 7b Facebook layout: own Facebook-only post; caption keeps '▶ Full film on our YouTube channel: Calgary Insight' with no URL; firstCommentText = '▶ Full film: https://youtu.be/<id>' on the first line, then first_comment. No AI labels; videoThumbnailUrl = thumbnail_url.",
     "scheduled": true,
     "metricool_id": 434924238,
     "uuid": "4397699060750634727",
@@ -2852,9 +2852,9 @@
   "category": "Calgary story",
   "title": "The Snow Eater: How Calgary's Chinook Works",
   "series": "Calgary Insight Origins",
-  "topic_used": "The chinook as a story: starts with a wind shift over the Pacific; cools ~0.5\u00b0/100 m climbing the Rockies, warms ~1\u00b0/100 m descending; the chinook arch; Jan 11, 1983: Calgary \u221217 \u2192 +13 \u00b0C in four hours; Nov 22, 2017 7 a.m.: airport \u22128.1 \u00b0C vs Springbank Airport +8.4 \u00b0C, 25 km west; about 25 chinook days per winter (Environment Canada meteorologist); named for the Chinook people of the lower Columbia River, also known by an Indigenous name, the snow eater; melts snow, dries soil, trees wake early and frost kills new leaves; 2000 University of Calgary study of 75 migraine patients' diaries (prechinook and high-wind chinook days, most not affected); the cold returns; a welcome break.",
+  "topic_used": "The chinook as a story: starts with a wind shift over the Pacific; cools ~0.5°/100 m climbing the Rockies, warms ~1°/100 m descending; the chinook arch; Jan 11, 1983: Calgary −17 → +13 °C in four hours; Nov 22, 2017 7 a.m.: airport −8.1 °C vs Springbank Airport +8.4 °C, 25 km west; about 25 chinook days per winter (Environment Canada meteorologist); named for the Chinook people of the lower Columbia River, also known by an Indigenous name, the snow eater; melts snow, dries soil, trees wake early and frost kills new leaves; 2000 University of Calgary study of 75 migraine patients' diaries (prechinook and high-wind chinook days, most not affected); the cold returns; a welcome break.",
   "changed_from_calendar": null,
-  "central_figure": "Jan 11, 1983: Calgary rose 30 \u00b0C (\u221217 to +13) in four hours (CBC Calgary interactive)",
+  "central_figure": "Jan 11, 1983: Calgary rose 30 °C (−17 to +13) in four hours (CBC Calgary interactive)",
   "sources": [
    "https://www.cbc.ca/calgary/interactives/chinook",
    "https://amp.cbc.ca/news/canada/calgary/calgary-chinook-valentines-day-record-high-torneby-environment-canada-1.3982463",
@@ -2873,7 +2873,7 @@
   "thumbnail_path": "studio-videos/2026-11-21-FLAGSHIP/snow-eater-chinook-thumb.jpg, snow-eater-chinook-thumb-yt.jpg",
   "package": "packages/2026-11-21-FLAGSHIP-snow-eater-chinook.md",
   "production": "production/2026-11-21-FLAGSHIP/",
-  "identity": "Storyteller lead (winter dusk/night drones over the real OSM downtown with a story sky: cold \u2192 warm \u2192 cold, chinook arch) + Data Explainer counter/thermometer/day grid + Civic Analyst study card and evidence map; Natural Earth regional maps",
+  "identity": "Storyteller lead (winter dusk/night drones over the real OSM downtown with a story sky: cold → warm → cold, chinook arch) + Data Explainer counter/thermometer/day grid + Civic Analyst study card and evidence map; Natural Earth regional maps",
   "library": "animation-studio select_assets.py plan reviewed; Natural Earth 1:50m provinces/rivers from the library; engine OSM 3D downtown, story bed and wind effect",
   "audit": {
    "rounds": 3,
@@ -2887,7 +2887,7 @@
    "asr_mean_acc": 0.995,
    "lines": 16,
    "check_lines": [],
-   "note": "L13 tightened (pause cut 0.25 s, atempo 1.05) so the ending stays \u2264 4 s"
+   "note": "L13 tightened (pause cut 0.25 s, atempo 1.05) so the ending stays ≤ 4 s"
   },
   "qc": {
    "stills": "pass after layout fixes (chunked captions, thermometer/hook overlap, cross-section labels, S5/S6/S10 layout, wide header over card, stronger arch)",
@@ -2966,8 +2966,8 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "One wind can turn a frozen Calgary day warm in a few hours.\nCalgary Insight Origins: the chinook pours down the Rockies warm and dry, and Calgary gets it again and again each winter.\nChinooks: love them or hate them? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd17 Link in the first comment\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #Chinook #AlbertaWeather",
-    "first_comment": "\u2744\ufe0f Plan your next chinook day: winter ideas on our Calgary trip planner: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=snow-eater-chinook-teaser",
+    "caption_without_link": "One wind can turn a frozen Calgary day warm in a few hours.\nCalgary Insight Origins: the chinook pours down the Rockies warm and dry, and Calgary gets it again and again each winter.\nChinooks: love them or hate them? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #Chinook #AlbertaWeather",
+    "first_comment": "❄️ Plan your next chinook day: winter ideas on our Calgary trip planner: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=snow-eater-chinook-teaser",
     "post_at": "2026-11-21T20:00",
     "link_to": "436860933",
     "status": "scheduled",
@@ -3421,7 +3421,7 @@
    ],
    "notes": [
     "teaser T1: inset brushes the Forest Lawn label for ~3 s",
-    "L5\u2192L6 match: 0.4 s text cross-over"
+    "L5→L6 match: 0.4 s text cross-over"
    ]
   },
   "schedule_note": "Post A moved from 12:30 to 16:00 (the run was blocked, then re-run after Hassan's go-ahead at ~14:25; 16:00 is the earliest slot 60+ min from the 15:00 CIVIC and 17:30 post B). Post A split into an Instagram post and a YouTube post (different link lines); post B into Facebook and YouTube posts (different descriptions).",
@@ -3436,8 +3436,8 @@
       "type": "REEL"
      }
     ],
-    "caption_without_link": "Bowness was once its own town. So was Forest Lawn.\nCalgary Insight Origins: both became part of Calgary, and one of them voted to join.\nOut or up: how should Calgary grow? Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #Bowness #ForestLawn",
-    "first_comment": "\u25b6 Full film: https://youtu.be/<id>\n\ud83d\udd17 Look up your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=annexation-grew-calgary",
+    "caption_without_link": "Bowness was once its own town. So was Forest Lawn.\nCalgary Insight Origins: both became part of Calgary, and one of them voted to join.\nOut or up: how should Calgary grow? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #Bowness #ForestLawn",
+    "first_comment": "▶ Full film: https://youtu.be/<id>\n🔗 Look up your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=annexation-grew-calgary",
     "post_at": "2026-11-23T20:00",
     "link_to": 439423774,
     "status": "scheduled",
@@ -3609,7 +3609,7 @@
   "category": "Calgary story",
   "title": "When Calgary Became a City, This Was All of It (wide: Calgary's Original Boundary, and How It Grew)",
   "requested_by": "Hassan, Nov 23 22:00, after a viewer comment on the Bowness film asking for 'the original settlement of Calgary'; scope: boundary at city status, growth town by town, full timeline, planned/under-discussion/potential annexations, Airdrie/Chestermere question",
-  "topic_used": "First city (Jan 1, 1894, ~3,900 people) on today's map (approx.); 17 Avenue southern edge in the early 1900s; Rouleauville/Mission 1907; Crescent Heights 1910; ~100 km\u00b2 1925 (converted), barely changed to mid-1950s; 1961 Forest Lawn + Midnapore, 180+ km\u00b2 (converted); Montgomery 1963, Bowness 1964; ~490 km\u00b2 1978 (converted); 2007 ~103 km\u00b2 from Rocky View; Foothills County ~173 ha near Sirocco (process started 2025, early stages); Rocky View southeast plan on hold for a partnership; Chestermere shares a border, Airdrie ~10 km north; amalgamation process in Alberta (negotiate, consult, province decides).",
+  "topic_used": "First city (Jan 1, 1894, ~3,900 people) on today's map (approx.); 17 Avenue southern edge in the early 1900s; Rouleauville/Mission 1907; Crescent Heights 1910; ~100 km² 1925 (converted), barely changed to mid-1950s; 1961 Forest Lawn + Midnapore, 180+ km² (converted); Montgomery 1963, Bowness 1964; ~490 km² 1978 (converted); 2007 ~103 km² from Rocky View; Foothills County ~173 ha near Sirocco (process started 2025, early stages); Rocky View southeast plan on hold for a partnership; Chestermere shares a border, Airdrie ~10 km north; amalgamation process in Alberta (negotiate, consult, province decides).",
   "changed_from_calendar": "Extra flagship (no calendar row); distinct from the Nov 23 Bowness film: map/timeline/future rather than the towns' votes.",
   "sources": [
    "https://www.calgary.ca/ca/city-clerks/archives/archival-records-gallery.html",
@@ -3743,8 +3743,8 @@
     "providers": [
      "facebook REEL"
     ],
-    "caption_without_link": "Calgary once ended at Seventeenth Avenue.\nCalgary Insight Origins: it grew by taking in its neighbours, from Mission to Forest Lawn to Bowness, and the City is still working on a new annexation today.\nA question for you: should Airdrie or Chestermere ever join Calgary? Yes or no. Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #Airdrie #Chestermere",
-    "first_comment": "\ud83d\udd17 Look up your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=calgary-original-boundary",
+    "caption_without_link": "Calgary once ended at Seventeenth Avenue.\nCalgary Insight Origins: it grew by taking in its neighbours, from Mission to Forest Lawn to Bowness, and the City is still working on a new annexation today.\nA question for you: should Airdrie or Chestermere ever join Calgary? Yes or no. Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #Airdrie #Chestermere",
+    "first_comment": "🔗 Look up your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=calgary-original-boundary",
     "post_at": "2026-11-24T20:00",
     "link_to": 439827324,
     "scheduled": true,
@@ -3759,7 +3759,7 @@
    }
   ],
   "revision": {
-   "what": "Canadian metric units (Hassan, Nov 23 23:10): areas in km\u00b2/hectares; Foran sq-mi figures converted (\u00d72.589988) and labelled",
+   "what": "Canadian metric units (Hassan, Nov 23 23:10): areas in km²/hectares; Foran sq-mi figures converted (×2.589988) and labelled",
    "audit": "revision round APPROVED (audits/2026-11-24-FLAGSHIP.md)",
    "asr_mean_acc": 0.988
   }
@@ -3832,8 +3832,8 @@
    "verdict": "NOT APPROVED",
    "report": "audits/2026-11-25-ORIGINS.md",
    "open": [
-    "B1: L8 on-screen arrow label must read 'THE PRAIRIES' (claim C7 is about the Prairies) \u2014 fixed in package; was an audit-input listing error",
-    "B2: L57 'To see how the City ended up holding so much empty land' + Part 4 title 'The Backstory' implied the 1953 Spruce Cliff City lots were tax-default land (unsourced) \u2014 fixed: L57 'To see why so much of the boom's map sat empty for so long, go back to the crash'; title '... City Lots in 1953 | ...'"
+    "B1: L8 on-screen arrow label must read 'THE PRAIRIES' (claim C7 is about the Prairies) — fixed in package; was an audit-input listing error",
+    "B2: L57 'To see how the City ended up holding so much empty land' + Part 4 title 'The Backstory' implied the 1953 Spruce Cliff City lots were tax-default land (unsourced) — fixed: L57 'To see why so much of the boom's map sat empty for so long, go back to the crash'; title '... City Lots in 1953 | ...'"
    ],
    "round4_input": "production/2026-11-25-ORIGINS/audit_input_r4_ready.md"
   },
@@ -4068,13 +4068,13 @@
     "providers": [
      "facebook REEL"
     ],
-    "caption_without_link": "Calgary's first oil boom started with a gas well.\nCalgary Insight Origins: when Dingman's well blew in at Turner Valley, Calgary went oil crazy and new oil companies popped up everywhere. But the well had struck wet gas, not the oil investors hoped for, and when war broke out that August, the boom was over.\nDid you know this? Yes or no. Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #TurnerValley #AlbertaHistory",
-    "first_comment": "\ud83d\udd17 Plan a day trip into the mountains: https://calgaryinsight.ca/visit/mountains/?utm_source=facebook&utm_medium=social&utm_campaign=turner-valley-origins",
+    "caption_without_link": "Calgary's first oil boom started with a gas well.\nCalgary Insight Origins: when Dingman's well blew in at Turner Valley, Calgary went oil crazy and new oil companies popped up everywhere. But the well had struck wet gas, not the oil investors hoped for, and when war broke out that August, the boom was over.\nDid you know this? Yes or no. Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #CalgaryHistory #TurnerValley #AlbertaHistory",
+    "first_comment": "🔗 Plan a day trip into the mountains: https://calgaryinsight.ca/visit/mountains/?utm_source=facebook&utm_medium=social&utm_campaign=turner-valley-origins",
     "post_at": "2026-11-25T20:00",
     "link_to": 442097464,
     "scheduled": true,
     "status": "scheduled",
-    "note": "Facebook-only Reel at 20:00; the link-up task puts '\u25b6 Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL.",
+    "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL.",
     "metricool_id": 442471642,
     "uuid": "2980056055640375827",
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2980056055640375827",
@@ -4582,13 +4582,13 @@
     "providers": [
      "facebook REEL"
     ],
-    "caption_without_link": "West of Calgary, there's a reservoir that's meant to stay empty.\nCalgary Insight Origins: after the 2013 flood, Calgary and Alberta built new dam gates, river barriers and a dry reservoir that only fills in a big flood on the Elbow.\nDo you feel safer from the next big flood? Yes or no. Drop your thoughts below \ud83d\udc47\n\n\u25b6 Full film on our YouTube channel: Calgary Insight\n\ud83d\udd14 Follow @calgaryinsight for more Calgary stories\n\ud83c\udf10 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #yycflood #ElbowRiver #CalgaryInsightOrigins",
-    "first_comment": "\ud83d\udd17 See how Calgary's water network and roads are holding up: https://calgaryinsight.ca/?view=infra&utm_source=facebook&utm_medium=social&utm_campaign=built-to-stay-empty",
+    "caption_without_link": "West of Calgary, there's a reservoir that's meant to stay empty.\nCalgary Insight Origins: after the 2013 flood, Calgary and Alberta built new dam gates, river barriers and a dry reservoir that only fills in a big flood on the Elbow.\nDo you feel safer from the next big flood? Yes or no. Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #yycflood #ElbowRiver #CalgaryInsightOrigins",
+    "first_comment": "🔗 See how Calgary's water network and roads are holding up: https://calgaryinsight.ca/?view=infra&utm_source=facebook&utm_medium=social&utm_campaign=built-to-stay-empty",
     "post_at": "2026-11-27T20:00",
     "link_to": 444660265,
     "scheduled": true,
     "status": "scheduled",
-    "note": "Facebook-only Reel at 20:00; the link-up task puts '\u25b6 Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video).",
+    "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video).",
     "metricool_id": 444991591,
     "uuid": "-7357971709740236687",
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7357971709740236687",
@@ -4686,7 +4686,7 @@
    "asr_check": [],
    "lexicon_added": [],
    "names_checked": {
-    "Bearspaw": "b\u02c8\u025b\u0279sp\u0254\u02d0 (correct)"
+    "Bearspaw": "bˈɛɹspɔː (correct)"
    }
   },
   "qc": {
@@ -4897,7 +4897,7 @@
   "type": "today-in-history",
   "category": "Today in Calgary History",
   "series_episode": 1,
-  "title": "Today in Calgary History: Nov 29, 1900. Skates\u2026 then straw hats?",
+  "title": "Today in Calgary History: Nov 29, 1900. Skates… then straw hats?",
   "topic_used": "The Weekly Herald (Calgary), Nov 29, 1900, page 2 local news: 'Get out your skates' (Thursday's News) then 'Chinook weather at last' and 'Straw hats and parasols' (Saturday's News); Fire Brigade Hockey Club keeps black and white; the druggist's keys; settler arrivals",
   "central_figure": "The Weekly Herald, Calgary, Thursday Nov 29, 1900, five cents (Peel's Prairie Provinces, University of Alberta Library / Internet Archive CAH_1900112901)",
   "sources": [
