@@ -1,15 +1,40 @@
 {
- "t": [
-  "Inside, its local news tells the story of one very Calgary week.",
+ "a": [
+  "November thirtieth, eighteen eighty-three. The Calgary Herald prints issue number fourteen.",
+  "The railway reached Calgary only that August. A New Brunswick millionaire was reportedly planning to invest here, as soon as the town is located.",
+  "On the river, an ice bridge is completely formed across the Bow, and teams now cross. It is not yet considered safe for heavy loads.",
+  "Two local men hired workers to clear part of the Elbow for a skating rink. One hundred and forty feet square, to be flooded, enclosed with evergreens, and hung with Chinese lanterns.",
+  "The Herald even asked: why not form a curling club? Surely the rink owners would set aside part of the river.",
   "Good news for travellers too. This week the mixed train from the east made better time, arriving between seven and nine at night, instead of the usual three or four in the morning.",
-  "Two weeks later, on December sixteenth, the province granted its charter. The name Calgary College was already taken, so it became Mount Royal College."
+  "Over at King and Company's store? Fresh oysters.",
+  "Which would you try first: the ice bridge, or the rink on the Elbow?"
+ ],
+ "b": [
+  "December first, nineteen ten. A small-town paper, the Claresholm Review, has big news from Calgary.",
+  "Plans for the new Calgary College have been accepted, and the digging is now well under way.",
+  "A temporary building of red brick and stone, facing Mewata Park from Eleventh Street West, with a view down the Bow River Valley to the mountains.",
+  "Ladies on the west side. Boys and men on the north. Classes to open September first, nineteen eleven.",
+  "Stenography, music, art, even the first year of university. Open to all classes and creeds, with bias or prejudice to none.",
+  "Its principal: the Reverend George Kerby.",
+  "Two weeks later, on December sixteenth, the province granted its charter. The name Calgary College was already taken, so it became Mount Royal College.",
+  "It opened in nineteen eleven. Today, it's Mount Royal University.",
+  "Did you, or someone you know, study at Mount Royal?"
  ],
  "_cfg": {
   "voice": {
+   "a": "am_michael",
+   "b": "am_michael",
    "t": "am_michael"
   },
   "speed": {
+   "a": 0.9,
+   "b": 0.9,
    "t": 0.9
-  }
- }
+  },
+  "hook_speed": 1.0,
+  "close_speed": 0.95
+ },
+ "t": [
+  "Inside, its local news tells the story of one very Calgary week."
+ ]
 }

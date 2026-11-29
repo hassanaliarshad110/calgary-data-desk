@@ -232,7 +232,8 @@ def fix_flow(a, text):
             for d in range(min(i2 - i1, j2 - j1)): h2s[j1 + d] = i1 + d
     fixes, cuts = [], []
     for st, du in silences(a):
-        prev = [j for j in range(len(heard)) if hend[j] <= st + .08]
+        inside = [j for j in range(len(heard)) if hst[j] < st < hend[j] - .02]   # the model stretches a word over the pause that follows it
+        prev = inside or [j for j in range(len(heard)) if hend[j] <= st + .08]
         if not prev: continue
         j = prev[-1]
         if j not in h2s: continue
