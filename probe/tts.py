@@ -22,31 +22,6 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-
-# --- temporary pause check block (Today in History eps 1-3) ---
-subprocess.run([sys.executable,'-m','pip','install','-q','faster-whisper','soundfile','numpy'],check=True)
-import soundfile as _sf, numpy as _np
-from faster_whisper import WhisperModel
-pc=os.path.join(out,'pausecheck'); os.makedirs(pc,exist_ok=True)
-R='https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/'
-vids={'ep1':R+'2026-11-29-HISTORY-1900-chinook-week/today-in-calgary-history-1900-11-29.mp4',
-      'ep2':R+'2026-11-30-HISTORY-1883-herald-14/today-in-calgary-history-1883-11-30.mp4',
-      'ep3':R+'2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01.mp4'}
-wm=WhisperModel('small.en',device='cpu',compute_type='int8')
-rep={}
-for k,u in vids.items():
-    mp=os.path.join(pc,k+'.mp4'); open(mp,'wb').write(urllib.request.urlopen(u,timeout=180).read())
-    wav=os.path.join(pc,k+'.wav'); subprocess.run(['ffmpeg','-y','-loglevel','error','-i',mp,'-ac','1','-ar','16000',wav],check=True); os.remove(mp)
-    segs,_=wm.transcribe(_sf.read(wav,dtype='float32')[0],word_timestamps=True,beam_size=5)
-    ws=[(w.word,round(w.start,2),round(w.end,2)) for s_ in segs for w in s_.words]
-    gaps=[]
-    for a,b in zip(ws,ws[1:]):
-        g=b[1]-a[2]
-        if g>=0.25 and not re.search(r'[.,?!;:]$',a[0].strip()): gaps.append({'after':a[0],'before':b[0],'at':a[2],'gap':round(g,2)})
-    rep[k]={'words':ws,'gaps':gaps}; os.remove(wav)
-json.dump(rep,open(os.path.join(pc,'report.json'),'w'),indent=1)
-print('pause check done'); sys.exit(0)
-# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
