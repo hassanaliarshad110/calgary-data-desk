@@ -1,9 +1,24 @@
 {
  "v": [
-  "This Calgary mall was once a drive-in movie theatre.",
-  "In nineteen forty-nine, the Chinook Drive-In opened on Macleod Trail, with room for hundreds of cars.",
-  "Its last movie played in nineteen fifty-eight. Six days later, it was torn down.",
-  "In nineteen sixty, Chinook Centre opened on that spot.",
-  "Drive-in or mall: which would you pick? Drop your thoughts below."
- ]
+  "November twenty-ninth, nineteen hundred. The Weekly Herald hits the streets of Calgary, for five cents.",
+  "Inside, its local news tells the story of one very Calgary week.",
+  "Thursday's news opens with a warning. Get out your skates. No doubt whatever now as to the presence of winter.",
+  "Then, Saturday's news. Chinook weather at last. Now our coal bills will be lighter.",
+  "Straw hats and parasols may now be brought out again.",
+  "The Fire Brigade Hockey Club met at the Fire Hall to get ready for the season, and kept its old colours. Black and white.",
+  "A well known druggist lost a bunch of keys. At nine o'clock he asked the Herald to advertise for them. By ten, they were back with their owner.",
+  "There's nothing like advertising, the paper said.",
+  "And settler families kept coming through, from Kansas, Minnesota and the Dakotas, most of them bound further north. One family from Dakota came to settle in the Calgary district.",
+  "Winter, then a chinook, in the same week. Sounds familiar? Would you have moved here in nineteen hundred?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  },
+  "hook_speed": 1.0,
+  "close_speed": 0.95
+ }
 }
