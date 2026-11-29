@@ -1,0 +1,4 @@
+# Fact audit: 2026-11-29-HISTORY-1900-chinook-week
+Independent general-purpose auditor (had not seen the work), checked against the original scans (Internet Archive / Peel's Prairie Provinces) and, for 1910, Wikipedia (Mount Royal University), The Reflector (?p=6891), mtroyal.ca history pages and UCalgary archives (Kerby).
+- Round 1 (2026-11-29 ~04:10 Calgary): NOT APPROVED. Fixes: ep1 settlers mostly bound further north, closing opinion reworded; ep2 millionaire reported ("is said"), rink was planned ("is to be flooded"), train timing was "this week" not a new schedule; ep3 charter/name wording tied to Dec 16, 1910 charter and name already reserved.
+- Round 2: APPROVED (all three). Visual rule: never show the 1883 "ASSAULT" / "SAD BEREAVEMENT" items or the 1900 front-page crime column; show only mastheads and the quoted items.
