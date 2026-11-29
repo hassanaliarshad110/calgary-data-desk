@@ -4890,5 +4890,76 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "HISTORY",
+  "type": "today-in-history",
+  "category": "Today in Calgary History",
+  "series_episode": 1,
+  "title": "Today in Calgary History: Nov 29, 1900. Skates… then straw hats?",
+  "topic_used": "The Weekly Herald (Calgary), Nov 29, 1900, page 2 local news: 'Get out your skates' (Thursday's News) then 'Chinook weather at last' and 'Straw hats and parasols' (Saturday's News); Fire Brigade Hockey Club keeps black and white; the druggist's keys; settler arrivals",
+  "central_figure": "The Weekly Herald, Calgary, Thursday Nov 29, 1900, five cents (Peel's Prairie Provinces, University of Alberta Library / Internet Archive CAH_1900112901)",
+  "sources": [
+   "https://archive.org/details/CAH_1900112901"
+  ],
+  "audit": "APPROVED (round 2)",
+  "length_s": 79.32,
+  "video_path": "studio-videos/2026-11-29-HISTORY-1900-chinook-week/today-in-calgary-history-1900-11-29.mp4",
+  "thumbnail": "studio-videos/2026-11-29-HISTORY-1900-chinook-week/today-in-calgary-history-1900-11-29-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-HISTORY-1900-chinook-week/today-in-calgary-history-1900-11-29.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-HISTORY-1900-chinook-week/today-in-calgary-history-1900-11-29-thumb.jpg"
+  },
+  "package": "packages/2026-11-29-HISTORY-1900-chinook-week.md",
+  "scene": "production/2026-11-29-HISTORY-1900-chinook-week/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings in 2.5D, old-film finish, B&W pocket-watch hook then sepia) + Civic word-by-word highlight on the scan + Explainer kinetic key lines and chips",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; music-box bed, crackle, projector hum; -14 LUFS"
+  },
+  "link": "https://calgaryinsight.ca/?utm_source=social&utm_medium=reel&utm_campaign=today_in_history",
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+   ],
+   "notes": [
+    "Sound measured (-14.0 LUFS, voice 30 dB over the bed) but not listened to by a person before posting"
+   ]
+  },
+  "status": "done",
+  "providers": [
+   "instagram REEL",
+   "facebook REEL"
+  ],
+  "posted": [
+   {
+    "metricool_id": 446273195,
+    "uuid": "-2380901538352445845",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2380901538352445845",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-11-29T11:00:00 America/Edmonton",
+    "state": "scheduled"
+   }
+  ]
  }
 ]
