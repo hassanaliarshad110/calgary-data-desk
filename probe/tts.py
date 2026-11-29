@@ -11,9 +11,9 @@ Upgrades (Hassan, Nov 17, 2026: "apply free upgrade first and QCs"):
  3. Takes                the hook (first line) and the closing line get three takes; the cleanest one is kept.
  4. Listen-back check    faster-whisper transcribes every line and compares it with the script; a line that doesn't match
                          is re-voiced at other speeds, and anything still off is flagged "check" in asr_report.json.
- 6. Flow check         (Nov 29, 2026) a sentence with more inner pauses than its commas/colons/dashes allow (e.g. a stop
-                         after "one" in "one very Calgary week") is re-voiced at other speeds; the smoothest take is kept and
-                         any pause left is listed under "flow" and marks the line "check" (asr_report summary "pause_check").
+ 6. Flow check         (Nov 29, 2026) any pause of 0.16 s or more that falls after a script word with no punctuation
+                         (e.g. the stop after "one" in "one very Calgary week") is closed to 0.06 s; listed per line under
+                         "flow_fixed" and in the summary's "pauses_closed". Turn off with "_cfg": {"flow": false}.
  5. Audio polish         high-pass, de-ess, gentle compression and two-pass loudness to -18 LUFS per line, so every
                          line sits at the same level before sfx.py mixes the final video at -14 LUFS.
 
@@ -95,50 +95,12 @@ def voice_sentence(s, voice, speed):
         print('phoneme mode failed, using respelling:', repr(e)[:160], flush=True)
     return k.create(spoken(s), voice=voice, speed=speed, lang='en-us')
 
-# ---------- 6. flow check (Hassan, Nov 29, 2026: "narration also pause at 'one' ... not continuous, fix it") ----------
-FLOW_MIN = cfg.get('flow_min_pause', .18); FLOW_TAKES = cfg.get('flow_takes', [1.03, .97, 1.06, .94])
-FLOW_LOG = []
-
-def inner_pauses(a):
-    """Silences inside one voiced sentence (10 ms frames, 35 dB under the sentence's loud frames), edges excluded."""
-    hop = int(SR * .01); n = len(a) // hop
-    if n < 10: return []
-    db = 20 * np.log10(np.sqrt((a[:n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
-    low = db < np.percentile(db, 95) - 35
-    voiced = np.where(~low)[0]
-    if len(voiced) == 0: return []
-    i, end, out_p = voiced[0], voiced[-1], []
-    while i < end:
-        if low[i]:
-            j = i
-            while j < end and low[j]: j += 1
-            if (j - i) * .01 >= FLOW_MIN: out_p.append((round(i * .01, 2), round((j - i) * .01, 2)))
-            i = j
-        else: i += 1
-    return out_p
-
-def allowed_pauses(s):
-    return len(re.findall(r'[,;:—–]|\s-\s|…', s.rstrip('.!? ')))
-
-def voice_sentence_flowing(s, voice, speed):
-    """Voice a sentence; if it has more inner pauses than its commas/colons/dashes allow, try other speeds and keep the
-    smoothest take. A pause left over is logged (FLOW_LOG) and the line is marked 'check'."""
-    a = fade(np.asarray(voice_sentence(s, voice, speed)[0], dtype=np.float32))
-    allow = allowed_pauses(s); best = (len(inner_pauses(a)) - allow, a, speed)
-    if best[0] > 0:
-        for f in FLOW_TAKES:
-            b = fade(np.asarray(voice_sentence(s, voice, speed * f)[0], dtype=np.float32))
-            ex = len(inner_pauses(b)) - allow
-            if ex < best[0]: best = (ex, b, round(speed * f, 3))
-            if best[0] <= 0: break
-    if best[0] > 0: FLOW_LOG.append({'sentence': s, 'extra_pauses': best[0], 'pauses': inner_pauses(best[1]), 'speed': best[2]})
-    return best[1]
-
 def voice_line(text, voice, speed):
     chunks = []
     sents = sentences(text)
     for j, s in enumerate(sents):
-        a = voice_sentence_flowing(s, voice, speed); chunks.append(a)
+        a, sr = voice_sentence(s, voice, speed)
+        a = fade(np.asarray(a, dtype=np.float32)); chunks.append(a)
         if j < len(sents) - 1:
             chunks.append(np.zeros(int(SR * GAP.get(s.rstrip()[-1:], .30)), dtype=np.float32))
     return np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
@@ -222,6 +184,67 @@ def hear(audio, prompt):
         print('listen-back check unavailable:', repr(e)[:200], flush=True)
         return None
 
+# ---------- 6. flow check (Hassan, Nov 29, 2026: "narration also pause at 'one' ... not continuous, fix it") ----------
+FLOW_MIN = cfg.get('flow_min_pause', .16); FLOW_KEEP = cfg.get('flow_keep', .06)
+
+def silences(a):
+    """Silent stretches inside a clean voice line (10 ms frames, 35 dB under its loud frames), edges excluded."""
+    hop = int(SR * .01); n = len(a) // hop
+    if n < 10: return []
+    db = 20 * np.log10(np.sqrt((a[:n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    low = db < np.percentile(db, 95) - 35
+    voiced = np.where(~low)[0]
+    if len(voiced) == 0: return []
+    i, end, out_s = voiced[0], voiced[-1], []
+    while i < end:
+        if low[i]:
+            j = i
+            while j < end and low[j]: j += 1
+            if (j - i) * .01 >= FLOW_MIN: out_s.append((i * .01, (j - i) * .01))
+            i = j
+        else: i += 1
+    return out_s
+
+def fix_flow(a, text):
+    """Find pauses that fall after a script word with no punctuation (e.g. 'one | very Calgary week') and close them
+    to FLOW_KEEP seconds. Uses word timings from the listen-back model, aligned to the script's words."""
+    if asr is None: return a, []
+    try:
+        n16 = int(len(a) * 16000 / SR)
+        a16 = np.interp(np.linspace(0, len(a) - 1, n16), np.arange(len(a)), a).astype(np.float32)
+        segs, _ = asr.transcribe(a16, language='en', beam_size=5, vad_filter=False, word_timestamps=True,
+                                 condition_on_previous_text=False)
+        hw = [(norm_words(w.word), w.start, w.end) for sg in segs for w in sg.words]
+    except Exception as e:
+        print('flow check unavailable:', repr(e)[:160], flush=True); return a, []
+    # script tokens with "ends a phrase" flag
+    toks = []
+    for raw_w in text.split():
+        ws = norm_words(raw_w)
+        for j, w in enumerate(ws): toks.append((w, j == len(ws) - 1 and bool(re.search(r'[,.;:!?—–…)"”]$', raw_w))))
+    heard, hend = [], []
+    for ws, st, en in hw:
+        for w in ws: heard.append(w); hend.append(en)
+    sm = difflib.SequenceMatcher(None, [t[0] for t in toks], heard, autojunk=False)
+    h2s = {}
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag in ('equal', 'replace'):
+            for d in range(min(i2 - i1, j2 - j1)): h2s[j1 + d] = i1 + d
+    fixes, cuts = [], []
+    for st, du in silences(a):
+        prev = [j for j in range(len(heard)) if hend[j] <= st + .08]
+        if not prev: continue
+        j = prev[-1]
+        if j not in h2s: continue
+        si = h2s[j]
+        if si >= len(toks) - 1 or toks[si][1]: continue          # natural pause at punctuation or line end
+        fixes.append({'after': toks[si][0], 'before': toks[si + 1][0], 'at': round(st, 2), 'was': round(du, 2)})
+        cuts.append((st, du))
+    for st, du in sorted(cuts, reverse=True):
+        s0 = int((st + FLOW_KEEP / 2) * SR); s1 = int((st + du - FLOW_KEEP / 2) * SR)
+        if s1 > s0: a = np.concatenate([a[:s0], a[s1:]])
+    return a, fixes
+
 # ---------- 5. audio polish ----------
 def master(src, dst):
     """Clean the voice, then set the line to exactly LUFS with one measured gain and a -2 dB peak limiter.
@@ -257,16 +280,18 @@ for name, lines in L.items():
             plan = [spd, spd * 1.04, spd * .96][:NTAKES] if (first or last) else [spd]
             takes = []
             def try_speed(s):
-                n0 = len(FLOW_LOG); a = voice_line(text, voice, s)
-                flow = FLOW_LOG[n0:]
+                a = voice_line(text, voice, s)
                 heard = hear(a, prompt) if asr else None
                 acc, miss = accuracy(text, heard) if heard is not None else (None, [])
-                takes.append({'audio': a, 'speed': round(s, 3), 'acc': acc, 'miss': miss, 'heard': heard, 'flow': flow})
+                takes.append({'audio': a, 'speed': round(s, 3), 'acc': acc, 'miss': miss, 'heard': heard})
             for s in plan: try_speed(s)
             if all(t['acc'] is not None for t in takes) and max(t['acc'] for t in takes) < MIN_ACC:          # re-voice a line that didn't come out clean
                 for s in (spd * .94, spd * 1.06):
                     if all(abs(t['speed'] - s) > .005 for t in takes): try_speed(s)
-            best = max(takes, key=lambda t: (round(t['acc'] or 0, 3), -len(t['flow']), -abs(t['speed'] - spd)))
+            best = max(takes, key=lambda t: (round(t['acc'] or 0, 3), -abs(t['speed'] - spd)))
+        flow = []
+        if not baseline and cfg.get('flow', True):
+            best['audio'], flow = fix_flow(best['audio'], text)
         raw = os.path.join(out, 'raw', f'{name}_{i}.wav'); sf.write(raw, best['audio'], SR)
         dst = os.path.join(out, f'{name}_{i}.wav')
         if baseline or not cfg.get('master', True):
@@ -274,11 +299,11 @@ for name, lines in L.items():
         else:
             in_lufs = master(raw, dst)
         d = round(sf.info(dst).frames / SR, 3); durs[name].append(d)
-        status = 'ok' if (best['acc'] is None or best['acc'] >= MIN_ACC) and not best.get('flow') else 'check'
+        status = 'ok' if (best['acc'] is None or best['acc'] >= MIN_ACC) else 'check'
         report[name].append({'i': i, 'text': text, 'said': text if baseline else spoken(text), 'heard': best['heard'] or '',
                              'acc': None if best['acc'] is None else round(best['acc'], 3), 'mismatches': best['miss'],
                              'speed': best['speed'], 'takes': [{'speed': t['speed'], 'acc': None if t['acc'] is None else round(t['acc'], 3)} for t in takes],
-                             'dur': d, 'input_lufs': in_lufs, 'flow': best.get('flow', []), 'status': status})
+                             'dur': d, 'input_lufs': in_lufs, 'flow_fixed': flow, 'status': status})
         print(name, i, status, best['acc'], d, (best['heard'] or '')[:90], flush=True)
 
 try:
@@ -291,7 +316,7 @@ except Exception as e:
     print('phoneme dump failed:', repr(e)[:160])
 
 summary = {key: {'lines': len(v), 'check': [r['i'] for r in v if r['status'] == 'check'],
-                 'pause_check': [r['i'] for r in v if r.get('flow')],
+                 'pauses_closed': [r['i'] for r in v if r.get('flow_fixed')],
                  'mean_acc': round(sum(r['acc'] for r in v if r['acc'] is not None) / max(1, sum(1 for r in v if r['acc'] is not None)), 3) if asr else None}
            for key, v in report.items()}
 json.dump(durs, open(os.path.join(out, 'durs.json'), 'w'))
