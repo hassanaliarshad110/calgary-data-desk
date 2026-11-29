@@ -22,6 +22,38 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+
+# --- temporary archive search block (1940-1967 coverage) ---
+def _gt(u, t=90):
+    err=''
+    for _ in range(3):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t).read().decode('utf-8','replace')
+        except Exception as e:
+            err = repr(e)
+    return 'ERR ' + err
+import urllib.parse
+hd = os.path.join(out, 'hsearch'); os.makedirs(hd, exist_ok=True)
+m = _gt('https://archive.org/metadata/CHR_1910120101/metadata'); open(os.path.join(hd,'meta_CHR.json'),'w').write(m)
+m2 = _gt('https://archive.org/metadata/CAH_1900112901/metadata'); open(os.path.join(hd,'meta_CAH.json'),'w').write(m2)
+cols=set()
+for mm in (m,m2):
+    try:
+        c=json.loads(mm).get('result',{}).get('collection',[]); cols.update(c if isinstance(c,list) else [c])
+    except Exception: pass
+cols.update(['peel','albertanewspapers','peelprairieprovinces'])
+res={'cols':sorted(cols)}
+for c in sorted(cols):
+    q='collection:%s AND date:[1940-01-01 TO 1967-12-31]' % c
+    u='https://archive.org/advancedsearch.php?q='+urllib.parse.quote(q)+'&fl[]=identifier&fl[]=title&fl[]=date&rows=10000&output=json'
+    res[c]=_gt(u,180)[:3000000]
+for c in ['Calgary Herald','Albertan','Calgary']:
+    q='title:(%s) AND date:[1940-01-01 TO 1967-12-31] AND mediatype:texts' % c
+    u='https://archive.org/advancedsearch.php?q='+urllib.parse.quote(q)+'&fl[]=identifier&fl[]=title&fl[]=date&fl[]=collection&rows=5000&output=json'
+    res['title_'+c]=_gt(u,180)[:3000000]
+json.dump(res, open(os.path.join(hd,'search.json'),'w'))
+print('search done'); sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
