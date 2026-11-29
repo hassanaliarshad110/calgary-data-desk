@@ -15,7 +15,7 @@
 },
 {
 "id": "n3",
-"text": "The stranger is Shams of Tabriz. A wanderer... wrapped in coarse black felt.",
+"text": "The stranger is Shams of Tabriz... a wanderer in coarse black felt.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -43,21 +43,21 @@
 },
 {
 "id": "n7",
-"text": "His collected poems even carry his friend's name... the Divan of Shams.",
+"text": "His poems even carry his friend's name... the Divan of Shams.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q1",
-"text": "In one of them, he writes... Copper, as soon as it is touched, becomes gold.",
+"text": "In one ode, he borrows the alchemist's image... Copper, as soon as it is touched, becomes gold...",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "My take? Shams brought no gold. The gold was already in Rumi... it only needed a touch.",
+"text": "My take? Shams brought no gold. It was already in Rumi... it only needed a touch.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -71,14 +71,14 @@
 },
 {
 "id": "n10",
-"text": "Most of us change like that. Not from a book... from one person. A coach. A teacher. A friend.",
+"text": "Most of us change like that. Not from a book... from one person. The teacher who said, you can do this.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "This morning, message that person. One line. Tell them what they woke up in you.",
+"text": "This morning, if you can, message that person. One line. Tell them what they woke up in you.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
