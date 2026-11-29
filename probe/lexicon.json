@@ -379,5 +379,15 @@
   "say": "Stampeeders",
   "why": "Calgary Stampeders (CFL), said STAMP-ee-derz; Kokoro said 'stamp-ters', heard as 'stampters' (QC Nov 29, 2026)",
   "ipa": "stæmpˈiːdɚz"
+ },
+ "Palliser": {
+  "say": "Palisser",
+  "why": "Fairmont Palliser / Captain John Palliser, said PAL-iss-er; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026)",
+  "ipa": "pˈælɪsɚ"
+ },
+ "Palliser's": {
+  "say": "Palissers",
+  "why": "possessive of Palliser (Palliser's Triangle); default heard as 'Palizer's' (QC Nov 29, 2026)",
+  "ipa": "pˈælɪsɚz"
  }
 }
