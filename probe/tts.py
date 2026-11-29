@@ -22,6 +22,30 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+
+# --- temporary archive fetch block (2026-11-29 history) ---
+def _gb(u, t=90):
+    for _ in range(3):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t).read()
+        except Exception as e:
+            err = repr(e)
+    return ('ERR ' + err).encode()
+hd = os.path.join(out, 'hist'); os.makedirs(hd, exist_ok=True)
+for ident in ['CAH_1900112901', 'CAA_1883113001', 'CHR_1910120101']:
+    d = os.path.join(hd, ident); os.makedirs(d, exist_ok=True)
+    meta = _gb('https://archive.org/metadata/' + ident); open(os.path.join(d, 'metadata.json'), 'wb').write(meta)
+    open(os.path.join(d, 'ocr.txt'), 'wb').write(_gb('https://archive.org/download/%s/%s_djvu.txt' % (ident, ident)))
+    for n in range(8):
+        for u in ['https://archive.org/download/%s/page/n%d_w1400.jpg' % (ident, n),
+                  'https://iiif.archive.org/iiif/%s$%d/full/1400,/0/default.jpg' % (ident, n)]:
+            b = _gb(u, 120)
+            if b[:3] == b'\xff\xd8\xff':
+                open(os.path.join(d, 'p%d.jpg' % n), 'wb').write(b); break
+        else:
+            open(os.path.join(d, 'p%d.err' % n), 'wb').write(b[:300])
+print('hist fetch done'); sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
