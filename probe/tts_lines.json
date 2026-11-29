@@ -1,21 +1,16 @@
 {
-"v": [
-"Calgary built a Winter Olympics. Not all of it made it.",
-"From February thirteenth to twenty-eighth, nineteen eighty-eight, the world came to Calgary.",
-"In twenty twenty-two, the International Olympic Committee counted ten competition venues. It said seven were still in use.",
-"McMahon Stadium, built in nineteen sixty, hosted the opening and closing ceremonies. The Stampeders still play there.",
-"The Saddledome was the first Olympic venue finished, in nineteen eighty-three. It hosted figure skating.",
-"At the University of Calgary, the Olympic Oval was the Winter Games' first indoor speed skating venue.",
-"The Oval says skaters have set more than three hundred world records on its ice, and it's still a speed skating centre today.",
-"In west Calgary, Canada Olympic Park hosted ski jumping, bobsleigh and luge.",
-"Its slopes still have skiers and snowboarders. But in twenty nineteen, the sliding track closed. It needed a twenty-five million dollar renovation, and was about eight million dollars short.",
-"Around the same time, three of its ski jumps closed. WinSport has since decided to decommission the jumps and the sliding track.",
-"Downtown, Olympic Plaza hosted the medal ceremonies. It was taken down, and a new plaza is being built, expected in twenty twenty-eight.",
-"West in the mountains, Nakiska was built for the alpine ski races. It's now a busy mountain resort.",
-"Thirty-eight years later, most of Calgary's Olympics is still part of everyday life. A few pieces are gone.",
-"Which Olympic venue have you been to?",
-"Oval, Olympic Park, or Olympic Plaza? Drop your thoughts below.",
-"In nineteen eighty-eight, Calgary hosted the Winter Olympics. The Olympic Oval is still a speed skating centre. But at Canada Olympic Park, the sliding track closed in twenty nineteen.",
-"Full video on our page. Which Olympic venue have you been to? Drop your thoughts below."
-]
+ "t": [
+  "Inside, its local news tells the story of one very Calgary week.",
+  "The railway reached Calgary only that August. A New Brunswick millionaire was reportedly planning to invest here, as soon as the town is located.",
+  "It opened in nineteen eleven. Today, it's Mount Royal University.",
+  "Did you, or someone you know, study at Mount Royal?"
+ ],
+ "_cfg": {
+  "voice": {
+   "t": "am_michael"
+  },
+  "speed": {
+   "t": 0.9
+  }
+ }
 }
