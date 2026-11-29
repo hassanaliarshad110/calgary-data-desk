@@ -4963,6 +4963,80 @@
   ]
  },
  {
+  "date": "2026-11-30",
+  "slot": "HISTORY",
+  "type": "today-in-history",
+  "category": "Today in Calgary History",
+  "series_episode": 2,
+  "title": "Today in Calgary History: Nov 30, 1883. A town not even located yet?",
+  "topic_used": "The Calgary Herald, Friday Nov 30, 1883, Number 14, page 1 local news: railway reached Calgary 'last August'; WILL INVEST ('as soon as the town is located'); THE BOW ice bridge; SKATING RINK on the Elbow; CURLIANA; THE TRAINS; Fresh Oysters at King's & Co's",
+  "central_figure": "The Calgary Herald, Friday Nov 30, 1883, Number 14 (Peel's Prairie Provinces, University of Alberta Library / Internet Archive CAA_1883113001)",
+  "sources": [
+   "https://archive.org/details/CAA_1883113001"
+  ],
+  "audit": "APPROVED (round 2)",
+  "length_s": 72.09,
+  "video_path": "studio-videos/2026-11-30-HISTORY-1883-herald-14/today-in-calgary-history-1883-11-30.mp4",
+  "thumbnail": "studio-videos/2026-11-30-HISTORY-1883-herald-14/today-in-calgary-history-1883-11-30-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-HISTORY-1883-herald-14/today-in-calgary-history-1883-11-30.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-HISTORY-1883-herald-14/today-in-calgary-history-1883-11-30-thumb.jpg"
+  },
+  "package": "packages/2026-11-30-HISTORY-1883-herald-14.md",
+  "scene": "production/2026-11-30-HISTORY-1883-herald-14/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings in 2.5D, old-film finish, B&W pocket-watch hook then sepia) + Civic word-by-word highlight on the scan + Explainer kinetic key lines and chips; same series look as episode 1",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "asr_mean_acc": 0.97,
+   "check_lines": [
+    "line 6: '&' heard for 'and' (spelling only)"
+   ],
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box waltz in G, crackle, projector hum; -14 LUFS"
+  },
+  "link": "https://calgaryinsight.ca/?utm_source=social&utm_medium=reel&utm_campaign=today_in_history",
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2
+   ],
+   "notes": [
+    "Sound measured (-14.1 LUFS) but not listened to by a person before posting",
+    "Visual safety: only the masthead and the eight narrated items are cropped; ASSAULT, SAD BEREAVEMENT and WHISKEY RAID appear in no frame (contact sheet checked)"
+   ]
+  },
+  "status": "scheduled",
+  "providers": [
+   "instagram REEL",
+   "facebook REEL"
+  ],
+  "posted": [
+   {
+    "metricool_id": 446290065,
+    "uuid": "3654160552041989527",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3654160552041989527",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-11-30T11:00:00 America/Edmonton",
+    "state": "scheduled"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "slot": "HISTORY",
   "type": "today-in-history",
