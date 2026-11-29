@@ -92,3 +92,6 @@ Made-for-kids monetization is decided by YouTube's kids quality principles; a ch
 - **Sakina's crying gag stays exactly as Hassan set it (Family rules above).**
 - **Every episode is a new story** with a new problem, place or animal; no two episodes may share the same setup and outcome ("same situation over and over with the same outcome" is not allowed). Compilations: max one per week, only of full episodes, never Shorts stitched together.
 - **Not hard to follow:** clear story, clear audio (dialogue above music and effects).
+
+## YouTube 15-minute cap (Nov 29, 2026)
+- The Susuman channel is not phone-verified, so YouTube rejects uploads longer than 15:00 ("Upload failed: Video too long" — the 16:49 compilation failed on Nov 29). Keep every upload under 14:45 until Hassan verifies the channel at youtube.com/verify (verification also enables custom thumbnails).
