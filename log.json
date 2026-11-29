@@ -4964,7 +4964,13 @@
      "facebook"
     ],
     "publish_at": "2026-11-29T11:00:00 America/Edmonton",
-    "state": "scheduled"
+    "state": "scheduled",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/29360982480235222",
+     "instagram": "https://www.instagram.com/reel/DgVUk90F8gk/"
+    },
+    "confirmed_by": "2026-11-29 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -5248,9 +5254,14 @@
     ],
     "file": "short",
     "publish_at": "2026-11-29T12:30",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgVeq9_uVh-/",
+     "youtube": "https://www.youtube.com/shorts/nq-Rwy9P2GA"
+    },
+    "confirmed_by": "2026-11-29 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 446642854,
@@ -5283,5 +5294,77 @@
     "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video)."
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary hotel is named after a man who said part of the prairies was too dry to farm",
+  "topic_used": "The Palliser hotel (opened 1914, built by Canadian Pacific Railway) is named after Captain John Palliser, explorer of the region in the 1850s (Palliser Expedition 1857-60), who reported a dry stretch of the prairies as unsuitable for crops: Palliser's Triangle, bounded by Calgary, Cardston, Lloydminster and Cartwright (TCE)",
+  "changed_from_calendar": "Kept the calendar subject (Hotel Palliser) but changed the angle: 'a railway hotel from 1914' is a plain statement and fails the 0b.7b twist test. New twist: the hotel's namesake reported part of the prairies too dry to farm (Palliser's Triangle, with Calgary on its edge). Nov 29 AM row (Grain Exchange) not made: one fun fact a day.",
+  "topic_test": "twist (a downtown name everyone sees comes from a man who doubted prairie farming); hook line; no Palliser post in log/calendar Nov 22-Dec 6; fits the day (other posts: 1900 Herald history, 1988 Olympics flagship)",
+  "central_figure": "Hotel named after Captain John Palliser, whose expedition reported a dry region unsuitable for crops (Wikipedia: Fairmont Palliser Hotel, John Palliser, Palliser's Triangle; The Canadian Encyclopedia)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fairmont_Palliser_Hotel",
+   "https://www.historichotels.org/hotels-resorts/fairmont-palliser/history.php",
+   "https://www.fairmont.com/ja/hotels/calgary/fairmont-palliser/story.html",
+   "https://www.thecanadianencyclopedia.ca/en/article/palliser-expedition",
+   "https://en.wikipedia.org/wiki/Palliser%27s_Triangle",
+   "https://en.wikipedia.org/wiki/John_Palliser",
+   "https://www.thecanadianencyclopedia.ca/en/article/drought-in-pallisers-triangle-feature"
+  ],
+  "length_s": 23.37,
+  "video_path": "studio-videos/2026-11-29-PM/palliser-too-dry.mp4",
+  "thumbnail": "studio-videos/2026-11-29-PM/palliser-too-dry-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-PM/palliser-too-dry.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-PM/palliser-too-dry-thumb.jpg"
+  },
+  "package": "packages/2026-11-29-PM-palliser-too-dry.md",
+  "scene": "production/2026-11-29-PM/scene.js",
+  "identity": "Data Explainer lead (kinetic hook, year counter, chips, stamp) + Storyteller 3D map dive over downtown onto the OSM Fairmont Palliser footprint + Civic-style schematic prairie map with cumulative reveal (towns pop, triangle fills); stylised brick hotel as continuity anchor",
+  "link": "https://calgaryinsight.ca/visit/downtown/?utm_source=facebook&utm_medium=social&utm_campaign=palliser-name",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); /visit/downtown/ confirmed from the site generator on main (web/build_site.py + web/visit_content.py slug 'downtown').",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-29-PM.md"
+  },
+  "narration": {
+   "lines": 5,
+   "asr_mean_acc": 0.971,
+   "asr_check": [
+    2
+   ],
+   "asr_note": "line 2 'check' is numeral formatting only (heard '1850s' for 'eighteen fifties'). Palliser added to the voice list (pˈælɪsəɹ) and Palliser's (pˈælɪsɚz); Kokoro default 'PAL-eye-zer'. Listen-back still transcribes line 1 'The Palliser opened' as 'The palace opened' after two re-voices (lines 2-3 heard 'Palliser' correctly); listen-check line 1.",
+   "lexicon_added": [
+    "Palliser",
+    "Palliser's"
+   ],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "note": "last line atempo 1.1 so the ending is 3.99 s; words unchanged"
+  },
+  "qc": {
+   "stills": "pass (fixed: hotel sign overlapped the hook in S0b; town labels collided with SK and the right edge; map overlapped captions)",
+   "final": "pass (contact sheet, 23.37 s, -14.6 LUFS, 6.1 MB, captions == narration, ending 3.99 s, no end card)",
+   "scores": "all 2"
+  },
+  "status": "made-not-posted",
+  "post_error": "Metricool createScheduledPost (Instagram Reel + Facebook Reel + YouTube Short, 18:30 Nov 29) was denied by this session's permission check (auto-mode classifier), not by Metricool. Video and thumbnail are on studio-videos; nothing was posted. Needs Hassan to post or re-run with posting allowed.",
+  "post_plan": {
+   "publish_at": "2026-11-29T18:30 America/Edmonton",
+   "providers": [
+    "instagram REEL",
+    "facebook REEL",
+    "youtube short"
+   ],
+   "youtube_title": "Why a Calgary Hotel Shares Its Name With a Dry Prairie Triangle | Calgary Fun Facts #shorts",
+   "firstCommentText": "🔗 Explore downtown Calgary's historic places: https://calgaryinsight.ca/visit/downtown/?utm_source=facebook&utm_medium=social&utm_campaign=palliser-name"
+  }
  }
 ]

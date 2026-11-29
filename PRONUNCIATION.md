@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (75 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (77 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -88,13 +88,15 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | YYC | Y Y C | airport code, letter by letter |
 | Zurbriggen | ZUR-brig-en | Pirmin Zurbriggen, 1988 Olympic champion; test heard 'Zurburgen' |
 | Éphrem | EF-rem | French first name of Inspector Brisebois; uses Kokoro's own reading of 'Éphrem' (QC Nov 17: 'ˈeɪfɹɛm' heard as 'Afram', 'eɪfɹˈɛm' ran into Brisebois) |
+| Palliser | PAL-iss-er | Fairmont Palliser, Captain John Palliser; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026; moved from Checked) |
+| Palliser's | PAL-iss-erz | possessive (Palliser's Triangle); default heard 'Palizer's' (QC Nov 29, 2026) |
 | Îyârhe | ee-YAH-hay | Îyârhe (Stoney) Nakoda; test heard 'ER' |
 
 ## Checked: the voice already says these correctly (103 words)
 
 Tested on the studio-probe lane on Nov 27, 2026 (Kokoro af_heart, listen-back check). No fix needed; leave them out of the voice list unless a future check flags one.
 
-Abbeydale, Acadia, Airdrie, Ang Lee, Assiniboine, Bearspaw, Beddington, Bonavista, Bridlewood, Britannia, Calatrava, Cambrian, Canmore, Cantonese, Carrington, Carthy, Chaparral, Chestermere, Clamato, Connaught, Cougar Ridge, Crowchild, cul-de-sac, Currie Barracks, Dalhousie, Dashmesh, Devonian, DiCaprio, Diefenbaker, Diefenbunker, Douglasdale, Eau Claire, Edworthy, Erlton, Falconridge, Fortress Mountain, Glamorgan, Glenbow, Glenmore, Gondek, Gurdwara, Gyllenhaal, Haysboro, Heath Ledger, Hextall, Hillhurst, Hogmanay, Howdy, Inglewood, Jann Arden, Kainai, Kensington, Khalsa, Kincora, Mahogany, Marlborough, Martindale, McKenzie Towne, McMahon, Midnapore, Millican, Montgomery, Nenshi, Niitsitapi, Notre Dame, Ogden, Orser, Palliser, Paskapoo, Penbrooke, Penhold, Punjabi, Ralph Klein, Ramsay, Renfrew, Rouleau, Roxboro, Rundle, Saddledome, Sarcee, Savanna, Scarboro, Seton, Shaughnessy, Sikh, Siksika, Silverado, Springbank, Spruce Meadows, Stoney Nakoda, Strathcona, Tagalog, Taradale, Tegan and Sara Quin, Thorncliffe, Tuscany, Tuxedo, Vaisakhi, Walden, Weaselhead, Werklund, Windermere, WinSport.
+Abbeydale, Acadia, Airdrie, Ang Lee, Assiniboine, Bearspaw, Beddington, Bonavista, Bridlewood, Britannia, Calatrava, Cambrian, Canmore, Cantonese, Carrington, Carthy, Chaparral, Chestermere, Clamato, Connaught, Cougar Ridge, Crowchild, cul-de-sac, Currie Barracks, Dalhousie, Dashmesh, Devonian, DiCaprio, Diefenbaker, Diefenbunker, Douglasdale, Eau Claire, Edworthy, Erlton, Falconridge, Fortress Mountain, Glamorgan, Glenbow, Glenmore, Gondek, Gurdwara, Gyllenhaal, Haysboro, Heath Ledger, Hextall, Hillhurst, Hogmanay, Howdy, Inglewood, Jann Arden, Kainai, Kensington, Khalsa, Kincora, Mahogany, Marlborough, Martindale, McKenzie Towne, McMahon, Midnapore, Millican, Montgomery, Nenshi, Niitsitapi, Notre Dame, Ogden, Orser, Paskapoo, Penbrooke, Penhold, Punjabi, Ralph Klein, Ramsay, Renfrew, Rouleau, Roxboro, Rundle, Saddledome, Sarcee, Savanna, Scarboro, Seton, Shaughnessy, Sikh, Siksika, Silverado, Springbank, Spruce Meadows, Stoney Nakoda, Strathcona, Tagalog, Taradale, Tegan and Sara Quin, Thorncliffe, Tuscany, Tuxedo, Vaisakhi, Walden, Weaselhead, Werklund, Windermere, WinSport.
 
 ## Reference only (103 words)
 

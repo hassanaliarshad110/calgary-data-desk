@@ -1,0 +1,200 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [
+    2
+   ],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "mean_acc": 0.971
+  }
+ },
+ "lexicon_entries": 78,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary hotel is named after a man who said part of the prairies was too dry to farm.",
+    "said": "This Calgary hotel is named after a man who said part of the prairies was too dry to farm.",
+    "heard": "This Calgary hotel is named after a man who said part of the prairies was too dry to farm.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.17,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "prairies",
+      "before": "was",
+      "at": 3.77,
+      "was": 0.33,
+      "words": [
+       [
+        "prairies",
+        3.32,
+        3.74
+       ],
+       [
+        "was",
+        3.74,
+        4.18
+       ],
+       [
+        "too",
+        4.18,
+        4.46
+       ],
+       [
+        "dry",
+        4.46,
+        4.76
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Palliser opened in nineteen fourteen.",
+    "said": "The Palisser opened in nineteen fourteen.",
+    "heard": "The palace opened in 1914.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.347,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It's named after Captain John Palliser, who explored the region in the eighteen fifties.",
+    "said": "It's named after Captain John Palisser, who explored the region in the eighteen fifties.",
+    "heard": "It's named after Captain John Palliser, who explored the region in the 1850s.",
+    "acc": 0.857,
+    "mismatches": [
+     "eighteen->1850s",
+     "fifties->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.857
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.857
+     }
+    ],
+    "dur": 4.864,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 3,
+    "text": "He reported a dry stretch of the prairies as unsuitable for crops. We still call it Palliser's Triangle.",
+    "said": "He reported a dry stretch of the prairies as unsuitable for crops. We still call it Palissers Triangle.",
+    "heard": "He reported a dry stretch of the prairies as unsuitable for crops. We still call it Palliser's Triangle.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.948,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "prairies",
+      "before": "as",
+      "at": 2.11,
+      "was": 0.3,
+      "words": [
+       [
+        "prairies",
+        1.66,
+        2.08
+       ],
+       [
+        "as",
+        2.08,
+        2.52
+       ],
+       [
+        "unsuitable",
+        2.52,
+        3.1
+       ],
+       [
+        "for",
+        3.1,
+        3.34
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know? Yes or no? Drop your thoughts below.",
+    "said": "Did you know? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know, yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.149,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
