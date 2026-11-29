@@ -32,6 +32,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-25 · The Oil Boom That Started With a Gas Well: Turner Valley 1914 (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/Ua8YpJkR9u8), [film](https://www.youtube.com/watch?v=rbuqJuhc19Q) · Facebook: [video](https://facebook.com/122097271263547631/posts/2165635677676079), [reel](https://facebook.com/reel/1852706996004260)
 - [ ] 2026-11-26 · Calgary Once Had No Wards at All / How Calgary Got Its 14 Wards · YouTube: [Short](https://www.youtube.com/shorts/UzmIhL0cFIc), [film](https://www.youtube.com/watch?v=J7BP-sTDa34) · Facebook: [video](https://facebook.com/122097271263547631/posts/1182197304798746)
 - [ ] 2026-11-27 · Built to Stay Empty: Calgary's Flood Defences Since 2013 · YouTube: [Short](https://www.youtube.com/shorts/UjnLqWdNr5Y) / [film](https://www.youtube.com/watch?v=0alFTGcngJc) · Instagram: [reel](https://www.instagram.com/reel/DgQVKaBKdLD/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1407792627825134)
+- [ ] 2026-11-29 · What's Left of Calgary's 1988 Winter Olympics · (scheduled: Short + Instagram reel 12:30, film + Facebook video 17:30, Facebook teaser reel 20:00 via link-up; not published yet)
 
 ## Calgary Fun Facts
 
@@ -63,7 +64,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-25 · Calgary's giant blue ring is a streetlamp · YouTube: [Short](https://www.youtube.com/shorts/J7kTDC2c39Y) · Facebook: [reel](https://facebook.com/reel/1692846195776693)
 - [ ] 2026-11-26 · This Calgary forest belongs in the mountains · YouTube: [Short](https://www.youtube.com/shorts/c0PhMeEMl8k) · Facebook: [reel](https://facebook.com/reel/3062106257461862)
 - [ ] 2026-11-27 · This Calgary Mansion Was Once a Blood Donor Clinic · YouTube: [Short](https://www.youtube.com/shorts/4L2L4ySPR6I) · Instagram: [reel](https://www.instagram.com/reel/DgQ-S2co8BB/) · Facebook: [reel](https://facebook.com/reel/1149128621443442)
-- [ ] 2026-11-28 · This Calgary Mall Was Once a Drive-In Movie Theatre (scheduled 18:30, not published yet)
+- [ ] 2026-11-28 · This Calgary Mall Was Once a Drive-In Movie Theatre · YouTube: [Short](https://www.youtube.com/shorts/7cPQKHwpeGM) · Instagram: [reel](https://www.instagram.com/reel/DgTjGT8zOTi/) · Facebook: [reel](https://facebook.com/reel/1355791356572616)
 
 ## Calgary News Explained
 

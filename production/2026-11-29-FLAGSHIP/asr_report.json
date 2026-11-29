@@ -1,0 +1,339 @@
+{
+ "summary": {
+  "v": {
+   "lines": 17,
+   "check": [],
+   "mean_acc": 0.996
+  }
+ },
+ "lexicon_entries": 76,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary built a Winter Olympics. Not all of it made it.",
+    "said": "Calgary built a Winter Olympics. Not all of it made it.",
+    "heard": "Calgary built a Winter Olympics. Not all of it made it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.265,
+    "input_lufs": -22.5,
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "From February thirteenth to twenty-eighth, nineteen eighty-eight, the world came to Calgary.",
+    "said": "From February thirteenth to twenty-eighth, nineteen eighty-eight, the world came to Calgary.",
+    "heard": "From February 13th to 28th, 1988, the world came to Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.907,
+    "input_lufs": -21.7,
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "In twenty twenty-two, the International Olympic Committee counted ten competition venues. It said seven were still in use.",
+    "said": "In twenty twenty-two, the International Olympic Committee counted ten competition venues. It said seven were still in use.",
+    "heard": "In 2022, the International Olympic Committee counted 10 competition venues. It said seven were still in use.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.212,
+    "input_lufs": -22.6,
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "McMahon Stadium, built in nineteen sixty, hosted the opening and closing ceremonies. The Stampeders still play there.",
+    "said": "McMahon Stadium, built in nineteen sixty, hosted the opening and closing ceremonies. The Stampeeders still play there.",
+    "heard": "McMahan Stadium, built in 1960, hosted the opening and closing ceremonies. The Stampeders still play there.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.468,
+    "input_lufs": -22.3,
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The Saddledome was the first Olympic venue finished, in nineteen eighty-three. It hosted figure skating.",
+    "said": "The Saddledome was the first Olympic venue finished, in nineteen eighty-three. It hosted figure skating.",
+    "heard": "The Saddle Dome was the first Olympic venue finished in 1983. It hosted figure skating.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.868,
+    "input_lufs": -22.2,
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "At the University of Calgary, the Olympic Oval was the Winter Games' first indoor speed skating venue.",
+    "said": "At the University of Calgary, the Olympic Oval was the Winter Games' first indoor speed skating venue.",
+    "heard": "At the University of Calgary, the Olympic Oval was the Winter Games' first indoor speed skating venue.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.272,
+    "input_lufs": -22.0,
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "The Oval says skaters have set more than three hundred world records on its ice, and it's still a speed skating centre today.",
+    "said": "The Oval says skaters have set more than three hundred world records on its ice, and it's still a speed skating centre today.",
+    "heard": "The Oval says skaters have set more than 300 world records on its ice, and it's still a speed skating center today.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.805,
+    "input_lufs": -22.6,
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In west Calgary, Canada Olympic Park hosted ski jumping, bobsleigh and luge.",
+    "said": "In west Calgary, Canada Olympic Park hosted ski jumping, bobsleigh and luge.",
+    "heard": "In West Calgary, Canada Olympic Park hosted ski jumping, bobsleigh and luge.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -22.2,
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Its slopes still have skiers and snowboarders. But in twenty nineteen, the sliding track closed. It needed a twenty-five million dollar renovation, and was about eight million dollars short.",
+    "said": "Its slopes still have skiers and snowboarders. But in twenty nineteen, the sliding track closed. It needed a twenty-five million dollar renovation, and was about eight million dollars short.",
+    "heard": "Its slopes still have skiers and snowboarders, but in 2019, the sliding track closed. It needed a $25 million renovation and was about $8 million short.",
+    "acc": 0.933,
+    "mismatches": [
+     "dollar->(missing)",
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 10.733,
+    "input_lufs": -22.3,
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Around the same time, three of its ski jumps closed. WinSport has since decided to decommission the jumps and the sliding track.",
+    "said": "Around the same time, three of its ski jumps closed. WinSport has since decided to decommission the jumps and the sliding track.",
+    "heard": "Around the same time, three of its ski jumps closed. WindSport has since decided to decommission the jumps and the sliding track.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.745,
+    "input_lufs": -22.3,
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Downtown, Olympic Plaza hosted the medal ceremonies. It was taken down, and a new plaza is being built, expected in twenty twenty-eight.",
+    "said": "Downtown, Olympic Plaza hosted the medal ceremonies. It was taken down, and a new plaza is being built, expected in twenty twenty-eight.",
+    "heard": "Downtown, Olympic Plaza hosted the medal ceremonies. It was taken down and a new plaza is being built, expected in 2028.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.599,
+    "input_lufs": -22.5,
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "West in the mountains, Nakiska was built for the alpine ski races. It's now a busy mountain resort.",
+    "said": "West in the mountains, Nakisska was built for the alpine ski races. It's now a busy mountain resort.",
+    "heard": "West in the mountains, Nikiska was built for the Alpine ski races. It's now a busy mountain resort.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.316,
+    "input_lufs": -22.6,
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Thirty-eight years later, most of Calgary's Olympics is still part of everyday life. A few pieces are gone.",
+    "said": "Thirty-eight years later, most of Calgary's Olympics is still part of everyday life. A few pieces are gone.",
+    "heard": "38 years later, most of Calgary's Olympics is still part of everyday life. A few pieces are gone.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.359,
+    "input_lufs": -22.4,
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Which Olympic venue have you been to?",
+    "said": "Which Olympic venue have you been to?",
+    "heard": "Which Olympic venue have you been to?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.048,
+    "input_lufs": -21.9,
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Oval, Olympic Park, or Olympic Plaza? Drop your thoughts below.",
+    "said": "Oval, Olympic Park, or Olympic Plaza? Drop your thoughts below.",
+    "heard": "Oval Olympic Park or Olympic Plaza. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.325,
+    "input_lufs": -22.3,
+    "status": "ok"
+   },
+   {
+    "i": 15,
+    "text": "In nineteen eighty-eight, Calgary hosted the Winter Olympics. The Olympic Oval is still a speed skating centre. But at Canada Olympic Park, the sliding track closed in twenty nineteen.",
+    "said": "In nineteen eighty-eight, Calgary hosted the Winter Olympics. The Olympic Oval is still a speed skating centre. But at Canada Olympic Park, the sliding track closed in twenty nineteen.",
+    "heard": "In 1988, Calgary hosted the Winter Olympics. The Olympic Oval is still a speed skating center. But at Canada Olympic Park, the sliding track closed in 2019.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 10.776,
+    "input_lufs": -22.3,
+    "status": "ok"
+   },
+   {
+    "i": 16,
+    "text": "Full video on our page. Which Olympic venue have you been to? Drop your thoughts below.",
+    "said": "Full video on our page. Which Olympic venue have you been to? Drop your thoughts below.",
+    "heard": "Full video on our page. Which Olympic venue have you been to? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.756,
+    "input_lufs": -22.2,
+    "status": "ok"
+   }
+  ]
+ }
+}

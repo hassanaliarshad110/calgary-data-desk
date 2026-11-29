@@ -4885,9 +4885,15 @@
      "youtube short"
     ],
     "publish_at": "2026-11-28T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1355791356572616",
+     "instagram": "https://www.instagram.com/reel/DgTjGT8zOTi/",
+     "youtube": "https://www.youtube.com/shorts/7cPQKHwpeGM"
+    },
+    "confirmed_by": "2026-11-29 FLAGSHIP run (getScheduledPosts)"
    }
   ]
  },
@@ -5138,6 +5144,128 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=11&Day=29&timeframe=2&submit=Download+Data"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "What's Left of Calgary's 1988 Winter Olympics (Calgary Insight Origins)",
+  "topic_used": "1988 Winter Olympics venues today: Feb 13-28, 1988; IOC (2022) 10 competition venues, 7 still in use; McMahon (1960, ceremonies, Stampeders still play); Saddledome (first venue finished 1983, figure skating); Olympic Oval (first indoor Olympic speed skating venue; Oval's count 300+ world records; still a speed skating centre); Canada Olympic Park (ski jumping, bobsleigh, luge; slopes still used; sliding track closed 2019 needing $25M, ~$8M short; three ski jumps closed around the same time; WinSport decided to decommission jumps and track); Olympic Plaza (medal ceremonies; taken down, new plaza expected 2028); Nakiska (built for alpine races, now a resort).",
+  "changed_from_calendar": null,
+  "angle_note": "1988 Olympics were one beat of the Nov 8-9 history overview; this run takes the new angle (what happened to each venue since, as a cumulative venue map). Later calendar rows on Olympic Plaza (Dec 11), COP (Dec 12), Calgary Tower flame (Dec 9) and the Saddledome (Dec 15) should use angles not in this film.",
+  "central_figure": "In 2022 the IOC counted 10 competition venues and said 7 were still in use; Canada Olympic Park's sliding track closed in 2019 (IOC; CTV News)",
+  "sources": [
+   "https://www.olympics.com/ioc/news/calgary-1988-olympic-venues-overview",
+   "https://www.olympics.com/ioc/news/calgary-olympic-oval",
+   "https://www.olympics.com/ioc/news/canada-olympic-park",
+   "https://oval.ucalgary.ca/about/38",
+   "https://www.stampeders.com/2025/12/09/stampeders-announce-2026-schedule/",
+   "https://globalnews.ca/news/391381/a-look-at-the-main-venues-of-the-1988-winter-olympic-games-in-calgary/",
+   "https://www.ctvnews.ca/sports/calgary-s-olympic-sledding-track-closes-possibly-for-the-last-time-1.4321707",
+   "https://globalnews.ca/news/4929099/calgary-winsport-luge-bobsleigh-track-closure",
+   "https://globalnews.ca/news/4802828/calgary-ski-jumps-petition-winsport",
+   "https://winsport.ca/new-day-lodge/olympic-legacy-assets",
+   "https://globalnews.ca/news/11872850/construction-begins-olympic-plaza-transformation-project-downtown-calgary/",
+   "https://calgary.ca/planning/projects/olympic-plaza-transformation.html",
+   "https://en.wikipedia.org/wiki/1988_Winter_Olympics",
+   "https://en.wikipedia.org/wiki/Canada_Olympic_Park",
+   "https://en.wikipedia.org/wiki/Nakiska"
+  ],
+  "length_s": {
+   "short": 72.68,
+   "wide": 100.7,
+   "teaser": 22.99
+  },
+  "video_path": "studio-videos/2026-11-29-FLAGSHIP/ (olympics-what-is-left-short.mp4, -youtube.mp4, -teaser.mp4, -thumb.jpg, -thumb-yt.jpg)",
+  "package": "packages/2026-11-29-FLAGSHIP-olympics-what-is-left.md",
+  "production": "production/2026-11-29-FLAGSHIP/",
+  "identity": "Storyteller lead (night winter map with cumulative venue reveal in status colours, 3D downtown orbits on the Saddledome and Olympic Plaza, snow); Data Explainer counters (10/7, 300+) and funding bar; Civic Analyst cutaways (Oval track, COP hillside: slope, sliding track, jumps) and attributed chips; studio library brief run (3D downtown, snow VFX, pins, documentary bed)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 24,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-29-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 17,
+   "asr_mean_acc": 0.996,
+   "check": "none flagged; Stampeders added to the voice list (Kokoro said 'stamp-ters') and re-voiced; recogniser spelled WinSport 'WindSport' and Nakiska 'Nikiska' (both on the checked/voice lists)"
+  },
+  "qc": {
+   "stills": "pass after fixes (7 counter decimals, oval trail artefact, COP label, L8 title overlap, L12 city label)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "-14.5 / -14.6 / -14.5 LUFS",
+    "all cuts under 2:00, closing question frame, no end card",
+    "first hook word on screen at 0.0 s in all three; camera moving at frame 0"
+   ]
+  },
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=<platform>&utm_medium=social&utm_campaign=olympics-what-is-left",
+  "link_check": "WebFetch of calgaryinsight.ca refused in the unattended run (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/visit/explore/index.html 'Explore Calgary: trip planner, map and ideas'; web/explore.py lists Olympic Plaza and McMahon).",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 446642621,
+    "uuid": "-417725001635117058",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-417725001635117058",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "file": "short",
+    "publish_at": "2026-11-29T12:30",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 446642854,
+    "uuid": "-6502312797747196549",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6502312797747196549",
+    "providers": [
+     "facebook POST",
+     "youtube video"
+    ],
+    "file": "youtube",
+    "publish_at": "2026-11-29T17:30",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "pending_link": [
+   {
+    "file": "olympics-what-is-left-teaser.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-FLAGSHIP/olympics-what-is-left-teaser.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-29-FLAGSHIP/olympics-what-is-left-thumb.jpg",
+    "providers": [
+     "facebook REEL"
+    ],
+    "caption_without_link": "Calgary built a Winter Olympics. Not all of it made it.\nCalgary Insight Origins: the stadium, the Oval and the ski hill are still in use, but the Olympic sliding track and ski jumps closed, and Olympic Plaza is being rebuilt.\nWhich Olympic venue have you been to? Oval, Olympic Park or Olympic Plaza? Drop your thoughts below 👇\n\n▶ Full film on our YouTube channel: Calgary Insight\n🔔 Follow @calgaryinsight for more Calgary stories\n🌐 More Calgary stories, studies and analysis: calgaryinsight.ca\n\n#Calgary #yyc #Calgary1988 #yycHistory #CalgaryInsightOrigins",
+    "first_comment": "🔗 Plan a visit to Calgary's Olympic places: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=olympics-what-is-left",
+    "post_at": "2026-11-29T20:00",
+    "link_to": 446642854,
+    "status": "pending_link",
+    "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video)."
+   }
   ]
  }
 ]
