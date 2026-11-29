@@ -4786,8 +4786,8 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watching: Nov 28 (nothing rare as of 16:42)",
-  "status": "watching",
+  "title": "Watched: Nov 28 (nothing rare all day)",
+  "status": "none",
   "checked_at": "2026-11-28 16:42 Calgary (22:42 UTC)",
   "detection": {
    "temp": "CYYC SWOB climate day so far (06Z-16Z): max 2.8 C (06-07Z), min -1.0 C (07-08Z), latest 0.0 C at 16Z and falling (16Z hour min -0.9). Nov 28 history 1926-2025 (100 years): top-5 highs 15.4 (2002), 15.0 (1956), 14.0 (2021), 13.3 (1936), 13.3 (1969); warmest minimums 5.0 (1935), 3.3 (1932), 2.2 (1938), 2.2 (1989), -1.7 (2018). Today's min so far -1.0 C would be 5th warmest, but only if the temperature stays above -1.7 C until 06Z; it is already at 0.0 and falling.",
@@ -4818,6 +4818,16 @@
     "traffic_incidents_today_so_far": "14 (feed latest 22:12 UTC); prior 365-day max 111, p99 58: not rare",
     "news": "web search 16:42: no confirmed rare Calgary event today",
     "verdict": "nothing qualifies"
+   },
+   {
+    "checked_at": "2026-11-28 19:42 Calgary (01:42 UTC Nov 29)",
+    "temp": "CYYC SWOB: 23-00Z max 3.8 C, 00-01Z max 1.8 C, min -0.3 C; latest -0.1 C at 01Z and falling. Climate-day max so far 4.7 C (20Z), min -1.0 C; high cannot reach top 5 (needs >= 13.3). Warm-minimum rank is a next-day item only; not postable today.",
+    "gust": "no gust reported 00Z-01Z; none >= 80 all day",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts at 01:43 UTC",
+    "traffic_incidents_today_so_far": "21 (feed latest 00:50 UTC); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:42: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies; watch closed, no moment today",
+    "evidence": "production/2026-11-28-MOMENT-watch/check-1941/"
    }
   ]
  },
