@@ -5146,6 +5146,20 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=11&Day=29&timeframe=2&submit=Download+Data"
+  ],
+  "checks": [
+   {
+    "checked_at": "2026-11-29 16:41 Calgary (22:41 UTC)",
+    "temp": "CYYC SWOB climate day so far (06Z-22Z): max 3.3 C (22Z hour), min -3.2 C (09-10Z hour), latest 2.8 C at 22Z. Top-5 Nov 29 high needs >= 10.4 C; cold ranks need <= -23.9 C min or <= -15.6 C max: no rank.",
+    "chinook_ge_15": false,
+    "gust": "no gust values in SWOB; peak wind past 24 h 29.5 km/h, 2-min avg max 18.7 km/h",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts at 22:41 UTC",
+    "traffic_incidents_today_so_far": "7 (local day, feed latest 22:22 UTC); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 16:41: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies",
+    "evidence": "production/2026-11-29-MOMENT-watch/check-1641/"
+   }
   ]
  },
  {
