@@ -5290,8 +5290,16 @@
     "first_comment": "🔗 Plan a visit to Calgary's Olympic places: https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=olympics-what-is-left",
     "post_at": "2026-11-29T20:00",
     "link_to": 446642854,
-    "status": "pending_link",
-    "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video)."
+    "status": "scheduled",
+    "note": "Facebook-only Reel at 20:00; the link-up task puts '▶ Full film: https://youtu.be/<id>' on the first line of firstCommentText (Nov 13 rule), caption keeps no YouTube URL. link_to is post B (Facebook video + YouTube video).",
+    "scheduled": true,
+    "metricool_id": 446965511,
+    "uuid": "-1725877762975970736",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1725877762975970736",
+    "publish_at": "2026-11-29T20:00",
+    "link_used": "https://youtu.be/j_bezCeiyXY",
+    "link_in": "firstCommentText (Facebook rule, Nov 13)",
+    "scheduled_by": "link-up task 2026-11-29 17:41 run"
    }
   ]
  },
