@@ -64,7 +64,18 @@
    "id": "2026-11-29-unity-slate-sweeps-all-eight-ucp-board-seats-as-calgary-meeting-passes",
    "date": "2026-11-29",
    "published_at": "2026-11-29T23:44:04Z",
-   "words": 400
+   "words": 400,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BMO_Centre%2C_Calgary%2C_south_view_20240819_1.jpg/1280px-BMO_Centre%2C_Calgary%2C_south_view_20240819_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BMO_Centre,_Calgary,_south_view_20240819_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "BMO Centre, Calgary, south view 20240819 1",
+    "query": "BMO Centre Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "BMO Centre Calgary"
   },
   {
    "title": "Wranglers host Ontario again at the Saddledome after a 5-1 loss ended their winning streak",
@@ -133,7 +144,18 @@
    "id": "2026-11-29-wranglers-host-ontario-again-at-the-saddledome-after-a-5-1-loss-ended-",
    "date": "2026-11-29",
    "published_at": "2026-11-29T23:44:04Z",
-   "words": 212
+   "words": 212,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/East_Entrance_Scotiabank_Saddledome_Calgary_2018.jpg/1280px-East_Entrance_Scotiabank_Saddledome_Calgary_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:East_Entrance_Scotiabank_Saddledome_Calgary_2018.jpg",
+    "credit": "Rowanswiki",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "East Entrance Scotiabank Saddledome Calgary 2018",
+    "query": "Scotiabank Saddledome Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Scotiabank Saddledome Calgary"
   },
   {
    "title": "Hitmen split a two-game road trip and return to the Saddledome on Friday",
@@ -201,7 +223,18 @@
    "id": "2026-11-29-hitmen-split-a-two-game-road-trip-and-return-to-the-saddledome-on-frid",
    "date": "2026-11-29",
    "published_at": "2026-11-29T23:44:04Z",
-   "words": 233
+   "words": 233,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Scotiabank_Saddledome_%285440623776%29.jpg/1280px-Scotiabank_Saddledome_%285440623776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Scotiabank_Saddledome_(5440623776).jpg",
+    "credit": "Sergei Scurfield",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Scotiabank Saddledome (5440623776)",
+    "query": "Scotiabank Saddledome hockey",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Scotiabank Saddledome hockey"
   }
  ]
 }
