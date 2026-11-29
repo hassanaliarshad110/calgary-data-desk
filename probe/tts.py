@@ -232,13 +232,24 @@ def fix_flow(a, text):
             for d in range(min(i2 - i1, j2 - j1)): h2s[j1 + d] = i1 + d
     fixes, cuts = [], []
     for st, du in silences(a):
-        inside = [j for j in range(len(heard)) if hst[j] < st < hend[j] - .02]   # the model stretches a word over the pause that follows it
-        prev = inside or [j for j in range(len(heard)) if hend[j] <= st + .08]
-        if not prev: continue
-        j = prev[-1]
-        if j not in h2s: continue
-        si = h2s[j]
-        if si >= len(toks) - 1 or toks[si][1]: continue          # natural pause at punctuation or line end
+        # The listen-back model often stretches a neighbouring word over a pause (the word before it, or the one after it),
+        # so a pause inside word k is natural if word k or word k-1 ends a phrase; a pause between words is natural if the
+        # word before it does. Only pauses with no phrase end on either side are closed.
+        inside = [j for j in range(len(heard)) if hst[j] < st < hend[j] - .02]
+        if inside:
+            j = inside[-1]
+            if j not in h2s: continue
+            si = h2s[j]
+            if toks[si][1] or (si > 0 and toks[si - 1][1]) or si >= len(toks) - 1: continue
+            if si == 0: continue
+            si -= 1                                              # report it as the gap before word k
+        else:
+            prev = [j for j in range(len(heard)) if hend[j] <= st + .08]
+            if not prev: continue
+            j = prev[-1]
+            if j not in h2s: continue
+            si = h2s[j]
+            if si >= len(toks) - 1 or toks[si][1]: continue      # natural pause at punctuation or line end
         fixes.append({'after': toks[si][0], 'before': toks[si + 1][0], 'at': round(st, 2), 'was': round(du, 2),
                       'words': [(heard[x], round(hst[x], 2), round(hend[x], 2)) for x in range(max(0, j - 1), min(len(heard), j + 3))]})
         cuts.append((st, du))
