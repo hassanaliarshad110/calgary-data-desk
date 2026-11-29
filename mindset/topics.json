@@ -335,7 +335,9 @@
    "hook": "Ek mulaqat jisne Rumi ko badal diya",
    "source": "History: Rumi meets Shams of Tabriz, Konya 1244",
    "voice_of": "rumi",
-   "status": "todo"
+   "status": "making",
+   "claimed_by": "morning",
+   "time": "2026-11-29T20:13Z"
   },
   {
    "slug": "ehsaan-dheere",
@@ -391,6 +393,104 @@
    "hook": "Talaash karne wala hi paata hai",
    "source": "Masnavi theme of seeking — verified lines only",
    "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "shanti-mein-tayyari",
+   "hook": "Shanti ke waqt hi tayyari karo",
+   "source": "The Prince ch.14 (study war in times of peace)",
+   "voice_of": "machiavelli",
+   "status": "todo"
+  },
+  {
+   "slug": "baadshah-aur-kaneez",
+   "hook": "Galat ilaaj, sahi bimari",
+   "source": "Masnavi Book I, the king and the handmaiden",
+   "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "dariyadil-ya-kanjoos",
+   "hook": "Zyada dariyadili bhi nuksaan",
+   "source": "The Prince ch.16 (liberality and meanness)",
+   "voice_of": "machiavelli",
+   "status": "todo"
+  },
+  {
+   "slug": "jalan",
+   "hook": "Jalan — aag ya ishaara?",
+   "source": "Discourses III.30 (envy) vs Masnavi Book I (envy)",
+   "voice_of": "clash",
+   "status": "todo"
+  },
+  {
+   "slug": "kaante-ki-jhaadi",
+   "hook": "Kal karunga — sabse bada jhooth",
+   "source": "Masnavi Book II, the man who planted a thorn bush on the road",
+   "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "aaram-ka-jaal",
+   "hook": "Achhe waqt mein so gaye to haaroge",
+   "source": "The Prince ch.24 (why princes lost their states)",
+   "voice_of": "machiavelli",
+   "status": "todo"
+  },
+  {
+   "slug": "itr-ka-bazaar",
+   "hook": "Tumhari aadat hi tumhari hawa hai",
+   "source": "Masnavi Book IV, the tanner in the perfume market",
+   "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "haar-ke-baad",
+   "hook": "Haar ke baad kya karein? Do jawab",
+   "source": "Discourses III.31 vs Masnavi (failure and return)",
+   "voice_of": "clash",
+   "status": "todo"
+  },
+  {
+   "slug": "nafrat-se-bacho",
+   "hook": "Log tumhe halka na samjhein",
+   "source": "The Prince ch.19 (avoid being despised and hated)",
+   "voice_of": "machiavelli",
+   "status": "todo"
+  },
+  {
+   "slug": "bhalu-ki-dosti",
+   "hook": "Bewakoof dost dushman se bura",
+   "source": "Masnavi Book II, the man who trusted a bear",
+   "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "ek-jaisa-mann",
+   "hook": "Jeet ho ya haar, mann ek jaisa",
+   "source": "Discourses III.31 (great men keep the same mind in every fortune)",
+   "voice_of": "machiavelli",
+   "status": "todo"
+  },
+  {
+   "slug": "paisa-ya-log",
+   "hook": "Paisa sab kuch hai? Do jawab",
+   "source": "Discourses II.10 (money is not the sinews of war) vs Masnavi",
+   "voice_of": "clash",
+   "status": "todo"
+  },
+  {
+   "slug": "khazana-ghar-mein",
+   "hook": "Jo dhoond rahe ho wo ghar mein hai",
+   "source": "Masnavi Book VI, the dream of treasure in Cairo",
+   "voice_of": "rumi",
+   "status": "todo"
+  },
+  {
+   "slug": "hunar-ki-qadar",
+   "hook": "Talent ki qadar karo, log tumhare honge",
+   "source": "The Prince ch.21 (a ruler honours ability)",
+   "voice_of": "machiavelli",
    "status": "todo"
   }
  ]
