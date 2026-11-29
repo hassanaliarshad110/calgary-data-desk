@@ -382,8 +382,8 @@
  },
  "Palliser": {
   "say": "Palisser",
-  "why": "Fairmont Palliser / Captain John Palliser, said PAL-iss-er; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026)",
-  "ipa": "pˈælɪsɚ"
+  "why": "Fairmont Palliser / Captain John Palliser, said PAL-iss-er; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026); 'pˈælɪsɚ' before a vowel was heard as 'palace' (Nov 29), so the final r is explicit",
+  "ipa": "pˈælɪsəɹ"
  },
  "Palliser's": {
   "say": "Palissers",
