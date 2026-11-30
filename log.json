@@ -5029,7 +5029,7 @@
     "Visual safety: only the masthead and the eight narrated items are cropped; ASSAULT, SAD BEREAVEMENT and WHISKEY RAID appear in no frame (contact sheet checked)"
    ]
   },
-  "status": "scheduled",
+  "status": "done",
   "providers": [
    "instagram REEL",
    "facebook REEL"
@@ -5045,7 +5045,13 @@
      "facebook"
     ],
     "publish_at": "2026-11-30T11:00:00 America/Edmonton",
-    "state": "scheduled"
+    "state": "PUBLISHED",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1808771003512143",
+     "instagram": "https://www.instagram.com/reel/DgX5hGfhbil/"
+    },
+    "confirmed_by": "2026-11-30 CIVIC run (getScheduledPosts)"
    }
   ]
  },
@@ -5287,9 +5293,14 @@
     ],
     "file": "youtube",
     "publish_at": "2026-11-29T17:30",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/122097271263547631/posts/1964594961569089",
+     "youtube": "https://www.youtube.com/watch?v=j_bezCeiyXY"
+    },
+    "confirmed_by": "2026-11-30 CIVIC run (getScheduledPosts)"
    }
   ],
   "pending_link": [
@@ -5313,7 +5324,14 @@
     "publish_at": "2026-11-29T20:00",
     "link_used": "https://youtu.be/j_bezCeiyXY",
     "link_in": "firstCommentText (Facebook rule, Nov 13)",
-    "scheduled_by": "link-up task 2026-11-29 17:41 run"
+    "scheduled_by": "link-up task 2026-11-29 17:41 run",
+    "confirmed": {
+     "metricool_id": 446965511,
+     "status": "PUBLISHED",
+     "publicUrl": "https://facebook.com/reel/2074058369778471",
+     "publish_at": "2026-11-29T20:00 America/Edmonton",
+     "confirmed_by": "2026-11-30 CIVIC run (getScheduledPosts)"
+    }
    }
   ]
  },
@@ -5417,5 +5435,72 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=11&Day=30&timeframe=2&submit=Download+Data"
   ],
   "next_check": "16:41"
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary's water restrictions are expected to stay a few days longer",
+  "topic_used": "News explained: City of Calgary said Mon Nov 30, 2026 it now expects to lift water restrictions next week (delay of a few more days); crews refilled part of the original feeder main on the weekend, refilling paused after a safety assessment found a potential risk to workers; welding near a valve to finish first (Michael Thompson, COO Water Utility); City will temporarily bring the original feeder main back into service; new pipe on track for December; City asks three-minute showers and full loads.",
+  "changed_from_calendar": null,
+  "why_this_story": "Most widely felt Calgary story of the past 48 h, official source (City newsroom Nov 30 10:48) plus an independent report (The Canadian Press via Global News, Nov 30). Follow-up to the Nov 27 CIVIC ('could lift next week') with materially new facts: lift delayed into next week, refill paused for worker safety, old pipe used temporarily. Passed over: budget hearing (budget covered Nov 25; hearing incident involves a private member of the public), UCP board vote (provincial party matter).",
+  "central_figure": "City now expects to lift water restrictions next week, a delay of a few more days (City of Calgary newsroom, Nov 30, 2026)",
+  "sources": [
+   "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+   "https://globalnews.ca/news/12171628/calgary-water-restrictions-extended/"
+  ],
+  "length_s": 34.0,
+  "video_path": "studio-videos/2026-11-30-CIVIC/water-restrictions-delay.mp4",
+  "thumbnail": "studio-videos/2026-11-30-CIVIC/water-restrictions-delay-thumb.jpg",
+  "package": "packages/2026-11-30-CIVIC-water-restrictions-delay.md",
+  "scene": "production/2026-11-30-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (underground cutaway with paused refill, quote card with weld-spark valve, vertical stage list, evidence chips) + Storyteller map push-in + Data Explainer week strip and countdown",
+  "link": "https://calgaryinsight.ca/?view=citynews&utm_source=facebook&utm_medium=social&utm_campaign=water-restrictions-delay",
+  "link_check": "No Calgary News article on the Nov 30 update yet (news/index.json updated 2026-11-29 23:44Z), so the section 0b fallback ?view=citynews is used. WebFetch of calgaryinsight.ca and calgary.ca was refused by the unattended run's permission gate (PROVENANCE_REQUIRED), so the 200 check could not be made (same as Nov 27).",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-30-CIVIC.md",
+   "note": "R1 NOT APPROVED (YouTube title stated expectation as fact) -> fixed; R2 NOT APPROVED (hook/caption 'are staying' stated expectation as fact) -> 'are expected to stay', EXPECTED chip; R3 APPROVED. calgary.ca Stage 4 page not reachable, so no stage name or outdoor-use rule used."
+  },
+  "narration": {
+   "lines": 7,
+   "asr_mean_acc": 1.0,
+   "asr_check": [],
+   "pauses_closed": [
+    0,
+    5
+   ],
+   "flow_note": "line 0 'restrictions | are' 0.26 s closed; line 5 remaining 0.16 s pause is the comma after 'Meanwhile'",
+   "lexicon_added": [],
+   "names_checked": {
+    "Monday": "mˈʌndeɪ (correct)",
+    "December": "dᵻsˈɛmbɚ (correct)"
+   }
+  },
+  "qc": {
+   "stills": "pass (fixed: S3 header under the follow pill moved down, quote card overflow, valve vs caption band; S4 stage labels overlapping -> vertical stage list at 64 px)",
+   "final": "pass (contact sheet, 34.0 s, 1080x1920 30 fps, -14.4 LUFS, 4.7 MB, captions == narration, no end card)",
+   "scores": "all 2 except #11 ending 1: closing line is 4.9 s (approved wording includes 'Yes or no?' and 'Drop your thoughts below'), question-to-last-frame 5.8 s vs 4 s target; wording kept because a change needed a 4th audit round (cap 3)."
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 448319016,
+    "uuid": "3213764056228057069",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3213764056228057069",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-11-30T15:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ]
  }
 ]
