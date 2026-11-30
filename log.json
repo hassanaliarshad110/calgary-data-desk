@@ -5131,7 +5131,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Nov 29 (nothing rare at 10:41)",
+  "title": "Watched: Nov 29 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-11-29 10:41 Calgary (16:41 UTC)",
   "detection": {
@@ -5165,8 +5165,22 @@
     "news": "web search 16:41: no confirmed rare Calgary event today",
     "verdict": "nothing qualifies",
     "evidence": "production/2026-11-29-MOMENT-watch/check-1641/"
+   },
+   {
+    "checked_at": "2026-11-29 19:42 Calgary (01:42 UTC Nov 30)",
+    "temp": "CYYC SWOB climate day so far (06Z Nov 29-01Z Nov 30): max 3.3 C (22Z hour), min -3.2 C (09-10Z hour), latest -2.1 C at 01Z. Top-5 Nov 29 high needs >= 10.4 C; cold ranks need <= -23.9 C min or <= -15.6 C max: no rank.",
+    "chinook_ge_15": false,
+    "gust": "no gust values in SWOB",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts at 01:42 UTC Nov 30",
+    "traffic_incidents_today_so_far": "10 (local day, feed latest 01:06 UTC Nov 30); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:43: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies (final check of the day)",
+    "evidence": "production/2026-11-29-MOMENT-watch/check-1941/"
    }
-  ]
+  ],
+  "next_check": null,
+  "result": "nothing qualifies (final check of the day)"
  },
  {
   "date": "2026-11-29",
