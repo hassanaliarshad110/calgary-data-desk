@@ -5512,6 +5512,74 @@
      "youtube short"
     ],
     "publish_at": "2026-11-30T15:00 America/Edmonton",
+    "status": "PUBLISHED",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/29266082869725931",
+     "instagram": "https://www.instagram.com/reel/DgYVH_mBgjr/",
+     "youtube": "https://www.youtube.com/shorts/zuRop5xyCOQ"
+    },
+    "confirmed_by": "2026-11-30 PM run (getScheduledPosts)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Before it was Little Italy, this was Germantown",
+  "topic_used": "Bridgeland-Riverside: Riverside was established by Russian-German immigrants in the 1880s and was known as Germantown; from 1910-14 the first wave of Calgary's Italians settled there and the lower area became known as Little Italy; the name Bridgeland came from the Dominion Bridge Company, which operated in the village (Heritage Calgary walking tour; Wikipedia)",
+  "changed_from_calendar": "Kept the calendar subject (Bridgeland, Calgary's old Little Italy) with a sharper twist: before Little Italy it was Germantown, and the name came from a company. Nov 30 AM row (Pat Burns) not made: one fun fact a day.",
+  "topic_test": "twist (a place known as Little Italy was first Germantown; name from a company); hook line pointing at the map; no Bridgeland post in log/calendar Nov 23-Dec 7 (Kensington and Mission are other communities); fits the day (other posts: 1883 Herald history, water-restrictions news)",
+  "central_figure": "Germantown (1880s, Russian-German settlers) -> Little Italy (first wave of Italians 1910-14) -> name from the Dominion Bridge Company",
+  "sources": [
+   "https://www.heritagecalgary.ca/s/Bridgeland-Riverside-Brochure-final-web-pet4.pdf",
+   "https://en.wikipedia.org/wiki/Bridgeland,_Calgary",
+   "https://www.heritageinspiresyyc.org/heritage-destinations/communities-bridgeland/"
+  ],
+  "length_s": 25.66,
+  "video_path": "studio-videos/2026-11-30-PM/bridgeland-germantown.mp4",
+  "thumbnail": "studio-videos/2026-11-30-PM/bridgeland-germantown-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-PM/bridgeland-germantown.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-PM/bridgeland-germantown-thumb.jpg"
+  },
+  "package": "packages/2026-11-30-PM-bridgeland-germantown.md",
+  "scene": "production/2026-11-30-PM/scene.js",
+  "identity": "Data Explainer lead (kinetic hook, sign flip, year counter, cumulative timeline, chips, stamp, BRIDGE + LAND split title, truss line-draw) + Storyteller 3D map dive onto the City of Calgary community boundary BRIDGELAND/RIVERSIDE (lit gold from frame 0)",
+  "link": "https://calgaryinsight.ca/communities/bridgeland-riverside/?utm_source=facebook&utm_medium=social&utm_campaign=bridgeland-germantown",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED), as on Nov 29; slug 'bridgeland-riverside' confirmed from the site generator on main (web/seo_pages.py slug('BRIDGELAND/RIVERSIDE'), residential community BRD).",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 6,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-30-PM.md"
+  },
+  "asr": {
+   "mean_acc": 0.969,
+   "lines_checked": 1,
+   "note": "line 1 'check' only because the listen-back model wrote 'eighteen eighties' as '1880s' (correct speech); no names misheard; no pauses closed"
+  },
+  "qc": {
+   "stills": "pass (fixed: lower graphics and the S1/S2 signs collided with captions; BRIDGE + LAND title clipped at the left edge)",
+   "final": "pass (contact sheet, 25.66 s, -14.6 LUFS, 9.5 MB, captions == narration, no end card; closing question on screen ~4.4 s, slightly over the 4 s ending target because the spoken line is 4.34 s)",
+   "hook_frames": "0.0/0.5/1.0/1.5 s: map diving onto lit Bridgeland-Riverside, hook text 120 px on screen at frame 0",
+   "scores": "all 2"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 448611255,
+    "uuid": "6319485056830820118",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6319485056830820118",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-11-30T18:30 America/Edmonton",
     "status": "scheduled",
     "firstCommentText": true,
     "videoThumbnailUrl": true

@@ -65,6 +65,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-26 · This Calgary forest belongs in the mountains · YouTube: [Short](https://www.youtube.com/shorts/c0PhMeEMl8k) · Facebook: [reel](https://facebook.com/reel/3062106257461862)
 - [ ] 2026-11-27 · This Calgary Mansion Was Once a Blood Donor Clinic · YouTube: [Short](https://www.youtube.com/shorts/4L2L4ySPR6I) · Instagram: [reel](https://www.instagram.com/reel/DgQ-S2co8BB/) · Facebook: [reel](https://facebook.com/reel/1149128621443442)
 - [ ] 2026-11-28 · This Calgary Mall Was Once a Drive-In Movie Theatre · YouTube: [Short](https://www.youtube.com/shorts/7cPQKHwpeGM) · Instagram: [reel](https://www.instagram.com/reel/DgTjGT8zOTi/) · Facebook: [reel](https://facebook.com/reel/1355791356572616)
+- [ ] 2026-11-30 · Before It Was Little Italy, Calgary's Bridgeland Was Germantown · (scheduled 18:30, not published yet)
 
 ## Calgary News Explained
 
@@ -83,7 +84,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-23 · Cavalry FC made league history in Calgary: what happened · YouTube: [Short](https://www.youtube.com/shorts/EGfS_nJVmmU) · Facebook: [reel](https://facebook.com/reel/3018514508512310)
 - [ ] 2026-11-25 · Calgary's budget debate: what's on the table for your property tax · YouTube: [Short](https://www.youtube.com/shorts/56wKzyUHfEs) · Facebook: [reel](https://facebook.com/reel/4189104907889480)
 - [ ] 2026-11-27 · Calgary's Water Restrictions Could Lift Next Week · YouTube: [Short](https://www.youtube.com/shorts/1kCDSHGkYko) · Instagram: [reel](https://www.instagram.com/reel/DgQmkrmCtJ6/) · Facebook: [reel](https://facebook.com/reel/1458919299686314)
-- [ ] 2026-11-30 · Calgary's Water Restrictions Expected to Stay a Few More Days · (scheduled 15:00, not published yet)
+- [ ] 2026-11-30 · Calgary's Water Restrictions Expected to Stay a Few More Days · YouTube: [Short](https://www.youtube.com/shorts/zuRop5xyCOQ) · Instagram: [reel](https://www.instagram.com/reel/DgYVH_mBgjr/) · Facebook: [reel](https://facebook.com/reel/29266082869725931)
 
 ## Calgary Moments
 

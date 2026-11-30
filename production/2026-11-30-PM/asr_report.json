@@ -1,0 +1,139 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [
+    1
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.969
+  }
+ },
+ "lexicon_entries": 78,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Before it was Little Italy, this was Germantown.",
+    "said": "Before it was Little Italy, this was Germantown.",
+    "heard": "Before it was Little Italy, this was Germantown.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.581,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Bridgeland began as Riverside, founded by Russian-German immigrants in the eighteen eighties.",
+    "said": "Bridgeland began as Riverside, founded by Russian-German immigrants in the eighteen eighties.",
+    "heard": "Bridgeland began as Riverside, founded by Russian-German immigrants in the 1880s.",
+    "acc": 0.846,
+    "mismatches": [
+     "eighteen->1880s",
+     "eighties->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.846
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.846
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.846
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 2,
+    "text": "From nineteen ten, Italian immigrants arrived, and the lower area became known as Little Italy.",
+    "said": "From nineteen ten, Italian immigrants arrived, and the lower area became known as Little Italy.",
+    "heard": "From 1910, Italian immigrants arrived and the lower area became known as Little Italy.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.653,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "And the name Bridgeland? It came from a company, the Dominion Bridge Company, which operated in the village.",
+    "said": "And the name Bridgeland? It came from a company, the Dominion Bridge Company, which operated in the village.",
+    "heard": "and the name Bridgeland. It came from a company, the Dominion Bridge Company, which operated in the village.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.331,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know this? Yes or no? Drop your thoughts below.",
+    "said": "Did you know this? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know this? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.341,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
