@@ -4,6 +4,103 @@ Newest week at the top. Written by the Monday weekly review (PLAYBOOK section 0b
 
 ---
 
+## Week of Nov 23-29, 2026 (review run Nov 30, 2026)
+
+**Total: 306,753 views on 16 videos** (Facebook 264,793 · Instagram 41,696 · YouTube 264). Week before (Nov 16-22): 39,912 views on 24 videos, so **+266,841 (+669%, about 7.7×) with fewer videos**. Without each week's biggest video: 159,253 vs 31,984 (about 5×). Median video: **6,498 views** (last week 963). Median Instagram 3-second skip: **46.8%** (last week 49%). Instagram + YouTube shares: 412 (last week 208); Instagram saves: 205 (last week 75). Instagram alone grew 68% (41,696 vs 24,755); Facebook grew about 18× and is now 86% of all views.
+
+How this was measured: per post from Metricool (Facebook Reels FBRE02/05/10/11/13/07/08, Instagram Reels IGRE02/03/23/11/24/27/28/30/21/12/07, YouTube YTVP02/17/06/08/09/11/12 published in range), lifetime counts on Nov 30, matched to log.json by caption first line and post time, worked out with pandas. Metricool's timestamps run 6 h ahead of Calgary time. Each "video" combines all its posts (flagships: the Short on Instagram/YouTube, the widescreen film on Facebook/YouTube and the Facebook teaser). Facebook gives no reach (0), shares or saves per reel; "Avg watch" is weighted by views over every platform. *Comments: Instagram (minus our own first-comment link) + YouTube; Facebook comment counts aren't available. YouTube for Nov 29 (the History episode and the Olympics flagship) is not yet in Metricool (shown as –). No Calgary Origins parts went out (Ep 3 was blocked by the fact audit), and the Nov 29 fun fact was made but not posted. Metricool now shows the boundary film at 131,959 Facebook views, so this week it does not look under-reported.
+
+### Per video (sorted by total views)
+
+| Video | Slot | Topic | Hook type | Length | First post (Calgary) | Total | FB | IG | YT | Avg watch (all) | IG 3-s skip | Shares | IG saves | Comments* | IG shares per 1k reached | Link page |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| When Calgary became a city, this was all of it (flagship) | FLAGSHIP | growth | place was different (map) | 83 s | Tue 12:31 | **147,500** | 132,705 | 14,785 | 10 | 32.2 s | 34.9% | 237 | 121 | 17 | 18.9 | /communities/ |
+| Bowness was a town (flagship) | FLAGSHIP | growth | place was different (map) | 64 s | Mon 16:03 | **52,244** | 47,658 | 4,574 | 12 | 20.8 s | 45.9% | 69 | 20 | 4 | 17.5 | /communities/ |
+| Edworthy forest belongs in the mountains | PM | places | place with a twist | 22 s | Thu 18:30 | **24,674** | 20,979 | 3,678 | 17 | 11.8 s | 47.6% | 21 | 7 | 2 | 6.8 | /visit/river/ |
+| Chinook Centre was a drive-in | PM | places | hidden past ('was once') | 22 s | Sat 18:30 | 20,899 | 18,823 | 2,041 | 35 | 9.8 s | 42.1% | 23 | 8 | 1 | 13.5 | /communities/ |
+| Flood defences: built to stay empty (flagship) | FLAGSHIP | places | place with a twist | 77 s | Fri 12:33 | 16,600 | 14,386 | 2,147 | 67 | 23.9 s | 44.3% | 12 | 4 | 2 | 6.3 | /?view=infra |
+| Giant blue ring is a streetlamp | PM | places | myth to break | 23 s | Wed 18:30 | 8,967 | 6,871 | 2,094 | 2 | 12.6 s | 39.4% | 14 | 5 | 5 | 8.2 | /visit/explore/ |
+| Turner Valley oil boom (flagship) | FLAGSHIP | history | surprising fact | 62 s | Wed 12:32 | 7,541 | 6,307 | 1,229 | 5 | 16.4 s | 56.6% | 5 | 6 | 1 | 4.6 | /visit/mountains/ |
+| Lougheed House was a blood donor clinic | PM | places | hidden past ('was once') | 22 s | Fri 18:30 | 7,093 | 5,626 | 1,431 | 36 | 7.1 s | 44.5% | 2 | 5 | 1 | 1.6 | /visit/explore/ |
+| What's left of the 1988 Olympics (flagship) | FLAGSHIP | places | surprising fact | 73 s | Sun 12:32 | 5,903 | 3,928 | 1,975 | – | 18.5 s | 36.2% | 1 | 5 | 2 | 0.6 | /visit/explore/ |
+| Calgary once had no wards (flagship) | FLAGSHIP | history | surprising fact | 74 s | Thu 12:46 | 3,809 | 2,209 | 1,581 | 19 | 14.4 s | 47.9% | 1 | 3 | 3 | 0.7 | /wards/ |
+| Water restrictions could lift | CIVIC | news | you/your line | 38 s | Fri 15:03 | 2,669 | 1,841 | 794 | 34 | 7.2 s | 55.8% | 0 | 2 | 2 | 0.0 | /news/<feeder main> |
+| Cavalry FC league history | CIVIC | news | headline/record | 43 s | Mon 15:04 | 2,519 | 478 | 2,025 | 16 | 12.4 s | 49.3% | 3 | 6 | 4 | 1.7 | /news/<cavalry> |
+| Prince's Island never named after a prince | PM | places | myth to break | 22 s | Mon 18:30 | 2,046 | 538 | 1,504 | 4 | 9.2 s | 42.0% | 23 | 7 | 1 | 18.0 | /visit/river/ |
+| Herald first printed in a tent | PM | history | hidden past ('was once') | 22 s | Tue 18:30 | 1,895 | 528 | 1,363 | 4 | 7.5 s | 47.9% | 1 | 5 | 1 | 0.9 | /visit/river/ |
+| Today in Calgary History: Nov 29, 1900 | HISTORY | history | question | 79 s | Sun 11:02 | 1,544 | 1,294 | 250 | – | 9.8 s | 73.8% | 0 | 1 | 0 | 0.0 | / (home) |
+| Budget debate: your property tax | CIVIC | money and bills | you/your line | 41 s | Wed 15:04 | 850 | 622 | 225 | 3 | 10.9 s | 68.9% | 0 | 0 | 1 | 0.0 | /news/<budget> |
+
+YouTube is still tiny (264 views, 0.1%). Best YouTube: the flood Short (62), the drive-in and Lougheed Shorts (35-36).
+
+### Medians (total views per video; IG 3-second skip rate)
+
+| Group | Videos | Median views | Median IG views | Median IG skip |
+|---|---|---|---|---|
+| **Topic:** growth (city limits, annexation) | 2 | 99,872 | 9,680 | 40% |
+| places | 7 | 8,967 | 2,041 | 42% |
+| history | 4 | 2,852 | 1,296 | 52% |
+| news | 2 | 2,594 | 1,410 | 53% |
+| money and bills | 1 | 850 | 225 | 69% |
+| **Hook:** place was different (map, 0b.2b) | 2 | 99,872 | 9,680 | 40% |
+| place with a twist | 2 | 20,637 | 2,913 | 46% |
+| hidden past ("was once") | 3 | 7,093 | 1,431 | 45% |
+| surprising fact | 3 | 5,903 | 1,581 | 48% |
+| myth to break | 2 | 5,507 | 1,799 | 41% |
+| headline/record | 1 | 2,519 | 2,025 | 49% |
+| you/your line | 2 | 1,760 | 510 | 62% |
+| question | 1 | 1,544 | 250 | 74% |
+| **Length:** >75 s | 3 | 16,600 | 2,147 | 44% |
+| ≤25 s | 6 | 8,030 | 1,773 | 43% |
+| 46-75 s | 4 | 6,722 | 1,778 | 47% |
+| 26-45 s | 3 | 2,519 | 794 | 56% |
+| **Time:** evening 17-19 | 6 | 8,030 | 1,773 | 43% |
+| midday 11-14 | 6 | 6,722 | 1,778 | 46% |
+| afternoon 14-17 | 4 | 2,594 | 1,410 | 53% |
+| **Slot:** FLAGSHIP | 6 | 12,071 | 2,061 | 45% |
+| PM (fun fact) | 6 | 8,030 | 1,773 | 43% |
+| CIVIC | 3 | 2,519 | 794 | 56% |
+| HISTORY | 1 | 1,544 | 250 | 74% |
+
+Small groups (1-3 videos) are a hint, not proof. The >75 s group is two flagship Shorts plus the History episode; the boundary Short (83 s) carries it.
+
+### Top 3 and bottom 3
+
+- **Top 3: "When Calgary became a city, this was all of it" (147,500), "Bowness was once its own town" (52,244), "This Calgary forest belongs in the mountains" (24,674).** What they share: a place every Calgarian knows shown as surprisingly small, different or out of place, said in one plain sentence that points at the picture; a map or real place at frame 0; and a reason to look for your own part of the city (both flagships linked /communities/). They had the longest watch (32 s, 21 s, 12 s), the lowest Instagram skips (35%, 46%, 48%) and the most Instagram shares per 1,000 reached (18.9, 17.5, 6.8, against 0-2 for most other videos). The boundary film alone took 131,959 Facebook views at Tuesday 17:30, and the page carried that lift into the rest of the week: Thursday's and Saturday's fun facts got 21,000 and 19,000 Facebook views.
+- **Bottom 3: the budget debate (850), Today in Calgary History Nov 29 (1,544), the Herald in a tent (1,895).** What they share: nothing to look at that viewers can place in their own city (a council meeting, an old newspaper page, a printing press), so no "where am I on this?" reason to keep watching; 0-1 shares each. The budget and History reels opened on a "your…" headline or a question (69% and 74% Instagram skip, the worst of the week). The Herald and Prince's Island fun facts both went out at 18:30, an hour after the week's two viral widescreen films (Bowness, the boundary), and got about 530 Facebook views each; the two that followed smaller 17:30 films got 5,600-6,900, and the two with no film in the hour before (Thursday, Saturday) got 19,000-21,000.
+
+### Findings in plain words
+
+1. **The "this was all of it" map hook is the best thing we have made.** Two growth maps made up 65% of the week's views. Every Calgarian looks for their own neighbourhood on it, so people watch to the end (32 s average on the boundary film) and send it on (237 Instagram shares).
+2. **Facebook woke up.** After the boundary film the page's ordinary posts jumped from hundreds to thousands of views (fun facts median 6,249 on Facebook this week vs 257 last week). Facebook is now where the views are; Instagram grew steadily (+68%).
+3. **Fun facts about a place you can picture still work** (forest, drive-in, blue ring, Lougheed House: 5,600-21,000 Facebook, 39-48% Instagram skip). Origin stories of institutions (the Herald) are the weakest fun facts.
+4. **Civic news is the weakest regular format again** (median 2,519, 56% skip), and money/bills is the worst topic (850; 69% skip): the "your property tax" headline over a City Hall picture did not hold anyone.
+5. **Widescreen films at 17:30 carry Facebook** (46,047; 131,959; 11,094; 5,083 views). The ward film went out at 16:30 instead and got 2,209.
+6. **The first Today in Calgary History episode (79 s, newspaper visuals, a question hook, home-page link) was the weakest Instagram reel of the week** (250 views, 74% skip). One episode is not proof; watch the next few.
+7. Comments are still low (47 all week, 17 on the boundary Short); shares and saves keep growing.
+
+### What to change (applied in PLAYBOOK 0b "What's working")
+
+- Make more "this was all of it" maps: one place everyone knows shown small, different or missing at frame 0, cumulative reveal, end on a two-sided question about the viewer's own area, link /communities/.
+- Fun facts: pick places people can picture (a park, a mall, a landmark, a house) with a hidden past or an out-of-place fact; avoid "the first X / oldest X" origin stories of institutions.
+- News and money: open on the thing viewers see (their street, their tap, their bill), never on City Hall or a "your…" headline over a meeting.
+- Keep widescreen films at 17:30 (not earlier).
+- Best times did not move: Facebook weekdays 10:00 then 12:00 (Wednesday 12:00 the strongest), 15:00-18:00 close behind; weekends 10:00, Sunday also 17:00-18:00. Instagram peaks 19:00-20:00 most days, Thursday and Friday also 16:00. Section 7's table was not changed.
+
+### For Hassan to decide (not changed: these touch rules outside "What's working")
+
+- **A "When did your neighbourhood join Calgary?" map series** (weekly, one area at a time, each linking its community page): the two growth maps were 65% of the week's views.
+- **Fun fact vs the 17:30 film:** fun facts posted an hour after a viral widescreen film got about 530 Facebook views, after a smaller film 5,600-6,900, and with no film the hour before 19,000-21,000. Moving the fun fact to 19:00-20:00 (Instagram's best hours) on flagship days would put 90+ minutes between them. Small sample (two per group), so worth a two-week test.
+- **Today in Calgary History** links to the home page (utm_campaign=today_in_history); rule 0b.5 asks for the most specific page. A history page or /visit/explore/ would match the other posts. Its 79 s length is also above the 15-25 s fun-fact band.
+- **Calgary Origins parts:** no parts went out this week (Ep 3 blocked by audit), so the 60-75 s parts test is still open.
+
+### Calendar swaps made this week
+
+- Dec 13 PM "Calgary's first hospital" → "Lake Bonavista: Calgary's lake was dug, not found (the city's first lake community)" (institutional "first" like the Herald reel; replacement is a place everyone knows with a twist).
+- Dec 26 PM "Calgary's oldest church" → "17th Avenue was once the Red Mile (2004 Flames playoff run)" (same reason). Both were checked against log.json and calendar.json for repeats; the daily run still applies the 7b topic test and the fact audit.
+
+---
+
 ## Week of Nov 16-22, 2026 (review run Nov 23, 2026)
 
 **Total: 39,912 views on 24 videos** (Facebook 14,759 · Instagram 24,755 · YouTube 398). Week before (Nov 9-15): 23,499 views on 30 videos, so **+16,413 (+70%) with fewer videos**. Without each week's biggest video: 31,984 vs 12,584 (about 2.5×). Median video: **963 views** (last week 319). Median Instagram 3-second skip: **49%** (last week 74.5%). Instagram + YouTube shares: 208 (last week 75); Instagram saves: 75.
