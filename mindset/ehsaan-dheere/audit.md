@@ -1,0 +1,4 @@
+# Check gate — independent agent (2 rounds), Dec 1 2026 (morning)
+Round 1: PROBLEMS — (1) n9 "This morning, hardest task first" not doable for viewers after noon → "Today, hardest task first... one block, phone away." (2) optional nit: leading "For" of q1 dropped without ellipsis → kept dropped (clause-initial conjunction; disclosed in quotes.md).
+Checked fine in round 1: q1 verbatim Marriott Ch. VIII apart from the marked mid-sentence cut; q2 verbatim; n6 fair "in essence" paraphrase of "always compelled to keep the knife in his hand"; n7 accurate (chapter on principalities obtained by wickedness; rule addressed to the usurper seizing a state; Agathocles, Oliverotto); "five hundred years ago" holds (1513); coach example and commentary not put in Machiavelli's mouth; tone non-harmful, cruelty explicitly rejected ("take the timing, never the cruelty"); structure complete; no banned stock phrases.
+Round 2: VERDICT: APPROVED. Quotes 34 of 181 words (18.8%).

@@ -1,0 +1,203 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 4.225
+},
+{
+"id": "sc2",
+"start": 4.225,
+"lines": [
+"n2"
+],
+"dur": 4.305
+},
+{
+"id": "sc3",
+"start": 8.53,
+"lines": [
+"n3"
+],
+"dur": 2.44
+},
+{
+"id": "sc4",
+"start": 10.97,
+"lines": [
+"n4"
+],
+"dur": 3.296
+},
+{
+"id": "sc5",
+"start": 14.266,
+"lines": [
+"n5"
+],
+"dur": 4.036
+},
+{
+"id": "sc6",
+"start": 18.302,
+"lines": [
+"q1"
+],
+"dur": 7.79
+},
+{
+"id": "sc7",
+"start": 26.092,
+"lines": [
+"n6"
+],
+"dur": 3.135
+},
+{
+"id": "sc8",
+"start": 29.227,
+"lines": [
+"n7"
+],
+"dur": 3.795
+},
+{
+"id": "sc9",
+"start": 33.022,
+"lines": [
+"q2"
+],
+"dur": 3.634
+},
+{
+"id": "sc10",
+"start": 36.656,
+"lines": [
+"n8"
+],
+"dur": 4.338
+},
+{
+"id": "sc11",
+"start": 40.994,
+"lines": [
+"n9"
+],
+"dur": 4.542
+},
+{
+"id": "sc12",
+"start": 45.536,
+"lines": [
+"n10"
+],
+"dur": 3.69
+},
+{
+"id": "sc13",
+"start": 49.226,
+"lines": [
+"n11"
+],
+"dur": 3.503
+},
+{
+"id": "sc14",
+"start": 52.729,
+"lines": [
+"n12"
+],
+"dur": 3.251
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 4.205,
+"kind": "N",
+"cap": "Two coaches. Same bad news. One loses the team... one keeps it."
+},
+"n2": {
+"start": 4.285,
+"dur": 4.275,
+"kind": "N",
+"cap": "Coach A must cut three players. One this week... one next week... one after that."
+},
+"n3": {
+"start": 8.59,
+"dur": 2.41,
+"kind": "N",
+"cap": "Practice becomes a waiting room. Who's next?"
+},
+"n4": {
+"start": 11.03,
+"dur": 3.266,
+"kind": "N",
+"cap": "Coach B makes every hard call on day one... face to face."
+},
+"n5": {
+"start": 14.326,
+"dur": 3.956,
+"kind": "N",
+"cap": "Then he rebuilds. A small win. Some praise. Every week."
+},
+"q1": {
+"start": 18.362,
+"dur": 7.76,
+"kind": "Q",
+"cap": "Machiavelli saw this five hundred years ago... \"injuries ought to be done all at one time\u2026 benefits ought to be given little by little, so that the flavour of them may last longer.\""
+},
+"n6": {
+"start": 26.152,
+"dur": 3.015,
+"kind": "N",
+"cap": "In essence... drag it out, and you're always holding the knife."
+},
+"n7": {
+"start": 29.287,
+"dur": 3.735,
+"kind": "N",
+"cap": "The uncomfortable part? He wrote this about men who seized power by crime."
+},
+"q2": {
+"start": 33.082,
+"dur": 3.604,
+"kind": "Q",
+"cap": "Even he judged... \"such methods may gain empire, but not glory.\""
+},
+"n8": {
+"start": 36.716,
+"dur": 4.258,
+"kind": "N",
+"cap": "So take the timing, never the cruelty. Hard news once. Good things often."
+},
+"n9": {
+"start": 41.054,
+"dur": 4.512,
+"kind": "N",
+"cap": "Try it on yourself. Today, hardest task first... one block, phone away."
+},
+"n10": {
+"start": 45.596,
+"dur": 3.66,
+"kind": "N",
+"cap": "Then spread out the rewards. A walk. A coffee. A call."
+},
+"n11": {
+"start": 49.286,
+"dur": 3.473,
+"kind": "N",
+"cap": "Coach A or Coach B... which one have you played for? Tell us below."
+},
+"n12": {
+"start": 52.789,
+"dur": 2.841,
+"kind": "N",
+"cap": "Follow Awazzzz... one hard thing, done once."
+}
+},
+"total": 55.98
+}
