@@ -1,0 +1,380 @@
+{
+ "date": "2026-11-30",
+ "published_at": "2026-11-30T23:37:03Z",
+ "articles": [
+  {
+   "title": "Water restrictions will stay into next week after a worker safety concern pauses feeder main refill",
+   "dek": "The City of Calgary says welding near a valve on the original Bearspaw feeder main must be finished before the pipe is refilled, pushing the end of outdoor water restrictions past this week.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary's water restrictions will not lift this week as the city had hoped. The City of Calgary said on Monday morning that it now expects to lift them next week, after an assessment found a possible risk to the safety of workers on the Bearspaw feeder main project [1]. News reports published the same day said the city had aimed to end the restrictions by late this week [2][4].",
+    "The plan had been to lift restrictions by temporarily putting the original feeder main back into service while the final steps are done on the new pipe. Crews refilled part of the original main over the weekend, but the refill was paused [1]. The city said some welding remains near a valve by the original feeder main. An early assessment found it was safe for workers to be near the valve while water flowed through the pipe, but if the valve had a problem while the pipe was full, worker safety could be seriously affected [1].",
+    "LiveWire Calgary reported that work near the valve, close to the Shaganappi pump station, had been planned to happen at the same time as the refill and will now be done one step after another, which lengthens the recharge of the line [2]. A Canadian Press report carried by the Calgary Journal described the welding as being on a section of new pipe; the city's own release places it by the original feeder main [3][1].",
+    "Michael Thompson, the water utility's chief operating officer, said the new pipe is not affected and remains on track to go into service in December [1][2]. Mayor Jeromy Farkas said in a statement reported by LiveWire that \"no construction deadline is worth risking someone's safety\" [2]. Neither the city nor the news reports gave an exact date for lifting the restrictions [1][2][3].",
+    "Water use has stayed in the city's green zone. The city reported 478 million litres used on Saturday, below its daily target of 500 million litres, and said Sunday's use, which included some filling for pipe pressure testing, was also in the green zone [1]. The Bearspaw South Feeder Main supplies treated water to more than half of Calgary residents and has ruptured twice in the last two years [3].",
+    "Other work continues along the route. On Parkdale Boulevard, paving and curb restoration are under way, and if work stays on schedule current lane closures will be removed this week, followed by about a week of single-lane closures from 9 a.m. to 3 p.m. while medians are rebuilt [1]. Crews at 89 Street and 33 Avenue N.W. are preparing to fill and pressure-test the new pipe, paving at 83 Street and 33 Avenue N.W. is expected later this week, and flushing of the new pipe begins this week in Bowness, Montgomery and Parkdale [1]. The city also said separate repairs to the Edgemont feeder main were nearly complete, with that line expected back in service on Monday [1].",
+    "Residents are still asked to save water indoors: keep showers to about three minutes, flush toilets only when needed, and run dishwashers and washing machines only with full loads [1][3]."
+   ],
+   "key_facts": [
+    "Restrictions now expected to lift next week, not this week",
+    "Refill of the original feeder main paused until welding near a valve is done",
+    "478 million litres used Saturday, under the 500-million-litre target",
+    "New feeder main still on track for December"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "Bearspaw Water Treatment Plant Calgary",
+   "communities": [
+    "Bowness",
+    "Montgomery",
+    "Parkdale",
+    "Edgemont"
+   ],
+   "charts": [
+    {
+     "title": "Saturday water use against the daily target",
+     "kind": "bar",
+     "labels": [
+      "Used Saturday, Nov. 28",
+      "Daily target"
+     ],
+     "series": [
+      {
+       "name": "Million litres",
+       "values": [
+        478,
+        500
+       ]
+      }
+     ],
+     "unit": "million litres",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary water restrictions expected to remain in place until next week",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Safety issue prompts delay to end of Calgary water restrictions",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/11/30/safety-issue-prompts-delay-to-end-of-calgary-water-restrictions/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Calgary water restrictions extended by a week for welding work on feeder main",
+     "outlet": "Calgary Journal (The Canadian Press)",
+     "url": "https://calgaryjournal.ca/2026/11/30/calgary-water-restrictions-extended-by-a-week-for-welding-work-on-feeder-main/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Calgary water restrictions won't lift until next week after safety issue identified",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-water-restrictions-wont-lift-until-next-week-after-safety-issue-identified/",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-30-water-restrictions-will-stay-into-next-week-after-a-worker-safety-conc",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 520
+  },
+  {
+   "title": "Tourism Calgary and Parks Foundation face proposed grant cuts as budget hearing nears its end",
+   "dek": "Civic partner grants would rise 26 per cent by 2030 under the proposed budget, but two partners would end the four years with less than they get now.",
+   "section": "City Hall",
+   "updated_from": "2026-11-26-civic-partners-make-their-case-as-councillors-look-for-savings-in-163-",
+   "body": [
+    "Calgary city council's public hearing on the proposed 2027-2030 budget was expected to wrap up on Monday, after a second week in which council heard from the city's civic partners, LiveWire Calgary reported [1]. The proposed budget includes a 15 per cent increase in property tax revenue as well as higher water and waste and recycling rates. Once submissions end, councillors will question the city's business units and then debate amendments; at last count, up to 212 amendments could come forward before a final vote [1].",
+    "Calgary has 21 civic partners, a group of non-profits, boards and city-owned subsidiaries that receive significant city funding [1]. City figures cited by LiveWire show operating grants to the group of $151.4 million approved for 2026, rising under the proposal to $152.0 million in 2027, $178.4 million in 2028, $186.1 million in 2029 and $190.7 million in 2030, an increase of about 26 per cent. The 2027-2030 amounts still need council approval [1].",
+    "Two partners would see cuts that are not restored by the end of the cycle [1]. Tourism Calgary's grant would fall from $8.3 million in 2026 to $7.3 million in 2027 and reach $7.8 million by 2030, still below this year's level. Parks Foundation Calgary's operating grant of about $600,000 would be cut by roughly $400,000, according to the article; the accompanying table shows slightly different rounded figures [1]. Calgary Arts Development and Platform Calgary would each lose $500,000 in 2027 and have the money restored by 2028 [1]. The largest proposed increases by 2030 go to the Calgary Public Library, from $65.4 million to $79.2 million, and Calgary Economic Development, from $12.3 million to $19.0 million [1].",
+    "Tourism Calgary president and CEO Alisha Reynolds told council the organization's event attraction fund has not grown since 2022 [1]. Parks Foundation Calgary CEO Cynthia Watson said the foundation raised $19.5 million as of Oct. 31, up from $13.9 million, and brings in $7.92 for every city dollar [1].",
+    "Ward 12 Coun. Mike Jamieson said return on investment will be a factor in council's decisions and that he has heard the idea of tiering partner funding [1]. Mayor Jeromy Farkas, who has said he wants the property tax increase brought down to single digits, said now is the wrong time to pull back on civic partner investment, citing returns of between five and 20 dollars for each dollar spent [1]. No vote on the civic partner grants had been held as of the report [1]."
+   ],
+   "key_facts": [
+    "Civic partner grants: $151.4M in 2026, proposed $190.7M by 2030",
+    "Tourism Calgary and Parks Foundation Calgary cut without full restoration",
+    "Up to 212 budget amendments may be debated",
+    "Proposed budget includes a 15% property tax revenue increase"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Arts and culture",
+    "Parks and recreation"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "wards": [
+    12
+   ],
+   "charts": [
+    {
+     "title": "Proposed city operating grants to civic partners",
+     "kind": "line",
+     "labels": [
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Grants",
+       "values": [
+        151.4,
+        152.0,
+        178.4,
+        186.1,
+        190.7
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    },
+    {
+     "title": "Tourism Calgary operating grant",
+     "kind": "bar",
+     "labels": [
+      "2026",
+      "2027",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Grant",
+       "values": [
+        8.3,
+        7.3,
+        7.8
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary Civic Partners are under the microscope as city council churns through budget",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/11/29/calgary-civic-partners-city-council-budget/",
+     "published": "2026-11-29"
+    }
+   ],
+   "id": "2026-11-30-tourism-calgary-and-parks-foundation-face-proposed-grant-cuts-as-budge",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 412
+  },
+  {
+   "title": "Calgary's week ahead looks mild and dry, with highs above freezing most days",
+   "dek": "Environment Canada's extended forecast calls for sunshine and daytime highs between 1 C and 7 C from Wednesday to Sunday, well above seasonal normals.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary is in for a run of mild, mostly sunny weather this week, according to Environment and Climate Change Canada's extended forecast for southern Alberta issued early Monday [1].",
+    "Tuesday night is expected to be clear with a low of minus 5 C. Wednesday brings sunshine and a high of 5 C, followed by a clear night with a low near plus 1 C [1]. Thursday is forecast to be a mix of sun and cloud with a high of 3 C, before cloudy periods and a low of minus 5 C Thursday night [1].",
+    "Friday is expected to be another mix of sun and cloud, with a high of 1 C and a clear overnight low of minus 2 C [1]. The weekend looks sunny: a high of 5 C on Saturday, a low of minus 4 C Saturday night and a high of 7 C on Sunday [1].",
+    "Those temperatures are well above normal for early December. The forecast lists the seasonal normals for Calgary as a low of minus 12 C and a high of 0 C [1]. The bulletin does not call for precipitation or strong wind in the city over the period, and it lists no weather warnings for Calgary [1]. Windy conditions were forecast Tuesday night farther south, in the Lethbridge and Crowsnest Pass areas, while flurries and mixed rain and snow were in the outlook for the Jasper area [1].",
+    "The dry stretch comes as outdoor water restrictions remain in place in the city. Forecasts can change, and the bulletin is updated regularly [1]."
+   ],
+   "key_facts": [
+    "Highs of 1 C to 7 C forecast from Wednesday to Sunday",
+    "Sunday's forecast high of 7 C is the warmest of the week",
+    "Seasonal normals: high 0 C, low -12 C",
+    "No precipitation or warnings in the Calgary forecast"
+   ],
+   "topics": [
+    "Weather"
+   ],
+   "image_query": "Calgary skyline winter",
+   "charts": [
+    {
+     "title": "Forecast daytime highs this week",
+     "kind": "bar",
+     "labels": [
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+     ],
+     "series": [
+      {
+       "name": "High",
+       "values": [
+        5,
+        3,
+        1,
+        5,
+        7
+       ]
+      },
+      {
+       "name": "Normal high",
+       "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Extended forecast for southern Alberta and the Mountain Parks (FPCN53 CWWG)",
+     "outlet": "Environment and Climate Change Canada",
+     "url": "https://www.weather.gc.ca/forecast/public_bulletins_e.html?Bulletin=fpcn53.cwwg",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-30-calgary-s-week-ahead-looks-mild-and-dry-with-highs-above-freezing-most",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 261
+  },
+  {
+   "title": "After Calgary meeting, Smith pitches provincial sovereignty within Canada and says abortion review covers late-term cases",
+   "dek": "Premier Danielle Smith said Monday the only abortion review under way concerns rare third-trimester procedures, after a minister's comments at the UCP annual meeting in Calgary drew attention.",
+   "section": "Alberta and Canada",
+   "updated_from": "2026-11-28-smith-tells-ucp-members-the-party-could-fracture-and-lose-government-a",
+   "body": [
+    "Premier Danielle Smith said on Monday that she will campaign in the next provincial election on what she called provincial sovereignty within a united Canada, two days after addressing United Conservative Party members at their annual general meeting in Calgary [1]. Speaking to reporters at an Edmonton Chamber of Commerce event, Smith said there are ways to keep the federal government within its own jurisdiction [1].",
+    "At the Calgary meeting on Saturday, Smith told roughly 8,500 party members that a split among conservatives would hand power to the Opposition NDP, and the response in the room was divided, according to a Canadian Press report [2]. It was the first such gathering since Albertans voted to remain in Canada in a referendum last month [2][1]. Separatist candidates did not win control of the party board, and separatist leader Jeffrey Rath, whose UCP membership was revoked before the meeting, has announced a new party [1]. Members also approved a call for the government and publicly funded agencies to stop offering Indigenous land acknowledgments [2]. Alberta NDP Leader Naheed Nenshi said the UCP caucus is divided [1].",
+    "Smith also addressed comments made over the weekend by Adriana LaGrange, the minister of hospital and surgical health services, who told party members a review of abortion was under way and noted that access is legally protected under federal law [1]. Smith said on Monday that LaGrange is looking into concerns about late-term abortions, which are rare and occur in the third trimester, and that this is the only review [1]. LaGrange later said the government wanted to reassure the public that such procedures are rare; she did not say whether access could change depending on what the review finds [1]. The reports did not include figures on how many such procedures take place in Alberta [1].",
+    "Smith also said the province is working with Ottawa on a list of occupations, mainly in health care and the trades, for hiring workers from abroad [1]."
+   ],
+   "key_facts": [
+    "Smith says she will run on provincial sovereignty within a united Canada",
+    "About 8,500 members attended the UCP meeting in Calgary",
+    "Smith says the only abortion review concerns rare third-trimester cases",
+    "Province working with Ottawa on a list of in-demand occupations"
+   ],
+   "topics": [
+    "Provincial",
+    "Health",
+    "Elections",
+    "Indigenous"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "sources": [
+    {
+     "title": "Alberta Premier Smith pushes for unity, clarifies health minister's abortion comments",
+     "outlet": "Edmonton Journal via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/alberta-premier-smith-pushes-unity-221011490.html",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Alberta's Smith warns party split will hand power to NDP, meets with divided response",
+     "outlet": "The Canadian Press via Turtle Island News",
+     "url": "https://theturtleislandnews.com/index.php/2026/11/30/albertas-smith-warns-party-split-will-hand-power-to-ndp-meets-with-divided-response/",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-30-after-calgary-meeting-smith-pitches-provincial-sovereignty-within-cana",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 328
+  },
+  {
+   "title": "Police seize $16,500 and five phones after finding a man asleep in a running van in East Village",
+   "dek": "A 25-year-old man from Cranbrook, B.C., is charged with possessing an identity document not in his name.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police have charged a man after officers found about $16,500 in cash, five cellphones and identification and financial cards belonging to other people during a stop in East Village, the Calgary Police Service said on Monday [1].",
+    "Police said that at about 7:45 a.m. on Saturday, Nov. 21, officers on proactive patrol near Third Street and Sixth Avenue S.E. saw a running vehicle with a person who appeared to be asleep behind the wheel [1]. According to police, the driver first gave false identification and could not show proof of insurance, then provided his own identification. Officers found he was driving on a suspended licence and was the subject of an outstanding warrant from the Canada Border Services Agency [1].",
+    "Officers seized about $16,500 in Canadian currency, five cellphones, several identification documents and financial cards that were not in the driver's name, and a Dodge Caravan [1].",
+    "A 25-year-old man from Cranbrook, B.C., is charged with one count of possession of an identity document not in his name. He is scheduled to appear in court on Wednesday, Feb. 3, 2027 [1]. The charge has not been proven in court.",
+    "Police said the investigation is continuing and asked anyone with information to call the non-emergency line at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "About $16,500 cash, five phones and others' ID and cards seized",
+    "Stop happened Nov. 21 near Third Street and Sixth Avenue S.E.",
+    "One charge of possessing an identity document not in his name",
+    "Court date Feb. 3, 2027"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary Police Service car",
+   "communities": [
+    "East Village"
+   ],
+   "location": {
+    "lat": 51.0447,
+    "lon": -114.0525,
+    "label": "Third Street and Sixth Avenue S.E., East Village"
+   },
+   "sources": [
+    {
+     "title": "Police charge man and seize $16,500 in cash",
+     "outlet": "Calgary Police Service (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/police-charge-man-and-seize-16500-in-cash",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-30-police-seize-16-500-and-five-phones-after-finding-a-man-asleep-in-a-ru",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 209
+  },
+  {
+   "title": "CTrain collision blocks 20 Avenue N.E. as feeder main work shifts lanes on Parkdale Boulevard",
+   "dek": "A crash between a vehicle and a Blue Line train snarled northeast traffic Monday morning, while water main crews prepare new lane changes in the northwest.",
+   "section": "Transit and roads",
+   "body": [
+    "Traffic was blocked on 20 Avenue N.E. on Monday morning after a collision between a vehicle and a Blue Line CTrain, CTV News reported [1]. The report, published shortly before 7 a.m. Calgary time, said the train was left blocking vehicles in the area. Details on injuries and the exact location of the crash were not available in the report [1].",
+    "In the northwest, drivers will see changes this week tied to the Bearspaw feeder main project. The City of Calgary said paving and curb restoration are continuing on Parkdale Boulevard and, if work stays on schedule, the current lane closures will be removed this week [2]. For about a week after that, the city plans temporary single-lane closures between 9 a.m. and 3 p.m. while medians are restored [2].",
+    "Surface restoration is also continuing at 83 Street and 33 Avenue N.W., with paving expected later this week, and crews at 89 Street and 33 Avenue N.W. are getting ready to fill and pressure-test the new pipe [2]. Starting this week, crews will flush the new pipe in Bowness, Montgomery and Parkdale, which the city said may cause minor traffic disruption [2]."
+   ],
+   "key_facts": [
+    "Vehicle and Blue Line CTrain collided on 20 Avenue N.E. Monday morning",
+    "Parkdale Boulevard lane closures expected to lift this week",
+    "Then about a week of 9 a.m.-3 p.m. single-lane closures",
+    "Pipe flushing in Bowness, Montgomery and Parkdale"
+   ],
+   "topics": [
+    "Transit",
+    "Roads and traffic",
+    "Water"
+   ],
+   "image_query": "Calgary CTrain",
+   "communities": [
+    "Parkdale",
+    "Bowness",
+    "Montgomery"
+   ],
+   "sources": [
+    {
+     "title": "Traffic incident leaves CTrain blocking vehicles in the northeast",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/traffic-incident-leaves-ctrain-blocking-vehicles-in-the-northeast/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Calgary water restrictions expected to remain in place until next week",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-11-30-ctrain-collision-blocks-20-avenue-n-e-as-feeder-main-work-shifts-lanes",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T23:37:03Z",
+   "words": 192
+  }
+ ]
+}
