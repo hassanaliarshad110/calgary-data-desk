@@ -1,0 +1,18 @@
+| # | Claim | Source URL |
+|---|---|---|
+| 1 | According to Shi'i sources (al-Kulayni, al-Kafi vol. 1 p. 458; Ibn Shahrashub; al-Tabrisi), Lady Fatima was born on 20 Jumada II, five years after the bi'tha (popular Shia opinion) | https://en.wikishia.net/view/Fatima |
+| 2 | Historians agree she was born in Makkah, in the house of Lady Khadija | https://en.wikishia.net/view/Fatima |
+| 3 | Al-Shaykh al-Mufid (Masar al-shari'a) and al-Kaf'ami put her birth in the 2nd year after the bi'tha | https://en.wikishia.net/view/Fatima |
+| 4 | The popular opinion among Sunni scholars is five years before the bi'tha (cited to al-Baladhuri, Ansab al-ashraf; Ibn Sa'd, al-Tabaqat al-kubra) | https://en.wikishia.net/view/Fatima |
+| 5 | After the death of the Prophet's son ('Abdullah, or in some traditions Qasim) a disbeliever called him abtar; most famous opinion: al-'As ibn Wa'il al-Sahmi. Abtar = one without progeny/offspring | https://al-islam.org/node/166140 ; https://en.wikishia.net/view/Al-Kawthar |
+| 6 | For Shiite exegetes, al-Kawthar refers to Lady Fatima, revealed in response to al-'As b. Wa'il: God will give the Prophet many children through his daughter Fatima | https://en.wikishia.net/view/Al-Kawthar |
+| 7 | Many commentators see her as the referent (misdaq) of al-Kawthar ("Some exegetes ... view this continuation of the Prophet's lineage through Fatima as a referent for al-Kawthar"; Kawthar is one of her epithets) | https://en.wikishia.net/view/Fatima ; https://en.wikishia.net/view/Al-Kawthar |
+| 8 | Fakhr al-Din al-Razi (Sunni exegete), al-Tafsir al-Kabir: one meaning is that Allah gave the Prophet offspring which will be everlasting; and "How many of the Ahl al-Bayt have been killed, yet the world is still populated with them / full of them" | https://al-islam.org/node/166140 ; https://al-islam.org/node/12659 |
+| 9 | Al-Hasan, al-Husayn, Zaynab and Umm Kulthum are the children of Ali and Fatima (Shi'i and Sunni sources); the Imamate is from her lineage; kunya Umm al-A'imma (mother of the Imams) | https://en.wikishia.net/view/Fatima |
+| 10 | Sunan Abi Dawud 5217 (Kitab al-Adab), from Umm al-Mu'minin Aisha: when Fatima came to him, he got up to welcome her, took her by the hand, kissed her and made her sit where he was sitting; and when he came to her she did the same for him | https://sunnah.com/abudawud:5217 |
+| 11 | In Iran her birthday, 20 Jumada II, is celebrated as Women's and Mother's Day; people honour their mothers, grandmothers, wives and sisters and give them gifts | https://en.wikishia.net/view/Fatima ; https://www.tasnimnews.ir/en/news/2016/03/30/1036109/iranians-celebrating-birth-anniversary-of-hazrat-fatemeh-zahra-sa/amp |
+| 12 | Hook/close: "a daughter whom many commentators call the misdaq of Kawthar, born on this day"; "a taunt: abtar; Allah's answer: Kawthar" summarise claims 1, 5-7 | — |
+| 13 | Teaser: tomorrow's Topic 1 is "Bibi Fatima as a daughter" (hook: "When her father came home hurt, a little girl cleaned his wounds"), phrased as a question | calendar |
+Note: Urdu names the Prophet «اللہ کے نبی» per the channel's rule. Today, 30 Nov 2026, is 20 Jumada II in the Gulf calendar (calendar sheet).
+Independent check: APPROVED in round 2 (round 1 fixes: "many commentators" → "Shia commentators" in the hook; "in Makkah" dropped and the son's death / al-'As ibn Wa'il marked as the well-known report (مشہور روایت / في المشهور); unsourced "famous Sunni exegete" description of al-Razi removed; "and wrote in this regard").
+Pronunciation: lex_test winners added to lexicon.json (ur): تفسیرِ کبیر→تفسیر کبیر, امّ الائمہ→امّ ال آئمہ, یومِ خواتین/مادر→یوم خواتین/مادر; ur lines 4, 5, 7 re-voiced.
