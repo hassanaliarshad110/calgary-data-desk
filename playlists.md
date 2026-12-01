@@ -68,6 +68,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-27 · This Calgary Mansion Was Once a Blood Donor Clinic · YouTube: [Short](https://www.youtube.com/shorts/4L2L4ySPR6I) · Instagram: [reel](https://www.instagram.com/reel/DgQ-S2co8BB/) · Facebook: [reel](https://facebook.com/reel/1149128621443442)
 - [ ] 2026-11-28 · This Calgary Mall Was Once a Drive-In Movie Theatre · YouTube: [Short](https://www.youtube.com/shorts/7cPQKHwpeGM) · Instagram: [reel](https://www.instagram.com/reel/DgTjGT8zOTi/) · Facebook: [reel](https://facebook.com/reel/1355791356572616)
 - [ ] 2026-11-30 · Before It Was Little Italy, Calgary's Bridgeland Was Germantown · YouTube: [Short](https://www.youtube.com/shorts/Er9brEuzzkM) · Facebook: [reel](https://facebook.com/reel/1938077323829498) · Instagram: [reel](https://www.instagram.com/reel/DgYstGPtz7j/)
+- [ ] 2026-12-01 · This Calgary Neighbourhood Was Once a French Village · (scheduled for 19:30, not published yet)
 
 ## Calgary News Explained
 
