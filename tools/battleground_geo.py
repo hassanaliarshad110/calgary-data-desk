@@ -103,7 +103,7 @@ def feature_path(geom):
             if n == 0 and a > big:
                 big = a
                 cen = centroid([proj(*p[:2]) for p in ring])
-    return ''.join(parts), cen
+    return ''.join(parts), cen, round(big)
 
 
 # Alberta 10-TM (NAD83 / GRS80, central meridian 115 W, scale 0.9992); the audit's files are shifted by a constant
@@ -141,8 +141,8 @@ def build(path, key):
     for f in g['features']:
         name = f['properties'][key]
         name = RENAMED.get(name, name)
-        d, c = feature_path(f['geometry'])
-        out[name] = {'d': d, 'c': c}
+        d, c, a = feature_path(f['geometry'])
+        out[name] = {'d': d, 'c': c, 'a': a}          # path, label point, area of the main part (map units squared)
     return out
 
 
