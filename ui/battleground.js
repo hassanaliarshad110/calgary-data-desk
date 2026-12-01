@@ -376,7 +376,7 @@ function bgStyle() {
 @keyframes bgBang{0%{transform:scale(1)}20%{transform:scale(1.06);box-shadow:0 0 0 6px rgba(242,179,61,.35)}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(242,179,61,0)}}
 .bgb-swing{padding:12px 4px 4px}
 .bgb-sl{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#7DD3FC;font-weight:600;margin-right:8px} .bgb-swing output{font-weight:700;color:#fff;font-size:14px;font-variant-numeric:tabular-nums}
-.bgs-wrap{position:relative;margin:14px 0 4px;height:28px}
+.bgs-wrap{position:relative;margin:24px 0 4px;height:28px}
 .bgs-wrap input{width:100%;margin:0;position:relative;z-index:2;accent-color:#f2b33d;height:28px;background:transparent}
 .bgs-zero{position:absolute;left:50%;top:2px;bottom:2px;width:2px;background:#475569;transform:translateX(-1px)}
 .bgs-tick{position:absolute;top:-6px;width:2px;height:40px;background:#f2b33d;transform:translateX(-1px);z-index:1}
