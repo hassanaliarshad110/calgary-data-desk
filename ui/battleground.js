@@ -12,8 +12,8 @@ const BG_COL = { UCP: '#3B82F6', NDP: '#F59E0B' };
 const bgCol = p => BG_COL[p] || '#94A3B8';
 // the map: three solid shades per party by the size of the lead at the chosen swing (no transparency, so it stays
 // clear on any background), and a striped overlay on seats that have changed hands
-const BG_SHADE = { UCP: ['#1D4ED8', '#3B82F6', '#93C5FD'], NDP: ['#C2410C', '#F59E0B', '#FDE68A'] };
-const BG_BANDS = [[15, 'safe', '15 points or more'], [5, 'likely', '5 to 15 points'], [0, 'close', 'under 5 points']];
+const BG_SHADE = { UCP: ['#1D4ED8', '#3B82F6', '#7FB5F5'], NDP: ['#C2410C', '#F59E0B', '#F5D36B'] };
+const BG_BANDS = [[15, 'big', '15 points or more'], [5, 'mid', '5 to 15 points'], [0, 'small', 'under 5 points']];
 const bgShade = (l, m) => { const a = Math.abs(m), i = a >= 15 ? 0 : a >= 5 ? 1 : 2; return l === 'Tie' ? '#CBD5E1' : (BG_SHADE[l] || BG_SHADE.UCP)[i]; };
 
 async function bgLoad() {
@@ -119,7 +119,7 @@ function bgSwingText(s) {
 // the equal-seat view: one hexagon per division (tools/battleground_geo.py places them)
 const bgHexD = (c, r) => 'M' + [0, 1, 2, 3, 4, 5].map(i => { const a = Math.PI / 180 * (60 * i - 30); return `${Math.round(c[0] + r * Math.cos(a))} ${Math.round(c[1] + r * Math.sin(a))}`; }).join('L') + 'Z';
 const bgView = z => { if (z !== 'seats') return GEO.views[z]; const S = GEO.seats && GEO.seats[bgMap]; if (!S) return GEO.views.alberta;
-  const v = S.view, m = S.r * 5; return [v[0] - m, v[1], v[2] + 2 * m, v[3]]; };   // room beside the shape for the city names
+  const v = S.view, m = S.r * 7.5, t = S.r * 2; return [v[0] - m, v[1] - t, v[2] + 2 * m, v[3] + t]; };   // room beside the shape for the city names
 const bgShapeD = name => { if (!GEO) return ''; if (bgZoom === 'seats') { const S = GEO.seats && GEO.seats[bgMap]; return S && S.cells[name] ? bgHexD(S.cells[name], S.r) : ''; }
   const g = GEO.maps[bgMap] && GEO.maps[bgMap][name]; return g ? g.d : ''; };
 function bgBattle() {
@@ -137,13 +137,13 @@ function bgBattle() {
     // each city's seats outlined together, its name beside the shape at the cluster's height
     const vx = (i, c) => { const a = Math.PI / 180 * (60 * i - 30); return [Math.round(c[0] + S.r * 1.04 * Math.cos(a)), Math.round(c[1] + S.r * 1.04 * Math.sin(a))]; };
     cityL = ['Calgary', 'Edmonton'].map(city => { const cs = (M.rows || []).filter(r => r.region === city && S.cells[r.name]).map(r => S.cells[r.name]); if (!cs.length) return '';
-      const edges = new Map();
-      cs.forEach(c => { for (let i = 0; i < 6; i++) { const a = vx(i, c), b = vx((i + 1) % 6, c), k = [a, b].map(p => p.map(q => Math.round(q / 40)).join(',')).sort().join('|'); const e = edges.get(k); edges.set(k, e ? null : [a, b]); } });
-      const d = [...edges.values()].filter(Boolean).map(([a, b]) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`).join('');
-      const y = cs.reduce((a, c) => a + c[1], 0) / cs.length, xl = Math.min(...cs.map(c => c[0])), xr = Math.max(...cs.map(c => c[0]));
+      const sp = S.r * Math.sqrt(3) / 0.96, has = (x, y) => cs.some(q => Math.abs(q[0] - x) < sp * .25 && Math.abs(q[1] - y) < sp * .25);
+      let d = ''; cs.forEach(c => { for (let i = 0; i < 6; i++) { const t = Math.PI / 180 * 60 * i; if (has(c[0] + sp * Math.cos(t), c[1] + sp * Math.sin(t))) continue; const a = vx(i, c), b = vx((i + 1) % 6, c); d += `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`; } });
+      const y = cs.reduce((a, c) => a + c[1], 0) / cs.length, ry = cs.reduce((b, c) => Math.abs(c[1] - y) < Math.abs(b - y) ? c[1] : b, cs[0][1]);
+      const row = cs.filter(c => Math.abs(c[1] - ry) < S.r * .3), xl = Math.min(...row.map(c => c[0])), xr = Math.max(...row.map(c => c[0]));
       const left = city === 'Calgary', x = left ? S.view[0] - S.r * 0.6 : S.view[0] + S.view[2] + S.r * 0.6;
       const xe = left ? xl - S.r * 1.05 : xr + S.r * 1.05;
-      return `<path class="bgm-cityo" d="${d}"></path><path class="bgm-cityl" d="M${Math.round(x)} ${Math.round(y)}L${Math.round(xe)} ${Math.round(y)}"></path><text class="bgm-city" x="${Math.round(x)}" y="${Math.round(y)}" text-anchor="${left ? 'end' : 'start'}" dy="-0.45em">${city}</text>`; }).join('');
+      return `<path class="bgm-cityo" d="${d}"></path><path class="bgm-cityl" d="M${Math.round(x)} ${Math.round(ry)}L${Math.round(xe)} ${Math.round(ry)}"></path><text class="bgm-city" x="${Math.round(x)}" y="${Math.round(ry)}" text-anchor="${left ? 'end' : 'start'}" dy="-0.45em">${city}</text>`; }).join('');
   }
   const labels = (M.rows || []).filter(r => r.region !== 'Rest of Alberta').map(r => { const g = G[r.name]; if (!g || !g.c) return '';
     return `<text class="bgm-l" data-n="${esc(r.name)}" x="${g.c[0]}" y="${g.c[1]}">${esc(bgShort(r.name))}</text>`; }).join('');
@@ -154,18 +154,18 @@ function bgBattle() {
   return `<section class="el-cr span-12 bgb" id="bg-battle">
     <div class="el-cr-kicker">The race to ${maj} · ${esc(M.label)}</div>
     <h2 class="el-cr-title">Who reaches ${maj} first?</h2>
-    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Deeper colour means a safer lead; stripes mark seats that have changed hands. Choose a division on the map for its numbers.</div>
+    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Deeper colour means a bigger lead; stripes mark seats that have changed hands. Choose a division on the map for its numbers.</div>
     <div class="bgb-grid">
       <div class="bgb-mapcol">
         <div class="bgb-mapbar"><div class="seg small bgb-zoom" role="radiogroup" aria-label="Zoom">${zooms.map(([k, t]) => `<button type="button" role="radio" aria-checked="${k === bgZoom}" data-bgzoom="${k}">${t}</button>`).join('')}</div>
-          <div class="bgb-legend" aria-label="Key"><span class="bgl-row"><b>UCP</b>${BG_SHADE.UCP.map((c, i) => `<i style="background:${c}" title="UCP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-row"><b>NDP</b>${BG_SHADE.NDP.map((c, i) => `<i style="background:${c}" title="NDP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-txt">safe · likely · close</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
-        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" class="${bgZoom === 'seats' ? 'is-seats' : ''}" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division"><defs><pattern id="bgm-hatch" patternUnits="userSpaceOnUse" width="${bgZoom === 'alberta' ? 260 : 26}" height="${bgZoom === 'alberta' ? 260 : 26}" patternTransform="rotate(45)"><rect width="${bgZoom === 'alberta' ? 90 : 9}" height="${bgZoom === 'alberta' ? 260 : 26}" fill="#FFFFFF" fill-opacity=".55"></rect></pattern></defs><g class="bgm-geo"><path class="bgm-halo" d="${halo}"></path>${paths}<g class="bgm-hatches">${hatch}</g></g><g class="bgm-hex">${hexes}${hexH}${cityL}</g><path class="bgm-selo bgm-selo-o" d=""></path><path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' || bgZoom === 'seats' ? ' is-off' : ''}">${labels}</g></svg>
+          <div class="bgb-legend" aria-label="Key"><span class="bgl-row"><b>UCP</b>${BG_SHADE.UCP.map((c, i) => `<i style="background:${c}" title="UCP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-row"><b>NDP</b>${BG_SHADE.NDP.map((c, i) => `<i style="background:${c}" title="NDP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-txt">lead: 15+ pts · 5 to 15 · under 5</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
+        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" class="${bgZoom === 'seats' ? 'is-seats' : ''}" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division"><defs><pattern id="bgm-hatch" patternUnits="userSpaceOnUse" width="${bgZoom === 'alberta' ? 260 : 26}" height="${bgZoom === 'alberta' ? 260 : 26}" patternTransform="rotate(45)"><rect width="${bgZoom === 'alberta' ? 90 : 9}" height="${bgZoom === 'alberta' ? 260 : 26}" fill="#0F172A" fill-opacity=".5"></rect></pattern></defs><g class="bgm-geo"><path class="bgm-halo" d="${halo}"></path>${paths}<g class="bgm-hatches">${hatch}</g></g><g class="bgm-hex">${hexes}${hexH}${cityL}</g><path class="bgm-selo bgm-selo-o" d=""></path><path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' || bgZoom === 'seats' ? ' is-off' : ''}">${labels}</g></svg>
           <div class="bgb-score" aria-hidden="true"><span class="bgsc-u" style="--c:${BG_SHADE.UCP[1]}">UCP <b id="bgsc-UCP">0</b></span><span class="bgsc-n" style="--c:${BG_SHADE.NDP[1]}">NDP <b id="bgsc-NDP">0</b></span><span class="bgsc-m">${maj} to govern</span></div>
           <ol class="bgb-ticker" id="bgb-ticker" aria-live="polite"></ol>
           <div class="bgb-tip" id="bgb-tip" hidden></div>
 </div>
-          <div class="bgb-hint" data-for="alberta"${bgZoom === 'alberta' ? '' : ' hidden'}>The big rural divisions cover most of the land, but each holds about as many people as a city division. Choose “Seats, equal size” to see every division at the same size.</div>
-          <div class="bgb-hint" data-for="seats"${bgZoom === 'seats' ? '' : ' hidden'}>Every division drawn the same size, placed roughly where it is: one hexagon, one seat.</div>
+          <div class="bgb-hint" data-for="alberta"${bgZoom === 'alberta' ? '' : ' hidden'}>The big rural divisions cover most of the land, but each holds a broadly similar number of people to a city division. Choose “Seats, equal size” to see every division at the same size.</div>
+          <div class="bgb-hint" data-for="seats"${bgZoom === 'seats' ? '' : ' hidden'}>Every division drawn the same size: one hexagon, one seat. Neighbours stay together, but positions are approximate: Calgary and Edmonton hold more than half the seats, so they spread far beyond their place on a real map.</div>
         <div class="bgb-swing">
           <label for="bgb-range" class="bgb-sl">Swing</label><output id="bgb-out" for="bgb-range"></output>
           <div class="bgs-wrap"><input type="range" id="bgb-range" min="${-BG_MAX}" max="${BG_MAX}" step="0.05" value="${bgSwing}" aria-describedby="bgb-out">${tick}<i class="bgs-zero"></i></div>
@@ -228,7 +228,7 @@ function bgUpdate() {
     const flip = l !== r.leader && l !== 'Tie';
     p.classList.toggle('is-flip', flip);
     if (p.classList.contains('bgm-x') || !p.parentNode.closest('.bgm-hex')) svg.querySelectorAll(`.bgm-h[data-bgh="${CSS.escape(r.name)}"]`).forEach(h => h.setAttribute('display', flip ? 'inline' : 'none'));
-    if (was && was !== l && l !== 'Tie' && !p.classList.contains('bgm-x')) { flips.push([r.name, l]); }
+    if (was && was !== 'Tie' && was !== l && l !== 'Tie' && !p.classList.contains('bgm-x')) { flips.push([r.name, l]); }
     if (was && was !== l && l !== 'Tie') { p.classList.remove('is-pop'); void p.getBoundingClientRect(); p.classList.add('is-pop'); }
     p.dataset.lead = l;
     p.classList.toggle('is-sel', r.name === bgSeat); });
@@ -359,6 +359,7 @@ function bgWireBattle() {
   const strip = $('#bgb-strip');
   bgUpdate();
   bgLabelSize();
+  if (!window.__bgRz) { window.__bgRz = 1; window.addEventListener('resize', () => { clearTimeout(window.__bgRzT); window.__bgRzT = setTimeout(bgLabelSize, 200); }); }
   if (strip) strip.addEventListener('click', e => { const bs = strip.querySelectorAll('.bgb-blk'), bb = strip.getBoundingClientRect();
     const i = Math.max(0, Math.min(bs.length - 1, Math.floor((e.clientX - bb.left) / bb.width * bs.length))); if (bs[i]) bgPick(bs[i].dataset.bgm, true); });
 }
@@ -376,7 +377,7 @@ function bgStrategy() {
   const msgs = bgThread.map(m => `<div class="ea-msg ${m.who}">${m.who === 'you' ? esc(m.text) : (m.html || esc(m.text || ''))}</div>`).join('');
   return `<section class="card span-12 ea-chat" id="bg-strategy"><div class="card-head"><div><h2>Seat strategy${r ? `: ${esc(r.name)}` : ''}</h2><p class="card-sub">The arithmetic of the seat, and a strategy brief from the election analyst for any candidate or party: the same figures and rigour for everyone.</p></div></div>
     ${facts}
-    ${!r ? '' : bgLocked() ? `<div class="web-lock ea-lock"><h3>The election analyst needs its passcode</h3><p>Every figure here is open to everyone. Strategy briefs use the Election Analytics passcode: unlock it under Election Analytics. <b>To get a passcode, contact the developer.</b></p><button type="button" class="btn" data-elsub-go="analytics">Go to Election Analytics</button></div>`
+    ${!r ? '' : bgLocked() ? `<div class="web-lock ea-lock"><h3>The election analyst needs its passcode</h3><p>Every figure here is open to everyone. Strategy briefs use the Election Analytics passcode: unlock it under Election Analytics. <b>To get a passcode, contact Calgary Insight.</b></p><button type="button" class="btn" data-elsub-go="analytics">Go to Election Analytics</button></div>`
       : `<div class="ea-thread" id="bg-thread">${msgs || `<div class="ea-suggest">${sug.map(s => `<button type="button" class="chip" data-bgsug="${esc(s)}">${esc(s)}</button>`).join('')}</div>`}</div>
       <form class="ea-form" id="bg-form"><textarea id="bg-q" rows="2" placeholder="Ask about ${esc(r.name)}: holding it, winning it, turnout, who lives here…" aria-label="Question about this division"></textarea>
         <div class="ea-btns"><button class="btn primary" type="submit" ${bgBusy ? 'disabled' : ''}>${bgBusy ? 'Working…' : 'Ask'}</button></div></form>`}
@@ -417,7 +418,7 @@ function bgStyle() {
 .bgb .seg{background:rgba(255,255,255,.06);border:1px solid #2b4a72} .bgb .seg button{color:#CBD5E1;background:transparent} .bgb .seg button:hover{color:#fff} .bgb .seg button[aria-checked="true"]{background:#f2b33d;color:#0A1626}
 .bgb .btn{background:rgba(255,255,255,.07);color:#F1F5F9;border:1px solid #2b4a72} .bgb .btn:hover{background:rgba(255,255,255,.14)}
 .bgb-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#94A3B8} .bgb-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.bgb-legend .bgb-flip{background:repeating-linear-gradient(45deg,#EA8A0C 0 3px,#FCE7C2 3px 6px);border:1px solid #fff}
+.bgb-legend .bgb-flip{background:repeating-linear-gradient(45deg,#F59E0B 0 3px,#7A4F12 3px 6px);border:1px solid #fff}
 .bgl-row{display:inline-flex;align-items:center;gap:2px} .bgl-row b{font-size:11px;color:#CBD5E1;margin-right:4px;letter-spacing:.06em} .bgl-row i{margin-right:0!important;border-radius:2px!important} .bgl-txt{font-size:11px}
 .bgb-map{position:relative;height:540px;border-radius:14px;background:#0B1A30;border:1px solid #1E3A5F;overflow:hidden}
 .bgb-score{position:absolute;left:10px;top:10px;z-index:2;display:flex;gap:6px;align-items:center;pointer-events:none;font:700 12px/1 "Fira Sans",system-ui,sans-serif}
@@ -485,7 +486,7 @@ function bgStyle() {
 .bgb-blk{flex:1 1 0;min-width:0;border:0;padding:0;border-radius:3px;cursor:pointer;transition:background .3s,opacity .3s,transform .15s}
 .bgb-blk:hover,.bgb-blk:focus-visible{transform:scaleY(1.12);outline:none}
 .bgb-blk.is-cal{box-shadow:inset 0 -6px 0 rgba(255,255,255,.55)}
-.bgb-blk.is-flip{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.6) 0 2px,transparent 2px 6px)}
+.bgb-blk.is-flip{background-image:repeating-linear-gradient(45deg,rgba(15,23,42,.5) 0 2px,transparent 2px 6px)}
 .bgb-blk.is-sel{transform:scaleY(1.25);box-shadow:0 0 0 2px #fff}
 .bgb-mk{position:absolute;top:-8px;bottom:-8px;width:2px;background:#f2b33d;opacity:.8;pointer-events:none}
 .bgb-fl{position:absolute;top:-14px;bottom:-14px;width:4px;background:#fff;border-radius:2px;box-shadow:0 0 14px #fff;transform:translateX(-2px);transition:left .3s;pointer-events:none}
@@ -495,9 +496,9 @@ function bgStyle() {
 .bgb .link-btn{color:#7DD3FC}
 .bgb-src{margin:16px 0 0;font-size:11px;color:#94A3B8} .bgb-src a{color:#7DD3FC}
 .bgb-legend-cal{font-size:11px;color:#94A3B8}
-@media (max-width:900px){.bgb-grid{grid-template-columns:1fr}.bgb-map{height:440px}.bgb-cols{height:170px}.bgb-nums b{font-size:38px}}
-@media (max-width:600px){.bgb-map{height:400px}.bgb-score{font-size:11px}.bgb-score .bgsc-m{display:none}.bgb-ticker{top:auto;bottom:8px;right:8px;max-width:75%}.bgb-ticker li{font-size:11px;padding:4px 7px}.bgb-ticker li:nth-child(n+3){display:none}.bgb-next{grid-template-columns:1fr}.bgb-strip{height:40px;gap:1px}.bgb-blk{border-radius:1px}}
-@media (prefers-reduced-motion:reduce){.bgm-d.is-pop,.bgb-ticker li{animation:none}.bgb-fill,.bgb-fl,.bgm-d,.bgb-blk{transition:none}}`;
+@media (max-width:900px){.bgb-grid{grid-template-columns:minmax(0,1fr)}.bgb-map{height:440px}.bgb-cols{height:170px}.bgb-nums b{font-size:38px}}
+@media (max-width:600px){.bgb-map{height:400px}.bgb-score{font-size:11px}.bgb-score .bgsc-m{display:none}.bgb-ticker{top:auto;bottom:8px;right:8px;max-width:75%}.bgb-ticker li{font-size:11px;padding:4px 7px}.bgb-ticker li:nth-child(n+3){display:none}.bgs-btns{grid-template-columns:1fr 1fr}.bgs-btns .btn{white-space:normal}.bgs-btns [data-bgrun="0"]{grid-column:1/-1;grid-row:2}.bgb-next{grid-template-columns:1fr}.bgb-strip{height:40px;gap:1px}.bgb-blk{border-radius:1px}}
+@media (prefers-reduced-motion:reduce){.bgm-d.is-pop,.bgb-ticker li,#bgb-svg.is-fade{animation:none}.bgb-ticker li{transition:none}.bgb-fill,.bgb-fl,.bgm-d,.bgb-blk{transition:none}}`;
   document.head.appendChild(st);
 }
 
