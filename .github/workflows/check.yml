@@ -1,0 +1,24 @@
+name: Battleground check
+on:
+  push:
+    branches: [site-check-bg]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: election-battleground, path: app}
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q playwright requests && python -m playwright install --with-deps chromium
+      - run: cd app && python -c "import sys; sys.path[:0]=['web','.']; import build_site; build_site.page('../out')"
+      - run: python probe/probe/check.py out shots
+      - name: Push screenshots only
+        run: |
+          cd shots && git init -q && git checkout -q --orphan fetched-bg && git add -A
+          git -c user.name="Hassan Ali" -c user.email=hassanaliarshad110@users.noreply.github.com commit -qm "Battleground check"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" fetched-bg
