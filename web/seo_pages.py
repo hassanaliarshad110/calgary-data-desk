@@ -328,6 +328,7 @@ def build(out, data_dir, method='city_actual'):
     urls += police_page(out, updated)
     urls += pay_page(out, updated)
     urls += growth_page(out, updated)
+    urls += electoral_page(out, updated)
     urls += studies_index(out, updated)
 
     # the list the dashboard uses to link each community to its page, and for its "find your community" box
@@ -670,6 +671,13 @@ def _paras(t):
 
 # Every study and report published on the site, newest first: the Studies page (studies/) and the home page list these.
 STUDIES = [
+    {'path': 'studies/alberta-electoral-map/', 'kind': 'Independent study', 'date': 'December 1, 2026',
+     'title': "Alberta's new electoral map: what changes, for whom, and how it compares",
+     'blurb': 'The 91-seat map (Bill 40) beside the independent commission’s 89-seat map and the map now in force: the same 2023 votes on all three, '
+              'how far votes would have to move for a change of government, how equal the electoral divisions are, why Calgary is the battleground, '
+              'and how the map was made. With the short version and the data and scripts to check every figure.',
+     'extra': [('alberta-electoral-map-short-version.pdf', 'Short version (PDF)'), ('alberta-electoral-map-study.pdf', 'Full study (PDF)'),
+               ('alberta-electoral-map-data-and-scripts.zip', 'Data and scripts (ZIP)')]},
     {'path': 'studies/growth-or-spending/', 'kind': 'Independent study', 'date': 'November 13, 2026',
      'title': "Growth or Spending? Calgary's proposed 15% property tax increase",
      'blurb': 'Is the proposed increase about growth or about spending? The tax path against population and inflation, where the new money goes, '
@@ -715,7 +723,7 @@ def studies_index(out, updated):
     os.makedirs(os.path.join(out, 'studies'), exist_ok=True)
     with open(os.path.join(out, 'studies', 'index.html'), 'w', encoding='utf-8') as f:
         f.write(page('studies/', 'Studies and reports on Calgary | Calgary Insight',
-                     'In-depth studies of Calgary from public data: the proposed 15% tax increase, what Calgarians pay against other cities, police performance and the budget request, ageing sewers, and who Calgary’s 311 hears.',
+                     'In-depth studies of Calgary from public data: Alberta’s new electoral map, the proposed 15% tax increase, what Calgarians pay against other cities, police performance and the budget request, ageing sewers, and who Calgary’s 311 hears.',
                      [('Calgary Insight', ''), ('Studies', 'studies/')], body, ld, updated))
     return ['studies/']
 
@@ -819,6 +827,60 @@ def growth_page(out, updated):
     with open(os.path.join(out, path, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(page(path, "Growth or Spending? Calgary's proposed 15% property tax increase | Calgary Insight", desc,
                      [('Calgary Insight', ''), ('Studies', 'studies/'), ('Growth or Spending?', path)], '\n'.join(body), ld, updated, og_type='article'))
+    return [path]
+
+
+def electoral_page(out, updated):
+    """calgaryinsight.ca/studies/alberta-electoral-map/: Alberta's new 91-seat electoral map against the commission's map and
+    the map now in force, in brief, with the full study, the short version and the data and scripts beside it
+    (web/studies/alberta-electoral-map/, copied by build_site). The summary page follows the short version."""
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'studies', 'alberta-electoral-map', 'spec.json')
+    if not os.path.exists(here):
+        return []
+    with open(here, encoding='utf-8') as f:
+        r = json.load(f)
+    path = 'studies/alberta-electoral-map/'
+    pdf, short, data = 'alberta-electoral-map-study.pdf', 'alberta-electoral-map-short-version.pdf', 'alberta-electoral-map-data-and-scripts.zip'
+    video = os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ui', 'video', 'alberta-electoral-map.mp4'))
+    body = [f'<p class="kicker">Independent study · Calgary Insight · {e(r.get("date") or "")}</p>',
+            f'<h1>{e(r["title"])}</h1>', f'<p class="lead">{e(r.get("subtitle") or "")}</p>',
+            '<div class="facts"><h2>In short</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r.get('summary') or []) + '</ul></div>',
+            f'<div class="study-open"><a class="cta" href="{pdf}">Read the full study (PDF)</a>'
+            f'<p><a href="{short}">The short version (PDF, 10 pages)</a> · <a href="{data}">Data and scripts (ZIP)</a>'
+            + (' · <a href="#video">Watch the video</a>' if video else '') + ' · <a href="#s1">Read the summary on this page ↓</a></p></div>']
+    if video:
+        body.append('<h2 id="video">The study on video</h2>'
+                    '<video controls preload="none" playsinline poster="../../video/alberta-electoral-map.jpg" style="width:100%;max-width:960px;border-radius:12px">'
+                    '<source src="../../video/alberta-electoral-map.mp4" type="video/mp4">'
+                    'Your browser can’t play this video. <a href="../../video/alberta-electoral-map.mp4">Download it (MP4)</a>.</video>')
+    for i, sec in enumerate(r.get('sections') or [], 1):
+        body.append(f'<h2 id="s{i}">{i}. {e(sec.get("heading") or "")}</h2>{_paras(sec.get("text"))}')
+        for t in [v for v in sec.get('visuals') or [] if v.get('type') == 'table'][:3]:
+            body.append(f'<h3>{e(t.get("title") or "")}</h3><div class="wrap"><table><thead><tr>' + ''.join(f'<th>{e(c)}</th>' for c in t['columns'])
+                        + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{e(x)}</td>' for x in row) + '</tr>' for row in t['rows'][:15]) + '</tbody></table></div>')
+    if r.get('conclusion'):
+        body.append('<h2>Conclusion</h2>' + _paras(r['conclusion']))
+    if r.get('method'):
+        body.append('<h2>Method</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r['method']) + '</ul>')
+    if r.get('limitations'):
+        body.append('<h2>Limits</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r['limitations']) + '</ul>')
+    if r.get('data_sources'):
+        body.append('<h2>Data sources</h2><ul>' + ''.join(
+            (f'<li><a href="{e(x["url"])}">{e(x.get("name") or "")}</a>' if x.get('url') else f'<li>{e(x.get("name") or "")}')
+            + f', {e(x.get("publisher") or "")}</li>' for x in r['data_sources']) + '</ul>')
+    body += [f'<a class="cta" href="{pdf}">Read the full study (PDF)</a>',
+             '<p><a href="../../?view=elections">Election Data Centre</a> · <a href="../">All studies</a></p>',
+             '<p class="note">Independent, non-partisan analysis. Not affiliated with Elections Alberta, the Legislative Assembly of Alberta or any party. '
+             'Vote figures on the new maps are estimates until official boundary files are published. Corrections and responses: hello@calgaryinsight.ca.</p>']
+    ld = [{'@type': 'Report', 'name': r['title'], 'url': SITE + path, 'description': r.get('subtitle') or '', 'datePublished': '2026-12-01',
+           'spatialCoverage': {'@type': 'State', 'name': 'Alberta'},
+           'encoding': [{'@type': 'MediaObject', 'contentUrl': SITE + path + x, 'encodingFormat': 'application/pdf'} for x in (pdf, short)],
+           'publisher': {'@type': 'Organization', 'name': 'Calgary Insight', 'url': SITE}}]
+    desc = re.sub(r'[*]', '', ' '.join((r.get('summary') or [])[:2]))[:300]
+    os.makedirs(os.path.join(out, path), exist_ok=True)
+    with open(os.path.join(out, path, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(page(path, "Alberta's new electoral map: what changes, for whom, and how it compares | Calgary Insight", desc,
+                     [('Calgary Insight', ''), ('Studies', 'studies/'), ("Alberta's new electoral map", path)], '\n'.join(body), ld, updated, og_type='article'))
     return [path]
 
 

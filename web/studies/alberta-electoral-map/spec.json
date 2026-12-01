@@ -1,0 +1,583 @@
+{
+ "title": "Alberta's new electoral map: what changes, for whom, and how it compares",
+ "subtitle": "The 91-seat map (Bill 40) tested against the 2023 votes, population and Alberta's past maps, beside the independent commission's 89-seat map and the 87-seat map now in force",
+ "date": "December 1, 2026",
+ "summary": [
+  "Same 2023 votes: UCP 49, NDP 38 on the old map; **48-41** on the commission's map; **50-41** on the adopted map (estimates).",
+  "The swing the NDP needs for a majority rises from about **0.45** points on the commission's map to **3.81** on the adopted map (old map 2.46).",
+  "The NDP still wins a majority at an even vote on every map; on the adopted map it needs about 49.6% of the two-party vote, against 46% on the commission's.",
+  "Electoral divisions are less equal than on the commission's map (though more equal than the 2017 map now in force): 7.8% average distance from the average size against 5.8%, and 67 of 91 within 10% against 79 of 89.",
+  "Calgary's 28 electoral divisions hold enough people for 29.6 seats, and all seven of the province's closest seats are there.",
+  "Unusual, not unprecedented: a committee of MLAs drew the 1992 map; what is new is setting aside a completed independent map.",
+  "A legal challenge could rest on the numbers or on the process; how a court will rule is not predicted here."
+ ],
+ "sections": [
+  {
+   "heading": "The question, and the short answer",
+   "text": "Alberta's October 2027 election is set to be held on a new 91-seat map. It was drawn by a panel appointed through a committee of MLAs, after the Legislature set aside the 89-seat map recommended by its independent Electoral Boundaries Commission. This summary asks three things: does the new map change how votes turn into seats, are its electoral divisions as equal in population as the commission's, and how unusual was the way it was made? It describes the maps; it is not a forecast of the 2027 election.\n\n**The short answer.** Compared with the commission's map, the adopted map makes a change of government harder. On the 2023 votes the NDP would have needed a swing of about 0.45 points for a majority on the commission's map, and needs about 3.81 on the adopted map. Its electoral divisions are also less equal in population than the commission's, though more equal than the 2017 map now in force. But it does not lock either party out: the NDP still wins a majority at an even vote, and on some standard tests the adopted map is closer to neutral than the alternatives. The numbers cannot show intent, and the vote figures on the commission's and adopted maps are unofficial estimates.\n\nThis is a summary of a longer study, which sets out every test, table, source and limitation, together with the data and scripts to reproduce it and a ledger tracing each key claim to its evidence.\n\n**Version and review status.** Version 1.0.2, December 1, 2026; data to November 26, 2026. The study has been checked in repeated internal audits. These checks test arithmetic, internal consistency and agreement with the study's own sources; they are not independent validation of its methods or conclusions. No person outside Calgary Insight has reviewed it yet, including independent experts in election methods or Alberta constitutional law; those reviews are invited and will be published with the next version. Corrections can be reported through calgaryinsight.ca and are made in dated new versions.",
+   "visuals": []
+  },
+  {
+   "heading": "What happened",
+   "text": "Alberta's maps have been drawn by independent commissions since 1995. The 2025-26 commission, chaired by a cabinet appointee with two members nominated by the Premier and two by the Leader of the Opposition, held two rounds of hearings and received 1,345 written submissions. It recommended 89 electoral divisions, by 3 votes to 2: the chair and the Opposition's nominees in the majority, the Premier's nominees dissenting. The Legislature set the report aside by a motion (Motion 37), and a five-member panel drew a 91-seat map in 135 days, without public hearings, also by 3 votes to 2: this time the chair and the Premier's nominees formed the majority.\n\nThe panel was told to keep as much of the commission's map as it could. By population match it kept 58 electoral divisions, redrew 31 and restored 2, and gave a reason for each change; 11 of the changes had only its majority's support. The commission's own chair had suggested 91 seats as a fallback, though he said it should not affect electoral divisions in Airdrie or south of it. Alberta's law lets the Legislature approve a commission's map with changes. Calgary and Edmonton get the same 49 seats on both new maps.",
+   "visuals": [
+    {
+     "type": "table",
+     "title": "Timeline",
+     "columns": [
+      "Date",
+      "Event"
+     ],
+     "rows": [
+      [
+       "2024",
+       "Law raises the number of seats from 87 to 89"
+      ],
+      [
+       "March 2025",
+       "Electoral Boundaries Commission begins work"
+      ],
+      [
+       "March 23, 2026",
+       "Commission final report: 89 electoral divisions (split 3-2)"
+      ],
+      [
+       "April 2026",
+       "Motion 37 sets the report aside and sets up an advisory panel"
+      ],
+      [
+       "June 2026",
+       "Panel appointed"
+      ],
+      [
+       "October 22, 2026",
+       "Panel report: 91 electoral divisions (split 3-2)"
+      ],
+      [
+       "November 25, 2026",
+       "Bill 40 passes third reading, 44-36; royal assent, the formal final step, was pending at our cutoff"
+      ],
+      [
+       "November 26, 2026",
+       "The NDP announces a court challenge"
+      ],
+      [
+       "October 18, 2027",
+       "Scheduled provincial election"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Same votes, three maps",
+   "text": "Electoral divisions that did not exist in 2023 can still be tested: each polling station's 2023 result is placed in the new electoral division it falls in. Those recounts are by Kyle J. Hutton, from the published map images, because official boundary files have not been released; they are estimates. Their totals are within 0.4% of the official count, and the parties' shares are unchanged: the UCP has 54.4% of the two-party vote in every version. (The two-party vote counts only UCP and NDP votes; other parties took 3.3% in 2023.)\n\nAgainst the old map the UCP's lead narrows, from 11 seats to 9. Against the commission's map it widens, from 7 to 9. The whole difference between the two new maps is in the Lethbridge area, where two electoral divisions become four and both added seats lean UCP.",
+   "visuals": [
+    {
+     "type": "table",
+     "title": "2023 votes on three maps",
+     "columns": [
+      "",
+      "Old map (87)",
+      "Commission (89)",
+      "Adopted (91)"
+     ],
+     "rows": [
+      [
+       "Seats, UCP-NDP",
+       "49-38",
+       "48-41",
+       "50-41"
+      ],
+      [
+       "Majority line",
+       "44",
+       "45",
+       "46"
+      ],
+      [
+       "NDP seats short of a majority",
+       "6",
+       "4",
+       "5"
+      ],
+      [
+       "UCP share of seats",
+       "56.3%",
+       "53.9%",
+       "54.9%"
+      ],
+      [
+       "Votes counted (recount totals differ slightly)",
+       "1,764,915",
+       "1,766,275",
+       "1,771,692"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "How high is the bar for a change of government?",
+   "text": "The standard test is uniform swing: move the same share of voters from the UCP to the NDP in every electoral division, and find the point at which the NDP wins a majority. An electoral division changes hands once the swing passes half the UCP's lead there, so the answer is set by the electoral division that would give the NDP its majority seat.\n\nOn the commission's map, the NDP was four seats short and all four were won by under one point (fewer than 150 votes each): a swing of about 0.45 points would have been enough. On the adopted map it is five seats short, and the fifth is Calgary-East, led by 7.6 points: it needs about 3.81. Two things move the figure. Lethbridge-East, which the UCP led by 0.4 points on the commission's lines, is folded into mixed city-rural electoral divisions; and because both added seats lean UCP, the NDP needs a fifth seat instead of a fourth. That seat, Calgary-East, has the same lines and the same 7.6-point UCP lead on both maps. The panel's west-Calgary changes (Bearspaw, Springbank) make two UCP seats safer but do not move the figure.\n\nPut as vote shares, the NDP reaches a majority with about 46% of the two-party vote on the commission's map, 48% on the old map and 49.6% on the adopted map. On all three, the NDP wins a majority at an even split.\n\n**How solid is this?** The commission-map figure rests on four very close seats in a single recount. Even if those estimates are off, errors in those four alone could not lift it above about 2.2 points, so the gap to the adopted map's 3.81 does not depend on those four estimates. The full study's stress tests vary the recounted votes in every electoral division (random errors of up to 2% of each electoral division's votes), the treatment of third-party votes and the swing model. The adopted map needs the larger swing under every treatment, and in more than 99.8% of draws even with the largest errors. The size of the gap varies: 3.4 points as published, a median of 2.3 under the largest errors (nine draws in ten between about 0.9 and 3.7), and 2.5 to 3.6 under the other treatments. The commission map's 0.45 is the least robust figure in the study, and the NDP's one-seat majority at an even vote on the adopted map holds in 85% to 97% of draws.",
+   "visuals": [
+    {
+     "type": "table",
+     "title": "The bar on each map (2023 votes)",
+     "columns": [
+      "",
+      "Commission (89)",
+      "Old (87)",
+      "Adopted (91)"
+     ],
+     "rows": [
+      [
+       "Uniform swing the NDP needs for a majority (points of all votes)",
+       "0.45",
+       "2.46",
+       "3.81"
+      ],
+      [
+       "NDP share of the two-party vote needed for a majority",
+       "46.0%",
+       "48.1%",
+       "49.6%"
+      ],
+      [
+       "UCP two-party share in the middle (deciding) electoral division",
+       "50.5%",
+       "52.6%",
+       "54.0%"
+      ],
+      [
+       "Share of simulated runs with an NDP majority if the UCP wins 52% of the two-party vote",
+       "47%",
+       "21%",
+       "17%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Tests that point the other way",
+   "text": "A fair reading has to include the measures that favour the map. At an exact 50-50 vote, uniform swing gives the UCP 45 of 91 seats on the adopted map, close to even, while the old and commission maps lean toward the NDP by nearly three points of seats. The efficiency gap, which compares the votes each party wastes, leans slightly toward the NDP on all three maps (-2.6 on the old map, -2.9 on the commission's and -3.0 on the adopted map), as UCP votes are more concentrated (an average winning share of about 66% of the two-party vote, against 60% for the NDP).\n\nSupporters of the map read this as a more symmetrical map; critics, as the removal of an advantage that reflected where NDP voters live. None of these tests can separate the effect of geography from the effect of line-drawing; that needs thousands of computer-drawn comparison maps, which require the official boundary files.",
+   "visuals": []
+  },
+  {
+   "heading": "How equal are the electoral divisions?",
+   "text": "The law allows an electoral division to be up to 25% above or below the provincial average, and up to four large, remote electoral divisions to be as much as 50% below. Both new maps are within those limits, but the adopted map is less equal than the commission's on each summary measure below, and more equal than the 2017 map now in force (on figures given at the commission's hearings: nine of the 2017 map's electoral divisions are now more than 25% above average, against none on either new map). All 13 electoral divisions more than 10% below average are UCP-led on the 2023 recount; 7 of the 11 more than 10% above are NDP-led. Most of the small electoral divisions are vast rural and northern ones, where the law allows smaller populations; two are suburban electoral divisions under 600 km² (Cochrane, redrawn by the panel, and Airdrie-West, the commission's electoral division unchanged).\n\nMeasured by population, the average Calgary or Edmonton resident has a representation weight of 95 against 107 elsewhere (100 = equal). This counts all residents, including children and non-citizens; it is not the voting power of eligible voters.",
+   "visuals": [
+    {
+     "type": "table",
+     "title": "Population equality",
+     "columns": [
+      "",
+      "Commission (89)",
+      "Adopted (91)"
+     ],
+     "rows": [
+      [
+       "Average distance from the average electoral division population",
+       "5.8%",
+       "7.8%"
+      ],
+      [
+       "Electoral divisions within 10% of average",
+       "79 of 89",
+       "67 of 91"
+      ],
+      [
+       "Electoral divisions more than 10% below / above average",
+       "5 / 5",
+       "13 / 11"
+      ],
+      [
+       "Representation weight, Calgary and Edmonton vs elsewhere (100 = equal)",
+       "96 vs 105",
+       "95 vs 107"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Calgary",
+   "text": "Calgary gets 28 of 91 seats (30.8%). These are the electoral divisions named for Calgary, some of which reach beyond the city. Together they hold 32.5% of Albertans, enough for about 29.6 seats, a shortfall of about 1.6 seats, against about 0.7 on the commission's map. On the 2023 votes Calgary splits 16 NDP to 12 UCP, and all seven electoral divisions in the province decided by under two points on the adopted map are in Calgary. The commission's map already joined four Calgary electoral divisions to land outside the city; the adopted map adds two more (Bow-Springbank and North West-Bearspaw) and adds Springbank to a third, making six by the commission's definition. The panel says Springbank and Bearspaw are tied more closely to Calgary than to neighbouring towns; critics note that the changes made two close UCP seats safer, which the vote figures show.",
+   "visuals": []
+  },
+  {
+   "heading": "How the map was made, against the record",
+   "text": "The process is unusual but not without precedent. In 1992 a committee of MLAs drew Alberta's map, and the Court of Appeal later criticized the lack of reasons for it. Alberta's Legislature amended a commission map in 2010, and in 2026 Quebec's National Assembly set its own modified map. What is new in Alberta is that a completed independent map was set aside and replaced by one drawn by a different body, which kept most of it. Elsewhere in Canada, the federal process, Manitoba and New Brunswick leave the final word with the commission.\n\nOn population equality, maps drawn by commissions improved steadily after 1992. The 2026 commission's map was the most equal in the series; the adopted map is less equal than any map since 2003, though far more equal than the 1992 committee map.",
+   "visuals": [
+    {
+     "type": "table",
+     "title": "Average distance of electoral division populations from the provincial average, by map",
+     "columns": [
+      "Map",
+      "Drawn by",
+      "Average distance from average"
+     ],
+     "rows": [
+      [
+       "1992 (1993 election)",
+       "Committee of MLAs",
+       "about 14% (approximate)"
+      ],
+      [
+       "1996 (1997 election)",
+       "Commission",
+       "9.1%"
+      ],
+      [
+       "2003 (2004 election)",
+       "Commission",
+       "6.3%"
+      ],
+      [
+       "2010 (2012 election)",
+       "Commission (interim proposal)",
+       "6.4%"
+      ],
+      [
+       "2017 (2019 election)",
+       "Commission (interim proposal)",
+       "6.2%"
+      ],
+      [
+       "2026 commission (89)",
+       "Commission",
+       "5.8%"
+      ],
+      [
+       "2026 adopted (91)",
+       "Panel",
+       "7.8%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "The legal question",
+   "text": "The NDP has announced a challenge under section 3 of the Charter, the right to vote. Since 1991 the Supreme Court has read that right as effective representation, not exact equality: population differences are allowed for geography, community and growth, which makes a challenge on the numbers alone difficult. In the ten decisions reviewed for the full study, no court drew a map itself; where a breach was found, the legislature or a commission was given time to fix it.\n\nA challenge can also rest on the process. In 2026 the Supreme Court found that Quebec's law halting its commission was not justified, but Quebec interrupted a commission at work, while Alberta replaced a completed map, and no court has decided how that ruling applies here. This section is analysis, not a prediction.",
+   "visuals": []
+  },
+  {
+   "heading": "Cost, timing and the changing electorate",
+   "text": "**Cost.** One MLA's base pay for 2026-27 is $127,677. The adopted map has four more seats than today's 87, costing $510,708 a year in base pay alone, and two more than the commission's 89, costing $255,354. Offices, staff and travel add more; no official total has been published.\n\n**Timing.** The last two maps became law about 16 months before an election; Bill 40 passed about 10.7 months before October 18, 2027. The Chief Electoral Officer has said, as reported, that an election needs up to 18 months of preparation. Statistics Canada publishes the 2026 Census counts on February 10, 2027; the new map rests on mid-2024 estimates.\n\n**New voters (an illustrative scenario).** On rough estimates, about 274,000 Albertans reach voting age between the two elections, about 147,000 die and perhaps 188,000 become citizens (the last rests on assumed shares). Under stated assumptions this shifts the balance by about +0.8 points toward the NDP, with alternative scenarios from about +0.1 to +1.3 and extremes of -0.15 to +2.35. It counts only who is in the electorate, not voters changing their minds or people moving between provinces, and the range is an assumption-based scenario range, not a statistical confidence interval. The central figure is about a fifth of the 3.81 points needed on the adopted map; it is more than the 0.45 on the commission's, though the range runs from below zero to well above that, and because the same voters vote on whichever map is used, it does not close the gap between the maps.",
+   "visuals": []
+  },
+  {
+   "heading": "What this study establishes, and what it does not",
+   "text": "Statistical findings describe how a map turns votes into seats. They are not proof of why it was drawn that way. This section separates what the evidence demonstrates from what it cannot settle.\n\n**What the evidence demonstrates** (on the stated data and methods):\n\n- On the 2023 votes as recounted, the adopted map gives the UCP 50 seats and the NDP 41, against 48-41 on the commission's map and 49-38 on the old map.\n- Under uniform swing, the NDP needs a swing of about 3.81 points for a majority on the adopted map, against 0.45 on the commission's and 2.46 on the old map. The rise comes from Lethbridge-East being folded into mixed electoral divisions and from the NDP needing a fifth seat instead of a fourth.\n- The NDP still wins a majority at an even two-party vote on all three maps, and the efficiency gap leans slightly toward the NDP on all three.\n- From the published population tables, the adopted map's electoral divisions are less equal than the commission's (7.8% against 5.8% average distance from the average; 67 of 91 within 10% against 79 of 89). On the adopted map, all 13 electoral divisions more than 10% below average are UCP-led on the 2023 recount; 7 of the 13 cover more than 20,000 km². Both new maps are more equal than the 2017 map now in force, but that comparison rests on figures given at the commission's hearings (nine of the 2017 map's electoral divisions more than 25% above average, against none on either new map), not on a population table.\n- The 28 Calgary-named electoral divisions hold enough people for about 29.6 seats.\n- The process facts: the commission's completed map was set aside, and a panel drew the adopted map in 135 days without public hearings, both bodies splitting 3 to 2.\n\n**What the evidence cannot establish:**\n\n- Intent. Nothing here shows whether any line was drawn for partisan advantage.\n- How much of each result reflects where Albertans live rather than where lines were drawn; that needs computer-drawn comparison maps built on official boundary files.\n- The exact vote figures in any electoral division on the commission's or the adopted map, until official boundary files and an official transposition are published.\n- The voting power of eligible voters, since the population figures include children and non-citizens.\n- Whether the panel's reasons, such as community ties and expected growth, are right on the ground.\n- How Albertans will vote in 2027, including the effect of new voters, which is shown only as an illustrative scenario.\n- Whether the map is constitutional, or how a court will rule.",
+   "visuals": []
+  }
+ ],
+ "conclusion": "Compared with the commission's map, the adopted map makes a change of government harder and its electoral divisions less equal, though more equal than the 2017 map now in force, and it was made by an unusual process. It does not lock either party out, and some standard tests rate it closer to neutral than the alternatives. Whether that adds up to an unfair map is a judgment the evidence informs but does not settle; the vote figures are provisional until official boundary files are published.",
+ "method": [
+  "2023 results on the old map: electoral division totals from Elections Alberta's official results (Statement of Vote), compiled into a table via Wikipedia's transcription. Elections Alberta reports 1,777,321 ballots cast, of which 11,576 were rejected and 839 declined. The electoral division table sums to 1,764,915 valid votes (UCP 928,900, NDP 777,404; 49-38 seats), within 10 votes of Elections Alberta's province-wide party totals (UCP 928,896, NDP 777,397); division-level figures were not checked line by line against the Statement of Vote.",
+  "2023 votes on the new map: Kyle J. Hutton's published transposition (91 electoral divisions, 1,771,692 votes, 0.4% more than the official count; the reason is not documented, see the votes section). A count reported by CBC News and Public Interest Alberta's count give the same 50-41 seat total; neither publishes division-level data, so their independence from Hutton's recount cannot be confirmed (see the votes section).",
+  "Efficiency gap: two-party wasted votes (every vote for a loser, plus every winning vote beyond half the two-party total plus one), NDP wasted minus UCP wasted, as a share of the two-party vote, so that a positive value favours the UCP. Median minus mean: the UCP's two-party share in the median electoral division minus its average share across electoral divisions; negative favours the NDP.",
+  "Population: each electoral division against its own map's average. The commission's map uses its published table (average 54,929); the adopted map uses the panel's table (average 53,722 = 4,888,723 / 91). Calgary and Edmonton electoral divisions are those named for each city. Resident weight = the provincial average divided by the electoral division's population, x 100, averaged over residents (equivalently, the provincial average divided by the group's average electoral division population): 95 vs 107 on the adopted map, 96 vs 105 on the commission's. Averaged across electoral divisions instead, the figures are 95 vs 110 and 96 vs 107, lifted by the small special electoral divisions. Seats a group's population would fill = its total population divided by the average.",
+  "History: seat counts and process from the commissions' reports, the Court of Appeal's 1991 and 1994 opinions as reported, Alberta Views and Wikipedia's record of Alberta's districts.",
+  "Uniform swing: the same share of all votes cast moved from UCP to NDP in every electoral division. An electoral division changes hands once the swing exceeds half the UCP's lead there in points of all votes; the swing needed for a majority is that figure for the electoral division that would give the NDP its majority seat (44th of 87, 45th of 89, 46th of 91): 2.46, 0.45 and 3.81 points. The swing table counts NDP seats at each step. On the two-party vote, the swing is the gap between the middle electoral division's UCP two-party share and 50%.",
+  "Three maps, one sign convention: every partisan test is computed the same way on each map and all are printed. Positive values favour the UCP where a direction applies. The metric list was fixed before the commission map's figures were computed.",
+  "Seats-votes curves and partisan bias: uniform swing on two-party shares across UCP vote shares from 40% to 60%. Bias at 50-50 = UCP seat share minus 50, in points. Responsiveness = change in seat share per point of vote, between 47.5% and 52.5%. Declination as defined by Warrington (2018).",
+  "Simulation (random seed 2026): uniform swing plus independent, uncorrelated division-level noise with a standard deviation of 4.55 two-party points (the spread of the 2019-2023 change on the adopted lines), 4,000 runs per vote share. The independent-noise assumption does not capture correlated swings between neighbouring electoral divisions or common regional movements (the stress tests, note 13, add regional ones), so the results are a sensitivity analysis under a specified model, not probabilities of particular election outcomes.",
+  "Malapportionment index (Loosemore-Hanby): half the sum of the absolute differences between each electoral division's share of seats and its share of population. Gini over electoral division populations. Minimum share for a majority: population of the smallest electoral divisions that make a majority, as a share of the total.",
+  "Changed electoral divisions: an electoral division counts as unchanged if a commission electoral division has the same name and a population within 10 people. Reasons were coded from the panel report's text by the main statutory factor each relies on.",
+  "Cost: arithmetic on published rates only (2026-27 indemnity and the 13% retirement option); not a total cost.",
+  "Stress tests (sensitivity.py, seed 2026): recount errors drawn as normal errors on each electoral division's margin with a standard deviation of 0.5%, 1% or 2% of its votes, 10,000 draws, with electoral divisions identical in both recounts sharing the same error; recount errors independent across electoral divisions and centred on zero (illustrative sizes, not calibrated to a known error rate); third-party votes reallocated 70-30 and 30-70; proportional swing; simulation spread of 3, 4.55 and 6 points; and 25-75% of the variance shared within Calgary, Edmonton and the rest of the province (one shock per region per run, shared by all three maps, re-centred so the province-wide vote stays at the stated share; division-level noise drawn separately for each map). Each simulated share carries about 1.5 points of Monte Carlo error.",
+  "Reproducibility: the published package contains the data, scripts, research files, a claim-to-evidence ledger (ledger.csv) and a SHA-256 manifest of every file (MANIFEST.sha256).",
+  "Legal: ten decisions summarized in our own words; each is marked by how it was checked (decision text, court summary, secondary source or news report)."
+ ],
+ "limitations": [
+  "The recounts of 2023 votes on the new map are unofficial estimates traced from the panel's images; division-level figures may differ from an official transposition.",
+  "The adopted map's populations were read by text recognition from the scanned table in the panel's report (appendix, pages 205-206). They add up exactly to the provincial total of 4,888,723, each matches the table's own difference-from-average column, and they match the averages published by the panel's minority. The commission map's figures by 2023 leader are our calculation from Hutton's unofficial recount (Table B2); Public Interest Alberta, which opposes the map, publishes the same figures.",
+  "Two-party measures leave out the 3.3% who voted for other parties in 2023.",
+  "Holding the 2023 votes fixed shows how the maps behave, not what will happen in 2027.",
+  "Population counts everyone; the number of eligible voters in each new electoral division has not been published.",
+  "The vote figures on the commission and adopted maps are unofficial, so every seat count, swing and simulation built on them is provisional until official boundary files and a transposition are published.",
+  "The tests used here describe how each map turns votes into seats. They cannot separate the effect of where Albertans live from where the lines were drawn.",
+  "The legal section is analysis of past decisions and the arguments made, not legal advice and not a prediction of how a court will rule. Several decisions were checked through secondary sources that quote them, as marked."
+ ],
+ "data_sources": [
+  {
+   "name": "2023 Provincial General Election: Statement of Vote and official results",
+   "publisher": "Elections Alberta",
+   "url": "https://www.elections.ab.ca/resources/reports/general-elections/",
+   "period": "May 29, 2023 election",
+   "notes": "Official results also at officialresults.elections.ab.ca; electoral division table transcribed via Wikipedia and checked against the official totals"
+  },
+  {
+   "name": "2026 legislature-drawn map, 2023 votes transposed",
+   "publisher": "Kyle J. Hutton",
+   "url": "https://docs.google.com/spreadsheets/d/1XAD0goZJnSNUnxxtoGJCm-cXa0s7DcZTjuu-tnfZvig/edit?gid=1831274601#gid=1831274601",
+   "period": "November 2026",
+   "notes": "Unofficial; maps traced from the panel's images"
+  },
+  {
+   "name": "Electoral Boundaries Commission final report",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/docs/default-source/about-documents/legislative-assembly-office/other-reports/ebcfinalreport.pdf",
+   "period": "March 2026",
+   "notes": "Majority populations (89 electoral divisions), minority report"
+  },
+  {
+   "name": "Report of the Select Special Committee on Electoral Boundaries",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/docs/default-source/committees/ceb/ssceb-report-(original-signed).pdf?sfvrsn=e847491d_8",
+   "period": "November 2026",
+   "notes": "Panel membership; chair nominated by the Premier (p. 10)"
+  },
+  {
+   "name": "Bill status report, 31st Legislature, 2nd session",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/LAO/Bills/bsr31-2.pdf",
+   "period": "November 2026",
+   "notes": "Bill 40 third reading November 25; royal assent pending"
+  },
+  {
+   "name": "Alberta government tables bill to adopt new electoral electoral divisions",
+   "publisher": "The Canadian Press (via CP24)",
+   "url": "https://www.cp24.com/news/canada/2026/11/16/alberta-government-tables-bill-to-adopt-new-electoral-electoral divisions/",
+   "period": "November 16, 2026",
+   "notes": "Justice Minister on hybrid electoral divisions and the lawsuit"
+  },
+  {
+   "name": "Alberta's New (Legislature-drawn) Boundaries",
+   "publisher": "Blunt Objects (Kyle J. Hutton)",
+   "url": "https://bluntobjects.substack.com/p/albertas-new-legislature-drawn-boundaries",
+   "period": "November 2026",
+   "notes": "Electoral division-level changes, including Banff-Canmore losing Springbank"
+  },
+  {
+   "name": "Report of the Independent Advisory Panel on Electoral Boundaries",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/docs/default-source/committees/ceb/8.5x11_iapreport_digital_oct19_lowres.pdf?sfvrsn=3774d9bb_14",
+   "period": "October 2026 (tabled November 2, 2026)",
+   "notes": "Electoral division populations: appendix, pages 205-206; minority opinion, Table 5"
+  },
+  {
+   "name": "Fair Maps comparison of the commission and panel maps",
+   "publisher": "Public Interest Alberta",
+   "url": "https://fairmaps.ca/",
+   "period": "November 2026",
+   "notes": "Advocacy group opposed to the map that has said it intends to challenge it in court; describes itself as non-partisan; used for population comparisons, labelled as such"
+  },
+  {
+   "name": "Bill 40 timeline and Elections Alberta position",
+   "publisher": "FACTSMTR (independent Substack)",
+   "url": "https://factsmtr.substack.com/p/alberta-bill-40-electoral-divisions",
+   "period": "Written before the bill passed",
+   "notes": "Used for dates to November 16 only"
+  },
+  {
+   "name": "New Alberta electoral division maps pass debate in legislature as court fight looms",
+   "publisher": "The Canadian Press (via CKOM)",
+   "url": "https://www.ckom.com/2026/11/25/new-alberta-electoral division-maps-pass-debate-in-legislature-as-court-fight-looms/",
+   "period": "November 25, 2026",
+   "notes": "Passage; Calgary hybrid count"
+  },
+  {
+   "name": "Nenshi says Alberta's new electoral map violates Charter rights",
+   "publisher": "My Lethbridge Now",
+   "url": "https://www.mylethbridgenow.com/75527/news/provincial/nenshi-says-albertas-new-electoral-map-violates-charter-rights/",
+   "period": "November 26, 2026",
+   "notes": "NDP challenge, remedy sought, document-label claim"
+  },
+  {
+   "name": "Alberta introduces new electoral boundaries bill, NDP vows court challenge",
+   "publisher": "The Canadian Press / CTV (via BNN Bloomberg)",
+   "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/16/alberta-introduces-new-electoral-boundaries-bill-ndp-vows-court-challenge/",
+   "period": "November 16, 2026",
+   "notes": "Kathleen Mahoney; boundaries take effect when the writ is issued"
+  },
+  {
+   "name": "Shortchanged: Mayor Farkas said new provincial electoral boundaries lack proper Calgary representation",
+   "publisher": "LiveWire Calgary",
+   "url": "https://livewirecalgary.com/2026/11/04/shortchanged-mayor-farkas-provincial-electoral-boundaries-lack-proper-calgary-representation/",
+   "period": "November 4, 2026"
+  },
+  {
+   "name": "'Diluted' and 'muddled': Plan to split Lethbridge into 1 urban, 3 hybrid electoral divisions gets blowback",
+   "publisher": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/calgary/alberta-electoral-boundaries-lethbridge-southern-alberta-9.7415120",
+   "period": "November 2026"
+  },
+  {
+   "name": "Electoral Boundaries Commission public hearings (transcripts)",
+   "publisher": "Elections Alberta",
+   "url": "https://www.elections.ab.ca/uploads/2025-2026-EBC-Public-Meeting-Hansard-Round-1.pdf",
+   "period": "2025-26",
+   "notes": "Nine electoral divisions over 25% (presenter citing Elections Alberta); Calgary-North East about 85,000 (Round 2)"
+  },
+  {
+   "name": "Canadian population estimates (note on estimates vs census counts)",
+   "publisher": "Statistics Canada, The Daily",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923b-eng.htm",
+   "period": "September 23, 2026"
+  },
+  {
+   "name": "2026 Census key content release schedule",
+   "publisher": "Statistics Canada",
+   "url": "https://www.statcan.gc.ca/sites/default/files/documents/2026-09/census-2026-key-content-release-schedule.pdf",
+   "period": "Population counts February 10, 2027"
+  },
+  {
+   "name": "Calgary and Region Economic Outlook (population)",
+   "publisher": "City of Calgary",
+   "url": "https://www.calgary.ca/economicoutlook",
+   "period": "2021 to 2026, April 1"
+  },
+  {
+   "name": "Calgary Civic Census returning in 2028",
+   "publisher": "City of Calgary",
+   "url": "https://newsroom.calgary.ca/calgary-civic-census-returning-in-2028/",
+   "period": "June 30, 2026"
+  },
+  {
+   "name": "History of Alberta redistributions",
+   "publisher": "Alberta Views; Wikipedia",
+   "url": "https://albertaviews.ca/the-mapmakers/",
+   "period": "1990 to 2017",
+   "notes": "Also en.wikipedia.org/wiki/List_of_Alberta_provincial_electoral_districts"
+  },
+  {
+   "name": "Can the courts stop Alberta's new electoral map?",
+   "publisher": "Alberta Watch",
+   "url": "https://albertawatch.substack.com/p/can-the-courts-stop-albertas-new",
+   "period": "October 2026",
+   "notes": "Independent commentary by a non-lawyer from a group critical of the government; used only to locate the 1991 and 1994 opinions (1991 ABCA 317; 1994 ABCA 342), Lalande (2026 SCC 13) and Nova Scotia (2017 NSCA 10)"
+  },
+  {
+   "name": "Supreme Court quashes Quebec legislature's plan to delay electoral boundary redistribution",
+   "publisher": "Canadian Bar Association, National",
+   "url": "https://nationalmagazine.ca/en-ca/articles/hot-topics-in-law/2026/supreme-court-quashes-quebec-legislature-s-plan-to-delay-electoral-boundary-redistribution",
+   "period": "May 2026"
+  },
+  {
+   "name": "2026-2027 MLA remuneration",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/members/related-resources/mla-remuneration/2026-2027-mla-remuneration",
+   "period": "Effective April 1, 2026"
+  },
+  {
+   "name": "Members' Services Committee transcript, June 9, 2026",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/MS/legislature_31/session_2/20260609_1500_01_ms.pdf",
+   "period": "June 9, 2026",
+   "notes": "$450,000 supplementary funding for the advisory panel"
+  },
+  {
+   "name": "Members' Services Orders (consolidated)",
+   "publisher": "Legislative Assembly of Alberta",
+   "url": "https://www.assembly.ab.ca/docs/default-source/reference/assembly-documents/members_services_orders.pdf?sfvrsn=569d8ea2_48",
+   "period": "To MSC Order 01/2026"
+  },
+  {
+   "name": "Quebec (Attorney General) v. Lalande, 2026 SCC 13 (Case in Brief)",
+   "publisher": "Supreme Court of Canada",
+   "url": "https://scc-csc.ca/judgments-jugements/cb/2026/42152/",
+   "period": "Reasons May 1, 2026"
+  },
+  {
+   "name": "Raîche v. Canada (Attorney General), 2004 FC 679",
+   "publisher": "Federal Court",
+   "url": "https://reports.fja.gc.ca/",
+   "period": "2004"
+  },
+  {
+   "name": "Charterpedia, section 3 (democratic rights)",
+   "publisher": "Department of Justice Canada",
+   "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art3.html",
+   "period": "Current"
+  },
+  {
+   "name": "Electoral Boundaries Readjustment: Library of Parliament paper 90-5E",
+   "publisher": "Library of Parliament",
+   "url": "https://publications.gc.ca/Collection-R/LoPBdP/CIR/905-e.htm",
+   "period": "Background paper"
+  },
+  {
+   "name": "Alberta Electoral Boundaries Commission reports, 1992, 1996, 2003, 2010 (interim), 2017 (interim)",
+   "publisher": "Elections Alberta",
+   "url": "https://www.elections.ab.ca/uploads/abebc_1996_rpt.pdf",
+   "period": "1992-2017",
+   "notes": "Population tables used for the deviation series; 2010 and 2017 from the interim reports"
+  },
+  {
+   "name": "Electoral Boundaries Readjustment Act (federal)",
+   "publisher": "Justice Laws",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-3/FullText.html",
+   "period": "Current"
+  },
+  {
+   "name": "Provincial electoral boundaries statutes and latest commission reports",
+   "publisher": "Each province",
+   "url": "https://www.elections.ab.ca/",
+   "period": "Latest",
+   "notes": "BC, Manitoba, Ontario, Quebec, New Brunswick, Nova Scotia and Newfoundland and Labrador from the statutes; Saskatchewan and PEI from their commission reports"
+  },
+  {
+   "name": "2019 Provincial General Election report, Volume 1",
+   "publisher": "Elections Alberta",
+   "url": "https://www.elections.ab.ca/wp-content/uploads/Volume-1-2019-Provincial-General-Election-Report.pdf",
+   "period": "2019"
+  },
+  {
+   "name": "2012 Provincial General Election report",
+   "publisher": "Elections Alberta",
+   "url": "https://www.elections.ab.ca/uploads/2012PGErpt.pdf",
+   "period": "2012"
+  },
+  {
+   "name": "Possible delayed Alberta election (Chief Electoral Officer letter, as reported)",
+   "publisher": "Global News",
+   "url": "https://globalnews.ca/news/12128904/possible-delayed-albert-election/",
+   "period": "October 2026"
+  },
+  {
+   "name": "Population estimates by single year of age, Alberta (table 17-10-0005-01)",
+   "publisher": "Statistics Canada, via the Alberta Economic Dashboard data service",
+   "url": "https://api.economicdata.alberta.ca/data?table=Population_17100005&GeoName=Alberta",
+   "period": "July 1, 2023 to July 1, 2026"
+  },
+  {
+   "name": "2021 Census profiles by provincial electoral division",
+   "publisher": "Government of Alberta (geospatial service)",
+   "url": "https://geospatial.alberta.ca/titan/rest/services/census/census_profiles_by_electoral_division_2021/MapServer/0",
+   "period": "2021 Census",
+   "notes": "Age and citizenship by the 87 old electoral divisions"
+  },
+  {
+   "name": "Estimation of voter turnout by age group, 2025 federal election",
+   "publisher": "Elections Canada",
+   "url": "https://www.elections.ca/res/rec/eval/pes2025/evt/evt_e.pdf",
+   "period": "2025",
+   "notes": "National, federal figures"
+  },
+  {
+   "name": "Polls of Alberta vote by age",
+   "publisher": "Angus Reid Institute; Leger; Ipsos; Research Co.",
+   "url": "https://researchco.ca/wp-content/uploads/2026/08/Tables_Politics_AB_02Sep2026.pdf",
+   "period": "May 2023 to August 2026",
+   "notes": "Also angusreid.org (May 17, 2023 tables), leger360.com (May 26 and June 8, 2023; March 2026), ipsos.com (May 2023)"
+  },
+  {
+   "name": "Citizenship grants in Canada, 2023 to 2025",
+   "publisher": "immigration.ca, citing IRCC",
+   "url": "https://immigration.ca/citizenship-uptake-falls-in-2025-as-fewer-immigrants-become-canadian/",
+   "period": "2023 to mid-2025",
+   "notes": "Secondary source; Alberta figure not found"
+  },
+  {
+   "name": "Deaths in Alberta, 2024",
+   "publisher": "Statista (secondary)",
+   "url": "https://www.statista.com/statistics/568041/number-of-deaths-in-alberta-canada/",
+   "period": "2024",
+   "notes": "Primary StatCan and Alberta pages would not load"
+  }
+ ]
+}
