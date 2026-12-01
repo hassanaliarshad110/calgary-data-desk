@@ -8,7 +8,7 @@
 },
 {
 "id": "n2",
-"text": "From Rumi's Masnavi. A traveller's worn-out donkey gets sold by his companions... to pay for a feast.",
+"text": "From Rumi's Masnavi. A traveller's weak, neglected donkey gets sold by his companions... to pay for a feast.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -29,7 +29,7 @@
 },
 {
 "id": "n4",
-"text": "That's what will people say, in one scene. We sing the crowd's song... and lose our own.",
+"text": "That's the fear of what people will say... in one scene. We sing the crowd's song, and lose our own.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
