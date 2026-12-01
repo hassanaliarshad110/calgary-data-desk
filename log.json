@@ -5683,7 +5683,7 @@
   "category": "Same-day moment (watch)",
   "title": "Watched: Dec 1 (nothing rare so far)",
   "status": "none",
-  "checked_at": "2026-12-01 10:44 Calgary (16:44 UTC)",
+  "checked_at": "2026-12-01 16:44 Calgary (22:44 UTC)",
   "detection": {
    "temp": "CYYC SWOB climate day so far (07Z-16Z): max -3.2 C (08Z hour), min -5.0 C (15-16Z hours), latest -3.7 C at 16Z. Dec 1 history 1926-2025 (99 years): top-5 highs 15.2 (1988), 14.6 (2008), 14.4 (1956), 13.3 (1933, 2021 tie); coldest highs -20.1 (1980, 2022 tie), -19.4 (1970), -18.9 (1950), -18.3 (1964); coldest mins -31.0 (1985) to -24.4 (1950); warmest mins 1.1 (1933, 1936) to -0.4 (2021). Today is near normal: no rank.",
    "chinook_ge_15": false,
@@ -5695,7 +5695,7 @@
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
   "verdict": "nothing qualifies",
-  "watch_note": "Top-5 Dec 1 high needs >= 13.3 C; cold ranks need <= -24.4 C min or <= -18.3 C max. Only new triggers (ECCC warning, gust >= 80, traffic spike, news) can qualify at 16:41/19:41.",
+  "watch_note": "Top-5 Dec 1 high needs >= 13.3 C; cold ranks need <= -24.4 C min or <= -18.3 C max. Only new triggers (ECCC warning, gust >= 80, traffic spike, news) can qualify at 16:41/19:41. 16:41: temperature rising fast (-5.0 C at 15-16Z to 6.8 C at 22Z). At 19:41 check whether the 24 h rise reaches 15 C (needs >= 10.0 C before 15Z Dec 2 within the window) for a chinook moment; top-5 high still needs >= 13.3 C.",
   "evidence": "production/2026-12-01-MOMENT-watch/check-1041/",
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261201/CYYC/",
@@ -5703,8 +5703,19 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "16:41",
-  "checks": []
+  "next_check": "19:41",
+  "checks": [
+   {
+    "checked_at": "2026-12-01 16:44 Calgary (22:44 UTC)",
+    "temp": "CYYC SWOB through 22Z: min -5.0 C (15-16Z hours), then a fast warm-up to 6.8 C at 22Z (max_air_temp_pst1hr 6.8); rise so far 11.8 C, below the 15 C chinook threshold; far below the 13.3 C needed for a top-5 Dec 1 high",
+    "winds": "SW 9-21 km/h avg; no gust values reported",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "24 (feed latest 22:23 UTC); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event",
+    "verdict": "nothing qualifies (warming trend noted)",
+    "evidence": "production/2026-12-01-MOMENT-watch/check-1641/"
+   }
+  ]
  },
  {
   "date": "2026-12-01",
