@@ -146,13 +146,63 @@ def build(path, key):
     return out
 
 
+ALBERTA = [(-120.0, 60.0), (-110.0, 60.0), (-110.0, 49.0), (-114.06, 49.0), (-114.7, 50.3), (-116.0, 51.2),
+           (-117.5, 52.3), (-118.7, 53.0), (-120.0, 53.9)]       # the province, roughly, for the equal-seat view
+
+
+def inside(pt, poly):
+    x, y, hit = pt[0], pt[1], False
+    for i in range(len(poly)):
+        (x1, y1), (x2, y2) = poly[i - 1], poly[i]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            hit = not hit
+    return hit
+
+
+def seat_layout(m):
+    """Equal-seat view: every division one hexagon of the same size inside the shape of Alberta, placed as near its real
+    position as the others allow (grid cells assigned by the least total squared distance from each division's centre)."""
+    import numpy as np
+    from scipy.optimize import linear_sum_assignment
+    names = sorted(m)
+    pts = np.array([m[n]['c'] for n in names], dtype=float)
+    shape = [proj(*p) for p in ALBERTA]
+    xs0, ys0 = [p[0] for p in shape], [p[1] for p in shape]
+
+    def grid(sp):
+        w, h = sp, sp * math.sqrt(3) / 2
+        out, r, y = [], 0, min(ys0) + h / 2
+        while y < max(ys0):
+            x = min(xs0) + (w / 2 if r % 2 else 0) + w / 2
+            while x < max(xs0):
+                if inside((x, y), shape):
+                    out.append((x, y))
+                x += w
+            y += h; r += 1
+        return out
+    lo, hi = 1500.0, 9000.0
+    for _ in range(40):                                     # the largest hexagons that still give every division a cell
+        mid = (lo + hi) / 2
+        if len(grid(mid)) >= len(names) * 1.04: lo = mid
+        else: hi = mid
+    sp = lo
+    c = np.array(grid(sp))
+    cost = ((pts[:, None, :] - c[None, :, :]) ** 2).sum(-1)
+    rows, cols = linear_sum_assignment(cost)
+    out = {names[i]: [round(c[j][0]), round(c[j][1])] for i, j in zip(rows, cols)}
+    pad = sp * 0.8
+    view = [round(min(xs0) - pad), round(min(ys0) - pad), round(max(xs0) - min(xs0) + 2 * pad), round(max(ys0) - min(ys0) + 2 * pad)]
+    return {'r': round(sp / math.sqrt(3) * 0.96), 'cells': out, 'view': view}
+
+
 def main():
     old, com, adopted, dest = sys.argv[1:5]
     maps = {'old': build(old, 'EDNAME'), 'commission': build(com, 'name'), 'adopted': build(adopted, 'name')}
+    seats = {k: seat_layout(v) for k, v in maps.items()}
     view = {k: [round(proj(a, d)[0]), round(proj(a, d)[1]), round(proj(c, b)[0] - proj(a, d)[0]), round(proj(c, b)[1] - proj(a, d)[1])]
             for k, (a, b, c, d) in CITY.items()}
     out = {'units': 'projected: x = (longitude + 115) x cos(53.5) x 5000, y = (56.5 - latitude) x 5000',
-           'views': dict(view, alberta=[-15100, -17700, 30200, 55400]), 'maps': maps,
+           'views': dict(view, alberta=[-15100, -17700, 30200, 55400]), 'maps': maps, 'seats': seats,
            'sources': [
                {'map': 'old', 'name': 'Government of Alberta, Provincial Electoral Divisions (set in 2017, in use since 2019)', 'licence': 'Open Government Licence - Alberta',
                 'url': 'https://open.alberta.ca/opendata/electoral-division'},
