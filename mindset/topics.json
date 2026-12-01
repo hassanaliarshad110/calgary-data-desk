@@ -377,7 +377,9 @@
    "hook": "Shakl dekh kar faisla mat karo",
    "source": "Masnavi Book I, the grocer and the parrot",
    "voice_of": "rumi",
-   "status": "todo"
+   "status": "making",
+   "claimed_by": "morning",
+   "time": "2026-12-01T20:15Z"
   },
   {
    "slug": "khamoshi",
