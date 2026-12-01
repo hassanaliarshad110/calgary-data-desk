@@ -1,0 +1,203 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 4.337
+},
+{
+"id": "sc2",
+"start": 4.337,
+"lines": [
+"n2"
+],
+"dur": 4.374
+},
+{
+"id": "sc3",
+"start": 8.711,
+"lines": [
+"n3"
+],
+"dur": 6.899
+},
+{
+"id": "sc4",
+"start": 15.61,
+"lines": [
+"n4"
+],
+"dur": 3.901
+},
+{
+"id": "sc5",
+"start": 19.511,
+"lines": [
+"n5"
+],
+"dur": 4.092
+},
+{
+"id": "sc6",
+"start": 23.603,
+"lines": [
+"q1"
+],
+"dur": 4.676
+},
+{
+"id": "sc7",
+"start": 28.279,
+"lines": [
+"n6"
+],
+"dur": 3.383
+},
+{
+"id": "sc8",
+"start": 31.662,
+"lines": [
+"q2"
+],
+"dur": 2.484
+},
+{
+"id": "sc9",
+"start": 34.146,
+"lines": [
+"n7"
+],
+"dur": 5.285
+},
+{
+"id": "sc10",
+"start": 39.431,
+"lines": [
+"n8"
+],
+"dur": 6.473
+},
+{
+"id": "sc11",
+"start": 45.904,
+"lines": [
+"n9"
+],
+"dur": 1.804
+},
+{
+"id": "sc12",
+"start": 47.708,
+"lines": [
+"n10"
+],
+"dur": 4.991
+},
+{
+"id": "sc13",
+"start": 52.699,
+"lines": [
+"n11"
+],
+"dur": 3.496
+},
+{
+"id": "sc14",
+"start": 56.195,
+"lines": [
+"n12"
+],
+"dur": 2.484
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 4.317,
+"kind": "N",
+"cap": "Myth: you're great at reading people. Truth? Often... you're reading yourself."
+},
+"n2": {
+"start": 4.397,
+"dur": 4.344,
+"kind": "N",
+"cap": "Rumi tells it with a parrot. A sweet-voiced green parrot... that watches over a shop."
+},
+"n3": {
+"start": 8.771,
+"dur": 6.869,
+"kind": "N",
+"cap": "One day it flaps off its bench... and spills the bottles of rose oil. Its owner strikes it on the head. It goes bald... and silent."
+},
+"n4": {
+"start": 15.67,
+"dur": 3.871,
+"kind": "N",
+"cap": "Three days, not a word. The owner regrets it... and tries everything."
+},
+"n5": {
+"start": 19.571,
+"dur": 3.972,
+"kind": "N",
+"cap": "Then a bald dervish in a rough wool frock walks past... and the parrot screeches."
+},
+"q1": {
+"start": 23.663,
+"dur": 4.576,
+"kind": "Q",
+"cap": "\"How were you mixed up with the bald, O baldpate? Did you, then, spill oil from the bottle?\""
+},
+"n6": {
+"start": 28.339,
+"dur": 3.263,
+"kind": "N",
+"cap": "The people nearby laugh... at the parrot. Rumi tells us why..."
+},
+"q2": {
+"start": 31.722,
+"dur": 2.384,
+"kind": "Q",
+"cap": "\"it deemed the wearer of the frock to be like itself.\""
+},
+"n7": {
+"start": 34.206,
+"dur": 5.255,
+"kind": "N",
+"cap": "Here's my take. The parrot wasn't stupid. It was hurt... and it saw its own story on a stranger's head."
+},
+"n8": {
+"start": 39.491,
+"dur": 6.443,
+"kind": "N",
+"cap": "We do it too. A new teammate is quiet... so you decide she's angry with you. Because when you go quiet... you usually are."
+},
+"n9": {
+"start": 45.964,
+"dur": 1.724,
+"kind": "N",
+"cap": "Same look... different story."
+},
+"n10": {
+"start": 47.768,
+"dur": 4.961,
+"kind": "N",
+"cap": "This morning, pick one person you've already labelled. Write the label... then one fact that doesn't fit."
+},
+"n11": {
+"start": 52.759,
+"dur": 3.466,
+"kind": "N",
+"cap": "Which first impression did you get totally wrong? Drop it in the comments."
+},
+"n12": {
+"start": 56.255,
+"dur": 2.074,
+"kind": "N",
+"cap": "Follow Awazzzz... and look twice."
+}
+},
+"total": 58.679
+}

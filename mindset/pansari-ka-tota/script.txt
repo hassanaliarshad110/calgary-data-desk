@@ -1,0 +1,14 @@
+h1 [N] Myth: you're great at reading people. Truth? Often... you're reading yourself.
+n2 [N] Rumi tells it with a parrot. A sweet-voiced green parrot... that watches over a shop.
+n3 [N] One day it flaps off its bench... and spills the bottles of rose oil. Its owner strikes it on the head. It goes bald... and silent.
+n4 [N] Three days, not a word. The owner regrets it... and tries everything.
+n5 [N] Then a bald dervish in a rough wool frock walks past... and the parrot screeches.
+q1 [Q] "How were you mixed up with the bald, O baldpate? Did you, then, spill oil from the bottle?"
+n6 [N] The people nearby laugh... at the parrot. Rumi tells us why...
+q2 [Q] "it deemed the wearer of the frock to be like itself."
+n7 [N] Here's my take. The parrot wasn't stupid. It was hurt... and it saw its own story on a stranger's head.
+n8 [N] We do it too. A new teammate is quiet... so you decide she's angry with you. Because when you go quiet... you usually are.
+n9 [N] Same look... different story.
+n10 [N] This morning, pick one person you've already labelled. Write the label... then one fact that doesn't fit.
+n11 [N] Which first impression did you get totally wrong? Drop it in the comments.
+n12 [N] Follow Awazzzz... and look twice.
