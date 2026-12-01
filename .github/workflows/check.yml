@@ -16,7 +16,7 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -q playwright requests && python -m playwright install --with-deps chromium
       - run: cd app && python -c "import sys; sys.path[:0]=['web','.']; import build_site; build_site.page('../out')"
-      - run: python probe/probe/check.py out shots
+      - run: python probe/probe/probe/check.py out shots
       - name: Push screenshots only
         run: |
           cd shots && git init -q && git checkout -q --orphan fetched-bg && git add -A
