@@ -1,0 +1,23 @@
+name: Boundary fetch
+on:
+  push:
+    branches: [site-check-geo]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download boundary files (read-only)
+        run: |
+          mkdir out && cd out
+          curl -sSL -A "Mozilla/5.0" -o iap_91.geojson https://albertaridings.org/iap_91_ridings_unofficial.geojson || true
+          curl -sSL -A "Mozilla/5.0" -o albertaridings.html https://albertaridings.org/ || true
+          curl -sSL -A "Mozilla/5.0" -o ixby.html https://ixby.github.io/ || true
+          curl -sSL -A "Mozilla/5.0" -o ped2019.geojson "https://geospatial.alberta.ca/titan/rest/services/boundary/goa_administrative_area_10tm_nad83_aep/MapServer/3/query?where=1%3D1&outFields=EDNUMBER,EDNAME&returnGeometry=true&f=geojson&outSR=4326" || true
+          ls -la
+      - name: Push files only
+        run: |
+          cd out && git init -q && git checkout -q --orphan fetched-geo && git add -A
+          git -c user.name="Hassan Ali" -c user.email=hassanaliarshad110@users.noreply.github.com commit -qm "Boundary files"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" fetched-geo
