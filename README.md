@@ -3,6 +3,27 @@
 Daily animated Reels for the Facebook page (currently named Shia Voice Dubai; on-screen and spoken branding is just "SHIA VOICE" / شیعہ وائس / شيعة فويس, never "Dubai") (Metricool brand "Shia voice", blogId 8027214, Facebook only).
 Each episode is made in Urdu and Arabic, vertical 1080x1920, 30 fps, narrated, subtitles burned in.
 
+CONTENT SCOPE (Hassan's rule, Nov 30 2026; overrides every older topic rule and the calendar's older ideas)
+- Shia Voice covers ONLY two subjects:
+  1. Historic Shia shrines and sacred sites: the shrines of the Imams and the Ahlul Bayt (Najaf, Karbala, Kadhimiya, Samarra,
+     Mashhad, Baqi, Damascus, Qom...), the shrines of their descendants and companions (imamzadehs, Shah Abdul Azim, Shah Cheragh,
+     Muslim ibn Aqil, Hurr, Kumayl...), and historic Shia mosques, imambaras and ashurkhanas (Kufa, Sahla, Jamkaran, Lucknow,
+     Hyderabad, Lahore, Dhaka...): who is buried there, how the site grew, its builders, architecture, rituals and history.
+  2. Major Shia scholars: the companions-scholars of the Imams (Zurara, Hisham, Aban...), the classical scholars (Kulayni, Saduq,
+     Mufid, Murtada, Tusi, the Hillis, the two Shahids, Majlisi, Hurr al-Amili...), and later maraji' and authors (Ansari, Akhund
+     Khurasani, Tabatabai, Amini, Khoei...), including scholars of the subcontinent: their life, teachers, books and legacy.
+     Scholars who have died only; no living scholars, no current politics, and no political or revolutionary angle on any scholar.
+- SPECIAL OCCASIONS: on the birth (wiladat) or martyrdom/death (shahadat/wafat) day of an Imam, the Prophet ﷺ, Bibi Fatima (s.a.)
+  or another member of the Ahlul Bayt (Bibi Khadija, Bibi Zainab, Hazrat Abbas, Ali Akbar, Abu Talib, Umm al-Banin...), and on
+  Eid al-Fitr, Eid al-Adha, Ghadir, Mubahala, Mab'ath, Ashura and Arbaeen, Topic 1 is about THAT person or day; Topic 2 that day is
+  their shrine where one exists (e.g. Wiladat Imam Ali -> the Najaf shrine), otherwise a shrine or scholar topic.
+- Every other day, BOTH topics are a shrine or a scholar. No general history, battles, companions' stories, du'a explainers or
+  worship how-tos unless they are told through a shrine or a scholar (e.g. "Kumayl's shrine", not "Du'a Kumayl").
+- Calendar rows reading "(open: a historic Shia shrine or a major Shia scholar not yet covered ...)" are picked at run time:
+  choose one not already anywhere in the sheet, write it into the row before scripting.
+- When adding new calendar rows, follow this scope; alternate shrine and scholar across the two daily topics where possible;
+  place a person's shrine near their occasion day.
+
 Hard rules
 - Never show the face or hands of the Prophet, the Ahlul Bayt or any holy personality: they appear only as light (`holyLight`).
 - Other people are dark silhouettes with no features. Nothing graphic.
