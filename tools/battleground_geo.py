@@ -9,8 +9,9 @@ Election Battleground (projected, simplified and written as SVG paths).
 
 Sources (credited on the page):
   map in force (87, 2019): Government of Alberta, Provincial Electoral Divisions (Open Government Licence - Alberta)
-  commission's map (89): Will Conner, Alberta Electoral Boundary Audit, rebuilt from the commission's report maps
-                         (unofficial; CC BY-NC-SA 4.0), github.com/Ixby/alberta-electoral-boundaries-audit
+  commission's map (89): Elections Alberta's boundary file (released May 2026) as distributed in Will Conner's Alberta
+                         Electoral Boundary Audit (CC BY-NC-SA 4.0), github.com/Ixby/alberta-electoral-boundaries-audit;
+                         the simplified outlines this tool writes are shared under the same licence
   adopted map (91): albertaridings.org, rebuilt from the advisory panel's report maps (unofficial)
 The outlines drawn here are simplified for the screen and are not legal boundaries.
 """
@@ -20,7 +21,7 @@ LAT0 = 53.5
 K = 5000.0                      # projected units per degree of latitude (1 unit is about 22 m)
 CX = math.cos(math.radians(LAT0))
 RENAMED = {'Calgary-McCall': 'Calgary-Bhullar-McCall'}
-CITY = {'calgary': (-114.35, 50.84, -113.85, 51.22), 'edmonton': (-113.75, 53.38, -113.25, 53.72)}
+CITY = {'calgary': (-114.43, 50.84, -113.83, 51.22), 'edmonton': (-113.80, 53.27, -113.20, 53.72)}
 
 
 def proj(lon, lat):
@@ -153,13 +154,13 @@ def main():
     out = {'units': 'projected: x = (longitude + 115) x cos(53.5) x 5000, y = (56.5 - latitude) x 5000',
            'views': dict(view, alberta=[-15100, -17700, 30200, 55400]), 'maps': maps,
            'sources': [
-               {'map': 'old', 'name': 'Government of Alberta, Provincial Electoral Divisions (2019 boundaries)', 'licence': 'Open Government Licence - Alberta',
+               {'map': 'old', 'name': 'Government of Alberta, Provincial Electoral Divisions (set in 2017, in use since 2019)', 'licence': 'Open Government Licence - Alberta',
                 'url': 'https://open.alberta.ca/opendata/electoral-division'},
-               {'map': 'commission', 'name': 'Will Conner, Alberta Electoral Boundary Audit: the commission\'s map rebuilt from its report (unofficial)', 'licence': 'CC BY-NC-SA 4.0',
+               {'map': 'commission', 'name': 'Elections Alberta\'s boundary file for the commission\'s map, as distributed in Will Conner\'s Alberta Electoral Boundary Audit', 'licence': 'CC BY-NC-SA 4.0',
                 'url': 'https://github.com/Ixby/alberta-electoral-boundaries-audit'},
                {'map': 'adopted', 'name': 'albertaridings.org: the advisory panel\'s map rebuilt from its report (unofficial)', 'licence': 'not stated by the publisher',
                 'url': 'https://albertaridings.org/'}],
-           'note': 'Outlines simplified for the screen; not legal boundaries. The two new maps are unofficial rebuilds from the report maps until official boundary files are published.'}
+           'note': 'Outlines reprojected and simplified for the screen; not legal boundaries. The commission map outlines are Elections Alberta\'s file as distributed in the audit above (CC BY-NC-SA 4.0; these simplified outlines are shared under the same licence). The adopted map outlines are an unofficial rebuild from the panel\'s report maps until official boundary files are published.'}
     json.dump(out, open(dest, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print({k: len(v) for k, v in maps.items()}, 'bytes', len(json.dumps(out, separators=(',', ':'))))
 

@@ -6,7 +6,10 @@
 'use strict';
 let BG = null, bgMap = 'adopted', bgRegion = 'Calgary', bgSort = 'close', bgSeat = '', bgBusy = false, bgThread = [];
 const bgP = (v, d = 1) => isNum(v) ? fmt(v, d) : '–';
-const bgCol = p => (typeof elColor === 'function' ? elColor(p) : (p === 'UCP' ? '#2563EB' : '#EA580C'));
+// fixed for this screen (blue and amber, readable on the dark card and for most colour vision), so the map never
+// changes colour with what else the visitor opened first
+const BG_COL = { UCP: '#3B82F6', NDP: '#F59E0B' };
+const bgCol = p => BG_COL[p] || '#94A3B8';
 
 async function bgLoad() {
   if (BG) return BG;
@@ -85,12 +88,12 @@ function bgTable() {
 // majority; and the front line (every seat in order of its lead). Positive swing: points of all votes moving from the
 // UCP to the NDP; negative: from the NDP to the UCP. The same arithmetic as the table: a seat changes hands when the
 // swing passes half its lead.
-let GEO = null, bgSwing = 0, bgZoom = 'calgary', bgAnim = 0, bgVB = null, bgHover = '';
+let GEO = null, bgSwing = 0, bgZoom = 'calgary', bgAnim = 0, bgZoomAnim = 0, bgHover = '';
 const BG_MAX = 10;
 async function bgGeoLoad() {
   if (GEO) return GEO;
   for (const u of ['battleground_geo.json', '../data/battleground_geo.json']) {
-    try { const r = await fetch(u); if (r.ok) { GEO = await r.json(); return GEO; } } catch (e) { /* next */ }
+    try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { GEO = await r.json(); return GEO; } } catch (e) { /* next */ }
   }
   return null;
 }
@@ -98,7 +101,7 @@ const bgMargin = (r, s) => (r.total ? (r.ucp - r.ndp) / r.total * 100 : 0) - 2 *
 const bgLead = (r, s) => { const m = bgMargin(r, s); return m > 0 ? 'UCP' : m < 0 ? 'NDP' : 'Tie'; };
 function bgTally(k, s) {
   const M = BG.maps[k], t = { UCP: 0, NDP: 0, Tie: 0, calUCP: 0, calNDP: 0, changed: 0 };
-  (M.rows || []).forEach(r => { const l = bgLead(r, s); t[l]++; if (r.region === 'Calgary' && l !== 'Tie') t['cal' + l]++; if (l !== r.leader) t.changed++; });
+  (M.rows || []).forEach(r => { const l = bgLead(r, s); t[l]++; if (r.region === 'Calgary' && l !== 'Tie') t['cal' + l]++; if (l !== r.leader && l !== 'Tie') t.changed++; });
   t.gov = t.UCP >= M.majority ? 'UCP' : t.NDP >= M.majority ? 'NDP' : '';
   return t;
 }
@@ -112,26 +115,25 @@ function bgBattle() {
   const M = BG.maps[bgMap], maj = M.majority, n = M.seats;
   if (!GEO || !GEO.maps || !GEO.maps[bgMap]) return '';
   const G = GEO.maps[bgMap], V = GEO.views[bgZoom];
-  bgVB = V.slice();
   const paths = (M.rows || []).map(r => { const g = G[r.name]; if (!g) return '';
-    return `<path class="bgm-d" data-bgm="${esc(r.name)}" d="${g.d}" tabindex="0" role="button" aria-label="${esc(r.name)}"></path>`; }).join('');
+    return `<path class="bgm-d" data-bgm="${esc(r.name)}" d="${g.d}"></path>`; }).join('');
   const labels = (M.rows || []).filter(r => r.region !== 'Rest of Alberta').map(r => { const g = G[r.name]; if (!g || !g.c) return '';
     return `<text class="bgm-l bgm-l-${r.region === 'Calgary' ? 'cal' : 'edm'}" x="${g.c[0]}" y="${g.c[1]}">${esc(bgShort(r.name))}</text>`; }).join('');
   const zooms = [['calgary', 'Calgary'], ['edmonton', 'Edmonton'], ['alberta', 'All of Alberta']];
   const src = (GEO.sources || []).find(s => s.map === bgMap) || {};
-  const tick = isNum(M.ndp_majority_swing_pts) ? `<i class="bgs-tick" style="left:${50 + 50 * M.ndp_majority_swing_pts / BG_MAX}%" title="Change of government"><span>change of government · ${fmt(M.ndp_majority_swing_pts, 2)}</span></i>` : '';
+  const tick = isNum(M.ndp_majority_swing_pts) ? `<i class="bgs-tick" style="left:${50 + 50 * M.ndp_majority_swing_pts / BG_MAX}%" title="The majority changes hands just past this swing"><span>majority changes hands · past ${fmt(M.ndp_majority_swing_pts, 2)}</span></i>` : '';
   const others = ['old', 'commission', 'adopted'].map(k => `<tr data-bgcmp="${k}"${k === bgMap ? ' class="is-on"' : ''}><th scope="row">${esc(BG.maps[k].label)}</th><td class="num" data-c="UCP"></td><td class="num" data-c="NDP"></td><td data-c="gov"></td></tr>`).join('');
   return `<section class="el-cr span-12 bgb" id="bg-battle">
-    <div class="el-cr-kicker">The battle for ${maj} · ${esc(M.label)}</div>
+    <div class="el-cr-kicker">The race to ${maj} · ${esc(M.label)}</div>
     <h2 class="el-cr-title">Who reaches ${maj} first?</h2>
     <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Deeper colour means a safer lead. Choose a division on the map for its numbers.</div>
     <div class="bgb-grid">
       <div class="bgb-mapcol">
         <div class="bgb-mapbar"><div class="seg small bgb-zoom" role="radiogroup" aria-label="Zoom">${zooms.map(([k, t]) => `<button type="button" role="radio" aria-checked="${k === bgZoom}" data-bgzoom="${k}">${t}</button>`).join('')}</div>
           <div class="bgb-legend"><span><i style="background:${bgCol('UCP')}"></i>UCP leads</span><span><i style="background:${bgCol('NDP')}"></i>NDP leads</span><span><i class="bgb-flip"></i>changes hands</span></div></div>
-        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Map of the ${esc(M.label)}: choose a division">${paths}<g class="bgm-labels${bgZoom === 'alberta' ? ' is-off' : ''}">${labels}</g></svg>
+        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division">${paths}<path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' ? ' is-off' : ''}">${labels}</g></svg>
           <div class="bgb-tip" id="bgb-tip" hidden></div>
-          ${bgZoom === 'alberta' ? '<div class="bgb-hint">Zoom to Calgary or Edmonton to choose a city division.</div>' : ''}</div>
+          <div class="bgb-hint"${bgZoom === 'alberta' ? '' : ' hidden'}>Zoom to Calgary or Edmonton to choose a city division.</div></div>
         <div class="bgb-seat" id="bgb-seat"></div>
       </div>
       <div class="bgb-side">
@@ -144,18 +146,19 @@ function bgBattle() {
         <div class="bgb-gov" id="bgb-gov" aria-live="polite"></div>
         <div class="bgb-swing">
           <label for="bgb-range" class="bgb-sl">Swing</label><output id="bgb-out" for="bgb-range"></output>
-          <div class="bgs-wrap"><input type="range" id="bgb-range" min="${-BG_MAX}" max="${BG_MAX}" step="0.01" value="${bgSwing}" aria-describedby="bgb-out">${tick}<i class="bgs-zero"></i></div>
+          <div class="bgs-wrap"><input type="range" id="bgb-range" min="${-BG_MAX}" max="${BG_MAX}" step="0.05" value="${bgSwing}" aria-describedby="bgb-out">${tick}<i class="bgs-zero"></i></div>
           <div class="bgs-ends"><span>← toward UCP</span><span>2023</span><span>toward NDP →</span></div>
+          <p class="bgs-note">A what-if on the 2023 votes, not a forecast.</p>
           <div class="bgs-btns"><button type="button" class="btn small" data-bgrun="-1">◀ Run toward UCP</button><button type="button" class="btn small" data-bgrun="0">Reset</button><button type="button" class="btn small" data-bgrun="1">Run toward NDP ▶</button></div>
         </div>
-        <div class="bgb-stats"><div><b id="bgb-chg">0</b><span>seats change hands</span></div><div><b id="bgb-cal">–</b><span>Calgary seats (UCP · NDP)</span></div></div>
+        <div class="bgb-stats"><div><b id="bgb-chg">0</b><span id="bgb-chl">seats change hands</span></div><div><b id="bgb-cal">–</b><span>Calgary seats (UCP · NDP)</span></div></div>
         <table class="bgb-cmp"><caption>The same swing on the three maps</caption><thead><tr><th scope="col">Map</th><th scope="col" class="num">UCP</th><th scope="col" class="num">NDP</th><th scope="col">Majority</th></tr></thead><tbody>${others}</tbody></table>
       </div>
     </div>
-    <div class="bgb-front"><div class="bgb-fh"><h3>The front line</h3><span>Every seat in order of its 2023 lead, safest UCP on the left and safest NDP on the right. A uniform swing pushes the white line across; the gold marks are the ${maj}th seat from each end; Calgary seats are underlined.</span></div>
+    <div class="bgb-front"><div class="bgb-fh"><h3>Every seat, in order</h3><span>Every seat in order of its 2023 lead, safest UCP on the left and safest NDP on the right. A uniform swing moves the white line across; the gold marks are the ${maj}th seat from each end; Calgary seats are underlined.</span></div>
       <div class="bgb-strip" id="bgb-strip"></div>
       <div class="bgb-next" id="bgb-next"></div></div>
-    <p class="bgb-src">Outlines: ${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.name)}</a>` : esc(src.name || '')}${src.licence ? `, ${src.licence === 'CC BY-NC-SA 4.0' ? '<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>' : esc(src.licence)}` : ''}; simplified for the screen, not legal boundaries. ${bgMap === 'old' ? '' : 'Unofficial until official boundary files are published. '}Votes: ${esc(M.basis)}. A uniform swing is a model: real swings differ from seat to seat.</p>
+    <p class="bgb-src">Outlines: ${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.name)}</a>` : esc(src.name || '')}${src.licence ? (src.licence === 'CC BY-NC-SA 4.0' ? `, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>; reprojected and simplified here, and these simplified outlines are shared under the same licence` : `; licence: ${esc(src.licence)}; simplified here`) : '; simplified here'}. Outlines are drawn for the screen and are not legal boundaries.${bgMap === 'adopted' ? ' The adopted map’s outlines are an unofficial rebuild until official boundary files are published.' : ''} Votes: ${esc(M.basis)}. A uniform swing is a model: real swings differ from seat to seat.</p>
   </section>`;
 }
 
@@ -176,8 +179,9 @@ function bgSeatCard() {
     </div>
     <div class="bgb-seat-b"><button type="button" class="btn small" data-bggo="strategy">Seat strategy ↓</button><button type="button" class="btn small" data-bggo="table">Find in the table ↓</button></div>`;
   box.querySelectorAll('[data-bggo]').forEach(b => b.addEventListener('click', () => {
-    if (b.dataset.bggo === 'table') { if (bgRegion !== 'All' && r.region !== bgRegion) { bgRegion = r.region; renderBattleground(true); }
-      const row = [...document.querySelectorAll('.bg-table [data-bgseat]')].find(x => x.dataset.bgseat === r.name); if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    if (b.dataset.bggo === 'table') {
+      const go = () => { const row = [...document.querySelectorAll('.bg-table [data-bgseat]')].find(x => x.dataset.bgseat === r.name); if (row) { row.scrollIntoView({ behavior: 'smooth', block: 'center' }); row.focus({ preventScroll: true }); } };
+      if (bgRegion !== 'All' && r.region !== bgRegion) { bgRegion = r.region; renderBattleground(true).then(go); } else go(); }
     else { const s = $('#bg-strategy'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   }));
 }
@@ -191,17 +195,19 @@ function bgUpdate() {
     p.style.fillOpacity = String(0.28 + 0.72 * Math.min(1, Math.abs(m) / 25));
     p.classList.toggle('is-flip', l !== r.leader && l !== 'Tie');
     p.classList.toggle('is-sel', r.name === bgSeat); });
-  const sel = svg.querySelector('.bgm-d.is-sel'); if (sel) sel.parentNode.insertBefore(sel, svg.querySelector('.bgm-labels'));
+  const so = svg.querySelector('.bgm-selo'), g = GEO && GEO.maps[bgMap] && GEO.maps[bgMap][bgSeat]; if (so) so.setAttribute('d', g ? g.d : '');
   const t = bgTally(bgMap, s), n = M.seats;
   ['UCP', 'NDP'].forEach(p => { const f = $('#bgb-f-' + p); if (f) { f.style.height = (t[p] / n * 100) + '%'; f.classList.toggle('is-maj', t[p] >= M.majority); }
     const c = $('#bgb-n-' + p); if (c) c.textContent = t[p]; });
-  const out = $('#bgb-out'); if (out) out.textContent = bgSwingText(s);
+  const out = $('#bgb-out'), st = bgSwingText(s); if (out && out.textContent !== st) out.textContent = st;
   const rg = $('#bgb-range'); if (rg && Math.abs(+rg.value - s) > 0.001) rg.value = s;
   const gov = $('#bgb-gov');
   if (gov) { const base = bgTally(bgMap, 0).gov;
     gov.className = 'bgb-gov' + (t.gov !== base ? ' is-change' : '');
-    gov.innerHTML = t.gov ? `<b>${t.gov} majority</b> · ${t[t.gov]} of ${n} seats${t.gov !== base ? ' · the majority has changed hands' : ''}` : `<b>No majority</b> · ${t.UCP} UCP, ${t.NDP} NDP${t.Tie ? `, ${t.Tie} tied` : ''}`; }
+    const h = t.gov ? `<b>${t.gov} majority</b> · ${t[t.gov]} of ${n} seats${t.gov !== base ? ' · the majority has changed hands' : ''}` : `<b>No majority</b> · ${t.UCP} UCP, ${t.NDP} NDP${t.Tie ? `, ${t.Tie} tied` : ''}`;
+    if (gov.innerHTML !== h) gov.innerHTML = h; }
   const chg = $('#bgb-chg'); if (chg) chg.textContent = t.changed;
+  const chl = $('#bgb-chl'); if (chl) chl.textContent = t.changed === 1 ? 'seat changes hands' : 'seats change hands';
   const cal = $('#bgb-cal'); if (cal) cal.textContent = `${t.calUCP} · ${t.calNDP}`;
   document.querySelectorAll('.bgb-cmp [data-bgcmp]').forEach(tr => { const x = bgTally(tr.dataset.bgcmp, s);
     tr.querySelector('[data-c="UCP"]').textContent = x.UCP; tr.querySelector('[data-c="NDP"]').textContent = x.NDP;
@@ -209,7 +215,7 @@ function bgUpdate() {
   // the front line
   const strip = $('#bgb-strip');
   if (strip) { const rows = (M.rows || []).slice().sort((a, b) => bgMargin(b, 0) - bgMargin(a, 0));
-    if (!strip.children.length) strip.innerHTML = rows.map(r => `<button type="button" class="bgb-blk${r.region === 'Calgary' ? ' is-cal' : ''}" data-bgm="${esc(r.name)}" title="${esc(r.name)}" aria-label="${esc(r.name)}"></button>`).join('')
+    if (!strip.children.length) strip.innerHTML = rows.map(r => `<button type="button" class="bgb-blk${r.region === 'Calgary' ? ' is-cal' : ''}" data-bgm="${esc(r.name)}" title="${esc(r.name)}" tabindex="-1" aria-hidden="true"></button>`).join('')
       + `<i class="bgb-mk" style="left:${M.majority / n * 100}%"></i><i class="bgb-mk" style="left:${(n - M.majority) / n * 100}%"></i><i class="bgb-fl" id="bgb-fl"></i>`;
     let line = 0;
     strip.querySelectorAll('.bgb-blk').forEach((b, i) => { const r = rows[i], m = bgMargin(r, s), l = m > 0 ? 'UCP' : m < 0 ? 'NDP' : 'Tie';
@@ -237,6 +243,14 @@ function bgPick(name, zoomTo) {
   document.querySelectorAll('.bg-table tbody tr').forEach(tr => { const b = tr.querySelector('[data-bgseat]'); tr.classList.toggle('is-on', !!b && b.dataset.bgseat === name); });
 }
 
+// division names at about 11 px whatever the zoom and screen: the font is set in map units from the shown scale
+function bgLabelSize() {
+  const svg = $('#bgb-svg'); if (!svg) return;
+  const vb = (svg.getAttribute('viewBox') || '').split(/\s+/).map(Number), r = svg.getBoundingClientRect();
+  if (vb.length !== 4 || !r.width || !r.height) return;
+  const k = Math.max(vb[2] / r.width, vb[3] / r.height);
+  svg.style.setProperty('--bgl', (k * 11).toFixed(1) + 'px');
+}
 function bgZoomTo(z) {
   const svg = $('#bgb-svg'); if (!svg || !GEO) return;
   const from = (svg.getAttribute('viewBox') || '').split(/\s+/).map(Number), to = GEO.views[z];
@@ -244,10 +258,11 @@ function bgZoomTo(z) {
   document.querySelectorAll('[data-bgzoom]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.bgzoom === z)));
   const lab = svg.querySelector('.bgm-labels'); if (lab) lab.classList.toggle('is-off', z === 'alberta');
   const hint = document.querySelector('.bgb-hint'); if (hint) hint.hidden = z !== 'alberta';
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || from.length !== 4) { svg.setAttribute('viewBox', to.join(' ')); return; }
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || from.length !== 4) { svg.setAttribute('viewBox', to.join(' ')); bgLabelSize(); return; }
+  cancelAnimationFrame(bgZoomAnim);
   const t0 = performance.now(), D = 650, ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
-  const step = now => { const k = ease(Math.min(1, (now - t0) / D)); svg.setAttribute('viewBox', from.map((v, i) => v + (to[i] - v) * k).join(' ')); if (k < 1) requestAnimationFrame(step); };
-  requestAnimationFrame(step);
+  const step = now => { const k = ease(Math.min(1, (now - t0) / D)); svg.setAttribute('viewBox', from.map((v, i) => v + (to[i] - v) * k).join(' ')); if (k < 1) bgZoomAnim = requestAnimationFrame(step); else bgLabelSize(); };
+  bgZoomAnim = requestAnimationFrame(step);
 }
 
 function bgRun(dir) {
@@ -255,7 +270,7 @@ function bgRun(dir) {
   if (!dir) { bgSwing = 0; bgUpdate(); return; }
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { bgSwing = dir * BG_MAX * 0.6; bgUpdate(); return; }
   let last = performance.now(), hold = 0, gov = bgTally(bgMap, bgSwing).gov;
-  const target = dir * BG_MAX * 0.8;
+  const target = dir > 0 ? Math.max(bgSwing, BG_MAX * 0.8) : Math.min(bgSwing, -BG_MAX * 0.8);
   const step = now => {
     const dt = Math.min(64, now - last); last = now;
     if (hold > 0) { hold -= dt; bgAnim = requestAnimationFrame(step); return; }
@@ -282,11 +297,13 @@ function bgWireBattle() {
   svg.addEventListener('click', e => { const p = e.target.closest('.bgm-d'); if (p) bgPick(p.dataset.bgm, false); });
   svg.addEventListener('keydown', e => { const p = e.target.closest('.bgm-d'); if (p && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); bgPick(p.dataset.bgm, false); } });
   document.querySelectorAll('[data-bgzoom]').forEach(b => b.addEventListener('click', () => bgZoomTo(b.dataset.bgzoom)));
-  const rg = $('#bgb-range'); if (rg) rg.addEventListener('input', () => { cancelAnimationFrame(bgAnim); bgSwing = Math.abs(+rg.value) < 0.06 ? 0 : +rg.value; bgUpdate(); });
+  const rg = $('#bgb-range'); if (rg) rg.addEventListener('input', () => { cancelAnimationFrame(bgAnim); bgSwing = +rg.value; bgUpdate(); });
   document.querySelectorAll('[data-bgrun]').forEach(b => b.addEventListener('click', () => bgRun(+b.dataset.bgrun)));
   const strip = $('#bgb-strip');
   bgUpdate();
-  if (strip) strip.addEventListener('click', e => { const b = e.target.closest('[data-bgm]'); if (b) bgPick(b.dataset.bgm, true); });
+  bgLabelSize();
+  if (strip) strip.addEventListener('click', e => { const bs = strip.querySelectorAll('.bgb-blk'), bb = strip.getBoundingClientRect();
+    const i = Math.max(0, Math.min(bs.length - 1, Math.floor((e.clientX - bb.left) / bb.width * bs.length))); if (bs[i]) bgPick(bs[i].dataset.bgm, true); });
 }
 
 function bgLocked() { return !!(window.CDD_AI && window.CDD_AI.unlocked && !window.CDD_AI.unlocked('ea')); }
@@ -349,10 +366,10 @@ function bgStyle() {
 .bgm-d{stroke:#071121;stroke-width:1.1;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .35s ease,fill-opacity .35s ease;outline:none}
 .bgm-d.is-hov,.bgm-d:focus-visible{stroke:#fff;stroke-width:2.2}
 .bgm-d.is-flip{stroke:#f2b33d;stroke-width:2.4;animation:bgPulse 1.6s ease-in-out infinite}
-.bgm-d.is-sel{stroke:#fff;stroke-width:3.2;animation:none}
+.bgm-selo{fill:none;stroke:#fff;stroke-width:3.2;vector-effect:non-scaling-stroke;pointer-events:none}
 @keyframes bgPulse{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35}}
 .bgm-labels{pointer-events:none;transition:opacity .3s} .bgm-labels.is-off{opacity:0}
-.bgm-l{font:600 26px "Fira Sans",system-ui,sans-serif;fill:#F8FAFC;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#071121;stroke-width:5px;stroke-linejoin:round}
+.bgm-l{font:600 var(--bgl,26px) "Fira Sans",system-ui,sans-serif;fill:#F8FAFC;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:#071121;stroke-width:calc(var(--bgl,26px) / 5);stroke-linejoin:round}
 .bgb-tip{position:absolute;z-index:3;max-width:240px;padding:9px 11px;border-radius:10px;background:rgba(6,13,24,.94);border:1px solid #2b4a72;color:#E2E8F0;font-size:12px;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .bgb-tip b{display:block;font-size:13px;margin-bottom:2px;color:#fff} .bgb-tip span{display:block;color:#94A3B8}
 .bgb-hint{position:absolute;left:12px;bottom:12px;font-size:12px;color:#94A3B8;background:rgba(6,13,24,.8);padding:6px 10px;border-radius:8px}
@@ -382,7 +399,8 @@ function bgStyle() {
 .bgs-tick{position:absolute;top:-6px;width:2px;height:40px;background:#f2b33d;transform:translateX(-1px);z-index:1}
 .bgs-tick span{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:10px;color:#f2b33d;font-weight:700}
 .bgs-ends{display:flex;justify-content:space-between;font-size:11px;color:#94A3B8}
-.bgs-btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px} .bgs-btns .btn{flex:1 1 auto}
+.bgs-btns{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;margin-top:10px} .bgs-btns .btn{white-space:nowrap;padding-left:8px;padding-right:8px}
+.bgs-note{margin:8px 0 0;font-size:12px;color:#94A3B8}
 .bgb-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0} .bgb-stats div{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid #1E3A5F}
 .bgb-stats b{display:block;font-size:24px;color:#fff;font-variant-numeric:tabular-nums} .bgb-stats span{font-size:12px;color:#94A3B8}
 .bgb-cmp{width:100%;border-collapse:collapse;font-size:13px;color:#CBD5E1} .bgb-cmp caption{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#7DD3FC;font-weight:600;padding-bottom:6px}

@@ -6,7 +6,7 @@ Analytics: its summary, every section with its tables and chart data, the method
 Election Battleground: every electoral division on the three maps (the map in force, the independent commission's
 89-seat map and the adopted 91-seat map) with the 2023 votes, the leader, the lead, the swing that would change hands,
 population and deviation, and the swing each map needs for a change of government. Figures on the two new maps are
-unofficial estimates (2023 votes placed in the new lines) until Elections Alberta publishes boundary files.
+unofficial estimates (the 2023 votes placed in the new lines).
 """
 import json
 import os
