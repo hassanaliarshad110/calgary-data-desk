@@ -1,0 +1,189 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.886
+},
+{
+"id": "sc2",
+"start": 2.886,
+"lines": [
+"n2"
+],
+"dur": 6.02
+},
+{
+"id": "sc3",
+"start": 8.906,
+"lines": [
+"n3"
+],
+"dur": 4.477
+},
+{
+"id": "sc4",
+"start": 13.383,
+"lines": [
+"q1"
+],
+"dur": 5.4
+},
+{
+"id": "sc5",
+"start": 18.783,
+"lines": [
+"n4"
+],
+"dur": 5.256
+},
+{
+"id": "sc6",
+"start": 24.039,
+"lines": [
+"q2"
+],
+"dur": 3.273
+},
+{
+"id": "sc7",
+"start": 27.312,
+"lines": [
+"n6"
+],
+"dur": 5.775
+},
+{
+"id": "sc8",
+"start": 33.087,
+"lines": [
+"n7"
+],
+"dur": 4.205
+},
+{
+"id": "sc9",
+"start": 37.292,
+"lines": [
+"n8"
+],
+"dur": 5.789
+},
+{
+"id": "sc10",
+"start": 43.081,
+"lines": [
+"n9"
+],
+"dur": 2.987
+},
+{
+"id": "sc11",
+"start": 46.068,
+"lines": [
+"n10"
+],
+"dur": 5.636
+},
+{
+"id": "sc12",
+"start": 51.704,
+"lines": [
+"n11"
+],
+"dur": 3.661
+},
+{
+"id": "sc13",
+"start": 55.365,
+"lines": [
+"n12"
+],
+"dur": 2.787
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.866,
+"kind": "N",
+"cap": "He sang along with everyone... to the news of his own loss."
+},
+"n2": {
+"start": 2.946,
+"dur": 5.99,
+"kind": "N",
+"cap": "From Rumi's Masnavi. A traveller's weak, neglected donkey gets sold by his companions... to pay for a feast."
+},
+"n3": {
+"start": 8.966,
+"dur": 4.377,
+"kind": "N",
+"cap": "The room chants, the donkey is gone! He joins in... never asking whose."
+},
+"q1": {
+"start": 13.443,
+"dur": 5.32,
+"kind": "Q",
+"cap": "Next morning, his excuse... \"They were all singing the same words, so I felt impelled to sing them as well.\""
+},
+"n4": {
+"start": 18.843,
+"dur": 5.136,
+"kind": "N",
+"cap": "That's the fear of what people will say... in one scene. We sing the crowd's song, and lose our own."
+},
+"q2": {
+"start": 24.099,
+"dur": 3.213,
+"kind": "Q",
+"cap": "Machiavelli gives the Mind's answer... \"one judges by the result.\""
+},
+"n6": {
+"start": 27.372,
+"dur": 5.745,
+"kind": "N",
+"cap": "He meant it coldly. Win, and the means get forgiven. We don't buy that part... but talk does follow results."
+},
+"n7": {
+"start": 33.147,
+"dur": 4.085,
+"kind": "N",
+"cap": "Start a side business, and people smirk. Make it work... and they ask how."
+},
+"n8": {
+"start": 37.352,
+"dur": 5.759,
+"kind": "N",
+"cap": "Rumi answers from the Heart. In essence... copying is only a first step. Test it, before you make it yours."
+},
+"n9": {
+"start": 43.141,
+"dur": 2.907,
+"kind": "N",
+"cap": "So let results talk... and make sure the song is yours."
+},
+"n10": {
+"start": 46.128,
+"dur": 5.606,
+"kind": "N",
+"cap": "Today, pick one plan you dropped over what people might say. Take one small step... before telling anyone."
+},
+"n11": {
+"start": 51.764,
+"dur": 3.631,
+"kind": "N",
+"cap": "When you wonder what people will say... whose voice do you hear? Tell us below."
+},
+"n12": {
+"start": 55.425,
+"dur": 2.377,
+"kind": "N",
+"cap": "Follow Awazzzz... and sing your own song."
+}
+},
+"total": 58.152
+}
