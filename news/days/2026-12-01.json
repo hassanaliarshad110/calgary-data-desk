@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-01",
+ "published_at": "2026-12-01T23:40:37Z",
+ "articles": [
+  {
+   "title": "Budget hearing ends after 259 speakers as council turns to more than 200 amendments",
+   "dek": "With the public hearing closed, councillors start questioning department heads on Tuesday before debating changes to a plan that proposes a 15 per cent tax increase for 2027.",
+   "section": "City Hall",
+   "updated_from": "2026-11-30-tourism-calgary-and-parks-foundation-face-proposed-grant-cuts-as-budge",
+   "body": [
+    "The public hearing on Calgary's 2027-2030 budget is over, and council now moves to the part of the process where the numbers can change. Over six days, 336 people registered to address council and 259 spoke, either in person or by phone [2]. Mayor Jeromy Farkas described it as the best-attended budget public hearing in recent memory [2].",
+    "Recreation was the most common theme among speakers. The proposed budget sets aside $284 million for recreation infrastructure, but several projects in the city's GamePLAN for recreation facilities are not funded [2]. Other speakers raised affordable housing, transit, community partner organizations and the cost of living [2].",
+    "As proposed, the budget would raise property taxes by 15 per cent in 2027, followed by 10 per cent in 2028, 7.7 per cent in 2029 and 6 per cent in 2030 [2]. For a median home assessed at $688,000, the typical increase in 2027 would be about $53 a month, of which $16 comes from waste, recycling and water fees [2]. The operating budget would reach $6 billion next year, and capital spending would total $21 billion over the four years, including $6.5 billion for water [2].",
+    "Councillors have drafted roughly 228 amendments, according to LiveWire Calgary, while Global News reported more than 200 [1][2]. Each percentage point of the proposed tax rate is worth about $25 million, so holding the increase at zero would require roughly $375 million in cuts to the operating plan [1]. Ward 12 Coun. Mike Jamieson issued a news release on Monday restating his call for a zero per cent increase, and Ward 1 Coun. Kim Tyers has taken a similar position [1].",
+    "Spending areas mentioned as possible targets include the Safer Together program, civic partner budgets, the downtown office-to-residential conversion program, increases for police and fire, and Calgary Transit [1]. Ward 4 Coun. DJ Kelly said a cut usually means trimming a proposed increase rather than reducing the 2026 budget [1]. As an example, LiveWire noted that a 10 per cent reduction to the Calgary Police Service's $132-million four-year request would still leave a $119-million increase [1].",
+    "Farkas said about six percentage points of the proposed increase stem from costs the province has shifted to the city, including photo radar changes, medical response calls and the low-income transit pass [1].",
+    "Council resumes at 1 p.m. Tuesday, when it is expected to question department heads, including those for Calgary Transit, Calgary Fire and the Calgary Police Service, likely over several days before debate on amendments begins [1][2]. Chief financial officer Les Tochor told council that any change to tax instalments needs to be communicated by Dec. 4, or Dec. 11 at the latest, and City Clerk Kate Martin said only portions of five meeting days remain [1]."
+   ],
+   "key_facts": [
+    "259 of 336 registered speakers addressed council over six days",
+    "Proposed tax increases: 15% (2027), 10%, 7.7%, 6% (2030)",
+    "Roughly 200 to 228 amendments drafted; each 1% of tax is about $25 million",
+    "Council questions department heads starting Tuesday, Dec. 1"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Parks and recreation",
+    "Public safety"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "charts": [
+    {
+     "title": "Proposed annual property tax increase, 2027-2030",
+     "kind": "bar",
+     "labels": [
+      "2027",
+      "2028",
+      "2029",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Proposed increase",
+       "values": [
+        15,
+        10,
+        7.7,
+        6
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Public hearing complete; now Calgary councillors to plow through budget amendments",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/11/30/public-hearing-calgary-councillors-budget-amendments/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Calgary budget public hearing wraps after 259 speakers weigh in on 4-year proposal",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12171458/calgary-budget-hearing-november-30/",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-12-01-budget-hearing-ends-after-259-speakers-as-council-turns-to-more-than-2",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T23:40:37Z",
+   "words": 458
+  },
+  {
+   "title": "Calgary home sales fall 13.4 per cent in November as buyers and sellers pull back",
+   "dek": "The real estate board counted 1,339 sales last month, while the overall benchmark price edged up to $559,500.",
+   "section": "Business and economy",
+   "body": [
+    "Fewer homes changed hands in Calgary in November than a year earlier. The Calgary Real Estate Board reported 1,339 sales for the month, down 13.4 per cent from November 2025 [1].",
+    "Prices held roughly steady overall. The residential benchmark price rose 0.3 per cent to $559,500 [1]. The board's chief economist, Ann-Marie Lurie, said both potential buyers and existing owners are pulling back, which has meant less activity and fewer new listings [1].",
+    "New listings totalled 2,063, down 8.4 per cent from a year earlier, and inventory stood at 5,390 homes, down 3.5 per cent [1].",
+    "The picture differed by type of home. Benchmark prices for apartment-style units fell 8 per cent to $283,400, and row homes fell 4.9 per cent to $408,000 [1]. Detached homes were stable at $728,600, while semi-detached homes rose 1 per cent to $656,800 [1].",
+    "A photo caption with the Canadian Press report linked the slower market to a persistent oversupply and to lower immigration and migration from other provinces [1]. The report did not set out a forecast for the coming months [1].",
+    "The figures come as Calgary city council weighs a four-year budget that proposes a 15 per cent property tax increase for 2027, calculated for a median home assessed at $688,000 [2]. Property tax is based on assessed value rather than sale prices, but the housing market is one of several pressures residents raised during the recent budget hearing, where affordable housing was among the themes [2]."
+   ],
+   "key_facts": [
+    "1,339 sales in November, down 13.4% year over year",
+    "Benchmark price up 0.3% to $559,500",
+    "Apartment benchmark down 8% to $283,400; detached stable at $728,600",
+    "New listings down 8.4% to 2,063; inventory 5,390"
+   ],
+   "topics": [
+    "Housing",
+    "Economy"
+   ],
+   "image_query": "Calgary suburban houses",
+   "charts": [
+    {
+     "title": "November benchmark price by home type",
+     "kind": "hbar",
+     "labels": [
+      "Apartment",
+      "Row",
+      "Semi-detached",
+      "Detached"
+     ],
+     "series": [
+      {
+       "name": "Benchmark price",
+       "values": [
+        283400,
+        408000,
+        656800,
+        728600
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary home sales fall 13.4% in November: Real estate board",
+     "outlet": "Global News (The Canadian Press)",
+     "url": "https://globalnews.ca/news/12174402/calgary-real-estate-november-2026/",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "Calgary budget public hearing wraps after 259 speakers weigh in on 4-year proposal",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12171458/calgary-budget-hearing-november-30/",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-12-01-calgary-home-sales-fall-13-4-per-cent-in-november-as-buyers-and-seller",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T23:40:37Z",
+   "words": 245
+  },
+  {
+   "title": "Man charged after about 12,000 Triangle Rewards accounts compromised, with losses over $200,000",
+   "dek": "Police say transactions were linked to a Macleod Trail gas bar and that a Tesla, electronics and power tools were seized.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police have charged a man after an investigation into the fraudulent use of Canadian Tire Triangle Rewards accounts, with losses estimated at more than $200,000 [1].",
+    "According to the Calgary Police Service, about 12,000 accounts were compromised between August 2024 and April 2026 [1]. Police say the fraudulent transactions were linked to a Canadian Tire gas bar at 9940 Macleod Trail S.W. [1]. Canadian Tire identified the activity, contacted police and reimbursed affected account holders [1].",
+    "Officers from District 6 began investigating in April 2026 [1]. Police say they identified a person believed to be using fraudulent account barcodes to buy goods at businesses where Triangle Rewards points can be redeemed [1].",
+    "On Thursday, Nov. 5, officers arrested a suspect and executed a search warrant at a home in the 0 to 100 block of Belmont Common S.W. [1]. Investigators seized about $46,000 in suspected proceeds of crime, including a 2022 Tesla Model 3, electronics, bank cards, Triangle Rewards gift cards and new power tools [1].",
+    "Jerome Puno Mallari, 51, of Calgary, is charged with fraud over $5,000 and possession of proceeds of crime over $5,000 [1]. The charges have not been proven in court. He is next scheduled to appear in court on Friday, Dec. 11 [1].",
+    "Police say there is no immediate risk to Triangle Rewards account holders [1]. The service released the details in a statement posted on the morning of Dec. 1 [1]. Anyone with information is asked to call the police non-emergency line at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "About 12,000 Triangle Rewards accounts compromised from August 2024 to April 2026",
+    "Estimated losses above $200,000; account holders reimbursed",
+    "About $46,000 in suspected proceeds seized, including a 2022 Tesla",
+    "Court appearance set for Dec. 11"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts",
+    "Business"
+   ],
+   "image_query": "Calgary Police Service car",
+   "sources": [
+    {
+     "title": "Calgary man charged in connection to rewards points fraud",
+     "outlet": "Calgary Police Service (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/calgary-man-charged-in-connection-to-rewards-points-fraud",
+     "published": "2026-12-01"
+    }
+   ],
+   "id": "2026-12-01-man-charged-after-about-12-000-triangle-rewards-accounts-compromised-w",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T23:40:37Z",
+   "words": 252
+  }
+ ]
+}
