@@ -677,7 +677,7 @@ STUDIES = [
               'how far votes would have to move for a change of government, how equal the electoral divisions are, why Calgary is the battleground, '
               'and how the map was made. With the short version and the data and scripts to check every figure.',
      'extra': [('alberta-electoral-map-short-version.pdf', 'Short version (PDF)'), ('alberta-electoral-map-study.pdf', 'Full study (PDF)'),
-               ('alberta-electoral-map-data-and-scripts.zip', 'Data and scripts (ZIP)')]},
+               ('alberta-electoral-map-data-and-scripts.zip', 'Data, scripts and sources (ZIP)')]},
     {'path': 'studies/growth-or-spending/', 'kind': 'Independent study', 'date': 'November 13, 2026',
      'title': "Growth or Spending? Calgary's proposed 15% property tax increase",
      'blurb': 'Is the proposed increase about growth or about spending? The tax path against population and inflation, where the new money goes, '
@@ -846,8 +846,13 @@ def electoral_page(out, updated):
             f'<h1>{e(r["title"])}</h1>', f'<p class="lead">{e(r.get("subtitle") or "")}</p>',
             '<div class="facts"><h2>In short</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r.get('summary') or []) + '</ul></div>',
             f'<div class="study-open"><a class="cta" href="{pdf}">Read the full study (PDF)</a>'
-            f'<p><a href="{short}">The short version (PDF, 10 pages)</a> · <a href="{data}">Data and scripts (ZIP)</a>'
-            + (' · <a href="#video">Watch the video</a>' if video else '') + ' · <a href="#s1">Read the summary on this page ↓</a></p></div>']
+            f'<p><a href="{short}">The short version (PDF, 10 pages)</a> · <a href="{data}">Data, scripts and sources (ZIP)</a>'
+            + (' · <a href="#video">Watch the video</a>' if video else '') + ' · <a href="#s1">Read the summary on this page ↓</a></p></div>',
+            '<div class="facts"><h2>Download everything</h2><p>Every source, data file and script behind this study, in one ZIP: '
+            '<a href="' + data + '"><b>Data, scripts and sources (ZIP)</b></a>. Inside: the vote and population files for all three maps; '
+            'the scripts that reproduce every vote, seat, swing, simulation and stress-test figure (Python, standard library only); '
+            'the research files on the law, cost, rules, history and process with page references; every computed result; the ledger '
+            'tracing each key claim to its input; and SOURCES.md, which lists every source with its link. Checksums are in MANIFEST.sha256.</p></div>']
     if video:
         body.append('<h2 id="video">The study on video</h2>'
                     '<video controls preload="none" playsinline poster="../../video/alberta-electoral-map.jpg" style="width:100%;max-width:960px;border-radius:12px">'
