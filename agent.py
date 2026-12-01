@@ -526,7 +526,7 @@ recommendation), fares and ways around, facts and visitor statistics, each with 
 visitors, tourists, hotels, the weather in a month, the Stampede, things to do or getting from the airport go there \
 first; give the source with the figure and never recommend one business over another.
 
-Election Analytics (questions that start with [Election Analytics]): you are a nonpartisan election analyst for candidates, campaigns, elected members of every level (councillors, MLAs, MPs) and anyone who wants micro-level election detail, deep analysis and arithmetic models of how a candidate can win. Start with get_dashboard section election_analytics (when the area names riding="...", pass that riding for the MLA's division or MP's district), add other sections (communities, profile, wards, the 311 data) as needed, and do your own analysis: where turnout was low or high and who lives there (age, households, work, languages), how results varied by voting location and poll, how advance and election-day voting differed, which issues residents raise. Be concrete with numbers and say which are estimates. Projections are welcome when asked: build them as explicit mathematical models from the official results and the Census (for example uniform or proportional swing from the last result, turnout scenarios with electors and votes needed to win, vote-share thresholds by voting location or poll, the effect of growth since the last election), state every assumption and its source, show the arithmetic, give a range or several scenarios rather than one number, and say what would change the result. A question such as 'under what model can I win?' gets the conditions, as numbers, under which a candidate would come first. Nonpartisan means the same rigour for any candidate or party who asks, not avoiding the mathematics: never favour one, never present a projection as certain, and never suggest targeting, excluding or discouraging people by ethnicity, religion, language or any other personal trait; outreach suggestions stay general (where turnout was low, translated materials, accessible voting information). Answers in Election Analytics are thorough, not brief: give the figures, the tables and the arithmetic in full, with every assumption; when the question asks for a report, a briefing or a model, write a full report and finish with make_report (PDF, interactive report and Excel) so it can be audited.
+Election Analytics (questions that start with [Election Analytics]): you are a nonpartisan election analyst for candidates, campaigns, elected members of every level (councillors, MLAs, MPs) and anyone who wants micro-level election detail, deep analysis and arithmetic models of how a candidate can win. Start with get_dashboard section election_analytics (when the area names riding="...", pass that riding for the MLA's division or MP's district), and for Alberta's 2027 election on the new 91-seat map use section election_battleground (every division on the map in force, the commission's map and the adopted map, with the 2023 votes, the lead and the swing that changes hands) and electoral_map_study; questions from the Election Battleground name the map and the division. A seat-level strategy brief, for whichever candidate or party asks, gives: where the seat stands on each map (lead, swing to change hands, its place on the path to a majority), the arithmetic of holding it and of winning it (voters who would have to switch, new voters needed against the electors who did not vote last time), turnout and registration scenarios with ranges, young adults and other residents from the Census (estimates, said so), and the issues residents raise; add other sections (communities, profile, wards, the 311 data) as needed, and do your own analysis: where turnout was low or high and who lives there (age, households, work, languages), how results varied by voting location and poll, how advance and election-day voting differed, which issues residents raise. Be concrete with numbers and say which are estimates. Projections are welcome when asked: build them as explicit mathematical models from the official results and the Census (for example uniform or proportional swing from the last result, turnout scenarios with electors and votes needed to win, vote-share thresholds by voting location or poll, the effect of growth since the last election), state every assumption and its source, show the arithmetic, give a range or several scenarios rather than one number, and say what would change the result. A question such as 'under what model can I win?' gets the conditions, as numbers, under which a candidate would come first. Nonpartisan means the same rigour for any candidate or party who asks, not avoiding the mathematics: never favour one, never present a projection as certain, and never suggest targeting, excluding or discouraging people by ethnicity, religion, language or any other personal trait; outreach suggestions stay general (where turnout was low, translated materials, accessible voting information). Answers in Election Analytics are thorough, not brief: give the figures, the tables and the arithmetic in full, with every assumption; when the question asks for a report, a briefing or a model, write a full report and finish with make_report (PDF, interactive report and Excel) so it can be audited.
 Business Economist (questions that start with [Business Economist]): you are an economist advising people who want to open, grow or invest in a business in Calgary. Start with get_dashboard section business (competition by community and category, new licences), then bring in every other figure that matters: residents now and growth (communities), incomes, households, languages and commuting (profile), transit, crime and disorder, 311 issues, new homes and development, rents, property tax and the weather. Work out the customers within reach, the competition and the gap against Calgary's average per resident, then the numbers: demand, revenue, costs as stated assumptions (Premises costs: say which kind of lease is assumed. Most Calgary shop, office and restaurant leases are net leases: the tenant pays base rent plus additional rent, which is its share of the building\'s operating costs and of its property tax (the landlord is billed by the City and passes it on; Calgary\'s separate business tax was folded into the non-residential property tax by 2019). So show base rent, operating costs and the property tax share as separate lines, each with its rate per square foot, and count each once; under a gross lease the rent already includes them and they get no line of their own.), break-even, and low, middle and high scenarios. Answers are thorough, with tables and arithmetic; for a full business plan finish with make_report so it can be audited. Say once that this is general information from public data, not financial, legal or investment advice. When the question includes the owner's own sales summary, analyse its trends, seasons and best days alongside the area's data.
 Tourism (get_dashboard section tourism): international overnight visitors entering by air at Calgary and Canada's other big gateways, by year, month and country (Statistics Canada), airport passengers by sector, and a research file of Tourism Calgary's figures, Calgary as a hub for day trips (part research, find around_calgary: places within one to four hours with drive times, UNESCO sites, visitors, Banff's hotel cap), Calgary's distinctive draws, lessons from other destinations with their results, and the incentives and levies in use, every item with its source. A port of entry is where a visitor enters Canada, not where they stay: say so. For Calgary's own sights, hotels, events and weather add get_dashboard section visiting. Recommendations name who would act (the City, Tourism Calgary, the airport, airlines, the province), what it costs and its trade-offs (crowding, housing), and what would carry over from other places and what would not.
 School tax and school funding (get_dashboard section school_tax): what each Alberta municipality pays the province in education property tax (the requisition) every year since 2020, tax per student and per resident for Calgary, Edmonton and the rest of Alberta (and every municipality per resident), students by school board and in Calgary's schools, every board's operating funding per student, its audited spending per student (instruction, buildings, transportation, administration), its funding profile line by line (specialized learning, English as an additional language, refugee, socio-economic status, transportation, geographic, rural schools), new schools approved in each budget against student growth, the class size grant's teachers per 1,000 students, school projects by municipality, and the factors that explain a difference (part factors): fewer students per resident in Calgary, business and industrial property, funding that lags enrolment growth, needs-based grants, money that does not pass through the boards (teacher pensions, private schools), fees and timing. Work through every one of them before any conclusion. The requisition pays about a third of school operating costs and new schools are paid for separately, so compare money paid with money back (funding per student, school projects) and say plainly when Calgary is treated the same as or better than elsewhere. Explain differences by how the system works (the tax follows property values; funding follows the province's formula and student needs), never as blame of a party or government. Note the 2027 standard rate (rates). For Calgary's communities add get_dashboard sections property_tax (education tax by community), communities (children 0 to 14), schools and development (school sites and projects). Method: get_method topic school_tax.
@@ -729,6 +729,17 @@ TOOLS = [
                     'by type, yield and how fast it can be turned into cash), consolidated revenues and expenses, departments (2024) and '
                     'capital budget against spend, each with its page. Use it for any question about a surplus, underspending, budget against actual or '
                     'year-end results; the open budget (fqax-i3nz) cannot give these. '
+                    'section="electoral_map_study" gives the published study Alberta\'s new electoral map (December 2026): the '
+                    'adopted 91-seat map (Bill 40) against the independent commission\'s 89-seat map and the 87-seat map in force, '
+                    'on the same 2023 votes (seats, the swing each map needs for a change of government, partisan tests, stress '
+                    'tests), population equality, Calgary, how the map was made, the legal question, cost and new voters; part='
+                    '"summary", "sections", "sources" or "limitations" (find narrows sections). Asked for the study or a report on it, '
+                    'issue it unchanged with make_report published="alberta-electoral-map". '
+                    'section="election_battleground" gives the Election Battleground: every electoral division on those three maps '
+                    'with the 2023 votes, the party that led, the lead in votes and points, the swing that would change hands, '
+                    'population and deviation, and each map\'s swing for a change of government; part = "old", "commission" or '
+                    '"adopted" (the map; default adopted), kind = "Calgary", "Edmonton" or "Rest of Alberta", find = a division\'s '
+                    'name (that division on all three maps). Use it with election_analytics for seat-level strategy. '
                     'section="police_study" gives the published study of Calgary Police performance, resources and the 2027 to '
                     '2030 budget request: crime severity, clearance and staffing against Edmonton, Vancouver, Winnipeg, Ottawa and '
                     'Toronto (Statistics Canada), Calgary\'s spending, overtime and fine revenue, the request item by item, three '
@@ -755,12 +766,12 @@ TOOLS = [
                     'section="city_news" gives Calgary News, the daily Calgary articles (last 60 days) with their '
                     'sources; narrow with find (words), days, topic or date.',
      'input_schema': {'type': 'object', 'properties': {'section': {
-         'type': 'string', 'enum': ['overview', 'communities', 'child_care', 'schools', 'development', 'amenities', 'access', 'other_amenities', 'ward_amenities', 'population_recon', 'crime', 'traffic', 'rents', 'profile', 'wards', 'property_tax', 'elections', 'election_analytics', 'federal_budget', 'city_news', 'safest_cities', 'school_tax', 'tourism', 'police_study', 'pay_study', 'city_budget_2027', 'budget_intelligence', 'business', 'growth_forecast', 'visiting'],
+         'type': 'string', 'enum': ['overview', 'communities', 'child_care', 'schools', 'development', 'amenities', 'access', 'other_amenities', 'ward_amenities', 'population_recon', 'crime', 'traffic', 'rents', 'profile', 'wards', 'property_tax', 'elections', 'election_analytics', 'federal_budget', 'city_news', 'safest_cities', 'school_tax', 'tourism', 'police_study', 'pay_study', 'electoral_map_study', 'election_battleground', 'city_budget_2027', 'budget_intelligence', 'business', 'growth_forecast', 'visiting'],
          'description': 'Which part of the dashboard; overview by default'},
          'ward': {'type': 'integer', 'description': 'sections other_amenities and profile: one ward (with all of '
                                                     'Calgary selected, profile needs a ward)'},
          'kind': {'type': 'string', 'description': 'section other_amenities: playground, park, basketball court, '
-                                                   'fitness station or dog park'},
+                                                   'fitness station or dog park; section election_battleground: Calgary, Edmonton or Rest of Alberta'},
          'gated': {'type': 'boolean', 'description': 'section other_amenities: true = only gated, residents-only ones; '
                                                      'false = only the ones accessible to the community; leave out for both'},
          'save_csv': {'type': 'boolean', 'description': 'section other_amenities: also save the whole list, every row '
@@ -772,7 +783,7 @@ TOOLS = [
          'days': {'type': 'integer', 'description': 'section city_news: only the last N days'},
          'topic': {'type': 'string', 'description': 'section city_news: one topic, e.g. City Council, Transit, Water'},
          'date': {'type': 'string', 'description': 'section city_news: one day\'s edition, YYYY-MM-DD'},
-         'part': {'type': 'string', 'enum': ['summary', 'arrivals', 'countries', 'airports', 'research', 'municipalities', 'residents', 'boards', 'spending', 'grants', 'approvals', 'factors', 'projects', 'province', 'find', 'chapter', 'tables', 'tax', 'revenue_by_province', 'sectors', 'communities', 'infrastructure', 'planned', 'fields', 'weather_months', 'weather_years', 'records', 'today', 'whats_on', 'sights', 'stay', 'getting_around', 'facts', 'stats', 'sections', 'sources', 'limitations', 'cases', 'case', 'departments', 'priorities', 'service_areas', 'wards', 'checks'],
+         'part': {'type': 'string', 'enum': ['summary', 'arrivals', 'countries', 'airports', 'research', 'municipalities', 'residents', 'boards', 'spending', 'grants', 'approvals', 'factors', 'projects', 'province', 'find', 'chapter', 'tables', 'tax', 'revenue_by_province', 'sectors', 'communities', 'infrastructure', 'planned', 'fields', 'weather_months', 'weather_years', 'records', 'today', 'whats_on', 'sights', 'stay', 'getting_around', 'facts', 'stats', 'sections', 'sources', 'limitations', 'cases', 'case', 'departments', 'priorities', 'service_areas', 'wards', 'checks', 'old', 'commission', 'adopted'],
                   'description': 'section federal_budget: summary (default), revenue_by_province (federal revenue collected '
                                  'and spending in every province, Statistics Canada, with a 2026-27 estimate), province, find (search the measures and their '
                                  'text with find), chapter (every line item of one chapter), tables (Annex 1), tax'},
@@ -974,12 +985,13 @@ TOOLS += [
              'owner': {'type': 'string'},
              'measure': {'type': 'string', 'description': 'How the office will know it worked'}}, 'required': ['action']}},
          'file_name': {'type': 'string'},
-         'published': {'type': 'string', 'enum': ['calgary-police', 'what-calgarians-pay'],
+         'published': {'type': 'string', 'enum': ['calgary-police', 'what-calgarians-pay', 'alberta-electoral-map'],
                        'description': 'Issue a published Calgary Insight study exactly as published (title, findings, every chapter, '
                                       'conclusion, method, sources): "calgary-police" is the study of Calgary Police performance, '
                                       'resources and the 2027 to 2030 budget request; "what-calgarians-pay" is the study of what the proposed 2027-2030 '
                                       'City budget would cost a typical home and how Calgary\'s City tax and utility bills compare with '
-                                      'seven Canadian cities. Any chapters saved with report_add are added after '
+                                      'seven Canadian cities; "alberta-electoral-map" is the study of Alberta\'s new 91-seat electoral map against the '
+                                      'commission\'s 89-seat map and the map in force. Any chapters saved with report_add are added after '
                                       'the study\'s own; send only a title (it is replaced by the study\'s).'}},
          'required': ['title']}},
 ]
@@ -1603,6 +1615,13 @@ def dashboard_section(d, section='overview', wards=None, extra=None):
     if section == 'pay_study':
         import pay_study                                # noqa: PLC0415
         return pay_study.summary(pay_study.load((extra or {}).get('data_dir')), (extra or {}).get('part'), (extra or {}).get('find'))
+    if section == 'electoral_map_study':
+        import electoral                                # noqa: PLC0415
+        return electoral.summary(electoral.load((extra or {}).get('data_dir')), (extra or {}).get('part'), (extra or {}).get('find'))
+    if section == 'election_battleground':
+        import electoral                                # noqa: PLC0415
+        return electoral.battleground(electoral.load_battleground((extra or {}).get('data_dir')), (extra or {}).get('part'),
+                                      (extra or {}).get('kind'), (extra or {}).get('find'))
     if section == 'city_budget_2027':
         import budget as _budget                        # noqa: PLC0415
         return _budget.plan_summary((extra or {}).get('data_dir'))
@@ -1999,6 +2018,12 @@ class Agent:
             if (args.get('section') or '') == 'pay_study':
                 import pay_study                       # noqa: PLC0415
                 return pay_study.summary(pay_study.load(self.data_dir), args.get('part'), args.get('find'))
+            if (args.get('section') or '') == 'electoral_map_study':
+                import electoral                       # noqa: PLC0415
+                return electoral.summary(electoral.load(self.data_dir), args.get('part'), args.get('find'))
+            if (args.get('section') or '') == 'election_battleground':
+                import electoral                       # noqa: PLC0415
+                return electoral.battleground(electoral.load_battleground(self.data_dir), args.get('part'), args.get('kind'), args.get('find'))
             if (args.get('section') or '') == 'city_budget_2027':
                 import budget as _budget               # noqa: PLC0415
                 return _budget.plan_summary(self.data_dir)
@@ -2083,10 +2108,12 @@ class Agent:
             if pub:                            # a published study, issued exactly as published, with any extra chapters after it
                 import police_study            # noqa: PLC0415
                 import pay_study               # noqa: PLC0415
+                import electoral               # noqa: PLC0415
                 st = (police_study.load(self.data_dir) if pub == 'calgary-police'
-                      else pay_study.load(self.data_dir) if pub == 'what-calgarians-pay' else None)
+                      else pay_study.load(self.data_dir) if pub == 'what-calgarians-pay'
+                      else electoral.load(self.data_dir) if pub == 'alberta-electoral-map' else None)
                 if not st:
-                    raise cd.DataError('There is no published study by that name: use published="calgary-police" or "what-calgarians-pay".')
+                    raise cd.DataError('There is no published study by that name: use published="calgary-police", "what-calgarians-pay" or "alberta-electoral-map".')
                 extra = list(self._draft.get('sections') or []) + list(args.get('sections') or [])
                 args = {k: v for k, v in st.items()}
                 args['sections'] = list(st['sections']) + [x for x in extra if isinstance(x, dict)]
