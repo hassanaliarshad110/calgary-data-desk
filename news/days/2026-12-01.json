@@ -71,7 +71,18 @@
    "id": "2026-12-01-budget-hearing-ends-after-259-speakers-as-council-turns-to-more-than-2",
    "date": "2026-12-01",
    "published_at": "2026-12-01T23:40:37Z",
-   "words": 458
+   "words": 458,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg/1280px-%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Balancing_Act%22_by_Roy_Leadbeater,_Calgary_Municipal_Building,_Calgary,_Alberta,_2025-07-14_01.jpg",
+    "credit": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "\"Balancing Act\" by Roy Leadbeater, Calgary Municipal Building, Calgary, Alberta, 2025-07-14 01",
+    "query": "Calgary Municipal Building",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Municipal Building"
   },
   {
    "title": "Calgary home sales fall 13.4 per cent in November as buyers and sellers pull back",
@@ -138,7 +149,18 @@
    "id": "2026-12-01-calgary-home-sales-fall-13-4-per-cent-in-november-as-buyers-and-seller",
    "date": "2026-12-01",
    "published_at": "2026-12-01T23:40:37Z",
-   "words": 245
+   "words": 245,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary suburban houses"
   },
   {
    "title": "Man charged after about 12,000 Triangle Rewards accounts compromised, with losses over $200,000",
@@ -175,7 +197,18 @@
    "id": "2026-12-01-man-charged-after-about-12-000-triangle-rewards-accounts-compromised-w",
    "date": "2026-12-01",
    "published_at": "2026-12-01T23:40:37Z",
-   "words": 252
+   "words": 252,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pulled_Over_%284965874501%29_%282%29.jpg/1280px-Pulled_Over_%284965874501%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Pulled_Over_(4965874501)_(2).jpg",
+    "credit": "Michael Gil from Calgary, AB, Canada",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Pulled Over (4965874501) (2)",
+    "query": "Calgary Police Service car",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Police Service car"
   }
  ]
 }
