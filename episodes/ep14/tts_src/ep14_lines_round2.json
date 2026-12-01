@@ -1,0 +1,35 @@
+{
+ "kokoro": [],
+ "edge": [
+  {
+   "id": "h2",
+   "text": "भागो! भागो! मधुमक्खियाँ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "h2b",
+   "text": "भागो सब! मधुमक्खियाँ आ गईं!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، شہد کی مکھیوں کے چھتے کو کبھی نہ چھیڑو! دور رہو، اور بڑوں کو بتاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  },
+  {
+   "id": "n3b",
+   "text": "بچو! مکھیوں کا چھتا کبھی نہ چھیڑو! دور رہو، اور بڑوں کو بتاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}

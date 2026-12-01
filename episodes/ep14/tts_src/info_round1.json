@@ -1,0 +1,141 @@
+{
+ "kokoro": {
+  "q1": {
+   "dur": 1.963,
+   "ph": "mˈəmɛ̃ hũ mˈaːmaː! sˈuːsuː kˈʌɾ ɾˌəhaː hũ!"
+  },
+  "k1": {
+   "dur": 3.115,
+   "ph": "mˈaːmaː! ʋoː... ʋoː mˌeːɾi nˈʌi cˈʌməkneː ʋˈaːli ʈˈɔɾc hɛː!"
+  },
+  "da1": {
+   "dur": 2.24,
+   "ph": "dʰərmˈẽːdəɾ! cʰˈʌtːeː koː mˈʌt cʰˈeːr.oː!"
+  },
+  "da2": {
+   "dur": 2.197,
+   "ph": "ˈʌɾeː! mɛ̃ ɾəzˈaːi mẽː pʰˈʌns ɡˈʌjaː!"
+  },
+  "k2": {
+   "dur": 2.965,
+   "ph": "maːmˈaːː... mˌədʰʊmˈʌkkʰi... mˌʊɟʰeː ˈʌndəɾ lˈeː cəlˈoːː..."
+  },
+  "q2": {
+   "dur": 2.304,
+   "ph": "mˌədʰʊmˈʌkkʰɪjˌõ, ˈɪdʰəɾ ˈaːoː! ɾˈaːni jˈʌhã hɛː!"
+  },
+  "k3": {
+   "dur": 1.771,
+   "ph": "mˈaːmaː! kʰˈɪr.kˌi bˈʌnd kˈʌɾoː!"
+  },
+  "q3": {
+   "dur": 3.072,
+   "ph": "jeː lˈoː, tʊmhˌaːɾaː nˈʌjaː ɡʰˈʌɾ! sˈʌb seː dˈuːɾ, sˈʌb seː ˈupəɾ!"
+  },
+  "q7": {
+   "dur": 1.387,
+   "ph": "mˈaːmaː? mɛ̃ tˈoː jˈʌhã hũ!"
+  },
+  "k4": {
+   "dur": 1.344,
+   "ph": "jeː ʋˈaːli, mˈaːmaː?"
+  },
+  "da3": {
+   "dur": 4.587,
+   "ph": "kˈoːi sˌʊpəɾhˈiːɾoː ˈaːjaː tʰaː... mˌədʰʊmˈʌkkʰɪjˌõ koː nˈʌjaː ɡʰˈʌɾ dˈeː ɡˈʌjaː!"
+  },
+  "x1": {
+   "dur": 2.88,
+   "ph": "ˈʌɾeː! mˌeːɾi pətˈʌŋɡ ʈɾˌãsfˈɔrməɾ pˈʌɾ pʰˈʌns ɡˈʌi!"
+  }
+ },
+ "edge": {
+  "a1": "ok0",
+  "a2": "ok0",
+  "a3": "ok0",
+  "a4": "ok0",
+  "a5": "ok0",
+  "a6": "ok0",
+  "a6_alt": "ok0",
+  "a8": "ok0",
+  "a9": "ok0",
+  "a9_alt": "ok0",
+  "a10": "ok0",
+  "h1": "ok0",
+  "h1_alt": "ok0",
+  "h2": "ok0",
+  "h2_alt": "ok0",
+  "h3": "ok0",
+  "h3_alt": "ok0",
+  "g1": "ok0",
+  "g1_alt": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "a6": {
+   "en": "This. Red Cap.",
+   "ur": "یہ! لالکپ",
+   "hi": "ये लाल किप"
+  },
+  "a6_alt": {
+   "en": "This is the red cloth.",
+   "ur": "یہ! لال کپلا",
+   "hi": "ये लाल कप्रा"
+  },
+  "a9": {
+   "en": "and that light, that red cap.",
+   "ur": "اور وہ روشنی وہ لالکپ",
+   "hi": "और वो रोशनी वो लाल किप"
+  },
+  "a9_alt": {
+   "en": "And that light, that red cloth.",
+   "ur": "اور وہ روشنی وہ لال کپلا",
+   "hi": "और वो रोशनी वो लाल कप्ला"
+  },
+  "h1": {
+   "en": "Aaj to taza shahid milega.",
+   "ur": "آج تو تازا شہد ملے گا",
+   "hi": "आज तो ताजा शहेद मिलेगा"
+  },
+  "h1_alt": {
+   "en": "Aaj to taza shahd milega.",
+   "ur": "آج تو تازا شہد ملے گا",
+   "hi": "आज तो ताजा शहद मिलेगा"
+  },
+  "h2": {
+   "en": "dhāko madhu makhiyā",
+   "ur": "ڈھاکو، مدھو مکھیہ",
+   "hi": "दागो, मदूमक्या"
+  },
+  "h2_alt": {
+   "en": "Bhaagoo! Madhu Makhiya!",
+   "ur": "بھاغو، مدھو مکھیہ",
+   "hi": "बागो, मदू मख्या"
+  },
+  "h3": {
+   "en": "Sorry Dada Abu, now kabhi chhatta nahi chhedunga.",
+   "ur": "سوری دادہ ابو اب کبھی چھتا نہیں چیڑوں گا",
+   "hi": "सूरी दादा अब अब कभी चत्ता नहीं चेरूंगा"
+  },
+  "h3_alt": {
+   "en": "Sorry Dada Abu, now kabhi chhatta nahi chheronga.",
+   "ur": "سوری دادہ ابو اب کبھی چھتا نہیں چھیڑوں گا",
+   "hi": "सूरी दादा अबू अब कभी चत्ता नहीं चेलोंगा"
+  },
+  "g1": {
+   "en": "Sab log andar jao. Khidkiya bandh karo.",
+   "ur": "سب لوگ اندر جاؤ کھڑکیا بند کرو",
+   "hi": "सब लोग अंदर जाँ, खिरकिया बंद करो."
+  },
+  "g1_alt": {
+   "en": "Everyone go inside. Close the windows.",
+   "ur": "سب لوگ اندر جاو کھلکیا بند کرو",
+   "hi": "सब लोग अंदर जाओ, खिलकिया बंद करो."
+  },
+  "n3": {
+   "en": "Children should never touch the skin of a mosquito. Stay away and tell your elders. If you like the video, then like and subscribe.",
+   "ur": "بچوں شہد کی مقھی کے چھتے کو کبھی مچھے رو دور رہو اور بڑوں کو بتاو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्च्छो शहत की मक्खी के चत्टे को कभी मच्छेडो दूर रहु और बरों को बताओ वीडियो अच्छी लगी तो लाएक और सबस्क्राइब करो"
+  }
+ }
+}

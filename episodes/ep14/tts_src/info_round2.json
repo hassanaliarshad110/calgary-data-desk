@@ -1,0 +1,31 @@
+{
+ "kokoro": {},
+ "edge": {
+  "h2": "ok0",
+  "h2b": "ok0",
+  "n3": "ok0",
+  "n3b": "ok0"
+ },
+ "asr": {
+  "h2": {
+   "en": "dhāko dhāko madhumakhiya",
+   "ur": "بھاکو، بھاکو، مدھو مکھیہ",
+   "hi": "दागो, दागो, मदू मख्या"
+  },
+  "h2b": {
+   "en": "bhaago sab madhu makhya aagayi.",
+   "ur": "بھاغو سب، مدھو مکھیہ آگئیں",
+   "hi": "भागो सब, मदूमक्या आगगगगग"
+  },
+  "n3": {
+   "en": "Don't ever touch the roof of the children's honeycombs. Stay away and tell your elders. If you like the video, then like and subscribe.",
+   "ur": "بچوں شہد کی مکھیوں کے چھتے کو کبھی نہ چھرو دور رہو اور بڑوں کو بتاو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्च्छो शहत की मखियों के च्टे को कभी ना च्टेरो, दूर रहु और बावों को बताओ, वीडियो अच्छी लगी तो लाएक और स्बस्क्राइब करो."
+  },
+  "n3b": {
+   "en": "Children, never touch the skin of flies, stay away from it and tell your parents. If you like the video, then like and subscribe.",
+   "ur": "بچوں مکھیوں کا چھتہ کبھی نہ چیلو دور رہو اور بڑوں کو بتاو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो, मखियों का चट्टा कभी ना चेलो, दूर रहु और भवों को बताओ, वीडियो अच्छी लगी तो लाएक और स्व्स्क्राइब करो."
+  }
+ }
+}
