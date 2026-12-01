@@ -5656,10 +5656,16 @@
      "youtube short"
     ],
     "publish_at": "2026-11-30T20:15 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "time_note": "Extra post on request: 4th Facebook post of the day (max 4), 105 min after the 18:30 fun fact; Instagram's best hour (20:00) on Mondays"
+    "time_note": "Extra post on request: 4th Facebook post of the day (max 4), 105 min after the 18:30 fun fact; Instagram's best hour (20:00) on Mondays",
+    "confirmed_by": "2026-11-30 20:2x live session",
+    "public_urls": {
+     "facebook": "https://facebook.com/reel/1104959102435038",
+     "instagram": "https://www.instagram.com/reel/DgY4qFEBHqa/",
+     "youtube": "https://www.youtube.com/shorts/V0MyjvWTcbM"
+    }
    }
   ]
  }
