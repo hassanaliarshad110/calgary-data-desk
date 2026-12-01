@@ -3800,26 +3800,30 @@
 "method": {
 "lead": "Lead = votes of the first party minus votes of the second (UCP and NDP), in votes and in points of all votes cast.",
 "swing": "Swing to change hands = half the lead, in points: the share of all voters who would have to move from the leading party to the other for the seat to tie (uniform swing).",
-"majority": "Swing for an NDP majority = half the lead of the UCP-led seat that would give the NDP its majority seat, counting UCP-led seats from the closest.",
-"youth": "Aged 18 to 24 (estimate): residents of each Calgary electoral division on the map in force, from each community's 2021 Census age profile scaled to today's residents, taking two-fifths of the 15 to 19 band plus the 20 to 24 band. On the new maps, the closest division on the map in force gives the share, applied to the new division's population; new divisions with no clear predecessor are left blank. Outside Calgary: not yet available."
+"majority": "Swing for a change of government (an NDP majority, the UCP having led on the 2023 votes) = half the lead of the UCP-led seat that would give the NDP its majority seat, counting UCP-led seats from the closest.",
+"youth": "Aged 18 to 24 (estimate): residents, not electors, of each Calgary electoral division on the map in force, from each community's 2021 Census age profile scaled to today's residents, taking two-fifths of the 15 to 19 band plus the 20 to 24 band. On the new maps, the division of the same or closest name on the map in force gives the share (its lines may have changed), applied to the new division's population; new divisions with no clear predecessor are left blank. Outside Calgary: not yet available."
 },
 "sources": [
 {
-"name": "Elections Alberta, 2023 general election official results",
-"url": "https://officialresults.elections.ab.ca/orResultsPGE.cfm?EventId=101"
+"name": "Elections Alberta, 2023 general election: Statement of Vote and official results",
+"url": "https://www.elections.ab.ca/resources/reports/general-elections/"
 },
 {
 "name": "Kyle J. Hutton, 2023 votes transposed to the commission and adopted maps (unofficial)",
-"url": ""
+"url": "https://docs.google.com/spreadsheets/d/1XAD0goZJnSNUnxxtoGJCm-cXa0s7DcZTjuu-tnfZvig/edit?gid=1831274601#gid=1831274601"
 },
 {
-"name": "Electoral Boundaries Commission final report (March 2026) and the panel report (November 2026): population tables",
-"url": ""
+"name": "Electoral Boundaries Commission final report (March 2026): population table",
+"url": "https://www.assembly.ab.ca/docs/default-source/about-documents/legislative-assembly-office/other-reports/ebcfinalreport.pdf"
+},
+{
+"name": "Report of the Independent Advisory Panel on Electoral Boundaries (November 2026): population and area table",
+"url": "https://www.assembly.ab.ca/docs/default-source/committees/ceb/8.5x11_iapreport_digital_oct19_lowres.pdf?sfvrsn=3774d9bb_14"
 },
 {
 "name": "Calgary Insight study: Alberta's new electoral map",
 "url": "https://calgaryinsight.ca/studies/alberta-electoral-map/"
 }
 ],
-"notes": "Figures on the commission and adopted maps are unofficial estimates until Elections Alberta publishes boundary files. Populations are the panel's and commission's mid-2024 estimates. The same arithmetic for every seat, party and candidate; nothing here predicts a winner."
+"notes": "Figures on the commission and adopted maps are unofficial estimates until Elections Alberta publishes boundary files. Populations are the panel's and commission's mid-2024 estimates. The same arithmetic for every seat, party and candidate; nothing here predicts a winner. Placing votes in new lines is approximate: total votes differ slightly from the official count (1,764,915 official; 1,766,275 on the commission's map; 1,771,692 on the adopted map), and areas added from outside a division may carry few or no votes. By-elections since 2023 are not included."
 }

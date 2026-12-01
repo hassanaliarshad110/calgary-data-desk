@@ -92,6 +92,8 @@ def battleground(b, map_key=None, region=None, find=None, closest=None):
     for k in keys:
         rows = list(maps[k].get('rows') or [])
         if region:
+            if str(region).lower() not in ('calgary', 'edmonton', 'rest of alberta'):
+                return dict(out, error='kind must be Calgary, Edmonton or Rest of Alberta')
             rows = [r for r in rows if r.get('region', '').lower() == str(region).lower()]
         rows.sort(key=lambda r: r['lead_pts'])
         if closest:
