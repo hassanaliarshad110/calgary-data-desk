@@ -1,0 +1,589 @@
+{
+ "summary": {
+  "v": {
+   "lines": 15,
+   "check": [],
+   "pauses_closed": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "mean_acc": 0.989
+  }
+ },
+ "lexicon_entries": 78,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This hill was almost a suburb.",
+    "said": "This hill was almost a suburb.",
+    "heard": "This hill was almost a suburb.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.792,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Nose Hill Park covers more than eleven square kilometres. It's the largest City of Calgary park.",
+    "said": "Nose Hill Park covers more than eleven square kilometres. It's the largest City of Calgary park.",
+    "heard": "Knows Hill Park covers more than 11 square kilometers. It's the largest city of Calgary Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.556,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "park",
+      "before": "covers",
+      "at": 1.0,
+      "was": 0.18,
+      "words": [
+       [
+        "park",
+        0.58,
+        0.92
+       ],
+       [
+        "covers",
+        0.92,
+        1.44
+       ],
+       [
+        "more",
+        1.44,
+        1.68
+       ],
+       [
+        "than",
+        1.68,
+        1.82
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "People have lived in this area for at least ten thousand five hundred years, and there are tipi rings on the hill.",
+    "said": "People have lived in this area for at least ten thousand five hundred years, and there are tipi rings on the hill.",
+    "heard": "People have lived in this area for at least 10,500 years, and there are tippy rings on the hill.",
+    "acc": 0.909,
+    "mismatches": [
+     "thousand->(missing)",
+     "tipi->tippy"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "On the hill, a Blackfoot Confederacy landmark sign gives its Blackfoot name, which means Look Out Hill.",
+    "said": "On the hill, a Blackfoot Confederacy landmark sign gives its Blackfoot name, which means Look Out Hill.",
+    "heard": "On the hill, a Blackfoot Confederacy landmark sign gives its Blackfoot name, which means Lookout Hill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.76,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "In nineteen sixty-two, the Calgary Local Council of Women named Nose Hill as a possible park.",
+    "said": "In nineteen sixty-two, the Calgary Local Council of Women named Nose Hill as a possible park.",
+    "heard": "In 1962, the Calgary local council of women named Nose Hill as a possible park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.644,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "hill",
+      "before": "as",
+      "at": 4.45,
+      "was": 0.24,
+      "words": [
+       [
+        "hill",
+        4.06,
+        4.38
+       ],
+       [
+        "as",
+        4.38,
+        4.78
+       ],
+       [
+        "a",
+        4.78,
+        4.92
+       ],
+       [
+        "possible",
+        4.92,
+        5.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "But much of the land was privately owned. In nineteen seventy-two, City Council turned down a plan to develop it.",
+    "said": "But much of the land was privately owned. In nineteen seventy-two, City Council turned down a plan to develop it.",
+    "heard": "but much of the land was privately owned. In 1972, city council turned down a plan to develop it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.401,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Residents from eight communities met in Thorncliffe and sent City Council a citizens' brief. Council set up a park steering committee.",
+    "said": "Residents from eight communities met in Thorncliffe and sent City Council a citizens' brief. Council set up a park steering committee.",
+    "heard": "Residents from eight communities met in Thorncliffe and sent City Council a citizens brief. Council set up a park steering committee.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.284,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "communities",
+      "before": "met",
+      "at": 1.64,
+      "was": 0.21,
+      "words": [
+       [
+        "communities",
+        0.94,
+        1.48
+       ],
+       [
+        "met",
+        1.48,
+        2.0
+       ],
+       [
+        "in",
+        2.0,
+        2.16
+       ],
+       [
+        "thorncliffe",
+        2.16,
+        2.58
+       ]
+      ]
+     },
+     {
+      "after": "thorncliffe",
+      "before": "and",
+      "at": 2.7,
+      "was": 0.35,
+      "words": [
+       [
+        "thorncliffe",
+        2.16,
+        2.58
+       ],
+       [
+        "and",
+        2.58,
+        3.14
+       ],
+       [
+        "sent",
+        3.14,
+        3.34
+       ],
+       [
+        "city",
+        3.34,
+        3.64
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In nineteen seventy-nine, landowners asked to rezone land on the hill.",
+    "said": "In nineteen seventy-nine, landowners asked to rezone land on the hill.",
+    "heard": "In 1979, landowners asked to rezone land on the hill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.053,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Thousands of Calgarians signed a petition and marched along John Laurie Boulevard.",
+    "said": "Thousands of Calgarians signed a petition and marched along John Laurie Boulevard.",
+    "heard": "Thousands of Calgarians signed a petition and marched along John Laurie Boulevard.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.559,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "calgarians",
+      "before": "signed",
+      "at": 1.39,
+      "was": 0.17,
+      "words": [
+       [
+        "calgarians",
+        0.66,
+        1.34
+       ],
+       [
+        "signed",
+        1.34,
+        1.76
+       ],
+       [
+        "a",
+        1.76,
+        1.9
+       ],
+       [
+        "petition",
+        1.9,
+        2.24
+       ]
+      ]
+     },
+     {
+      "after": "petition",
+      "before": "and",
+      "at": 2.42,
+      "was": 0.34,
+      "words": [
+       [
+        "petition",
+        1.9,
+        2.24
+       ],
+       [
+        "and",
+        2.24,
+        2.86
+       ],
+       [
+        "marched",
+        2.86,
+        3.16
+       ],
+       [
+        "along",
+        3.16,
+        3.52
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "City Council voted against any rezoning. In nineteen eighty, it adopted the first master plan for Nose Hill Park.",
+    "said": "City Council voted against any rezoning. In nineteen eighty, it adopted the first master plan for Nose Hill Park.",
+    "heard": "City Council voted against any rezoning. In 1980, it adopted the first master plan for Nose Hill Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.092,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "council",
+      "before": "voted",
+      "at": 0.89,
+      "was": 0.18,
+      "words": [
+       [
+        "council",
+        0.32,
+        0.78
+       ],
+       [
+        "voted",
+        0.78,
+        1.28
+       ],
+       [
+        "against",
+        1.28,
+        1.7
+       ],
+       [
+        "any",
+        1.7,
+        1.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Buying the land took years. In nineteen eighty-nine, the City and the Province shared the twenty-six point six million dollar cost, and the hill became public land.",
+    "said": "Buying the land took years. In nineteen eighty-nine, the City and the Province shared the twenty-six point six million dollar cost, and the hill became public land.",
+    "heard": "Buying the land took years. In 1989, the city and the province shared the $26.6 million cost, and the hill became public land.",
+    "acc": 0.931,
+    "mismatches": [
+     "point->(missing)",
+     "dollar->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.931
+     }
+    ],
+    "dur": 9.687,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Today it contains one of the most significant examples of fescue grassland left on the Canadian prairies.",
+    "said": "Today it contains one of the most significant examples of fescue grassland left on the Canadian prairies.",
+    "heard": "Today it contains one of the most significant examples of fescue grassland left on the Canadian prairies.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.898,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "grassland",
+      "before": "left",
+      "at": 4.13,
+      "was": 0.37,
+      "words": [
+       [
+        "grassland",
+        3.52,
+        4.12
+       ],
+       [
+        "left",
+        4.12,
+        4.7
+       ],
+       [
+        "on",
+        4.7,
+        4.96
+       ],
+       [
+        "the",
+        4.96,
+        5.08
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "The hill that was almost a suburb is now a park surrounded by twelve communities.",
+    "said": "The hill that was almost a suburb is now a park surrounded by twelve communities.",
+    "heard": "The hill that was almost a suburb is now a park surrounded by 12 communities.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.391,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "suburb",
+      "before": "is",
+      "at": 1.65,
+      "was": 0.32,
+      "words": [
+       [
+        "suburb",
+        1.2,
+        1.54
+       ],
+       [
+        "is",
+        1.54,
+        2.06
+       ],
+       [
+        "now",
+        2.06,
+        2.32
+       ],
+       [
+        "a",
+        2.32,
+        2.46
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Have you walked Nose Hill?",
+    "said": "Have you walked Nose Hill?",
+    "heard": "Have you walked Nose Hill?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.323,
+    "input_lufs": -20.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

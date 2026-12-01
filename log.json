@@ -5593,9 +5593,15 @@
      "youtube short"
     ],
     "publish_at": "2026-11-30T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrl": {
+     "facebook": "https://facebook.com/reel/1938077323829498",
+     "instagram": "https://www.instagram.com/reel/DgYstGPtz7j/",
+     "youtube": "https://www.youtube.com/shorts/Er9brEuzzkM"
+    },
+    "confirmed_by": "2026-12-01 FLAGSHIP run"
    }
   ]
  },
@@ -5699,5 +5705,119 @@
   ],
   "next_check": "16:41",
   "checks": []
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill (Calgary Insight Origins)",
+  "topic_used": "Nose Hill: the citizen campaign (1962-1989) that kept the hill from housing and made it the largest City of Calgary park",
+  "changed_from_calendar": null,
+  "angle_note": "Calendar wording 'one of Canada's largest urban parks' not used (journalist phrase / unverified); City wording 'largest City of Calgary park' used. Hook 0b.2b map style: the real park outline covered in drawn lots wiping to grass.",
+  "central_figure": "$26.6 million buyout shared by the City and the Province in 1989; more than 11 km²",
+  "sources": [
+   "https://www.calgary.ca/csps/parks/locations/nw-parks/nose-hill-park.html",
+   "https://www.calgary.ca/parks-rec-programs/at-home/park-of-the-week-nose-hill.html",
+   "https://www.calgary.ca/content/dam/www/csps/parks/documents/locations/nose-hill-park-landmark-interpretive-sign.pdf",
+   "https://fonhs.org/xhistory.html",
+   "https://fonhs.org/xarcheology.html",
+   "https://www.edgemont.ab.ca/back-in-the-day-nose-hill-park/",
+   "https://www.creb.com/News/CREBNow/2018/January/an_uphill_battle/",
+   "https://creb.com/News/CREBNow/2017/June/urban_oasis",
+   "https://www.calgary.ca/CSPS/Parks/Documents/Construction/Nose-Hill-Project/trail-pathway-plan-nhtpp.pdf",
+   "https://www-prd.calgary.ca/content/dam/www/csps/parks/documents/programs/school-programs/nose-hill-park-kit.pdf"
+  ],
+  "length_s": {
+   "short": 52.8,
+   "wide": 85.4
+  },
+  "video_path": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-FLAGSHIP/nose-hill-almost-a-suburb-short.mp4",
+   "wide": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-FLAGSHIP/nose-hill-almost-a-suburb-youtube.mp4",
+   "thumb": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-FLAGSHIP/nose-hill-almost-a-suburb-thumb.jpg",
+   "thumb_yt": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-01-FLAGSHIP/nose-hill-almost-a-suburb-thumb-yt.jpg"
+  },
+  "package": "packages/2026-12-01-FLAGSHIP-nose-hill-almost-a-suburb.md",
+  "production": "production/2026-12-01-FLAGSHIP/",
+  "identity": "storyteller lead + data-explainer counters + civic-analyst document card; motion engine MAP-A night map, real Nose Hill outline, John Laurie Blvd march, community reveal",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 20,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-01-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 15,
+   "asr_mean": 0.989,
+   "lines_checked": 0,
+   "pauses_closed": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (12 items), see production/2026-12-01-FLAGSHIP/qc.md",
+   "loudness": {
+    "short": -14.4,
+    "wide": -14.5
+   }
+  },
+  "link": "https://calgaryinsight.ca/visit/river/ (utm per platform, campaign nose-hill-almost-a-suburb)",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed from the site generator on main (web/visit_content.py slug 'river' card rv-nosehill 'Nose Hill Park').",
+  "facebook_rule": "Hassan, Dec 1, 2026: Facebook gets only the vertical Reel; widescreen film to YouTube only; no teaser, no pending_link.",
+  "posted": [
+   {
+    "metricool_id": 449778987,
+    "uuid": "-3365049377834514981",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3365049377834514981",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "file": "short",
+    "publish_at": "2026-12-01T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 449779287,
+    "uuid": "1308587805653158187",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1308587805653158187",
+    "providers": [
+     "facebook REEL"
+    ],
+    "file": "short",
+    "publish_at": "2026-12-01T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 449779322,
+    "uuid": "5722533361474160729",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5722533361474160729",
+    "providers": [
+     "youtube video"
+    ],
+    "file": "wide",
+    "publish_at": "2026-12-01T17:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   }
+  ],
+  "notes": "Post A at 12:30 shares the minute with Hassan's own YouTube Short (electoral map part 1, id 449309571); post B 17:30 is 30 min after his 17:00 YouTube video (449309554). Today's YouTube uploads with these: 4 (daily cap 4), so the PM fun fact's YouTube copy should be deferred by its run.",
+  "status": "done"
  }
 ]
