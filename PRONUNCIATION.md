@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (77 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (85 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -31,16 +31,20 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | chinooks | shih-NOOKS | plural, lower case |
 | Cochrane | KOK-run | Cochrane (town, Cochrane Ranche, Senator Matthew Cochrane): locals say 'COCK-run'; Kokoro said 'cock-rain' (QC Nov 17, 2026) |
 | Concacaf | KONK-uh-kaf | Concacaf, the North and Central American and Caribbean football confederation; added Nov 23, 2026 |
+| Craigie | KRAY-ghee | Craigie Hall (UCalgary), hard g; Kokoro said 'Cray-jee' (QC Dec 1, 2026) |
 | CTrain | SEE-train | Calgary's light rail |
 | CTrains | SEE-trains | plural |
+| Dalhousie | dal-HOW-zee | Dalhousie University; Kokoro stressed DAL-house-ee (QC Dec 1, 2026) |
 | Daqing | dah-CHING | Daqing, Calgary's twin city in China; Daqing Avenue/Plaza in Chinatown |
 | Dhaliwal | DAH-lee-wahl | Ward 5 Councillor Raj Dhaliwal, said DAH-lee-wahl; default said DAL-i-wul |
 | Doucet | doo-SAY | Father Léon Doucet, Mission district (French); test heard 'Dowsett' |
+| Doucette | doo-SET | A. L. Doucette, first director of the Calgary Branch; Kokoro said 'dow-SET' (QC Dec 1, 2026) |
 | Elboya | el-BOY-uh | Calgary community, said el-BOY-uh; test heard 'Alboya' |
 | Enmax | EN-max | ENMAX, Ride the Wind; test heard 'NMACS' |
 | ENMAX | EN-max | same, capitals |
 | Ephrem | EF-rem | French first name of Inspector Brisebois; uses Kokoro's own reading of 'Éphrem' (QC Nov 17: 'ˈeɪfɹɛm' heard as 'Afram', 'eɪfɹˈɛm' ran into Brisebois) |
 | Gaelic | GAL-ik | Scottish Gaelic is said GAL-ik |
+| Herb | HURB | Herb Armstrong, first UCalgary president; Kokoro dropped the h (QC Dec 1, 2026) |
 | Hidy | HY-dee | Hidy and Howdy, 1988 Olympic mascots; test heard 'Heide' |
 | Inarritu | in-YAR-ih-too | same, without accents |
 | Ingels | ING-ulz | Bjarke Ingels; test lost the word |
@@ -54,6 +58,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Lougheed | LAW-heed | Peter Lougheed, Lougheed House |
 | LRT | L R T | letter by letter |
 | Macleod | muh-KLOWD | Macleod Trail, Fort Macleod, Colonel James Macleod |
+| McMahon | mik-MAN | McMahon Stadium (QC Dec 1, 2026) |
 | Metis | MAY-tee | same, without the accent |
 | Mewata | meh-WAH-tuh | Mewata Armoury, said meh-WAH-tuh; test heard 'Muada' |
 | Mohkinstsis | MOH-kin-stsis | Blackfoot name for the Calgary area |
@@ -66,6 +71,8 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Nykänen | NEE-kuh-nen | Matti Nykänen, 1988 ski jump champion; test heard 'Nikonon' |
 | Okotoks | OH-koh-toks | town south of Calgary |
 | Oshawa | OSH-uh-wuh | Oshawa, Ontario (Pat Burns story); test heard 'Ashawa' |
+| Palliser | PAL-iss-er | Fairmont Palliser, Captain John Palliser; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026; moved from Checked) |
+| Palliser's | PAL-iss-erz | possessive (Palliser's Triangle); default heard 'Palizer's' (QC Nov 29, 2026) |
 | Pekisko | puh-KISS-koh | Pekisko Creek, Bar U Ranch |
 | Percheron | PUR-shuh-ron | draft-horse breed (George Lane's stud) |
 | Piikani | bee-GAH-nee | Piikani Nation, said bee-GAH-nee; test heard 'Piakani' |
@@ -74,6 +81,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Rosscarrock | ross-KAIR-ok | Calgary community, said ross-KAIR-ok; test heard 'Roskirk' |
 | Rouleauville | ROO-loh-vil | the French settlement that became Mission |
 | SAIT | SAYT (one word) | SAIT polytechnic, said as one word 'sate', not letters |
+| Saskatchewan | sas-KATCH-uh-wun | Province / North Saskatchewan River; Kokoro said SASK-a-choo-en (QC Dec 1, 2026) |
 | Shaganappi | shag-uh-NAP-ee | Shaganappi Trail |
 | Shouldice | SHOLE-dice | Shouldice Park, said SHOLE-dice; test heard 'Shuddus' |
 | Sien Lok | SEEN LOK | Sien Lok Park in Chinatown; test heard 'Scene Loke' |
@@ -81,15 +89,15 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Sunalta | sun-AL-tuh | Calgary community, said sun-AL-tuh; test heard 'Sinalta' |
 | Syne | SYNE (rhymes with line) | Auld Lang Syne: 'syne' rhymes with 'line' |
 | TELUS | TELL-us | TELUS Sky, TELUS Spark: a word, not letters |
+| Tregillus | trih-GILL-us | William John Tregillus, Calgary College backer (QC Dec 1, 2026) |
 | Tsuut'ina | tsoo-TIN-ah | Tsuut'ina Nation |
 | Tsuut’ina | tsoo-TIN-ah | same, curly apostrophe |
 | Warschewski | var-SHEF-skee | Tobias Warschewski, Cavalry FC forward (German name); added Nov 23, 2026 |
 | Weadick | WEE-dik | Guy Weadick, Stampede founder; test heard 'Weidich' |
+| Werklund | WURK-lund | Werklund School of Education (UCalgary) (QC Dec 1, 2026) |
 | YYC | Y Y C | airport code, letter by letter |
 | Zurbriggen | ZUR-brig-en | Pirmin Zurbriggen, 1988 Olympic champion; test heard 'Zurburgen' |
 | Éphrem | EF-rem | French first name of Inspector Brisebois; uses Kokoro's own reading of 'Éphrem' (QC Nov 17: 'ˈeɪfɹɛm' heard as 'Afram', 'eɪfɹˈɛm' ran into Brisebois) |
-| Palliser | PAL-iss-er | Fairmont Palliser, Captain John Palliser; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026; moved from Checked) |
-| Palliser's | PAL-iss-erz | possessive (Palliser's Triangle); default heard 'Palizer's' (QC Nov 29, 2026) |
 | Îyârhe | ee-YAH-hay | Îyârhe (Stoney) Nakoda; test heard 'ER' |
 
 ## Checked: the voice already says these correctly (103 words)

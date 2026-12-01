@@ -34,6 +34,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-27 · Built to Stay Empty: Calgary's Flood Defences Since 2013 · YouTube: [Short](https://www.youtube.com/shorts/UjnLqWdNr5Y) / [film](https://www.youtube.com/watch?v=0alFTGcngJc) · Instagram: [reel](https://www.instagram.com/reel/DgQVKaBKdLD/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1407792627825134)
 - [ ] 2026-11-29 · What's Left of Calgary's 1988 Winter Olympics · YouTube: [Short](https://www.youtube.com/shorts/nq-Rwy9P2GA) / [film](https://www.youtube.com/watch?v=j_bezCeiyXY) · Instagram: [reel](https://www.instagram.com/reel/DgVeq9_uVh-/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1964594961569089) / [teaser reel](https://facebook.com/reel/2074058369778471)
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · (scheduled: Short 12:30 on Instagram, Facebook Reel and YouTube; film 17:30 on YouTube only; not published yet)
+- [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
 

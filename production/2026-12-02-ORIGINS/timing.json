@@ -1,0 +1,645 @@
+{
+ "film": [
+  {
+   "i": "S00",
+   "in": "00:00.00",
+   "out": "00:05.23",
+   "dur": 5.23,
+   "scene": "P1 hook",
+   "cap": "L0",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S01",
+   "in": "00:05.23",
+   "out": "00:11.79",
+   "dur": 6.56,
+   "scene": "P1 citymap",
+   "cap": "L1",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S02",
+   "in": "00:11.79",
+   "out": "00:17.43",
+   "dur": 5.64,
+   "scene": "P1 chapter",
+   "cap": "L2",
+   "sfx": "crowd_murmur, wind"
+  },
+  {
+   "i": "S03",
+   "in": "00:17.43",
+   "out": "00:24.68",
+   "dur": 7.25,
+   "scene": "P1 town",
+   "cap": "L3",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S04",
+   "in": "00:24.68",
+   "out": "00:30.95",
+   "dur": 6.27,
+   "scene": "P1 alberta",
+   "cap": "L4",
+   "sfx": "click, pop"
+  },
+  {
+   "i": "S05",
+   "in": "00:30.95",
+   "out": "00:35.26",
+   "dur": 4.31,
+   "scene": "P1 town",
+   "cap": "L5",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S06",
+   "in": "00:35.26",
+   "out": "00:41.01",
+   "dur": 5.75,
+   "scene": "P1 alberta",
+   "cap": "L6",
+   "sfx": "pop, whoosh"
+  },
+  {
+   "i": "S07",
+   "in": "00:41.01",
+   "out": "00:48.21",
+   "dur": 7.2,
+   "scene": "P1 alberta",
+   "cap": "L7",
+   "sfx": "pop, thud"
+  },
+  {
+   "i": "S08",
+   "in": "00:48.21",
+   "out": "00:52.66",
+   "dur": 4.45,
+   "scene": "P1 doc",
+   "cap": "L8",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S09",
+   "in": "00:52.66",
+   "out": "01:01.29",
+   "dur": 8.63,
+   "scene": "P1 town",
+   "cap": "L9",
+   "sfx": "crowd_murmur, whoosh"
+  },
+  {
+   "i": "S10",
+   "in": "01:01.29",
+   "out": "01:10.33",
+   "dur": 9.04,
+   "scene": "P1 stats",
+   "cap": "L10",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S11",
+   "in": "01:10.33",
+   "out": "01:20.76",
+   "dur": 10.43,
+   "scene": "P1 timeline",
+   "cap": "L11",
+   "sfx": "music bed"
+  },
+  {
+   "i": "S12",
+   "in": "01:20.76",
+   "out": "01:27.73",
+   "dur": 6.97,
+   "scene": "P1 name",
+   "cap": "L12",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S13",
+   "in": "01:27.73",
+   "out": "01:35.89",
+   "dur": 8.16,
+   "scene": "P1 stats",
+   "cap": "L13",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S14",
+   "in": "01:35.89",
+   "out": "01:46.53",
+   "dur": 10.64,
+   "scene": "P1 citymap",
+   "cap": "L14",
+   "sfx": "ping, pop, whoosh"
+  },
+  {
+   "i": "S15",
+   "in": "01:46.53",
+   "out": "01:55.17",
+   "dur": 8.64,
+   "scene": "P1 stats",
+   "cap": "L15",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S16",
+   "in": "01:55.17",
+   "out": "02:05.01",
+   "dur": 9.84,
+   "scene": "P1 town",
+   "cap": "L16",
+   "sfx": "click, crowd_murmur"
+  },
+  {
+   "i": "S17",
+   "in": "02:05.01",
+   "out": "02:10.07",
+   "dur": 5.06,
+   "scene": "P1 question",
+   "cap": "L17",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S19",
+   "in": "02:10.07",
+   "out": "02:16.74",
+   "dur": 6.67,
+   "scene": "P2 hook",
+   "cap": "L19",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S20",
+   "in": "02:16.74",
+   "out": "02:23.53",
+   "dur": 6.79,
+   "scene": "P2 doc",
+   "cap": "L20",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S21",
+   "in": "02:23.53",
+   "out": "02:28.79",
+   "dur": 5.27,
+   "scene": "P2 town",
+   "cap": "L21",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S22",
+   "in": "02:28.79",
+   "out": "02:40.29",
+   "dur": 11.5,
+   "scene": "P2 name",
+   "cap": "L22",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S23",
+   "in": "02:40.29",
+   "out": "02:45.13",
+   "dur": 4.84,
+   "scene": "P2 stats",
+   "cap": "L23",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S24",
+   "in": "02:45.13",
+   "out": "02:51.31",
+   "dur": 6.18,
+   "scene": "P2 citymap",
+   "cap": "L24",
+   "sfx": "ping, pop, whoosh"
+  },
+  {
+   "i": "S25",
+   "in": "02:51.31",
+   "out": "03:01.29",
+   "dur": 9.98,
+   "scene": "P2 stats",
+   "cap": "L25",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S26",
+   "in": "03:01.29",
+   "out": "03:07.15",
+   "dur": 5.86,
+   "scene": "P2 citymap",
+   "cap": "L26",
+   "sfx": "ping, pop, whoosh"
+  },
+  {
+   "i": "S27",
+   "in": "03:07.15",
+   "out": "03:17.03",
+   "dur": 9.88,
+   "scene": "P2 stats",
+   "cap": "L27",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S28",
+   "in": "03:17.03",
+   "out": "03:26.10",
+   "dur": 9.07,
+   "scene": "P2 doc",
+   "cap": "L28",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S29",
+   "in": "03:26.10",
+   "out": "03:34.35",
+   "dur": 8.25,
+   "scene": "P2 timeline",
+   "cap": "L29",
+   "sfx": "boom"
+  },
+  {
+   "i": "S30",
+   "in": "03:34.35",
+   "out": "03:42.51",
+   "dur": 8.16,
+   "scene": "P2 town",
+   "cap": "L30",
+   "sfx": "crowd_murmur, rain, whoosh"
+  },
+  {
+   "i": "S31",
+   "in": "03:42.51",
+   "out": "03:52.32",
+   "dur": 9.81,
+   "scene": "P2 stats",
+   "cap": "L31",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S32",
+   "in": "03:52.32",
+   "out": "04:04.29",
+   "dur": 11.97,
+   "scene": "P2 doc",
+   "cap": "L32",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S33",
+   "in": "04:04.29",
+   "out": "04:09.28",
+   "dur": 4.99,
+   "scene": "P2 town",
+   "cap": "L33",
+   "sfx": "click, crowd_murmur"
+  },
+  {
+   "i": "S34",
+   "in": "04:09.28",
+   "out": "04:20.02",
+   "dur": 10.74,
+   "scene": "P2 citymap",
+   "cap": "L34",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S35",
+   "in": "04:20.02",
+   "out": "04:24.81",
+   "dur": 4.79,
+   "scene": "P2 question",
+   "cap": "L35",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S36",
+   "in": "04:24.81",
+   "out": "04:33.44",
+   "dur": 8.63,
+   "scene": "P3 hook",
+   "cap": "L36",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S37",
+   "in": "04:33.44",
+   "out": "04:37.43",
+   "dur": 3.99,
+   "scene": "P3 town",
+   "cap": "L37",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S38",
+   "in": "04:37.43",
+   "out": "04:50.67",
+   "dur": 13.24,
+   "scene": "P3 town",
+   "cap": "L38",
+   "sfx": "click, crowd_murmur"
+  },
+  {
+   "i": "S39",
+   "in": "04:50.67",
+   "out": "04:55.42",
+   "dur": 4.75,
+   "scene": "P3 citymap",
+   "cap": "L39",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S40",
+   "in": "04:55.42",
+   "out": "05:04.21",
+   "dur": 8.78,
+   "scene": "P3 timeline",
+   "cap": "L40",
+   "sfx": "music bed"
+  },
+  {
+   "i": "S41",
+   "in": "05:04.21",
+   "out": "05:15.95",
+   "dur": 11.74,
+   "scene": "P3 name",
+   "cap": "L41",
+   "sfx": "wind"
+  },
+  {
+   "i": "S42",
+   "in": "05:15.95",
+   "out": "05:22.67",
+   "dur": 6.72,
+   "scene": "P3 citymap",
+   "cap": "L42",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S43",
+   "in": "05:22.67",
+   "out": "05:28.69",
+   "dur": 6.02,
+   "scene": "P3 citymap",
+   "cap": "L43",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S44",
+   "in": "05:28.69",
+   "out": "05:42.35",
+   "dur": 13.65,
+   "scene": "P3 doc",
+   "cap": "L44",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S45",
+   "in": "05:42.35",
+   "out": "05:52.19",
+   "dur": 9.85,
+   "scene": "P3 town",
+   "cap": "L45",
+   "sfx": "click, crowd_murmur, whoosh"
+  },
+  {
+   "i": "S46",
+   "in": "05:52.19",
+   "out": "05:59.24",
+   "dur": 7.05,
+   "scene": "P3 stats",
+   "cap": "L46",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S47",
+   "in": "05:59.24",
+   "out": "06:05.47",
+   "dur": 6.23,
+   "scene": "P3 town",
+   "cap": "L47",
+   "sfx": "click, crowd_murmur"
+  },
+  {
+   "i": "S48",
+   "in": "06:05.47",
+   "out": "06:12.42",
+   "dur": 6.95,
+   "scene": "P3 campus",
+   "cap": "L48",
+   "sfx": "click, thud, wind"
+  },
+  {
+   "i": "S49",
+   "in": "06:12.42",
+   "out": "06:18.29",
+   "dur": 5.87,
+   "scene": "P3 campus",
+   "cap": "L49",
+   "sfx": "thud, wind"
+  },
+  {
+   "i": "S50",
+   "in": "06:18.29",
+   "out": "06:23.22",
+   "dur": 4.93,
+   "scene": "P3 question",
+   "cap": "L50",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S51",
+   "in": "06:23.22",
+   "out": "06:28.56",
+   "dur": 5.33,
+   "scene": "P4 hook",
+   "cap": "L51",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S52",
+   "in": "06:28.56",
+   "out": "06:35.48",
+   "dur": 6.92,
+   "scene": "P4 campus",
+   "cap": "L52",
+   "sfx": "click, riser, wind"
+  },
+  {
+   "i": "S53",
+   "in": "06:35.48",
+   "out": "06:41.38",
+   "dur": 5.9,
+   "scene": "P4 citymap",
+   "cap": "L53",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S54",
+   "in": "06:41.38",
+   "out": "06:49.22",
+   "dur": 7.84,
+   "scene": "P4 campus",
+   "cap": "L54",
+   "sfx": "click, riser, wind"
+  },
+  {
+   "i": "S55",
+   "in": "06:49.22",
+   "out": "07:01.18",
+   "dur": 11.96,
+   "scene": "P4 campus",
+   "cap": "L55",
+   "sfx": "riser, wind"
+  },
+  {
+   "i": "S56",
+   "in": "07:01.18",
+   "out": "07:09.81",
+   "dur": 8.63,
+   "scene": "P4 campus",
+   "cap": "L56",
+   "sfx": "click, crowd_murmur, riser, wind"
+  },
+  {
+   "i": "S57",
+   "in": "07:09.81",
+   "out": "07:15.93",
+   "dur": 6.12,
+   "scene": "P4 vote",
+   "cap": "L57",
+   "sfx": "impact, riser"
+  },
+  {
+   "i": "S58",
+   "in": "07:15.93",
+   "out": "07:20.81",
+   "dur": 4.88,
+   "scene": "P4 name",
+   "cap": "L58",
+   "sfx": "wind"
+  },
+  {
+   "i": "S59",
+   "in": "07:20.81",
+   "out": "07:28.73",
+   "dur": 7.91,
+   "scene": "P4 timeline",
+   "cap": "L59",
+   "sfx": "music bed"
+  },
+  {
+   "i": "S60",
+   "in": "07:28.73",
+   "out": "07:34.48",
+   "dur": 5.76,
+   "scene": "P4 campus",
+   "cap": "L60",
+   "sfx": "riser, whoosh, wind"
+  },
+  {
+   "i": "S61",
+   "in": "07:34.48",
+   "out": "07:47.06",
+   "dur": 12.58,
+   "scene": "P4 stats",
+   "cap": "L61",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S62",
+   "in": "07:47.06",
+   "out": "08:00.26",
+   "dur": 13.2,
+   "scene": "P4 name",
+   "cap": "L62",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S63",
+   "in": "08:00.26",
+   "out": "08:12.47",
+   "dur": 12.21,
+   "scene": "P4 bars",
+   "cap": "L63",
+   "sfx": "riser"
+  },
+  {
+   "i": "S64",
+   "in": "08:12.47",
+   "out": "08:22.45",
+   "dur": 9.98,
+   "scene": "P4 campus",
+   "cap": "L64",
+   "sfx": "riser, wind"
+  },
+  {
+   "i": "S65",
+   "in": "08:22.45",
+   "out": "08:29.78",
+   "dur": 7.33,
+   "scene": "P4 citymap",
+   "cap": "L65",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S66",
+   "in": "08:29.78",
+   "out": "08:39.19",
+   "dur": 9.41,
+   "scene": "P4 city",
+   "cap": "L66",
+   "sfx": "city"
+  },
+  {
+   "i": "S67",
+   "in": "08:39.19",
+   "out": "08:49.54",
+   "dur": 10.35,
+   "scene": "P4 question",
+   "cap": "L67",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "END",
+   "in": "08:49.54",
+   "out": "09:02.78",
+   "dur": 13.25,
+   "scene": "end card",
+   "cap": "END",
+   "sfx": "swell, click"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "South of the River",
+   "t": "0:00"
+  },
+  {
+   "n": 2,
+   "title": "Calgary's Lost University",
+   "t": "2:10"
+  },
+  {
+   "n": 3,
+   "title": "The Branch",
+   "t": "4:24"
+  },
+  {
+   "n": 4,
+   "title": "A University of Its Own",
+   "t": "6:23"
+  }
+ ],
+ "total": 542.78,
+ "parts": {
+  "1": 62.275999999999996,
+  "2": 70.64099999999999,
+  "3": 62.327999999999996,
+  "4": 72.89999999999999
+ }
+}

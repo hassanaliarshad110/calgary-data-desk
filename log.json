@@ -5819,5 +5819,283 @@
   ],
   "notes": "Post A at 12:30 shares the minute with Hassan's own YouTube Short (electoral map part 1, id 449309571); post B 17:30 is 30 min after his 17:00 YouTube video (449309554). Today's YouTube uploads with these: 4 (daily cap 4), so the PM fun fact's YouTube copy should be deferred by its run.",
   "status": "done"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "category": "Calgary Origins",
+  "series": "Calgary Insight Origins",
+  "title": "Calgary's Lost University: From Normal School to the University of Calgary",
+  "topic_used": "1905-1967: Calgary loses the university to Strathcona (Rutherford's 'south of the North Saskatchewan'); Alberta's first Normal School in Calgary (1907 opening, 2 instructors/26 student teachers, $150,000 building by the provincial architect, today's McDougall Centre); Calgary College 1910-1915 (Blow, Tregillus, Rosscarrock land, $150,000 promised, $500,000 claimed, classes Oct 1912 in the new library, 4/24/101, degree status refused 1911/1913/1915, 1914 commission, closed 1915, SAIT as the 'consolation prize'); 1922 Heritage Hall; 1945 Normal School joins U of A; 1947 Calgary Branch (Doucette), Hounsfield Heights land, 1950 swap and the 'would never grow large enough' land sale; 1951-1958 expansion, names, sod turning; 1960 campus, 1963 autonomy drive and referendum (nearly 80%), 1965 autonomy, April 29 1966, 1967 first convocation and Pearson's degree; growth to 9,000+ by 1973-74; Werklund School of Education.",
+  "changed_from_calendar": null,
+  "central_figure": "Calgary College (1912): 4 full-time professors, 24 regular and 101 part-time students, never granted degree-granting powers (UCalgary News, 2022; Dictionary of Canadian Biography)",
+  "sources": [
+   "https://thecanadianencyclopedia.ca/en/article/lester-bowles-pearson",
+   "https://ucalgary.ca/about-ucalgary/our-history",
+   "https://ucalgary.ca/news/branch-campus-bold-beginnings",
+   "https://www.alberta.ca/mcdougall-centre-history",
+   "https://www.biographi.ca/en/bio/blow_thomas_henry_16E.html",
+   "https://www.edmonton.ca/city_government/edmonton_archives/strathcona-neighbourhood",
+   "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=14",
+   "https://www.ucalgary.ca/news/great-war-marked-end-great-dream-calgarys-first-university",
+   "https://www.ucalgary.ca/pubs/calendar/archives/2006/welcome/HistoricalHighlight2.htm"
+  ],
+  "package": "packages/2026-12-02-ORIGINS-lost-university.md",
+  "production": "production/2026-12-02-ORIGINS/",
+  "identity": "Storyteller lead (painted period streets with illustrated Normal School / 1912 library / Institute heroes, prairie campus rising, 3D drone) + Data Explainer counters, bars and vote bar + Civic Analyst document cards, timelines and real Calgary maps (pins, today's community outlines); library: MUS-001 documentary bed, GEO-010 OSM building positions",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<platform>&utm_medium=social&utm_campaign=origins-lost-university-part-<n>",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this run (PROVENANCE_REQUIRED, as in earlier runs); page confirmed from the site generator on main (web/seo_pages.py writes communities/index.html).",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 74,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-02-ORIGINS.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "speed": 0.92,
+   "asr_mean_acc": 0.986,
+   "lines": 74,
+   "check_lines_note": "5 lines flagged only for digits written by the listen-back model",
+   "lexicon_added": [
+    "Herb",
+    "Dalhousie",
+    "Craigie",
+    "Doucette",
+    "Tregillus",
+    "Werklund",
+    "McMahon",
+    "Saskatchewan"
+   ]
+  },
+  "length_s": 542.8,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "South of the River",
+    "t": "0:00"
+   },
+   {
+    "n": 2,
+    "title": "Calgary's Lost University",
+    "t": "2:10"
+   },
+   {
+    "n": 3,
+    "title": "The Branch",
+    "t": "4:24"
+   },
+   {
+    "n": 4,
+    "title": "A University of Its Own",
+    "t": "6:23"
+   }
+  ],
+  "video_path": "social-media/social/calgary-origins-lost-university/lost-university-film.mp4, lost-university-part1..4.mp4 (+ thumbnails)",
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "stills pass fixed label overlaps (Alberta map, FOR SALE sign, closing question, bar years)",
+    "one render crash (negative scene time in the name-sign scene) fixed before the second half rendered; bar-chart scene re-rendered and spliced"
+   ]
+  },
+  "website": "not added: this run's task forbids touching main/the website (playbook section 8 website step skipped; Hassan can add the film card by hand)",
+  "status": "done",
+  "blocked_reason": null,
+  "posted": [
+   {
+    "metricool_id": 450194221,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7536064832660028595",
+    "providers": [
+     "youtube-video"
+    ],
+    "file": "lost-university-film.mp4",
+    "publish_at": "2026-12-02T09:30",
+    "status": "scheduled"
+   }
+  ],
+  "pending_link": [
+   {
+    "part": 1,
+    "file": "lost-university-part1.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part1.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part1-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Promised South of the River, Not Calgary | Part 1 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "University of Calgary",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Alberta's university was promised south of the river. It went to Strathcona, not Calgary.\nCalgary Insight Origins, Part 1 of 4: Calgary did get the province's first school for teachers.\nCapital or university: which would you rather Calgary had won? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #UCalgary #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-lost-university-part-one",
+    "first_comment_instagram": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-lost-university-part-one",
+    "first_comment_youtube": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-lost-university-part-one",
+    "post_at": "2026-12-02T10:00",
+    "link_to": 450194221,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 62.3
+   },
+   {
+    "part": 2,
+    "file": "lost-university-part2.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part2.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part2-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Calgary's First University Couldn't Grant Degrees | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "University of Calgary",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Calgary once had a university that was never allowed to grant a degree.\nCalgary Insight Origins, Part 2 of 4: Calgary College opened in the new public library, and the province kept saying no.\nWas the province right to say no? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #UCalgary #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-lost-university-part-two",
+    "first_comment_instagram": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-lost-university-part-two",
+    "first_comment_youtube": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-lost-university-part-two",
+    "post_at": "2026-12-03T10:00",
+    "link_to": 450194221,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 70.6
+   },
+   {
+    "part": 3,
+    "file": "lost-university-part3.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part3.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part3-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "'Would Never Grow Large Enough': Calgary's Branch | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "University of Calgary",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "The University of Alberta once sold land in Calgary, because it decided its branch here would never grow large enough to use it.\nCalgary Insight Origins, Part 3 of 4: the branch got a campus site out on the prairie, and the sod was turned.\nNear downtown, or out on the prairie: where would you have built it? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #UCalgary #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-lost-university-part-three",
+    "first_comment_instagram": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-lost-university-part-three",
+    "first_comment_youtube": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-lost-university-part-three",
+    "post_at": "2026-12-04T10:00",
+    "link_to": 450194221,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 62.3
+   },
+   {
+    "part": 4,
+    "file": "lost-university-part4.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part4.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-lost-university/lost-university-part4-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "UCalgary's First Degree Went to a Prime Minister | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "University of Calgary",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "The University of Calgary's first degree went to a prime minister.\nCalgary Insight Origins, Part 4 of 4: students pushed for autonomy, and Calgary finally got a university of its own.\nWould you have voted for autonomy? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #UCalgary #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-lost-university-part-four",
+    "first_comment_instagram": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-lost-university-part-four",
+    "first_comment_youtube": "🔗 Find the community around campus, and your own: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-lost-university-part-four",
+    "post_at": "2026-12-05T10:00",
+    "link_to": 450194221,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 72.9
+   }
+  ]
  }
 ]
