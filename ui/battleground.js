@@ -19,6 +19,7 @@ async function bgLoad() {
 // young adults (18 to 24) in a Calgary division on the map in force: each community's 2021 Census age mix scaled to
 // today's residents (Know your constituency); two-fifths of the 15-19 band plus the 20-24 band
 function bgYouthOld(name) {
+  if (typeof ecCityView === 'function' && !ecCityView()) return null;   // never read a ward's view as the city's
   const A = (typeof ecAreas === 'function' ? ecAreas() : {}).provincial || {};
   const a = A[name] || A[Object.keys(A).find(k => k.replace(/–/g, '-').toLowerCase() === name.toLowerCase()) || ''];
   const w = a && a.who;
@@ -54,7 +55,7 @@ function bgHero() {
       <div class="el-cr-sub">Every electoral division with its votes, the party that led, and the swing that would change hands. ${esc(M.basis)}.</div></div></div>
     <div class="bg-maps">${chips}</div>
     <div class="el-cr-kpis">
-      <div class="el-kpi"><div class="el-kpi-l">Seats on 2023 votes</div><div class="el-kpi-n"><span style="color:${bgCol('UCP')}">UCP ${s.UCP}</span> · <span style="color:${bgCol('NDP')}">NDP ${s.NDP}</span></div><div class="el-hero-sub">${M.seats} seats; ${M.majority} for a majority</div></div>
+      <div class="el-kpi"><div class="el-kpi-l">Seats on 2023 votes</div><div class="el-kpi-n"><i class="ea-dot" style="background:${bgCol('UCP')}"></i>UCP ${s.UCP} · <i class="ea-dot" style="background:${bgCol('NDP')}"></i>NDP ${s.NDP}</div><div class="el-hero-sub">${M.seats} seats; ${M.majority} for a majority${bgMap === 'old' ? '; 2023 general election, by-elections since not included' : ''}</div></div>
       <div class="el-kpi"><div class="el-kpi-l">Swing for a change of government</div><div class="el-kpi-n">${bgP(M.ndp_majority_swing_pts, 2)}<small> pts</small></div><div class="el-hero-sub">the NDP is ${M.ndp_seats_short} seats short; the deciding seat: ${esc(M.ndp_majority_seat || '')}</div></div>
       <div class="el-kpi"><div class="el-kpi-l">Seats within 2 points</div><div class="el-kpi-n">${M.under_2_pts}</div><div class="el-hero-sub">${M.calgary_under_2_pts} of them in Calgary</div></div>
       <div class="el-kpi"><div class="el-kpi-l">Seats within 5 points</div><div class="el-kpi-n">${M.under_5_pts}</div><div class="el-hero-sub">of ${M.seats}</div></div>
@@ -73,7 +74,7 @@ function bgTable() {
       <td class="num">${isNum(r.population) ? fmt(r.population) : (bgMap === 'old' && r.region === 'Calgary' && bgYouthOld(r.name) ? fmt(bgYouthOld(r.name).residents) + '*' : '–')}</td>
       <td class="num">${y ? `${fmt(Math.round(y.n / 10) * 10)} <small>(${fmt(y.share * 100, 1)}%)</small>` : '–'}</td></tr>`; }).join('');
   return `<section class="card span-12"><div class="card-head"><div><h2>${esc(M.label)}: every division</h2><p class="card-sub">${newMap ? 'The 2023 votes placed in this map’s lines (unofficial estimate)' : 'The official 2023 result'}; swing to change hands = half the lead, in points of all votes cast. Choose a division for its strategy brief.</p></div></div>
-    ${ctl}<div class="table-wrap"><table class="data bg-table"><thead><tr><th scope="col">Electoral division</th><th class="num" scope="col">UCP</th><th class="num" scope="col">NDP</th><th class="num" scope="col">Other</th><th class="num" scope="col">Total</th>
+    ${ctl}<div class="table-wrap"><table class="data bg-table"><caption class="sr-only">${esc(M.label)}: every electoral division with the 2023 votes, the lead and the swing to change hands</caption><thead><tr><th scope="col">Electoral division</th><th class="num" scope="col">UCP</th><th class="num" scope="col">NDP</th><th class="num" scope="col">Other</th><th class="num" scope="col">Total</th>
       <th scope="col">${newMap ? 'Led (2023 votes)' : 'Won 2023'}</th><th class="num" scope="col">Lead (votes)</th><th class="num" scope="col">Lead (pts)</th><th class="num" scope="col">Swing to change hands</th><th class="num" scope="col">Population</th><th class="num" scope="col">Aged 18 to 24 (estimate)</th></tr></thead>
       <tbody>${body}</tbody></table></div>
     <p class="card-note">Population: ${newMap ? 'mid-2024 estimate from the commission’s or the panel’s report' : 'residents today in Calgary divisions (*), counted as chosen in Settings; not yet available outside Calgary'}. ${esc(BG.method.youth)} ${bgMap === 'old' ? 'By-elections since 2023 (Calgary-Shaw changed hands in September 2026) are not included: this is the 2023 general election.' : ''}</p></section>`;
@@ -83,8 +84,8 @@ function bgLocked() { return !!(window.CDD_AI && window.CDD_AI.unlocked && !wind
 function bgStrategy() {
   const M = BG.maps[bgMap], r = (M.rows || []).find(x => x.name === bgSeat);
   const others = r ? ['old', 'commission', 'adopted'].filter(k => k !== bgMap).map(k => { const x = (BG.maps[k].rows || []).find(y => y.name === r.name || y.predecessor === r.name || r.predecessor === y.name); return x ? `${BG.maps[k].label}: ${x.name}, ${x.leader} by ${bgP(x.lead_pts, 2)} pts` : ''; }).filter(Boolean) : [];
-  const facts = r ? `<div class="fb-kpis">${[['Led on 2023 votes', `${r.leader} by ${fmt(r.lead_votes)} votes`], ['Lead', `${bgP(r.lead_pts, 2)} pts`], ['Swing to change hands', `${bgP(r.swing_pts, 2)} pts`],
-    ['Voters who would have to switch', fmt(Math.floor(r.lead_votes / 2) + 1)], ['New voters needed, all else equal', fmt(r.lead_votes + 1)], ['Votes cast', fmt(r.total)]].map(([l, n]) => `<div class="fb-kpi"><div class="fb-kpi-l">${esc(l)}</div><div class="fb-kpi-n">${esc(n)}</div></div>`).join('')}</div>
+  const facts = r ? `<div class="fb-kpis">${[[bgMap === 'old' ? 'Won 2023' : 'Led on 2023 votes (estimate)', `${r.leader} by ${fmt(r.lead_votes)} votes`], ['Lead', `${bgP(r.lead_pts, 2)} pts`], ['Swing to change hands', `${bgP(r.swing_pts, 2)} pts`],
+    [`Voters who would have to switch${bgMap === 'old' ? '' : ' (estimate)'}`, fmt(Math.floor(r.lead_votes / 2) + 1)], [`New voters needed, all else equal${bgMap === 'old' ? '' : ' (estimate)'}`, fmt(r.lead_votes + 1)], ['Valid votes', fmt(r.total)]].map(([l, n]) => `<div class="fb-kpi"><div class="fb-kpi-l">${esc(l)}</div><div class="fb-kpi-n">${esc(n)}</div></div>`).join('')}</div>
     ${others.length ? `<p class="card-note">On the other maps: ${others.map(esc).join(' · ')}</p>` : ''}` : '<p class="muted">Choose a division in the table above.</p>';
   const sug = r ? [`Strategy brief for ${r.name} on the ${M.label}: the arithmetic of holding it and of winning it, for any candidate`,
     `Turnout and registration scenarios for ${r.name}: votes needed to win in each, with ranges`,
@@ -124,7 +125,7 @@ function bgStyle() {
 .bg-map span{font-size:13px;color:rgba(255,255,255,.72)} .bg-map b{font-size:26px;line-height:1.1} .bg-map b small{font-size:13px;font-weight:600} .bg-map i{font-style:normal;font-size:12px;color:rgba(255,255,255,.6)}
 .bg-map:hover{background:rgba(255,255,255,.08)} .bg-map.is-on{border-color:#f2b33d;box-shadow:0 0 0 1px #f2b33d inset;background:rgba(242,179,61,.10)}
 .bg-ctl{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 12px}
-.bg-table tr.is-on th,.bg-table tr.is-on td{background:var(--muted)} .bg-table td small{color:var(--fg-muted,#64748b)}
+.table-wrap table.data.bg-table tr.is-on th:first-child,.bg-table tr.is-on th,.bg-table tr.is-on td{background:var(--muted)} .bg-table td small{color:var(--fg-muted,#64748b)}
 @media (max-width:700px){.bg-maps{grid-template-columns:1fr}}`;
   document.head.appendChild(st);
 }
