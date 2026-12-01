@@ -5597,5 +5597,70 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "EXTRA",
+  "type": "quick-insight",
+  "category": "Fun fact (seasonal service)",
+  "requested_by": "Hassan, Nov 30 evening: 'Fact check and publish to Calgary Insight as video' + 'make it engaging and add the best possible hook'",
+  "title": "This Christmas tree lot near Calgary charges nothing",
+  "topic_used": "Alberta's free Personal Use Forest Products Permit: up to 3 Christmas trees under 2.5 m with stumps of 15 cm or less, on Crown land in designated areas (Calgary area maps); Alberta residents 18+; valid 30 days; carry while cutting and transporting; not in parks, campgrounds or private land",
+  "changed_from_calendar": "Not a calendar row: Hassan's request. His draft's 'Calgary Forest Area map' changed to 'cutting maps' (the Calgary area has four maps); his 'send us videos' line dropped (not a Calgary Insight feature).",
+  "central_figure": "Free permit: up to three Christmas trees per permit, valid 30 days",
+  "sources": [
+   "https://www.alberta.ca/personal-use-forest-products-permit",
+   "https://www.alberta.ca/system/files/custom_downloaded_images/af-pufpp-terms-and-conditions.pdf"
+  ],
+  "length_s": 34.53,
+  "video_path": "studio-videos/2026-11-30-EXTRA/free-christmas-tree.mp4",
+  "thumbnail": "studio-videos/2026-11-30-EXTRA/free-christmas-tree-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-EXTRA/free-christmas-tree.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-11-30-EXTRA/free-christmas-tree-thumb.jpg"
+  },
+  "package": "packages/2026-11-30-EXTRA-free-christmas-tree.md",
+  "scene": "production/2026-11-30-EXTRA-tree/scene.js",
+  "identity": "Data Explainer lead (kinetic hook, $0 price-tag slam, permit card + FREE stamp, counters, ruler and stump diagram, checklist chips, strike-through no-go chips) + Storyteller parallax foothills forest push-in with snowfall from frame 0",
+  "link": "https://calgaryinsight.ca/visit/mountains/?utm_source=facebook&utm_medium=social&utm_campaign=free-christmas-tree-permit",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-11-30-EXTRA.md"
+  },
+  "asr": {
+   "mean_acc": 0.99,
+   "lines_checked": 0,
+   "pauses_closed": [
+    0,
+    1,
+    3
+   ]
+  },
+  "qc": {
+   "stills": "pass (fixed: $0 tag over the caption; stump labels and tree over the caption band)",
+   "final": "pass (contact sheet, 34.5 s, -14.4 LUFS, 5.5 MB, captions == narration, no end card)",
+   "hook_frames": "0.0-1.5 s: forest push-in with snow, hook 124 px on screen at frame 0, $0 tag in by 0.6 s",
+   "scores": "all 2"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 448727978,
+    "uuid": "8814662513833887070",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8814662513833887070",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-11-30T20:15 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "time_note": "Extra post on request: 4th Facebook post of the day (max 4), 105 min after the 18:30 fun fact; Instagram's best hour (20:00) on Mondays"
+   }
+  ]
  }
 ]
