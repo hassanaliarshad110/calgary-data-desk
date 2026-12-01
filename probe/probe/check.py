@@ -16,7 +16,7 @@ def route(r):
     r.continue_()
 with sync_playwright() as pw:
     b = pw.chromium.launch()
-    for name, vp, mob in (('desktop', {'width': 1440, 'height': 1000}, False), ('phone', {'width': 390, 'height': 844}, True)):
+    for name, vp, mob in (('desktop', {'width': 1440, 'height': 1000}, False), ('phone', {'width': 360, 'height': 780}, True)):
         ctx = b.new_context(viewport=vp, is_mobile=mob, has_touch=mob, device_scale_factor=2 if mob else 1)
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
