@@ -16,7 +16,7 @@ def route(r):
     r.continue_()
 with sync_playwright() as pw:
     b = pw.chromium.launch()
-    for name, vp, mob in (('desktop', {'width': 1440, 'height': 1000}, False), ('phone', {'width': 390, 'height': 844}, True)):
+    for name, vp, mob in (('phone', {'width': 390, 'height': 844}, True)):
         ctx = b.new_context(viewport=vp, is_mobile=mob, has_touch=mob, device_scale_factor=2 if mob else 1)
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
@@ -28,7 +28,9 @@ with sync_playwright() as pw:
         info = {'battle': bool(pg.query_selector('#bg-battle')), 'paths': pg.evaluate("document.querySelectorAll('#bgb-svg .bgm-d').length")}
         el = pg.query_selector('#bg-battle')
         if el:
-            el.screenshot(path=f'{shots}/{name}_1_battle.png')
+            for i, sel in enumerate(['#bg-battle', '.bgb-map', '.bgb-seat', '.bgb-race', '.bgb-swing', '.bgb-front', '.bgb-next']):
+                pg.evaluate(f"document.querySelector('{sel}').scrollIntoView({{block:'start'}})"); pg.wait_for_timeout(400)
+                pg.screenshot(path=f'{shots}/{name}_v{i}.png')
             info['gov0'] = pg.inner_text('#bgb-gov')
             pg.evaluate("const r=document.querySelector('#bgb-range'); r.value=3.9; r.dispatchEvent(new Event('input'))"); pg.wait_for_timeout(800)
             info['gov39'] = pg.inner_text('#bgb-gov'); info['cmp39'] = pg.inner_text('.bgb-cmp tbody')
