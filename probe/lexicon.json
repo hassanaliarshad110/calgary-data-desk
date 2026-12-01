@@ -389,5 +389,40 @@
   "say": "Palissers",
   "why": "possessive of Palliser (Palliser's Triangle); default heard as 'Palizer's' (QC Nov 29, 2026)",
   "ipa": "pˈælɪsɚz"
+ },
+ "Herb": {
+  "ipa": "hˈɜːb",
+  "say": "Hurb",
+  "why": "Herb Armstrong, first UCalgary president; Kokoro dropped the h ('erb') (QC Dec 1, 2026)"
+ },
+ "Dalhousie": {
+  "ipa": "dælhˈaʊzi",
+  "say": "Dalhowzee",
+  "why": "Dalhousie University, said dal-HOW-zee; Kokoro stressed DAL-house-ee (QC Dec 1, 2026)"
+ },
+ "Craigie": {
+  "ipa": "kɹˈeɪɡi",
+  "say": "Craygee",
+  "why": "Craigie Hall (UCalgary), said KRAY-ghee with a hard g; Kokoro said 'Cray-jee' (QC Dec 1, 2026)"
+ },
+ "Doucette": {
+  "ipa": "duːsˈɛt",
+  "say": "Doosett",
+  "why": "A. L. Doucette, first director of the Calgary Branch, said doo-SET; Kokoro said 'dow-SET' (QC Dec 1, 2026)"
+ },
+ "Tregillus": {
+  "ipa": "tɹɪɡˈɪləs",
+  "say": "Trigillus",
+  "why": "William John Tregillus, Calgary College backer, said trih-GILL-us (QC Dec 1, 2026)"
+ },
+ "Werklund": {
+  "ipa": "wˈɜːklʌnd",
+  "say": "Wurklund",
+  "why": "Werklund School of Education (UCalgary), said WURK-lund (QC Dec 1, 2026)"
+ },
+ "McMahon": {
+  "ipa": "məkmˈæn",
+  "say": "Mickman",
+  "why": "McMahon Stadium, said mik-MAN (PRONUNCIATION.md landmarks) (QC Dec 1, 2026)"
  }
 }
