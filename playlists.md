@@ -107,3 +107,26 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-09 · Calgary's migration boom cooled fast · YouTube: [Short](https://www.youtube.com/shorts/0_NMRCN7BAM) · Facebook: [reel](https://facebook.com/reel/2253097085551273)
 - [ ] 2026-11-10 · Calgary's permit value is up. Homes aren't why. · YouTube: [Short](https://www.youtube.com/shorts/mgBxtbyLM-o) · Facebook: [reel](https://facebook.com/reel/1187773927255834)
 - [ ] 2026-11-18 · GTA 6 / free Calgary map game (full video + Parts 1-3) · YouTube: [film](https://www.youtube.com/watch?v=Huaze6lR9Vg), [Short](https://www.youtube.com/shorts/J35pVIvf51U), [Short](https://www.youtube.com/shorts/Oy8oacZGF1I), [Short](https://www.youtube.com/shorts/0HAC417ipG8) · Facebook: [video](https://facebook.com/122097271263547631/posts/1118415087637441), [reel](https://facebook.com/reel/1846792109689201), [reel](https://facebook.com/reel/2575895589574697), [reel](https://facebook.com/reel/1821632255807291)
+
+## Calgary, On This Day
+
+- Playlist name (Facebook): **Calgary, On This Day** (Instagram: the hashtag groups them; this series is not posted on YouTube)
+- Playlist description: One Calgary story from this date in history, every day.
+- Series hashtag: `#CalgaryOnThisDay`
+- Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
+
+### To add
+
+- [ ] 2026-11-29 · Nov 29, 1900: Skates… then straw hats? (posted as Today in Calgary History) · Facebook: [reel](see log.json)
+- [ ] 2026-11-30 · Nov 30, 1883: A town not even located yet? (posted as Today in Calgary History) · Facebook: [reel](see log.json)
+- [ ] 2026-12-01 · Dec 1, 1910: Calgary's lost college name? (scheduled, not published yet)
+
+## Remember This, Calgary?
+
+- Playlist name (YouTube and Facebook): **Remember This, Calgary?**
+- Playlist description: The Calgary you remember: places, rides, stores and moments from the 1970s to the 2000s, and what's there now. New every Thursday.
+- Series hashtag: `#RememberThisCalgary`
+- Weekly nostalgia series from Dec 3, 2026 (PLAYBOOK section 11).
+
+### To add
+

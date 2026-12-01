@@ -5090,7 +5090,7 @@
    "pre_voiced": "/home/claude/vo3 (TTS lane not run in this build)",
    "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box tune in G, crackle, projector hum; -14 LUFS"
   },
-  "link": "https://calgaryinsight.ca/?utm_source=social&utm_medium=reel&utm_campaign=today_in_history",
+  "link": "https://calgaryinsight.ca/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "qc": {
    "stills": "pass",
    "final": "pass",
@@ -5119,7 +5119,7 @@
   ],
   "posted": [
    {
-    "metricool_id": 446662661,
+    "metricool_id": 448763818,
     "media_replaced": "2026-11-29 narration flow fix: line 7 'Mount | Royal' 0.24 s closed; hook re-voiced (fits before line 1); lines kept at their original starts, picture unchanged; studio-videos/2026-12-01-HISTORY-1910-calgary-college/today-in-calgary-history-1910-12-01_flowfix.mp4",
     "uuid": "3855882151735413102",
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3855882151735413102",
@@ -5128,7 +5128,8 @@
      "facebook"
     ],
     "publish_at": "2026-12-01T11:00:00 America/Edmonton",
-    "state": "scheduled"
+    "state": "scheduled",
+    "caption_renamed": "2026-11-30: caption, follow line and hashtag changed to Calgary, On This Day (#CalgaryOnThisDay), first-comment utm_campaign=calgary_on_this_day; video unchanged"
    }
   ]
  },
