@@ -3825,5 +3825,5 @@
 "url": "https://calgaryinsight.ca/studies/alberta-electoral-map/"
 }
 ],
-"notes": "Figures on the commission and adopted maps are unofficial estimates until Elections Alberta publishes boundary files. Populations are the panel's and commission's mid-2024 estimates. The same arithmetic for every seat, party and candidate; nothing here predicts a winner. Placing votes in new lines is approximate: total votes differ slightly from the official count (1,764,915 official; 1,766,275 on the commission's map; 1,771,692 on the adopted map), and areas added from outside a division may carry few or no votes. By-elections since 2023 are not included."
+"notes": "Vote figures on the commission and adopted maps are unofficial estimates: the 2023 votes placed in the new lines. Populations are the panel's and commission's mid-2024 estimates. The same arithmetic for every seat, party and candidate; nothing here predicts a winner. Placing votes in new lines is approximate: total votes differ slightly from the official count (1,764,915 official; 1,766,275 on the commission's map; 1,771,692 on the adopted map), and areas added from outside a division may carry few or no votes. By-elections since 2023 are not included."
 }

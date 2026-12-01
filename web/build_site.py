@@ -139,6 +139,8 @@ def page(out):
         shutil.copy(os.path.join(ROOT, 'web', f), os.path.join(out, f))
     # the Election Battleground's figures (Election Data Centre), from the electoral map study (data/election_battleground.json)
     shutil.copy(os.path.join(ROOT, 'data', 'election_battleground.json'), os.path.join(out, 'battleground.json'))
+    # and the outlines of every division on the three maps, for its battle map (tools/battleground_geo.py)
+    shutil.copy(os.path.join(ROOT, 'data', 'battleground_geo.json'), os.path.join(out, 'battleground_geo.json'))
     # the visitor's welcome: the door into Calgary with the Calgary song (calgaryinsight.ca/visit/)
     shutil.copytree(os.path.join(ROOT, 'web', 'visit'), os.path.join(out, 'visit'), dirs_exist_ok=True)
     # sample reports published in full (studies/<name>/): the PDF, the interactive version and the workbook; the page itself is made by seo_pages
