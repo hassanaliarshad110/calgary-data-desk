@@ -1,223 +1,32 @@
 {
- "kokoro": [
-  {
-   "id": "q1",
-   "text": "म-मैं हूँ मामा! सूसू कर रहा हूँ!",
-   "voice": "hf_beta",
-   "speed": 1.05
-  },
-  {
-   "id": "k1",
-   "text": "मामा! वो... वो मेरी नई चमकने वाली टॉर्च है!",
-   "voice": "hf_alpha",
-   "speed": 1.05
-  },
-  {
-   "id": "da1",
-   "text": "धर्मेंदर! छत्ते को मत छेड़ो!",
-   "voice": "hm_omega",
-   "speed": 0.92
-  },
-  {
-   "id": "da2",
-   "text": "अरे! मैं रज़ाई में फँस गया!",
-   "voice": "hm_omega",
-   "speed": 0.92
-  },
-  {
-   "id": "k2",
-   "text": "मामाऽऽ... मधुमक्खी... मुझे अंदर ले चलोऽऽ...",
-   "voice": "hf_alpha",
-   "speed": 1.0
-  },
-  {
-   "id": "q2",
-   "text": "मधुमक्खियों, इधर आओ! रानी यहाँ है!",
-   "voice": "hf_beta",
-   "speed": 1.05
-  },
-  {
-   "id": "k3",
-   "text": "मामा! खिड़की बंद करो!",
-   "voice": "hf_alpha",
-   "speed": 1.05
-  },
-  {
-   "id": "q3",
-   "text": "ये लो, तुम्हारा नया घर! सब से दूर, सब से ऊपर!",
-   "voice": "hf_beta",
-   "speed": 1.05
-  },
-  {
-   "id": "q7",
-   "text": "मामा? मैं तो यहाँ हूँ!",
-   "voice": "hf_beta",
-   "speed": 1.05
-  },
-  {
-   "id": "k4",
-   "text": "ये वाली, मामा?",
-   "voice": "hf_alpha",
-   "speed": 1.05
-  },
-  {
-   "id": "da3",
-   "text": "कोई सुपरहीरो आया था... मधुमक्खियों को नया घर दे गया!",
-   "voice": "hm_omega",
-   "speed": 0.92
-  },
-  {
-   "id": "x1",
-   "text": "अरे! मेरी पतंग ट्रांसफ़ॉर्मर पर फँस गई!",
-   "voice": "hm_psi",
-   "speed": 1.05
-  }
- ],
+ "kokoro": [],
  "edge": [
   {
-   "id": "a1",
-   "text": "تو یہ روشنی کیسی؟ دروازہ کھولو!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a2",
-   "text": "ہمم... کچھ تو گڑبڑ ہے!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a3",
-   "text": "اس بار میں دروازے پر کھڑی رہوں گی!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a4",
-   "text": "اچھا اچھا، رونا بند! چلو اندر!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a5",
-   "text": "وہ سنہری روشنی... پھر سے!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a6",
-   "text": "یہ... لال CAPE؟!",
-   "asr": 1,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a6_alt",
-   "text": "یہ... لال کپڑا؟!",
-   "asr": 1,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a8",
-   "text": "قاسم! باہر نکلو! آج میں دیکھ کے رہوں گی!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a9",
-   "text": "اور وہ روشنی؟! وہ لال CAPE؟!",
-   "asr": 1,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a9_alt",
-   "text": "اور وہ روشنی؟! وہ لال کپڑا؟!",
-   "asr": 1,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "a10",
-   "text": "ہمم... میں نظر رکھوں گی!",
-   "asr": 0,
-   "voice": "ur-PK-UzmaNeural",
-   "rate": "+5%"
-  },
-  {
-   "id": "h1",
-   "text": "आज तो ताज़ा शहद मिलेगा!",
-   "asr": 1,
-   "voice": "hi-IN-MadhurNeural",
-   "rate": "+8%",
-   "pitch": "+25Hz"
-  },
-  {
-   "id": "h1_alt",
-   "text": "آج تو تازہ شہد ملے گا!",
-   "asr": 1,
-   "voice": "ur-IN-SalmanNeural",
-   "rate": "+10%",
-   "pitch": "+30Hz"
-  },
-  {
    "id": "h2",
-   "text": "भागो! मधुमक्खियाँ!",
+   "text": "भागो! भागो! मधुमक्खियाँ!",
    "asr": 1,
    "voice": "hi-IN-MadhurNeural",
    "rate": "+8%",
    "pitch": "+25Hz"
   },
   {
-   "id": "h2_alt",
-   "text": "بھاگو! مدھو مکھیاں!",
-   "asr": 1,
-   "voice": "ur-IN-SalmanNeural",
-   "rate": "+10%",
-   "pitch": "+30Hz"
-  },
-  {
-   "id": "h3",
-   "text": "सॉरी दादा अबू! अब कभी छत्ता नहीं छेड़ूँगा!",
+   "id": "h2b",
+   "text": "भागो सब! मधुमक्खियाँ आ गईं!",
    "asr": 1,
    "voice": "hi-IN-MadhurNeural",
    "rate": "+8%",
    "pitch": "+25Hz"
-  },
-  {
-   "id": "h3_alt",
-   "text": "سوری دادا ابو! اب کبھی چھتا نہیں چھیڑوں گا!",
-   "asr": 1,
-   "voice": "ur-IN-SalmanNeural",
-   "rate": "+10%",
-   "pitch": "+30Hz"
-  },
-  {
-   "id": "g1",
-   "text": "सब लोग अंदर जाओ! खिड़कियाँ बंद करो!",
-   "asr": 1,
-   "voice": "hi-IN-MadhurNeural",
-   "rate": "-5%",
-   "pitch": "-20Hz"
-  },
-  {
-   "id": "g1_alt",
-   "text": "سب لوگ اندر جاؤ! کھڑکیاں بند کرو!",
-   "asr": 1,
-   "voice": "ur-PK-AsadNeural",
-   "rate": "-6%",
-   "pitch": "-28Hz"
   },
   {
    "id": "n3",
-   "text": "بچو، شہد کی مکھی کے چھتے کو کبھی مت چھیڑو! دور رہو، اور بڑوں کو بتاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "text": "بچو، شہد کی مکھیوں کے چھتے کو کبھی نہ چھیڑو! دور رہو، اور بڑوں کو بتاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  },
+  {
+   "id": "n3b",
+   "text": "بچو! مکھیوں کا چھتا کبھی نہ چھیڑو! دور رہو، اور بڑوں کو بتاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
    "asr": 1,
    "voice": "ur-PK-AsadNeural",
    "rate": "+8%"
