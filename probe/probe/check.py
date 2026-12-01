@@ -21,7 +21,6 @@ with sync_playwright() as pw:
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
         pg.on('console', lambda m: errs.append('console ' + m.type + ': ' + m.text) if m.type == 'error' else None)
-        pg.route('**/*', route)
         pg.goto(LIVE + '?view=elections', wait_until='networkidle', timeout=120000)
         pg.wait_for_timeout(4000)
         pg.screenshot(path=f'{shots}/{name}_0_elections.png')
@@ -41,5 +40,16 @@ with sync_playwright() as pw:
         log.append({name: info})
         ctx.close()
     b.close()
+import requests
+for u in ['battleground.json','video/alberta-electoral-map.mp4','video/alberta-electoral-map.jpg','battleground.js','studies/alberta-electoral-map/','studies/alberta-electoral-map/alberta-electoral-map-data-and-scripts.zip','studies/alberta-electoral-map/alberta-electoral-map-study.pdf','studies/alberta-electoral-map/alberta-electoral-map-short-version.pdf']:
+    try:
+        r = requests.get(LIVE + u, timeout=60, stream=True)
+        log.append({'url': u, 'status': r.status_code, 'bytes': r.headers.get('content-length'), 'type': r.headers.get('content-type')})
+    except Exception as e:
+        log.append({'url': u, 'error': str(e)})
+h = requests.get(LIVE, timeout=60).text
+log.append({'home_has_battleground_js': 'battleground.js' in h, 'home_has_video_card': 'vid-electoralmap' in h})
+sp = requests.get(LIVE + 'studies/alberta-electoral-map/', timeout=60).text
+log.append({'study_page_has_zip_link': 'data-and-scripts.zip' in sp, 'study_page_has_video': 'alberta-electoral-map.mp4' in sp})
 json.dump(log, open(f'{shots}/result.json', 'w'), indent=1)
 print(json.dumps(log, indent=1)[:3000])
