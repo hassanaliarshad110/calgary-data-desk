@@ -5846,8 +5846,12 @@
     ],
     "file": "wide",
     "publish_at": "2026-12-01T17:30 America/Edmonton",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=iF7JfL1pDHY"
+    },
+    "confirmed_by": "2026-12-02 CIVIC run"
    }
   ],
   "notes": "Post A at 12:30 shares the minute with Hassan's own YouTube Short (electoral map part 1, id 449309571); post B 17:30 is 30 min after his 17:00 YouTube video (449309554). Today's YouTube uploads with these: 4 (daily cap 4), so the PM fun fact's YouTube copy should be deferred by its run.",
@@ -6307,9 +6311,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-01T19:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/40283976764581362",
+     "instagram": "https://www.instagram.com/reel/DgbYWShKFIG/",
+     "youtube": "https://www.youtube.com/shorts/mjROJsXmge8"
+    },
+    "confirmed_by": "2026-12-02 CIVIC run"
    }
   ],
   "time_change": "18:30 already taken by the electoral-map Part 1 post (Facebook + Instagram); section 7 fallback: 19:30, 60 min after it"
@@ -6342,5 +6352,67 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=2&timeframe=2&submit=Download+Data"
   ],
   "next_check": "16:41"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary's police and fire chiefs make their case for more money",
+  "topic_used": "News explained: on Tue Dec 1, 2026, during deliberations on the proposed 2027-2030 budget, council questioned the Calgary Police Service and Calgary Fire Department for hours (LiveWire: more than seven hours). Police ask for more than 300 new officers (309 net new); chief: less proactive policing without the increase; Police Commission chair: most of the request sustains current service (80% / 89% of operating). Fire chief Steve Dongworth: proposed budget more than $25M short of the submitted request ('We have an ask right now that's less than we initially requested'); that money could have funded stations in Keystone and Rangeview; Glacier Ridge station staffing is in the plan. Next: questions, then some 228 amendments, then the final vote.",
+  "changed_from_calendar": null,
+  "why_this_story": "Biggest and most-talked-about Calgary story of the past 48 h (Global News, LiveWire Calgary, Calgary Herald, CTV). New since the Nov 25 budget video: the chiefs' presentations and council's questioning on Dec 1, and the fire department's shortfall and the stations it affects. Passed over: water restrictions (covered Nov 27 and Nov 30, nothing materially new), November home sales (statistics), crime items (court matters).",
+  "central_figure": "Fire chief: proposed budget more than $25 million short of the department's request; police ask for more than 300 new officers (Calgary Herald; Global News; LiveWire Calgary, Dec 1-2, 2026)",
+  "sources": [
+   "https://globalnews.ca/news/12174069/calgary-police-fire-department-2026-budget-requests/",
+   "https://livewirecalgary.com/2026/12/01/calgary-police-fire-plead-their-case-for-more-funding/",
+   "https://ca.news.yahoo.com/fire-department-budget-falls-millions-172748924.html",
+   "https://livewirecalgary.com/2026/11/30/public-hearing-calgary-councillors-budget-amendments/"
+  ],
+  "length_s": 43.9,
+  "video_path": "studio-videos/2026-12-02-CIVIC/police-fire-make-their-case.mp4",
+  "thumbnail": "studio-videos/2026-12-02-CIVIC/police-fire-make-their-case-thumb.jpg",
+  "package": "packages/2026-12-02-CIVIC-police-fire-make-their-case.md",
+  "scene": "production/2026-12-02-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (document and quote cards, REQUEST chip, stage list, site map with pins on the City community polygons) + Storyteller map push-in + Data Explainer counter slams and clock sweep",
+  "link": "https://calgaryinsight.ca/?view=citynews&utm_source=facebook&utm_medium=social&utm_campaign=police-fire-make-their-case",
+  "link_check": "No Calgary News article on the Dec 1 police/fire session yet (news/index.json updated 2026-12-01 23:41Z), so the section 0b fallback ?view=citynews is used; fetched via web-fetch: HTTP 200.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-02-CIVIC.md",
+   "note": "R1 NOT APPROVED (QUESTIONS stage shown as done) -> current stage; R2 NOT APPROVED (map move put Rangeview north-east; source-line dates) -> whole-city map with real polygons, Nov 30-Dec 2; R3 APPROVED."
+  },
+  "narration": {
+   "lines": 8,
+   "asr_mean_acc": 0.978,
+   "asr_check": [],
+   "pauses_closed": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Keystone": "kˈiːstoʊn (correct)",
+    "Rangeview": "ɹˈeɪndʒɪvjˌuː (read as range-view: correct)",
+    "Tuesday": "tˈuːzdeɪ (correct)"
+   },
+   "note": "First voicing flagged line 7 ('Fund the full asks?' heard as one word on every take); re-voiced with a comma after 'Fund' (same words; captions keep the approved punctuation): accuracy 1.0. 'councillors' heard as 'counselors' (homophone) and '$25 million' (number format) are listen-back spelling differences, not errors."
+  },
+  "qc": {
+   "stills": "pass (fixed: S0 chip under caption, S2 chief box vs caption, S4 quote card vs caption and SHORT stamp over '+', S5 map framing and pin labels, S3 header under follow pill)",
+   "final": "pass (contact sheet, 43.9 s, 1080x1920, 30 fps, -14.5 LUFS, 6.0 MB, captions == approved narration (checked in code), frames 0.0/0.5/1.0/1.5 s show the moving map with the hook from frame 0, no end card)",
+   "scores": "all 2 except ending 1 (closing line 4.6 s as approved, closing question to last frame about 5.3 s vs 4 s target)"
+  },
+  "caption": "Calgary's police and fire chiefs just made their case for more money.\nCouncil questioned both for hours as it works through the next budget. Police are asking for more officers, and the fire chief says the plan falls short of what his department asked for.\nFund the full asks? Yes or no? Drop your thoughts below 👇\n🔗 Link in the first comment\n🔔 Follow @calgaryinsight for more Calgary stories\nMore Calgary stories, studies and analysis: calgaryinsight.ca\n#Calgary #yyc #yyccc #CalgaryBudget #CalgaryInsightNews",
+  "youtube_title": "Calgary's Police and Fire Chiefs Make Their Case for More Money | Calgary News Explained #shorts",
+  "first_comment": "🔗 Today's Calgary news, explained: https://calgaryinsight.ca/?view=citynews&utm_source=facebook&utm_medium=social&utm_campaign=police-fire-make-their-case",
+  "planned_post": "2026-12-02T15:00 America/Edmonton; Instagram Reel + Facebook Reel + YouTube Short (NEWS_POLITICS), one Metricool post, blogId 7089421, thumbnail set, no AI labels",
+  "status": "made-not-posted",
+  "not_posted_reason": "Metricool createScheduledPost was refused by this unattended session's permission check ('Destructive or Unwanted Actions'), so nothing was scheduled; video, thumbnail, audit and package are ready for Hassan to post.",
+  "posted": []
  }
 ]

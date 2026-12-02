@@ -1,0 +1,310 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "mean_acc": 0.978
+  }
+ },
+ "lexicon_entries": 86,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's police and fire chiefs just made their case for more money.",
+    "said": "Calgary's police and fire chiefs just made their case for more money.",
+    "heard": "Calgary's police and fire chiefs just made their case for more money.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.526,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "chiefs",
+      "before": "just",
+      "at": 1.96,
+      "was": 0.31,
+      "words": [
+       [
+        "chiefs",
+        1.48,
+        1.86
+       ],
+       [
+        "just",
+        1.86,
+        2.4
+       ],
+       [
+        "made",
+        2.4,
+        2.58
+       ],
+       [
+        "their",
+        2.58,
+        2.74
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "On Tuesday, councillors questioned them for hours, as they build the four-year budget.",
+    "said": "On Tuesday, councillors questioned them for hours, as they build the four-year budget.",
+    "heard": "On Tuesday, counselors question them for hours as they build the four-year budget.",
+    "acc": 0.929,
+    "mismatches": [
+     "councillors->counselors"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.929
+     }
+    ],
+    "dur": 5.013,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Police are asking for more than three hundred new officers. The chief says without them, there would be less proactive policing.",
+    "said": "Police are asking for more than three hundred new officers. The chief says without them, there would be less proactive policing.",
+    "heard": "Police are asking for more than 300 new officers. The chief says without them, there would be less proactive policing.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.871,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The police commission says most of the request is to keep today's level of service.",
+    "said": "The police commission says most of the request is to keep today's level of service.",
+    "heard": "The Police Commission says most of the request is to keep today's level of service.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.273,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "request",
+      "before": "is",
+      "at": 2.31,
+      "was": 0.31,
+      "words": [
+       [
+        "request",
+        1.72,
+        2.14
+       ],
+       [
+        "is",
+        2.14,
+        2.7
+       ],
+       [
+        "to",
+        2.7,
+        2.88
+       ],
+       [
+        "keep",
+        2.88,
+        3.08
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The fire chief says the plan is more than twenty-five million dollars short of what his department asked for.",
+    "said": "The fire chief says the plan is more than twenty-five million dollars short of what his department asked for.",
+    "heard": "The fire chief says the plan is more than $25 million, short of what his department asked for.",
+    "acc": 0.95,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.95
+     }
+    ],
+    "dur": 5.927,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "million",
+      "before": "dollars",
+      "at": 3.89,
+      "was": 0.32,
+      "words": [
+       [
+        "five",
+        2.32,
+        2.92
+       ],
+       [
+        "million",
+        2.92,
+        3.42
+       ],
+       [
+        "short",
+        4.08,
+        4.42
+       ],
+       [
+        "of",
+        4.42,
+        4.62
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "He says that money could have funded new stations in Keystone and Rangeview.",
+    "said": "He says that money could have funded new stations in Keystone and Rangeview.",
+    "heard": "He says that money could have funded new stations in Keystone and Rangeview.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.01,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "stations",
+      "before": "in",
+      "at": 2.27,
+      "was": 0.21,
+      "words": [
+       [
+        "stations",
+        1.68,
+        2.1
+       ],
+       [
+        "in",
+        2.1,
+        2.58
+       ],
+       [
+        "keystone",
+        2.58,
+        3.02
+       ],
+       [
+        "and",
+        3.02,
+        3.48
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "After the questions, councillors work through more than two hundred amendments, then vote on the final budget.",
+    "said": "After the questions, councillors work through more than two hundred amendments, then vote on the final budget.",
+    "heard": "After the questions, counselors work through more than 200 amendments, then vote on the final budget.",
+    "acc": 0.941,
+    "mismatches": [
+     "councillors->counselors"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.941
+     }
+    ],
+    "dur": 6.016,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Fund, the full asks? Yes or no? Drop your thoughts below.",
+    "said": "Fund, the full asks? Yes or no? Drop your thoughts below.",
+    "heard": "Fund the full asks, yes or no, drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.576,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
