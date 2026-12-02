@@ -1,0 +1,208 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ],
+   "mean_acc": 0.986
+  }
+ },
+ "lexicon_entries": 86,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "The lions on Centre Street Bridge aren't the originals.",
+    "said": "The lions on Centre Street Bridge aren't the originals.",
+    "heard": "The lions on Center Street bridge aren't the originals.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.825,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "street",
+      "before": "bridge",
+      "at": 1.45,
+      "was": 0.2,
+      "words": [
+       [
+        "street",
+        1.04,
+        1.42
+       ],
+       [
+        "bridge",
+        1.42,
+        1.86
+       ],
+       [
+        "arent",
+        1.86,
+        2.22
+       ],
+       [
+        "the",
+        2.22,
+        2.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A stonemason working for the City modelled them on London's Trafalgar Square lions.",
+    "said": "A stonemason working for the City modelled them on London's Trafalgar Square lions.",
+    "heard": "A stonemason working for the city modeled them on London's Trafalgar Square lions.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.628,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "city",
+      "before": "modelled",
+      "at": 1.81,
+      "was": 0.36,
+      "words": [
+       [
+        "city",
+        1.48,
+        1.78
+       ],
+       [
+        "modeled",
+        1.78,
+        2.44
+       ],
+       [
+        "them",
+        2.44,
+        2.76
+       ],
+       [
+        "on",
+        2.76,
+        3.02
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "They stood guard until nineteen ninety-nine, too cracked to go back.",
+    "said": "They stood guard until nineteen ninety-nine, too cracked to go back.",
+    "heard": "They stood guard until 1999, two cracked to go back.",
+    "acc": 0.917,
+    "mismatches": [
+     "too->two"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.917
+     }
+    ],
+    "dur": 3.563,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Today's lions are copies of the best-preserved one, which now sits at City Hall.",
+    "said": "Today's lions are copies of the best-preserved one, which now sits at City Hall.",
+    "heard": "Today's lions are copies of the best preserved one, which now sits at City Hall.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.629,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Another original watches from Rotary Park.",
+    "said": "Another original watches from Rotary Park.",
+    "heard": "Another original watches from Rotary Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.475,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Did you know? Yes or no? Drop your thoughts below.",
+    "said": "Did you know? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know, yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.149,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

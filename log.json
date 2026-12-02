@@ -6437,10 +6437,16 @@
      "youtube short"
     ],
     "publish_at": "2026-12-02T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "approved_by": "Hassan in this session ('push this to metricool') after the unattended post was blocked"
+    "approved_by": "Hassan in this session ('push this to metricool') after the unattended post was blocked",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1170508132355555",
+     "instagram": "https://www.instagram.com/reel/Dgde4kNsHrh/",
+     "youtube": "https://www.youtube.com/shorts/oTOmH1OqRZ4"
+    },
+    "confirmed_by": "2026-12-02 PM run"
    }
   ],
   "not_posted_reason_earlier": "Metricool createScheduledPost was refused by this unattended session's permission check ('Destructive or Unwanted Actions'), so nothing was scheduled; video, thumbnail, audit and package are ready for Hassan to post."
@@ -6496,7 +6502,7 @@
    "loudness_lufs": -14.1,
    "scores": "all 2 except sound 1 (no human/ASR listen)"
   },
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 451730930,
@@ -6505,9 +6511,82 @@
      "instagram",
      "facebook"
     ],
-    "publish_at": "2026-12-02T16:50"
+    "publish_at": "2026-12-02T16:50",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1630875265018244",
+     "instagram": "https://www.instagram.com/reel/DgdqxihBWS5/"
+    },
+    "confirmed_by": "2026-12-02 PM run"
    }
   ],
   "posting_note": "Posted from Hassan's chat on 2026-12-02 after the scheduled run could not push. Reel is the smaller re-encode emailed by that run. 16:50 Calgary time = earliest slot at least 10 minutes away and at least 60 minutes from the 15:00 and 18:30 posts."
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "The lions on Centre Street Bridge aren't the originals",
+  "topic_used": "Centre Street Bridge lions: the four on the bridge are copies (2000) recast from the best-preserved original; the originals (1916-17, concrete, by James L. Thomson, a stonemason and City employee, modelled on the Trafalgar Square lions) stood 1917-1999 and were too cracked to go back; the mould lion is outside the Municipal Building (City Hall, 2003), another is in Rotary Park (2018), two are in storage",
+  "changed_from_calendar": "Calendar 'The Elbow River and how it got its name' is a repeat (Mohkinstsis/'The Elbow' told in the Nov 8-9 'The Elbow: Calgary's First Peoples' and 'Where Two Rivers Meet' posts and the Nov 15 'Why It's Called Calgary' flagship; Bow-Elbow confluence also the Nov 24 hook) and has no twist; replaced by a landmark with a hidden past that passes the 0b.7b test (no bridge/lions/City Hall/Rotary Park post within 7 days either side)",
+  "central_figure": "The lions on the bridge are copies (2000) of an original (City of Calgary, Rotary Park lion page)",
+  "sources": [
+   "https://www.calgary.ca/arts-culture/public-art/rotary-park-lion.html",
+   "https://www.calgary.ca/arts-culture/public-art/centre-street-lions.html",
+   "https://newsroom.calgary.ca/historic-centre-street-bridge-lion-sculpture-welcomed-to-rotary-park/",
+   "https://www.cbc.ca/news/canada/calgary/centre-street-lion-rotary-park-1.4844334",
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-resources/heritage-centre-street-lion-brochure.pdf",
+   "https://en.wikipedia.org/wiki/Centre_Street_Bridge_(Calgary)"
+  ],
+  "length_s": 23.94,
+  "video_path": "studio-videos/2026-12-02-PM/centre-street-lions.mp4",
+  "thumbnail_path": "studio-videos/2026-12-02-PM/centre-street-lions-thumb.jpg",
+  "package": "packages/2026-12-02-PM-centre-street-lions.md",
+  "production": "production/2026-12-02-PM/ (scene.js, cues.json, durs.json, asr_report.json, phonemes.json, pre_sheet.jpg, final_sheet.jpg, final_check.jpg, thumbnail)",
+  "identity": "Data Explainer lead (kinetic hook, COPY and TOO CRACKED stamps, chips, timeline fill with crack line-draw, process build original -> mould -> four copies) + Storyteller 3D map dive onto the Bow at Centre Street and a top-down map with cumulative pins (bridge, City Hall, Rotary Park) + Civic-style London/Calgary comparison panels",
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=facebook&utm_medium=social&utm_campaign=centre-street-lions",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/explore.py builds calgaryinsight.ca/visit/explore/)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-02-PM.md",
+   "note": "round 1 not approved ('best one' -> 'best-preserved', figure-map gaps, concrete material); round 2 approved; round 3 re-approved after the closing line was shortened post-voicing"
+  },
+  "asr": {
+   "mean_acc": 0.986,
+   "lines_checked": 6,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ],
+   "note": "line 0 0.20 s after 'Street' and line 1 0.36 s after 'City' closed to 0.06 s by the flow check; only mismatch too->two (homophone); names Centre, Trafalgar, Rotary phonemes correct"
+  },
+  "qc": {
+   "stills": "pass (fixed: S1 name chips moved above the caption band; S4 camera raised and storage chip moved to the top so the City Hall pin shows; closing card text matched to the shortened line)",
+   "final": "pass (contact sheet + frames 0/0.5/1/1.5/19/21.5/23.8 s; 23.94 s; -14.4 LUFS; 4.8 MB; captions == narration word for word; no end card; closing question on screen ~4.6 s, slightly over the 4 s target because the spoken line with its sentence pauses is 4.15 s)",
+   "hook_frames": "0.0/0.5/1.0/1.5 s: map diving onto the Bow at Centre Street, pin popping, the drawn lion rising, hook 'THESE LIONS AREN'T THE ORIGINALS' 120 px on screen at frame 0; thumbnail repeats it",
+   "scores": "all 2 (1 opening, 2 every scene informs, 3 engine-built, 4 transitions, 5 one look, 6 figures = claims, 7 motion/techniques, 7b house sizes, 8 safe areas, 9 captions, 10 sound, 11 ending: 1 - ~4.6 s vs 4 s target)"
+  },
+  "posting_time_note": "18:30 taken by the electoral-map Part 2 post (Facebook + Instagram); section 7 fallback -> 19:30 (60 min from it; other posts today 09:30, 10:00, 12:30, 15:00, 16:50). YouTube posts within 24 h: 7 including this one",
+  "posted": [
+   {
+    "metricool_id": 451796528,
+    "uuid": "-2747183078360134293",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2747183078360134293",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-02T19:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]
