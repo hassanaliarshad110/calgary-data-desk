@@ -1,0 +1,15 @@
+h1 [N] Four men. One rule... not a single word. How many kept it?
+n2 [N] It's a story in Rumi's Masnavi. Four men begin to pray... and during the prayer, no talking.
+n3 [N] The caller to prayer walks in. The first man forgets... and asks, is it time?
+n4 [N] The second one snaps at him...
+q1 [Q] "Hey, you have spoken, and (so) your prayer is null."
+n5 [N] The third scolds the second. And the fourth? He thanks God, out loud... that he's not like those three.
+n6 [N] All four prayers... broken.
+n7 [N] Only one man slipped, by accident. The other three broke their silence... pointing at someone else's fault. In essence, Rumi says the fault-finders went further astray.
+q2 [Q] "Oh, happy the soul that saw its own fault…"
+n8 [N] Picture a group chat. One typo... three replies fixing it. Four messages nobody needed.
+n9 [N] Silence isn't weakness. Sometimes it's just... not joining the pile. Rumi ends many of his poems with silence.
+q3 [Q] "I am silent."
+n10 [N] Today, when you spot someone's mistake, count to ten... and check your own side first. Still matters? Tell them... privately.
+n11 [N] Which of the four are you? Just the number.
+n12 [N] Follow Awazzzz... and let silence do the work.

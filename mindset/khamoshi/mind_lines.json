@@ -1,0 +1,107 @@
+[
+{
+"id": "h1",
+"text": "Four men. One rule... not a single word. How many kept it?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n2",
+"text": "It's a story in Rumi's Masnavi. Four men begin to pray... and during the prayer, no talking.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n3",
+"text": "The caller to prayer walks in. The first man forgets... and asks, is it time?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n4",
+"text": "The second one snaps at him...",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q1",
+"text": "Hey, you have spoken, and so your prayer is null.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n5",
+"text": "The third scolds the second. And the fourth? He thanks God, out loud... that he's not like those three.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n6",
+"text": "All four prayers... broken.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n7",
+"text": "Only one man slipped, by accident. The other three broke their silence... pointing at someone else's fault. In essence, Rumi says the fault-finders went further astray.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q2",
+"text": "Oh, happy the soul that saw its own fault.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n8",
+"text": "Picture a group chat. One typo... three replies fixing it. Four messages nobody needed.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n9",
+"text": "Silence isn't weakness. Sometimes it's just... not joining the pile. Rumi ends many of his poems with silence.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q3",
+"text": "I am silent.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n10",
+"text": "Today, when you spot someone's mistake, count to ten... and check your own side first. Still matters? Tell them... privately.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n11",
+"text": "Which of the four are you? Just the number.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n12",
+"text": "Follow Awaaz... and let silence do the work.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+}
+]
