@@ -21,6 +21,7 @@ with sync_playwright() as pw:
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
         pg.on('console', lambda m: errs.append('console ' + m.type + ': ' + m.text) if m.type == 'error' else None)
+        pg.route('**/*', route)
         pg.goto(LIVE + '?view=elections', wait_until='networkidle', timeout=120000)
         pg.wait_for_timeout(4000)
         pg.click('[data-elsub="battleground"]'); pg.wait_for_timeout(6000)
