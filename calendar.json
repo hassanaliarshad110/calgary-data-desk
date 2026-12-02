@@ -854,9 +854,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Stampede pancake breakfasts",
+  "topic": "Lake Bonavista: Calgary's lake was dug, not found (the city's first lake community)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Swapped Dec 2 by the 3-day check: 'Stampede pancake breakfasts' has no twist and sat on the same day as the Scotsman's Hill Stampede flagship; Lake Bonavista is a place everyone knows with a hidden past, like the top fun facts (Edworthy firs 23,629 FB, Chinook Centre drive-in 23,271). Daily run still applies the 7b topic test and fact audit."
  },
  {
   "date": "2026-12-04",
@@ -943,10 +944,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's tallest building",
+  "topic": "17th Avenue was once the Red Mile: the 2004 Flames playoff run",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Swapped Nov 25 (Hassan: duplicate of the Bow tower AM topic, reschedule): Nov 26 PM <-> Dec 6 PM"
+  "note": "Swapped Dec 2 by the 3-day check: 'Calgary's tallest building' is a record (fails rule 7b); the Red Mile is a place everyone knows with a twist. Daily run still applies the 7b topic test and fact audit."
  },
  {
   "date": "2026-12-07",
@@ -1186,10 +1187,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Lake Bonavista: Calgary's lake was dug, not found (the city's first lake community)",
+  "topic": "Stampede pancake breakfasts",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Swapped Nov 30 by the weekly review: 'Calgary's first hospital' is a 'first/oldest institution' topic like the week's bottom-3 Herald reel (1,895 views); replaced with a place everyone knows with a twist, like the top 3. Daily run still applies the 7b topic test and fact audit."
+  "note": "Swapped Dec 2 by the 3-day check: 'Stampede pancake breakfasts' has no twist and sat on the same day as the Scotsman's Hill Stampede flagship; Lake Bonavista is a place everyone knows with a hidden past, like the top fun facts (Edworthy firs 23,629 FB, Chinook Centre drive-in 23,271). Daily run still applies the 7b topic test and fact audit."
  },
  {
   "date": "2026-12-14",
@@ -1627,10 +1628,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "17th Avenue was once the Red Mile: the 2004 Flames playoff run",
+  "topic": "Calgary's tallest building",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Swapped Nov 30 by the weekly review: 'Calgary's oldest church' is a 'first/oldest institution' topic like the week's bottom-3 Herald reel (1,895 views); replaced with a place everyone knows with a twist, like the top 3. Daily run still applies the 7b topic test and fact audit."
+  "note": "Swapped Dec 2 by the 3-day check: 'Calgary's tallest building' is a record (fails rule 7b); the Red Mile is a place everyone knows with a twist. Daily run still applies the 7b topic test and fact audit."
  },
  {
   "date": "2026-12-27",
