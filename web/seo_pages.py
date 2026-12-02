@@ -740,8 +740,9 @@ def police_page(out, updated):
     body = ['<p class="kicker">Independent study · Calgary Insight · November 10, 2026 · updated December 2, 2026 (version 1.1)</p>',
             f'<h1>{e(r["title"])}</h1>', f'<p class="lead">{e(r.get("subtitle") or "")}</p>',
             '<p class="note"><b>Correction, December 2, 2026.</b> Version 1.0 said no Priority 1 response time had been published after 2022. '
-            'The City\'s 2027 to 2030 budget documents, published November 10, 2026, give a current average of about 12 minutes (above 13 in the '
-            'Police Commission\'s memo) against a 7-minute policy target. The findings that depend on it are updated; no other figure changed.</p>',
+            'The figures given with the City\'s 2027 to 2030 budget, presented to council on November 10, 2026, put the average at about 12 minutes for Priority 1 '
+            '(the Police Commission\'s memo puts average emergency response above 13) against a 7-minute target. Version 1.1 updates the findings that depend on it '
+            'and adds the Commission\'s 10 performance measures and its staffing and budget figures; no other figure changed.</p>',
             '<div class="facts"><h2>In short</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r.get('summary') or []) + '</ul></div>',
             '<div class="study-open"><a class="cta" href="report.html">Read the full study</a> <a class="cta alt" href="calculator.html">Try the budget calculator</a>'
             '<p><a href="calgary-police-performance-study.pdf">The full study as a PDF</a> · <a href="calgary-police-performance-figures.xlsx">Every figure (Excel)</a> · '
