@@ -120,6 +120,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-02 · On this day in Calgary, 1909: Calgary's top society event was a horse show · (made, not posted yet: video hosting blocked in this run)
 
 - [ ] 2026-11-29 · Nov 29, 1900: Skates… then straw hats? (posted as Today in Calgary History) · Facebook: [reel](see log.json)
 - [ ] 2026-11-30 · Nov 30, 1883: A town not even located yet? (posted as Today in Calgary History) · Facebook: [reel](see log.json)

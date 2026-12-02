@@ -6430,5 +6430,60 @@
    }
   ],
   "not_posted_reason_earlier": "Metricool createScheduledPost was refused by this unattended session's permission check ('Destructive or Unwanted Actions'), so nothing was scheduled; video, thumbnail, audit and package are ready for Hassan to post."
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1909: Calgary's top society event was a horse show",
+  "topic_used": "The Gleichen Call, Dec 2, 1909, p. 2, 'Calgary Horse Show': the big Horse Show, 'Calgary's premier society event', set for April 5-8 at Sherman's Auditorium, bigger and better than ever; Sherman's rink and auditorium at 17th Avenue and Centre Street (today's Beltline); heavy horses still show at the Calgary Stampede.",
+  "paper": "The Gleichen Call (Gleichen, Alta., weekly), Year III No. 37",
+  "page": 2,
+  "year": 1909,
+  "issue_date": "1909-12-02",
+  "archive_id": "GCC_1909120201",
+  "scan_shown": "retyped text of the printed words, labelled 'Retyped from The Gleichen Call, Dec 2, 1909, p. 2' (page images could not be downloaded in this run)",
+  "sources": [
+   "https://archive.org/details/GCC_1909120201",
+   "https://archive.org/metadata/GCC_1909120201/metadata",
+   "https://archive.org/download/GCC_1909120201/GCC_1909120201_djvu.txt",
+   "https://flamesnation.ca/news/calgary-arena-history-sherman-rink",
+   "https://digitalcollections.ucalgary.ca/asset-management/2R3BF1F2W57O",
+   "https://ag.calgarystampede.com/events/heavy-horse-show",
+   "https://news.calgarystampede.com/stories/power-and-precision-why-heavy-horse-events-are-crowd-favourites"
+  ],
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-02-HISTORY.md"
+  },
+  "stories_dropped": [
+   "Edmonton Bulletin 1901-12-02 'Western Towns' census figures: Calgary figure unreadable in OCR, page image unavailable; unverifiable",
+   "Calgary Weekly Herald 1901-12-05: OCR garbled; only Dec 2 item is a police-court arrest (crime)",
+   "Daily Edmonton Bulletin 1903/1904/1905-12-02: only passing Calgary items (Salvation Army band, bonspiel notice, ads)",
+   "Edmonton Daily Bulletin 1907-12-02 'The Calgary Games' and 1908-12-02 sports items: weaker (kept as backups); 1908 smallpox item excluded"
+  ],
+  "backups": [
+   "Gleichen Call 1909-12-02 'Calgary Fair Meeting'",
+   "Gleichen Call 1909-12-02 'Wide Range of Study' (Calgary teachers, curriculum)",
+   "Edmonton Daily Bulletin 1907-12-02 'The Calgary Games'"
+  ],
+  "length_s": 36.5,
+  "video_path": "production/2026-12-02-HISTORY-1909-horse-show/calgary-on-this-day-2026-12-02.mp4",
+  "thumbnail": "production/2026-12-02-HISTORY-1909-horse-show/calgary-on-this-day-2026-12-02-thumb.jpg",
+  "identity": "storyteller (+ civic document highlight, explainer kinetic type)",
+  "narration": "Kokoro v1.0 am_michael 0.9 run locally (studio-probe lane unavailable: repository not authorised for this scheduled session); ASR listen-back and word-aligned flow check not run; silence scan: no mid-phrase pauses",
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and busiest scenes checked)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human/ASR listen)"
+  },
+  "status": "made-not-posted",
+  "not_posted_reason": "No public video URL could be made: GitHub push to studio-videos refused (hassanaliarshad110/calgary-data-desk not in this scheduled session's authorised repositories; Actions API also refused), Google Drive public link sharing was denied by the permission check, and the Drive connector rejects files over 7.5 MB (the reel is 9.4 MB). Planned slot: 19:30 Calgary time (11:00 had passed; at least 60 minutes from the 15:00 and 18:30 posts).",
+  "posted": []
  }
 ]
