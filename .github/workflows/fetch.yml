@@ -11,10 +11,10 @@ jobs:
       - name: Download boundary files (read-only)
         run: |
           mkdir out && cd out
-          curl -sSL -A "Mozilla/5.0" -o iap_91.geojson https://albertaridings.org/iap_91_ridings_unofficial.geojson || true
-          curl -sSL -A "Mozilla/5.0" -o albertaridings.html https://albertaridings.org/ || true
-          curl -sSL -A "Mozilla/5.0" -o ixby.html https://ixby.github.io/ || true
-          curl -sSL -A "Mozilla/5.0" -o ped2019.geojson "https://geospatial.alberta.ca/titan/rest/services/boundary/goa_administrative_area_10tm_nad83_aep/MapServer/3/query?where=1%3D1&outFields=EDNUMBER,EDNAME&returnGeometry=true&f=geojson&outSR=4326" || true
+          M=$(curl -sSL https://calgaryinsight.ca/data/settings.json | python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('default_method') or d.get('pop_method') or '')" || true)
+          echo "method=$M"
+          for m in $M model census official city; do curl -sSL -f -o w0_$m.json "https://calgaryinsight.ca/data/$m/w0.json" && break; done
+          curl -sSL -o settings.json https://calgaryinsight.ca/data/settings.json || true
           ls -la
       - name: Push files only
         run: |
