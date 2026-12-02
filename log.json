@@ -5686,7 +5686,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 1 (nothing rare so far)",
+  "title": "Watched: Dec 1 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-01 16:44 Calgary (22:44 UTC)",
   "detection": {
@@ -5699,7 +5699,7 @@
    "traffic_incidents_today_so_far": "15 (local day, feed latest 16:28 UTC); prior 364-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies",
+  "verdict": "nothing qualifies (final check 19:41: peak 8.1 C, 24 h rise 13.1 C, below 15 C)",
   "watch_note": "Top-5 Dec 1 high needs >= 13.3 C; cold ranks need <= -24.4 C min or <= -18.3 C max. Only new triggers (ECCC warning, gust >= 80, traffic spike, news) can qualify at 16:41/19:41. 16:41: temperature rising fast (-5.0 C at 15-16Z to 6.8 C at 22Z). At 19:41 check whether the 24 h rise reaches 15 C (needs >= 10.0 C before 15Z Dec 2 within the window) for a chinook moment; top-5 high still needs >= 13.3 C.",
   "evidence": "production/2026-12-01-MOMENT-watch/check-1041/",
   "sources": [
@@ -5708,7 +5708,7 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "19:41",
+  "next_check": null,
   "checks": [
    {
     "checked_at": "2026-12-01 16:44 Calgary (22:44 UTC)",
@@ -5719,6 +5719,16 @@
     "news": "web search 16:45: no confirmed rare Calgary event",
     "verdict": "nothing qualifies (warming trend noted)",
     "evidence": "production/2026-12-01-MOMENT-watch/check-1641/"
+   },
+   {
+    "checked_at": "2026-12-01 19:43 Calgary (01:43 UTC Dec 2)",
+    "temp": "CYYC SWOB: warm-up peaked at 8.1 C (max_air_temp_pst1hr at 00Z Dec 2 = about 17-18h Calgary); min_air_temp_pst24hrs -5.0 C, so 24 h rise 13.1 C, below the 15 C chinook threshold; then a northerly wind shift dropped it to -0.8 C (00Z) and -2.2 C (01Z). Dec 1 high 8.1 C is far below the 13.3 C top-5 line. (Dec 1 UTC SWOB folder no longer served under /today/; 00Z and 01Z Dec 2 files carry the 24 h max/min.)",
+    "winds": "N/NNE 15-28 km/h avg after the front; gust values MSNG",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "25 (local Dec 1, feed latest 00:10 UTC Dec 2); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event",
+    "verdict": "nothing qualifies; day closed with no moment",
+    "evidence": "production/2026-12-01-MOMENT-watch/check-1941/"
    }
   ]
  },
