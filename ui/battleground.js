@@ -8,13 +8,15 @@ let BG = null, bgMap = 'adopted', bgRegion = 'Calgary', bgSort = 'close', bgSeat
 const bgP = (v, d = 1) => isNum(v) ? fmt(v, d) : '–';
 // fixed for this screen (blue and amber, readable on the dark card and for most colour vision), so the map never
 // changes colour with what else the visitor opened first
-const BG_COL = { UCP: '#3B82F6', NDP: '#F59E0B' };
+const BG_COL = { UCP: '#4A78D6', NDP: '#CF7A22' };
 const bgCol = p => BG_COL[p] || '#94A3B8';
 // the map: three solid shades per party by the size of the lead at the chosen swing (no transparency, so it stays
 // clear on any background), and a striped overlay on seats that have changed hands
-const BG_SHADE = { UCP: ['#1D4ED8', '#3B82F6', '#7FB5F5'], NDP: ['#C2410C', '#F59E0B', '#F5D36B'] };
+// one mid-tone colour per party: mid tones survive browsers that invert light and dark (Samsung Internet's dark mode)
+const BG_FLAT = { UCP: '#4A78D6', NDP: '#CF7A22' };
+const BG_SHADE = { UCP: [BG_FLAT.UCP, BG_FLAT.UCP, BG_FLAT.UCP], NDP: [BG_FLAT.NDP, BG_FLAT.NDP, BG_FLAT.NDP] };
 const BG_BANDS = [[15, 'big', '15 points or more'], [5, 'mid', '5 to 15 points'], [0, 'small', 'under 5 points']];
-const bgShade = (l, m) => { const a = Math.abs(m), i = a >= 15 ? 0 : a >= 5 ? 1 : 2; return l === 'Tie' ? '#CBD5E1' : (BG_SHADE[l] || BG_SHADE.UCP)[i]; };
+const bgShade = l => l === 'Tie' ? '#94A3B8' : (BG_FLAT[l] || BG_FLAT.UCP);
 
 async function bgLoad() {
   if (BG) return BG;
@@ -94,7 +96,7 @@ function bgTable() {
 // UCP to the NDP; negative: from the NDP to the UCP. The same arithmetic as the table: a seat changes hands when the
 // swing passes half its lead.
 let GEO = null, bgSwing = 0, bgZoom = 'calgary', bgAnim = 0, bgZoomAnim = 0, bgHover = '';
-const BG_MAX = 10;
+const BG_MAX = 15;
 async function bgGeoLoad() {
   if (GEO) return GEO;
   for (const u of ['battleground_geo.json', '../data/battleground_geo.json']) {
@@ -154,11 +156,11 @@ function bgBattle() {
   return `<section class="el-cr span-12 bgb" id="bg-battle">
     <div class="el-cr-kicker">The race to ${maj} · ${esc(M.label)}</div>
     <h2 class="el-cr-title">Who reaches ${maj} first?</h2>
-    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Deeper colour means a bigger lead; stripes mark seats that have changed hands. Choose a division on the map for its numbers.</div>
+    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Stripes mark seats that have changed hands from 2023. Choose a division on the map for its numbers.</div>
     <div class="bgb-grid">
       <div class="bgb-mapcol">
         <div class="bgb-mapbar"><div class="seg small bgb-zoom" role="radiogroup" aria-label="Zoom">${zooms.map(([k, t]) => `<button type="button" role="radio" aria-checked="${k === bgZoom}" data-bgzoom="${k}">${t}</button>`).join('')}</div>
-          <div class="bgb-legend" aria-label="Key"><span class="bgl-row"><b>UCP</b>${BG_SHADE.UCP.map((c, i) => `<i style="background:${c}" title="UCP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-row"><b>NDP</b>${BG_SHADE.NDP.map((c, i) => `<i style="background:${c}" title="NDP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-txt">lead: 15+ pts · 5 to 15 · under 5</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
+          <div class="bgb-legend" aria-label="Key"><span><i style="background:${BG_FLAT.UCP}"></i>UCP leads</span><span><i style="background:${BG_FLAT.NDP}"></i>NDP leads</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
         <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" class="${bgZoom === 'seats' ? 'is-seats' : ''}" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division"><defs><pattern id="bgm-hatch" patternUnits="userSpaceOnUse" width="${bgZoom === 'alberta' ? 260 : 26}" height="${bgZoom === 'alberta' ? 260 : 26}" patternTransform="rotate(45)"><rect width="${bgZoom === 'alberta' ? 90 : 9}" height="${bgZoom === 'alberta' ? 260 : 26}" fill="#0F172A" fill-opacity=".5"></rect></pattern></defs><g class="bgm-geo"><path class="bgm-halo" d="${halo}"></path>${paths}<g class="bgm-hatches">${hatch}</g></g><g class="bgm-hex">${hexes}${hexH}${cityL}</g><path class="bgm-selo bgm-selo-o" d=""></path><path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' || bgZoom === 'seats' ? ' is-off' : ''}">${labels}</g></svg>
           <div class="bgb-score" aria-hidden="true"><span class="bgsc-u" style="--c:${BG_SHADE.UCP[1]}">UCP <b id="bgsc-UCP">0</b></span><span class="bgsc-n" style="--c:${BG_SHADE.NDP[1]}">NDP <b id="bgsc-NDP">0</b></span><span class="bgsc-m">${maj} to govern</span></div>
           <ol class="bgb-ticker" id="bgb-ticker" aria-live="polite"></ol>
@@ -444,7 +446,7 @@ function bgStyle() {
 .bgm-selo{fill:none;stroke:#fff;stroke-width:3.2;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none} .bgm-selo-o{stroke:#0F172A;stroke-width:7.5}
 @keyframes bgPulse{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35}}
 .bgm-labels{pointer-events:none;transition:opacity .3s} .bgm-labels.is-off{opacity:0}
-.bgm-l{font:600 var(--bgl,26px) "Fira Sans",system-ui,sans-serif;fill:#0F172A;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:rgba(255,255,255,.9);stroke-width:calc(var(--bgl,26px) / 4.5);stroke-linejoin:round}
+.bgm-l{font:700 var(--bgl,26px) "Fira Sans",system-ui,sans-serif;fill:#FFFFFF;text-anchor:middle;dominant-baseline:middle}
 .bgb-tip{position:absolute;z-index:3;max-width:240px;padding:9px 11px;border-radius:10px;background:rgba(6,13,24,.94);border:1px solid #2b4a72;color:#E2E8F0;font-size:12px;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .bgb-tip b{display:block;font-size:13px;margin-bottom:2px;color:#fff} .bgb-tip span{display:block;color:#94A3B8}
 .bgb-hint{margin:8px 2px 0;font-size:12px;line-height:1.45;color:#CBD5E1}
