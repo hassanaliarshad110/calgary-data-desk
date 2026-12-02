@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Frank Driving School · website concept by Calgary Insight</title>
+<meta name="description" content="Unofficial website concept for Frank Driving School, prepared by Hassan Ali of Calgary Insight.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://d2ol7oe51mr4n9.cloudfront.net">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1220;--night:#111a2e;--night2:#16213a;--paper:#f6f3ec;--paper2:#ece7dc;--line:#e1dacb;
+  --amber:#f4b400;--amber2:#ffcf4a;--go:#22c07a;--zone:#c8f031;--text:#1b2333;--mute:#5f6a7d;--mute2:#a4adbd;
+  --r:18px;--shadow:0 18px 50px rgba(11,18,32,.12)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block}
+h1,h2,h3{font-family:"Sora",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* concept banner + header */
+.concept{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--amber);color:#111;font:600 12.5px/1.2 "DM Sans",sans-serif;padding:7px 14px;text-align:center}
+header.top{position:fixed;top:29px;left:0;right:0;z-index:55;transition:background .35s,box-shadow .35s,top .35s}
+header.top.solid{background:rgba(11,18,32,.92);backdrop-filter:blur(12px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.brand svg{width:36px;height:36px;flex:none}
+.brand b{display:block;font:700 19px/1 "Sora",sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font:500 11.5px/1.2 "DM Sans",sans-serif;color:var(--mute2);margin-top:3px;letter-spacing:.03em}
+nav.main{display:flex;align-items:center;gap:4px}
+nav.main a{color:#e8ecf3;text-decoration:none;font:600 14.5px/1 "DM Sans",sans-serif;padding:10px 13px;border-radius:999px}
+nav.main a:hover{background:rgba(255,255,255,.1)}
+nav.main a.book{background:var(--amber);color:#111;margin-left:6px}
+nav.main a.book:hover{background:var(--amber2)}
+.burger{display:none}
+
+/* film hero */
+.film-wrap{height:620vh;position:relative;background:var(--ink)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.film{position:absolute;inset:0;background:var(--ink)}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity,transform,filter;transform-origin:62% 50%}
+.film video:first-child{opacity:1}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 62% 50%,transparent 55%,rgba(0,0,0,.42) 100%)}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(11,18,32,.88) 0%,rgba(11,18,32,.62) 30%,rgba(11,18,32,.06) 57%,rgba(11,18,32,0) 70%)}
+.ch{position:absolute;left:max(4vw,calc((100vw - 1180px)/2));top:52%;transform:translateY(-44%);width:min(520px,42vw);opacity:0;visibility:hidden;color:#fff}
+.ch.on{visibility:visible}
+.kick{display:inline-flex;align-items:center;gap:9px;font:700 12.5px/1 "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2)}
+.kick i{width:24px;height:2px;background:var(--amber);display:inline-block}
+.ch h1,.ch h2{font-size:clamp(36px,3.6vw,56px);font-weight:800;margin:14px 0 16px;text-shadow:0 2px 28px rgba(0,0,0,.35)}
+.ch h1 em,.ch h2 em{font-style:normal;color:var(--amber2)}
+.ch[data-i="2"] h2 em{color:var(--zone)}
+.ch p{font-size:clamp(16px,1.2vw,18.5px);color:#e5e9f0;max-width:440px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{font:700 15.5px/1 "DM Sans",sans-serif;text-decoration:none;padding:15px 21px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:var(--amber);color:#111}.btn.p:hover{background:var(--amber2)}
+.btn.g{border:1.5px solid rgba(255,255,255,.45);color:#fff;background:rgba(11,18,32,.25)}
+.btn.d{background:var(--ink);color:#fff}
+.btn.o{border:1.5px solid var(--ink);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chips span{font:600 13px/1 "DM Sans",sans-serif;padding:8px 11px;border-radius:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff}
+.dash{position:absolute;right:max(3vw,calc((100vw - 1180px)/2));bottom:clamp(18px,5vh,46px);width:320px;background:rgba(14,22,38,.72);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:16px 18px 14px;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.35);color:#fff}
+.row{display:flex;align-items:center;gap:14px}
+.gauge{width:118px;height:82px;flex:none}
+.speed{font:800 42px/1 "Sora",sans-serif}
+.speed small{font:600 13px/1 "DM Sans",sans-serif;color:var(--mute2);margin-left:4px}
+.limit{width:56px;border:3px solid #111;background:#fff;color:#111;border-radius:6px;text-align:center;padding:4px 0 3px;box-shadow:0 0 0 2px #fff;flex:none;margin-left:auto}
+.limit b{display:block;font:700 8px/1 "DM Sans",sans-serif;letter-spacing:.08em}
+.limit span{display:block;font:800 22px/1.05 "Sora",sans-serif}
+.limit.zone{background:var(--zone)}
+.move{margin-top:10px;font:600 15px/1.3 "DM Sans",sans-serif}
+.move small{display:block;font:600 11px/1 "DM Sans",sans-serif;color:var(--mute2);letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px}
+.ready{margin-top:12px}
+.lbl{display:flex;justify-content:space-between;font:500 12px/1 "DM Sans",sans-serif;color:var(--mute2);margin-bottom:6px}
+.track{height:8px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--amber),var(--go))}
+.rt{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12);font:500 13px/1.3 "DM Sans",sans-serif;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rt input{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 8px;font:500 13px "DM Sans",sans-serif;color-scheme:dark;max-width:140px}
+.rt button{background:none;border:0;color:var(--mute2);font:500 12px "DM Sans",sans-serif;text-decoration:underline;cursor:pointer}
+.rt strong{color:var(--amber2)}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:var(--amber);width:0}
+.hint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);font:700 12px/1 "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;transition:opacity .4s;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.steps{position:absolute;right:max(3vw,calc((100vw - 1180px)/2));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.steps i{width:4px;height:24px;border-radius:4px;background:rgba(255,255,255,.3);transition:background .3s,height .3s}
+.steps i.on{background:var(--amber);height:40px}
+
+/* page sections */
+section.s{padding:110px 0}
+.eyebrow{font:700 12.5px/1 "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b07f00;display:flex;align-items:center;gap:10px}
+.eyebrow i{width:24px;height:2px;background:var(--amber);display:inline-block}
+.s h2{font-size:clamp(32px,3.4vw,50px);font-weight:800;margin:14px 0 14px;color:var(--ink)}
+.s h2 em{font-style:normal;color:#b07f00}
+.lead{font-size:19px;color:var(--mute);max-width:640px}
+.facts{background:var(--ink);color:#fff;padding:0}
+.facts .grid{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid rgba(255,255,255,.08)}
+.fact{padding:38px 28px;border-right:1px solid rgba(255,255,255,.08)}
+.fact b{display:block;font:800 40px/1 "Sora",sans-serif;color:var(--amber2)}
+.fact span{display:block;margin-top:10px;color:#cdd3de;font-size:15.5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(11,18,32,.03);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .code{font:700 12px/1 "DM Sans",sans-serif;letter-spacing:.1em;color:var(--mute);text-transform:uppercase}
+.card h3{font-size:21px;font-weight:700;margin:10px 0 8px;color:var(--ink)}
+.card p{color:var(--mute);font-size:15.5px;flex:1}
+.card .price{margin-top:18px;display:flex;align-items:baseline;justify-content:space-between;border-top:1px dashed var(--line);padding-top:14px}
+.card .price b{font:800 26px/1 "Sora",sans-serif;color:var(--ink)}
+.card .price small{color:var(--mute);font-size:13px}
+.card.feature{background:var(--ink);border-color:var(--ink);color:#fff}
+.card.feature h3,.card.feature .price b{color:#fff}
+.card.feature p,.card.feature .code,.card.feature .price small{color:#b8c0ce}
+.card.feature .tag{align-self:flex-start;background:var(--amber);color:#111;font:700 11.5px/1 "DM Sans",sans-serif;padding:6px 9px;border-radius:6px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.note{margin-top:18px;color:var(--mute);font-size:14px}
+.truck{background:var(--night);color:#fff}
+.truck h2{color:#fff}.truck h2 em{color:var(--amber2)}.truck .lead{color:#b8c0ce}.truck .eyebrow{color:var(--amber2)}
+.truck .card{background:var(--night2);border-color:rgba(255,255,255,.08)}
+.truck .card h3,.truck .card .price b{color:#fff}
+.truck .card p,.truck .card .code,.truck .card .price small{color:#aeb7c6}
+.truck .card .price{border-top-color:rgba(255,255,255,.12)}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.poster{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:16/10;background:#000}
+.poster video{width:100%;height:100%;object-fit:cover}
+.list{list-style:none;margin-top:22px;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--go) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/14px no-repeat;margin-top:2px}
+.howto{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:st}
+.how{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;counter-increment:st;position:relative}
+.how::before{content:counter(st,decimal-leading-zero);font:800 15px/1 "Sora",sans-serif;color:#b07f00}
+.how h3{font-size:19px;margin:14px 0 8px;color:var(--ink)}
+.how p{color:var(--mute);font-size:15px}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.langs span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:600;font-size:14.5px}
+.newc{background:var(--paper2)}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.tip{background:#fff;border-radius:var(--r);padding:24px;border:1px solid var(--line)}
+.tip h3{font-size:18px;color:var(--ink);margin-bottom:8px}
+.tip p{color:var(--mute);font-size:15px}
+.faq{margin-top:36px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{cursor:pointer;list-style:none;font:700 19px/1.3 "Sora",sans-serif;color:var(--ink);display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:600 26px/1 "DM Sans",sans-serif;color:#b07f00;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin-top:12px;color:var(--mute);max-width:760px}
+.visit{background:var(--ink);color:#fff}
+.visit h2{color:#fff}.visit .eyebrow{color:var(--amber2)}
+.locs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.loc{background:var(--night2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:28px}
+.loc h3{font-size:22px}
+.loc p{color:#b8c0ce;margin:8px 0 18px}
+.loc a.btn{margin-right:8px}
+.cta{margin-top:56px;background:linear-gradient(135deg,var(--amber),#ffd766);color:#111;border-radius:24px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.cta h3{font-size:clamp(26px,2.6vw,36px);font-weight:800}
+.cta p{margin-top:6px;font-size:17px}
+footer{background:#070b14;color:#8e97a8;font-size:14px;padding:30px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#cfd5df}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .cards,.howto,.tips{grid-template-columns:1fr 1fr}
+  .facts .grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:32px}
+  nav.main a:not(.book){display:none}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .concept{font-size:11px;padding:6px 10px}
+  header.top{top:42px}
+  .brand b{font-size:16px}.brand small{display:none}.brand svg{width:30px;height:30px}
+  nav.main a.book{padding:10px 14px;font-size:14px}
+  .scrim{background:linear-gradient(0deg,rgba(11,18,32,.95) 0%,rgba(11,18,32,.76) 38%,rgba(11,18,32,.08) 64%,rgba(11,18,32,.4) 100%)}
+  .film video{transform-origin:50% 40%}
+  .ch{left:18px;right:18px;width:auto;top:auto;bottom:24px;transform:none}
+  .ch h1,.ch h2{font-size:31px;margin:10px 0}
+  .ch p{font-size:15.5px}
+  .ch[data-i="5"] h2{font-size:27px}.ch[data-i="5"] .chips{display:none}
+  .btn{padding:13px 16px;font-size:15px}
+  .dash{top:100px;bottom:auto;left:12px;right:12px;width:auto;padding:10px 12px;border-radius:14px}
+  .row{gap:10px}.gauge{width:72px;height:50px}.speed{font-size:28px}.limit{width:42px}.limit span{font-size:17px}.limit b{font-size:6.5px}
+  .move{font-size:13px;margin-top:6px}.ready,.rt,.hint,.steps{display:none}
+  section.s{padding:72px 0}
+  .cards,.howto,.tips,.locs{grid-template-columns:1fr}
+  .facts .grid{grid-template-columns:1fr 1fr}.fact{padding:26px 18px}.fact b{font-size:30px}
+  .cta{padding:30px}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Unofficial design concept by Hassan Ali · Calgary Insight. <b>Not</b> the official Frank Driving School website.</div>
+
+<header class="top" id="hdr"><div class="wrap hdr">
+  <a class="brand" href="#top" aria-label="Frank Driving School, top of page">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="#f4b400" stroke-width="3.6"/><circle cx="20" cy="20" r="4.4" fill="#f4b400"/><path d="M20 24.5v12M16 18.5 4.5 15M24 18.5 35.5 15" stroke="#f4b400" stroke-width="3.6" stroke-linecap="round"/></svg>
+    <span><b>Frank Driving School</b><small>Calgary · Class 7, 5, 3 &amp; 1</small></span>
+  </a>
+  <nav class="main">
+    <a href="#courses">Car courses</a>
+    <a href="#truck">Truck &amp; MELT</a>
+    <a href="#instructors">Instructors</a>
+    <a href="#newcomers">New to Calgary</a>
+    <a href="#visit">Contact</a>
+    <a class="book" href="https://www.frankdrivingschool.com/DrivingCourses" target="_blank" rel="noopener">Book a lesson</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="film-wrap" id="filmwrap"><div class="stage">
+  <div class="film" id="film">
+    <video muted playsinline loop preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/96f11320-46da-47d1-8d7d-69d08177781a.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/3d7c326a-47fe-4814-9efd-f571cc7fb413.mp4"></video>
+    <video muted playsinline loop preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/14ccc0c4-a74e-41c6-9c91-cf14a25c666d.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/3f8ced20-5726-42fe-9b7b-e772d5afeee3.mp4"></video>
+    <video muted playsinline loop preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/19b85e81-b784-4a46-8c8f-634c3c7a8889.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/15f7eec2-15d5-41bc-aa9e-340e3d204329.mp4"></video>
+    <video muted playsinline loop preload="auto" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/bf153c18-7f37-4884-adf2-a3cf7018fde3.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/ae324453-63a0-4baf-ba4e-4e6f941f55b1.mp4"></video>
+    <div class="vig"></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="steps" id="steps"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="ch" data-i="0"><div class="kick"><i></i>Driving lessons in Calgary</div><h1>New to Calgary. Road test booked. <em>Never driven here.</em></h1><p>Lesson one starts in your driveway. We pick you up and drop you off, and you can book a time online, 24/7.</p><div class="btns"><a class="btn p" href="https://www.frankdrivingschool.com/DrivingCourses" target="_blank" rel="noopener">Book your first lesson →</a><a class="btn g" href="tel:+14039750308">Call (403) 975-0308</a></div></div>
+  <div class="ch" data-i="1"><div class="kick"><i></i>Lesson one · your street</div><h2>Quiet streets, <em>one shoulder check at a time.</em></h2><p>Choose a male or female instructor. Our team teaches in English, French, Mandarin, Persian, Urdu, Punjabi, Pashto and Arabic, so the rules of the road make sense the first time.</p></div>
+  <div class="ch" data-i="2"><div class="kick"><i></i>Playground zones</div><h2>30 means 30. <em>We drill the zones examiners watch.</em></h2><p>The insurance certificate course gives you 10 hours in the car and 15 hours of online classroom, then an insurance-reduction certificate when you pass.</p></div>
+  <div class="ch" data-i="3"><div class="kick"><i></i>Highway speeds</div><h2>Your first merge, <em>with someone calm beside you.</em></h2><p>Mirror, signal, shoulder check, go. Practise the lane changes and speeds that scare new drivers, until they don't.</p></div>
+  <div class="ch" data-i="4"><div class="kick"><i></i>Road test day</div><h2>Ready for the test? <em>Borrow our car.</em></h2><p>A two-hour road-test prep for a final check, and our car for your Class 5 road test if you don't have one.</p><div class="btns"><a class="btn p" href="#courses">See car courses ↓</a></div></div>
+  <div class="ch" data-i="5"><div class="kick"><i></i>Going pro</div><h2>Ready for a bigger rig? <em>Class 1, Class 3 &amp; air brakes.</em></h2><p>Class 1 Learning Pathway (MELT), Class 3, the air brake ‘Q’ endorsement and instructor training. We book your Class 1 or Class 3 road test for you.</p><div class="chips"><span>Class 1 MELT</span><span>Class 3</span><span>Air brake (Q)</span><span>Instructor X(5) · X(1)</span></div><div class="btns"><a class="btn p" href="#truck">Truck &amp; MELT courses ↓</a></div></div>
+
+  <aside class="dash" aria-live="polite"><div class="row"><svg class="gauge" viewBox="0 0 120 84" aria-hidden="true"><path d="M14 74 A50 50 0 1 1 106 74" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="8" stroke-linecap="round"/><path id="arc" d="M14 74 A50 50 0 1 1 106 74" fill="none" stroke="#f4b400" stroke-width="8" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/><g id="needle" transform="rotate(-125 60 56)"><path d="M60 56 L60 14" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g><circle cx="60" cy="56" r="5" fill="#fff"/></svg><div class="speed"><span id="spd">0</span><small>km/h</small></div><div class="limit" id="lim"><b>MAXIMUM</b><span id="limv">40</span></div></div><div class="move"><small>Now practising</small><span id="mv">Pick-up at your door</span></div><div class="ready"><div class="lbl"><span>Road-test readiness</span><span id="rdy">0%</span></div><div class="track"><i id="rbar"></i></div></div><div class="rt" id="rt"></div></aside>
+  <div class="hint" id="hint">Scroll to drive ↓</div><div class="prog" id="prog"></div>
+</div></div>
+
+<section class="facts"><div class="wrap grid">
+  <div class="fact reveal"><b>16</b><span>instructors, male and female</span></div>
+  <div class="fact reveal"><b>8</b><span>languages spoken across the team</span></div>
+  <div class="fact reveal"><b>24/7</b><span>online booking</span></div>
+  <div class="fact reveal"><b>2</b><span>Calgary locations: NE office and SE truck yard</span></div>
+</div></section>
+
+<section class="s" id="courses"><div class="wrap">
+  <div class="eyebrow reveal"><i></i>Car courses · Class 7 &amp; 5</div>
+  <h2 class="reveal">From learner's licence to <em>road test pass.</em></h2>
+  <p class="lead reveal">Pick-up and drop-off within city limits on in-car lessons. Prices below are as listed on frankdrivingschool.com.</p>
+  <div class="cards">
+    <article class="card feature reveal"><span class="tag">Most complete</span><span class="code">A10</span><h3>Insurance Certificate Course</h3><p>10 hours in the car plus 15 hours of online classroom. Pass it and you get an insurance-reduction certificate.</p><div class="price"><b>$780–$980</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">D10</span><h3>10-Hour Driving Course</h3><p>Five two-hour driving classes and a road-test evaluation.</p><div class="price"><b>$660–$780</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">T1R</span><h3>2-Hour Road Test Prep</h3><p>An intensive class right before your road test, with a professional assessment.</p><div class="price"><b>$145–$180</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">T1</span><h3>2-Hour Brush-Up Lesson</h3><p>For drivers who already drive and want a refresh before the test.</p><div class="price"><b>$135–$160</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">Car5A</span><h3>Car for your Class 5 road test</h3><p>No car for test day? Rent ours for the 45-minute road test.</p><div class="price"><b>$120–$150</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">B0 · 7OLT</span><h3>Online classroom &amp; learner prep</h3><p>15-hour online classroom, and a learner's licence preparation course for the knowledge test.</p><div class="price"><b>from $25</b><small>listed</small></div></article>
+  </div>
+  <div class="btns reveal"><a class="btn d" href="https://www.frankdrivingschool.com/DrivingCourses" target="_blank" rel="noopener">See all car courses →</a></div>
+</div></section>
+
+<section class="s truck" id="truck"><div class="wrap">
+  <div class="split">
+    <div>
+      <div class="eyebrow reveal"><i></i>Truck training · SE Calgary yard</div>
+      <h2 class="reveal">Class 1 MELT, Class 3 <em>and air brakes.</em></h2>
+      <p class="lead reveal">Alberta requires Mandatory Entry-Level Training before a Class 1 test: at least 121.5 hours in class, in the yard and behind the wheel. We run it from our truck yard at 11000 114 Ave SE, and we book your Class 1 or Class 3 road test for you.</p>
+      <ul class="list reveal"><li>Instructors with years of commercial Class 1 driving behind them</li><li>Air brake course: classroom, yard practice and the exam in one day</li><li>First road test included on the full Class 1 and Class 3 packages</li></ul>
+    </div>
+    <div class="poster reveal"><video muted playsinline loop autoplay preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/bf153c18-7f37-4884-adf2-a3cf7018fde3.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/ae324453-63a0-4baf-ba4e-4e6f941f55b1.mp4"></video></div>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><span class="code">LPF</span><h3>Class 1 Learning Pathway · Full licence</h3><p>21 hours group class and yard, 56 hours one-on-one in the truck, 8.5 hours air brake. First road test free.</p><div class="price"><b>$9,500–$11,500</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">CLS3 AIR</span><h3>Class 3 with air brake</h3><p>Four hours one-on-one in the truck, air brake course and your first road test. A firefighter pre-hire qualification.</p><div class="price"><b>$1,360</b><small>listed</small></div></article>
+    <article class="card reveal"><span class="code">Air</span><h3>Air brake ‘Q’ endorsement</h3><p>6.5 hours in class and 2 hours of yard practice and exam.</p><div class="price"><b>$200–$259</b><small>listed</small></div></article>
+  </div>
+  <div class="btns reveal"><a class="btn p" href="https://www.frankdrivingschool.com/TruckMeltCourses" target="_blank" rel="noopener">All truck &amp; MELT courses →</a></div>
+</div></section>
+
+<section class="s" id="how"><div class="wrap">
+  <div class="eyebrow reveal"><i></i>How it works</div>
+  <h2 class="reveal">Four steps to <em>your licence.</em></h2>
+  <div class="howto">
+    <div class="how reveal"><h3>Book online, any time</h3><p>Our booking runs 24/7, so you can choose a lesson time tonight.</p></div>
+    <div class="how reveal"><h3>We pick you up</h3><p>Your instructor meets you at home and drops you back after the lesson.</p></div>
+    <div class="how reveal"><h3>Learn at your pace</h3><p>Lessons in your language, with the instructor you choose. Extra lessons only if you need them.</p></div>
+    <div class="how reveal"><h3>Pass your road test</h3><p>Final prep before the test, and our car on the day if you need one.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="instructors" style="padding-top:0"><div class="wrap split">
+  <div class="poster reveal"><video muted playsinline loop autoplay preload="metadata" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/14ccc0c4-a74e-41c6-9c91-cf14a25c666d.jpg" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3KCBM5g2og8WAtnWqfWf92dKZR4/3f8ced20-5726-42fe-9b7b-e772d5afeee3.mp4"></video></div>
+  <div>
+    <div class="eyebrow reveal"><i></i>Our instructors</div>
+    <h2 class="reveal">16 instructors. <em>Your language, your pace.</em></h2>
+    <p class="lead reveal">Male and female instructors, and you choose who teaches you. Several have years behind the wheel of Class 1 trucks; some train new instructors.</p>
+    <div class="langs reveal"><span>English</span><span>French</span><span>Mandarin</span><span>Persian (Dari/Farsi)</span><span>Urdu</span><span>Punjabi</span><span>Pashto</span><span>Arabic</span></div>
+    <div class="btns reveal"><a class="btn o" href="https://www.frankdrivingschool.com/instructors" target="_blank" rel="noopener">Meet the instructors →</a></div>
+  </div>
+</div></section>
+
+<section class="s newc" id="newcomers"><div class="wrap">
+  <div class="eyebrow reveal"><i></i>New to Calgary</div>
+  <h2 class="reveal">Just arrived? <em>Here's how licences work.</em></h2>
+  <div class="tips">
+    <div class="tip reveal"><h3>From another province</h3><p>Your licence works for your first 90 days in Alberta. Swap it for an Alberta licence at a registry agent within that time, with no test for the same class.</p></div>
+    <div class="tip reveal"><h3>Class 7 learner's licence</h3><p>Study the Alberta Driver's Guide, then pass the knowledge test: 25 of 30 questions right. The test is offered in several languages.</p></div>
+    <div class="tip reveal"><h3>Class 5 road test</h3><p>Do driver education, practise, and book your test early: wait times can be over two months. The test runs 45 minutes (basic) or 60 (advanced).</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="faq"><div class="wrap">
+  <div class="eyebrow reveal"><i></i>Questions</div>
+  <h2 class="reveal">Asked by new drivers <em>every week.</em></h2>
+  <div class="faq reveal">
+    <details><summary>How old does my child need to be to get a licence?</summary><p>At least 14 to take the knowledge test. A Class 7 is issued after the knowledge test and vision screening, with a parent's permission under 18, and they can only drive with a supervising driver who doesn't hold a GDL.</p></details>
+    <details><summary>Should I do the classroom or the driving first?</summary><p>We recommend the in-class sessions first, but you can start with driving lessons. You get the insurance-reduction certificate when you complete the course.</p></details>
+    <details><summary>What will I learn in the 10 hours?</summary><p>Everyone learns at a different pace. If you've driven before you may move faster; if you need more time on the basics, we may suggest extra lessons. We never push you past what's safe.</p></details>
+    <details><summary>When should I book my road test?</summary><p>Early. Road tests can be more than two months away. Cancellations open spots that go fast, so check the booking site often if you need a sooner date.</p></details>
+    <details><summary>How do I get a Class 1 in Alberta?</summary><p>Complete the MELT program at a truck driving school: at least 121.5 hours of in-class, in-yard and behind-the-wheel training before the knowledge and road tests.</p></details>
+  </div>
+</div></section>
+
+<section class="s visit" id="visit"><div class="wrap">
+  <div class="eyebrow reveal"><i></i>Visit or call</div>
+  <h2 class="reveal">Two locations in Calgary.</h2>
+  <div class="locs">
+    <div class="loc reveal"><h3>Northeast office</h3><p>Bay 9, 1435 40 Ave NE, Calgary, AB T2E 8N6</p><a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=1435+40+Ave+NE+Calgary+AB" target="_blank" rel="noopener">Directions</a><a class="btn g" href="tel:+14039750308">(403) 975-0308</a></div>
+    <div class="loc reveal"><h3>Southeast truck &amp; air brake yard</h3><p>11000 114 Ave SE (Range Road 284), Calgary, AB T3S 0A5</p><a class="btn p" href="https://www.google.com/maps/search/?api=1&amp;query=11000+114+Ave+SE+Calgary+AB" target="_blank" rel="noopener">Directions</a><a class="btn g" href="mailto:info@frankdrivingschool.com">info@frankdrivingschool.com</a></div>
+  </div>
+  <div class="cta reveal"><div><h3>Your road test is closer than you think.</h3><p>Book your first lesson online tonight. We'll pick you up.</p></div><a class="btn d" href="https://www.frankdrivingschool.com/DrivingCourses" target="_blank" rel="noopener">Book a lesson →</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Frank Driving School · Calgary, Alberta · <a href="https://www.facebook.com/frankdrivingschoolcalgary/" target="_blank" rel="noopener">Facebook</a></span>
+  <span>Unofficial concept by Hassan Ali, <a href="https://calgaryinsight.ca/" target="_blank" rel="noopener">Calgary Insight</a>. Facts and prices from frankdrivingschool.com; film is AI-generated and illustrative, with no real students or staff shown.</span>
+</div></footer>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,$=id=>document.getElementById(id);
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};
+const vids=[...document.querySelectorAll('#film video')],chs=[...document.querySelectorAll('.ch')],steps=[...document.querySelectorAll('#steps i')];
+const P=[0,.2,.38,.58,.76,.93],SC=[[0,.12],[.14,.42],[.46,.8],[.84,1]];
+const SPD=[0,40,30,100,0,0],LIM=[40,40,30,100,null,null];
+const MV=['Pick-up at your door','Shoulder check before every turn','Playground zone · 30 km/h','Merge · mirror, signal, shoulder check','Road test · rent our car','Pre-trip inspection &amp; air brake check'];
+const seg=p=>{let i=0;while(i<P.length-2&&p>P[i+1])i++;return[i,ss(.2,.8,(p-P[i])/(P[i+1]-P[i]))]},kv=(a,p)=>{const[i,t]=seg(p);return lerp(a[i],a[i+1],t)};
+// road-test countdown, kept on this device only
+const rt=$('rt'),K='fds-concept-roadtest',gR=()=>{try{return localStorage.getItem(K)}catch(e){return null}},sR=v=>{try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(e){}};
+function dR(){const v=gR();if(v){const d=Math.ceil((new Date(v+'T09:00:00')-new Date())/864e5);const m=d>1?`Road test in <strong>${d} days</strong>`:d===1?'Road test <strong>tomorrow</strong>':d===0?'Road test <strong>today</strong>, good luck':'Road test date has passed';rt.innerHTML=`<span>${m}${d>2&&d<15?' · time for a 2-hr prep':''}</span><button type="button" id="rtc">change</button>`;$('rtc').onclick=()=>{sR(null);dR()}}else{rt.innerHTML='<span>My road test date</span><input type="date" id="rti" aria-label="Your road test date">';$('rti').onchange=e=>{if(e.target.value){sR(e.target.value);dR()}}}}dR();
+const fw=$('filmwrap'),hdr=$('hdr');let tg=0,pr=0,last=performance.now(),c={},running=true;
+const rd=()=>{const r=fw.getBoundingClientRect(),span=fw.offsetHeight-innerHeight;tg=clamp(-r.top/span,0,1);hdr.classList.toggle('solid',r.bottom<innerHeight*.6);running=r.bottom>0};
+addEventListener('scroll',rd,{passive:true});addEventListener('resize',rd);rd();
+const st=(el,k,v,h)=>{if(c[k]!==v){c[k]=v;h?el.innerHTML=v:el.textContent=v}};
+function f(now){const dt=Math.min((now-last)/1000,.05);last=now;pr=reduce?tg:pr+(tg-pr)*(1-Math.pow(.9,dt*60));const p=pr,mob=innerWidth<=760;
+  vids.forEach((v,i)=>{const[a,b]=SC[i],fin=i===0?1:ss(a-.04,a+.02,p),fo=i===vids.length-1?1:1-ss(b,b+.06,p),o=Math.min(fin,fo);v.style.opacity=o.toFixed(3);
+    const l=clamp((p-a)/Math.max(b-a,.01),0,1);if(!reduce){v.style.transform=`scale(${(1.04+l*.08+(1-fo)*.22+(1-fin)*.14).toFixed(4)})`;const bl=(1-o)*7;v.style.filter=bl>.2?`blur(${bl.toFixed(1)}px)`:'none'}
+    if(o>.02&&running){if(v.paused&&!reduce){const q=v.play();q&&q.catch&&q.catch(()=>{})}}else if(!v.paused)v.pause()});
+  // each chapter fades in and fully out around its point; the first holds at the top and the last holds to the end
+  chs.forEach((el,i)=>{let o=clamp(1-Math.abs(p-P[i])/.075,0,1);if(i===chs.length-1&&p>=P[i])o=1;if(i===0&&p<=P[0])o=1;
+    const oo=o<.02?0:o*o*(3-2*o);el.style.opacity=oo.toFixed(3);el.style.transform=mob?`translateY(${(1-oo)*16}px)`:`translateY(calc(-44% + ${(1-oo)*18}px))`;el.classList.toggle('on',oo>0)});
+  const[si,t]=seg(p),n=t<.5?si:si+1;steps.forEach((x,i)=>x.classList.toggle('on',i===n));
+  const s=Math.round(kv(SPD,p));st($('spd'),'s',String(s));$('needle').setAttribute('transform',`rotate(${-125+clamp(s/120,0,1)*250} 60 56)`);$('arc').setAttribute('stroke-dasharray',`${(clamp(s/120,0,1)*100).toFixed(1)} 100`);
+  const L=LIM[n];st($('limv'),'l',L===null?'—':String(L));$('lim').classList.toggle('zone',n===2);$('lim').style.opacity=L===null?.35:1;st($('mv'),'m',MV[n],1);
+  const r=Math.round(p*100);st($('rdy'),'r',r+'%');$('rbar').style.width=r+'%';$('prog').style.width=(p*100).toFixed(2)+'%';$('hint').style.opacity=p>.03?0:1;
+  requestAnimationFrame(f)}
+requestAnimationFrame(t=>{last=t;f(t)});
+// sections slide in as they arrive
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+})();
+</script>
+</body>
+</html>
