@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-02",
+ "published_at": "2026-12-02T23:37:58Z",
+ "articles": [
+  {
+   "title": "Alberta passes bike lane law, and Farkas says Calgary will not pay to remove lanes",
+   "dek": "The province's Safe and Sensible Roads legislation passed Tuesday evening; the mayor says the city will fight any removal order and the minister says the province may cover some or all costs.",
+   "section": "City Hall",
+   "updated_from": "2026-11-22-premier-smith-says-amendments-are-coming-to-alberta-s-bike-lane-bill-a",
+   "body": [
+    "The Alberta legislature passed the government's Safe and Sensible Roads legislation, known as Bill 43, on Tuesday evening, Dec. 1, giving the province new say over bike lanes in cities including Calgary [1]. The bill was introduced in November [1].",
+    "The law sets new rules for new municipal bike lanes and lets the province order existing lanes removed when a road is repaved or resurfaced [1]. Amendments made before it passed added a notice period before a removal and a scenario in which removal costs are shared; municipalities can also make a case for keeping a lane [1].",
+    "On Wednesday, Mayor Jeromy Farkas said the City of Calgary will not pay for any removals [1]. He said he had assurances from the Premier's office that cities would not bear removal costs, and that the city would fight any provincial order and look at legal options if needed [1]. In his remarks, Farkas said he did not want to pay even one dollar for the changes [1].",
+    "Farkas also pointed to the city's budget pressures, saying the province projects an $8.2-billion surplus while Calgary is weighing a proposed property tax increase, a share of which he attributed to costs passed down from the province [1]. Those are the mayor's figures and characterization; council has not yet finished its budget vote.",
+    "Transportation and Economic Corridors Minister Devin Dreeshen said in an emailed statement that the province will work closely with municipalities and that the amendments split removal costs between the province and municipalities case by case [1]. \"Depending on the circumstances, the province may cover some or all of the costs,\" Dreeshen said [1].",
+    "Ward 10 Coun. Andre Chabot said the province does not have the local knowledge to decide where bike lanes belong and described the lanes as critical in the inner city [1].",
+    "The city has about 290 kilometres of on-street bikeways and cycle tracks, including 29.2 km of protected lanes and 46 km of painted lanes [1]. A city government relations memo reported last month warned that extra provincial approval steps could reduce schedule certainty for some projects [1].",
+    "No removal order for a Calgary lane has been announced."
+   ],
+   "key_facts": [
+    "Bill 43 passed the Alberta legislature on Tuesday, Dec. 1",
+    "Province can order existing bike lanes removed during repaving",
+    "Minister says the province may cover some or all removal costs",
+    "Calgary has about 290 km of on-street bikeways"
+   ],
+   "topics": [
+    "City Council",
+    "Provincial",
+    "Roads and traffic"
+   ],
+   "image_query": "Calgary cycle track downtown",
+   "wards": [
+    10
+   ],
+   "charts": [
+    {
+     "title": "Calgary on-street bike network, by type (km)",
+     "kind": "hbar",
+     "labels": [
+      "All on-street bikeways and cycle tracks",
+      "Painted lanes",
+      "Protected lanes"
+     ],
+     "series": [
+      {
+       "name": "Kilometres",
+       "values": [
+        290,
+        46,
+        29.2
+       ]
+      }
+     ],
+     "unit": "km",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mayor Farkas says Calgary won't pay for 'stupid' bike lane legislation",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/02/mayor-farkas-says-calgary-wont-pay-for-stupid-bike-lane-legislation/",
+     "published": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-02-alberta-passes-bike-lane-law-and-farkas-says-calgary-will-not-pay-to-r",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 360
+  },
+  {
+   "title": "Alberta seeks a private partner to build Calgary-Edmonton high-speed rail",
+   "dek": "A request for proposals asks companies to build and finance a line from downtown Calgary through Red Deer to downtown Edmonton, with a partner to be chosen by April 2027.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The Alberta government has opened bidding for a private-sector partner to build and finance a high-speed passenger rail line linking downtown Calgary, Red Deer and downtown Edmonton, Culture Alberta reported Wednesday [1]. The province's passenger rail page had said the request for proposals would launch in late November 2026 [2].",
+    "The province's target is trains running at 300 km/h or faster on a new, dedicated corridor, with a trip of about 1 hour 45 minutes between the two downtowns [1][2]. The plan includes service to both international airports and a station in Airdrie [1][2].",
+    "The province expects to choose a preferred partner by April 2027, with evaluation of submissions in spring 2027 [1][2]. Choosing a partner does not approve construction, and no route, station sites, fares or construction start have been set [1].",
+    "Alberta's Passenger Rail Master Plan, released in June, estimates construction and trains at $38 billion in 2025 dollars [1]. The plan describes that as an early figure that could be 50 per cent lower or 100 per cent higher, a range of about $19 billion to $76 billion [1]. Operating costs are estimated at about $300 million a year by 2055, which fares are expected to cover, but fares would not repay construction [1].",
+    "The province has committed $15 million over three years, for planning [1][2]. It says proponents should propose minimal provincial financial investment and connect to existing LRT in both downtowns [2]. Premier Danielle Smith has said private companies should build and finance the project, and Transportation Minister Devin Dreeshen described it as potentially the largest infrastructure project in Alberta's history [1].",
+    "The master plan projects 56,000 daily riders by 2055 for high-speed service [1]. A conventional train on the existing freight corridor would cost an estimated $25 billion, take 3 hours 35 minutes and carry 29,000 riders a day [1].",
+    "Ottawa and Alberta agreed on Sept. 28 to collaborate on the project, and the federal government referred it to its Major Projects Office, without a funding commitment [1][2]. Federal minister Eleanor Olszewski said more work is needed on costs, benefits and impacts [1]."
+   ],
+   "key_facts": [
+    "Partner to be chosen by April 2027; this does not approve construction",
+    "Target: about 1 hour 45 minutes downtown to downtown",
+    "Early cost estimate $38B (range $19B to $76B)",
+    "Province has committed $15M over three years for planning"
+   ],
+   "topics": [
+    "Provincial",
+    "Transit",
+    "Federal"
+   ],
+   "image_query": "high-speed train",
+   "charts": [
+    {
+     "title": "Estimated cost to build, by option (2025 dollars)",
+     "kind": "bar",
+     "labels": [
+      "High-speed (new corridor)",
+      "Conventional (freight corridor)"
+     ],
+     "series": [
+      {
+       "name": "Estimated cost",
+       "values": [
+        38,
+        25
+       ]
+      }
+     ],
+     "unit": "$B",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alberta Opens Bidding for a $38-Billion High-Speed Train That Would Take You From Calgary to Edmonton in 1 Hour 45 Minutes",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/alberta-opens-bidding-for-a-38-billion-high-speed-train-that-would-take-you-from-calgary-to-edmonton",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "Passenger rail",
+     "outlet": "Government of Alberta",
+     "url": "https://www.alberta.ca/passenger-rail",
+     "published": ""
+    }
+   ],
+   "id": "2026-12-02-alberta-seeks-a-private-partner-to-build-calgary-edmonton-high-speed-r",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 349
+  },
+  {
+   "title": "Water use stays in the green zone as Calgary waits to lift Stage 4 restrictions next week",
+   "dek": "Calgarians used 486 million litres on Tuesday; the city still expects to lift restrictions next week after a worker safety concern paused the feeder main refill.",
+   "section": "Environment and weather",
+   "updated_from": "2026-11-30-water-restrictions-will-stay-into-next-week-after-a-worker-safety-conc",
+   "body": [
+    "Calgary's water use stayed in the green zone on Tuesday, with 486 million litres used, as the city prepared to lift its water restrictions next week [1].",
+    "Stage 4 outdoor water restrictions have been in place since Nov. 4 while crews connect the new Bearspaw South Feeder Main [3]. The city had hoped to lift them the week of Nov. 30, but on Monday said the end would slip a few more days, into next week [2][3].",
+    "The delay came after crews partly refilled the original feeder main over the weekend and a safety assessment found a potential risk to workers, pausing the refill [2]. To lift restrictions, the city plans to bring the original feeder main back into service temporarily while final steps prepare the new pipe, which is still expected to go into service in December [2]. Michael Thompson, chief operating officer of the water utility, said some welding remained near a valve by the original main and that worker safety was critical [2].",
+    "The city reported 478 million litres used on Saturday, and a higher figure on Sunday that included some filling for pipe pressure testing [2].",
+    "Work continues along the route [2]. On Parkdale Boulevard, paving and curb restoration are continuing, with temporary single-lane closures from 9 a.m. to 3 p.m. for about a week while medians are restored [2]. Crews are preparing to fill and pressure-test the new pipe at 89 Street and 33 Avenue N.W., and paving is expected at 83 Street and 33 Avenue N.W. [2]. Flushing of the new pipe in Bowness, Montgomery and Parkdale may cause minor traffic disruption [2].",
+    "Until restrictions are lifted, the city is asking residents to keep showers to about three minutes, flush only when needed and run dishwashers and washing machines only when full [2]."
+   ],
+   "key_facts": [
+    "486 million litres used on Tuesday, in the green zone",
+    "Restrictions expected to lift next week",
+    "New Bearspaw South Feeder Main still due in service in December",
+    "Single-lane closures on Parkdale Boulevard, 9 a.m. to 3 p.m."
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "Bearspaw Reservoir Calgary",
+   "communities": [
+    "Bowness",
+    "Montgomery",
+    "Parkdale"
+   ],
+   "sources": [
+    {
+     "title": "Calgary water use continues in green zone, with 486 million litres used on Tuesday",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-water-use-continues-in-green-zone-with-486-million-litres-used-on-tuesday/",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "Calgary water restrictions expected to remain in place until next week",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-water-restrictions-expected-to-remain-in-place-until-next-week/",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "What to watch for in Calgary this December",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-december-2026-what-to-watch-for",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-12-02-water-use-stays-in-the-green-zone-as-calgary-waits-to-lift-stage-4-res",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 299
+  },
+  {
+   "title": "Police release description of SUV sought in fatal Bowness Superstore parking lot shooting",
+   "dek": "Investigators are looking for a white Chevrolet Tahoe or Suburban with a rusty tailgate and a loud exhaust, and are asking Silver Springs residents for dashcam and camera footage.",
+   "section": "Public safety",
+   "updated_from": "2026-11-17-police-identify-man-killed-in-bowness-superstore-parking-lot-shooting-",
+   "body": [
+    "Calgary police on Tuesday released photos and a description of a vehicle they believe is linked to last month's fatal shooting in the parking lot of a Bowness grocery store [1][2].",
+    "Police were called at about 8:50 a.m. on Sunday, Nov. 15, to the parking lot of the Real Canadian Superstore at 3400 69 St. N.W. for reports of shots fired, and found one man dead [1][2]. Shortly afterward, officers found a burned-out vehicle, later determined to be stolen, in the 100 block of Silverthorn Road N.W. in Silver Springs, which police believe is related [1].",
+    "The vehicle police now want to identify is a white SUV, likely a 2007 to 2014 Chevrolet Tahoe or Suburban [1]. Police say it has rust on the tailgate or rear bumper, a loud exhaust and no running boards [1].",
+    "The photos and description were released on Tuesday, Dec. 1, more than two weeks after the shooting, in the second update police have issued on the vehicle search [1][2]. The request for recordings centres on Silver Springs, where the burned-out stolen vehicle was found shortly after the shooting [1].",
+    "Police are asking anyone with information, or with dashcam or security camera footage from Silver Springs around that time, to call 403-266-1234 and quote case number CA26527754/4159 [1]. No arrests have been announced."
+   ],
+   "key_facts": [
+    "Shooting happened about 8:50 a.m. Nov. 15 at 3400 69 St. N.W.",
+    "Sought: white SUV, likely a 2007-2014 Tahoe or Suburban",
+    "Rust on tailgate or rear bumper, loud exhaust, no running boards",
+    "Tips: 403-266-1234, case CA26527754/4159"
+   ],
+   "topics": [
+    "Public safety"
+   ],
+   "image_query": "Calgary Police Service vehicle",
+   "communities": [
+    "Bowness",
+    "Silver Springs"
+   ],
+   "location": {
+    "lat": 51.0868,
+    "lon": -114.2025,
+    "label": "Real Canadian Superstore, 3400 69 St. N.W."
+   },
+   "sources": [
+    {
+     "title": "Update #2: Police seek assistance identifying vehicle linked to fatal shooting",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/update-2-police-seek-assistance-identifying-vehicle-linked-to-fatal-shooting/",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "Photos released of vehicle linked to deadly shooting outside Calgary Superstore",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/photos-released-of-vehicle-linked-to-deadly-shooting-outside-calgary-superstore/",
+     "published": "2026-12-01"
+    }
+   ],
+   "id": "2026-12-02-police-release-description-of-suv-sought-in-fatal-bowness-superstore-p",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 218
+  },
+  {
+   "title": "Police seek three people after a September assault on 17 Avenue S.W.",
+   "dek": "Two people walking home from a restaurant were assaulted in the Beltline; police have released descriptions and a composite sketch of one suspect.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police are asking for help finding three people wanted in connection with an assault in the Beltline in September that police say involved a weapon [1].",
+    "Police say that at about 11 p.m. on Sept. 9, two people walking home from a restaurant on 17 Avenue S.W. got into a verbal confrontation that turned physical and continued along 17 Avenue S.W., where the two were assaulted [1]. The three suspects then ran toward the Lower Mount Royal area [1].",
+    "Police describe the first suspect as a woman in her early 20s with a slim build and long, straight black hair, last seen wearing black clothing; a composite sketch of her has been released [1]. The second is a woman about 5 feet 7 inches tall with a heavier build and shoulder-length, curly, bleached-blond hair, last seen wearing round gold wire-frame glasses [1]. The third is a man about 6 feet 2 inches tall with a thin build, last seen in black clothing, a balaclava and a black backpack [1].",
+    "The descriptions were released on Tuesday, Dec. 1, nearly three months after the assault, along with a composite sketch of the first suspect [1]. The published details did not describe the weapon or the injuries [1].",
+    "Anyone with information is asked to call Calgary police at 403-266-1234 [1]. No one has been charged."
+   ],
+   "key_facts": [
+    "Assault happened about 11 p.m. Sept. 9 on 17 Avenue S.W.",
+    "Three suspects fled toward Lower Mount Royal",
+    "Composite sketch released of one suspect",
+    "Tips: 403-266-1234"
+   ],
+   "topics": [
+    "Public safety"
+   ],
+   "image_query": "17 Avenue SW Calgary",
+   "communities": [
+    "Beltline",
+    "Lower Mount Royal"
+   ],
+   "sources": [
+    {
+     "title": "Three people wanted in Beltline assault",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/01/three-people-wanted-in-beltline-assault/",
+     "published": "2026-12-01"
+    }
+   ],
+   "id": "2026-12-02-police-seek-three-people-after-a-september-assault-on-17-avenue-s-w",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 223
+  },
+  {
+   "title": "Photo radar will focus on 10 Calgary communities in December",
+   "dek": "Calgary police have named the neighbourhoods where mobile photo radar will concentrate this month, along with construction zones where workers are present.",
+   "section": "Transit and roads",
+   "body": [
+    "The Calgary Police Service has named 10 communities where mobile photo radar enforcement will focus in December [1]. They are Cambrian Heights, Elboya, Evergreen, Glenbrook, Kingsland, Marlborough, Marlborough Park, Strathcona, Winston Heights/Mountview and Woodbine [1].",
+    "Photo radar vehicles will also be set up in construction zones when workers are present [1].",
+    "The list spans the city, from Evergreen in the southwest and Kingsland and Elboya in the south, to Marlborough and Marlborough Park in the northeast, Cambrian Heights and Winston Heights/Mountview in the north, and Glenbrook, Strathcona and Woodbine on the west side [1].",
+    "Police say drivers caught more than 50 km/h over the limit must appear before a judge, and fines rise with how far over the limit a driver is going [1].",
+    "Separately from mobile enforcement, Calgary has 57 intersection safety camera sites that can catch drivers running red lights, five of which can also catch speeding on a green light [1]. Police say they continue to work with the city on its Safer Mobility Plan [1].",
+    "The list was reported on Wednesday, Dec. 2, and applies to the month of December [1]. Drivers can also expect mobile enforcement outside these communities wherever construction crews are working [1]."
+   ],
+   "key_facts": [
+    "10 communities named for December photo radar",
+    "Also used in construction zones with workers present",
+    "More than 50 km/h over means a court appearance",
+    "57 intersection safety camera sites in Calgary"
+   ],
+   "topics": [
+    "Roads and traffic",
+    "Public safety"
+   ],
+   "image_query": "photo radar camera",
+   "communities": [
+    "Cambrian Heights",
+    "Elboya",
+    "Evergreen",
+    "Glenbrook",
+    "Kingsland",
+    "Marlborough",
+    "Marlborough Park",
+    "Strathcona",
+    "Winston Heights/Mountview",
+    "Woodbine"
+   ],
+   "sources": [
+    {
+     "title": "Heading into Calgary? Here's where police will focus photo radar in December",
+     "outlet": "OkotoksOnline",
+     "url": "https://www.okotoksonline.com/articles/heading-into-calgary-heres-where-police-will-focus-photo-radar-in-december",
+     "published": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-02-photo-radar-will-focus-on-10-calgary-communities-in-december",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 200
+  },
+  {
+   "title": "Calgary student groups back an NDP bill to end interest on Alberta student loans",
+   "dek": "Bill 218, introduced by Calgary-Klein MLA Lizette Tejada, would end interest on provincial student loans from July 2027 if passed.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Student associations at Mount Royal University and the University of Calgary are supporting an opposition NDP bill that would end interest on Alberta student loans [1].",
+    "Bill 218, the Student Financial Assistance Amendment Act, was introduced on Nov. 30 by Lizette Tejada, the NDP MLA for the Calgary-Klein electoral division, and received second reading in the legislature on Tuesday, Dec. 1 [1]. If passed, it would end interest on provincial student loans starting in July 2027 [1]. Private members' bills from the opposition do not always come to a final vote.",
+    "Students have not been charged interest on the federal portion of their loans since April 2023, but interest is still charged on the provincial portion after a 12-month grace period [1]. Tejada said the federal government and most provinces have already ended student loan interest; the NDP release says six other provinces have done so [1]. \"We are in an affordability crisis,\" Tejada said [1].",
+    "Noel Ormita, president of the Students' Association of Mount Royal University, said a student with about $15,000 in loans can expect roughly $100 a month in interest, with typical repayments of more than $300 a month [1]. Mahad Rzain, vice-president external of the University of Calgary Students' Union, said the union has pushed for changes to loan interest for years and raised concerns about tuition and youth jobs [1].",
+    "Alberta's unemployment rate for people aged 15 to 24 was just over 15 per cent in October, according to the article [1]."
+   ],
+   "key_facts": [
+    "Bill 218 would end provincial student loan interest from July 2027",
+    "Introduced Nov. 30 by Calgary-Klein MLA Lizette Tejada",
+    "Second reading on Dec. 1",
+    "Federal loan interest ended in April 2023"
+   ],
+   "topics": [
+    "Education",
+    "Provincial"
+   ],
+   "image_query": "Mount Royal University Calgary",
+   "sources": [
+    {
+     "title": "Calgary student groups back Alberta NDP bill to scrap student loan interest",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/01/calgary-student-group-backs-alberta-ndp-bill-to-scrap-student-loan-interest/",
+     "published": "2026-12-01"
+    }
+   ],
+   "id": "2026-12-02-calgary-student-groups-back-an-ndp-bill-to-end-interest-on-alberta-stu",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 247
+  },
+  {
+   "title": "December in Calgary: holiday garbage days, landfill closures, school break and mailing deadlines",
+   "dek": "Only Friday garbage pickups move over the holidays, city landfills close on Christmas and New Year's Day, and schools break from Dec. 19.",
+   "section": "Community and events",
+   "body": [
+    "Only Friday garbage and recycling pickups change over the holidays this year [1]. Christmas Day collection moves to Monday, Dec. 28, and New Year's Day collection moves to Monday, Jan. 4, with no change on Christmas Eve, Boxing Day or New Year's Eve [1].",
+    "The East Calgary, Shepard and Spyhill landfills are closed on Christmas Day and New Year's Day and open on Boxing Day, though Shepard's industrial waste area is closed that day [1]. East Calgary is closed on Sundays for the winter, and Spyhill is closed on Sundays year-round [1].",
+    "The city has not yet posted this winter's Christmas tree drop-off sites; last year's temporary sites ran from Dec. 26 to Jan. 31 [1]. Trees can go in the green cart if cut to fit with the lid closed [1].",
+    "Sidewalks must be cleared within 24 hours after snow stops falling, with fines of $250 for a first offence, $500 for a second and $750 for a third within 12 months [1].",
+    "For both the Calgary Board of Education and the Calgary Catholic School District, the last day of classes is Friday, Dec. 18, and winter break runs Dec. 19 to Jan. 3 [1]. CBE classes resume Monday, Jan. 4; Calgary Catholic students return Tuesday, Jan. 5, after a professional growth day [1].",
+    "Canada Post's regular parcel deadlines are Dec. 10 for national delivery, Dec. 16 for regional and Dec. 21 for local, and letters to Santa should be mailed by Dec. 9 [1]."
+   ],
+   "key_facts": [
+    "Friday pickups move to Dec. 28 and Jan. 4",
+    "Landfills closed Dec. 25 and Jan. 1, open Boxing Day",
+    "Sidewalk-clearing fines start at $250",
+    "Schools on winter break Dec. 19 to Jan. 3"
+   ],
+   "topics": [
+    "City services",
+    "Community",
+    "Education"
+   ],
+   "image_query": "Calgary garbage truck",
+   "charts": [
+    {
+     "title": "Fines for not clearing a sidewalk within 24 hours",
+     "kind": "bar",
+     "labels": [
+      "First offence",
+      "Second offence",
+      "Third offence"
+     ],
+     "series": [
+      {
+       "name": "Fine",
+       "values": [
+        250,
+        500,
+        750
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "What to watch for in Calgary this December",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-december-2026-what-to-watch-for",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-12-02-december-in-calgary-holiday-garbage-days-landfill-closures-school-brea",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T23:37:58Z",
+   "words": 246
+  }
+ ]
+}
