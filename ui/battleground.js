@@ -6,15 +6,14 @@
 'use strict';
 let BG = null, bgMap = 'adopted', bgRegion = 'Calgary', bgSort = 'close', bgSeat = '', bgBusy = false, bgThread = [];
 const bgP = (v, d = 1) => isNum(v) ? fmt(v, d) : '–';
-// fixed for this screen (blue and amber, readable on the dark card and for most colour vision), so the map never
-// changes colour with what else the visitor opened first
-const BG_COL = { UCP: '#3B82F6', NDP: '#F59E0B' };
+// fixed for this screen (blue and orange, mid tones readable on the dark card and for most colour vision), so the map
+// never changes colour with what else the visitor opened first
+const BG_COL = { UCP: '#4373D0', NDP: '#AF630C' };
 const bgCol = p => BG_COL[p] || '#94A3B8';
-// the map: three solid shades per party by the size of the lead at the chosen swing (no transparency, so it stays
-// clear on any background), and a striped overlay on seats that have changed hands
-const BG_SHADE = { UCP: ['#1D4ED8', '#3B82F6', '#7FB5F5'], NDP: ['#C2410C', '#F59E0B', '#F5D36B'] };
-const BG_BANDS = [[15, 'big', '15 points or more'], [5, 'mid', '5 to 15 points'], [0, 'small', 'under 5 points']];
-const bgShade = (l, m) => { const a = Math.abs(m), i = a >= 15 ? 0 : a >= 5 ? 1 : 2; return l === 'Tie' ? '#CBD5E1' : (BG_SHADE[l] || BG_SHADE.UCP)[i]; };
+// the map: one solid mid-tone colour per party (mid tones survive browsers that invert light and dark, such as
+// Samsung Internet's dark mode) and a striped overlay on seats that have changed hands
+const BG_FLAT = { UCP: '#4373D0', NDP: '#AF630C' };
+const bgShade = l => l === 'Tie' ? '#94A3B8' : (BG_FLAT[l] || BG_FLAT.UCP);
 
 async function bgLoad() {
   if (BG) return BG;
@@ -94,7 +93,7 @@ function bgTable() {
 // UCP to the NDP; negative: from the NDP to the UCP. The same arithmetic as the table: a seat changes hands when the
 // swing passes half its lead.
 let GEO = null, bgSwing = 0, bgZoom = 'calgary', bgAnim = 0, bgZoomAnim = 0, bgHover = '';
-const BG_MAX = 10;
+const BG_MAX = 15;
 async function bgGeoLoad() {
   if (GEO) return GEO;
   for (const u of ['battleground_geo.json', '../data/battleground_geo.json']) {
@@ -154,13 +153,13 @@ function bgBattle() {
   return `<section class="el-cr span-12 bgb" id="bg-battle">
     <div class="el-cr-kicker">The race to ${maj} · ${esc(M.label)}</div>
     <h2 class="el-cr-title">Who reaches ${maj} first?</h2>
-    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Deeper colour means a bigger lead; stripes mark seats that have changed hands. Choose a division on the map for its numbers.</div>
+    <div class="el-cr-sub">Move the swing and watch the seats change hands: every electoral division, coloured by the party that leads at that swing. Stripes mark seats that have changed hands from the 2023 votes. Choose a division on the map for its numbers.</div>
     <div class="bgb-grid">
       <div class="bgb-mapcol">
         <div class="bgb-mapbar"><div class="seg small bgb-zoom" role="radiogroup" aria-label="Zoom">${zooms.map(([k, t]) => `<button type="button" role="radio" aria-checked="${k === bgZoom}" data-bgzoom="${k}">${t}</button>`).join('')}</div>
-          <div class="bgb-legend" aria-label="Key"><span class="bgl-row"><b>UCP</b>${BG_SHADE.UCP.map((c, i) => `<i style="background:${c}" title="UCP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-row"><b>NDP</b>${BG_SHADE.NDP.map((c, i) => `<i style="background:${c}" title="NDP lead ${BG_BANDS[i][2]}"></i>`).join('')}</span><span class="bgl-txt">lead: 15+ pts · 5 to 15 · under 5</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
-        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" class="${bgZoom === 'seats' ? 'is-seats' : ''}" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division"><defs><pattern id="bgm-hatch" patternUnits="userSpaceOnUse" width="${bgZoom === 'alberta' ? 260 : 26}" height="${bgZoom === 'alberta' ? 260 : 26}" patternTransform="rotate(45)"><rect width="${bgZoom === 'alberta' ? 90 : 9}" height="${bgZoom === 'alberta' ? 260 : 26}" fill="#0F172A" fill-opacity=".5"></rect></pattern></defs><g class="bgm-geo"><path class="bgm-halo" d="${halo}"></path>${paths}<g class="bgm-hatches">${hatch}</g></g><g class="bgm-hex">${hexes}${hexH}${cityL}</g><path class="bgm-selo bgm-selo-o" d=""></path><path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' || bgZoom === 'seats' ? ' is-off' : ''}">${labels}</g></svg>
-          <div class="bgb-score" aria-hidden="true"><span class="bgsc-u" style="--c:${BG_SHADE.UCP[1]}">UCP <b id="bgsc-UCP">0</b></span><span class="bgsc-n" style="--c:${BG_SHADE.NDP[1]}">NDP <b id="bgsc-NDP">0</b></span><span class="bgsc-m">${maj} to govern</span></div>
+          <div class="bgb-legend" aria-label="Key"><span><i style="background:${BG_FLAT.UCP}"></i>UCP leads</span><span><i style="background:${BG_FLAT.NDP}"></i>NDP leads</span><span><i class="bgb-flip"></i>changed hands</span></div></div>
+        <div class="bgb-map" id="bgb-map"><svg id="bgb-svg" class="${bgZoom === 'seats' ? 'is-seats' : ''}" viewBox="${V.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the ${esc(M.label)}, every division coloured by the party that leads at the chosen swing; the table below lists every division"><defs><pattern id="bgm-hatch" patternUnits="userSpaceOnUse" width="${bgZoom === 'alberta' ? 260 : 26}" height="${bgZoom === 'alberta' ? 260 : 26}" patternTransform="rotate(45)"><rect width="${bgZoom === 'alberta' ? 90 : 9}" height="${bgZoom === 'alberta' ? 260 : 26}" fill="#0F172A" fill-opacity=".8"></rect></pattern></defs><g class="bgm-geo"><path class="bgm-halo" d="${halo}"></path>${paths}<g class="bgm-hatches">${hatch}</g></g><g class="bgm-hex">${hexes}${hexH}${cityL}</g><path class="bgm-selo bgm-selo-o" d=""></path><path class="bgm-selo" d=""></path><g class="bgm-labels${bgZoom === 'alberta' || bgZoom === 'seats' ? ' is-off' : ''}">${labels}</g></svg>
+          <div class="bgb-score" aria-hidden="true"><span class="bgsc-u" style="--c:${BG_FLAT.UCP}">UCP <b id="bgsc-UCP">0</b></span><span class="bgsc-n" style="--c:${BG_FLAT.NDP}">NDP <b id="bgsc-NDP">0</b></span><span class="bgsc-m">${maj} to govern</span></div>
           <ol class="bgb-ticker" id="bgb-ticker" aria-live="polite"></ol>
           <div class="bgb-tip" id="bgb-tip" hidden></div>
 </div>
@@ -224,7 +223,7 @@ function bgUpdate() {
   const flips = [];
   svg.querySelectorAll('.bgm-d').forEach(p => { const r = (M.rows || []).find(x => x.name === p.dataset.bgm); if (!r) return;
     const m = bgMargin(r, s), l = m > 0 ? 'UCP' : m < 0 ? 'NDP' : 'Tie', was = p.dataset.lead;
-    p.style.fill = bgShade(l, m);
+    p.style.fill = bgShade(l);
     const flip = l !== r.leader && l !== 'Tie';
     p.classList.toggle('is-flip', flip);
     if (p.classList.contains('bgm-x') || !p.parentNode.closest('.bgm-hex')) svg.querySelectorAll(`.bgm-h[data-bgh="${CSS.escape(r.name)}"]`).forEach(h => h.setAttribute('display', flip ? 'inline' : 'none'));
@@ -233,7 +232,7 @@ function bgUpdate() {
     p.dataset.lead = l;
     p.classList.toggle('is-sel', r.name === bgSeat); });
   const tk = $('#bgb-ticker');
-  if (tk && flips.length) { flips.slice(-3).forEach(([nm, l]) => { const li = document.createElement('li'); li.style.setProperty('--c', BG_SHADE[l][1]); li.textContent = `${nm} → ${l}`; tk.prepend(li); setTimeout(() => li.classList.add('is-out'), 2600); setTimeout(() => li.remove(), 3200); });
+  if (tk && flips.length) { flips.slice(-3).forEach(([nm, l]) => { const li = document.createElement('li'); li.style.setProperty('--c', BG_FLAT[l]); li.textContent = `${nm} → ${l}`; tk.prepend(li); setTimeout(() => li.classList.add('is-out'), 2600); setTimeout(() => li.remove(), 3200); });
     while (tk.children.length > 4) tk.lastElementChild.remove(); }
   const sd = bgShapeD(bgSeat); svg.querySelectorAll('.bgm-selo').forEach(so => so.setAttribute('d', sd));
   const t = bgTally(bgMap, s), n = M.seats;
@@ -262,7 +261,7 @@ function bgUpdate() {
     let line = 0;
     strip.querySelectorAll('.bgb-blk').forEach((b, i) => { const r = rows[i], m = bgMargin(r, s), l = m > 0 ? 'UCP' : m < 0 ? 'NDP' : 'Tie';
       if (l === 'UCP') line = i + 1;
-      b.style.backgroundColor = bgShade(l, m);
+      b.style.backgroundColor = bgShade(l);
       b.classList.toggle('is-flip', l !== r.leader && l !== 'Tie'); b.classList.toggle('is-sel', r.name === bgSeat); });
     const fl = $('#bgb-fl'); if (fl) fl.style.left = (line / n * 100) + '%';
     const nx = $('#bgb-next');
@@ -331,7 +330,7 @@ function bgRun(dir) {
   const step = now => {
     const dt = Math.min(64, now - last); last = now;
     if (hold > 0) { hold -= dt; bgAnim = requestAnimationFrame(step); return; }
-    bgSwing = dir > 0 ? Math.min(target, bgSwing + dt * 0.0016) : Math.max(target, bgSwing - dt * 0.0016);
+    bgSwing = dir > 0 ? Math.min(target, bgSwing + dt * BG_MAX * 0.00016) : Math.max(target, bgSwing - dt * BG_MAX * 0.00016);
     bgUpdate();
     const g = bgTally(bgMap, bgSwing).gov;
     if (g !== gov) { gov = g; hold = 1400; const b = $('#bgb-gov'); if (b) { b.classList.remove('is-bang'); void b.offsetWidth; b.classList.add('is-bang'); } }
@@ -418,8 +417,7 @@ function bgStyle() {
 .bgb .seg{background:rgba(255,255,255,.06);border:1px solid #2b4a72} .bgb .seg button{color:#CBD5E1;background:transparent} .bgb .seg button:hover{color:#fff} .bgb .seg button[aria-checked="true"]{background:#f2b33d;color:#0A1626}
 .bgb .btn{background:rgba(255,255,255,.07);color:#F1F5F9;border:1px solid #2b4a72} .bgb .btn:hover{background:rgba(255,255,255,.14)}
 .bgb-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#94A3B8} .bgb-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.bgb-legend .bgb-flip{background:repeating-linear-gradient(45deg,#F59E0B 0 3px,#7A4F12 3px 6px);border:1px solid #fff}
-.bgl-row{display:inline-flex;align-items:center;gap:2px} .bgl-row b{font-size:11px;color:#CBD5E1;margin-right:4px;letter-spacing:.06em} .bgl-row i{margin-right:0!important;border-radius:2px!important} .bgl-txt{font-size:11px}
+.bgb-legend .bgb-flip{background:repeating-linear-gradient(45deg,#94A3B8 0 3px,#1E293B 3px 6px);border:1px solid #fff}
 .bgb-map{position:relative;height:540px;border-radius:14px;background:#0B1A30;border:1px solid #1E3A5F;overflow:hidden}
 .bgb-score{position:absolute;left:10px;top:10px;z-index:2;display:flex;gap:6px;align-items:center;pointer-events:none;font:700 12px/1 "Fira Sans",system-ui,sans-serif}
 .bgb-score span{padding:6px 9px;border-radius:999px;background:rgba(6,13,24,.88);color:#E2E8F0;border:1px solid #2b4a72}
@@ -431,7 +429,7 @@ function bgStyle() {
 .bgb-mapcol .bgb-swing{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid #1E3A5F}
 .bgb-map svg{width:100%;height:100%;display:block;touch-action:manipulation}
 .bgm-halo{fill:none;stroke:#F8FAFC;stroke-width:5;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
-.bgm-d{stroke:#F8FAFC;stroke-width:.9;stroke-opacity:.85;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .3s ease;outline:none}
+.bgm-d{stroke:#F8FAFC;stroke-width:.9;stroke-opacity:.55;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .3s ease;outline:none}
 .bgm-d.is-hov{stroke:#fff;stroke-width:2.6;stroke-opacity:1}
 .bgm-h{pointer-events:none}
 #bgb-svg.is-seats .bgm-geo,#bgb-svg:not(.is-seats) .bgm-hex{display:none}
@@ -444,7 +442,7 @@ function bgStyle() {
 .bgm-selo{fill:none;stroke:#fff;stroke-width:3.2;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none} .bgm-selo-o{stroke:#0F172A;stroke-width:7.5}
 @keyframes bgPulse{0%,100%{stroke-opacity:1}50%{stroke-opacity:.35}}
 .bgm-labels{pointer-events:none;transition:opacity .3s} .bgm-labels.is-off{opacity:0}
-.bgm-l{font:600 var(--bgl,26px) "Fira Sans",system-ui,sans-serif;fill:#0F172A;text-anchor:middle;dominant-baseline:middle;paint-order:stroke;stroke:rgba(255,255,255,.9);stroke-width:calc(var(--bgl,26px) / 4.5);stroke-linejoin:round}
+.bgm-l{font:700 var(--bgl,26px) "Fira Sans",system-ui,sans-serif;fill:#FFFFFF;text-anchor:middle;dominant-baseline:middle}
 .bgb-tip{position:absolute;z-index:3;max-width:240px;padding:9px 11px;border-radius:10px;background:rgba(6,13,24,.94);border:1px solid #2b4a72;color:#E2E8F0;font-size:12px;pointer-events:none;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .bgb-tip b{display:block;font-size:13px;margin-bottom:2px;color:#fff} .bgb-tip span{display:block;color:#94A3B8}
 .bgb-hint{margin:8px 2px 0;font-size:12px;line-height:1.45;color:#CBD5E1}
@@ -486,7 +484,7 @@ function bgStyle() {
 .bgb-blk{flex:1 1 0;min-width:0;border:0;padding:0;border-radius:3px;cursor:pointer;transition:background .3s,opacity .3s,transform .15s}
 .bgb-blk:hover,.bgb-blk:focus-visible{transform:scaleY(1.12);outline:none}
 .bgb-blk.is-cal{box-shadow:inset 0 -6px 0 rgba(255,255,255,.55)}
-.bgb-blk.is-flip{background-image:repeating-linear-gradient(45deg,rgba(15,23,42,.5) 0 2px,transparent 2px 6px)}
+.bgb-blk.is-flip{background-image:repeating-linear-gradient(45deg,rgba(15,23,42,.8) 0 2px,transparent 2px 6px)}
 .bgb-blk.is-sel{transform:scaleY(1.25);box-shadow:0 0 0 2px #fff}
 .bgb-mk{position:absolute;top:-8px;bottom:-8px;width:2px;background:#f2b33d;opacity:.8;pointer-events:none}
 .bgb-fl{position:absolute;top:-14px;bottom:-14px;width:4px;background:#fff;border-radius:2px;box-shadow:0 0 14px #fff;transform:translateX(-2px);transition:left .3s;pointer-events:none}
