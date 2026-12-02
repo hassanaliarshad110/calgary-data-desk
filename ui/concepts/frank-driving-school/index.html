@@ -27,6 +27,8 @@ h1,h2,h3{font-family:"Sora",system-ui,sans-serif;letter-spacing:-.02em;line-heig
 /* concept banner + header */
 .concept{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--amber);color:#111;font:600 12.5px/1.2 "DM Sans",sans-serif;padding:7px 14px;text-align:center}
 header.top{position:fixed;top:29px;left:0;right:0;z-index:55;transition:background .35s,box-shadow .35s,top .35s}
+header.top:not(.solid){background:linear-gradient(180deg,rgba(11,18,32,.6),rgba(11,18,32,0))}
+nav.main a{text-shadow:0 1px 8px rgba(0,0,0,.45)}nav.main a.book{text-shadow:none}
 header.top.solid{background:rgba(11,18,32,.92);backdrop-filter:blur(12px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .hdr{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
@@ -366,6 +368,9 @@ requestAnimationFrame(t=>{last=t;f(t)});
 // sections slide in as they arrive
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15}):null;
 document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+// the smaller films further down play only while they are on screen
+const pv=[...document.querySelectorAll('.poster video')];
+if('IntersectionObserver' in window&&!reduce){const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){const q=v.play();q&&q.catch&&q.catch(()=>{})}else v.pause()}),{threshold:.25});pv.forEach(v=>vo.observe(v))}
 })();
 </script>
 </body>
