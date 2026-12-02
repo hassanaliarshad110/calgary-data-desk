@@ -88,6 +88,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-25 · Calgary's budget debate: what's on the table for your property tax · YouTube: [Short](https://www.youtube.com/shorts/56wKzyUHfEs) · Facebook: [reel](https://facebook.com/reel/4189104907889480)
 - [ ] 2026-11-27 · Calgary's Water Restrictions Could Lift Next Week · YouTube: [Short](https://www.youtube.com/shorts/1kCDSHGkYko) · Instagram: [reel](https://www.instagram.com/reel/DgQmkrmCtJ6/) · Facebook: [reel](https://facebook.com/reel/1458919299686314)
 - [ ] 2026-11-30 · Calgary's Water Restrictions Expected to Stay a Few More Days · YouTube: [Short](https://www.youtube.com/shorts/zuRop5xyCOQ) · Instagram: [reel](https://www.instagram.com/reel/DgYVH_mBgjr/) · Facebook: [reel](https://facebook.com/reel/29266082869725931)
+- [ ] 2026-12-02 · Calgary's Police and Fire Chiefs Make Their Case for More Money · (scheduled for 15:00, not published yet)
 
 ## Calgary Moments
 

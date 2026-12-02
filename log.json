@@ -6411,8 +6411,24 @@
   "youtube_title": "Calgary's Police and Fire Chiefs Make Their Case for More Money | Calgary News Explained #shorts",
   "first_comment": "🔗 Today's Calgary news, explained: https://calgaryinsight.ca/?view=citynews&utm_source=facebook&utm_medium=social&utm_campaign=police-fire-make-their-case",
   "planned_post": "2026-12-02T15:00 America/Edmonton; Instagram Reel + Facebook Reel + YouTube Short (NEWS_POLITICS), one Metricool post, blogId 7089421, thumbnail set, no AI labels",
-  "status": "made-not-posted",
-  "not_posted_reason": "Metricool createScheduledPost was refused by this unattended session's permission check ('Destructive or Unwanted Actions'), so nothing was scheduled; video, thumbnail, audit and package are ready for Hassan to post.",
-  "posted": []
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 451520400,
+    "uuid": "-4554026501158713582",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4554026501158713582",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-02T15:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "approved_by": "Hassan in this session ('push this to metricool') after the unattended post was blocked"
+   }
+  ],
+  "not_posted_reason_earlier": "Metricool createScheduledPost was refused by this unattended session's permission check ('Destructive or Unwanted Actions'), so nothing was scheduled; video, thumbnail, audit and package are ready for Hassan to post."
  }
 ]
