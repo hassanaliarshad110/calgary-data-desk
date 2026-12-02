@@ -1,0 +1,203 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.255
+},
+{
+"id": "sc2",
+"start": 3.255,
+"lines": [
+"n2"
+],
+"dur": 4.726
+},
+{
+"id": "sc3",
+"start": 7.981,
+"lines": [
+"n3",
+"n4"
+],
+"dur": 8.982
+},
+{
+"id": "sc4",
+"start": 16.963,
+"lines": [
+"n5"
+],
+"dur": 3.816
+},
+{
+"id": "sc5",
+"start": 20.779,
+"lines": [
+"q1"
+],
+"dur": 2.607
+},
+{
+"id": "sc6",
+"start": 23.386,
+"lines": [
+"n6"
+],
+"dur": 4.662
+},
+{
+"id": "sc7",
+"start": 28.048,
+"lines": [
+"n7",
+"n8"
+],
+"dur": 9.496
+},
+{
+"id": "sc8",
+"start": 37.544,
+"lines": [
+"n9",
+"q2"
+],
+"dur": 4.308
+},
+{
+"id": "sc9",
+"start": 41.852,
+"lines": [
+"n10",
+"n10b"
+],
+"dur": 7.572
+},
+{
+"id": "sc10",
+"start": 49.424,
+"lines": [
+"n11"
+],
+"dur": 5.244
+},
+{
+"id": "sc11",
+"start": 54.668,
+"lines": [
+"n12"
+],
+"dur": 2.672
+},
+{
+"id": "sc12",
+"start": 57.34,
+"lines": [
+"n13"
+],
+"dur": 2.622
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.235,
+"kind": "N",
+"cap": "He wanted a lion on his shoulder... and ended up with no lion at all."
+},
+"n2": {
+"start": 3.315,
+"dur": 4.696,
+"kind": "N",
+"cap": "It's a story in Rumi's Masnavi. A man from Qazwin asks the barber... tattoo me a lion."
+},
+"n3": {
+"start": 8.041,
+"dur": 4.307,
+"kind": "N",
+"cap": "The needle goes in. He groans. Which part? The tail. Leave out the tail!"
+},
+"n4": {
+"start": 12.378,
+"dur": 4.615,
+"kind": "N",
+"cap": "Next, an ear. No ears, then. The belly? Let the lion have no belly!"
+},
+"n5": {
+"start": 17.023,
+"dur": 3.696,
+"kind": "N",
+"cap": "The barber stands there... fingers in his teeth. Then throws the needle down."
+},
+"q1": {
+"start": 20.839,
+"dur": 2.507,
+"kind": "Q",
+"cap": "\"Who (ever) saw a lion without tail and head and belly?\""
+},
+"n6": {
+"start": 23.446,
+"dur": 4.632,
+"kind": "N",
+"cap": "The man never said, I quit. He cut one piece at a time... until there was no lion left."
+},
+"n7": {
+"start": 28.108,
+"dur": 4.508,
+"kind": "N",
+"cap": "That's how most goals die. Not with one big no... but with small, skip that part."
+},
+"n8": {
+"start": 32.646,
+"dur": 4.858,
+"kind": "N",
+"cap": "The last ten minutes of practice. The hard chapter. The awkward call. Each one is a tail."
+},
+"n9": {
+"start": 37.604,
+"dur": 1.964,
+"kind": "N",
+"cap": "Right after the story, Rumi writes..."
+},
+"q2": {
+"start": 39.688,
+"dur": 2.144,
+"kind": "Q",
+"cap": "\"O brother, endure the pain of the lancet\u2026\""
+},
+"n10": {
+"start": 41.912,
+"dur": 3.036,
+"kind": "N",
+"cap": "For Rumi, enduring it frees you from your own worst self."
+},
+"n10b": {
+"start": 44.978,
+"dur": 4.406,
+"kind": "N",
+"cap": "In any goal, the sting isn't proof of failure. Often... it's the lion being drawn."
+},
+"n11": {
+"start": 49.484,
+"dur": 5.214,
+"kind": "N",
+"cap": "Today, pick the one piece you keep leaving out. Do it first. Ten minutes... before anything easy."
+},
+"n12": {
+"start": 54.728,
+"dur": 2.642,
+"kind": "N",
+"cap": "What's the tail you keep skipping? Name it in the comments."
+},
+"n13": {
+"start": 57.4,
+"dur": 2.212,
+"kind": "N",
+"cap": "Follow Awazzzz... and keep the whole lion."
+}
+},
+"total": 59.962
+}
