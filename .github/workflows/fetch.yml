@@ -11,10 +11,15 @@ jobs:
       - name: Download boundary files (read-only)
         run: |
           mkdir out && cd out
-          M=$(curl -sSL https://calgaryinsight.ca/data/settings.json | python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('default_method') or d.get('pop_method') or '')" || true)
-          echo "method=$M"
-          for m in $M model census official city; do curl -sSL -f -o w0_$m.json "https://calgaryinsight.ca/data/$m/w0.json" && break; done
-          curl -sSL -o settings.json https://calgaryinsight.ca/data/settings.json || true
+          sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1 || true
+          curl -sSL -A "Mozilla/5.0" -o req.pdf "https://www.calgary.ca/content/dam/www/ca/city-manager/documents/2027-2030-budget/2027-2030-operating-capital-budget-requests.pdf" || true
+          curl -sSL -A "Mozilla/5.0" -o book.pdf "https://pub-calgary.escribemeetings.com/FileStream.ashx?DocumentId=377372" || true
+          ls -la; file req.pdf book.pdf || true
+          pdftotext -layout -f 224 -l 236 req.pdf req_224_236.txt || true
+          pdftoppm -f 234 -l 236 -r 110 -png req.pdf req_p || true
+          pdftotext -layout book.pdf book.txt || true
+          grep -n -i "Priority 1\|Objective" book.txt | head -80 > book_objectives.txt || true
+          rm -f req.pdf
           ls -la
       - name: Push files only
         run: |
