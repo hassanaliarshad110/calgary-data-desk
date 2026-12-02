@@ -688,7 +688,7 @@ STUDIES = [
      'blurb': 'What the proposed 2027 to 2030 budget would cost a typical Calgary home, and how Calgary’s City property tax and water, '
               'wastewater and waste bills compare with Edmonton, Vancouver, Toronto, Ottawa, Winnipeg, Saskatoon and Regina. With a calculator for your own bill.',
      'extra': [('calculator.html', 'Your City bill calculator'), ('what-calgarians-pay.pdf', 'Full study (PDF)'), ('what-calgarians-pay-calculations.xlsx', 'Calculation workbook (Excel)')]},
-    {'path': 'studies/calgary-police/', 'kind': 'Independent study', 'date': 'November 10, 2026',
+    {'path': 'studies/calgary-police/', 'kind': 'Independent study', 'date': 'November 10, 2026 (updated December 2, 2026)',
      'title': 'Calgary Police: performance, resources and the 2027 to 2030 budget request',
      'blurb': 'How Calgary’s police have performed since 2019 for the resources they have had, compared with five other large Canadian cities, '
               'and what the evidence says about the request for 309 more officers. With a budget calculator.',
@@ -737,8 +737,12 @@ def police_page(out, updated):
     with open(here, encoding='utf-8') as f:
         r = json.load(f)
     path = 'studies/calgary-police/'
-    body = ['<p class="kicker">Independent study · Calgary Insight · November 10, 2026</p>',
+    body = ['<p class="kicker">Independent study · Calgary Insight · November 10, 2026 · updated December 2, 2026 (version 1.1)</p>',
             f'<h1>{e(r["title"])}</h1>', f'<p class="lead">{e(r.get("subtitle") or "")}</p>',
+            '<p class="note"><b>Correction, December 2, 2026.</b> Version 1.0 said no Priority 1 response time had been published after 2022. '
+            'The figures given with the City\'s 2027 to 2030 budget, presented to council on November 10, 2026, put the average at about 12 minutes for Priority 1 '
+            '(the Police Commission\'s memo puts average emergency response above 13) against a 7-minute target. Version 1.1 updates the findings that depend on it '
+            'and adds the Commission\'s 10 performance measures and its staffing, capital and budget figures; no other figure changed.</p>',
             '<div class="facts"><h2>In short</h2><ul>' + ''.join(f'<li>{_md(x)}</li>' for x in r.get('summary') or []) + '</ul></div>',
             '<div class="study-open"><a class="cta" href="report.html">Read the full study</a> <a class="cta alt" href="calculator.html">Try the budget calculator</a>'
             '<p><a href="calgary-police-performance-study.pdf">The full study as a PDF</a> · <a href="calgary-police-performance-figures.xlsx">Every figure (Excel)</a> · '
@@ -771,7 +775,7 @@ def police_page(out, updated):
              '<p><a href="../../crime/">Crime in Calgary by ward and community</a> · <a href="../who-calgarys-311-hears/">Who Calgary’s 311 Hears</a> · <a href="../../communities/">All communities</a></p>',
              '<p class="note">Independent analysis. Not affiliated with the Calgary Police Service, the Calgary Police Commission or The City of Calgary. '
              'Statistics Canada data under the Statistics Canada Open Licence. Corrections and responses: hello@calgaryinsight.ca.</p>']
-    ld = [{'@type': 'Report', 'name': r['title'], 'url': SITE + path, 'description': r.get('subtitle') or '', 'datePublished': '2026-11-10',
+    ld = [{'@type': 'Report', 'name': r['title'], 'url': SITE + path, 'description': r.get('subtitle') or '', 'datePublished': '2026-11-10', 'dateModified': '2026-12-02',
            'spatialCoverage': {'@type': 'City', 'name': 'Calgary'}, 'encoding': [{'@type': 'MediaObject', 'contentUrl': SITE + path + 'calgary-police-performance-study.pdf', 'encodingFormat': 'application/pdf'}],
            'publisher': {'@type': 'Organization', 'name': 'Calgary Insight', 'url': SITE}}]
     desc = re.sub(r'[*]', '', ' '.join((r.get('summary') or [])[:2]))[:300]
