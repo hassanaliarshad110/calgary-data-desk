@@ -6482,8 +6482,18 @@
    "loudness_lufs": -14.1,
    "scores": "all 2 except sound 1 (no human/ASR listen)"
   },
-  "status": "made-not-posted",
-  "not_posted_reason": "No public video URL could be made: GitHub push to studio-videos refused (hassanaliarshad110/calgary-data-desk not in this scheduled session's authorised repositories; Actions API also refused), Google Drive public link sharing was denied by the permission check, and the Drive connector rejects files over 7.5 MB (the reel is 9.4 MB). Planned slot: 19:30 Calgary time (11:00 had passed; at least 60 minutes from the 15:00 and 18:30 posts).",
-  "posted": []
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 451730930,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8465335362067514830",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-02T16:50"
+   }
+  ],
+  "posting_note": "Posted from Hassan's chat on 2026-12-02 after the scheduled run could not push. Reel is the smaller re-encode emailed by that run. 16:50 Calgary time = earliest slot at least 10 minutes away and at least 60 minutes from the 15:00 and 18:30 posts."
  }
 ]
