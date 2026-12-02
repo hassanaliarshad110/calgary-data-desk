@@ -21,7 +21,6 @@ with sync_playwright() as pw:
         pg = ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
         pg.on('console', lambda m: errs.append('console ' + m.type + ': ' + m.text) if m.type == 'error' else None)
-        pg.route('**/*', route)
         pg.goto(LIVE + '?view=elections', wait_until='networkidle', timeout=120000)
         pg.wait_for_timeout(4000)
         pg.click('[data-elsub="battleground"]'); pg.wait_for_timeout(6000)
@@ -32,6 +31,7 @@ with sync_playwright() as pw:
                 pg.evaluate(f"document.querySelector('{sel}').scrollIntoView({{block:'start'}})"); pg.wait_for_timeout(400)
                 pg.screenshot(path=f'{shots}/{name}_v{i}.png')
             info['gov0'] = pg.inner_text('#bgb-gov')
+            info['fills'] = pg.evaluate("[...new Set([...document.querySelectorAll('#bgb-svg .bgm-d')].map(p=>p.style.fill))]")
             pg.evaluate("const r=document.querySelector('#bgb-range'); r.value=3.9; r.dispatchEvent(new Event('input'))"); pg.wait_for_timeout(800)
             info['gov39'] = pg.inner_text('#bgb-gov'); info['hatched'] = pg.evaluate("[...document.querySelectorAll('.bgm-h')].filter(h=>h.getAttribute('display')!=='none').length")
             pg.evaluate("document.querySelector('#bgb-map').scrollIntoView({block:'center'})"); pg.wait_for_timeout(300); pg.screenshot(path=f'{shots}/{name}_m1.png'); info['cmp39'] = pg.inner_text('.bgb-cmp tbody')
