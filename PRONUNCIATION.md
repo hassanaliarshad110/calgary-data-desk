@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (85 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (86 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -39,6 +39,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Dhaliwal | DAH-lee-wahl | Ward 5 Councillor Raj Dhaliwal, said DAH-lee-wahl; default said DAL-i-wul |
 | Doucet | doo-SAY | Father Léon Doucet, Mission district (French); test heard 'Dowsett' |
 | Doucette | doo-SET | A. L. Doucette, first director of the Calgary Branch; Kokoro said 'dow-SET' (QC Dec 1, 2026) |
+| Edmonton | ED-muhn-tn | Alberta's capital: locals say ED-muhn-tn, not Ed-MON-ton (Hassan, Dec 3, 2026) |
 | Elboya | el-BOY-uh | Calgary community, said el-BOY-uh; test heard 'Alboya' |
 | Enmax | EN-max | ENMAX, Ride the Wind; test heard 'NMACS' |
 | ENMAX | EN-max | same, capitals |
