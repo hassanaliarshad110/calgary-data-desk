@@ -1,0 +1,5 @@
+# Map evidence (claim 16), computed in this run from motion/geo/calgary_base.json
+The geo pack (built 2026-11-12) lists its sources as "OpenStreetMap contributors (Overpass API), ODbL 1.0" and "City of Calgary Open Data, Open Government Licence - City of Calgary"; its on-screen credit is "Map data © OpenStreetMap contributors · City of Calgary Open Data".
+- Scotsman's Hill: OSM node/4365625291, lat 51.0365, lon -114.04762 (as recorded in calgaryinsight.ca's own place list, web/explore.py on main, id 'scotsmans', kind 'Viewpoint'). Engine metres from the downtown origin: x 1699, y -907.
+- Point-in-polygon test against the City of Calgary Community District Boundaries (dataset surr-xmvs, updated 2026-11-01): the hill point falls inside RAMSAY (and no other community).
+- Scotiabank Saddledome (OSM way/4397328): x 1392, y -807. Stampede Park (OSM way/308090725): x 1401, y -995. Calgary Tower (OSM way/25719793): x 614, y -44. So the hill sits about 300 m east of the Saddledome, across the Elbow River, with downtown to the north-west, consistent with S6 ("taken from Scotsmans Hill looking NW at Stampede Park ... downtown Calgary in back ground with Calgary Tower").

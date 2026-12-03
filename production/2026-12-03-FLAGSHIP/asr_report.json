@@ -1,0 +1,429 @@
+{
+ "summary": {
+  "v": {
+   "lines": 13,
+   "check": [],
+   "pauses_closed": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "mean_acc": 0.998
+  }
+ },
+ "lexicon_entries": 86,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This hill is the Stampede's free seat.",
+    "said": "This hill is the Stampede's free seat.",
+    "heard": "This hill is the Stampede's free seat.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.048,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's Scotsman's Hill, in Ramsay, on the east side of the Elbow River, looking across at Stampede Park.",
+    "said": "It's Scotsman's Hill, in Ramsay, on the east side of the Elbow River, looking across at Stampede Park.",
+    "heard": "It's Scotsman's Hill, in Ramsay, on the east side of the Elbow River, looking across at Stampede Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.995,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "From the earliest days of the Stampede, people used it as a free place to watch the events and the fireworks.",
+    "said": "From the earliest days of the Stampede, people used it as a free place to watch the events and the fireworks.",
+    "heard": "From the earliest days of the Stampede, people used it as a free place to watch the events and the fireworks.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.037,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The early grandstand faced in a way that gave the hill an excellent view.",
+    "said": "The early grandstand faced in a way that gave the hill an excellent view.",
+    "heard": "the early grandstand faced in a way that gave the Hill an excellent view.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.917,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "faced",
+      "before": "in",
+      "at": 1.62,
+      "was": 0.26,
+      "words": [
+       [
+        "faced",
+        1.02,
+        1.42
+       ],
+       [
+        "in",
+        1.42,
+        1.94
+       ],
+       [
+        "a",
+        1.94,
+        2.04
+       ],
+       [
+        "way",
+        2.04,
+        2.18
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "But the hill is far older than the Stampede. Its steep river bank and the valley behind it are believed to have formed about twelve thousand years ago, when glacial Lake Calgary drained.",
+    "said": "But the hill is far older than the Stampede. Its steep river bank and the valley behind it are believed to have formed about twelve thousand years ago, when glacial Lake Calgary drained.",
+    "heard": "But the hill is far older than the Stampede. Its steep riverbank and the valley behind it are believed to have formed about 12,000 years ago, when Glacial Lake Calgary drained.",
+    "acc": 0.969,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.969
+     }
+    ],
+    "dur": 10.007,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "behind",
+      "before": "it",
+      "at": 4.86,
+      "was": 0.23,
+      "words": [
+       [
+        "behind",
+        4.24,
+        4.62
+       ],
+       [
+        "it",
+        4.62,
+        4.9
+       ],
+       [
+        "are",
+        4.9,
+        5.18
+       ],
+       [
+        "believed",
+        5.18,
+        5.52
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "At its foot, a sandstone quarry opened around eighteen ninety-four. Its stone went into some of Calgary's historic sandstone buildings.",
+    "said": "At its foot, a sandstone quarry opened around eighteen ninety-four. Its stone went into some of Calgary's historic sandstone buildings.",
+    "heard": "At its foot, a sandstone quarry opened around 1894. Its stone went into some of Calgary's historic sandstone buildings.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.435,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "stone",
+      "before": "went",
+      "at": 4.56,
+      "was": 0.2,
+      "words": [
+       [
+        "stone",
+        4.04,
+        4.46
+       ],
+       [
+        "went",
+        4.46,
+        4.86
+       ],
+       [
+        "into",
+        4.86,
+        5.06
+       ],
+       [
+        "some",
+        5.06,
+        5.2
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "So why Scotsman's Hill? Nobody knows for sure. There are two stories.",
+    "said": "So why Scotsman's Hill? Nobody knows for sure. There are two stories.",
+    "heard": "So why Scottsman's Hill? Nobody knows for sure. There are two stories.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.817,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Story one. In frontier days, it was called Fraser's Hill, after landowner Angus Fraser, who was born in Scotland.",
+    "said": "Story one. In frontier days, it was called Fraser's Hill, after landowner Angus Fraser, who was born in Scotland.",
+    "heard": "Story 1. In Frontier Days, it was called Fraser's Hill, after landowner Angus Fraser, who was born in Scotland.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.617,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "From eighteen eighty-one, Fraser homesteaded land that took in the north end of the hill. He may be the Scot it's named for.",
+    "said": "From eighteen eighty-one, Fraser homesteaded land that took in the north end of the hill. He may be the Scot it's named for.",
+    "heard": "From 1881, Fraser homesteaded land that took in the north end of the hill. He may be the Scot it's named for.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.615,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Story two. The hill was also nicknamed the Scotsman's Grandstand. It may be named for the economical folks who watched the Stampede without paying.",
+    "said": "Story two. The hill was also nicknamed the Scotsman's Grandstand. It may be named for the economical folks who watched the Stampede without paying.",
+    "heard": "Story 2. The Hill was also nicknamed the Scotsman's grandstand. It may be named for the economical folks who watch the stampede without paying.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.623,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "nicknamed",
+      "before": "the",
+      "at": 2.73,
+      "was": 0.18,
+      "words": [
+       [
+        "nicknamed",
+        2.18,
+        2.56
+       ],
+       [
+        "the",
+        2.56,
+        2.98
+       ],
+       [
+        "scotsmans",
+        2.98,
+        3.62
+       ],
+       [
+        "grandstand",
+        3.62,
+        4.14
+       ]
+      ]
+     },
+     {
+      "after": "folks",
+      "before": "who",
+      "at": 6.85,
+      "was": 0.28,
+      "words": [
+       [
+        "folks",
+        6.18,
+        6.64
+       ],
+       [
+        "who",
+        6.64,
+        7.2
+       ],
+       [
+        "watch",
+        7.2,
+        7.42
+       ],
+       [
+        "the",
+        7.42,
+        7.64
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Today, it's still a popular spot to watch the Stampede fireworks, with some of the best skyline views in the city.",
+    "said": "Today, it's still a popular spot to watch the Stampede fireworks, with some of the best skyline views in the city.",
+    "heard": "Today, it's still a popular spot to watch the stampede fireworks, with some of the best skyline views in the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.464,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Fraser, or free seats?",
+    "said": "Fraser, or free seats?",
+    "heard": "Fraser, or free seats.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.579,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Which story do you believe? Drop your thoughts below.",
+    "said": "Which story do you believe? Drop your thoughts below.",
+    "heard": "Which story do you believe? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.323,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -6601,7 +6601,8 @@
      "instagram": "https://www.instagram.com/reel/Dgd9JLtgj9z/",
      "youtube": "https://www.youtube.com/shorts/uDTPjuiQWtQ"
     },
-    "confirmed_by": "2026-12-03 NOSTALGIA run"
+    "confirmed_by": "2026-12-03 NOSTALGIA run",
+    "confirmed": "2026-12-03 FLAGSHIP run"
    }
   ],
   "status": "done"
@@ -6809,6 +6810,129 @@
     "videoThumbnailUrl": "accepted"
    }
   ],
+  "status": "done"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "The Stampede's Free Seat: Why Is It Called Scotsman's Hill? (Calgary Insight Origins)",
+  "topic_used": "Scotsman's Hill in Ramsay: the free view of the Stampede since its early days, the glacial-age bank, the quarry at its foot, and the two unproven stories behind the name (Angus Fraser vs the 'Scotsman's Grandstand' free watchers)",
+  "changed_from_calendar": null,
+  "angle_note": "Name origin told as two hedged stories (source: 'It is not known whether...'); auditor round 1 required the hedge on the nickname story and on the glacial formation; title changed from 'How ... Got Its Name' to 'Why Is It Called ...?'. Buffalo-jump story cut (no archaeological evidence per the Heritage report).",
+  "central_figure": "first Stampede 1912; bank and valley believed formed about 12,000 years ago; Fraser homestead from 1881; quarry c. 1894",
+  "sources": [
+   "https://www.heritagecalgary.ca/s/Ramsay-historical-context-paper.pdf",
+   "https://www.heritagecalgary.ca/s/Ramsay-Walking-Tour-Web-m3gk.pdf",
+   "https://www.heritageinspiresyyc.org/heritage-places/communities-ramsay",
+   "https://pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=13131",
+   "https://dailyhive.com/calgary/where-watch-calgary-stampede-fireworks",
+   "https://ceas.omeka.net/items/show/18387",
+   "https://www.openstreetmap.org/node/4365625291",
+   "https://data.calgary.ca/d/surr-xmvs"
+  ],
+  "length_s": {
+   "short": 58.1,
+   "wide": 81.3
+  },
+  "video_path": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-FLAGSHIP/scotsmans-hill-free-seat-short.mp4",
+   "wide": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-FLAGSHIP/scotsmans-hill-free-seat-youtube.mp4",
+   "thumb": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-FLAGSHIP/scotsmans-hill-free-seat-thumb.jpg",
+   "thumb_yt": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-FLAGSHIP/scotsmans-hill-free-seat-thumb-yt.jpg"
+  },
+  "package": "packages/2026-12-03-FLAGSHIP-scotsmans-hill-free-seat.md",
+  "production": "production/2026-12-03-FLAGSHIP/",
+  "identity": "storyteller lead + data-explainer stamps/counter + civic-analyst document cards; motion engine 3D night view from the hill (real OSM footprints/heights), top-down map dive with the real Ramsay boundary, sightline, cross-section cutaway (glacial lake draining, quarry blocks), drawn fireworks (labelled illustration)",
+  "library": "select_assets.py run (production/.../library_brief.plan.json): picks were the OSM 3D downtown, Calgary night environment and documentary bed; the engine's own OSM buildings and 'story' bed were used for the same roles",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 18,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-03-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 13,
+   "asr_mean": 0.998,
+   "lines_checked": 0,
+   "pauses_closed": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (12 items), see production/2026-12-03-FLAGSHIP/qc.md",
+   "loudness": {
+    "short": -14.5,
+    "wide": -14.5
+   }
+  },
+  "link": "https://calgaryinsight.ca/visit/explore/ (utm per platform, campaign scotsmans-hill-free-seat)",
+  "link_check": "Not fetched (WebFetch to calgaryinsight.ca is refused by the unattended permission gate, as in earlier runs); page confirmed from the site generator on main: web/explore.py lists Scotsman's Hill (id 'scotsmans', osm node/4365625291) on /visit/explore/.",
+  "facebook_rule": "Hassan, Dec 1, 2026: Facebook gets only the vertical Reel; widescreen film to YouTube only; no teaser, no pending_link.",
+  "posted": [
+   {
+    "metricool_id": 452949867,
+    "previous_metricool_id": 452948505,
+    "uuid": "-6527049469680792465",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6527049469680792465",
+    "providers": [
+     "instagram REEL"
+    ],
+    "file": "short",
+    "publish_at": "2026-12-03T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 452948767,
+    "uuid": "4873457048799167651",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4873457048799167651",
+    "providers": [
+     "facebook REEL"
+    ],
+    "file": "short",
+    "publish_at": "2026-12-03T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 452948809,
+    "uuid": "-1614343029016804562",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1614343029016804562",
+    "providers": [
+     "youtube video"
+    ],
+    "file": "wide",
+    "publish_at": "2026-12-03T17:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 452949890,
+    "uuid": "5787983424845137475",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5787983424845137475",
+    "providers": [
+     "youtube short"
+    ],
+    "file": "short",
+    "publish_at": "2026-12-06T11:00 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "youtube_deferred": "daily cap of 4 YouTube uploads: Dec 3 already had Origins Part 2 (10:00), Hassan's electoral-map Part 3 Short (12:30) and Remember This (14:00), plus this film (17:30, full-length has priority); Dec 4 and Dec 5 are near the cap, Dec 6 had no YouTube posts"
+   }
+  ],
+  "notes": "Post A was first created as Instagram + YouTube Short at 12:30 (id 452948505); YouTube was then removed (updated to id 452949867, Instagram only) to keep Dec 3 at 4 YouTube uploads, and the Short's YouTube copy was scheduled on its own for Sun Dec 6 11:00. Today's YouTube uploads: 4 (10:00 Origins Part 2, 12:30 Hassan's electoral map Part 3, 14:00 Remember This, 17:30 this film), so the PM fun fact's YouTube copy should be deferred by its run. Facebook today: 10:00, 11:00, 12:30 (this Reel), 14:00, 18:30 (Hassan's electoral map Part 3).",
   "status": "done"
  }
 ]
