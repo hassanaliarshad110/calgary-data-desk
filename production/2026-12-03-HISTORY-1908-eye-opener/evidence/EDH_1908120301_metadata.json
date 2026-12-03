@@ -1,0 +1,64 @@
+{"alternate_locations":{"servers":[{"server":"dn720907.ca.archive.org","dir":"/0/items/EDH_1908120301"}],"workable":[{"server":"dn720907.ca.archive.org","dir":"/0/items/EDH_1908120301"}]},"created":1796303016,"d1":"ia600406.us.archive.org","d2":"ia800406.us.archive.org","dir":"/32/items/EDH_1908120301","files":[{"name":"1908120301.xml","source":"original","mtime":"1720516483","size":"23390","md5":"993b60a780e3c77ce282e2f418b8c92f","crc32":"9ebcaf57","sha1":"442a51337198fe25189b9fe5e4b836fa009d347c","format":"Metadata"},{"name":"EDH-new.xml","source":"original","mtime":"1720516486","size":"5777","md5":"704008e0e82625217920f606ddc11fd0","crc32":"d0fc0fb7","sha1":"5b5487ad137b0b964b891e0955bd276c510632f4","format":"Metadata"},{"name":"EDH_1908120301.pdf","source":"derivative","pdf_module_version":"0.0.25","pdf_degraded":"invalid-jp2-headers","format":"Text PDF","original":"EDH_1908120301_page_numbers.json","mtime":"1720521359","size":"11012489","md5":"6b3732e8e435bf20643a1185c6d9c1ab","crc32":"86eba391","sha1":"89833ea42d6625ff18596c068120b8e9d24fbb99"},{"name":"EDH_1908120301_archive.torrent","source":"metadata","btih":"6b4977c5032c635f1bf94fad585b5df15edcac91","mtime":"1750450070","size":"7061","md5":"52e017ef446fb4e61f853dae9e4147c1","crc32":"949d4d39","sha1":"fdca614f94b96136a215eab08ed4ae239029ae01","format":"Archive BitTorrent"},{"name":"EDH_1908120301_chocr.html.gz","source":"derivative","ocr":"tesseract 5.3.0-6-g76ae","ocr_parameters":"lang-eng;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu","ocr_module_version":"0.0.21","ocr_detected_script":"Cyrillic","ocr_detected_script_conf":"0.5627","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"chOCR","original":"EDH_1908120301_jp2.zip","mtime":"1720518354","size":"3258234","md5":"40e68004473c7cc3a443df7686355a2a","crc32":"24376ad4","sha1":"a314be8c0a90eacff04501684aa7718f4a6b96ec"},{"name":"EDH_1908120301_djvu.txt","source":"derivative","format":"DjVuTXT","original":"EDH_1908120301_djvu.xml","mtime":"1720520497","size":"223184","md5":"f5ef62f6129ac4094491933cadb1e530","crc32":"0dfd23b9","sha1":"97070928de17177de54a182e405f420cfba65cd0"},{"name":"EDH_1908120301_djvu.xml","source":"derivative","format":"Djvu XML","original":"EDH_1908120301_hocr.html","mtime":"1720519173","size":"3174292","md5":"86ac82374519935c8c6171ba78003653","crc32":"987b2fe8","sha1":"1b15b0f78383d56a1f9e5e106ff08ba8a555554e"},{"name":"EDH_1908120301_files.xml","source":"original","format":"Metadata","md5":"f837a8305b18dd022ddcaca8d7e280c2","summation":"md5"},{"name":"EDH_1908120301_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.3.0","hocr_char_to_word_hocr_version":"1.1.56","ocr_parameters":"lang-eng;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu","ocr_module_version":"0.0.21","ocr_detected_script":"Cyrillic","ocr_detected_script_conf":"0.5627","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"hOCR","original":"EDH_1908120301_chocr.html.gz","mtime":"1720518751","size":"6083132","md5":"2e945af07eac29441d026f799007a245","crc32":"0e197e2e","sha1":"0128e876ff5699d177de0c86208f35dff4cfcd6a"},{"name":"EDH_1908120301_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.1.0","hocr_pageindex_hocr_version":"1.1.56","format":"OCR Page Index","original":"EDH_1908120301_hocr.html","mtime":"1720519434","size":"140","md5":"fddafa1f495b652a5fe028e9ce19b4d5","crc32":"f50825cb","sha1":"9a8f29233309c443e0606bb0218641ec131e59fa"},{"name":"EDH_1908120301_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.2.0","hocr_fts_text_hocr_version":"1.1.56","word_conf_0_10":"2132","word_conf_11_20":"987","word_conf_21_30":"1238","word_conf_31_40":"1432","word_conf_41_50":"1463","word_conf_51_60":"1602","word_conf_61_70":"1905","word_conf_71_80":"2781","word_conf_81_90":"5417","word_conf_91_100":"20265","format":"OCR Search Text","original":"EDH_1908120301_hocr.html","mtime":"1720520449","size":"103661","md5":"8b0c37f78eb32bb01cc48961c77b8848","crc32":"8ce51965","sha1":"ed92cc402c782cbac186d4eafd764248e44aadda"},{"name":"EDH_1908120301_images.zip","source":"original","mtime":"1720516489","size":"25754965","md5":"4a72f87ca623de8dfc8acc46789dd05f","crc32":"23d90b31","sha1":"80b1794e42e25bfdbae1e52a5eb248a2531b12aa","format":"Generic Raw Book Zip","filecount":"8"},{"name":"EDH_1908120301_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"EDH_1908120301_images.zip","mtime":"1720517448","size":"25765904","md5":"8911b57703b5fcbea447c87f0f06f61e","crc32":"bd9d3c59","sha1":"fad1cd8fc172772989beb7804d6e85e1c6c800e0","filecount":"8"},{"name":"EDH_1908120301_meta.sqlite","source":"original","mtime":"1720516505","size":"28672","md5":"99547a635df73ccac1feb501a107a9d8","crc32":"b6c0c288","sha1":"db6925d3d341584d04945b00dd6de84431d25652","format":"Metadata"},{"name":"EDH_1908120301_meta.xml","source":"original","mtime":"1750450067","size":"2281","md5":"e830fce93662346d764ce4d9aefb9df7","crc32":"5872be0a","sha1":"d54e713492514cf927c0a123db6ee0c18f1ea130","format":"Metadata"},{"name":"EDH_1908120301_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.5","hocr_pagenumber_hocr_version":"1.1.54","hocr_pagenumber_confidence":"0","format":"Page Numbers JSON","original":"EDH_1908120301_hocr.html","mtime":"1720520754","size":"1495","md5":"5d39fcfb9327e32dfaa7a512e52a3e8f","crc32":"9ce427f8","sha1":"512b3fbf64300b29640553612e11f7b28808d954"},{"name":"EDH_1908120301_scandata.xml","source":"derivative","format":"Scandata","original":"EDH_1908120301_djvu.xml","mtime":"1720520754","size":"2630","md5":"f818a8553cc33eeba35d6685755df327","crc32":"810809da","sha1":"57e54196e45067f01c882f0e0130534aea3b15bb"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1720521547","size":"16725","md5":"d51027ffa5876687607b7f10fbab8d03","crc32":"0eec9c74","sha1":"755b179f0daff534267b81e172690b89960b080e","format":"Item Tile"},{"name":"articles_1908120301.xml","source":"original","mtime":"1720516473","size":"150132","md5":"048ef191b4b80240b822ee695fa68561","crc32":"79ba3386","sha1":"8dc4583053e5518c6e1eb0dfb0d751a7514878cb","format":"Metadata"}],"files_count":19,"item_last_updated":1750450071,"item_size":75614164,"metadata":{"identifier":"EDH_1908120301","adaptive_ocr":"true","collection":["edmonton-bulletin-newspapers","peel_newspapers","peel","university_of_alberta_libraries","toronto"],"collective_title":"The Edmonton daily bulletin","coverage":"Canada;Alberta;Edmonton","date":"1908-12-03","extent":"3 v. : ill. ; 61 cm.","genre":"Newspaper","issuance":"continuing","language":"English","mediatype":"texts","notes":"Title from caption. -- Daily (except Sunday). Vol. 4, no. 367 (Apr. 8, 1907)-v. 6, no. 164 (Nov. 8, 1915). -- 1909: some issues designated second edition; 1910: some issues designated 5 p.m. edition; 1911-1915: some issues designated morning edition; 1914: some issues designated 5 o'clock edition. -- Issued also as a semi-weekly edition.\n","publisher":"Bulletin Co.]","scanner":"Internet Archive Python library 2.3.0","subject":"Edmonton daily bulletin [1907]","title":"The Edmonton daily bulletin (1908-12-03)","uploader":"digitization.IAscript@ualberta.ca","collection_added":["peel","university_of_alberta_libraries","toronto"],"publicdate":"2024-07-09 09:14:45","addeddate":"2024-07-09 09:14:45","identifier-access":"http://archive.org/details/EDH_1908120301","identifier-ark":"ark:/13960/s28hvbsz7w5","imagecount":"8","ocr":"tesseract 5.3.0-6-g76ae","ocr_parameters":"-l eng","ocr_module_version":"0.0.21","ocr_detected_script":"Cyrillic","ocr_detected_script_conf":"0.5627","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","page_number_confidence":"0","page_number_module_version":"1.0.5","pdf_degraded":"invalid-jp2-headers","pdf_module_version":"0.0.25"},"page_numbers":{
+    "identifier": "EDH_1908120301",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 0,
+    "pages": [
+        {
+            "leafNum": 0,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 1,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 4,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 5,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 6,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 7,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"server":"ia800406.us.archive.org","uniq":211592724,"workable_servers":["ia800406.us.archive.org","ia600406.us.archive.org"]}

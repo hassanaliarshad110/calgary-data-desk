@@ -6599,5 +6599,97 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail",
+  "topic_used": "Edmonton Daily Bulletin, Thu Dec 3, 1908, p. 3, 'Official Notice of Refusal.' (Ottawa, Dec 2): the postal department told postmasters across the Dominion that the Calgary Eye-Opener had been refused the use of the mails. Background: Bob Edwards' Eye Opener, humour and satire; 1908 circulation 18,500 with 4,000 in Toronto (DCB); Edwards ran it until 1922; Bob Edwards School in Calgary today.",
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily)",
+  "page": 3,
+  "year": 1908,
+  "issue_date": "1908-12-03",
+  "archive_id": "EDH_1908120301",
+  "scan_shown": "real page images: page-1 masthead with date line, page-3 notice crop (its own column only; neighbouring burglary and fatal-fire items excluded)",
+  "sources": [
+   "https://archive.org/details/EDH_1908120301",
+   "https://archive.org/metadata/EDH_1908120301",
+   "https://archive.org/download/EDH_1908120301/page/n2_w2400.jpg",
+   "https://www.biographi.ca/en/bio/edwards_robert_chambers_15E.html",
+   "https://www.glenbow.org/wp-content/uploads/2024/10/Edwards_Bob.pdf",
+   "https://archive.macleans.ca/article/1950/2/1/the-eye-opener",
+   "https://bobedwards.cbe.ab.ca/school",
+   "https://en.wikipedia.org/wiki/Bob_Edwards_(satirist)"
+  ],
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-03-HISTORY.md",
+   "note": "R1: C9 'kept publishing until 1922' contradicted by DCB + line 0 dated the refusal to Dec 3 (fixed). R2: only the frame-0 on-screen hook still dated it (fixed to 'reported banned'); the story itself passed, so it went to a third fresh auditor instead of switching to a backup."
+  },
+  "stories_dropped": [
+   "1900 Dec 3 (Edmonton Bulletin): year used Nov 29",
+   "1901, 1902: no Dec 3 issue; next issues garbled or no Calgary story",
+   "Daily Edmonton Bulletin 1903-12-03: Calgary only in passing (partial OCR)",
+   "Daily Edmonton Bulletin 1904-12-03: dry Calgary & Edmonton Railway legal notice",
+   "1905 (Sunday; Dec 4 issue): Calgary Herald reprint on Bow bridge and normal school; not the date, Normal School was the Dec 2 ORIGINS subject",
+   "Edmonton Daily Bulletin 1907-12-03 'Calgary Mayoralty Contest': political, kept as backup"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin 1908-12-03 'C.N.R. Extension to Calgary'",
+   "Edmonton Daily Bulletin 1907-12-03 'Calgary Mayoralty Contest'",
+   "Edmonton Daily Bulletin 1908-12-03 Calgary bowlers / sports notes"
+  ],
+  "length_s": 40.21,
+  "video_path": "studio-videos/2026-12-03-HISTORY-1908-eye-opener/calgary-on-this-day-2026-12-03.mp4",
+  "thumbnail": "studio-videos/2026-12-03-HISTORY-1908-eye-opener/calgary-on-this-day-2026-12-03-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-HISTORY-1908-eye-opener/calgary-on-this-day-2026-12-03.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-HISTORY-1908-eye-opener/calgary-on-this-day-2026-12-03-thumb.jpg"
+  },
+  "package": "packages/2026-12-03-HISTORY-1908-eye-opener.md",
+  "scene": "production/2026-12-03-HISTORY-1908-eye-opener/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings, sepia film, B&W envelope/REFUSED-stamp hook) + Civic word highlights on the scan + Explainer counter, schematic map line, timeline",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (Actions run for commit be60410)",
+   "asr_mean_acc": 0.98,
+   "check_lines": [
+    "line 3: listen-back wrote 18,500 and 4,000 as digits (scoring artefact; words heard correctly)"
+   ],
+   "pauses_closed": [],
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box waltz in F, crackle, projector hum; -14.1 LUFS"
+  },
+  "link": "https://calgaryinsight.ca/city-stories/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and the busiest scenes; caption overlaps fixed and re-checked)",
+   "final": "pass (contact sheet from the MP4)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "status": "scheduled",
+  "providers": [
+   "instagram REEL",
+   "facebook REEL"
+  ],
+  "posted": [
+   {
+    "metricool_id": 452561832,
+    "uuid": "1553867107632105230",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1553867107632105230",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-03T11:00 America/Edmonton",
+    "status": "scheduled",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ]
  }
 ]

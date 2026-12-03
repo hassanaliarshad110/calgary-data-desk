@@ -1,0 +1,158 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [
+    3
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.98
+  }
+ },
+ "lexicon_entries": 86,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh eight, a Calgary newspaper was reported banned from the mail.",
+    "said": "On this day in nineteen oh eight, a Calgary newspaper was reported banned from the mail.",
+    "heard": "On this day in 1908, a Calgary newspaper was reported banned from the mail.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.696,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and eighteen years ago today, the Edmonton Bulletin carried the notice from Ottawa.",
+    "said": "A hundred and eighteen years ago today, the Edmonton Bulletin carried the notice from Ottawa.",
+    "heard": "A hundred and eighteen years ago today, the Edmonton Bulletin carried the notice from Ottawa.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.229,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The banned paper was the Calgary Eye Opener, famous for Bob Edwards' humour and satire.",
+    "said": "The banned paper was the Calgary Eye Opener, famous for Bob Edwards' humour and satire.",
+    "heard": "The band paper was the Calgary Eye Opener, famous for Bob Edward's humor and satire.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.931,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "That year, it had a circulation of eighteen thousand five hundred, with four thousand sold in Toronto.",
+    "said": "That year, it had a circulation of eighteen thousand five hundred, with four thousand sold in Toronto.",
+    "heard": "That year, it had a circulation of 18,500, with 4,000 sold in Toronto.",
+    "acc": 0.882,
+    "mismatches": [
+     "thousand->(missing)",
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.882
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.882
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.882
+     }
+    ],
+    "dur": 7.083,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "Bob Edwards ran it until nineteen twenty-two, and today a Calgary school carries his name.",
+    "said": "Bob Edwards ran it until nineteen twenty-two, and today a Calgary school carries his name.",
+    "heard": "Bob Edwards ran it until 1922, and today a Calgary school carries his name.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.421,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Would you have read the Eye Opener? Yes or no?",
+    "said": "Would you have read the Eye Opener? Yes or no?",
+    "heard": "Would you have read the eye opener? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.899,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

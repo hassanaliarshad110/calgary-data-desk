@@ -121,6 +121,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · (scheduled, not published yet: 11:00, Metricool 452561832)
 - [ ] 2026-12-02 · On this day in Calgary, 1909: Calgary's top society event was a horse show · Facebook: [reel](https://facebook.com/reel/1630875265018244) · Instagram: [reel](https://www.instagram.com/reel/DgdqxihBWS5/)
 
 - [ ] 2026-11-29 · Nov 29, 1900: Skates… then straw hats? (posted as Today in Calgary History) · Facebook: [reel](see log.json)
