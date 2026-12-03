@@ -25,15 +25,6 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary link check block (2026-12-03 HISTORY stage 3) ---
-aw = os.path.join(out, 'links'); os.makedirs(aw, exist_ok=True); res = {}
-for u in ['https://calgaryinsight.ca/city-stories/', 'https://calgaryinsight.ca/visit/downtown/', 'https://calgaryinsight.ca/visit/explore/', 'https://calgaryinsight.ca/']:
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60); b = r.read().decode('utf-8', 'replace')
-        t = re.search(r'<title>(.*?)</title>', b, re.S); res[u] = {'status': r.status, 'final': r.geturl(), 'title': t.group(1).strip() if t else None, 'len': len(b), 'h1': re.findall(r'<h1[^>]*>(.*?)</h1>', b, re.S)[:3]}
-    except Exception as e: res[u] = {'err': repr(e)}
-json.dump(res, open(os.path.join(aw, 'links.json'), 'w'), indent=1); print(res); sys.exit(0)
-# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})

@@ -1,10 +1,18 @@
 {
  "v": [
-  "The lions on Centre Street Bridge aren't the originals.",
-  "A stonemason working for the City modelled them on London's Trafalgar Square lions.",
-  "They stood guard until nineteen ninety-nine, too cracked to go back.",
-  "Today's lions are copies of the best-preserved one, which now sits at City Hall.",
-  "Another original watches from Rotary Park.",
-  "Did you know? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh eight, a Calgary newspaper was reported banned from the mail.",
+  "A hundred and eighteen years ago today, the Edmonton Bulletin carried the notice from Ottawa.",
+  "The banned paper was the Calgary Eye Opener, famous for Bob Edwards' humour and satire.",
+  "That year, it had a circulation of eighteen thousand five hundred, with four thousand sold in Toronto.",
+  "Bob Edwards ran it until nineteen twenty-two, and today a Calgary school carries his name.",
+  "Would you have read the Eye Opener? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
