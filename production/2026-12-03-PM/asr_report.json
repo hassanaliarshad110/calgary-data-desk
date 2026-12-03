@@ -1,0 +1,126 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary lake used to be prairie.",
+    "said": "This Calgary lake used to be prairie.",
+    "heard": "This Calgary lake used to be prairie.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.877,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Lake Bonavista is human-made. It was finished in nineteen sixty-eight.",
+    "said": "Lake Bonavista is human-made. It was finished in nineteen sixty-eight.",
+    "heard": "Lake Bonavista is human-made. It was finished in 1968.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.332,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It was Calgary's first lake community, and Canada's first built around a man-made lake.",
+    "said": "It was Calgary's first lake community, and Canada's first built around a man-made lake.",
+    "heard": "It was Calgary's first lake community, and Canada's first built around a man-made lake.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.821,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The story goes it was dug without all the permits, and filled with water from nearby Fish Creek.",
+    "said": "The story goes it was dug without all the permits, and filled with water from nearby Fish Creek.",
+    "heard": "The story goes it was dug without all the permits and filled with water from nearby Fish Creek.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.184,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know? Yes or no? Drop your thoughts below.",
+    "said": "Did you know? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.149,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

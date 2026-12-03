@@ -34,7 +34,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-27 · Built to Stay Empty: Calgary's Flood Defences Since 2013 · YouTube: [Short](https://www.youtube.com/shorts/UjnLqWdNr5Y) / [film](https://www.youtube.com/watch?v=0alFTGcngJc) · Instagram: [reel](https://www.instagram.com/reel/DgQVKaBKdLD/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1407792627825134)
 - [ ] 2026-11-29 · What's Left of Calgary's 1988 Winter Olympics · YouTube: [Short](https://www.youtube.com/shorts/nq-Rwy9P2GA) / [film](https://www.youtube.com/watch?v=j_bezCeiyXY) · Instagram: [reel](https://www.instagram.com/reel/DgVeq9_uVh-/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1964594961569089) / [teaser reel](https://facebook.com/reel/2074058369778471)
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · YouTube: [Short](https://www.youtube.com/shorts/VJlCZPs54Ng) / [film](https://www.youtube.com/watch?v=iF7JfL1pDHY) · Facebook: [reel](https://facebook.com/reel/1166163365998057) · Instagram: [reel](https://www.instagram.com/reel/DgaoWcIP9hO/)
-- [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: Short (scheduled Dec 6 11:00, not published yet) / film (scheduled 17:30, not published yet) · Facebook: reel (scheduled 12:30, not published yet) · Instagram: reel (scheduled 12:30, not published yet)
+- [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: Short (scheduled Dec 6 11:00, not published yet) / film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
@@ -71,6 +71,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-30 · Before It Was Little Italy, Calgary's Bridgeland Was Germantown · YouTube: [Short](https://www.youtube.com/shorts/Er9brEuzzkM) · Facebook: [reel](https://facebook.com/reel/1938077323829498) · Instagram: [reel](https://www.instagram.com/reel/DgYstGPtz7j/)
 - [ ] 2026-12-01 · This Calgary Neighbourhood Was Once a French Village · YouTube: [Short](https://www.youtube.com/shorts/mjROJsXmge8) · Facebook: [reel](https://facebook.com/reel/40283976764581362) · Instagram: [reel](https://www.instagram.com/reel/DgbYWShKFIG/)
 - [ ] 2026-12-02 · The Lions on Calgary's Centre Street Bridge Aren't the Originals · YouTube: [Short](https://www.youtube.com/shorts/uDTPjuiQWtQ) · Facebook: [reel](https://facebook.com/reel/1695732658625854)
+- [ ] 2026-12-03 · This Calgary Lake Used to Be Prairie (Lake Bonavista) · (scheduled, not published yet: Instagram Reel, Facebook Reel, YouTube Short at 19:45, Metricool 453372729)
 
 ## Calgary News Explained
 
@@ -122,7 +123,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · (scheduled, not published yet: 11:00, Metricool 452561832)
+- [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · Facebook: [reel](https://facebook.com/reel/1223303186943462) · Instagram: [reel](https://www.instagram.com/reel/Dgfoif7hhtk/)
 - [ ] 2026-12-02 · On this day in Calgary, 1909: Calgary's top society event was a horse show · Facebook: [reel](https://facebook.com/reel/1630875265018244) · Instagram: [reel](https://www.instagram.com/reel/DgdqxihBWS5/)
 
 - [ ] 2026-11-29 · Nov 29, 1900: Skates… then straw hats? (posted as Today in Calgary History) · Facebook: [reel](see log.json)
@@ -138,5 +139,5 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 
-- [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · (scheduled, not published yet: Instagram Reel, Facebook Reel, YouTube Short at 14:00)
+- [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
 

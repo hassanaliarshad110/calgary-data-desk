@@ -6679,7 +6679,7 @@
    "loudness_lufs": -14.1,
    "scores": "all 2 except sound 1 (no human listen)"
   },
-  "status": "scheduled",
+  "status": "done",
   "providers": [
    "instagram REEL",
    "facebook REEL"
@@ -6694,8 +6694,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-03T11:00 America/Edmonton",
-    "status": "scheduled",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1223303186943462",
+     "instagram": "https://www.instagram.com/reel/Dgfoif7hhtk/"
+    },
+    "confirmed_by": "2026-12-03 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -6819,9 +6824,15 @@
      "youtube"
     ],
     "publish_at": "2026-12-03T14:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
-    "videoThumbnailUrl": "accepted"
+    "videoThumbnailUrl": "accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1635362615007756",
+     "instagram": "https://www.instagram.com/reel/Dgf84tcJIPI/",
+     "youtube": "https://www.youtube.com/shorts/F04DRR6pLRM"
+    },
+    "confirmed_by": "2026-12-03 PM run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -6903,9 +6914,13 @@
     ],
     "file": "short",
     "publish_at": "2026-12-03T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgfyCYvBHMt/"
+    },
+    "confirmed_by": "2026-12-03 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 452948767,
@@ -6916,9 +6931,13 @@
     ],
     "file": "short",
     "publish_at": "2026-12-03T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2902813843421931"
+    },
+    "confirmed_by": "2026-12-03 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 452948809,
@@ -6947,6 +6966,67 @@
    }
   ],
   "notes": "Post A was first created as Instagram + YouTube Short at 12:30 (id 452948505); YouTube was then removed (updated to id 452949867, Instagram only) to keep Dec 3 at 4 YouTube uploads, and the Short's YouTube copy was scheduled on its own for Sun Dec 6 11:00. Today's YouTube uploads: 4 (10:00 Origins Part 2, 12:30 Hassan's electoral map Part 3, 14:00 Remember This, 17:30 this film), so the PM fun fact's YouTube copy should be deferred by its run. Facebook today: 10:00, 11:00, 12:30 (this Reel), 14:00, 18:30 (Hassan's electoral map Part 3).",
+  "status": "done"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary lake used to be prairie",
+  "topic_used": "Lake Bonavista: the lake is human-made on former prairie (Avenue Calgary 2022 quote: 'What used to be prairies in the 1960s'); completed/finished in 1968 (CREB 2020, CREB 2017 'by Keith Construction'); Calgary's first lake community (CREB 2017, Avenue 'original lake community'); Canada's first development built around a manmade lake (CREB 2017; CREB 2020 'first manmade residential lake in Canada'); 'the story goes' it was dug without all the necessary permits and filled without permission with water diverted from nearby Fish Creek (CREB 2020, told as a story)",
+  "changed_from_calendar": null,
+  "central_figure": "1968 (lake finished)",
+  "sources": [
+   "https://www.creb.com/News/CREBNow/2017/June/the_good_life_by_the_lakeside/",
+   "https://creb.com/News/CREBNow/five-things-you-might-not-know-about-calgary-and-area-lakes",
+   "https://avenuecalgary.com/calgarys-best-neighbourhoods-2022/best-lake-community",
+   "https://en.wikipedia.org/wiki/Lake_Bonavista,_Calgary",
+   "https://data.calgary.ca/d/surr-xmvs"
+  ],
+  "length_s": 22.1,
+  "video_path": "studio-videos/2026-12-03-PM/lake-bonavista.mp4",
+  "thumbnail_path": "studio-videos/2026-12-03-PM/lake-bonavista-thumb.jpg",
+  "package": "packages/2026-12-03-PM-lake-bonavista-man-made.md",
+  "production": "production/2026-12-03-PM/ (scene.js, cues.json, durs.json, asr_report.json, phonemes.json)",
+  "identity": "Data Explainer lead (kinetic hook, year counter, stamps, chips) + Storyteller 3D map dive onto the City's Lake Bonavista boundary + Civic before/after wipe (prairie -> lake) + top-down real map with Fish Creek flow",
+  "link": "https://calgaryinsight.ca/communities/lake-bonavista/?utm_source=facebook&utm_medium=social&utm_campaign=lake-bonavista-man-made",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/seo_pages.py writes communities/<slug>/ for every City community; slug('LAKE BONAVISTA') = lake-bonavista)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-03-PM.md",
+   "note": "round 1 not approved: stamp 'NO PERMITS?' overstated 'without all the necessary permits' -> 'NOT ALL PERMITS?'; round 2 approved, no flags"
+  },
+  "asr": {
+   "mean_acc": 1.0,
+   "lines": 5,
+   "check": [],
+   "pauses_closed": []
+  },
+  "qc": {
+   "stills": "pass (fixed: prairie->lake wipe was only 0.7 s, hook map shortened to 1.1 s; Fish Creek flow redrawn as a ground line with moving dots and the camera moved south so the creek clears the captions; NOT ALL PERMITS? stamp moved to the top band; small wipe label chips removed)",
+   "final": "pass (contact sheet + frames 0/0.5/1/1.5/18/21.9 s; 22.1 s; -14.5 LUFS; 5.0 MB; 1080x1920 30 fps; captions == narration word for word; no end card; hook word on screen at frame 0 over a moving map dive; closing question on screen ~4.85 s because the voiced closing line itself is 4.15 s, held 0.7 s after the voice)",
+   "scores": "hook 2, motion explains 2, text size 2, map accuracy/credit 2, sound mix 2, captions 2, ending 1 (slightly over 4 s), thumbnail 2; no 0"
+  },
+  "posting_time_note": "18:30 was taken by the electoral-map Part 3 post (Facebook + Instagram); section 7 fallback -> 19:45 (>= 60 min from 18:30; 19:45 rather than 19:30 keeps the YouTube 24-hour count at 8 by excluding Dec 2 19:30)",
+  "posted": [
+   {
+    "metricool_id": 453372729,
+    "uuid": "-8931047812420120614",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8931047812420120614",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-03T19:45 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
   "status": "done"
  }
 ]
