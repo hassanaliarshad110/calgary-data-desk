@@ -1,0 +1,69 @@
+# Cricket Kahani — 1877 aur 1977: 100 saal baad bhi wahi 45 run
+
+English title: 1877 and 1977: the same result, 100 years apart
+
+Series: Origin Story · Short · voice hi-IN-MadhurNeural +15% (edge-tts) · vertical 1080x1920 · target 30–60 s · calendar date 2026-12-03
+
+## s0
+
+सौ साल का फ़ासला, दो टेस्ट, और नतीजा बिल्कुल एक जैसा!
+
+*100 saal ka faasla, 2 Test, aur nateeja bilkul ek jaisa!*
+
+EN: A hundred years apart, two Tests, and exactly the same result.
+
+## s1
+
+मार्च अठारह सौ सतहत्तर, मेलबर्न। ऑस्ट्रेलिया बनाम इंग्लैंड, जिसे आज पहला टेस्ट माना जाता है।
+
+*March 1877, Melbourne. Australia banaam England, jise aaj pehla Test maana jaata hai.*
+
+EN: March 1877, Melbourne. Australia v England: the match now recognised as the first Test.
+
+## s2
+
+चार्ल्स बैनरमैन ने एक सौ पैंसठ रन बनाए, टेस्ट का पहला शतक। फिर उँगली पर गेंद लगी, और रिटायर हर्ट।
+
+*Charles Bannerman ne 165 run banaye: Test ka pehla shatak. Phir ungli par gend lagi, aur retired hurt.*
+
+EN: Charles Bannerman made 165, the first Test hundred. Then a ball split his finger and he retired hurt.
+
+## s3
+
+इंग्लैंड को चाहिए थे एक सौ चौवन, पर टीम एक सौ आठ पर आउट। ऑस्ट्रेलिया पैंतालीस रन से जीता।
+
+*England ko chahiye the 154, par team 108 par out. Australia 45 run se jeeta.*
+
+EN: England needed 154 to win, but were all out for 108. Australia won by 45 runs.
+
+## s4
+
+सौ साल बाद, मार्च उन्नीस सौ सतहत्तर। वही मैदान, वही टीमें: सेंटेनरी टेस्ट।
+
+*100 saal baad, March 1977. Wahi maidan, wahi teamein: Centenary Test.*
+
+EN: A hundred years later, March 1977. The same ground, the same two teams: the Centenary Test.
+
+## s5
+
+टारगेट चार सौ तिरसठ। डेरेक रैंडल ने एक सौ चौहत्तर रन बनाए, पर डेनिस लिली ने मैच में ग्यारह विकेट लिए।
+
+*Target 463. Derek Randall ne 174 run banaye, par Dennis Lillee ne match mein 11 wicket liye.*
+
+EN: The target: 463. Derek Randall made 174, but Dennis Lillee took 11 wickets in the match.
+
+## s6
+
+इंग्लैंड चार सौ सत्रह पर आउट। ऑस्ट्रेलिया फिर जीता, फिर ठीक पैंतालीस रन से!
+
+*England 417 par out. Australia phir jeeta, phir theek 45 run se!*
+
+EN: England were all out for 417. Australia won again, and again by exactly 45 runs.
+
+## s7
+
+दो हज़ार सत्ताईस में इसी मैदान पर डेढ़ सौ साल का टेस्ट है। इस बार फ़र्क़ कितना? कमेंट में बताइए। अगली कहानी, जॉन्टी रोड्स की उड़ान। फ़ॉलो कीजिए!
+
+*2027 mein isi maidan par 150 saal ka Test hai. Is baar farq kitna? Comment mein bataiye. Agli kahani: Jonty Rhodes ki udaan. Follow kijiye!*
+
+EN: In 2027 the same ground hosts the 150th Anniversary Test. What will the margin be this time? Tell us in the comments. Next: the flight of Jonty Rhodes. Follow for more.
