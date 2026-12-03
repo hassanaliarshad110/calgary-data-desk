@@ -1,0 +1,15 @@
+| # | Claim | Source URL |
+|---|---|---|
+| 1 | Hook: in his house in Baghdad "sessions were held and scholars of different sects attended"; he debated Mu'tazilites, Zaydis, Isma'ilis and others | https://en.wikishia.net/view/Al-Mufid |
+| 2 | Name Muhammad b. Muhammad b. al-Nu'man, known as al-Shaykh al-Mufid; born Dhu l-Qa'da 11, 336/948 or 338/950 in 'Ukbara, "a small town to the north of Baghdad"; father a teacher, hence "Ibn al-Mu'allim (son of teacher)" | https://en.wikishia.net/view/Al-Mufid ; https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 3 | "migrated with his father to Baghdad, where the Shia Buwayhids were ruling" | https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 4 | Teachers: al-Shaykh al-Saduq, Ibn Qulawayh, Ibn al-Junayd al-Iskafi among his greatest teachers; per A'yan al-Shi'a "He studied with 56 teachers" | https://en.wikishia.net/view/Al-Mufid |
+| 5 | After he won a debate with (the Mu'tazili) 'Ali b. 'Isa al-Rummani, al-Rummani in a letter titled him "al-Mufid"; per Ibn Shahr Ashub the name was given by Imam Muhammad al-Mahdi (a) | https://en.wikishia.net/view/Al-Mufid ; https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 6 | Ibn al-Nadim (contemporary, knew him personally), al-Fihrist: "Abu 'Abd Allah has become the leader of Shi'a theologians in our time" | https://en.wikishia.net/view/Al-Mufid ; https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 7 | "he was exiled from Baghdad three times" (392/393, 398, 409 AH) | https://en.wikishia.net/view/Al-Mufid |
+| 8 | Ibn Abi l-Hadid (Sharh Nahj al-balagha, vol. 1 p. 41) reports al-Mufid dreamt Lady Fatima (a) came with Hasan (a) and Husayn (a) and said "Teach these two boys"; next day "Fatima the daughter of Nasir" brought her sons al-Sharif al-Radi and al-Sharif al-Murtada: "These are my sons; I have brought them to you so that you can teach them jurisprudence"; "Al-Mufid wept" | https://en.wikishia.net/view/Al-Sharif_al-Radi ; https://ijtihadnet.com/?p=4809 |
+| 9 | Students: al-Sharif al-Murtada, al-Sharif al-Radi, al-Shaykh al-Tusi, al-Najashi | https://en.wikishia.net/view/Al-Mufid |
+| 10 | Works: al-Najashi counts 175 books and treatises; al-Tusi "about 200"; al-Irshad (biography of the Imams), al-Muqni'a (jurisprudence) | https://en.wikishia.net/view/Al-Mufid ; https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 11 | Died eve of Friday, Ramadan 3, 413; "His student al-Sharif al-Murtada led his funeral prayer, in the presence of nearly eighty thousand people"; al-Tusi (al-Fihrist): "both friends and foes wept" | https://en.wikishia.net/view/Al-Mufid ; https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid |
+| 12 | Buried in his own house (two years), then moved to al-Kadhimiya next to his teacher Ibn Qulawayh; grave near the feet of Imam Musa al-Kazim (a) and Imam Muhammad al-Jawad (a) | https://en.wikipedia.org/wiki/Al-Shaykh_al-Mufid ; https://en.wikishia.net/view/Al-Mufid |
+| 13 | Tomorrow's teaser (calendar Topic 1 for 4 Dec): the Goharshad Mosque beside the Imam Reza (a) shrine in Mashhad, built by Queen Goharshad | https://en.wikipedia.org/wiki/Goharshad_Mosque |
