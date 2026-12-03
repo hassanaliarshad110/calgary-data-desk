@@ -25,38 +25,14 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary archive fetch block (2026-12-03 HISTORY stage 2: page images) ---
-import concurrent.futures as cf, gzip
-def _get(u, t=120):
-    for _ in range(3):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (calgaryinsight research)'}), timeout=t)
-            return r.read()
-        except Exception as e:
-            err = repr(e)
-    return None
-aw = os.path.join(out, 'pages'); os.makedirs(aw, exist_ok=True)
-ID = 'EDH_1908120301'
-log = {}
-m = _get('https://archive.org/metadata/' + ID)
-open(os.path.join(aw, 'metadata.json'), 'wb').write(m or b'')
-try: meta = json.loads(m); n = int(meta['metadata'].get('imagecount', 10)); files = [f['name'] for f in meta['files']]
-except Exception as e: n = 10; files = []; log['meta_err'] = repr(e)
-log['files'] = files
-x = _get('https://archive.org/download/%s/%s_djvu.xml' % (ID, ID), 300)
-if x: open(os.path.join(aw, ID + '_djvu.xml.gz'), 'wb').write(gzip.compress(x))
-log['djvu_xml'] = len(x or b'')
-def page(i):
-    for u in ['https://archive.org/download/%s/page/n%d_w2400.jpg' % (ID, i), 'https://archive.org/download/%s/page/n%d.jpg' % (ID, i),
-              'https://iiif.archive.org/iiif/%s$%d/full/2400,/0/default.jpg' % (ID, i)]:
-        d = _get(u)
-        if d and d[:2] == b'\xff\xd8':
-            open(os.path.join(aw, 'p%02d.jpg' % i), 'wb').write(d); return i, u, len(d)
-    return i, None, 0
-with cf.ThreadPoolExecutor(6) as ex: log['pages'] = list(ex.map(page, range(n)))
-json.dump(log, open(os.path.join(aw, 'log.json'), 'w'), indent=1)
-print('pages done', log['pages'])
-sys.exit(0)
+# --- temporary link check block (2026-12-03 HISTORY stage 3) ---
+aw = os.path.join(out, 'links'); os.makedirs(aw, exist_ok=True); res = {}
+for u in ['https://calgaryinsight.ca/city-stories/', 'https://calgaryinsight.ca/visit/downtown/', 'https://calgaryinsight.ca/visit/explore/', 'https://calgaryinsight.ca/']:
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60); b = r.read().decode('utf-8', 'replace')
+        t = re.search(r'<title>(.*?)</title>', b, re.S); res[u] = {'status': r.status, 'final': r.geturl(), 'title': t.group(1).strip() if t else None, 'len': len(b), 'h1': re.findall(r'<h1[^>]*>(.*?)</h1>', b, re.S)[:3]}
+    except Exception as e: res[u] = {'err': repr(e)}
+json.dump(res, open(os.path.join(aw, 'links.json'), 'w'), indent=1); print(res); sys.exit(0)
 # --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
