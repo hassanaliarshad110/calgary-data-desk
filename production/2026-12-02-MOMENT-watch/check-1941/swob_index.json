@@ -1,0 +1,8 @@
+{
+ "https://dd.weather.gc.ca/today/observations/swob-ml/20261202/CYYC/": "ERR <HTTPError 404: 'Not Found'>",
+ "https://dd.weather.gc.ca/today/observations/swob-ml/20261203/CYYC/": [
+  "2026-12-03-0000-CYYC-MAN-swob.xml",
+  "2026-12-03-0100-CYYC-MAN-swob.xml",
+  "2026-12-03-0113-CYYC-MAN-swob.xml"
+ ]
+}
