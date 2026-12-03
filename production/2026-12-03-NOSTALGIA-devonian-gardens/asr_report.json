@@ -1,0 +1,193 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 86,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary has a garden on top of a mall.",
+    "said": "Calgary has a garden on top of a mall.",
+    "heard": "Calgary has a garden on top of a mall.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.155,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Devonian Gardens opened in nineteen seventy-seven, on the top floor of what is now the Core shopping centre.",
+    "said": "Devonian Gardens opened in nineteen seventy-seven, on the top floor of what is now the Core shopping centre.",
+    "heard": "Devonian Gardens opened in 1977, on the top floor of what is now the core shopping center.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.579
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.571,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Under glass, it covered a full city block.",
+    "said": "Under glass, it covered a full city block.",
+    "heard": "Under glass, it covered a full city block.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.325,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Inside were more than twenty thousand plants, koi ponds, bridges and waterfalls.",
+    "said": "Inside were more than twenty thousand plants, koi ponds, bridges and waterfalls.",
+    "heard": "Inside were more than 20,000 plants, koi ponds, bridges, and waterfalls.",
+    "acc": 0.917,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.917
+     }
+    ],
+    "dur": 4.971,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Even turtles lived there.",
+    "said": "Even turtles lived there.",
+    "heard": "Even turtles lived there.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.493,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Then it closed for four years of renovation, and reopened in twenty twelve.",
+    "said": "Then it closed for four years of renovation, and reopened in twenty twelve.",
+    "heard": "Then it closed for four years of renovation and reopened in 2012.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.288,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "It's still there today, with more than five hundred and fifty trees, fish ponds and a playground.",
+    "said": "It's still there today, with more than five hundred and fifty trees, fish ponds and a playground.",
+    "heard": "It's still there today, with more than 550 trees, fish ponds, and a playground.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.12,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Did you visit as a kid? Yes or no? Drop your memories below.",
+    "said": "Did you visit as a kid? Yes or no? Drop your memories below.",
+    "heard": "Did you visit as a kid? Yes or no? Drop your memories below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.875,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

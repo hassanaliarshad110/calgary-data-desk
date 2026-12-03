@@ -69,7 +69,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-28 · This Calgary Mall Was Once a Drive-In Movie Theatre · YouTube: [Short](https://www.youtube.com/shorts/7cPQKHwpeGM) · Instagram: [reel](https://www.instagram.com/reel/DgTjGT8zOTi/) · Facebook: [reel](https://facebook.com/reel/1355791356572616)
 - [ ] 2026-11-30 · Before It Was Little Italy, Calgary's Bridgeland Was Germantown · YouTube: [Short](https://www.youtube.com/shorts/Er9brEuzzkM) · Facebook: [reel](https://facebook.com/reel/1938077323829498) · Instagram: [reel](https://www.instagram.com/reel/DgYstGPtz7j/)
 - [ ] 2026-12-01 · This Calgary Neighbourhood Was Once a French Village · YouTube: [Short](https://www.youtube.com/shorts/mjROJsXmge8) · Facebook: [reel](https://facebook.com/reel/40283976764581362) · Instagram: [reel](https://www.instagram.com/reel/DgbYWShKFIG/)
-- [ ] 2026-12-02 · The Lions on Calgary's Centre Street Bridge Aren't the Originals · (scheduled for 19:30, not published yet)
+- [ ] 2026-12-02 · The Lions on Calgary's Centre Street Bridge Aren't the Originals · YouTube: [Short](https://www.youtube.com/shorts/uDTPjuiQWtQ) · Facebook: [reel](https://facebook.com/reel/1695732658625854)
 
 ## Calgary News Explained
 
@@ -136,4 +136,6 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Weekly nostalgia series from Dec 3, 2026 (PLAYBOOK section 11).
 
 ### To add
+
+- [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · (scheduled, not published yet: Instagram Reel, Facebook Reel, YouTube Short at 14:00)
 

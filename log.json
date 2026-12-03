@@ -6593,9 +6593,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-02T19:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1695732658625854",
+     "instagram": "https://www.instagram.com/reel/Dgd9JLtgj9z/",
+     "youtube": "https://www.youtube.com/shorts/uDTPjuiQWtQ"
+    },
+    "confirmed_by": "2026-12-03 NOSTALGIA run"
    }
   ],
   "status": "done"
@@ -6721,5 +6727,88 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=3&timeframe=2&submit=Download+Data"
   ],
   "next_check": "16:41"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "NOSTALGIA",
+  "type": "nostalgia",
+  "series": "Remember This, Calgary?",
+  "category": "nostalgia",
+  "episode": 1,
+  "title": "Calgary Had a Garden on Top of a Mall | Remember This, Calgary?",
+  "topic": "Devonian Gardens: the indoor garden on the top floor of TD Square / today's The CORE, opened 1977, closed 2008 for a four-year renovation, reopened 2012; still open today",
+  "topic_used": "Devonian Gardens",
+  "decade": "1970s",
+  "years": "1977 (opened) to 2012 (reopened); THEN -> NOW today",
+  "changed_from_calendar": null,
+  "central_figure": "opened 1977; 20,000+ plants originally; 550+ trees today",
+  "sources": [
+   "https://www.calgary.ca/parks/devonian-gardens/about.html",
+   "https://www.calgary.ca/csps/parks/locations/downtown-parks/devonian-gardens/facility-features-devonian-gardens.html",
+   "https://www.cbc.ca/news/canada/calgary/calgary-s-devonian-gardens-reopen-1.1134432",
+   "https://globalnews.ca/news/260808/devonian-gardens-reopens-after-four-year-closure/",
+   "https://en.wikipedia.org/wiki/Devonian_gardens",
+   "https://en.wikipedia.org/wiki/Toronto-Dominion_Square",
+   "https://en.wikipedia.org/wiki/The_Core_(shopping_centre)"
+  ],
+  "image_rights": "all engine-drawn; map OSM + City of Calgary Open Data (credited); no photos, logos or people",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-03-NOSTALGIA.md",
+   "note": "R1: C9 second source (City About page) didn't support 'reopened 2012'; unsourced '7 Ave' label. Fixed (Wikipedia + Global News; label removed; hook 'had'->'has'; business-name YouTube tag dropped)."
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "lines": 8,
+   "mean_acc": 0.99,
+   "check": [],
+   "pauses_closed": [],
+   "durs": [
+    2.155,
+    6.571,
+    2.325,
+    4.971,
+    1.493,
+    4.288,
+    5.12,
+    4.875
+   ]
+  },
+  "length_s": 35.8,
+  "loudness_lufs": -14.1,
+  "size_mb": 6.9,
+  "video_path": "studio-videos/2026-12-03-NOSTALGIA-devonian-gardens/devonian-gardens.mp4",
+  "thumbnail": "studio-videos/2026-12-03-NOSTALGIA-devonian-gardens/devonian-gardens-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-NOSTALGIA-devonian-gardens/devonian-gardens.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-03-NOSTALGIA-devonian-gardens/devonian-gardens-thumb.jpg"
+  },
+  "identity": "explainer lead + storyteller map dive + THEN->NOW wipe; retro VHS finish; original synth bed",
+  "qc": {
+   "stills": "pass (0.0/0.5/1.0/1.5 s hook frames; busiest scenes S1, S3, S5, S6; closer)",
+   "final": "pass (contact sheet of 8 frames)",
+   "scores": "no zeros; hook text + drawn moving garden at frame 0; captions inside y 1240-1420; no end card; ending = closing line 4.9 s + 1.6 s hold (the spoken question alone is over 4 s)"
+  },
+  "first_comment_link_check": "live fetch of calgaryinsight.ca blocked for this run (fetch permission/proxy); confirmed web/visit/explore/index.html in main source and same link published Dec 2",
+  "posted": [
+   {
+    "metricool_id": 452859375,
+    "uuid": "8544526843818363868",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8544526843818363868",
+    "providers": [
+     "instagram",
+     "facebook",
+     "youtube"
+    ],
+    "publish_at": "2026-12-03T14:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
+    "videoThumbnailUrl": "accepted"
+   }
+  ],
+  "status": "done"
  }
 ]
