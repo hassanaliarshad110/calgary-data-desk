@@ -22,7 +22,14 @@
 },
 {
 "id": "n3",
-"text": "Then plant to animal. Animal to human. Every rise... began with an ending.",
+"text": "Then plant to animal. Animal to human.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n3b",
+"text": "Every rise... began with an ending.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -42,13 +49,6 @@
 "pitch": "-6Hz"
 },
 {
-"id": "n5",
-"text": "The shy kid had to end... so the team captain could begin.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
 "id": "n6",
 "text": "The one who said, I'm bad at maths... had to go before the engineer arrived.",
 "name": "en-US-ChristopherNeural",
@@ -57,21 +57,21 @@
 },
 {
 "id": "n7",
-"text": "And look who speaks these lines in the story. A royal steward who ran from his prince... and hid for ten years.",
+"text": "And who says these lines in the story? A royal steward who ran from his prince... and hid for ten years.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "His friends warned him he'd be put to death. He walked back anyway... and was forgiven.",
+"text": "His friends said the prince was still furious. He went back anyway... owned what he'd done... and was forgiven.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "Sometimes the next version of you... is waiting on the road you ran from.",
+"text": "Sometimes the next version of you... is waiting on the road you've been avoiding.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
