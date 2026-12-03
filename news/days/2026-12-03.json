@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-03",
+ "published_at": "2026-12-03T23:41:24Z",
+ "articles": [
+  {
+   "title": "Calgary Transit asks council for about $150 million more over four years as fares are set to climb",
+   "dek": "Councillors questioned transit officials on Wednesday about a budget request that pairs yearly fare increases with more buses, more operators and more frequent service.",
+   "section": "City Hall",
+   "body": [
+    "Calgary Transit officials spent part of Wednesday, Dec. 2, answering councillors' questions about the transit portion of the City's proposed 2027-2030 budget, on the eighth day of budget deliberations [2]. The request would raise adult fares each year while promising more buses, more staff and more frequent service in return [1][2]. None of the figures has been approved; council is still working through the budget [1][2].",
+    "The proposed budget adds $149.5 million over four years to Calgary Transit's operating budget [2]. Of that, $23 million covers inflation, growth and keeping current service levels, and $62 million is set aside to run buses and trains more often under the RouteAhead strategy [2]. That plan's 10-year goal is service every 10 minutes for at least 15 hours a day, seven days a week [2]. Transit has also asked for 648 new positions over four years, including bus and CTrain operators and mechanics [2].",
+    "On the capital side, Global News reported the four-year budget includes $300 million for new buses, $39.2 million to replace aging 40-foot buses and $235.7 million for new CTrains [2]. LiveWire Calgary reported a one-time $125 million item to replace 40-foot and 60-foot buses and $33.6 million for diesel and articulated bus refurbishment [1]. Transit director Sharon Fleming told council that of 86 buses, 52 are due for replacement and 34 are due for major refurbishment [1]. She said the 10-year capital plan calls for about $230 million a year for maintenance, while current budgets are closer to $184 million [2].",
+    "Fares would rise in each year of the budget. Global News reported the adult fare would go from $4 now to $4.60 by 2030 [2]. LiveWire Calgary reported planned adult single-fare increases of 3.8 per cent in 2027, 10 per cent in 2028 and 3.5 per cent in 2029 [1]. The two reports do not line up exactly, and the final fare schedule will depend on what council approves.",
+    "Ridership was 93 million in 2025, one million fewer than in 2024, according to figures presented to council [2]. Fleming said ridership could eventually rise 15 per cent with better service and safety [2]. She also told councillors, \"We're behind. We have a service gap in the city.\" [1]",
+    "Councillors pressed officials on cost. Ward 10 Coun. Andre Chabot said better cost recovery from fares would reduce the need for operating increases [2]. Ward 13 Coun. Dan McLean asked whether the ongoing $28 million subsidy for the low-income transit pass could be reduced, and Ward 4 Coun. DJ Kelly said the city needs more buses and drivers [1]. Mayor Jeromy Farkas said taxpayers cover about 90 per cent of the low-income pass cost and that he hopes for a partnership with the province; he also said higher fares need to come with matching benefits for riders [1][2]. Transit officials were expected back before council on Thursday [2]."
+   ],
+   "key_facts": [
+    "Proposed operating increase: $149.5 million over four years",
+    "648 new transit positions requested",
+    "Adult fare reported to rise from $4 to $4.60 by 2030",
+    "2025 ridership: 93 million, down 1 million from 2024"
+   ],
+   "topics": [
+    "City Council",
+    "Transit",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Transit bus",
+   "charts": [
+    {
+     "title": "Transit capital items in the proposed four-year budget",
+     "kind": "hbar",
+     "labels": [
+      "New buses",
+      "New CTrains",
+      "Replace aging 40-foot buses"
+     ],
+     "series": [
+      {
+       "name": "Proposed",
+       "values": [
+        300,
+        235.7,
+        39.2
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Higher fares, more buses: Calgary council presses transit budget ask",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/03/higher-fares-more-buses-calgary-council-presses-transit-budget-ask/",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Calgary Transit seeks funding boost as service improvements questioned by council",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12176286/calgary-transit-seeks-funding-boost-as-service-improvements-questioned-by-council/",
+     "published": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-03-calgary-transit-asks-council-for-about-150-million-more-over-four-year",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 478
+  },
+  {
+   "title": "Provincial money could ease Calgary's planned water rate increase after 2027, city official says",
+   "dek": "Residential water rates would rise nearly 75 per cent by 2030 under the proposed budget, but a utility official told council outside funding could lower later years.",
+   "section": "City Hall",
+   "body": [
+    "A City of Calgary water official told council on Wednesday, Dec. 2, that funding from other orders of government could soften a steep rise in water rates planned for the coming four years, though talks are ongoing and nothing is confirmed [1].",
+    "Under the proposed 2027-2030 budget, residential water rates would rise nearly 75 per cent between next year and 2030, and some residents could pay upwards of $90 more a month by the end of the budget cycle [1]. Most councillors endorsed the increase in October, pointing to an aging water system [1]. The rate plan sits within a recommended four-year capital program of $21 billion, which includes $2.3 billion for water and wastewater work [1].",
+    "Michael Thompson, the acting chief operating officer of the City's water utility department, said that if the province provides money, the City could consider lowering rates for 2028 to 2030 [1]. He said this is not guaranteed [1]. He told councillors, \"We're looking for advocacy from other orders of government.\" [1]",
+    "Ward 1 Coun. Kim Tyers said a citizen-led survey in her ward found 75 per cent of respondents disagreed with the rate increase [1]. Tyers has also argued for a zero per cent property tax increase [1]. Ward 10 Coun. Andre Chabot said much of the City's infrastructure is rated poor and that the investment is needed [1].",
+    "The debate comes as Calgary nears the end of a month of Stage 4 water restrictions tied to work on the Bearspaw South Feeder Main, which has ruptured more than once and is one of the projects the City cites as critical [1]. Public hearings on the budget closed on Nov. 30, and councillors are now working through amendments before a final vote [1]."
+   ],
+   "key_facts": [
+    "Residential water rates would rise nearly 75% from 2027 to 2030 under the proposal",
+    "Some households could pay upwards of $90 more a month by 2030",
+    "Provincial funding could lower 2028-30 rates, but is not confirmed",
+    "Water and wastewater capital: $2.3 billion over four years"
+   ],
+   "topics": [
+    "City Council",
+    "Water",
+    "Budget and taxes"
+   ],
+   "image_query": "Glenmore Water Treatment Plant Calgary",
+   "sources": [
+    {
+     "title": "Provincial aid could soften Calgary water rate hike, says official",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/03/provincial-aid-could-soften-calgary-water-rate-hike-says-official/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-03-provincial-money-could-ease-calgary-s-planned-water-rate-increase-afte",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 290
+  },
+  {
+   "title": "Police and fire chiefs defend funding requests in more than seven hours of budget questions",
+   "dek": "Calgary's police chief said response times cannot get worse, while the fire chief outlined plans for 194 new emergency response positions and two new stations.",
+   "section": "City Hall",
+   "body": [
+    "Calgary's police and fire chiefs faced more than seven hours of questions from council on Tuesday, Dec. 1, as councillors worked through the protective services portion of the proposed 2027-2030 budget [1]. All figures discussed are requests; council has not made final decisions [1].",
+    "Calgary Police Service Chief Katie McLellan said leaving a $132-million four-year operating increase and an $80-million capital increase unfunded would strain service [1]. The police budget calls for 309 net new officers [1]. Calgary has 144 police officers per 100,000 residents, compared with a national average of 180, according to figures cited at the meeting [1]. McLellan said average police response time is 12 minutes against a seven-minute target, and told council, \"We cannot go higher than 12 minutes.\" [1] Calgary Police Commission chair Amtul Siddiqui said 89 per cent of the police operating request is for sustaining current service and 75 per cent of the capital cost is for maintenance [1].",
+    "Fire Chief Steve Dongworth presented an operating increase of $43.2 million, of which $41 million is tax-supported, and a four-year capital budget of $291 million [1]. The fire budget includes 194 new emergency response positions and two new stations, Northwest and Glacier Ridge [1]. An initial $25.1-million request that would have funded the Keystone and Rangeview stations, among other items, was cut from the proposal [1]. Mayor Jeromy Farkas asked whether fire coverage of new growth areas on the city's edge was causing response problems [1].",
+    "Ward 13 Coun. Dan McLean questioned the Safer Together package of 23 initiatives, now about $23 million ongoing plus $14 million one-time, down from $38 million proposed in July [1]. Ward 14 Coun. Landon Johnston questioned whether the programs were needed and said they overlap with provincial responsibilities [1]. Ward 8 Coun. Nathan Schmidt said police funding needs scrutiny, and Ward 9 Coun. Harrison Clark said the deficit is a council-wide issue [1].",
+    "The proposed budget includes a 15 per cent property tax increase for a typical single-family home next year [1]. Council continued its deliberations on Wednesday [1]."
+   ],
+   "key_facts": [
+    "Police ask: $132M operating and $80M capital increase over four years",
+    "Police budget calls for 309 net new officers",
+    "Fire: $43.2M operating increase, $291M capital, 194 new positions",
+    "Calgary has 144 officers per 100,000 people vs. 180 nationally"
+   ],
+   "topics": [
+    "City Council",
+    "Public safety",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Police Service headquarters",
+   "charts": [
+    {
+     "title": "Police officers per 100,000 residents",
+     "kind": "bar",
+     "labels": [
+      "Calgary",
+      "National average"
+     ],
+     "series": [
+      {
+       "name": "Officers per 100,000",
+       "values": [
+        144,
+        180
+       ]
+      }
+     ],
+     "unit": "officers",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary police, fire plead their case for more funding",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/01/calgary-police-fire-plead-their-case-for-more-funding/",
+     "published": "2026-12-01"
+    }
+   ],
+   "id": "2026-12-03-police-and-fire-chiefs-defend-funding-requests-in-more-than-seven-hour",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 341
+  },
+  {
+   "title": "Firefighters knock down fire at a North Airways business; no injuries",
+   "dek": "Workers found smoke and flames inside a business in a single-storey commercial building on 23 Street N.E. on Thursday morning.",
+   "section": "Public safety",
+   "body": [
+    "Calgary firefighters were called to a structure fire in the 4200 block of 23 Street N.E., in the North Airways industrial area, at about 7:40 a.m. on Thursday, Dec. 3, the City of Calgary said [1]. Workers had found smoke and fire inside a business and called 911 [1].",
+    "Crews arriving at the scene found a single-storey commercial building with significant smoke coming from a business in a middle unit, and confirmed a working fire [1]. Firefighters made a quick knockdown while other crews checked the roof [1]. A ladder truck was set up to reach the roof and ground ladders were placed around the building [1].",
+    "Firefighters searched the neighbouring units and found no one inside any of the businesses [1]. Alberta Health Services paramedics confirmed no patients were assessed and no injuries were reported [1].",
+    "One of the neighbouring businesses deals in batteries, and crews confirmed the fire did not spread into that unit [1]. Calgary police helped with traffic, while ATCO Gas and Enmax shut off utilities to the building [1].",
+    "A fire investigator went to the scene, and the cause had not been released [1]. The fire department asked anyone with photos or video taken before crews arrived to email piofire@calgary.ca [1]."
+   ],
+   "key_facts": [
+    "Fire reported about 7:40 a.m. Thursday in the 4200 block of 23 Street N.E.",
+    "Quick knockdown; no injuries and no one found inside",
+    "Fire did not spread to a neighbouring battery business",
+    "Cause under investigation"
+   ],
+   "topics": [
+    "Public safety",
+    "Business"
+   ],
+   "image_query": "fire truck Calgary",
+   "communities": [
+    "North Airways"
+   ],
+   "sources": [
+    {
+     "title": "Calgary Fire Department Responds to North Airways Building Fire",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-fire-department-responds-to-north-airways-building-fire/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-03-firefighters-knock-down-fire-at-a-north-airways-business-no-injuries",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 206
+  },
+  {
+   "title": "Calgary-South East MLA Matt Jones resigns his seat in the Alberta legislature",
+   "dek": "The former cabinet minister's departure leaves Calgary-South East without a member and two seats vacant in the legislature.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Matt Jones, the United Conservative Party member for the Calgary-South East electoral division, has resigned his seat in the Alberta legislature, The Canadian Press reported on Thursday, Dec. 3 [1]. Jones announced the decision on social media, saying it came after careful consideration, and thanked his supporters, describing his time serving constituents and the government as a great honour [1].",
+    "Jones has represented Calgary-South East since 2019 [1]. He held several cabinet portfolios under Premier Danielle Smith and former premier Jason Kenney [1]. In May 2026 he stepped down as the minister responsible for hospital and surgical health services after deciding not to run in the next provincial election, which is set for October 2027 [1].",
+    "His resignation leaves two vacancies in the legislature; UCP backbencher Shane Getson left his seat in October [1]. After Jones's departure, the UCP holds 45 seats, the Opposition NDP 39 and the Progressive Conservatives one [1].",
+    "The report did not say whether or when a byelection would be called for Calgary-South East [1]."
+   ],
+   "key_facts": [
+    "Matt Jones represented Calgary-South East since 2019",
+    "He left cabinet in May 2026 after deciding not to run again",
+    "Legislature now: UCP 45, NDP 39, PC 1, with two vacancies",
+    "Next provincial election is set for October 2027"
+   ],
+   "topics": [
+    "Provincial",
+    "Elections"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "charts": [
+    {
+     "title": "Seats in the Alberta legislature after the resignation",
+     "kind": "bar",
+     "labels": [
+      "UCP",
+      "NDP",
+      "Progressive Conservative",
+      "Vacant"
+     ],
+     "series": [
+      {
+       "name": "Seats",
+       "values": [
+        45,
+        39,
+        1,
+        2
+       ]
+      }
+     ],
+     "unit": "seats",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Former cabinet minister Matt Jones resigns seat in Alberta legislature",
+     "outlet": "Global News (The Canadian Press)",
+     "url": "https://globalnews.ca/news/12177576/matt-jones-alberta-legislature-resignation/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-03-calgary-south-east-mla-matt-jones-resigns-his-seat-in-the-alberta-legi",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 169
+  },
+  {
+   "title": "Light snow tonight, then a warm-up that could reach 14 C by Tuesday as water restrictions near their end",
+   "dek": "Environment Canada forecasts a cold Friday morning before sunny, mild days, while Calgary's water use stayed under the 500-million-litre limit again on Wednesday.",
+   "section": "Environment and weather",
+   "body": [
+    "Light snow is expected in Calgary on Thursday evening, Dec. 3, ending after midnight, with a low of -6 C and a wind chill near -11 overnight, according to Environment and Climate Change Canada's forecast issued at 4 p.m. [1]. Northwest winds of 20 km/h gusting to 40 are expected to ease overnight, and no weather alerts were in effect [1].",
+    "Friday brings a mix of sun and cloud and a high near 0 C, with a morning wind chill of -10 [1]. The forecast then turns milder: sunny with a high of 4 C on Saturday, a mix of sun and cloud with a high of 6 C on Sunday, and sunny with a high of 5 C on Monday [1]. Tuesday's forecast high is 14 C under a mix of sun and cloud, well above the normal daytime high of 0 C for this time of year [1].",
+    "The dry, mild stretch comes as Calgary finishes its fourth full week under Stage 4 water restrictions [3]. The City reported that 493 million litres were used on Wednesday, Dec. 2, keeping use in the green zone below the 500-million-litre daily limit [2][3]. Outdoor water use remains prohibited, with a few exceptions, and fines start at $3,000 [2].",
+    "The City says the new Bearspaw South Feeder Main is connected and ready for commissioning, which includes pressure testing, cleaning, flushing and water quality tests before it starts operating later in December [2]. The existing feeder main has been temporarily returned to service so the restrictions can be lifted sooner, and the City expects to lift them the week of Dec. 7 if all goes as planned [2]. WinSport may continue to use up to three million litres a night for snowmaking when weather allows, under a conditional exemption [2]."
+   ],
+   "key_facts": [
+    "Light snow Thursday evening; low -6 C",
+    "Highs of 0 C Friday rising to 14 C Tuesday",
+    "493 million litres of water used Dec. 2, under the 500-million limit",
+    "Restrictions expected to lift the week of Dec. 7"
+   ],
+   "topics": [
+    "Weather",
+    "Water",
+    "Environment"
+   ],
+   "image_query": "Glenmore Reservoir Calgary",
+   "charts": [
+    {
+     "title": "Forecast daytime highs",
+     "kind": "line",
+     "labels": [
+      "Fri Dec 4",
+      "Sat Dec 5",
+      "Sun Dec 6",
+      "Mon Dec 7",
+      "Tue Dec 8",
+      "Wed Dec 9"
+     ],
+     "series": [
+      {
+       "name": "High",
+       "values": [
+        0,
+        4,
+        6,
+        5,
+        14,
+        7
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary, AB - 7 day forecast",
+     "outlet": "Environment and Climate Change Canada",
+     "url": "https://weather.gc.ca/en/location/index.html?coords=51%2C-114.106",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Stage 4 water restrictions in effect",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Calgary water use remains below target for 4 full weeks",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-water-use-remains-below-target-for-4-full-weeks/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-03-light-snow-tonight-then-a-warm-up-that-could-reach-14-c-by-tuesday-as-",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 298
+  },
+  {
+   "title": "December brings changes to cellphone sign-up fees, EV incentives and EI benefits",
+   "dek": "Carriers must drop certain sign-up fees by Dec. 27, the federal EV incentive shrinks in January, and EI maximums rise for new claims.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Several federal changes taking effect this month will reach Calgary households, according to a roundup published by Culture Alberta on Dec. 2 [1].",
+    "The Canadian Radio-television and Telecommunications Commission ruled on Nov. 27 that certain cellphone sign-up charges break its rules, the roundup reported [1]. The fees named are a $40 device handling fee at Bell, a $40 device setup fee at Rogers and a $15 SIM or eSIM provisioning fee at Telus [1]. Carriers have until Dec. 27 to stop charging them, and the ruling does not include refunds or fines [1].",
+    "The federal electric vehicle incentive is worth up to $5,000 until Dec. 31 and drops to up to $4,000 on Jan. 1, while the amount for plug-in hybrids falls from $2,500 to $2,000 [1]. Vehicles must have a final transaction value of $50,000 or less unless they are built in Canada [1].",
+    "For Employment Insurance claims starting on or after Dec. 27, the maximum weekly benefit rises from $729 to $749, and the extended parental benefit maximum from $437 to $449 [1]. Maximum insurable earnings rise to $70,800 and the premium rate to $1.64 per $100 of earnings from Jan. 1 [1].",
+    "In Alberta, new Care-First auto insurance rules apply to collisions on or after Jan. 1, 2027, with average rate increases capped at five per cent and individual renewal increases capped at 10 per cent [1]. Benefit payment dates this month include the Canada Child Benefit on Dec. 11, the Alberta Seniors Benefit on Dec. 17, and January's AISH payments on Dec. 18 [1]. Readers should confirm details with the federal and provincial agencies responsible, as these figures come from a single published summary."
+   ],
+   "key_facts": [
+    "Bell, Rogers and Telus must stop certain sign-up fees by Dec. 27",
+    "Federal EV incentive drops from up to $5,000 to up to $4,000 on Jan. 1",
+    "Maximum weekly EI benefit rises to $749 for claims from Dec. 27",
+    "AISH January payment arrives Dec. 18"
+   ],
+   "topics": [
+    "Federal",
+    "Provincial",
+    "Economy"
+   ],
+   "image_query": "Calgary Tower downtown",
+   "charts": [
+    {
+     "title": "Maximum weekly EI benefit",
+     "kind": "bar",
+     "labels": [
+      "Before Dec. 27",
+      "From Dec. 27"
+     ],
+     "series": [
+      {
+       "name": "Maximum weekly benefit",
+       "values": [
+        729,
+        749
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "New Laws and Changes in Canada and Alberta for December 2026: Cellphone Fees, EI, EV Rebates and Edmonton Speed Limits",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/new-laws-and-changes-in-canada-and-alberta-for-december-2026-cellphone-fees-ei-ev-rebates-and-edmont",
+     "published": "2026-12-02"
+    }
+   ],
+   "id": "2026-12-03-december-brings-changes-to-cellphone-sign-up-fees-ev-incentives-and-ei",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T23:41:24Z",
+   "words": 278
+  }
+ ]
+}
