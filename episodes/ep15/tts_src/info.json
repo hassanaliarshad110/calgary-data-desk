@@ -1,0 +1,89 @@
+{
+ "kokoro": {
+  "b1": {
+   "dur": 2.603,
+   "ph": "mɛ̃ kʰˈʌmbʰeː pˈʌɾ cˈʌr.h keː ʊtˈaːɾ lˈeːtaː hũ!"
+  },
+  "k1": {
+   "dur": 2.773,
+   "ph": "baːbˈaːː... bəsˈiːm kʰˈʌmbʰeː pˈʌɾ cˈʌr.h ɾˌəhaː hˈɛːː..."
+  },
+  "k2": {
+   "dur": 2.261,
+   "ph": "mˌeːɾaː ɾˈoːnaː... kˈaːm hˈi nˈʌhĩ kˈʌɾ ɾˌəhaː!"
+  },
+  "q1": {
+   "dur": 1.643,
+   "ph": "mɛ̃ ɾˈoːtaː hũ! ˈũ... ˈũ... bʊˈaːː!"
+  },
+  "k3": {
+   "dur": 3.563,
+   "ph": "maːmˈaːː... bˈaːbaː koː kˈaːr.haː cˌaːhɪˈeːː... ˌʊnkˌi nˈaːk bˈʌnd hˈɛːː..."
+  },
+  "b2": {
+   "dur": 1.429,
+   "ph": "bˈʌs... tʰˈoːr.aː sˈaː ɔːɾ..."
+  },
+  "q2": {
+   "dur": 2.859,
+   "ph": "bˈɪɟlˌi keː kʰˈʌmbʰeː pˈʌɾ kˈʌbʰi nˈʌhĩ cˈʌr.hətˌeː, dˈoːst!"
+  },
+  "b3": {
+   "dur": 1.323,
+   "ph": "pˈʌɾ mˌeːɾi pətˈʌŋɡ..."
+  },
+  "k4": {
+   "dur": 3.648,
+   "ph": "ɡˈɪl ˌʌŋkəlˈʌː... sˈʌb koː pˈiːcʰeː kəɾˈoːː... tˈaːɾ mẽː bˈɪɟlˌi hˈɛːː..."
+  },
+  "q3": {
+   "dur": 2.624,
+   "ph": "bˈɪɟlˌi bˈʌnd! ˈʌb tˈaːɾ ʋˈaːpəs ˈʌpnˌi ɟˈʌɡəh!"
+  },
+  "q5": {
+   "dur": 1.429,
+   "ph": "jeː lˈoː, tʊmhˌaːɾi pətˈʌŋɡ!"
+  },
+  "b4": {
+   "dur": 1.429,
+   "ph": "ʃˈʊkɾɪjˌaː, sˌʊpəɾhˈiːɾoː!"
+  },
+  "k5": {
+   "dur": 2.133,
+   "ph": "maːmˈaːː... mˌʊɟʰeː bʰˈi kˈʊlfi cˌaːhɪˈeːː..."
+  },
+  "b5": {
+   "dur": 3.029,
+   "ph": "sˈɔɾi sˈʌb! ˈʌɡlˌi bˈaːɾ sˈiːdʰaː bˈʌr.õ koː boːlˈũnɡaː!"
+  }
+ },
+ "edge": {
+  "h1": "ok0",
+  "h1_alt": "ok0",
+  "bb1": "ok0",
+  "a2": "ok0",
+  "a4": "ok0",
+  "z1": "ok0",
+  "g1": "ok0",
+  "g1_alt": "ok0",
+  "g2": "ok0",
+  "g2_alt": "ok0",
+  "a5": "ok0",
+  "bb2": "ok0",
+  "a6": "ok0",
+  "x2": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "bb2": {
+   "en": "I saw a legendary superhero, or maybe it was a dream come true.",
+   "ur": "میں نے دیکھا ایک سنہرہ سپر ہیرو یا شاید زکام میں سپنا تھا",
+   "hi": "मैंने देखा, एक सुनहरा सपर हीरो, या शाएद, जो काम में सपना था,"
+  },
+  "n3": {
+   "en": "Children, don't ever take off your underwear in the light, just tell adults. If you like the video, then like and subscribe.",
+   "ur": "بچوں بجلی کے تار میں پھنسی پتن کبھی خود مت اتارو سیدھا بڑوں کو بتاؤ ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो भिज्ली के तार में फन्सी पतन कभी खुद मत उतारो सीधा बड़ों को बताओ. वीडियो अच्छी लगी तो लाइक और स्बस्क्राइप करो."
+  }
+ }
+}
