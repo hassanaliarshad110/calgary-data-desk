@@ -6691,5 +6691,35 @@
     "thumbnail": "videoThumbnailUrl accepted"
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 3 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-03 10:46 Calgary (16:46 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): max 5.9 C (max_air_temp_pst1hr 10Z), min -2.4 C (15Z hour), latest -0.1 C at 16Z and falling. Dec 3 history 1926-2025 (99 years with data): top-5 highs 16.1 (2020), 12.8 (1939), 12.2 (1963), 12.0 (1989), 11.8 (2004); warmest mins 1.6 (2004), 0.6 (1954), 0.0 (1943), -1.1 (1940, 1939 tie); coldest mins -32.8 (1970), -32.2 (1972), -29.4 (1928), -27.5 (1980), -26.1 (1950); coldest highs -22.2 (1970, 1972 tie), -22.0 (1980), -18.9 (1956), -17.8 (1950). Today: no rank.",
+   "chinook_ge_15": false,
+   "chinook_note": "Dec 2 evening warm-up (-5.5 to 7.6 C, 13.1 C) already assessed yesterday; no new 15 C rise",
+   "gust": "gust values MSNG in SWOB",
+   "gust_ge_80": false,
+   "first_snow": "no (already Nov 17)",
+   "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts at 16:45 UTC",
+   "traffic_incidents_today_so_far": "7 (local day); prior 365-day max 111, p99 58: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualifies at the 10:41 check",
+  "watch_note": "Top-5 Dec 3 high needs >= 11.8 C; top-5 warm low would need >= -1.1 C (min already -2.4); cold ranks need <= -26.1 C min or <= -17.8 C max. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
+  "evidence": "production/2026-12-03-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261203/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=3&timeframe=2&submit=Download+Data"
+  ],
+  "next_check": "16:41"
  }
 ]
