@@ -425,7 +425,9 @@
    "hook": "Main mar kar pathar se paudha bana…",
    "source": "Masnavi Book III, 'I died as mineral' passage",
    "voice_of": "rumi",
-   "status": "todo"
+   "status": "making",
+   "claimed_by": "evening",
+   "time": "2026-12-03T07:15Z"
   },
   {
    "slug": "fake-rumi",
