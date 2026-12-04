@@ -1,9 +1,19 @@
 {
  "v": [
-  "This Calgary lake used to be prairie.",
-  "Lake Bonavista is human-made. It was finished in nineteen sixty-eight.",
-  "It was Calgary's first lake community, and Canada's first built around a man-made lake.",
-  "The story goes it was dug without all the permits, and filled with water from nearby Fish Creek.",
-  "Did you know? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh five, Calgary's badly needed new bridge over the Bow was in the paper.",
+  "A hundred and twenty-one years ago today, the Edmonton Bulletin reprinted a piece from the Calgary Herald.",
+  "It said the old Bow Marsh bridge was so shaky, the first big flood could have carried it away.",
+  "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+  "A steel bridge went up there in nineteen oh six, and it became known as the Louise Bridge, after his daughter.",
+  "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+  "Have you crossed the Louise Bridge? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
