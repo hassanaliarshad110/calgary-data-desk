@@ -297,12 +297,14 @@ export function holyLight3D({ h = 14, color = '#fff1c9', intensity = 60, seed = 
   return g;
 }
 // featureless dark figure (robe + head + turban); pose: stand | sit | lie | bow
-export function silhouette({ pose = 'stand', h = 1.75, mat = null } = {}) {
+export function silhouette({ pose = 'stand', h = 1.75, mat = null, veil = false } = {}) {
   const g = new THREE.Group(); const m = mat || MAT.dark();
   const robeProf = [[0, 0], [.34, 0], [.3, .35], [.24, .62], [.22, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
   const robe = new THREE.Mesh(new THREE.LatheGeometry(robeProf, 24), m); const head = new THREE.Mesh(new THREE.SphereGeometry(h * .075, 16, 12), m); head.position.y = h * .92;
   const turban = new THREE.Mesh(new THREE.SphereGeometry(h * .085, 16, 10, 0, Math.PI * 2, 0, Math.PI * .55), m); turban.position.y = h * .955; turban.scale.y = .9;
-  const body = new THREE.Group(); body.add(robe, head, turban);
+  const body = new THREE.Group(); body.add(robe, head);
+  if (veil) { const vp = [[0, 1.0], [.1, .99], [.15, .93], [.18, .84], [.3, .7], [.36, .5], [.38, .0]].map(([x, y]) => new THREE.Vector2(x * h, y * h)); body.add(new THREE.Mesh(new THREE.LatheGeometry(vp.reverse(), 24), m)); }
+  else body.add(turban); // veil = a woman: a full draped chador from head to ground, still featureless
   if (pose === 'sit') { body.scale.y = .62; body.position.y = 0; }
   if (pose === 'lie') { body.rotation.z = Math.PI / 2; body.position.set(h * .45, h * .2, 0); }
   if (pose === 'bow') { body.rotation.x = .35; }
@@ -351,11 +353,11 @@ export function scroll({ w = 6, h = 8, text = '', font = '120px Amiri', sub = ''
 }
 
 // ---------- city: an original old-Baghdad-like riverside city (houses, domes, minarets, river, lit windows) ----------
-export function cityscape({ seed = 21, radius = 700, n = 900, river = true, riverW = 90, palms = true, domes = 7, minarets = 9 } = {}) {
+export function cityscape({ seed = 21, radius = 700, n = 900, river = true, riverW = 90, palms = true, domes = 7, minarets = 9, clear = [] } = {}) { // clear: [[x, z, r], ...] kept free of buildings
   const g = new THREE.Group(); const r = rng(seed);
   const houseM = new THREE.MeshStandardMaterial({ color: '#c9a578', roughness: .95 }); const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), houseM, n);
   const win = []; const M = new THREE.Matrix4(), C = new THREE.Color(); let k = 0;
-  const okXZ = (x, z) => !river || Math.abs(x - Math.sin(z * .004) * 60) > riverW * .75;
+  const okXZ = (x, z) => (!river || Math.abs(x - Math.sin(z * .004) * 60) > riverW * .75) && clear.every(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) > cr);
   for (let i = 0; i < n * 3 && k < n; i++) { const a = r() * Math.PI * 2, d = 40 + Math.sqrt(r()) * radius, x = Math.cos(a) * d, z = Math.sin(a) * d; if (!okXZ(x, z)) continue;
     const w = 8 + r() * 14, dd = 8 + r() * 14, hh = 5 + r() * 9 + (r() < .1 ? 8 : 0);
     M.compose(new THREE.Vector3(x, hh / 2, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, r() * .3, 0)), new THREE.Vector3(w, hh, dd)); im.setMatrixAt(k, M);
@@ -382,3 +384,53 @@ export function cityscape({ seed = 21, radius = 700, n = 900, river = true, rive
 }
 // update every child that has userData.update
 export function tick(root, t) { root.traverse(o => { if (o.userData && o.userData.update && o !== root) o.userData.update(t); }); }
+
+// ---------- added ep45 (Goharshad): turquoise mosque, inscription band, coins ----------
+// abstract calligraphy band (pseudo-thuluth strokes, NOT real text) on lapis; userData.reveal(u) 0..1 lights it gold from the right (RTL)
+export function calligraphyBand({ w = 20, h = 2.4, seed = 3, base = '#0d2f6a', ink = '#f4f0e2', gold = '#ffd36a', glow = 1.25 } = {}) {
+  const draw = (col, bg) => (g, W, H) => {
+    if (bg) { g.fillStyle = bg; g.fillRect(0, 0, W, H); g.strokeStyle = '#d9a640'; g.lineWidth = 10; g.strokeRect(5, 5, W - 10, H - 10); }
+    const r = rng(seed); g.strokeStyle = col; g.fillStyle = col; g.lineCap = 'round'; g.lineJoin = 'round';
+    for (let x = 40; x < W - 40;) { // tall uprights (alif/lam-like), long sweeping baselines, dots
+      const k = r(); g.lineWidth = 10 + r() * 6;
+      if (k < .45) { g.beginPath(); g.moveTo(x, H * .82); g.lineTo(x + 6, H * (.16 + r() * .1)); g.stroke(); x += 26 + r() * 20; }
+      else if (k < .75) { const l = 60 + r() * 110; g.beginPath(); g.moveTo(x, H * .55); g.bezierCurveTo(x + l * .2, H * .95, x + l * .8, H * .95, x + l, H * (.5 + r() * .2)); g.stroke(); x += l * .7; }
+      else { g.beginPath(); g.arc(x + 12, H * (.3 + r() * .4), 7 + r() * 4, 0, 7); g.fill(); x += 22; }
+    }
+  };
+  const base_t = canvasTex(2048, 256, draw(ink, base)); const glow_t = canvasTex(2048, 256, draw(gold, null), { srgb: true });
+  const g = new THREE.Group();
+  const m0 = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: base_t, roughness: .4, metalness: .1, emissive: '#ffffff', emissiveMap: base_t, emissiveIntensity: .12 })); g.add(m0);
+  const gm = new THREE.MeshBasicMaterial({ map: glow_t, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, color: new THREE.Color(glow, glow * .8, glow * .45) });
+  const geo = new THREE.PlaneGeometry(w, h); geo.translate(-w / 2, 0, 0); const m1 = new THREE.Mesh(geo, gm); m1.position.set(w / 2, 0, .02); g.add(m1);
+  g.userData.reveal = u => { u = clamp(u); m1.scale.x = Math.max(.001, u); glow_t.repeat.x = Math.max(.001, u); glow_t.offset.x = 1 - Math.max(.001, u); m1.visible = u > .002; };
+  g.userData.reveal(0); return g;
+}
+// a Timurid-style congregational mosque: a tall iwan portal (pishtaq) with an inscription band, a turquoise onion dome behind,
+// two minarets flanking the portal, side arcades. Origin = portal base centre, facing +z. userData: band, dome, minarets
+export function blueMosque({ portalW = 28, portalH = 38, domeR = 14, minH = 52, seed = 5 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold();
+  const tileL = MAT.tile({ base: '#14307a', line: '#f1e6c8', accent: '#e0b040', repeat: [3, 4] });
+  const tileT = MAT.tile({ base: '#1c8fa0', line: '#f6f0dc', accent: '#0d3a7a', repeat: [10, 3] });
+  const portal = archWall({ w: portalW, h: portalH, aw: portalW * .56, ah: portalH * .78, depth: 4, mat: tileL }); g.add(portal);
+  const niche = new THREE.Mesh(new THREE.PlaneGeometry(portalW * .56, portalH * .78), new THREE.MeshStandardMaterial({ color: '#0a1838', roughness: .6, emissive: '#1a2a5a', emissiveIntensity: .3 })); niche.position.set(0, portalH * .39, -1.8); g.add(niche);
+  // muqarnas hint: rows of small gold cells in the niche head
+  const cells = []; for (let row = 0; row < 4; row++) for (let i = -6 + row; i <= 6 - row; i++) cells.push(new THREE.BoxGeometry(1.1, .8, .6).translate(i * 1.3, portalH * .62 + row * 1.4, -1.6));
+  g.add(new THREE.Mesh(mergeGeometries(cells), MAT.tile({ base: '#e8d8a8', line: '#14307a', accent: '#1c8fa0', repeat: [1, 1] })));
+  const band = calligraphyBand({ w: portalW * .92, h: 2.6, seed }); band.position.set(0, portalH * .93, 2.05); g.add(band);
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(portalW * .22, portalH * .3), new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffb347', emissiveIntensity: 1.4 })); door.position.set(0, portalH * .15, -1.7); g.add(door);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(portalW * 1.5, portalH * .7, 30), MAT.brick()); hall.position.set(0, portalH * .35, -17); g.add(hall);
+  const d = dome({ r: domeR, h: domeR * 1.5, drumH: domeR * .9, mat: tileT, drumMat: MAT.tile({ base: '#14307a', repeat: [10, 1] }), ribs: 0 }); d.position.set(0, portalH * .7, -20); g.add(d);
+  const mins = [-1, 1].map(s => { const m = minaret({ h: minH, r: 2.2, tile: MAT.tile({ base: '#1c8fa0', repeat: [3, 10] }), gold, balconies: 1 }); m.position.set(s * (portalW / 2 + 1.5), 0, 0); g.add(m); return m; });
+  [-1, 1].forEach(s => { const a = arcade({ n: 4, w: 9, h: 14, aw: 6, ah: 10.5, mat: MAT.brick(), trim: MAT.tile({ base: '#1c8fa0', repeat: [8, 1] }) }); a.position.set(s * (portalW / 2 + 3 + 18), 0, -.5); g.add(a); });
+  g.userData = { band, dome: d, minarets: mins }; return g;
+}
+// instanced gold coins that fall and spin through a box; userData.update(t)
+export function coins({ n = 140, box = [16, 18, 8], center = [0, 9, 0], r = .32, seed = 6, speed = 3 } = {}) {
+  const im = new THREE.InstancedMesh(new THREE.CylinderGeometry(r, r, r * .18, 20), MAT.gold(), n); const R = rng(seed);
+  const P = Array.from({ length: n }, () => [(R() - .5) * box[0], R() * box[1], (R() - .5) * box[2], R() * 6, .6 + R() * .8]);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), S = new THREE.Vector3(1, 1, 1), V = new THREE.Vector3();
+  im.userData.update = t => { P.forEach(([x, y, z, ph, sp], i) => { const yy = ((y - t * speed * sp) % box[1] + box[1]) % box[1]; E.set(t * 3 * sp + ph, ph, t * 2 + ph); Q.setFromEuler(E);
+    V.set(center[0] + x + Math.sin(t + ph) * .4, center[1] - box[1] / 2 + yy, center[2] + z); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  im.userData.update(0); im.frustumCulled = false; return im;
+}
