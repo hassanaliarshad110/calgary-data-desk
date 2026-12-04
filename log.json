@@ -7192,5 +7192,36 @@
    }
   ],
   "note": "Link-up task 2026-12-04 09:41 run (PLAYBOOK 7b, step 5). No unscheduled pending_link items (Lost University parts 1-4 already scheduled; no FLAGSHIP teasers pending). No Facebook post today or tomorrow carried a YouTube link. Hassan's electoral-map Part 4 posts (Dec 4) don't point to the film, so they were left as they are."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 4 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-04 10:44 Calgary (16:44 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): max -0.5 C (max_air_temp_pst1hr 08Z), min -6.0 C (12Z hour), latest -3.4 C at 16Z. Dec 4 history 1926-2025 (100 years highs, 99 lows): top-5 highs 18.0 (1988), 15.0 (1939), 12.4 (1987, 2020 tie), 12.2 (1929); coldest highs -24.4 (1956), -22.1 (1980), -21.7 (1936), -20.0 (1970), -19.2 (1977); coldest mins -33.3 (1972), -30.0 (1980), -28.9 (1948, 1956 tie), -27.2 (1950); warmest mins 1.7 (1929), 1.3 (2023), 0.6 (1939), -0.4 (1989, 2020 tie). Today near normal: no rank.",
+   "chinook_ge_15": false,
+   "chinook_note": "temperatures falling since Dec 3's 7.8 C peak; no rise",
+   "gust": "max_wnd_gst_spd_10m_pst10mts 39.6 km/h at 03:18Z (before local day), MSNG since",
+   "gust_ge_80": false,
+   "first_snow": "no (already Nov 17); snow depth 4 cm at 12Z; 0.1 mm in 6 h to 06Z",
+   "alerts": "api.weather.gc.ca bbox Calgary: fog advisory only (issued); no ECCC warning",
+   "traffic_incidents_today_so_far": "4 (local day, feed latest 13:31 UTC); prior 364-day max 111, p99 58: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualifies",
+  "watch_note": "Top-5 Dec 4 high needs >= 12.2 C; cold ranks need <= -27.2 C min or <= -19.2 C max (min so far -6.0). A fog advisory is not a warning. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
+  "evidence": "production/2026-12-04-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261204/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=4&timeframe=2&submit=Download+Data"
+  ],
+  "next_check": "16:41 Calgary",
+  "checks": []
  }
 ]
