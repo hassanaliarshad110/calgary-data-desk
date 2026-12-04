@@ -1,0 +1,248 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    0,
+    4
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmonton.",
+    "said": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmuntn.",
+    "heard": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmond.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.509,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "train",
+      "before": "between",
+      "at": 2.92,
+      "was": 0.33,
+      "words": [
+       [
+        "train",
+        2.46,
+        2.86
+       ],
+       [
+        "between",
+        2.86,
+        3.46
+       ],
+       [
+        "calgary",
+        3.46,
+        3.84
+       ],
+       [
+        "and",
+        3.84,
+        4.18
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "On Wednesday, the province opened a formal request for proposals.",
+    "said": "On Wednesday, the province opened a formal request for proposals.",
+    "heard": "On Wednesday, the province opened a formal request for proposals.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.819,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The line would run from downtown Calgary to downtown Edmonton, through Red Deer.",
+    "said": "The line would run from downtown Calgary to downtown Edmuntn, through Red Deer.",
+    "heard": "The line would run from downtown Calgary to downtown Edmonds through Red Deer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.565,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The target is three hundred kilometres an hour or faster, and about an hour and forty-five minutes, downtown to downtown.",
+    "said": "The target is three hundred kilometres an hour or faster, and about an hour and forty-five minutes, downtown to downtown.",
+    "heard": "The target is 300 kilometers an hour or faster, and about an hour and 45 minutes downtown to downtown.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.381,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "said": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "heard": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.908,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "plans",
+      "before": "that",
+      "at": 2.28,
+      "was": 0.29,
+      "words": [
+       [
+        "plans",
+        1.64,
+        2.12
+       ],
+       [
+        "that",
+        2.12,
+        2.66
+       ],
+       [
+        "use",
+        2.66,
+        2.94
+       ],
+       [
+        "as",
+        2.94,
+        3.2
+       ]
+      ]
+     },
+     {
+      "after": "money",
+      "before": "as",
+      "at": 4.33,
+      "was": 0.17,
+      "words": [
+       [
+        "money",
+        3.84,
+        4.18
+       ],
+       [
+        "as",
+        4.18,
+        4.6
+       ],
+       [
+        "possible",
+        4.6,
+        4.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "said": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "heard": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.845,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Calgary to Edmonton: train, or car? Drop your thoughts below.",
+    "said": "Calgary to Edmuntn: train, or car? Drop your thoughts below.",
+    "heard": "Calgary to Edmonton. Train or car. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.347,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

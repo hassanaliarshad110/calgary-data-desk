@@ -6959,8 +6959,12 @@
     ],
     "file": "wide",
     "publish_at": "2026-12-03T17:30 America/Edmonton",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=lqhqBepfNuA"
+    },
+    "confirmed": "2026-12-04 CIVIC run (getScheduledPosts)"
    },
    {
     "metricool_id": 452949890,
@@ -7033,9 +7037,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-03T19:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1842962403699436",
+     "instagram": "https://www.instagram.com/reel/DggjnBwPrH9/",
+     "youtube": "https://www.youtube.com/shorts/AEdArZ6WmI0"
+    },
+    "confirmed": "2026-12-04 CIVIC run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -7124,7 +7134,7 @@
   },
   "link": "https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "200 via studio-probe lane, 2026-12-04 ('River & pathways: a visitor's guide · Calgary Insight')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 454122025,
@@ -7134,8 +7144,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-04T11:00",
-    "status": "PENDING (scheduled)",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1752130676329778",
+     "instagram": "https://www.instagram.com/reel/DgiNNa9BMKx/"
+    },
+    "confirmed": "2026-12-04 CIVIC run (getScheduledPosts)"
    }
   ],
   "posting_note": "Scheduled at the series slot, 11:00 Calgary time (60 min after the 10:00 Origins Part 3 posts, 90 min before the 12:30 YouTube Short). Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube."
@@ -7223,5 +7238,84 @@
   ],
   "next_check": "16:41 Calgary",
   "checks": []
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary to Edmonton by high-speed train? Alberta asks for proposals",
+  "topic_used": "News explained: on Wed Dec 2, 2026 Alberta's government launched a formal Request for Proposals (APC posting AB-2026-07886) inviting companies to submit plans for high-speed rail from downtown Calgary to downtown Edmonton through Red Deer; government targets 300 km/h or faster and about 1 h 45 min downtown to downtown; proposals should use minimal provincial money; preferred proponent by April 2027, government decisions on next steps in summer 2027.",
+  "changed_from_calendar": null,
+  "why_this_story": "Biggest Calgary-related story of the past 48 h with an official source (alberta.ca, Dec 2) and independent reports (Red Deer Advocate, CTV News Edmonton, Western Standard, ReNew Canada); not in log.json; we published it in Calgary News on Dec 2. Passed over: water restrictions (third update in a fortnight, still 'next week', nothing materially new); Calgary Transit's 28 new LRVs held in California over tariffs (Global News, Dec 3) had only one readable independent report at run time, short of the two-report rule.",
+  "central_figure": "Target speed 300 km/h or faster; about 1 h 45 min downtown Calgary to downtown Edmonton (Government of Alberta passenger rail page, Dec 2, 2026; Red Deer Advocate)",
+  "sources": [
+   "https://www.alberta.ca/passenger-rail",
+   "https://reddeeradvocate.com/2026/12/02/alberta-seeking-private-sector-proponent-to-advance-high-speed-rail-connecting-red-deer-calgary-and-edmonton/",
+   "https://www.renewcanada.net/alberta-seeking-private-sector-partner-to-advance-high-speed-rail/"
+  ],
+  "length_s": 38.7,
+  "video_path": "studio-videos/2026-12-04-CIVIC/high-speed-rail-proposals.mp4",
+  "thumbnail": "studio-videos/2026-12-04-CIVIC/high-speed-rail-proposals-thumb.jpg",
+  "package": "packages/2026-12-04-CIVIC-high-speed-rail-proposals.md",
+  "scene": "production/2026-12-04-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (RFP document card, ANNOUNCED and TARGET chips, stage list, RFP-wording card) + Storyteller real-map push-in with the rail line leaving downtown + schematic corridor with moving train marker + Data Explainer counter and stopwatch",
+  "link": "https://calgaryinsight.ca/news/2026-12-02-alberta-seeks-a-private-partner-to-build-calgary-edmonton-high-speed-r/?utm_source=facebook&utm_medium=social&utm_campaign=high-speed-rail-proposals",
+  "link_check": "Not fetched: WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED), as in earlier runs. Page confirmed from the source: the story (with body) is in news/days/2026-12-02.json on the news branch, and web/news_pages.py on main writes news/<id>/ for every published story; the site has rebuilt since (main commit Dec 4 06:05).",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-04-CIVIC.md",
+   "note": "R1 NOT APPROVED ('doesn't approve construction' source unreadable; closer emphasised TRAIN only) -> cut, both options gold; R2 NOT APPROVED ('private partner to plan, finance and run it' overstated the RFP; minister quote card one-sided) -> 'companies to bring plans that use as little provincial money as possible', RFP-wording card; R3 APPROVED."
+  },
+  "narration": {
+   "lines": 7,
+   "durs": [
+    4.509,
+    3.819,
+    4.565,
+    7.381,
+    4.908,
+    5.845,
+    4.347
+   ],
+   "asr_mean_acc": 1.0,
+   "asr_check": [],
+   "pauses_closed": [
+    0,
+    4
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Edmonton": "listed (ED-muhn-tn)",
+    "Red Deer": "ɹˈɛd dˈɪɹ (correct)",
+    "Calgary": "kˈælɡɚɹi (correct)"
+   }
+  },
+  "qc": {
+   "stills": "frames 0.0/0.5/1.0/1.5 s and every scene checked; fixed: hook wrap overlap, corridor/stopwatch/doc card/chip vs caption, follow pill vs header",
+   "final": "contact sheet checked; 38.7 s, 1080x1920, 30 fps, 5.3 MB, -14.6 LUFS, no end card",
+   "scores": "all 2 except ending 1 (question to last frame about 5 s vs 4 s target); no 0"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 454627623,
+    "uuid": "-5582830919174173051",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5582830919174173051",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-04T17:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "time_note": "Fixed CIVIC time 15:00 was not used: Hassan's own electoral-map Part 4 is scheduled to Facebook and Instagram at 15:00, plus his police-study Short (YouTube) at 14:30 and Reel at 16:00, so 15:00 would put two videos out together (section 7: never post several videos together). 17:00 is the earliest time 60+ min from every other Calgary Insight post today (16:00 police Reel; fun fact slot 18:30).",
+    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Origins Part 3, 12:30 electoral map Part 4, 14:30 police study Short, 17:00 this = 4 (section 0 cap). Today's PM fun fact (18:30) should defer its YouTube copy (news Shorts have priority over fun-fact Shorts)."
+   }
+  ]
  }
 ]
