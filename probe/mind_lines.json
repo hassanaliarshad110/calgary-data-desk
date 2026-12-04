@@ -1,7 +1,7 @@
 [
 {
 "id": "h1",
-"text": "He never lost a camel... so why was he searching the whole desert?",
+"text": "He pretended he'd lost a camel... so why did he end up finding one?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -15,7 +15,7 @@
 },
 {
 "id": "n3",
-"text": "A second man joins him. I've lost a camel too! He hasn't. He wants a share of this one.",
+"text": "A second man joins him. I've lost a camel too! It's a lie... or so he thinks. He wants a share of this one.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -57,7 +57,7 @@
 },
 {
 "id": "n8",
-"text": "Then Rumi flips the order.",
+"text": "Later, he tells the real seeker...",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
