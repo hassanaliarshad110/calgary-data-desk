@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Our Mechanic Inc · website concept</title>
+<meta name="description" content="Unofficial website concept for Our Mechanic Inc, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Our Mechanic Inc · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official Our Mechanic Inc website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F5A524'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%23131209' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#131209; --s1:#1F1F1F; --s2:#272727; --s3:#313131;
+  --text:#F4F1EA; --muted:#ABA59A; --faint:#7C776E;
+  --accent:#F5A524; --accent-ink:#131209; --line:rgba(244,241,234,.10);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block}
+::selection{background:var(--accent);color:var(--accent-ink)}
+
+/* text styles */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.02em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.01em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+/* layout */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--accent);border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--accent);color:var(--accent-ink);text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:600}
+
+/* skip link */
+.skip{position:absolute;left:16px;top:-64px;z-index:80;background:var(--text);color:var(--bg);padding:8px 12px;border-radius:8px;text-decoration:none}
+.skip:focus{top:48px}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px}
+.nav-in{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(31,31,31,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:32px;height:32px;border-radius:8px;background:var(--accent);display:grid;place-items:center;flex:none}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--text);background:rgba(244,241,234,.06)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:0;background:transparent;color:var(--text);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(19,18,9,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 48px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.nav-links a:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#FFB840}
+.btn-ghost{border-color:rgba(244,241,234,.22);color:var(--text)}
+.btn-ghost:hover{background:rgba(244,241,234,.06)}
+.btn-lg{padding:12px 16px}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:32px;color:var(--muted)}
+.stars{display:flex;gap:2px;color:var(--accent)}
+.stars svg{width:16px;height:16px}
+.proof a{color:var(--muted);text-underline-offset:4px}
+
+/* ticket card (hero visual) */
+.ticket{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative}
+.ticket-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px dashed rgba(244,241,234,.16)}
+.status{display:inline-flex;align-items:center;gap:8px;padding:4px 8px;border-radius:999px;background:rgba(245,165,36,.12);color:var(--accent)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.ticket dl{display:grid;gap:16px;padding:16px 0}
+.ticket dt{color:var(--faint)}
+.ticket dd{margin-top:4px}
+.ticket-foot{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:16px;border-top:1px dashed rgba(244,241,234,.16)}
+.chip{background:var(--s2);border-radius:8px;padding:8px 12px;display:flex;align-items:center;gap:8px}
+.chip svg{width:16px;height:16px;color:var(--accent);flex:none}
+.gauge{position:absolute;right:24px;top:-32px;width:64px;height:64px;border-radius:16px;background:var(--accent);display:grid;place-items:center;color:var(--accent-ink);animation:float 6s var(--ease) infinite alternate}
+.gauge svg{width:32px;height:32px}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+
+/* strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}
+.strip ul{display:flex;flex-wrap:wrap;gap:8px 32px;list-style:none;justify-content:center;color:var(--muted)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.svc:hover{transform:translateY(-4px);border-color:rgba(245,165,36,.4)}
+.ico{width:40px;height:40px;border-radius:12px;background:rgba(245,165,36,.12);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:24px;height:24px}
+.svc ul{list-style:none;margin-top:12px;display:grid;gap:8px;color:var(--muted)}
+.svc li{display:flex;gap:8px;align-items:flex-start}
+.svc li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:7px;flex:none}
+
+/* tagline reveal */
+.tagline{padding:128px 0;background:var(--bg)}
+.tagline p{max-width:880px}
+.tagline .w{color:rgba(244,241,234,.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--text)}
+.tagline .w.hl.on{color:var(--accent)}
+
+/* benefits */
+.ben-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.ben{display:flex;gap:16px;padding:24px;border-radius:16px;background:var(--s1);border:1px solid var(--line)}
+.ben .ico{margin:0;flex:none}
+.ben p{margin-top:8px}
+.makes{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.makes span{padding:4px 8px;border-radius:8px;background:var(--s2);color:var(--muted)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{padding:32px 24px;border-radius:16px;background:var(--s1);border:1px solid var(--line);position:relative}
+.step .n{width:40px;height:40px;border-radius:50%;border:1px solid rgba(245,165,36,.5);color:var(--accent);display:grid;place-items:center;margin-bottom:24px}
+.step p{margin-top:8px}
+.step a{color:var(--accent);text-underline-offset:4px}
+
+/* reviews */
+.rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.score{display:flex;align-items:center;gap:16px;padding:16px 24px;border-radius:16px;background:var(--s1);border:1px solid var(--line)}
+.score b{font-size:48px;line-height:48px;font-weight:600;color:var(--accent)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{padding:24px;border-radius:16px;background:var(--s1);border:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.rev blockquote{flex:1}
+.rev footer{display:flex;justify-content:space-between;color:var(--faint)}
+.rev.big{grid-column:span 2;background:var(--s2)}
+.rev.big blockquote{font-size:24px;line-height:32px;font-weight:600}
+.src{margin-top:24px;color:var(--faint)}
+.src a{color:var(--muted);text-underline-offset:4px}
+
+/* area */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:8px}
+.towns span{padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.towns span.home{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+
+/* faq */
+.faq{max-width:800px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:24px;height:24px;flex:none;position:relative;color:var(--accent)}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:4px;right:4px;top:11px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease)}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] .pm::after{transform:rotate(0)}
+.faq details p{padding:0 0 24px;color:var(--muted);max-width:680px}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px}
+.hours{list-style:none;display:grid;gap:8px;margin-top:16px}
+.hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.contact-rows{display:grid;gap:16px;margin-top:24px}
+.row{display:flex;gap:16px;align-items:flex-start}
+.row .ico{margin:0;flex:none}
+.row a{text-underline-offset:4px}
+.cta-final{margin-top:96px;text-align:center;padding:64px 24px;border-radius:24px;background:var(--s1);border:1px solid var(--line)}
+.cta-final p{max-width:560px;margin:16px auto 0}
+.cta-final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+
+/* footer */
+.foot{padding:48px 0 64px;border-top:1px solid var(--line);color:var(--faint)}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a{color:var(--muted);text-underline-offset:4px}
+.foot p{max-width:640px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:64px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links,.nav-call{display:none}
+  .menu-btn{display:block}
+  .nav{top:56px}
+  .nav-in{width:100%;justify-content:space-between}
+  .ben-grid,.steps,.area,.visit{grid-template-columns:1fr}
+  .area{gap:32px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .wrap{padding:0 16px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  .svc-grid,.rev-grid{grid-template-columns:1fr}
+  .rev.big{grid-column:auto}
+  .rev.big blockquote{font-size:20px;line-height:28px}
+  .hero{padding:64px 0 48px}
+  .ticket-foot{grid-template-columns:1fr}
+  .card{padding:24px}
+  .tagline{padding:80px 0}
+  .hero .ctas .btn{flex:1 1 100%}
+  .score b{font-size:36px;line-height:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;scroll-behavior:auto!important}
+  .rv{transform:none;transition:opacity .3s linear}
+  .tagline .w{color:var(--text);transition:none}
+  .tagline .w.hl{color:var(--accent)}
+  .btn:hover,.svc:hover{transform:none}
+  .panel a{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Our Mechanic Inc website.</div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Our Mechanic Inc, back to top">
+      <span class="mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#131209" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12l4.5-3"/><path d="M12 4v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4"/></svg>
+      </span>
+      <span class="title-3">Our Mechanic Inc</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm nav-call" href="tel:+14032777174">Call 403 277 7174</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="panel heading-5" id="panel" aria-label="Mobile">
+  <a href="#services">Services</a>
+  <a href="#why">Why us</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#visit">Visit</a>
+  <a href="tel:+14032777174">Call 403 277 7174</a>
+</nav>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Family run in NE Calgary since 2004</p>
+      <h1 class="heading-1">Honest car repair<br>for every make,<br>in NE Calgary</h1>
+      <p class="sub title-1">Brakes, engines, transmissions, A/C and inspections from certified technicians who have kept Calgary drivers on the road for over twenty years.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="https://ourmechanicinc.mechanicnet.com/apps/shops/display?page=appointment" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          Request an appointment</a>
+        <a class="btn btn-ghost btn-lg button-md" href="tel:+14032777174">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call the shop</a>
+      </div>
+      <div class="proof body-5">
+        <span class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+        </span>
+        <span><a href="#reviews">4.95 out of 5 from 134 customer reviews</a></span>
+      </div>
+    </div>
+
+    <aside class="ticket rv" aria-label="Shop details">
+      <div class="gauge" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17v3h3l5.5-5.5a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
+      </div>
+      <div class="ticket-top">
+        <span class="title-3">Service ticket</span>
+        <span class="status body-5"><i></i>Mon to Fri · 8 to 5</span>
+      </div>
+      <dl>
+        <div><dt class="caption-3">Shop</dt><dd class="title-2">3927 3A Street NE, Calgary</dd></div>
+        <div><dt class="caption-3">We work on</dt><dd class="body-3">All makes and models, from Ford, GM and Chrysler to Honda, Toyota, Subaru and Lexus</dd></div>
+        <div><dt class="caption-3">Warranty</dt><dd class="body-3">Certified to maintain new car warranties</dd></div>
+      </dl>
+      <div class="ticket-foot">
+        <span class="chip body-6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Visa, Mastercard, Interac</span>
+        <span class="chip body-6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7c3 2 3 8 0 10M11 5c4 3 4 11 0 14M15 3c5 4 5 14 0 18"/></svg>Tap to pay or cash</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="strip" aria-label="Areas served">
+  <ul class="wrap caption-1">
+    <li>Calgary</li><li>Strathmore</li><li>Airdrie</li><li>Okotoks</li><li>Cochrane</li><li>Canmore</li><li>Banff</li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Services</p>
+      <h2 class="heading-2">One shop for the whole car</h2>
+      <p class="title-2 muted">Seventeen services under one roof, so routine maintenance, a warning light and a pre purchase check all go to the same people.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 5 6.5 5 9.5a5 5 0 0 1-10 0C7 9.5 9 7 12 3z"/></svg></div>
+        <h3 class="heading-6">Maintenance</h3>
+        <ul class="body-6"><li>Lube and oil</li><li>Tune ups</li><li>Tire inspection</li><li>Wheel alignment</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-3h6l2 3h3v7H4z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div>
+        <h3 class="heading-6">Engine and drivetrain</h3>
+        <ul class="body-6"><li>Engine repair</li><li>Transmission</li><li>Radiator system</li><li>Exhaust system</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M20 12h-5"/></svg></div>
+        <h3 class="heading-6">Brakes and handling</h3>
+        <ul class="body-6"><li>Brakes</li><li>Suspension</li><li>Electrical systems</li><li>Air conditioning</li></ul>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+        <h3 class="heading-6">Inspections and towing</h3>
+        <ul class="body-6"><li>Out of province inspections</li><li>Insurance inspections</li><li>Pre purchase inspections</li><li>Emissions checks and towing</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-2" id="tagline" data-hl="2004.">The same honest answer whether you drive a Ford or a Lexus. Family run on 3A Street since 2004.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Why drivers come back</p>
+      <h2 class="heading-2">Small shop. Long memory.</h2>
+    </div>
+    <div class="ben-grid">
+      <div class="ben rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div>
+        <div><h3 class="title-1">Family run since 2004</h3><p class="body-6 muted">More than twenty years serving drivers from the same NE Calgary shop, with customers who recommend it to friends and family.</p></div>
+      </div>
+      <div class="ben rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><h3 class="title-1">Your new car warranty stays intact</h3><p class="body-6 muted">The shop is certified to maintain new car warranties, so you can keep up routine service here.</p></div>
+      </div>
+      <div class="ben rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4"/></svg></div>
+        <div><h3 class="title-1">Certified technicians</h3><p class="body-6 muted">A team of highly trained, certified technicians handles everything from an oil change to a transmission.</p></div>
+      </div>
+      <div class="ben rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h3l2-3h6l2 3h3v7H4z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div>
+        <div><h3 class="title-1">All makes and models</h3>
+          <div class="makes caption-1"><span>Ford</span><span>GM</span><span>Chevrolet</span><span>Chrysler</span><span>Jeep</span><span>Lincoln</span><span>Cadillac</span><span>Honda</span><span>Toyota</span><span>Nissan</span><span>Subaru</span><span>Acura</span><span>Infiniti</span><span>Lexus</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 class="heading-2">Three steps to a car you trust again</h2>
+    </div>
+    <ol class="steps" style="list-style:none">
+      <li class="step rv"><span class="n body-1">1</span><h3 class="heading-6">Request a time</h3><p class="body-6 muted">Use the <a href="https://ourmechanicinc.mechanicnet.com/apps/shops/display?page=appointment" target="_blank" rel="noopener">online appointment request</a> or call 403 277 7174 and tell us what the car is doing.</p></li>
+      <li class="step rv"><span class="n body-1">2</span><h3 class="heading-6">Drop it at 3A Street NE</h3><p class="body-6 muted">Bring your vehicle to 3927 3A Street NE, Monday to Friday between 8 and 5. Towing is available if it will not drive.</p></li>
+      <li class="step rv"><span class="n body-1">3</span><h3 class="heading-6">Pick up and pay your way</h3><p class="body-6 muted">Collect your car and pay by Visa, Mastercard, Interac, tap or cash.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-head rv">
+      <div class="sec-head" style="margin:0">
+        <p class="eyebrow caption-3">Reviews</p>
+        <h2 class="heading-2">What customers say</h2>
+      </div>
+      <div class="score"><b>4.95</b><div><div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+        </div><span class="body-6 muted">average from 134 reviews</span></div></div>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev big rv">
+        <blockquote>“I find the staff to be very knowledgeable on the vehicles they work on, very friendly and helpful.”</blockquote>
+        <footer class="caption-1"><span>Lorne</span><span>Jan 16, 2025</span></footer>
+      </figure>
+      <figure class="rev rv">
+        <blockquote class="body-3">“Hands down best mechanic shop in Calgary, Probably the whole world !”</blockquote>
+        <footer class="caption-1"><span>Chase</span><span>Oct 17, 2024</span></footer>
+      </figure>
+      <figure class="rev rv">
+        <blockquote class="body-3">“Always been honest and quick to service my vehicles with no issues, I recommend them to friends and family.”</blockquote>
+        <footer class="caption-1"><span>Steve</span><span>Oct 31, 2024</span></footer>
+      </figure>
+      <figure class="rev rv">
+        <blockquote class="body-3">“Excellent service as always.”</blockquote>
+        <footer class="caption-1"><span>Ernest</span><span>May 23, 2024</span></footer>
+      </figure>
+      <figure class="rev rv">
+        <blockquote class="body-3">“I can always depend on Dwight and his crew!”</blockquote>
+        <footer class="caption-1"><span>Russ</span><span>Sep 9, 2023</span></footer>
+      </figure>
+    </div>
+    <p class="src caption-5">Reviews quoted word for word from the <a href="https://www.ourmechanicinc.mechanicnet.com/apps/shops/reviews" target="_blank" rel="noopener">Our Mechanic Inc reviews page</a> (134 reviews, 4.95 average, read December 4, 2026).</p>
+  </div>
+</section>
+
+<section id="area" style="padding-top:0">
+  <div class="wrap area">
+    <div class="rv">
+      <p class="eyebrow caption-3">Where we work</p>
+      <h2 class="heading-3">Based in NE Calgary, serving drivers from Strathmore to Banff</h2>
+      <p class="body-3 muted" style="margin-top:16px">The shop proudly serves Calgary, Strathmore, Airdrie, Okotoks, Cochrane, Canmore and Banff.</p>
+    </div>
+    <div class="towns body-5 rv">
+      <span class="home">Calgary</span><span>Strathmore</span><span>Airdrie</span><span>Okotoks</span><span>Cochrane</span><span>Canmore</span><span>Banff</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">FAQ</p>
+      <h2 class="heading-2">Questions drivers ask</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary class="title-2">Do you work on my make of car?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Very likely. The shop services all makes and models, including Ford, GM, Chevrolet, Chrysler, Jeep, Lincoln, Cadillac, Honda, Toyota, Nissan, Subaru, Acura, Infiniti and Lexus.</p></details>
+      <details><summary class="title-2">Will servicing here affect my new car warranty?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Our Mechanic Inc is certified to maintain new car warranties, so you can keep up scheduled maintenance here.</p></details>
+      <details><summary class="title-2">Do you do out of province inspections?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes. Out of province, insurance and pre purchase inspections are all done at the shop. Call to book a time.</p></details>
+      <details><summary class="title-2">What are your hours?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Monday to Friday, 8 am to 5 pm. The shop is closed Saturday and Sunday.</p></details>
+      <details><summary class="title-2">How do I book?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Send an online appointment request or call 403 277 7174. You can also email ourmechanicinc@mechanicnet.com.</p></details>
+      <details><summary class="title-2">My car will not start. Can you tow it?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Towing is one of the listed services. Call the shop and explain where the vehicle is.</p></details>
+      <details><summary class="title-2">How can I pay?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Visa, Mastercard, Interac, tap to pay and Canadian cash.</p></details>
+      <details><summary class="title-2">How much will my repair cost?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">It depends on the vehicle and the job. Call or send an appointment request with the year, make, model and what you are noticing.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Visit</p>
+      <h2 class="heading-2">Find the shop</h2>
+    </div>
+    <div class="visit">
+      <div class="card rv">
+        <h3 class="heading-6">Contact</h3>
+        <div class="contact-rows body-3">
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><div class="title-3">3927 3A Street NE</div><div class="body-6 muted">Calgary, AB T2E 6S7 · <a href="https://www.google.com/maps/search/?api=1&amp;query=3927+3A+St+NE+Calgary+AB+T2E+6S7" target="_blank" rel="noopener">Get directions</a></div></div></div>
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><a class="title-3" href="tel:+14032777174">403 277 7174</a><div class="body-6 muted">Call during shop hours</div></div></div>
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><a class="title-3" href="mailto:ourmechanicinc@mechanicnet.com" style="word-break:break-all">ourmechanicinc@mechanicnet.com</a><div class="body-6 muted">For questions and quotes</div></div></div>
+        </div>
+      </div>
+      <div class="card rv">
+        <h3 class="heading-6">Shop hours</h3>
+        <ul class="hours body-3">
+          <li><span>Monday</span><span>8 am to 5 pm</span></li>
+          <li><span>Tuesday</span><span>8 am to 5 pm</span></li>
+          <li><span>Wednesday</span><span>8 am to 5 pm</span></li>
+          <li><span>Thursday</span><span>8 am to 5 pm</span></li>
+          <li><span>Friday</span><span>8 am to 5 pm</span></li>
+          <li><span class="muted">Saturday and Sunday</span><span class="muted">Closed</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cta-final rv">
+      <h2 class="heading-3">Book your car in this week</h2>
+      <p class="body-3 muted">Tell the shop what your car is doing and pick a time that suits you.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="https://ourmechanicinc.mechanicnet.com/apps/shops/display?page=appointment" target="_blank" rel="noopener">Request an appointment</a>
+        <a class="btn btn-ghost btn-lg button-md" href="tel:+14032777174">Call 403 277 7174</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid caption-5">
+    <p>Unofficial concept by Hassan Ali, <a href="https://calgaryinsight.ca/" target="_blank" rel="noopener">Calgary Insight</a>. Not the official Our Mechanic Inc website. Facts and review quotes come from the shop's public MechanicNet pages; no logos or photos of the business are used.</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // mobile menu
+  var body=document.body, btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var links=panel.querySelectorAll('a');
+  links.forEach(function(a,i){ a.style.transitionDelay = Math.min(i*60,340)+'ms'; });
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  btn.addEventListener('click',function(){ setMenu(!body.classList.contains('menu-open')); });
+  links.forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  // scroll reveal
+  var rv=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window) || reduce){ rv.forEach(function(el){el.classList.add('in');}); }
+  else{
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  // tagline word reveal
+  var t=document.getElementById('tagline');
+  var hlFrom = t.textContent.indexOf('Family');
+  var words=t.textContent.trim().split(/\s+/);
+  var pos=0, html='';
+  words.forEach(function(w){
+    var idx=t.textContent.indexOf(w,pos); pos=idx+w.length;
+    html+='<span class="w'+(idx>=hlFrom?' hl':'')+'">'+w+'</span> ';
+  });
+  t.innerHTML=html;
+  var ws=t.querySelectorAll('.w');
+  if(reduce){ ws.forEach(function(w){w.classList.add('on');}); }
+  else{
+    var ticking=false;
+    function update(){
+      ticking=false;
+      var line=window.innerHeight*0.62;
+      ws.forEach(function(w){ if(w.getBoundingClientRect().top < line) w.classList.add('on'); });
+    }
+    window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  // current section in nav
+  var navLinks=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); }); } });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['services','why','reviews','faq','visit'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
