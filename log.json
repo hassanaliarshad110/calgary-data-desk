@@ -7236,8 +7236,21 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=4&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "16:41 Calgary",
-  "checks": []
+  "next_check": "19:41 Calgary",
+  "checks": [
+   {
+    "checked_at": "2026-12-04 16:41 Calgary (22:41 UTC)",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): max -0.2 C (max_air_temp_pst1hr 22Z), min -6.0 C (12Z hour), latest -0.4 C at 22Z; rise 5.8 C from the low, far below the 15 C chinook threshold and the 12.2 C needed for a top-5 Dec 4 high",
+    "gust": "gust values MSNG in SWOB since 05Z",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "11 (local day, feed latest 22:11 UTC); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies",
+    "evidence": "production/2026-12-04-MOMENT-watch/check-1641/",
+    "watch_note": "At 19:41: only new triggers (ECCC warning, gust >= 80, 15 C rise from the -6.0 C low i.e. >= 9.0 C, traffic spike, confirmed news) can qualify."
+   }
+  ]
  },
  {
   "date": "2026-12-04",
