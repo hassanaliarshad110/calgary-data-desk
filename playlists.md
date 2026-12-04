@@ -72,6 +72,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-01 · This Calgary Neighbourhood Was Once a French Village · YouTube: [Short](https://www.youtube.com/shorts/mjROJsXmge8) · Facebook: [reel](https://facebook.com/reel/40283976764581362) · Instagram: [reel](https://www.instagram.com/reel/DgbYWShKFIG/)
 - [ ] 2026-12-02 · The Lions on Calgary's Centre Street Bridge Aren't the Originals · YouTube: [Short](https://www.youtube.com/shorts/uDTPjuiQWtQ) · Facebook: [reel](https://facebook.com/reel/1695732658625854)
 - [ ] 2026-12-03 · This Calgary Lake Used to Be Prairie (Lake Bonavista) · YouTube: [Short](https://www.youtube.com/shorts/AEdArZ6WmI0) · Facebook: [reel](https://facebook.com/reel/1842962403699436) · Instagram: [reel](https://www.instagram.com/reel/DggjnBwPrH9/)
+- [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-04 18:30, Metricool 454873066; YouTube Short 2026-12-06 14:00, Metricool 454873074)
 
 ## Calgary News Explained
 
@@ -81,7 +82,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Monday/Wednesday/Friday news explained.
 
 ### To add
-- [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · (scheduled 17:00, not published yet: Instagram Reel, Facebook Reel, YouTube Short, Metricool 454627623)
+- [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
 
 - [ ] 2026-11-09 · Calgary's 2027 budget: what the preliminary numbers say · YouTube: [Short](https://www.youtube.com/shorts/JHlV0Ik29jU) · Facebook: [reel](https://facebook.com/reel/1777468610218016)
 - [ ] 2026-11-11 · Calgary's proposed budget: what it means for a typical home · YouTube: [Short](https://www.youtube.com/shorts/T1V7weO-uj4) · Facebook: [reel](https://facebook.com/reel/2351127165426353)

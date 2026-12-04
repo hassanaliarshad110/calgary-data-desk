@@ -1,0 +1,126 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This giant rock came all the way from Jasper.",
+    "said": "This giant rock came all the way from Jasper.",
+    "heard": "This giant rock came all the way from Jasper.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.645,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Big Rock, near Okotoks, is about the size of a three-storey apartment building.",
+    "said": "Big Rock, near Ohkuhtoks, is about the size of a three-storey apartment building.",
+    "heard": "Big Rock, near Okatox, is about the size of a three-story apartment building.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.757,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "In the last ice age, a rockslide dropped it onto a glacier.",
+    "said": "In the last ice age, a rockslide dropped it onto a glacier.",
+    "heard": "In the last ice age, a rock slide dropped it onto a glacier.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.499,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The ice carried it nearly four hundred kilometres, then left it on the prairie.",
+    "said": "The ice carried it nearly four hundred kilometres, then left it on the prairie.",
+    "heard": "The ice carried it nearly 400 kilometers, then left it on the prairie.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.203,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Have you seen Big Rock? Yes or no? Drop your thoughts below.",
+    "said": "Have you seen Big Rock? Yes or no? Drop your thoughts below.",
+    "heard": "Have you seen Big Rock? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.683,
+    "input_lufs": -21.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

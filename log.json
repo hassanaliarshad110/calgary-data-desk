@@ -7323,12 +7323,89 @@
      "youtube short"
     ],
     "publish_at": "2026-12-04T17:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "time_note": "Fixed CIVIC time 15:00 was not used: Hassan's own electoral-map Part 4 is scheduled to Facebook and Instagram at 15:00, plus his police-study Short (YouTube) at 14:30 and Reel at 16:00, so 15:00 would put two videos out together (section 7: never post several videos together). 17:00 is the earliest time 60+ min from every other Calgary Insight post today (16:00 police Reel; fun fact slot 18:30).",
-    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Origins Part 3, 12:30 electoral map Part 4, 14:30 police study Short, 17:00 this = 4 (section 0 cap). Today's PM fun fact (18:30) should defer its YouTube copy (news Shorts have priority over fun-fact Shorts)."
+    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Origins Part 3, 12:30 electoral map Part 4, 14:30 police study Short, 17:00 this = 4 (section 0 cap). Today's PM fun fact (18:30) should defer its YouTube copy (news Shorts have priority over fun-fact Shorts).",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1194343289647307",
+     "instagram": "https://www.instagram.com/reel/Dgi2A9MBrhn/",
+     "youtube": "https://www.youtube.com/shorts/GDDpn94vqKo"
+    },
+    "confirmed_by": "2026-12-04 PM run"
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This giant rock near Calgary came all the way from Jasper",
+  "topic_used": "Big Rock (Okotoks Erratic), near Okotoks south of Calgary: originally part of a mountain formation in what is now Jasper National Park; about 16,500 tonnes, about the size of a 3-storey apartment building; in the last ice age a rockslide dropped it onto a glacier; the ice carried it nearly 400 km (UCalgary estimate) and left it on the prairie.",
+  "changed_from_calendar": "Calendar topic 'Calgary's off-leash dog parks' failed the 0b.7b twist test (only a size/count statistic, the weakest fun-fact kind); replaced in the same category with an out-of-place nature fact about a place people can picture (cf. 'This Calgary forest belongs in the mountains').",
+  "central_figure": "Came from Jasper National Park, carried nearly 400 km by glacier (estimate, UCalgary)",
+  "sources": [
+   "https://www.alberta.ca/okotoks-erratic-big-rock",
+   "https://alberta.preserve.ucalgary.ca/sites/okotoks-erratic-big-rock/",
+   "https://amp.cbc.ca/news/canada/calgary/foothills-erratics-train-rocks-1.6728848",
+   "https://en.wikipedia.org/wiki/Okotoks_Erratic"
+  ],
+  "length_s": 21.5,
+  "video_path": "studio-videos/2026-12-04-PM/big-rock.mp4",
+  "thumbnail_path": "studio-videos/2026-12-04-PM/big-rock-thumb.jpg",
+  "package": "packages/2026-12-04-PM-big-rock-from-jasper.md",
+  "production": "production/2026-12-04-PM/ (scene.js, cues.json, durs.json, asr_report.json, phonemes.json, thumb.html)",
+  "identity": "Data Explainer lead (kinetic hook, counter slams, stamps, chips) + Storyteller drawn-landscape push-in + Civic process cutaway (rockslide onto glacier) + schematic route map (labelled schematic)",
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=big-rock-from-jasper",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/visit/explore/index.html with the day-trips list, whose daytrips.json includes 'Big Rock (Okotoks Erratic)')",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-04-PM.md",
+   "note": "round 1 not approved: caption 'size of an apartment building' -> 'low-rise apartment building'; Wikipedia added to the on-screen source line"
+  },
+  "asr": {
+   "mean_acc": 1.0,
+   "lines": 5,
+   "check": [],
+   "pauses_closed": []
+  },
+  "qc": {
+   "stills": "pass (fixed: route/rock icon position bug, map rescaled to clear the captions, map labels moved off the mountain band, S1 comparison raised above the captions, km counter and NEARLY stacked)",
+   "final": "pass (contact sheet + frames 0/0.5/1/1.5/21.3 s; 21.5 s; -14.5 LUFS; 4.4 MB; 1080x1920 30 fps; captions == narration; no end card; hook on screen at frame 0 over a moving push-in)",
+   "scores": "hook 2, motion explains 2, text size 2, map/schematic label 2, sound 2, captions 2, ending 1 (closing ~5.4 s, voiced line 4.7 s), thumbnail 2; no 0"
+  },
+  "posting_time_note": "18:30 slot free (last post today 17:00). YouTube copy deferred: section 0 caps YouTube at 4 uploads a day and Dec 4 already had 4 (10:00, 12:30, 14:30, 17:00); Dec 5 is full with Origins Part 4, electoral Part 5 and the flagship; moved to Sun Dec 6 14:00 (24-hour count well under 8).",
+  "posted": [
+   {
+    "metricool_id": 454873066,
+    "uuid": "5407152222591730066",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5407152222591730066",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-04T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 454873074,
+    "uuid": "-8808171669517938915",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8808171669517938915",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-06T14:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]
