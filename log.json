@@ -6709,7 +6709,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 3 (nothing rare so far)",
+  "title": "Watched: Dec 3 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-03 10:46 Calgary (16:46 UTC)",
   "detection": {
@@ -6723,7 +6723,7 @@
    "traffic_incidents_today_so_far": "7 (local day); prior 365-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies at the 10:41 check",
+  "verdict": "nothing qualifies (final check 19:41: peak 7.8 C, rise 10.2 C from -2.4 C low, below 15 C)",
   "watch_note": "Top-5 Dec 3 high needs >= 11.8 C; top-5 warm low would need >= -1.1 C (min already -2.4); cold ranks need <= -26.1 C min or <= -17.8 C max. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
   "evidence": "production/2026-12-03-MOMENT-watch/check-1041/",
   "sources": [
@@ -6732,7 +6732,7 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=3&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "19:41",
+  "next_check": null,
   "checks": [
    {
     "checked_at": "2026-12-03 16:41 Calgary (22:41 UTC)",
@@ -6745,6 +6745,17 @@
     "verdict": "nothing qualifies",
     "evidence": "production/2026-12-03-MOMENT-watch/check-1641/",
     "watch_note": "At 19:41: chinook moment only if the rise from the -2.4 C 15Z low reaches 15 C (>= 12.6 C before 15Z Dec 4); top-5 high needs >= 11.8 C; otherwise only an ECCC warning, gust >= 80, traffic spike or confirmed news."
+   },
+   {
+    "checked_at": "2026-12-03 19:41 Calgary (01:44 UTC Dec 4)",
+    "temp": "CYYC SWOB 00Z/01Z Dec 4: max_air_temp_pst24hrs 7.8 C, min_air_temp_pst24hrs -2.4 C, latest 3.7 C at 01Z and falling; rise 10.2 C, below the 15 C chinook threshold; far below the 11.8 C needed for a top-5 Dec 3 high (20261203 SWOB folder already rolled off dd.weather.gc.ca/today: 404)",
+    "gust": "gust values MSNG in SWOB",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts at 01:44 UTC",
+    "traffic_incidents_today_so_far": "20 (local day, feed latest 00:39 UTC Dec 4); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies (final check)",
+    "evidence": "production/2026-12-03-MOMENT-watch/check-1941/"
    }
   ]
  },
