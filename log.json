@@ -7139,5 +7139,58 @@
    }
   ],
   "posting_note": "Scheduled at the series slot, 11:00 Calgary time (60 min after the 10:00 Origins Part 3 posts, 90 min before the 12:30 YouTube Short). Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "LINKUP",
+  "type": "link-up",
+  "title": "Link-up: Alberta's electoral map Part 5 linked to the full study film",
+  "status": "done",
+  "film": {
+   "metricool_id": 449309554,
+   "publicUrl": "https://www.youtube.com/watch?v=C32NlwGC7DI",
+   "link_used": "https://youtu.be/C32NlwGC7DI",
+   "title": "Alberta's New Electoral Map: The Full Study, and Why Calgary Decides 2027"
+  },
+  "updated": [
+   {
+    "what": "Part 5 YouTube Short ('Watch the full study video on our channel', no link)",
+    "old_metricool_id": 449309633,
+    "metricool_id": 454315942,
+    "uuid": "-5553059428208327956",
+    "providers": [
+     "youtube"
+    ],
+    "publish_at": "2026-12-05T12:30",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5553059428208327956",
+    "change": "7b layout with '▶ Full film: https://youtu.be/C32NlwGC7DI'; study deep link kept"
+   },
+   {
+    "what": "Part 5 Facebook + Instagram Reel ('Catch up on the whole series on our page', no link)",
+    "old_metricool_id": 454172325,
+    "metricool_id": 454316131,
+    "uuid": "1356293731032450625",
+    "providers": [
+     "instagram"
+    ],
+    "publish_at": "2026-12-05T15:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1356293731032450625",
+    "change": "split: Facebook dropped from this post; Instagram caption in 7b layout with the youtu.be link; first comment unchanged"
+   }
+  ],
+  "created": [
+   {
+    "what": "Part 5 Facebook-only copy (from the split)",
+    "metricool_id": 454316308,
+    "uuid": "8245504315418690314",
+    "providers": [
+     "facebook"
+    ],
+    "publish_at": "2026-12-05T15:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8245504315418690314",
+    "change": "caption line '▶ Full film on our YouTube channel: Calgary Insight', no YouTube URL; firstCommentText = '▶ Full film: https://youtu.be/C32NlwGC7DI' then the existing study link"
+   }
+  ],
+  "note": "Link-up task 2026-12-04 09:41 run (PLAYBOOK 7b, step 5). No unscheduled pending_link items (Lost University parts 1-4 already scheduled; no FLAGSHIP teasers pending). No Facebook post today or tomorrow carried a YouTube link. Hassan's electoral-map Part 4 posts (Dec 4) don't point to the film, so they were left as they are."
  }
 ]
