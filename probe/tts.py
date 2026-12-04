@@ -25,6 +25,48 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary archive fetch block (2026-12-04 HISTORY stage 1) ---
+import gzip, concurrent.futures as cf, urllib.parse
+def _get(u, t=90, b=False):
+    err = ''
+    for _ in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (calgaryinsight research)'}), timeout=t)
+            d = r.read(); return d if b else d.decode('utf-8', 'replace')
+        except Exception as e:
+            err = 'ERR ' + repr(e)
+    return err if not b else None
+aw = os.path.join(out, 'archive'); os.makedirs(aw, exist_ok=True)
+found = {}
+def search(y):
+    res = {}
+    for q in ['date:[%d-12-04 TO %d-12-10] AND mediatype:texts' % (y, y), 'identifier:*_%d120*' % y]:
+        u = 'https://archive.org/advancedsearch.php?' + urllib.parse.urlencode({'q': q, 'fl[]': ['identifier','title','date','collection','imagecount'], 'rows': 1000, 'output': 'json'}, doseq=True)
+        t = _get(u)
+        try:
+            for d in json.loads(t)['response']['docs']: res[d['identifier']] = d
+        except Exception as e:
+            res['_err_' + q] = str(t)[:300]
+    return y, res
+with cf.ThreadPoolExecutor(8) as ex:
+    for y, r in ex.map(search, range(1900, 1970)): found[y] = r
+json.dump(found, open(os.path.join(aw, 'search.json'), 'w'), indent=0)
+pat = re.compile(r'^[A-Z]{2,4}_(\d{4})(\d{2})(\d{2})\d{2}$')
+want = []
+for y, r in found.items():
+    for i, d in r.items():
+        m = pat.match(i)
+        if m and int(m.group(1)) <= 1935 and m.group(2) == '12' and 4 <= int(m.group(3)) <= 10: want.append(i)
+def txt(i):
+    t = _get('https://archive.org/download/%s/%s_djvu.txt' % (i, i), 120)
+    if t and not t.startswith('ERR'):
+        open(os.path.join(aw, i + '.txt.gz'), 'wb').write(gzip.compress(t.encode()))
+    return i, (len(t) if t else 0)
+with cf.ThreadPoolExecutor(12) as ex: sizes = dict(ex.map(txt, sorted(want)))
+json.dump(sizes, open(os.path.join(aw, 'sizes.json'), 'w'), indent=0)
+print('archive fetch done', len(want))
+sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
