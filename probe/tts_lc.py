@@ -15,7 +15,7 @@ except Exception as e:
     voice = 'am_michael'; vname = 'am_michael'
 durs = {'voice': vname}
 for i, t in zip(J['ids'], J['text']):
-    sp = 1.16 if i.startswith('h') else 1.04
+    sp = 1.12 if i.startswith("h") else 0.97
     a, sr = k.create(t, voice=voice, speed=sp, lang='en-us')
     sf.write(os.path.join(out, f'lc_{i}.wav'), a, sr)
     durs[i] = round(len(a) / sr, 3)
