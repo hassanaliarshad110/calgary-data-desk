@@ -87,7 +87,18 @@
    "id": "2026-12-04-28-new-ctrain-cars-held-at-a-california-plant-as-a-49-million-counter-",
    "date": "2026-12-04",
    "published_at": "2026-12-04T23:42:12Z",
-   "words": 369
+   "words": 369,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Calgary_Lightrail._C_Train_%289575196728%29.jpg/1280px-Calgary_Lightrail._C_Train_%289575196728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Lightrail._C_Train_(9575196728).jpg",
+    "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Lightrail. C Train (9575196728)",
+    "query": "Calgary CTrain light rail vehicle",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary CTrain light rail vehicle"
   },
   {
    "title": "Proposed budget funds five of 17 priority recreation projects as councillors question pool hours and sport slots",
@@ -174,7 +185,18 @@
    "id": "2026-12-04-proposed-budget-funds-five-of-17-priority-recreation-projects-as-counc",
    "date": "2026-12-04",
    "published_at": "2026-12-04T23:42:12Z",
-   "words": 250
+   "words": 250,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary recreation centre swimming pool"
   },
   {
    "title": "Alberta makes its nurse practitioner primary care program permanent",
@@ -245,7 +267,18 @@
    "id": "2026-12-04-alberta-makes-its-nurse-practitioner-primary-care-program-permanent",
    "date": "2026-12-04",
    "published_at": "2026-12-04T23:42:12Z",
-   "words": 299
+   "words": 299,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Medical_examination_room_with_ultrasound_equipment.jpg/1280px-Medical_examination_room_with_ultrasound_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Medical_examination_room_with_ultrasound_equipment.jpg",
+    "credit": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Medical examination room with ultrasound equipment",
+    "query": "medical clinic examination room",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "medical clinic examination room"
   },
   {
    "title": "Stampede's Sam Centre receives $6-million gift for student programs",
@@ -301,7 +334,18 @@
    "id": "2026-12-04-stampede-s-sam-centre-receives-6-million-gift-for-student-programs",
    "date": "2026-12-04",
    "published_at": "2026-12-04T23:42:12Z",
-   "words": 152
+   "words": 152,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/BMO_Centre_Corral_Stampede_Park%2C_Calgary%2C_Alberta.jpg/1280px-BMO_Centre_Corral_Stampede_Park%2C_Calgary%2C_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BMO_Centre_Corral_Stampede_Park,_Calgary,_Alberta.jpg",
+    "credit": "Sergei S. Scurfield",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "BMO Centre Corral Stampede Park, Calgary, Alberta",
+    "query": "Stampede Park Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Stampede Park Calgary"
   },
   {
    "title": "Water use stays on target for a fourth straight week as a sunny, above-freezing stretch settles in",
@@ -343,7 +387,18 @@
    "id": "2026-12-04-water-use-stays-on-target-for-a-fourth-straight-week-as-a-sunny-above-",
    "date": "2026-12-04",
    "published_at": "2026-12-04T23:42:12Z",
-   "words": 164
+   "words": 164,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_Glenmore_Reservoir_Dam%2C_Calgary%2C_Alberta%2C_Canada.jpg/1280px-The_Glenmore_Reservoir_Dam%2C_Calgary%2C_Alberta%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Glenmore_Reservoir_Dam,_Calgary,_Alberta,_Canada.jpg",
+    "credit": "Dwayne Reilander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The Glenmore Reservoir Dam, Calgary, Alberta, Canada",
+    "query": "Glenmore Reservoir Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Glenmore Reservoir Calgary"
   }
  ]
 }
