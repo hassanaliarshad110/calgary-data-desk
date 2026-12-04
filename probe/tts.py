@@ -25,44 +25,24 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary archive fetch block (2026-12-04 HISTORY stage 2: page images + link check) ---
-import concurrent.futures as cf, gzip
-def _get(u, t=120):
+# --- temporary archive fetch block (2026-12-04 HISTORY stage 3: full-resolution pages) ---
+def _get(u, t=180):
     for _ in range(3):
         try:
             r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (calgaryinsight research)'}), timeout=t)
             return r.read()
         except Exception as e:
-            err = repr(e)
+            pass
     return None
-log = {}
-for ID in ['EDE_1905120401', 'RDM_1906120401']:
-    aw = os.path.join(out, 'pages', ID); os.makedirs(aw, exist_ok=True); lg = log[ID] = {}
-    m = _get('https://archive.org/metadata/' + ID)
-    open(os.path.join(aw, 'metadata.json'), 'wb').write(m or b'')
-    try: meta = json.loads(m); n = int(meta['metadata'].get('imagecount', 12)); lg['files'] = [f['name'] for f in meta['files']]
-    except Exception as e: n = 12; lg['meta_err'] = repr(e)
-    x = _get('https://archive.org/download/%s/%s_djvu.xml' % (ID, ID), 300)
-    if x: open(os.path.join(aw, ID + '_djvu.xml.gz'), 'wb').write(gzip.compress(x))
-    lg['djvu_xml'] = len(x or b'')
-    def page(i):
-        for u in ['https://archive.org/download/%s/page/n%d_w2400.jpg' % (ID, i), 'https://archive.org/download/%s/page/n%d.jpg' % (ID, i),
-                  'https://iiif.archive.org/iiif/%s$%d/full/2400,/0/default.jpg' % (ID, i)]:
-            d = _get(u)
-            if d and d[:2] == b'\xff\xd8':
-                open(os.path.join(aw, 'p%02d.jpg' % i), 'wb').write(d); return i, u, len(d)
-        return i, None, 0
-    with cf.ThreadPoolExecutor(6) as ex: lg['pages'] = list(ex.map(page, range(n)))
-res = {}
-for u in ['https://calgaryinsight.ca/city-stories/', 'https://calgaryinsight.ca/visit/river/', 'https://calgaryinsight.ca/communities/hillhurst/', 'https://calgaryinsight.ca/communities/', 'https://calgaryinsight.ca/visit/explore/']:
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60); bb = r.read().decode('utf-8', 'replace')
-        t = re.search(r'<title>(.*?)</title>', bb, re.S); res[u] = {'status': r.status, 'final': r.geturl(), 'title': t.group(1).strip() if t else None, 'len': len(bb), 'h1': re.findall(r'<h1[^>]*>(.*?)</h1>', bb, re.S)[:3]}
-    except Exception as e: res[u] = {'err': repr(e)}
-log['links'] = res
-os.makedirs(os.path.join(out, 'pages'), exist_ok=True)
-json.dump(log, open(os.path.join(out, 'pages', 'log.json'), 'w'), indent=1)
-print('pages done'); sys.exit(0)
+ID = 'EDE_1905120401'; aw = os.path.join(out, 'full'); os.makedirs(aw, exist_ok=True); log = {}
+for i in (0, 2):
+    for u in ['https://iiif.archive.org/iiif/3/%s%%24%d/full/max/0/default.jpg' % (ID, i), 'https://iiif.archive.org/iiif/%s$%d/full/full/0/default.jpg' % (ID, i),
+              'https://archive.org/download/%s/page/n%d.jpg' % (ID, i), 'https://archive.org/download/%s/page/n%d_w5000.jpg' % (ID, i)]:
+        d = _get(u)
+        log.setdefault(str(i), []).append([u, len(d or b''), (d or b'')[:2] == b'\xff\xd8'])
+        if d and d[:2] == b'\xff\xd8' and len(d) > 2500000:
+            open(os.path.join(aw, 'p%02d.jpg' % i), 'wb').write(d); break
+json.dump(log, open(os.path.join(aw, 'log.json'), 'w'), indent=1); print(log); sys.exit(0)
 # --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
