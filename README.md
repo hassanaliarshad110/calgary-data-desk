@@ -24,6 +24,33 @@ CONTENT SCOPE (Hassan's rule, Nov 30 2026; overrides every older topic rule and 
 - When adding new calendar rows, follow this scope; alternate shrine and scholar across the two daily topics where possible;
   place a person's shrine near their occasion day.
 
+FORMAT v2 (Hassan, Dec 3 2026: "change format, better animation and narration"; overrides every older rule below on length, visuals, narration pace and captions)
+Why: Nov 13 - Dec 2 nearly every reel stalled at 140-230 views (average watch time 2-14 s on 1.5-2.5 min reels), so Facebook stopped after its first test batch.
+The one breakout (Arabic Hamza reel, Nov 23: 5,189 views) shows the page grows when people keep watching.
+- LENGTH 30-45 s (50 s max). 6 narration lines: 1 hook, 4 story beats building to ONE twist or surprising fact, 1 short close
+  (question + "comment" + follow line + tomorrow teaser). One story only; no lists of books in the narration (attribute contested points in a few words).
+  At rate +0% Asad speaks ~2.1 words/s and Hamed ~1.3-1.5 words/s (commas add pauses): budget ~80 Urdu words and ~55 Arabic words in total.
+- HOOK: frame 0 already moving and bright, hook as BIG on-screen text (max 7 words, white/gold, high contrast), spoken within the first 2 s.
+  No title card, no dark fade-in, no logo first. A surprising claim or a question.
+- 3D LOOK: real 3D with three.js inside the headless-Chrome page (lib3d/sv3d.js, three r187 vendored in lib3d/vendor/three):
+  modelled domes, minarets, arches, courtyards, terrain, night sky, lantern-lit interiors, books and manuscripts; the camera always moves
+  (dolly, orbit, crane, push-in); god rays, fog, dust/light particles, soft bloom. At least one camera move per scene; no static frame over 1.5 s;
+  cut on narration beats. Original modelling only, never copied from a photo. Reuse and extend lib3d every episode.
+- NARRATION: storyteller delivery: short spoken sentences (12 words or fewer), "..." pause before the twist, rate +0%.
+- CAPTIONS (burned in): word by word in 2-4 word chunks, big bold white with a dark outline, key word in gold, band y 1150-1450.
+- SOUND: score clearly audible (moods.json "score_gain" ~0.55), ducked under the voice, a riser into the twist and a soft impact on it
+  ("cues": {"<scene>": "twist3"} -> mix.py), final mix -14 LUFS (ffmpeg loudnorm I=-14 TP=-1.5 at mux).
+- FACEBOOK CAPTION: 3 short lines only: hook line; viewer question + "comment 👇" (in the post's language); 4-5 hashtags in that language + #ShiaVoice.
+  No book citations in the caption (they stay in the episode's claims.md). No links.
+- Layout: text only inside y 250-1450 and clear of the right 120 px; small "SHIA VOICE" header from 3 s; the last ~3 s carry the question,
+  COMMENT / FOLLOW chips and a tomorrow chip over the moving 3D scene (no separate static end card).
+- Template: the newest v2 episode (ep44 first: Sayyid Murtada). Its render.py serves the repo over local HTTP (ES modules) and runs WebGL on
+  SwiftShader: `python3 render.py <lang> <audio_dir> preview|full|thumb`. Preview 0.0/0.5/1.0/1.5 s and the busiest frames before a full render.
+
+lib3d/sv3d.js pieces: makeStage (renderer + UnrealBloom + grade), camKeys, skyDome, stars, envFromSky, terrain, tiledFloor, dome, minaret,
+archWall, arcade, shrine, lightShaft, godRays, lantern, particles, holyLight3D (the ONLY way a holy personality appears), silhouette
+(featureless, dark; stand/sit/lie/bow), bookshelf, library, scroll (letter with calligraphy), cityscape (riverside old city), tick.
+
 Hard rules
 - Never show the face or hands of the Prophet, the Ahlul Bayt or any holy personality: they appear only as light (`holyLight`).
 - Other people are dark silhouettes with no features. Nothing graphic.

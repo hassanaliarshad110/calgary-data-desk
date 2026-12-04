@@ -39,6 +39,18 @@ def crackle(a, b, lvl):
     bed[s:e] += (c * .5 + roar * .3) * env * lvl
 for sc_i, lvl in MOODS.get('crackle', []):
     crackle(starts[sc_i], starts[sc_i] + cfg['scenes'][sc_i]['dur'] - .2, lvl)
+# FORMAT v2: cue points from cfg.json (e.g. "twist3" written by render.py) -> seconds into a scene
+CUES = {int(k): cfg[v] for k, v in MOODS.get('cues', {}).items() if cfg.get(v) is not None}
+for sc_i, sec in CUES.items():   # soft impact on the twist: low boom + short noise burst
+    imp = starts[sc_i] + sec; s = int(imp * SR); n = int(SR * 1.6); tt = np.arange(n) / SR
+    hit = (np.sin(2 * np.pi * 48 * tt) * 1.0 + np.sin(2 * np.pi * 96 * tt) * .25 + .35 * rng.standard_normal(n) * np.exp(-tt * 22)) * np.exp(-tt * 3.2)
+    bed[s:s + n] += hit.astype(np.float32)[:max(0, N - s)] * MOODS.get('impact_gain', .5)
+for sc_i, sec in CUES.items():   # riser into the twist: filtered noise swell + rising tone, ending on the impact
+    L = MOODS.get('riser_len', 2.4); e = int((starts[sc_i] + sec) * SR); s = max(0, e - int(L * SR)); n = e - s; tt = np.arange(n) / SR; u = tt / max(L, 1e-3)
+    nz = rng.standard_normal(n).astype(np.float32); k = max(2, int(SR * .004)); nz = nz - np.convolve(nz, np.ones(k) / k, mode='same')
+    f = 180 * 2 ** (u * 2.6); ph = 2 * np.pi * np.cumsum(f) / SR
+    rise = (nz * .22 + np.sin(ph) * .35 + np.sin(ph * 1.5) * .15) * (u ** 2.2)
+    bed[s:e] += rise.astype(np.float32) * MOODS.get('riser_gain', .45)
 for sc_i, frac in MOODS.get('thud', []):
     imp = starts[sc_i] + cfg['scenes'][sc_i]['dur'] * frac; s = int(imp * SR); n = int(SR * 1.2); tt = np.arange(n) / SR
     thud = (np.sin(2 * np.pi * 55 * tt) + .5 * rng.standard_normal(n) * np.exp(-tt * 30)) * np.exp(-tt * 5)
@@ -47,13 +59,14 @@ for sc_i, frac in MOODS.get('thud', []):
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from score import build_score
 moods, imps = MOODS['moods'], {int(k): v * cfg['scenes'][int(k)]['dur'] for k, v in MOODS.get('impacts', {}).items()}
+imps.update(CUES)
 sc = build_score(starts, [s['dur'] for s in cfg['scenes']], moods, imps)
 sc = np.pad(sc, (0, max(0, N - len(sc))))[:N]
 # duck bed under voice
 env = np.abs(vo); win = int(SR * .3); env = np.convolve(env, np.ones(win) / win, mode='same')
 duck = 1 - 0.45 * np.clip(env / (env.max() * .25 + 1e-9), 0, 1)
 duck_m = 1 - 0.6 * np.clip(env / (env.max() * .25 + 1e-9), 0, 1)
-mix = vo * 1.0 + bed * duck + sc * 0.30 * duck_m
+mix = vo * 1.0 + bed * duck * MOODS.get('bed_gain', 1.0) + sc * MOODS.get('score_gain', 0.30) * duck_m
 fade = int(SR * 2.0); end = int(total * SR); mix = mix[:end]; mix[-fade:] *= np.linspace(1, 0, fade)
 mix = mix / (np.abs(mix).max() + 1e-9) * 0.89
 with wave.open(str(OUT / 'mix.wav'), 'wb') as f:
