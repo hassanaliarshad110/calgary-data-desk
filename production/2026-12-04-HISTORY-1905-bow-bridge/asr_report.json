@@ -1,0 +1,197 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "mean_acc": 0.992
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh five, Calgary's badly needed new bridge over the Bow was in the paper.",
+    "said": "On this day in nineteen oh five, Calgary's badly needed new bridge over the Boe was in the paper.",
+    "heard": "On this day in 1905, Calgary's badly needed new bridge over the bow was in the paper.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.4,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-one years ago today, the Edmonton Bulletin reprinted a piece from the Calgary Herald.",
+    "said": "A hundred and twenty-one years ago today, the Edmuntn Bulletin reprinted a piece from the Calgary Herald.",
+    "heard": "121 years ago today, the Edmonton Bulletin reprinted a piece from the Calgary Herald.",
+    "acc": 0.944,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.877,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "bulletin",
+      "before": "reprinted",
+      "at": 4.33,
+      "was": 0.18,
+      "words": [
+       [
+        "bulletin",
+        3.56,
+        4.18
+       ],
+       [
+        "reprinted",
+        4.18,
+        4.82
+       ],
+       [
+        "a",
+        4.82,
+        5.1
+       ],
+       [
+        "piece",
+        5.1,
+        5.42
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It said the old Bow Marsh bridge was so shaky, the first big flood could have carried it away.",
+    "said": "It said the old Boe Marsh bridge was so shaky, the first big flood could have carried it away.",
+    "heard": "It said the old Bow Marsh Bridge was so shaky, the first big flood could have carried it away.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.336,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "said": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "heard": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.035,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "A steel bridge went up there in nineteen oh six, and it became known as the Louise Bridge, after his daughter.",
+    "said": "A steel bridge went up there in nineteen oh six, and it became known as the Louise Bridge, after his daughter.",
+    "heard": "A steel bridge went up there in 1906 and it became known as the Louise Bridge after his daughter.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.424,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+    "said": "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+    "heard": "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.379,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Have you crossed the Louise Bridge? Yes or no?",
+    "said": "Have you crossed the Louise Bridge? Yes or no?",
+    "heard": "Have you crossed the Louise Bridge? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.771,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

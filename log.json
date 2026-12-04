@@ -7039,5 +7039,105 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1905: one big flood could have swept this bridge away",
+  "topic_used": "Daily Edmonton Bulletin, Mon Dec 4, 1905, p. 3, 'KEEP UP THE GOOD WORK' (Calgary Herald reprint): Hon. Mr. Cushing's good start as Minister of Public Works and member for Calgary; a new bridge over the Bow west of the city was badly needed, the old Bow Marsh structure so precarious the first big flood would have carried it down stream. Background: steel bridge built 1906 at the Bow Marsh site, became known as the Louise Bridge after Louise Cushing, W. H. Cushing's daughter; today's concrete Louise Bridge (1921) at 10 Street links the West End and Kensington.",
+  "paper": "Daily Edmonton Bulletin (Edmonton, Alta., daily), Vol. III No. 280",
+  "page": 3,
+  "year": 1905,
+  "issue_date": "1905-12-04",
+  "archive_id": "EDE_1905120401",
+  "scan_shown": "real page images (full-resolution IIIF): page-1 masthead with date line, page-3 item crop (its own column only)",
+  "sources": [
+   "https://archive.org/details/EDE_1905120401",
+   "https://archive.org/metadata/EDE_1905120401",
+   "https://archive.org/download/EDE_1905120401/page/n2_w2400.jpg",
+   "https://www.calgary.ca/info-requests/archives/building-bridges.html",
+   "https://calgary.skyrisecities.com/news/2017/04/two-louise-bridges.26322",
+   "https://everydaytourist.ca/calgary-visitor-information/2015/3/2/bridges-over-the-bow",
+   "https://calgaryguardian.com/whats-in-a-name-part-ii/",
+   "https://en.wikipedia.org/wiki/William_Henry_Cushing",
+   "https://en.wikipedia.org/wiki/Louise_Bridge",
+   "https://en.wikipedia.org/wiki/List_of_bridges_in_Calgary"
+  ],
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-04-HISTORY.md",
+   "note": "R1: line 0 'Calgary's plan' implied a City plan (fixed). R2: 'Calgary got word' implied the news first reached Calgary that day (fixed to 'was in the paper'). The story passed every source check in both rounds, so it went to a third fresh auditor instead of a backup (as on Dec 3)."
+  },
+  "stories_dropped": [
+   "1900: year used Nov 29",
+   "1901 Le Manitoba Dec 4: one passing mention; Calgary Weekly Herald Dec 5: OCR garbled, concert/church notes",
+   "1902 The Outcrop Dec 4: a Calgary doctor's visit (too weak)",
+   "Daily Edmonton Bulletin 1903-12-04 'CALGARY NEWS': unconfirmed rumour of a lost $10,000 parcel beside a bigamy-arrest headline (crime)",
+   "1904 (Dec 4 a Sunday; Dec 5 Bulletin): Calgary only in an ad"
+  ],
+  "backups": [
+   "Red Deer News 1906-12-04 'Transfer of Alberta Hotel, Calgary'",
+   "Edmonton Bulletin 1902-12-05 W. R. Hull's brick for his new Stephen Avenue building",
+   "Edmonton Daily Bulletin 1907-12-04 (unread)"
+  ],
+  "length_s": 46.84,
+  "video_path": "studio-videos/2026-12-04-HISTORY-1905-bow-bridge/calgary-on-this-day-2026-12-04.mp4",
+  "thumbnail": "studio-videos/2026-12-04-HISTORY-1905-bow-bridge/calgary-on-this-day-2026-12-04-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-04-HISTORY-1905-bow-bridge/calgary-on-this-day-2026-12-04.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-04-HISTORY-1905-bow-bridge/calgary-on-this-day-2026-12-04-thumb.jpg"
+  },
+  "package": "packages/2026-12-04-HISTORY-1905-bow-bridge.md",
+  "scene": "production/2026-12-04-HISTORY-1905-bow-bridge/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings, sepia film, B&W drawn wooden bridge over a rushing river as the hook) + Civic word highlights on the scan + Explainer timeline, wooden-to-steel bridge morph, real OSM/City base map with pin",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (Actions run for commit 4ec2194)",
+   "asr_mean_acc": 0.992,
+   "check_lines": [],
+   "pauses_closed": [
+    1
+   ],
+   "pauses_closed_note": "line 1: 0.18 s pause after 'Bulletin' closed to 0.06 s; silence scan of the final WAV shows no mid-phrase gap (all pauses at commas)",
+   "durs": [
+    6.4,
+    6.877,
+    6.336,
+    5.035,
+    7.424,
+    6.379,
+    3.771
+   ],
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box waltz in G, crackle, projector hum, river rush under the hook; -14.1 LUFS"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and busiest scenes checked; 0b clipping windowed, flood key line to one row, map inset moved to top, West End label re-placed)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "200 via studio-probe lane, 2026-12-04 ('River & pathways: a visitor's guide · Calgary Insight')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 454122025,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2637682487892003411",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-04T11:00",
+    "status": "PENDING (scheduled)",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the series slot, 11:00 Calgary time (60 min after the 10:00 Origins Part 3 posts, 90 min before the 12:30 YouTube Short). Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube."
  }
 ]
