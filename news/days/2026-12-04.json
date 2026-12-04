@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-04",
+ "published_at": "2026-12-04T23:42:12Z",
+ "articles": [
+  {
+   "title": "28 new CTrain cars held at a California plant as a $49-million counter-tariff looms",
+   "dek": "Calgary Transit told council the last 28 of 40 Siemens light rail vehicles are waiting in Sacramento, pushing the retirement of the oldest CTrain cars to June 2028.",
+   "section": "Transit and roads",
+   "body": [
+    "Twenty-eight new light rail vehicles ordered for Calgary's CTrain system are sitting at Siemens' plant in Sacramento, California, because bringing them into Canada now would trigger a 25 per cent retaliatory tariff, city officials told council during budget talks on Thursday, Dec. 3 [1][2].",
+    "Calgary Transit director Sharon Fleming said the tariff would add about $49 million to the cost of the cars if they were imported now [1][2]. \"That's a substantial amount of money,\" Fleming told council [1].",
+    "The city ordered 40 of the Siemens vehicles in 2022, in three lots [1][2]. Global News reported the cars average between $6.6 million and $7 million each, depending on exchange rates and commissioning costs, while the Calgary Herald put the price at roughly $7 million each [1][2]. The first 12 cars were delivered and began carrying passengers on the Red Line in June [1][2].",
+    "The new cars are meant to replace the U2 cars that have been in service since the 1980s [1]. Because of the hold-up, the planned phase-out of the U2 fleet has moved from March 2028 to June 2028 [1][2].",
+    "Accounts differ slightly on what is being done to resolve the issue. Global News reported that Fleming said Siemens is working with the federal government to have the counter-tariff waived [1]. The Herald reported that the city is writing letters in support of an exemption [2].",
+    "The counter-tariff was introduced by the federal government under Prime Minister Mark Carney earlier this year, according to the Herald [2]. In October, the city's supply chain director, Amit Patil, told council that the city's total tariff exposure could exceed $315 million, with more than $100 million of that tied to transit, including $31 million for the Green Line and $84 million for other transit projects [2].",
+    "Also in October, council wrote to federal Finance Minister François-Philippe Champagne asking for an exemption for contracts signed before Sept. 8 and a relief fund for later contracts [2]. Mayor Jeromy Farkas said the minister has not replied, and noted that $50 million is roughly equal to a two per cent property tax increase for homeowners [2].",
+    "The disclosure came as council works through the city's 2027-2030 budget, which continues at city hall [2]."
+   ],
+   "key_facts": [
+    "28 of 40 Siemens LRVs are waiting in Sacramento, California",
+    "A 25% Canadian counter-tariff would add about $49 million",
+    "U2 car retirement moves from March 2028 to June 2028",
+    "City tariff exposure could top $315 million, over $100 million of it transit"
+   ],
+   "topics": [
+    "Transit",
+    "City Council",
+    "Budget and taxes",
+    "Federal",
+    "Economy"
+   ],
+   "image_query": "Calgary CTrain light rail vehicle",
+   "charts": [
+    {
+     "title": "Calgary's order of 40 Siemens light rail vehicles",
+     "kind": "bar",
+     "labels": [
+      "Delivered and in service",
+      "Held in California"
+     ],
+     "series": [
+      {
+       "name": "Vehicles",
+       "values": [
+        12,
+        28
+       ]
+      }
+     ],
+     "unit": "vehicles",
+     "source": 1
+    },
+    {
+     "title": "Transit-related tariff exposure reported to council in October",
+     "kind": "hbar",
+     "labels": [
+      "Green Line",
+      "Other transit projects"
+     ],
+     "series": [
+      {
+       "name": "Exposure",
+       "values": [
+        31,
+        84
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+     "outlet": "Global News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/nearly-30-calgary-transit-trains-232544822.html",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "City delaying LRT procurement from U.S. due to $49-million tariff costs",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/city-delaying-lrt-procurement-u-212452429.html",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-04-28-new-ctrain-cars-held-at-a-california-plant-as-a-49-million-counter-",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T23:42:12Z",
+   "words": 369
+  },
+  {
+   "title": "Proposed budget funds five of 17 priority recreation projects as councillors question pool hours and sport slots",
+   "dek": "The 2027-2030 budget would put $185 million into the Forest Lawn Aquatic and Fitness Centre, but 12 priority recreation projects would get no capital money.",
+   "section": "City Hall",
+   "body": [
+    "Calgary city council spent part of its Dec. 3 budget deliberations on recreation, as councillors asked how the city will meet demand for pools, ice and fields while many proposed projects go unfunded [1].",
+    "Of the city's 17 priority recreation projects, the proposed 2027-2030 budget would fund five, leaving 12 without capital money [1]. The largest item is $185 million for the Forest Lawn Aquatic and Fitness Centre [1]. Another $98.9 million would go to new spaces, including the Foothills Multisport Fieldhouse and the Kingsland and Belmont athletic parks [1].",
+    "The city manages 148 recreation-related assets, 23 of them aquatic facilities [1].",
+    "Some councillors questioned building new facilities when some existing ones are underused, LiveWire Calgary reported [1]. Ward 7 Coun. Myke Atkinson asked about limits on booking slots for sports such as girls' ringette, and pointed to restricted hours at older pools, including the Acadia Aquatic and Fitness Centre and the Shouldice Aquatic Centre [1]. According to the report, Acadia is closed Friday through Sunday [1].",
+    "Heather Johnson, the city's director of recreation and social programs, said youth groups get priority when facility time is booked, but that availability will stay tight unless new facilities are built [1]. \"There's just more people playing more sports, more year-round sports,\" Johnson said [1].",
+    "Council is reviewing the four-year budget service by service before final votes. Recreation is one of several areas, alongside transit and water, where councillors have weighed rising demand against the size of proposed tax and rate increases [1]."
+   ],
+   "key_facts": [
+    "5 of 17 priority recreation projects would be funded",
+    "$185M for the Forest Lawn Aquatic and Fitness Centre",
+    "$98.9M for new spaces including the Foothills Multisport Fieldhouse",
+    "The city has 148 recreation assets, 23 of them aquatic"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Parks and recreation",
+    "City services",
+    "Sports"
+   ],
+   "image_query": "Calgary recreation centre swimming pool",
+   "wards": [
+    7
+   ],
+   "communities": [
+    "Forest Lawn",
+    "Kingsland",
+    "Acadia"
+   ],
+   "charts": [
+    {
+     "title": "Priority recreation projects in the proposed 2027-2030 budget",
+     "kind": "bar",
+     "labels": [
+      "Funded",
+      "Not funded"
+     ],
+     "series": [
+      {
+       "name": "Projects",
+       "values": [
+        5,
+        12
+       ]
+      }
+     ],
+     "unit": "projects",
+     "source": 1
+    },
+    {
+     "title": "Largest proposed recreation capital items",
+     "kind": "hbar",
+     "labels": [
+      "Forest Lawn Aquatic and Fitness Centre",
+      "Fieldhouse and athletic parks"
+     ],
+     "series": [
+      {
+       "name": "Capital",
+       "values": [
+        185,
+        98.9
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary council reviews rec funding as sport slots, pool hours tighten",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/03/calgary-council-reviews-rec-funding-as-sport-slots-pool-hours-tighten/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-04-proposed-budget-funds-five-of-17-priority-recreation-projects-as-counc",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T23:42:12Z",
+   "words": 250
+  },
+  {
+   "title": "Alberta makes its nurse practitioner primary care program permanent",
+   "dek": "The province is also putting $5 million into a new University of Alberta certificate and expanding mentorship for nurse practitioners.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The Alberta government is making its Nurse Practitioner Primary Care Program permanent [1][2][3]. The program pays nurse practitioners to run their own primary care practices with a roster of patients.",
+    "There are 111 nurse practitioners practising through the program across the province, all regulated by the College of Registered Nurses of Alberta [2][3]. Each is working toward a panel of 900 patients, which the province says could give almost 100,000 more Albertans a regular primary care provider [2]. The province invested $26 million in the program this year, with priority for new applicants in areas of greater need [2].",
+    "The announcement was made by Justin Wright, the minister of primary and preventative health services [2]. Reports differ slightly on the timing: one report described the announcement as made Thursday, while others published it on Friday, Dec. 4 [1][2][3].",
+    "Along with the change, the province is providing $5 million to the University of Alberta for a post-master's certificate in nurse practitioner specialty practice, aimed at rural, remote and Indigenous communities, including emergency department work [2][3]. The first students are expected in spring 2027 [2][3]. Advanced Education Minister Myles McDougall also spoke about the certificate [2].",
+    "The province has approved 39 mentorship pairs, with one-time $10,000 grants for experienced nurse practitioners and physicians who mentor new practitioners during their first 18 months [2]. The mentorship work supports primary care in 17 Alberta communities [2]. A provincial nurse practitioner workforce framework is expected to be finished by the end of the year [2].",
+    "The Nurse Practitioner Association of Alberta welcomed the decision [2][3]. Association president Lucie Lapierre called it \"an important milestone for nurse practitioners and access to care in Alberta\" [3].",
+    "The reports read for this article did not break out how many of the program's nurse practitioners work in Calgary."
+   ],
+   "key_facts": [
+    "111 nurse practitioners now practise through the program",
+    "Each aims for a panel of 900 patients",
+    "$26 million invested in the program this year",
+    "$5 million for a new University of Alberta certificate starting spring 2027"
+   ],
+   "topics": [
+    "Health",
+    "Provincial",
+    "Education"
+   ],
+   "image_query": "medical clinic examination room",
+   "charts": [
+    {
+     "title": "Nurse practitioner program: new provincial money",
+     "kind": "bar",
+     "labels": [
+      "Program funding this year",
+      "U of A certificate"
+     ],
+     "series": [
+      {
+       "name": "Amount",
+       "values": [
+        26,
+        5
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alberta makes nurse practitioner primary care program permanent",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/alberta-makes-nurse-practitioner-primary-care-program-permanent/",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Alberta makes nurse practitioner program permanent to expand access to primary care",
+     "outlet": "EverythingGP",
+     "url": "https://everythinggp.com/2026/12/04/alberta-makes-nurse-practitioner-program-permanent-to-expand-access-to-primary-care/",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Alberta makes nurse practitioner primary care program permanent",
+     "outlet": "Head Topics (from CTV News)",
+     "url": "https://ca.headtopics.com/news/alberta-makes-nurse-practitioner-primary-care-program-90459471",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-04-alberta-makes-its-nurse-practitioner-primary-care-program-permanent",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T23:42:12Z",
+   "words": 299
+  },
+  {
+   "title": "Stampede's Sam Centre receives $6-million gift for student programs",
+   "dek": "A family endowment will support education programs at the Stampede Park museum, which expects to reach more than 21,000 students a year by mid-2027.",
+   "section": "Community and events",
+   "body": [
+    "The Sam Centre, the Calgary Stampede's museum and heritage centre on Stampede Park, has received a $6-million investment from the Norris Family Endowment Fund to support its education programs, Stampede officials said [1].",
+    "The donors are Alan and Shelly Norris [1]. Shelly Norris recently became board chair of the Calgary Stampede Foundation, and Alan Norris is a former president and chief executive of Brookfield Residential Properties [1].",
+    "Since it opened in 2024, the Sam Centre has welcomed more than 7,000 students a year, according to LiveWire Calgary [1]. Aaron Park, the Stampede's deputy director of learning and cultures, projected the centre will serve more than 21,000 students by June 2027 [1].",
+    "Park said the gift will help make sure the space remains available to future students [1]. \"Education programs are incredibly important,\" Shelly Norris said [1].",
+    "The gift is directed at school programming rather than new construction, according to the report [1]."
+   ],
+   "key_facts": [
+    "$6 million from the Norris Family Endowment Fund",
+    "More than 7,000 students a year since the Sam Centre opened in 2024",
+    "More than 21,000 students projected by June 2027"
+   ],
+   "topics": [
+    "Arts and culture",
+    "Education",
+    "Community"
+   ],
+   "image_query": "Stampede Park Calgary",
+   "charts": [
+    {
+     "title": "Sam Centre student visits",
+     "kind": "bar",
+     "labels": [
+      "Yearly since 2024 opening",
+      "Projected by June 2027"
+     ],
+     "series": [
+      {
+       "name": "Students",
+       "values": [
+        7000,
+        21000
+       ]
+      }
+     ],
+     "unit": "people",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary Stampede museum receives $6M gift to enrich student programs",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/03/calgary-stampede-museum-receives-6m-gift-to-enrich-student-programs/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-04-stampede-s-sam-centre-receives-6-million-gift-for-student-programs",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T23:42:12Z",
+   "words": 152
+  },
+  {
+   "title": "Water use stays on target for a fourth straight week as a sunny, above-freezing stretch settles in",
+   "dek": "Calgary used 493 million litres of water on Dec. 2 under Stage 4 restrictions, while forecasters call for sunshine and highs above zero for the coming week.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgarians have now kept water use on target for four full weeks in a row while Stage 4 outdoor water restrictions remain in place, the City of Calgary reported on Thursday [1]. The city recorded 493 million litres of water used on Dec. 2 [1].",
+    "CTV News Calgary reported the four-week streak based on the city's latest daily figures, as Stage 4 restrictions continued [1].",
+    "On the weather side, Environment and Climate Change Canada called for a touch of snow overnight into Friday and possible morning fog, followed by sunshine on Friday and in the days ahead, the Calgary Herald reported [2]. Conditions were expected to be breezy Friday and Saturday [2].",
+    "Friday's forecast high was 0 C with an overnight low of -4 C, and forecast highs for the following week were all above freezing [2].",
+    "Also on Sunday, the Calgary Hitmen hold their final Teddy Bear Toss game at the Scotiabank Saddledome at 2 p.m., according to the Herald's daily roundup [2]."
+   ],
+   "key_facts": [
+    "493 million litres used on Dec. 2",
+    "Four full weeks of water use on target under Stage 4 restrictions",
+    "Friday high 0 C, low -4 C; next week's highs all above freezing"
+   ],
+   "topics": [
+    "Water",
+    "Weather",
+    "City services"
+   ],
+   "image_query": "Glenmore Reservoir Calgary",
+   "updated_from": "2026-12-03-light-snow-tonight-then-a-warm-up-that-could-reach-14-c-by-tuesday-as-",
+   "sources": [
+    {
+     "title": "Calgary water use remains below target for 4 full weeks",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-water-use-remains-below-target-for-4-full-weeks/",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Today in Calgary: Sunny weather forecast for coming days | Energy leaders chat about Bill C-39",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-energy-leaders-chat-124208266.html",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-04-water-use-stays-on-target-for-a-fourth-straight-week-as-a-sunny-above-",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T23:42:12Z",
+   "words": 164
+  }
+ ]
+}
