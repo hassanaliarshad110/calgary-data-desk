@@ -15,7 +15,7 @@
 },
 {
 "id": "n3",
-"text": "Machiavelli tells his story in chapter fourteen of The Prince. Who has the advantage here? How do we advance? How do we fall back?",
+"text": "Machiavelli tells his story in chapter fourteen of The Prince. Who has the advantage here? How do we advance?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -36,7 +36,7 @@
 },
 {
 "id": "n5",
-"text": "Look at when he did the hard thinking. Not in the battle. On a calm day.",
+"text": "He did the hard thinking... on a calm day. Not in the battle.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,14 +64,14 @@
 },
 {
 "id": "n8",
-"text": "One warning, though. This is not worrying. Worry asks what if... and freezes. Preparation asks what if... and answers.",
+"text": "This isn't worry. Worry asks what if... and freezes. Preparation asks what if... and answers.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "So today, take a ten-minute walk. Pick one thing that matters. Ask three what-ifs... and answer each one before you get home.",
+"text": "So today, take a ten-minute walk. Ask three what-ifs about one thing that matters... and answer each one before you get home.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
