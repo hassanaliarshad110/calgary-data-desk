@@ -1,0 +1,14 @@
+h1 [N] He pretended he'd lost a camel... so why did he end up finding one?
+n2 [N] Book Two of Rumi's Masnavi. One man has really lost his camel... and the clues people give him are wrong.
+n3 [N] A second man joins him. "I've lost a camel too!" It's a lie... or so he thinks. He wants a share of this one.
+n4 [N] He copies every word. Wherever the owner runs... he runs.
+n5 [N] Then, out in the desert, he sees a camel grazing. His own... the one he'd forgotten he'd lost.
+q1 [Q] "Till I found it, I was not seeking it."
+n6 [N] Rumi isn't praising the trick. But the running took him... to what was already his.
+n7 [N] Like joining the early run club, just because your friend goes. Then one cold morning... the run is yours.
+n8 [N] Later, he tells the real seeker...
+q2 [Q] "Thy sincerity led thee to seek; my seeking led me to a feeling of sincerity."
+n9 [N] We wait to feel ready... then start. In this story, the start came first. The feeling followed.
+n10 [N] This morning, give 20 minutes to something you're only half sure about... next to someone who's all in.
+n11 [N] What did you start for the wrong reason... that became yours?
+n12 [N] Follow Awazzzz... and keep moving.
