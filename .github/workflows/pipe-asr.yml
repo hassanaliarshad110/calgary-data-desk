@@ -1,0 +1,21 @@
+name: Pipe ASR
+on:
+  push:
+    branches: [pipe-asr]
+permissions:
+  contents: write
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - run: pip install -q faster-whisper
+      - run: python asr.py
+      - run: |
+          cd _o && git init -q -b pipe-asr-out
+          git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"
+          git add -A && git commit -q -m "Pipe transcripts"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" pipe-asr-out
