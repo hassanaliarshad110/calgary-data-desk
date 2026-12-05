@@ -44,7 +44,7 @@ The one breakout (Arabic Hamza reel, Nov 23: 5,189 views) shows the page grows w
   No book citations in the caption (they stay in the episode's claims.md). No links.
 - Layout: text only inside y 250-1450 and clear of the right 120 px; small "SHIA VOICE" header from 3 s; the last ~3 s carry the question,
   COMMENT / FOLLOW chips and a tomorrow chip over the moving 3D scene (no separate static end card).
-- Template: the newest v2 episode (ep44 first: Sayyid Murtada; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
+- Template: the newest v2 episode (ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
   `TWIST_AT` in render.py from silencedetect on the twist line, and cityscape `clear` zones so no houses stand inside a courtyard). Its render.py serves the repo over local HTTP (ES modules) and runs WebGL on
   SwiftShader: `python3 render.py <lang> <audio_dir> preview|full|thumb`. Preview 0.0/0.5/1.0/1.5 s and the busiest frames before a full render.
 
@@ -52,6 +52,10 @@ lib3d/sv3d.js pieces: makeStage (renderer + UnrealBloom + grade), camKeys, skyDo
 archWall, arcade, shrine, lightShaft, godRays, lantern, particles, holyLight3D (the ONLY way a holy personality appears), silhouette
 (featureless, dark; stand/sit/lie/bow; veil:true for a woman), bookshelf, library, scroll (letter with calligraphy), cityscape (riverside old city), tick,
 calligraphyBand (abstract pseudo-script inscription band, reveal(u) lights it gold), blueMosque (Timurid iwan portal + turquoise dome + two minarets + arcades), coins (falling gold coins). (ep45)
+ep46 (Sayyida Ruqayya, Damascus) adds: souq (covered market street: barrel-vault iron roof with holes dropping sun shafts, shopfronts, goods), sparkles (twinkling glints; userData.k(v) sets strength),
+mirrorTex / mirrorMat (Persian aine-kari mirror mosaic), mirrorRoom (mirror-lined shrine room with arched niches, mirror dome, chandelier), zarih (silver lattice cage over a grave, gold cornice, green cover),
+ruins (roofless broken walls with jagged tops, fallen blocks), inscribedStone (slab carved with abstract script; reveal(u) fills it with gold), smallShrine (white-stone shrine with mirror arches, gold dome, one minaret, courtyard),
+stoneMat, whiteStone. ep46 render.py also takes STONE_AT / DATE_AT (measured beats inside the twist line) next to TWIST_AT.
 
 Hard rules
 - Never show the face or hands of the Prophet, the Ahlul Bayt or any holy personality: they appear only as light (`holyLight`).
