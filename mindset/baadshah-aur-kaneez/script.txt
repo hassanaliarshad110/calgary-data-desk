@@ -1,0 +1,14 @@
+h1 [N] The king's doctors... and every cure made her sicker. Why?
+n2 [N] It's the first story in Rumi's Masnavi. A king's handmaiden falls ill... and his doctors boast a cure for every pain.
+q1 [Q] "The more cures and remedies they applied, the more did the illness increase."
+n3 [N] Then a stranger comes. A healer. He examines her... and sees what they missed.
+q2 [Q] "well in body, but stricken in heart."
+n4 [N] But for whom? He sends everyone out... takes her pulse... asks about home.
+n5 [N] Town after town... nothing. Then... Samarcand. Her pulse jumps.
+n6 [N] The sickness wasn't in her body. She'd been parted from a goldsmith... in Samarcand.
+n7 [N] Rumi adds a picture. A donkey with a thorn jumps... and the thorn goes deeper.
+n8 [N] That's us when work or a habit goes wrong. New app. New planner. More coffee. More jumping.
+n9 [N] When every fix fails... stop stacking new ones. Look for the thorn.
+n10 [N] Pick one problem you keep patching. Ask what changed... right before it started.
+n11 [N] Where's your thorn hiding right now? Drop it below.
+n12 [N] Follow Awazzzz... and find the thorn.
