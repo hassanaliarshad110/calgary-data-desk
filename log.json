@@ -7539,7 +7539,7 @@
    "traffic_incidents_today_so_far": "4 (local day, feed latest 16:02 UTC); prior 365-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies at 10:41",
+  "verdict": "nothing qualifies at 10:41 or 16:41",
   "watch_note": "Top-5 Dec 5 high needs >= 11.7 C; cold ranks need <= -27.2 C min or <= -19.8 C max. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
   "evidence": "production/2026-12-05-MOMENT-watch/check-1041/",
   "sources": [
@@ -7548,8 +7548,21 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=5&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "16:41",
-  "checks": []
+  "next_check": "19:41",
+  "checks": [
+   {
+    "checked_at": "2026-12-05 16:41 Calgary (22:41 UTC)",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): max 4.9 C (max_air_temp_pst1hr 22Z), min -7.7 C (min_air_temp_pst1hr 14Z), latest 4.2 C at 22Z; afternoon warm-up of 12.6 C from the low, below the 15 C chinook threshold; far below the 11.7 C needed for a top-5 Dec 5 high",
+    "gust": "gust values MSNG in SWOB",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "11 (local day); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies",
+    "evidence": "production/2026-12-05-MOMENT-watch/check-1641/",
+    "watch_note": "At 19:41: chinook moment only if the rise from the -7.7 C 14Z low reaches 15 C (>= 7.3 C before 14Z Dec 6); top-5 high needs >= 11.7 C; otherwise only an ECCC warning, gust >= 80, traffic spike or confirmed news."
+   }
+  ]
  },
  {
   "date": "2026-12-05",
