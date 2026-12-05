@@ -1,0 +1,18 @@
+{
+ "v": [
+  "Calgary's biggest water pipe broke. Then, it broke again.",
+  "Inside, the steel wires holding the pressure in had corroded, and snapped.",
+  "An independent panel found it was due for inspection three times. None happened.",
+  "Should council keep setting your water rates? The full film is at calgary insight dot c a."
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 1.06
+  },
+  "hook_speed": 1.0,
+  "close_speed": 0.97
+ }
+}
