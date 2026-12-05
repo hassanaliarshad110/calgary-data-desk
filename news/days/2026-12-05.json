@@ -1,0 +1,446 @@
+{
+ "date": "2026-12-05",
+ "published_at": "2026-12-05T23:38:07Z",
+ "articles": [
+  {
+   "title": "Farkas asks Ottawa for tariff relief as 28 new CTrain cars wait in California",
+   "dek": "Calgary's mayor wants federal help to bring home light rail cars that face a possible $49-million Canadian counter-tariff.",
+   "section": "Transit and roads",
+   "updated_from": "2026-12-04-28-new-ctrain-cars-held-at-a-california-plant-as-a-49-million-counter-",
+   "body": [
+    "Mayor Jeromy Farkas is asking the federal government for a tariff break on new CTrain cars that are being held at a manufacturing plant in the United States [1][2]. The request follows city officials' disclosure to council this week that 28 light rail vehicles ordered for Calgary Transit are at Siemens' plant in Sacramento, California, because bringing them across the border now would expose them to Canada's 25 per cent retaliatory tariffs [2][3].",
+    "What is new since Thursday's council update is the mayor's direct appeal to Ottawa. According to one report, Farkas made the demand on Friday, Dec. 4, asking for an exemption for city contracts signed before Canada's counter-tariffs were put in place [2]. The same report says he wrote to federal Finance Minister François-Philippe Champagne in October and the letter went unanswered, and that a city update in October estimated Calgary's unmitigated tariff exposure across its spending at $308 million to $449 million [2]. Those details could not be confirmed in a second source.",
+    "Transit officials say the tariff on the 28 cars alone could cost upwards of $49 million [3]. The cars are part of an order of 40 vehicles bought in three lots at about $6.6 million to $7 million each, depending on exchange rates and commissioning costs, and 12 have already arrived [3]. Full delivery was originally set for March 2028, and the latest schedule targets June 2028 [3].",
+    "Calgary Transit director Sharon Fleming told council officials are working to reduce the risk, and said Siemens is working with the Government of Canada to have the counter-tariff waived, a process she said takes time [3]. She told Global News the orders were placed at least four years ago [3]. The new cars are meant to replace the last of the system's oldest U2 cars, in service since the 1980s, according to one report [2].",
+    "Views on the fix differ. Stephanie Kusie, the Conservative member for the federal electoral district of Calgary Midnapore and the official opposition's international trade critic, said Ottawa needs a new trade deal with the United States rather than exemptions, while a federal spokesperson pointed to relief available through remissions on Canadian counter-tariffs, according to the same report [2]. The Green Line's trains, being built in Spain, are not affected [2].",
+    "No federal decision on the city's request had been reported as of Saturday [1][2]."
+   ],
+   "key_facts": [
+    "28 of 40 new CTrain cars are held at Siemens' Sacramento plant",
+    "A 25% Canadian counter-tariff could add more than $49 million",
+    "12 cars have arrived; full delivery now targeted for June 2028",
+    "Farkas is asking Ottawa to exempt contracts signed before the counter-tariffs"
+   ],
+   "topics": [
+    "Transit",
+    "City Council",
+    "Federal",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary CTrain",
+   "charts": [
+    {
+     "title": "Calgary's order of 40 new light rail cars",
+     "kind": "bar",
+     "labels": [
+      "Delivered",
+      "Held in California"
+     ],
+     "series": [
+      {
+       "name": "Cars",
+       "values": [
+        12,
+        28
+       ]
+      }
+     ],
+     "unit": "cars",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "title": "Farkas pleads for tariff relief on C-Train cars with Ottawa",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/farkas-pleads-for-tariff-relief-on-c-train-cars-with-ottawa/",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "28 new Calgary light-rail cars stuck in California as counter-tariff threatens $49M extra cost",
+     "outlet": "N Globe",
+     "url": "https://nglobenews.com/en/article/calgary-lrv-tariff-28-trains-stuck-california-2026-12-05",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-05-farkas-asks-ottawa-for-tariff-relief-as-28-new-ctrain-cars-wait-in-cal",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 393
+  },
+  {
+   "title": "Homicide unit investigates suspicious death on Macleod Trail S.E. downtown",
+   "dek": "A man was found dead after police were called about a person in distress around noon on Saturday.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police are investigating a suspicious death in the downtown core after a man was found dead on Saturday, Dec. 5 [1][2].",
+    "Officers were called at about noon to reports of a person in distress in the 600 block of Macleod Trail S.E., the Calgary Police Service said in a release issued at 2:09 p.m. [1]. When they arrived, they found a man who was later pronounced dead at the scene [1].",
+    "Members of the Homicide Unit were on scene Saturday afternoon, and police describe the death as suspicious [1][2]. Police did not say what made the death suspicious or whether anyone else was involved [1]. An autopsy will be carried out by the Office of the Chief Medical Examiner in the coming days [1].",
+    "Police have not released the man's identity or age, and have given no information about suspects, arrests or possible charges [1]. The service said more information would be shared when it becomes available [1]. CTV News also reported on the investigation along Macleod Trail S.E. on Saturday afternoon [2].",
+    "Anyone with information is asked to call the Calgary Police Service at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Police called around noon Saturday, Dec. 5",
+    "600 block of Macleod Trail S.E.",
+    "Homicide Unit investigating; autopsy to follow",
+    "Tips: 403-266-1234"
+   ],
+   "topics": [
+    "Public safety"
+   ],
+   "image_query": "Macleod Trail Calgary downtown",
+   "location": {
+    "lat": 51.0457,
+    "lon": -114.0598,
+    "label": "600 block of Macleod Trail S.E."
+   },
+   "sources": [
+    {
+     "title": "Police investigate suspicious death downtown",
+     "outlet": "Calgary Police Service (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/police-investigate-suspicious-death-downtown-macleod-trail/",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "Investigation underway into suspicious death on Macleod Trail",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/investigation-underway-into-suspicious-death-on-macleod-trail/",
+     "published": "2026-12-05"
+    }
+   ],
+   "id": "2026-12-05-homicide-unit-investigates-suspicious-death-on-macleod-trail-s-e-downt",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 188
+  },
+  {
+   "title": "Alberta's unemployment rate falls to 6.9 per cent in November",
+   "dek": "The province's jobless rate dropped 0.4 points as the national rate fell to 6.4 per cent, Statistics Canada says.",
+   "section": "Business and economy",
+   "body": [
+    "Alberta's unemployment rate fell to 6.9 per cent in November, down 0.4 percentage points from October, according to Statistics Canada's monthly Labour Force Survey released on Friday, Dec. 4 [1][2].",
+    "Employment in the province rose 0.1 per cent to about 2,663,000 people [1]. The provincial rate remains above the national figure: across Canada, the unemployment rate fell 0.3 points to 6.4 per cent as fewer people searched for work, and employment rose by 24,000 [1].",
+    "The drop follows a weaker October. A month earlier, the October survey had shown Alberta's rate climbing to 7.3 per cent from 6.4 per cent in September, with Calgary's rate rising to 6.6 per cent from 6.3 per cent [3]. At the time, Servus Credit Union chief economist Charles St-Arnauld said the figures still showed the provincial economy was stronger than the rest of the country [3].",
+    "Construction stood out in the November report. Nationally, construction employment was up 58,000 from a year earlier, and Statistics Canada said those gains were concentrated in Alberta, which added 36,000 construction jobs, an increase of 14.2 per cent [1].",
+    "Statistics Canada reports city-level figures as three-month moving averages, and a November figure for Calgary was not included in the main release [1]. Other national measures were weaker over the year: the employment rate was 60.5 per cent, unchanged from October but down 0.4 points from a year earlier, and the participation rate slipped to 64.7 per cent [1]."
+   ],
+   "key_facts": [
+    "Alberta: 6.9% unemployment in November, down 0.4 points",
+    "Canada: 6.4%, down 0.3 points; 24,000 jobs added",
+    "Alberta construction jobs up 36,000 (14.2%) over the year",
+    "October had seen Alberta at 7.3% and Calgary at 6.6%"
+   ],
+   "topics": [
+    "Economy",
+    "Provincial"
+   ],
+   "image_query": "Calgary downtown skyline",
+   "charts": [
+    {
+     "title": "Unemployment rate, November 2026",
+     "kind": "bar",
+     "labels": [
+      "Alberta",
+      "Canada"
+     ],
+     "series": [
+      {
+       "name": "Unemployment rate",
+       "values": [
+        6.9,
+        6.4
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Labour Force Survey, November 2026",
+     "outlet": "Statistics Canada",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Unemployment in Alberta drops in November, sitting at 6.9%",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/unemployment-in-alberta-drops-in-november-sitting-at-69/",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Unemployment up in Alberta and Calgary, but economist says province still doing better than rest of Canada",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/unemployment-alberta-calgary-economist-says-224542084.html",
+     "published": "2026-11-06"
+    }
+   ],
+   "id": "2026-12-05-alberta-s-unemployment-rate-falls-to-6-9-per-cent-in-november",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 240
+  },
+  {
+   "title": "Feeder main refill to finish this weekend as Calgary stays on track to lift water restrictions next week",
+   "dek": "Water use was 488 million litres on Dec. 3, and the city says Stage 4 rules could end the week of Dec. 7 if work goes to plan.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-04-water-use-stays-on-target-for-a-fourth-straight-week-as-a-sunny-above-",
+   "body": [
+    "Calgary and the communities that draw on its water system remain in the green zone, with 488 million litres used on Thursday, Dec. 3, below the daily target of 500 million litres [1][2]. The city said that figure included water used to refill the original Bearspaw South Feeder Main and to pressure-test the new one [1].",
+    "The city laid out the remaining steps on Friday. Refilling of the original pipe should finish this weekend, followed by water quality testing, after which crews will slowly open valves and start pumps at the Bearspaw Water Treatment Plant [1]. If all goes to plan, the original main will return to service and Stage 4 restrictions will lift next week [1]. The city's restrictions page says it expects the lift during the week of Dec. 7 [2].",
+    "The new feeder main is on track to enter service later in December, with pressure testing and flushing under way, so residents may see water draining in some areas [1]. Single-lane closures on Parkdale Boulevard will continue for another week between 9 a.m. and 3 p.m. while medians are restored, and Bowness will see intermittent road closures for about two more weeks [1].",
+    "Until the restrictions lift, no outdoor water use is permitted, and fines start at $3,000 [2]. Indoor conservation is still requested [1][2]. WinSport has permission for limited snowmaking at about 40 per cent of capacity under an exemption dated Dec. 4 [2].",
+    "The weather is turning milder after a cool Friday. CTV News forecasters said temperatures are expected to climb over the next five days [3]."
+   ],
+   "key_facts": [
+    "Dec. 3 water use: 488 million litres (target: under 500 million)",
+    "Original main refill to finish this weekend, then quality tests",
+    "Restrictions expected to lift the week of Dec. 7",
+    "New feeder main to enter service later in December"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Weather"
+   ],
+   "image_query": "Bearspaw Water Treatment Plant Calgary",
+   "charts": [
+    {
+     "title": "Daily water use vs target",
+     "kind": "bar",
+     "labels": [
+      "Dec. 2",
+      "Dec. 3"
+     ],
+     "series": [
+      {
+       "name": "Water used",
+       "values": [
+        493,
+        488
+       ]
+      },
+      {
+       "name": "Target ceiling",
+       "values": [
+        500,
+        500
+       ]
+      }
+     ],
+     "unit": "million litres",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "City asks residents to keep saving water as original feeder main nears return to service",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/city-asks-residents-to-keep-saving-water-as-original-feeder-main-nears-return-to-service/",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Stage 4 water restrictions in effect",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "A cooler Friday, but temperatures are set to climb",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/a-cooler-friday-but-temperatures-are-set-to-climb/",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-05-feeder-main-refill-to-finish-this-weekend-as-calgary-stays-on-track-to",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 262
+  },
+  {
+   "title": "Alberta passes natural gas pipeline law after Calgary-based TC Energy drops its opposition",
+   "dek": "Bill 45 lets the province plan key gas systems and, as a last resort, create a Crown entity to build pipelines.",
+   "section": "Alberta and Canada",
+   "updated_from": "2026-11-23-alberta-tables-natural-gas-pipeline-bill-as-calgary-based-tc-energy-wa",
+   "body": [
+    "Alberta's Natural Gas Infrastructure Act, Bill 45, passed third reading in the legislature on Tuesday, Dec. 1, the provincial government said [1]. The law sets up a framework for planning strategic natural gas infrastructure and takes effect on proclamation, with details to come in regulations [1].",
+    "Under the act, the government can designate critical natural gas infrastructure systems and appoint an authority to plan them on a system-wide basis [1]. It also creates a framework for a future Crown entity to take part in gas transmission as a last resort, if industry cannot meet the province's needs [1]. The province says future projects remain subject to regulatory, environmental and Indigenous consultation requirements [1].",
+    "The bill passed after a possible dispute with industry appeared to be averted, with Calgary-based TC Energy and Canadian Utilities endorsing it [2][3]. When the bill was tabled on Nov. 23, TC Energy had warned it could put pipeline expansion at risk; its chief executive, François Poirier, had written to Premier Danielle Smith on Nov. 21 warning of market instability [3]. According to one report, the version that passed removed a section dealing with system planning agreements made before the bill, including a 2008 agreement between TC Energy and Canadian Utilities [3].",
+    "The province says the changes are needed as demand for gas grows from the oilsands, data centres and other industries [2]. A cabinet report reviewed by The Canadian Press in September said TC Energy's dominant position had contributed to a market failure and recommended provincial Crown corporations for new gas pipelines; the act allows such entities to be created [3].",
+    "How the government will use the new powers will depend on regulations that have not yet been released [1]."
+   ],
+   "key_facts": [
+    "Bill 45 passed third reading Dec. 1",
+    "Province can designate critical gas systems and appoint a planning authority",
+    "Allows a Crown entity to build transmission as a last resort",
+    "TC Energy and Canadian Utilities endorsed the final version"
+   ],
+   "topics": [
+    "Provincial",
+    "Energy",
+    "Business"
+   ],
+   "image_query": "natural gas pipeline Alberta",
+   "sources": [
+    {
+     "title": "Strengthening Alberta's natural gas network",
+     "outlet": "Government of Alberta",
+     "url": "https://www.alberta.ca/strengthening-albertas-natural-gas-network",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Alberta pipeline bill passes in legislature, gets support from TC, Canadian Utilities",
+     "outlet": "CTV News (The Canadian Press)",
+     "url": "https://www.ctvnews.ca/edmonton/article/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "Alberta Passes Natural Gas Pipeline Bill With Support From TC Energy and Canadian Utilities",
+     "outlet": "Electric City Magazine",
+     "url": "https://www.electriccitymagazine.ca/alberta-passes-natural-gas-pipeline-bill-with-support-from-tc-energy-and-canadian-utilities",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-05-alberta-passes-natural-gas-pipeline-law-after-calgary-based-tc-energy-",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 284
+  },
+  {
+   "title": "Two charged after police seize loaded handguns and about $60,000 in drugs in northwest Calgary",
+   "dek": "A five-month investigation ended with a traffic stop and search warrants at a home on Tekarra Drive N.W.",
+   "section": "Public safety",
+   "body": [
+    "Two Calgary residents are facing a long list of drug and firearms charges after a months-long police investigation in the city's northwest, the Calgary Police Service said on Thursday, Dec. 3 [1].",
+    "Officers from District 2 Patrol and the District 2 General Investigations Unit had been looking into suspected drug trafficking and firearms offences since July [1]. On Tuesday, Dec. 1, officers made a traffic stop and took two people into custody, then executed search warrants at a home in the 400 block of Tekarra Drive N.W. and at associated vehicles [1].",
+    "Police say they seized two loaded 9-mm handguns, about 576 grams of cocaine with an estimated street value of $57,610, about 32 grams of fentanyl valued at about $2,584, and $1,325 in cash [1].",
+    "Marqus Anthony Barnes-Calles, 22, faces charges including three counts of possession of a controlled substance for the purpose of trafficking, two counts of pointing a firearm, and several counts related to unauthorized possession and careless storage of firearms [1]. Nyaguich Lam Nyoch, 22, faces charges including three counts of possession for the purpose of trafficking and several firearms counts [1]. Both were also charged with possession of proceeds of crime under $5,000 and carrying a concealed weapon [1]. They were scheduled to appear in court on Friday, Dec. 4 [1]. None of the charges has been proven in court.",
+    "Anyone with information is asked to call police at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Two loaded 9-mm handguns seized",
+    "About 576 g of cocaine ($57,610) and 32 g of fentanyl ($2,584)",
+    "Search warrants at the 400 block of Tekarra Drive N.W.",
+    "Two 22-year-olds charged"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary Police Service vehicle",
+   "charts": [
+    {
+     "title": "Estimated street value of drugs seized",
+     "kind": "hbar",
+     "labels": [
+      "Cocaine (576 g)",
+      "Fentanyl (32 g)"
+     ],
+     "series": [
+      {
+       "name": "Value",
+       "values": [
+        57610,
+        2584
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Two charged following investigation into firearms and drug trafficking",
+     "outlet": "Calgary Police Service (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/two-charged-following-investigation-into-firearms-and-drug-trafficking/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-05-two-charged-after-police-seize-loaded-handguns-and-about-60-000-in-dru",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 236
+  },
+  {
+   "title": "Capitals rout Flames 10-3 as Ovechkin scores in his 1,600th NHL game and final Saddledome visit",
+   "dek": "Calgary has now lost four of its last five games and has not won in five at home.",
+   "section": "Community and events",
+   "body": [
+    "The Washington Capitals beat the Calgary Flames 10-3 at the Scotiabank Saddledome on Saturday afternoon, Dec. 5, in front of a sellout crowd of 19,289 [1].",
+    "Dylan Strome and Boone Jenner each scored twice for Washington [1][2]. Pierre-Luc Dubois opened the scoring 43 seconds into the game, and the Capitals led 3-0 before the halfway mark of the first period [1][3]. Martin Pospisil, Maxim Tsyplakov and Jake Middleton scored for Calgary [1].",
+    "The afternoon also marked a milestone for Washington captain Alex Ovechkin, who played his 1,600th NHL game, becoming the 15th player to reach that mark and the third to do it with one team [1][3]. He scored at 19:13 of the second period to end a 21-game goalless stretch and also had an assist, and received a standing ovation from the crowd [1][2]. It was his last scheduled visit to the Saddledome, which is in its final NHL season [3].",
+    "Flames starter Devin Cooley was pulled after allowing four goals on 10 shots, and Dustin Wolf stopped 12 of 18 shots in relief [1]. Washington's Logan Thompson made 22 saves [1].",
+    "The loss leaves Calgary at 12-17-2, with four losses in its last five games and no wins in its last five at home (0-4-1) [1]. The Flames host the Nashville Predators on Tuesday, Dec. 8 [2]."
+   ],
+   "key_facts": [
+    "Final: Capitals 10, Flames 3",
+    "Attendance 19,289 (sellout)",
+    "Ovechkin scored in his 1,600th NHL game",
+    "Flames 12-17-2; next host Nashville on Dec. 8"
+   ],
+   "topics": [
+    "Sports",
+    "Events"
+   ],
+   "image_query": "Scotiabank Saddledome",
+   "location": {
+    "lat": 51.0374,
+    "lon": -114.0519,
+    "label": "Scotiabank Saddledome"
+   },
+   "charts": [
+    {
+     "title": "Goals by team",
+     "kind": "bar",
+     "labels": [
+      "Capitals",
+      "Flames"
+     ],
+     "series": [
+      {
+       "name": "Goals",
+       "values": [
+        10,
+        3
+       ]
+      }
+     ],
+     "unit": "goals",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alex Ovechkin snaps scoring drought in Capitals' 10-3 rout of Flames",
+     "outlet": "Medicine Hat News (The Canadian Press)",
+     "url": "https://medicinehatnews.com/sports/national-sports/2026/12/05/alex-ovechkin-snaps-scoring-drought-in-capitals-10-3-rout-of-flames/",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "Strome, Jenner Score Twice as Capitals Overwhelm Flames 10-3",
+     "outlet": "Wire Report",
+     "url": "https://wire.report/article/strome-jenner-score-twice-as-capitals-overwhelm-flames-2026-12-05",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "Capitals vs. Flames live updates: Alex Ovechkin's farewell tour hits Calgary's Saddledome for milestone game",
+     "outlet": "Russian Machine Never Breaks",
+     "url": "https://russianmachineneverbreaks.com/2026/12/05/capitals-flames-live-updates-alex-ovechkin-farewell-tour-calgary-saddledome-milestone/",
+     "published": "2026-12-05"
+    }
+   ],
+   "id": "2026-12-05-capitals-rout-flames-10-3-as-ovechkin-scores-in-his-1-600th-nhl-game-a",
+   "date": "2026-12-05",
+   "published_at": "2026-12-05T23:38:07Z",
+   "words": 219
+  }
+ ]
+}
