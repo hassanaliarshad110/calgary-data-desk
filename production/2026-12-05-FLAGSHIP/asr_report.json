@@ -1,0 +1,428 @@
+{
+ "summary": {
+  "v": {
+   "lines": 14,
+   "check": [],
+   "pauses_closed": [
+    6,
+    7,
+    8
+   ],
+   "mean_acc": 0.992
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's zoo is on an island. This one, in the Bow River.",
+    "said": "Calgary's zoo is on an island. This one, in the Boe River.",
+    "heard": "Calgary Zoo is on an island. This one in the Bow River.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.479,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "In eighteen ninety, the Town of Calgary leased three river islands from the federal government, and named the lower one for Saint George.",
+    "said": "In eighteen ninety, the Town of Calgary leased three river islands from the federal government, and named the lower one for Saint George.",
+    "heard": "In 1890, the town of Calgary leased three river islands from the federal government and named the lower one for St. George.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.739
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.659,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It became a park. To reach it, a ferry was built, and the river swept it away, twice.",
+    "said": "It became a park. To reach it, a ferry was built, and the river swept it away, twice.",
+    "heard": "It became a park. To reach it, a ferry was built, and the river swept it away twice.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.292,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "In nineteen seventeen, two deer were penned on the island. It was the start of an animal park.",
+    "said": "In nineteen seventeen, two deer were penned on the island. It was the start of an animal park.",
+    "heard": "In 1917, two deer were penned on the island. It was the start of an animal park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.505,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "In nineteen twenty-nine, the Calgary Zoological Society was founded, and the animal park became the Calgary Zoo.",
+    "said": "In nineteen twenty-nine, the Calgary Zoological Society was founded, and the animal park became the Calgary Zoo.",
+    "heard": "In 1929, the Calgary Zoological Society was founded, and the Animal Park became the Calgary Zoo.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.955,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "But an island in the Bow comes with a risk.",
+    "said": "But an island in the Boe comes with a risk.",
+    "heard": "But an island in the bow comes with a risk.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.261,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "In June twenty thirteen, the river rose. Staff moved more than a hundred animals off the island in a matter of hours.",
+    "said": "In June twenty thirteen, the river rose. Staff moved more than a hundred animals off the island in a matter of hours.",
+    "heard": "In June 2013, the river rose. Staff moved more than 100 animals off the island in a matter of hours.",
+    "acc": 0.955,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 6.746,
+    "input_lufs": -22.8,
+    "flow_fixed": [
+     {
+      "after": "island",
+      "before": "in",
+      "at": 5.59,
+      "was": 0.27,
+      "words": [
+       [
+        "island",
+        5.12,
+        5.48
+       ],
+       [
+        "in",
+        5.48,
+        5.92
+       ],
+       [
+        "a",
+        5.92,
+        6.02
+       ],
+       [
+        "matter",
+        6.02,
+        6.22
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In low-lying areas, the water reached four metres. A young hippo got out of his enclosure and roamed the building.",
+    "said": "In low-lying areas, the water reached four metres. A young hippo got out of his enclosure and roamed the building.",
+    "heard": "In low-lying areas, the water reached four meters. A young hippo got out of his enclosure and roamed the building.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.234,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "enclosure",
+      "before": "and",
+      "at": 5.18,
+      "was": 0.27,
+      "words": [
+       [
+        "enclosure",
+        4.58,
+        5.02
+       ],
+       [
+        "and",
+        5.02,
+        5.54
+       ],
+       [
+        "roamed",
+        5.54,
+        5.84
+       ],
+       [
+        "the",
+        5.84,
+        5.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "The damage came to about fifty million dollars. The zoo didn't fully reopen until late November.",
+    "said": "The damage came to about fifty million dollars. The zoo didn't fully reopen until late November.",
+    "heard": "The damage came to about $50 million. The zoo didn't fully reopen until late November.",
+    "acc": 0.938,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.938
+     }
+    ],
+    "dur": 5.281,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "million",
+      "before": "dollars",
+      "at": 2.51,
+      "was": 0.41,
+      "words": [
+       [
+        "fifty",
+        1.16,
+        1.56
+       ],
+       [
+        "million",
+        1.56,
+        1.88
+       ],
+       [
+        "the",
+        2.78,
+        3.0
+       ],
+       [
+        "zoo",
+        3.0,
+        3.22
+       ]
+      ]
+     },
+     {
+      "after": "reopen",
+      "before": "until",
+      "at": 4.44,
+      "was": 0.19,
+      "words": [
+       [
+        "reopen",
+        3.82,
+        4.26
+       ],
+       [
+        "until",
+        4.26,
+        4.84
+       ],
+       [
+        "late",
+        4.84,
+        5.06
+       ],
+       [
+        "november",
+        5.06,
+        5.44
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Afterwards, work began on a flood barrier to hold the river back.",
+    "said": "Afterwards, work began on a flood barrier to hold the river back.",
+    "heard": "Afterwards, work began on a flood barrier to hold the river back.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.648,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Today, on winter nights, the island glows. This season, Zoolights celebrates its thirtieth anniversary, with over a million lights.",
+    "said": "Today, on winter nights, the island glows. This season, Zoolights celebrates its thirtieth anniversary, with over a million lights.",
+    "heard": "Today, on winter nights, the island glows. This season, ZooLights celebrates its 30th anniversary with over a million lights.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.553,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "And in twenty twenty-nine, the zoo turns one hundred.",
+    "said": "And in twenty twenty-nine, the zoo turns one hundred.",
+    "heard": "And in 2029, the zoo turns 100.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.901,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Have you been to Zoolights?",
+    "said": "Have you been to Zoolights?",
+    "heard": "Have you been to ZooLights?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.408,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

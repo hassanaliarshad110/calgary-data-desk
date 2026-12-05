@@ -7400,9 +7400,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-04T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4639826509621953",
+     "instagram": "https://www.instagram.com/reel/Dgi_28UB_Nc/"
+    },
+    "confirmed_by": "2026-12-05 FLAGSHIP run"
    },
    {
     "metricool_id": 454873074,
@@ -7545,5 +7550,129 @@
   ],
   "next_check": "16:41",
   "checks": []
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Calgary's Zoo Is on an Island (Calgary Insight Origins)",
+  "topic_used": "St. George's Island and the Calgary Zoo: the Town leased three river islands in 1890 and named the lower one for St. George; a park whose ferry the river swept away twice; two deer penned in 1917, the start of an animal park; the Calgary Zoological Society founded in 1929; the June 2013 flood (more than a hundred animals moved in hours, water up to four metres in low areas, a young hippo loose in his building, about $50 million damage, fully reopened Nov 28); a flood barrier afterwards; ZOOLIGHTS' 30th anniversary with over a million lights; the zoo turns 100 in 2029.",
+  "changed_from_calendar": null,
+  "angle_note": "Calendar topic kept, told as the island's story with the 0b.2b-style hook 'Calgary's zoo is on an island. This one.' Dinny/dinosaur park left out (Nov 19 PM fun fact). Audit round 1: 'two hippos roamed' corrected to one (Globe and Mail), caption 'whole island glows' -> 'zoo glows'. Calendar note added: Dec 16 PM 'The Calgary Zoo is on an island' now repeats this hook.",
+  "central_figure": "1890 lease; 1917 two deer; 1929 society; June 2013 flood: 100+ animals moved, 4 m water, about $50M damage, reopened Nov 28, 2013; Zoolights 30th anniversary, over 1 million lights; 100 years in 2029",
+  "sources": [
+   "https://www.calgary.ca/content/dam/www/csps/parks/documents/history/parks-100-book.pdf",
+   "https://calgaryheritage.org/wp/the-calgary-zoo-past-and-present/",
+   "https://dailyhive.com/calgary/calgary-st-georges-island-history-zoo",
+   "https://www.calgaryzoo.com/wp-content/uploads/2026/05/SOC-Financial-Statements-2025-Final-Signed.pdf",
+   "https://www.theglobeandmail.com/news/national/calgary-zoo-animals-torn-out-of-their-home/article12796852/",
+   "https://www.canadahelps.org/en/giving-life/featured-series/crisis-in-calgary-a-zoo-underwater/",
+   "https://amp.cbc.ca/lite/story/1.2443719",
+   "https://globalnews.ca/news/990885/calgary-zoo-set-to-reopen-after-flooding",
+   "https://amp.cbc.ca/lite/story/1.3119847",
+   "https://amp.cbc.ca/news/canada/calgary/zoo-road-closed-for-flood-mitigation-project-1.3478947",
+   "https://www.calgaryzoo.com/zoolights/",
+   "https://www.calgaryzoo.com/news/one-wild-future/",
+   "https://calgaryzoo.com/?p=15201"
+  ],
+  "length_s": {
+   "short": 60.6,
+   "wide": 74.8
+  },
+  "video_path": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-FLAGSHIP/zoo-on-an-island-short.mp4",
+   "wide": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-FLAGSHIP/zoo-on-an-island-youtube.mp4",
+   "thumb": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-FLAGSHIP/zoo-on-an-island-thumb.jpg",
+   "thumb_yt": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-FLAGSHIP/zoo-on-an-island-thumb-yt.jpg"
+  },
+  "package": "packages/2026-12-05-FLAGSHIP-zoo-on-an-island.md",
+  "production": "production/2026-12-05-FLAGSHIP/",
+  "identity": "storyteller lead (night map dive onto the glowing island, real OSM downtown/Elbow/St. Patrick's Island; St. George's Island and channels schematic, labelled) + data-explainer stamps/counters (1890, 1917, 1929, June 2013, 100+, 4 m, $50M, 1,000,000+, 100) + civic-analyst document card and timelines; flood spread with animals streaming off, cross-section gauge with one hippo, ferry and deer illustrations, barrier draw-on, Zoolights glow",
+  "library": "select_assets.py run (production/.../library_brief.json); used GEO-014 downtown_parks_water.json (St. Patrick's Island outline); engine OSM buildings and 'story' bed for the other picks",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 20,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-05-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 14,
+   "asr_mean": 0.992,
+   "lines_checked": 0,
+   "pauses_closed": [
+    6,
+    7,
+    8
+   ],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (12 items), see production/2026-12-05-FLAGSHIP/qc.md",
+   "loudness": {
+    "short": -14.6,
+    "wide": -14.6
+   },
+   "size_mb": {
+    "short": 6.5,
+    "wide": 7.9
+   }
+  },
+  "link": "https://calgaryinsight.ca/visit/explore/ (utm per platform, campaign zoo-on-an-island)",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed from the site generator on main (web/build_site.py builds visit/explore/; visit.py lists the Calgary Zoo).",
+  "posting_time_note": "Post A at the 12:30 slot on Instagram and Facebook (FACEBOOK RULE: Facebook gets only this vertical Reel). YouTube deferred: Dec 5 already had 4 YouTube uploads (10:00 x3, 12:30), the section 0 daily cap; widescreen film (YouTube only) moved to Sun Dec 6 10:00 (priority: full-length first; 24-hour count 7), YouTube Short to Mon Dec 7 10:00 (24-hour count 6). No teaser, no pending_link.",
+  "posted": [
+   {
+    "metricool_id": 455609636,
+    "uuid": "-8946271976701869725",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8946271976701869725",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-05T12:30 America/Edmonton",
+    "file": "zoo-on-an-island-short.mp4",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 455609660,
+    "uuid": "711878581743927943",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=711878581743927943",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-05T12:30 America/Edmonton",
+    "file": "zoo-on-an-island-short.mp4",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 455619255,
+    "uuid": "-7163488554026055455",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7163488554026055455",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-06T10:00 America/Edmonton",
+    "file": "zoo-on-an-island-youtube.mp4",
+    "status": "scheduled",
+    "youtube_deferred": true
+   },
+   {
+    "metricool_id": 455609777,
+    "uuid": "6399409352792493584",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6399409352792493584",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-07T10:00 America/Edmonton",
+    "file": "zoo-on-an-island-short.mp4",
+    "status": "scheduled",
+    "youtube_deferred": true
+   }
+  ],
+  "status": "done"
  }
 ]
