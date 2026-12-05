@@ -7418,5 +7418,101 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by",
+  "topic_used": "The Weekly Herald (Calgary), Thu Dec 5, 1901, p. 2, 'Thanksgiving Day in Calgary.' (from Friday's daily; Methodist church Thanksgiving dinner and concert): an address by the Rev. Mr. Herdman of Knox church on mountain climbing and Rocky mountain scenery: thousands of tourists from all parts of the world are attracted by the Rockies 'but they pass Calgary by without thought'; he hoped The Herald would compile a guide for tourists. Background: Rev. James C. Herdman, keen climber, original member of the Alpine Club of Canada (founded 1906); the club's national office is in Canmore, about 80 km west of Calgary.",
+  "changed_from_calendar": null,
+  "paper": "The Weekly Herald (Calgary, Alta., weekly), Eighteenth Year No. 1034",
+  "page": 2,
+  "year": 1901,
+  "issue_date": "1901-12-05",
+  "archive_id": "CAH_1901120501",
+  "scan_shown": "real page images: page-1 masthead strip with the date line (cropped above the first headlines), page-2 column-2 passage (column 2 only)",
+  "sources": [
+   "https://archive.org/details/CAH_1901120501",
+   "https://archive.org/metadata/CAH_1901120501",
+   "https://archive.org/download/CAH_1901120501/page/n1_w2400.jpg",
+   "https://knox.utoronto.ca/hdd-wall/",
+   "https://en.wikisource.org/wiki/Canadian_Alpine_Journal/Volume_1/Number_1/List_of_Members",
+   "https://en.wikipedia.org/wiki/Alpine_Club_of_Canada",
+   "https://thecanadianencyclopedia.ca/en/article/alpine-club-of-canada",
+   "https://en.wikipedia.org/wiki/Canmore,_Alberta"
+  ],
+  "audit": {
+   "rounds": 4,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-05-HISTORY.md",
+   "note": "R1: frame-0 hook/thumbnail and caption stated Herdman's opinion as fact, train ran past the signpost (fixed: attributed, quoted hook; train kept far off). R2: hook/caption read as if he spoke on Dec 5 (talk was Thanksgiving Day, Nov 28; Dec 5 weekly reprinted it) (fixed: 'The paper printed a warning'). R3: APPROVED. The narration then measured 55 s, over the 50 s max; lines 3-4 were cut to a subset of approved claims and re-audited (R4): APPROVED."
+  },
+  "stories_dropped": [
+   "1900 (Lethbridge News Dec 5; Calgary Weekly Herald Dec 6): year used Nov 29",
+   "Weekly Herald 1901-12-05 other Calgary items (St. Andrew's Society meeting, Calgary Milling Co. wheat, a 'Victoria skating rink' note likely from Edmonton) kept as weaker backups",
+   "Excluded on sight in the same issue: a front-page crime headline with a slur, a 'family of thieves' item, a fatal mine accident, a forgery item"
+  ],
+  "backups": [
+   "Edmonton Bulletin 1902-12-05: W. R. Hull's pressed brick for his new Stephen Avenue building (page images fetched)",
+   "Weekly Herald 1901-12-05: Calgary Milling Company's prize wheat",
+   "Weekly Herald 1901-12-05: St. Andrew's Society meeting and Scotsmen's ball"
+  ],
+  "length_s": 49.16,
+  "video_path": "studio-videos/2026-12-05-HISTORY-1901-tourists/calgary-on-this-day-2026-12-05.mp4",
+  "thumbnail": "studio-videos/2026-12-05-HISTORY-1901-tourists/calgary-on-this-day-2026-12-05-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-HISTORY-1901-tourists/calgary-on-this-day-2026-12-05.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-05-HISTORY-1901-tourists/calgary-on-this-day-2026-12-05-thumb.jpg"
+  },
+  "package": "packages/2026-12-05-HISTORY-1901-tourists.md",
+  "scene": "production/2026-12-05-HISTORY-1901-tourists/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings, sepia film, B&W drawn Rockies with a swinging signpost as the hook) + Civic word highlights on the scan + Explainer timeline, climbing-rope reveal, drawn route map with Canmore pin",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (Actions run for commit 78c7c2c)",
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [],
+   "pauses_closed_note": "none closed; every pause in the final WAVs sits at a comma or sentence end",
+   "durs": [
+    7.637,
+    8.64,
+    7.424,
+    3.115,
+    7.765,
+    6.336,
+    3.563
+   ],
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box tune in D (3/4), crackle, projector hum, synthesised train chuff and distant whistle under the hook; -14.1 LUFS"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and busiest scenes checked; signpost moved off the caption band and inside the frame, stamp and map label re-placed, key line resized to one row)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/visit/mountains/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "200 via studio-probe lane, 2026-12-05 ('The mountains: a visitor's guide · Calgary Insight')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 455401008,
+    "uuid": "-7045856316129132123",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7045856316129132123",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-05T11:00 America/Edmonton",
+    "status": "scheduled",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the series slot, 11:00 Calgary time (60 min after the 10:00 posts, 90 min before the 12:30 YouTube Short). Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube."
  }
 ]

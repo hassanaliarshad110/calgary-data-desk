@@ -125,6 +125,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · (scheduled for 11:00, not published yet) · Facebook: [reel](pending) · Instagram: [reel](pending)
 - [ ] 2026-12-04 · On this day in Calgary, 1905: one big flood could have swept this bridge away · Facebook: [reel](https://facebook.com/reel/1752130676329778) · Instagram: [reel](https://www.instagram.com/reel/DgiNNa9BMKx/)
 - [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · Facebook: [reel](https://facebook.com/reel/1223303186943462) · Instagram: [reel](https://www.instagram.com/reel/Dgfoif7hhtk/)
 - [ ] 2026-12-02 · On this day in Calgary, 1909: Calgary's top society event was a horse show · Facebook: [reel](https://facebook.com/reel/1630875265018244) · Instagram: [reel](https://www.instagram.com/reel/DgdqxihBWS5/)

@@ -1,0 +1,164 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh one, a Calgary paper printed a minister's warning that tourists were passing the city by.",
+    "said": "On this day in nineteen oh one, a Calgary paper printed a minister's warning that tourists were passing the city by.",
+    "heard": "On this day in 1901, a Calgary paper printed a minister's warning that tourists were passing the city by.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.637,
+    "input_lufs": -24.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-five years ago today, the Weekly Herald reported a talk by the Reverend James Herdman, of Knox church.",
+    "said": "A hundred and twenty-five years ago today, the Weekly Herald reported a talk by the Reverend James Herdman, of Knox church.",
+    "heard": "A hundred and twenty-five years ago today, the Weekly Herald reported a talk by the Reverend James Herdman of Knox Church.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.64,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "He said thousands of tourists from all over the world came for the Rockies, but passed Calgary by without thought.",
+    "said": "He said thousands of tourists from all over the world came for the Rockies, but passed Calgary by without thought.",
+    "heard": "He said thousands of tourists from all over the world came for the Rockies, but passed Calgary by without thought.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.424,
+    "input_lufs": -24.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "He hoped the Herald would print a guide for tourists.",
+    "said": "He hoped the Herald would print a guide for tourists.",
+    "heard": "He hoped the Herald would print a guide for tourists.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.115,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "A keen climber, he became an original member of the Alpine Club of Canada, founded in nineteen oh six.",
+    "said": "A keen climber, he became an original member of the Alpine Club of Canada, founded in nineteen oh six.",
+    "heard": "A keen climber, he became an original member of the Alpine Club of Canada, founded in 1906.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.765,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, that club's national office is in Canmore, about eighty kilometres west of Calgary.",
+    "said": "Today, that club's national office is in Canmore, about eighty kilometres west of Calgary.",
+    "heard": "Today, that club's national office is in Canmore, about 80 kilometers west of Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.336,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Mountains or city: where would you spend your weekend?",
+    "said": "Mountains or city: where would you spend your weekend?",
+    "heard": "Mountains or city, where would you spend your weekend?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.563,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
