@@ -1,14 +1,91 @@
 [
 {
+"id": "h1",
+"text": "The kingdom's best doctors... and every cure made her sicker. Why?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n2",
+"text": "It's the first story in Rumi's Masnavi. A king's handmaiden falls ill... and his doctors boast a cure for every pain.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q1",
+"text": "The more cures and remedies they applied... the more did the illness increase.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n3",
+"text": "Then a stranger comes. A healer. He sends everyone out... takes her pulse... and asks about her home.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n4",
+"text": "Town after town... nothing. Then... Samarcand. Her pulse jumps.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n5",
+"text": "Her body was fine. Her heart was in Samarcand... with a goldsmith she'd been parted from.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q2",
+"text": "Well in body... but stricken in heart.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n6",
+"text": "Rumi adds a picture. A donkey with a thorn jumps and kicks... and the thorn goes deeper.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
 "id": "n7",
-"text": "The guy who never bought? Nobody called him generous. But when a teammate's car broke down... he could help.",
+"text": "That's us in a bad week. New app. New planner. More coffee. More jumping.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n8",
+"text": "When every fix fails... stop adding fixes. Look for the thorn.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n9",
+"text": "This morning, take one problem you keep patching. Ask: what changed... right before it started?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, pick one thing you spend on to look generous. Could you still do it in a year? If not... swap it for something you can keep giving.",
+"text": "What thorn have you been jumping around? One word below.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n11",
+"text": "Follow Awaaz... and look deeper.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
