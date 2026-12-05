@@ -590,3 +590,66 @@ export function smallShrine({ size = 18, domeR = 7.5, minH = 34, court = 30, see
     const a = arcade({ n: Math.round(span / 5), w: 5, h: 7, aw: 3.4, ah: 5.4, mat: ws, trim: MAT.tile({ base: '#1d6a6a', repeat: [10, 1] }) }); a.position.set(x, 0, z); a.rotation.y = ry; cg.add(a); });
   g.add(cg); g.userData = { body, dome: dm, minaret: mn, court: cg }; return g;
 }
+
+// ---------- ep47 (Shaykh al-Tusi): fire, smoke, kursi (teaching chair), burnable book wall ----------
+// fire: additive flame particles rising from a footprint w x d, white-yellow core to red tips, plus a flickering point light.
+// userData.k(v) sets strength 0..1 (0 = out); userData.update(t) animates. Origin at the base.
+export function fire({ w = 2, d = 1, h = 3.2, n = 700, size = 12, seed = 7, light = 40, dist = 26 } = {}) {
+  const r = rng(seed), pos = [], ph = [];
+  for (let i = 0; i < n; i++) { const a = r() * 6.283, rr = Math.sqrt(r()); pos.push(Math.cos(a) * rr * w / 2, 0, Math.sin(a) * rr * d / 2); ph.push(r(), .7 + r() * .6, r() * 6.283); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('ph', new THREE.Float32BufferAttribute(ph, 3));
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false,
+    uniforms: { time: { value: 0 }, H: { value: h }, size: { value: size }, k: { value: 1 } },
+    vertexShader: `attribute vec3 ph; uniform float time, H, size, k; varying float vL; varying float vA;
+      void main(){ float life = fract(ph.x + time * .9 * ph.y); vec3 p = position; p.xz *= (1. - life * .85);
+        p.y = life * H * (.55 + .45 * k); p.x += sin(time * 6. + ph.z + life * 5.) * .18 * life; p.z += cos(time * 5. + ph.z) * .12 * life;
+        vL = life; vA = smoothstep(0., .08, life) * (1. - life);
+        vec4 mv = modelViewMatrix * vec4(p, 1.); gl_PointSize = min(size * (1.15 - life * .8) * (300. / -mv.z), 48.); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform float k; varying float vL; varying float vA;
+      void main(){ float dd = length(gl_PointCoord - .5); float s = smoothstep(.5, 0., dd);
+        vec3 c = mix(vec3(1., .8, .42), vec3(1., .38, .06), smoothstep(.03, .35, vL)); c = mix(c, vec3(.55, .08, .02), smoothstep(.5, .95, vL));
+        gl_FragColor = vec4(c * s * s * vA * .3 * k, 1.); }` });
+  const pts = new THREE.Points(g, m); pts.frustumCulled = false;
+  const grp = new THREE.Group(); grp.add(pts);
+  const L = new THREE.PointLight('#ff8a3a', light, dist, 1.6); L.position.y = h * .45; grp.add(L);
+  const emb = particles({ n: Math.round(n / 5), box: [w * 1.6, h * 2.6, d * 1.6 + .5], center: [0, h * 1.3, 0], color: '#ffb060', size: 1.6, speed: 2.4, seed: seed + 1 }); grp.add(emb);
+  let K = 1; const r2 = rng(seed + 5)(), ph0 = r2 * 10;
+  grp.userData.k = v => { K = clamp(v); m.uniforms.k.value = K; emb.material.uniforms.opacity.value = .9 * K; grp.visible = K > .001; };
+  grp.userData.update = t => { m.uniforms.time.value = t; emb.userData.update(t); L.intensity = light * K * (.8 + .14 * Math.sin(t * 13 + ph0) + .06 * Math.sin(t * 31 + ph0)); };
+  return grp;
+}
+// smoke: soft dark puffs rising and spreading (normal blending, so it darkens what is behind it). userData.k(v) strength.
+export function smoke({ n = 160, w = 6, h = 14, size = 120, seed = 9, color = '#1a1410', opacity = .35 } = {}) {
+  const r = rng(seed), pos = [], ph = [];
+  for (let i = 0; i < n; i++) { pos.push((r() - .5) * w, 0, (r() - .5) * w * .5); ph.push(r(), .25 + r() * .3, r() * 6.283); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('ph', new THREE.Float32BufferAttribute(ph, 3));
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, fog: false,
+    uniforms: { time: { value: 0 }, H: { value: h }, size: { value: size }, color: { value: new THREE.Color(color) }, opacity: { value: opacity } },
+    vertexShader: `attribute vec3 ph; uniform float time, H, size; varying float vA;
+      void main(){ float life = fract(ph.x + time * .12 * ph.y); vec3 p = position * (1. + life * 1.6); p.y = life * H; p.x += sin(time * .7 + ph.z) * life * 1.5;
+        vA = smoothstep(0., .15, life) * (1. - life); vec4 mv = modelViewMatrix * vec4(p, 1.); gl_PointSize = min(size * (.4 + life) * (30. / -mv.z), 400.); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform vec3 color; uniform float opacity; varying float vA; void main(){ float d = length(gl_PointCoord - .5); gl_FragColor = vec4(color, smoothstep(.5, .05, d) * vA * opacity); }` });
+  const p = new THREE.Points(g, m); p.frustumCulled = false;
+  p.userData.k = v => { m.uniforms.opacity.value = opacity * clamp(v); p.visible = v > .001; };
+  p.userData.update = t => m.uniforms.time.value = t; return p;
+}
+// kursi: a scholar's raised teaching chair (wood, gold trim, pointed-arch back, three steps). Origin at floor centre, faces +z.
+export function kursi({ s = 1, wood = null, gold = null, cloth = '#1d5a3a' } = {}) {
+  const g = new THREE.Group(); const wm = wood || new THREE.MeshStandardMaterial({ color: '#6a4224', roughness: .55 }); const gm = gold || MAT.gold();
+  for (let i = 0; i < 3; i++) { const st = new THREE.Mesh(new THREE.BoxGeometry(2.4 - i * .25, .3, 1.0), wm); st.position.set(0, .15 + i * .3, 1.4 - i * .45); g.add(st);
+    const tr = new THREE.Mesh(new THREE.BoxGeometry(2.42 - i * .25, .04, .04), gm); tr.position.set(0, .3 + i * .3, 1.9 - i * .45); g.add(tr); }
+  const plat = new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.0, 1.8), wm); plat.position.set(0, .5, -.2); g.add(plat);
+  const seat = new THREE.Mesh(new THREE.BoxGeometry(1.7, .16, 1.3), new THREE.MeshStandardMaterial({ color: cloth, roughness: .8 })); seat.position.set(0, 1.08, -.25); g.add(seat);
+  const sh = new THREE.Shape(); const bw = .95, bh = 2.6; sh.moveTo(-bw, 0); sh.lineTo(-bw, bh * .62); sh.quadraticCurveTo(-bw, bh * .9, 0, bh); sh.quadraticCurveTo(bw, bh * .9, bw, bh * .62); sh.lineTo(bw, 0); sh.lineTo(-bw, 0);
+  const hole = new THREE.Path(); const hw = .62, hh = 2.1; hole.moveTo(-hw, .25); hole.lineTo(-hw, hh * .6); hole.quadraticCurveTo(-hw, hh * .88, 0, hh); hole.quadraticCurveTo(hw, hh * .88, hw, hh * .6); hole.lineTo(hw, .25); hole.lineTo(-hw, .25); sh.holes.push(hole);
+  const back = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: .16, bevelEnabled: true, bevelSize: .03, bevelThickness: .03, bevelSegments: 1 }), wm); back.position.set(0, 1.0, -.95); g.add(back);
+  const panel = new THREE.Mesh(new THREE.PlaneGeometry(1.24, 1.7), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#0f4a5a', line: '#e8d6a8', accent: '#d9a640', repeat: [2, 3] }), roughness: .4 })); panel.position.set(0, 2.15, -.86); g.add(panel);
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(.08, .03, 6, 12), gm); rim.position.set(0, 3.66, -.87); g.add(rim);
+  const fin = new THREE.Mesh(new THREE.SphereGeometry(.09, 12, 8), gm); fin.position.set(0, 3.8, -.87); g.add(fin);
+  [-1, 1].forEach(x => { const arm = new THREE.Mesh(new THREE.BoxGeometry(.14, .5, 1.2), wm); arm.position.set(x * .86, 1.4, -.25); g.add(arm);
+    const knob = new THREE.Mesh(new THREE.SphereGeometry(.1, 10, 8), gm); knob.position.set(x * .86, 1.68, .35); g.add(knob); });
+  // char: darkens every material of the chair (0 = new, 1 = burnt)
+  const mats = []; g.traverse(o => { if (o.isMesh && !mats.includes(o.material)) mats.push(o.material); }); const base = mats.map(m => m.color.clone());
+  g.userData.char = u => mats.forEach((m, i) => { m.color.copy(base[i]).lerp(new THREE.Color('#120a06'), clamp(u)); if (m.emissive) m.emissive.setRGB(.35 * u * (1 - u) * 2, .1 * u * (1 - u) * 2, 0); });
+  g.scale.setScalar(s); return g;
+}

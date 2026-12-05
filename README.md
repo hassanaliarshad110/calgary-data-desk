@@ -44,7 +44,7 @@ The one breakout (Arabic Hamza reel, Nov 23: 5,189 views) shows the page grows w
   No book citations in the caption (they stay in the episode's claims.md). No links.
 - Layout: text only inside y 250-1450 and clear of the right 120 px; small "SHIA VOICE" header from 3 s; the last ~3 s carry the question,
   COMMENT / FOLLOW chips and a tomorrow chip over the moving 3D scene (no separate static end card).
-- Template: the newest v2 episode (ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
+- Template: the newest v2 episode (ep47 Shaykh al-Tusi is the newest Topic-1 scholar episode; ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
   `TWIST_AT` in render.py from silencedetect on the twist line, and cityscape `clear` zones so no houses stand inside a courtyard). Its render.py serves the repo over local HTTP (ES modules) and runs WebGL on
   SwiftShader: `python3 render.py <lang> <audio_dir> preview|full|thumb`. Preview 0.0/0.5/1.0/1.5 s and the busiest frames before a full render.
 
@@ -56,6 +56,10 @@ ep46 (Sayyida Ruqayya, Damascus) adds: souq (covered market street: barrel-vault
 mirrorTex / mirrorMat (Persian aine-kari mirror mosaic), mirrorRoom (mirror-lined shrine room with arched niches, mirror dome, chandelier), zarih (silver lattice cage over a grave, gold cornice, green cover),
 ruins (roofless broken walls with jagged tops, fallen blocks), inscribedStone (slab carved with abstract script; reveal(u) fills it with gold), smallShrine (white-stone shrine with mirror arches, gold dome, one minaret, courtyard),
 stoneMat, whiteStone. ep46 render.py also takes STONE_AT / DATE_AT (measured beats inside the twist line) next to TWIST_AT.
+ep47 (Shaykh al-Tusi) adds: fire (additive flame particles + embers + flickering light; userData.k(v) strength, keep size ~12 or the bloom whites out), smoke (dark rising puffs, normal blending; userData.k),
+kursi (scholar's raised teaching chair with arch back and steps; userData.char(u) burns it dark). ep47 page has burningLibrary() (library aisle + arches + fires) and a twist scene where
+fire takes the walls, then the shelves, then the chair (render.py HOUSE_AT / BOOKS_AT / TWIST_AT, measured with silencedetect -28dB d=0.05 on the twist line).
+Arabic names: «الطوسي/طوس» are misread by Hamed unless written «الشَّيْخُ الطُّوسيّ» and «مِن مَدِينَةِ طُوس» (lexicon); a "…" inside a line gives a ~1 s pause exactly where it is written.
 
 Hard rules
 - Never show the face or hands of the Prophet, the Ahlul Bayt or any holy personality: they appear only as light (`holyLight`).

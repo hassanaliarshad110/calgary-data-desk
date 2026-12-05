@@ -187,7 +187,9 @@
   "الريّ": "الرَّي",
   "گوهرشاد": "كَوْهَرْشاد",
   "بايسنغر": "بايْسُنْغُر",
-  "شاهرخ": "شاهْرُخ"
+  "شاهرخ": "شاهْرُخ",
+  "الشيخُ الطوسي": "الشَّيْخُ الطُّوسيّ",
+  "مدينة طوس": "مَدِينَةِ طُوس"
  },
  "_rule_ur": "Urdu narration never says رسولِ خدا or the spoken salawat (mispronounced). Write اللہ کے نبی ﷺ in the script: the voice says 'Allah ke Nabi', the captions show ﷺ."
 }

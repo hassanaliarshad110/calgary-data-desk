@@ -1,0 +1,2 @@
+{"moods": ["tension", "procession", "evidence", "tension", "tender", "end"],
+ "cues": {"3": "twist3"}, "crackle": [[0, 0.5], [3, 0.8]], "score_gain": 0.55, "bed_gain": 0.6, "impact_gain": 0.55, "riser_gain": 0.5, "riser_len": 2.4}
