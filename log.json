@@ -7503,7 +7503,7 @@
   },
   "link": "https://calgaryinsight.ca/visit/mountains/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "200 via studio-probe lane, 2026-12-05 ('The mountains: a visitor's guide · Calgary Insight')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 455401008,
@@ -7514,8 +7514,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-05T11:00 America/Edmonton",
-    "status": "scheduled",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1127107636835031",
+     "instagram": "https://www.instagram.com/reel/DgkySqDhECv/"
+    },
+    "confirmed_by": "2026-12-05 PM run"
    }
   ],
   "posting_note": "Scheduled at the series slot, 11:00 Calgary time (60 min after the 10:00 posts, 90 min before the 12:30 YouTube Short). Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube."
@@ -7648,7 +7653,11 @@
     ],
     "publish_at": "2026-12-05T12:30 America/Edmonton",
     "file": "zoo-on-an-island-short.mp4",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dgk7exZOupS/"
+    },
+    "confirmed_by": "2026-12-05 PM run"
    },
    {
     "metricool_id": 455609660,
@@ -7659,7 +7668,11 @@
     ],
     "publish_at": "2026-12-05T12:30 America/Edmonton",
     "file": "zoo-on-an-island-short.mp4",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1887716435565864"
+    },
+    "confirmed_by": "2026-12-05 PM run"
    },
    {
     "metricool_id": 455619255,
@@ -7684,6 +7697,98 @@
     "file": "zoo-on-an-island-short.mp4",
     "status": "scheduled",
     "youtube_deferred": true
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "The river through Calgary ends up in Hudson Bay",
+  "topic_used": "Where the Bow's water goes: the Bow begins at Bow Lake, fed by the Bow Glacier in Banff National Park; flows through Calgary; joins the Oldman to form the South Saskatchewan; which meets the North Saskatchewan east of Prince Albert to form the Saskatchewan River; across the Saskatchewan-Manitoba border via Cedar Lake to Lake Winnipeg; the Nelson River carries it to Hudson Bay.",
+  "changed_from_calendar": "Calendar PM row was open ('pick a twist-style fun fact at run time or skip'); chose an out-of-place fact about a place everyone knows (passes 0b.7b: twist, pointing hook, no repeat within 7 days, different subject from today's zoo flagship). Calgary Tower name considered and dropped (Dec 9 flagship).",
+  "central_figure": "No number: the Bow's water ultimately reaches Hudson Bay (The Canadian Encyclopedia)",
+  "sources": [
+   "https://thecanadianencyclopedia.ca/en/article/bow-river",
+   "https://thecanadianencyclopedia.ca/en/article/south-saskatchewan-river",
+   "https://thecanadianencyclopedia.ca/en/article/saskatchewan-river",
+   "https://prod-front.thecanadianencyclopedia.ca/en/article/lake-winnipeg",
+   "https://thecanadianencyclopedia.ca/en/article/drainage-basin",
+   "https://www.britannica.com/place/Saskatchewan-River"
+  ],
+  "length_s": 22.93,
+  "video_path": "studio-videos/2026-12-05-PM/bow-hudson-bay.mp4",
+  "thumbnail_path": "studio-videos/2026-12-05-PM/bow-hudson-bay-thumb.jpg",
+  "package": "packages/2026-12-05-PM-bow-ends-in-hudson-bay.md",
+  "production": "production/2026-12-05-PM/ (scene.js, cues.json, durs.json, asr_report.json, phonemes.json, thumb.html)",
+  "identity": "Data Explainer lead (kinetic hook, stamps, chips, map camera) + Storyteller drawn glacier-and-lake plate + Civic-style schematic route map with cumulative reveal (labelled schematic)",
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=bow-ends-in-hudson-bay",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this unattended run (PROVENANCE_REQUIRED) and the shell proxy blocks the site; page confirmed in the site source on main: web/visit_content.py guide slug 'river' ('River & pathways', Bow and Elbow), built to visit/river/index.html by web/visit_pages.py and linked from the /visit/ tiles",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-05-PM.md"
+  },
+  "asr": {
+   "mean_acc": 1.0,
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "note": "pauses closed after 'Calgary' (L0) and 'Manitoba' (L3); every name heard as written (Banff, Oldman, Saskatchewan, Manitoba, Winnipeg, Nelson, Hudson)"
+  },
+  "qc": {
+   "stills": "pass (fixed: hook fully on screen at frame 0, full-map framing raised clear of captions, Hudson Bay label inside the safe area, Oldman label and THE BOW BEGINS stamp moved off the caption band, GLACIER label contrast)",
+   "final": "pass (contact sheet + frames 0/0.5/1/1.5/22.85 s; 22.93 s; -14.4 LUFS; 3.6 MB; 1080x1920 30 fps; captions == narration; no end card; map zooming at frame 0 with the hook on screen)",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "11 Ending: closing question on screen about 5.4 s (the voiced closing line is 4.9 s), held 0.7 s after the voice"
+   ]
+  },
+  "posting_time_note": "18:30 slot free (last post today 15:00). YouTube copy deferred: section 0 caps YouTube at 4 uploads a day and Dec 5 already had 4 (10:00 x3, 12:30); Dec 6's 10:00/11:00/14:00 slots are taken; moved to Tue Dec 8 10:00.",
+  "posted": [
+   {
+    "metricool_id": 455897310,
+    "uuid": "8835130516025721599",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8835130516025721599",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-05T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 455897334,
+    "uuid": "-5294451218805800606",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5294451218805800606",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-08T10:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true
    }
   ],
   "status": "done"

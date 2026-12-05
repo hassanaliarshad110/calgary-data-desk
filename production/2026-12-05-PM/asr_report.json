@@ -1,0 +1,206 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "The river through Calgary ends up in Hudson Bay.",
+    "said": "The river through Calgary ends up in Hudson Bay.",
+    "heard": "The river through Calgary ends up in Hudson Bay.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.413,
+    "input_lufs": -21.6,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "ends",
+      "at": 1.06,
+      "was": 0.25,
+      "words": [
+       [
+        "calgary",
+        0.54,
+        0.96
+       ],
+       [
+        "ends",
+        0.96,
+        1.46
+       ],
+       [
+        "up",
+        1.46,
+        1.68
+       ],
+       [
+        "in",
+        1.68,
+        1.8
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Bow begins in Banff National Park, fed by a glacier.",
+    "said": "The Boe begins in Banff National Park, fed by a glacier.",
+    "heard": "The bow begins in Banff National Park, fed by a glacier.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.413,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Past Calgary, it joins the Oldman River to form the South Saskatchewan.",
+    "said": "Past Calgary, it joins the Oldman River to form the South Saskatchewan.",
+    "heard": "Past Calgary, it joins the Oldman River to form the South Saskatchewan.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.352,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "said": "The water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "heard": "The water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.295,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "manitoba",
+      "before": "to",
+      "at": 2.32,
+      "was": 0.2,
+      "words": [
+       [
+        "manitoba",
+        1.72,
+        2.14
+       ],
+       [
+        "to",
+        2.14,
+        2.6
+       ],
+       [
+        "lake",
+        2.6,
+        2.76
+       ],
+       [
+        "winnipeg",
+        2.76,
+        3.04
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Then the Nelson River carries it to Hudson Bay.",
+    "said": "Then the Nelson River carries it to Hudson Bay.",
+    "heard": "Then the Nelson River carries it to Hudson Bay.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.667,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Did you know where the Bow goes? Yes or no? Drop your thoughts below.",
+    "said": "Did you know where the Boe goes? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know where the bow goes? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.875,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -35,7 +35,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-29 · What's Left of Calgary's 1988 Winter Olympics · YouTube: [Short](https://www.youtube.com/shorts/nq-Rwy9P2GA) / [film](https://www.youtube.com/watch?v=j_bezCeiyXY) · Instagram: [reel](https://www.instagram.com/reel/DgVeq9_uVh-/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1964594961569089) / [teaser reel](https://facebook.com/reel/2074058369778471)
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · YouTube: [Short](https://www.youtube.com/shorts/VJlCZPs54Ng) / [film](https://www.youtube.com/watch?v=iF7JfL1pDHY) · Facebook: [reel](https://facebook.com/reel/1166163365998057) · Instagram: [reel](https://www.instagram.com/reel/DgaoWcIP9hO/)
 - [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: Short (scheduled Dec 6 11:00, not published yet) / [film](https://www.youtube.com/watch?v=lqhqBepfNuA) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
-- [ ] 2026-12-05 · Calgary's Zoo Is on an Island · (scheduled, not published yet: Instagram + Facebook reels 2026-12-05 12:30; YouTube film 2026-12-06 10:00; YouTube Short 2026-12-07 10:00)
+- [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: film (scheduled Dec 6 10:00) / Short (scheduled Dec 7 10:00), not published yet
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
@@ -75,6 +75,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-03 · This Calgary Lake Used to Be Prairie (Lake Bonavista) · YouTube: [Short](https://www.youtube.com/shorts/AEdArZ6WmI0) · Facebook: [reel](https://facebook.com/reel/1842962403699436) · Instagram: [reel](https://www.instagram.com/reel/DggjnBwPrH9/)
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-04 18:30, Metricool 454873066; YouTube Short 2026-12-06 14:00, Metricool 454873074)
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · YouTube: Short (scheduled Dec 6 14:00, not published yet) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/)
+- [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-05 18:30, Metricool 455897310; YouTube Short 2026-12-08 10:00, Metricool 455897334)
 
 ## Calgary News Explained
 
@@ -127,7 +128,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · (scheduled for 11:00, not published yet) · Facebook: [reel](pending) · Instagram: [reel](pending)
+- [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · Facebook: [reel](https://facebook.com/reel/1127107636835031) · Instagram: [reel](https://www.instagram.com/reel/DgkySqDhECv/)
 - [ ] 2026-12-04 · On this day in Calgary, 1905: one big flood could have swept this bridge away · Facebook: [reel](https://facebook.com/reel/1752130676329778) · Instagram: [reel](https://www.instagram.com/reel/DgiNNa9BMKx/)
 - [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · Facebook: [reel](https://facebook.com/reel/1223303186943462) · Instagram: [reel](https://www.instagram.com/reel/Dgfoif7hhtk/)
 - [ ] 2026-12-02 · On this day in Calgary, 1909: Calgary's top society event was a horse show · Facebook: [reel](https://facebook.com/reel/1630875265018244) · Instagram: [reel](https://www.instagram.com/reel/DgdqxihBWS5/)
