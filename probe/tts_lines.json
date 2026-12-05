@@ -1,9 +1,15 @@
 {
  "v": [
-  "This giant rock came all the way from Jasper.",
-  "Big Rock, near Okotoks, is about the size of a three-storey apartment building.",
-  "In the last ice age, a rockslide dropped it onto a glacier.",
-  "The ice carried it nearly four hundred kilometres, then left it on the prairie.",
-  "Have you seen Big Rock? Yes or no? Drop your thoughts below."
- ]
+  "The train would run from Calgary to Edmontona, through Red Deer.",
+  "The train would run from Calgary to Edmontonb, through Red Deer.",
+  "The train would run from Calgary to Edmontonc, through Red Deer.",
+  "The train would run from Calgary to Edmontond, through Red Deer.",
+  "Edmontona is about three hours north of Calgary.",
+  "Edmontonb is about three hours north of Calgary.",
+  "Edmontonc is about three hours north of Calgary.",
+  "Edmontond is about three hours north of Calgary."
+ ],
+ "_cfg": {
+  "takes": 1
+ }
 }
