@@ -1,0 +1,14 @@
+h1 [N] One guy buys coffee for the whole team... every day. Another never does. Who's more respected?
+n2 [N] Machiavelli asked a version of this... in chapter 16 of The Prince.
+n3 [N] The coffee guy is everyone's favourite. But the bill comes every day... and never stops.
+n4 [N] One morning, he can't pay. He borrows... from the people he was treating.
+n5 [N] Machiavelli's word for generosity is liberality.
+q1 [Q] "There is nothing wastes so rapidly as liberality, for even whilst you exercise it you lose the power to do so…"
+n6 [N] Give to be seen... and the giving runs you dry. That giver, he says, ends up...
+q2 [Q] "…having offended many and rewarded few…"
+n7 [N] The guy who never bought? Nobody called him generous. But when a teammate's car broke down... he could help.
+n8 [N] The hard part? Machiavelli would rather be called stingy. Stingy brings complaints. Going broke... then grabbing to cover it? That brings hatred.
+n9 [N] My take? Keep giving. Stop buying a reputation.
+n10 [N] Today, pick one thing you spend on to look generous. Could you still do it in a year? If not... swap it for something you can keep giving.
+n11 [N] What do you give that you can't keep up?
+n12 [N] Follow Awazzzz... and give what lasts.

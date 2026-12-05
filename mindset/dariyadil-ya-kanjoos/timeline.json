@@ -1,0 +1,189 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 5.104
+},
+{
+"id": "sc2",
+"start": 5.104,
+"lines": [
+"n2"
+],
+"dur": 3.685
+},
+{
+"id": "sc3",
+"start": 8.789,
+"lines": [
+"n3"
+],
+"dur": 4.569
+},
+{
+"id": "sc4",
+"start": 13.358,
+"lines": [
+"n4"
+],
+"dur": 3.929
+},
+{
+"id": "sc5",
+"start": 17.287,
+"lines": [
+"n5",
+"q1"
+],
+"dur": 8.512
+},
+{
+"id": "sc6",
+"start": 25.799,
+"lines": [
+"n6",
+"q2"
+],
+"dur": 6.777
+},
+{
+"id": "sc7",
+"start": 32.576,
+"lines": [
+"n7"
+],
+"dur": 5.448
+},
+{
+"id": "sc8",
+"start": 38.024,
+"lines": [
+"n8"
+],
+"dur": 7.681
+},
+{
+"id": "sc9",
+"start": 45.705,
+"lines": [
+"n9"
+],
+"dur": 3.226
+},
+{
+"id": "sc10",
+"start": 48.931,
+"lines": [
+"n10"
+],
+"dur": 6.568
+},
+{
+"id": "sc11",
+"start": 55.499,
+"lines": [
+"n11"
+],
+"dur": 1.616
+},
+{
+"id": "sc12",
+"start": 57.115,
+"lines": [
+"n12"
+],
+"dur": 2.67
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 4.964,
+"kind": "N",
+"cap": "One guy buys coffee for the whole team... every day. Another never does. Who's more respected?"
+},
+"n2": {
+"start": 5.164,
+"dur": 3.535,
+"kind": "N",
+"cap": "Machiavelli asked a version of this... in chapter 16 of The Prince."
+},
+"n3": {
+"start": 8.849,
+"dur": 4.449,
+"kind": "N",
+"cap": "The coffee guy is everyone's favourite. But the bill comes every day... and never stops."
+},
+"n4": {
+"start": 13.418,
+"dur": 3.779,
+"kind": "N",
+"cap": "One morning, he can't pay. He borrows... from the people he was treating."
+},
+"n5": {
+"start": 17.347,
+"dur": 2.575,
+"kind": "N",
+"cap": "Machiavelli's word for generosity is liberality."
+},
+"q1": {
+"start": 20.142,
+"dur": 5.467,
+"kind": "Q",
+"cap": "\"There is nothing wastes so rapidly as liberality, for even whilst you exercise it you lose the power to do so\u2026\""
+},
+"n6": {
+"start": 25.859,
+"dur": 4.247,
+"kind": "N",
+"cap": "Give to be seen... and the giving runs you dry. That giver, he says, ends up..."
+},
+"q2": {
+"start": 30.226,
+"dur": 2.16,
+"kind": "Q",
+"cap": "\"\u2026having offended many and rewarded few\u2026\""
+},
+"n7": {
+"start": 32.636,
+"dur": 5.248,
+"kind": "N",
+"cap": "The guy who never bought? Nobody called him generous. But when a teammate's car broke down... he could help."
+},
+"n8": {
+"start": 38.084,
+"dur": 7.481,
+"kind": "N",
+"cap": "The hard part? Machiavelli would rather be called stingy. Stingy brings complaints. Going broke... then grabbing to cover it? That brings hatred."
+},
+"n9": {
+"start": 45.765,
+"dur": 3.046,
+"kind": "N",
+"cap": "My take? Keep giving. Stop buying a reputation."
+},
+"n10": {
+"start": 48.991,
+"dur": 6.388,
+"kind": "N",
+"cap": "Today, pick one thing you spend on to look generous. Could you still do it in a year? If not... swap it for something you can keep giving."
+},
+"n11": {
+"start": 55.559,
+"dur": 1.466,
+"kind": "N",
+"cap": "What do you give that you can't keep up?"
+},
+"n12": {
+"start": 57.175,
+"dur": 2.21,
+"kind": "N",
+"cap": "Follow Awazzzz... and give what lasts."
+}
+},
+"total": 59.785
+}
