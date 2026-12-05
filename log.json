@@ -7213,7 +7213,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 4 (nothing rare so far)",
+  "title": "Watched: Dec 4 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-04 10:44 Calgary (16:44 UTC)",
   "detection": {
@@ -7227,7 +7227,7 @@
    "traffic_incidents_today_so_far": "4 (local day, feed latest 13:31 UTC); prior 364-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies",
+  "verdict": "nothing qualifies (final check 19:41: day max -0.2 C at 22Z, min -6.0 C, rise 5.8 C; no alerts; 21 traffic incidents)",
   "watch_note": "Top-5 Dec 4 high needs >= 12.2 C; cold ranks need <= -27.2 C min or <= -19.2 C max (min so far -6.0). A fog advisory is not a warning. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
   "evidence": "production/2026-12-04-MOMENT-watch/check-1041/",
   "sources": [
@@ -7236,7 +7236,7 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=4&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "19:41 Calgary",
+  "next_check": null,
   "checks": [
    {
     "checked_at": "2026-12-04 16:41 Calgary (22:41 UTC)",
@@ -7249,6 +7249,17 @@
     "verdict": "nothing qualifies",
     "evidence": "production/2026-12-04-MOMENT-watch/check-1641/",
     "watch_note": "At 19:41: only new triggers (ECCC warning, gust >= 80, 15 C rise from the -6.0 C low i.e. >= 9.0 C, traffic spike, confirmed news) can qualify."
+   },
+   {
+    "checked_at": "2026-12-04 19:44 Calgary (01:44 UTC Dec 5)",
+    "temp": "CYYC SWOB 00Z-01Z Dec 5: air temp -1.6 then -1.9 C, max_air_temp_pst1hr -0.9 / -1.6; local-day max stays -0.2 C (22Z), min -6.0 C; rise 5.8 C, far below 15 C chinook and the 12.2 C top-5 Dec 4 high (max_air_temp_pst24hrs 4.6 at 00Z reflects Dec 3 evening, before the local day)",
+    "gust": "MSNG",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "21 (local day, feed latest 01:04 UTC Dec 5); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies",
+    "evidence": "production/2026-12-04-MOMENT-watch/check-1941/"
    }
   ]
  },
