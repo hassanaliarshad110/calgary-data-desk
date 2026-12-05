@@ -134,6 +134,10 @@ def similar(a, b, lex=False):
 LEX_WORDS = set(w for key in LEX for w in norm_words(key))
 NAMES = set()   # capitalised words of the script being voiced (filled per key)
 
+def syl(w):
+    """Rough syllable count (vowel groups), used to catch a clipped name ('edmond' for 'edmonton')."""
+    return len(re.findall(r'[aeiouy]+', w)) or 1
+
 def merge_compounds(a, b):
     """Join two words in `a` when together they make one word of `b` ('north west' vs 'northwest')."""
     bs, out_a, j = set(b), [], 0
@@ -153,7 +157,10 @@ def accuracy(ref_text, heard):
         r, h = ref[i1:i2], hyp[j1:j2]
         if tag == 'replace':
             for x, y in zip(r, h):
-                if similar(x, y, x in LEX_WORDS or x in NAMES): ok += 1
+                name = x in LEX_WORDS or x in NAMES
+                # a listed word or name heard with fewer or more syllables is wrong, however similar the spelling
+                # (Dec 4, 2026: "Edmonton" said as "Edmond" passed the 0.5 similarity test)
+                if similar(x, y, name) and not (name and syl(x) != syl(y)): ok += 1
                 else: miss.append(f'{x}->{y}')
             miss += [f'{x}->(missing)' for x in r[len(h):]]
         elif tag == 'delete':

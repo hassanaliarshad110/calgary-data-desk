@@ -431,28 +431,8 @@
   "why": "Province / North Saskatchewan River, said sas-KATCH-uh-wun; Kokoro said SASK-a-choo-en (QC Dec 1, 2026)"
  },
  "Edmonton": {
-  "ipa": "ˈɛdmənʔn̩",
-  "say": "Edmuntn",
-  "why": "Edmonton, Alberta's capital: locals say ED-muhn-tn (Hassan, Dec 3, 2026); not Ed-MON-ton"
- },
- "Edmontona": {
-  "ipa": "ˈɛdməntən",
-  "say": "Edmunton",
-  "why": "temporary test"
- },
- "Edmontonb": {
   "ipa": "ˈɛdmᵊntᵊn",
-  "say": "Edmunton",
-  "why": "temporary test"
- },
- "Edmontonc": {
-  "ipa": "ˈɛdmənʔən",
-  "say": "Edmunton",
-  "why": "temporary test"
- },
- "Edmontond": {
-  "ipa": "ˈɛdmɪntən",
-  "say": "Edmunton",
-  "why": "temporary test"
+  "say": "Edmuntn",
+  "why": "Edmonton: ED-muhn-tn (Hassan, Dec 3, 2026). Dec 4, 2026 fix: the Dec 3 IPA ˈɛdmənʔn̩ (glottal stop + syllabic n) made Kokoro drop the last syllable, heard as 'Edmond'/'Edmonds' in the Dec 4 videos; the reduced-schwa form ˈɛdmᵊntᵊn keeps all three syllables (heard 'Edmonton' in the Dec 4 test)"
  }
 }
