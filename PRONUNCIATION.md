@@ -39,7 +39,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Dhaliwal | DAH-lee-wahl | Ward 5 Councillor Raj Dhaliwal, said DAH-lee-wahl; default said DAL-i-wul |
 | Doucet | doo-SAY | Father Léon Doucet, Mission district (French); test heard 'Dowsett' |
 | Doucette | doo-SET | A. L. Doucette, first director of the Calgary Branch; Kokoro said 'dow-SET' (QC Dec 1, 2026) |
-| Edmonton | ED-muhn-tn | Alberta's capital: locals say ED-muhn-tn, not Ed-MON-ton (Hassan, Dec 3, 2026) |
+| Edmonton | ED-muhn-tn | Alberta's capital: locals say ED-muhn-tn, not Ed-MON-ton (Hassan, Dec 3, 2026). Dec 4, 2026: the first fix clipped it to "Edmond" in two posted videos; now IPA ˈɛdmᵊntᵊn, three syllables, heard as "Edmonton" |
 | Elboya | el-BOY-uh | Calgary community, said el-BOY-uh; test heard 'Alboya' |
 | Enmax | EN-max | ENMAX, Ride the Wind; test heard 'NMACS' |
 | ENMAX | EN-max | same, capitals |
