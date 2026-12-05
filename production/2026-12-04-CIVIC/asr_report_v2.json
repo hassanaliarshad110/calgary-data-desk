@@ -1,0 +1,438 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    0,
+    4
+   ],
+   "mean_acc": 0.989
+  },
+  "h": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 87,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmonton.",
+    "said": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmuntn.",
+    "heard": "Alberta just asked companies to pitch a high-speed train between Calgary and Edmonton.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.487,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "train",
+      "before": "between",
+      "at": 2.89,
+      "was": 0.33,
+      "words": [
+       [
+        "train",
+        2.44,
+        2.84
+       ],
+       [
+        "between",
+        2.84,
+        3.44
+       ],
+       [
+        "calgary",
+        3.44,
+        3.82
+       ],
+       [
+        "and",
+        3.82,
+        4.16
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "On Wednesday, the province opened a formal request for proposals.",
+    "said": "On Wednesday, the province opened a formal request for proposals.",
+    "heard": "On Wednesday, the province opened a formal request for proposals.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.819,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The line would run from downtown Calgary to downtown Edmonton, through Red Deer.",
+    "said": "The line would run from downtown Calgary to downtown Edmuntn, through Red Deer.",
+    "heard": "The lion would run from downtown Calgary to downtown Edmonton through red deer.",
+    "acc": 0.923,
+    "mismatches": [
+     "line->lion"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 4.736,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The target is three hundred kilometres an hour or faster, and about an hour and forty-five minutes, downtown to downtown.",
+    "said": "The target is three hundred kilometres an hour or faster, and about an hour and forty-five minutes, downtown to downtown.",
+    "heard": "The target is 300 kilometers an hour or faster, and about an hour and 45 minutes downtown to downtown.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.381,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "said": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "heard": "The province wants companies to bring plans that use as little provincial money as possible.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.908,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "plans",
+      "before": "that",
+      "at": 2.28,
+      "was": 0.29,
+      "words": [
+       [
+        "plans",
+        1.64,
+        2.12
+       ],
+       [
+        "that",
+        2.12,
+        2.66
+       ],
+       [
+        "use",
+        2.66,
+        2.94
+       ],
+       [
+        "as",
+        2.94,
+        3.2
+       ]
+      ]
+     },
+     {
+      "after": "money",
+      "before": "as",
+      "at": 4.33,
+      "was": 0.17,
+      "words": [
+       [
+        "money",
+        3.84,
+        4.18
+       ],
+       [
+        "as",
+        4.18,
+        4.6
+       ],
+       [
+        "possible",
+        4.6,
+        4.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "said": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "heard": "It expects to pick a preferred partner by April, with government decisions on next steps next summer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.845,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Calgary to Edmonton: train, or car? Drop your thoughts below.",
+    "said": "Calgary to Edmuntn: train, or car? Drop your thoughts below.",
+    "heard": "Calgary to Edmonton, train or car. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.368,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ],
+  "h": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh five, Calgary's badly needed new bridge over the Bow was in the paper.",
+    "said": "On this day in nineteen oh five, Calgary's badly needed new bridge over the Boe was in the paper.",
+    "heard": "On this day in 1905, Calgary's badly needed new bridge over the bow was in the paper.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.379,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-one years ago today, the Edmonton Bulletin reprinted a piece from the Calgary Herald.",
+    "said": "A hundred and twenty-one years ago today, the Edmuntn Bulletin reprinted a piece from the Calgary Herald.",
+    "heard": "A hundred and twenty-one years ago today, the Edmonton Bulletin reprinted a piece from the Calgary Herald.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.017,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "bulletin",
+      "before": "reprinted",
+      "at": 4.45,
+      "was": 0.19,
+      "words": [
+       [
+        "bulletin",
+        3.64,
+        4.3
+       ],
+       [
+        "reprinted",
+        4.3,
+        4.96
+       ],
+       [
+        "a",
+        4.96,
+        5.28
+       ],
+       [
+        "piece",
+        5.28,
+        5.56
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It said the old Bow Marsh bridge was so shaky, the first big flood could have carried it away.",
+    "said": "It said the old Boe Marsh bridge was so shaky, the first big flood could have carried it away.",
+    "heard": "It said the old Bow Marsh Bridge was so shaky, the first big flood could have carried it away.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.336,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "said": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "heard": "It praised the new Minister of Public Works, Calgary's own William Cushing.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.035,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "A steel bridge went up there in nineteen oh six, and it became known as the Louise Bridge, after his daughter.",
+    "said": "A steel bridge went up there in nineteen oh six, and it became known as the Louise Bridge, after his daughter.",
+    "heard": "A steel bridge went up there in 1906 and it became known as the Louise Bridge after his daughter.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.424,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+    "said": "Today's concrete Louise Bridge still carries that name, linking the West End to Kensington.",
+    "heard": "Today's concrete Louise Bridge still carries that name, linking the west end to Kensington.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.379,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Have you crossed the Louise Bridge? Yes or no?",
+    "said": "Have you crossed the Louise Bridge? Yes or no?",
+    "heard": "Have you crossed the Louise Bridge? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.771,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

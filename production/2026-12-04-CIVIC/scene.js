@@ -4,7 +4,7 @@
  * Facts: claims 1-8 of packages/2026-12-04-CIVIC-high-speed-rail-proposals.md (fact audit APPROVED, round 3, before narration).
  * Render: python3 ../../motion/engine/render.py scene.js out.mp4 --geo ../../motion/geo/calgary_base.json --workers 3 */
 const W = 1080, H = 1920, CX = (W - 120) / 2 + 30;
-const DUR = (window.PARAMS && window.PARAMS.dur ? String(window.PARAMS.dur).split(',').map(Number) : null) || [4.509, 3.819, 4.565, 7.381, 4.908, 5.845, 4.347];
+const DUR = (window.PARAMS && window.PARAMS.dur ? String(window.PARAMS.dur).split(',').map(Number) : null) || [4.487, 3.819, 4.736, 7.381, 4.908, 5.845, 4.368];
 const TEXT = [
   'Alberta just asked companies to pitch a high-speed train between Calgary and Edmonton.',
   'On Wednesday, the province opened a formal request for proposals.',

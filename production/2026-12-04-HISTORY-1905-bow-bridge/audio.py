@@ -7,7 +7,7 @@ The music-box melody is a new original tune for this episode (a flowing 3/4 walt
 import sys, os, subprocess, wave, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ENG = os.path.join(HERE, '../../motion/engine'); CUES = os.path.join(HERE, 'cues.json')
 SP = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/sp_out'; os.chdir(sys.argv[2] if len(sys.argv) > 2 else '.')
-SR = 48000; DUR = 46.922; HOOK = 3.0; CLOSE = 41.151   # CLOSE = start of the spoken closing question
+SR = 48000; DUR = 47.041; HOOK = 3.0; CLOSE = 41.270   # CLOSE = start of the spoken closing question
 run = lambda *a: subprocess.run(a, check=True)
 run('python3', f'{ENG}/voice.py', '--dir', SP, '--prefix', 'v', '--n', '7', '--lead', '0.3', '--gap', '0.4', '--tail', '2.0', '--out', 'vo.wav')
 # early-1900s broadcast colour, kept intelligible: band-pass 200-4500 Hz, gentle mid lift at 1.5 kHz, light compression and tube-style saturation
