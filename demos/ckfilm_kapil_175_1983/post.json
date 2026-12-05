@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-06",
+ "post_at": "2026-12-06T11:00:00 Asia/Kolkata",
+ "post_at_regina": "2026-12-05T23:30:00 America/Regina",
+ "format": "Long-form film, 1920x1080, 9 min 41 s",
+ "title": "175*: Woh pari jo kisi TV camera ne nahi dekhi | 1983 ki poori kahani 🏏",
+ "facebook_title": "175*: the innings no TV camera saw — the full 1983 story",
+ "note": "The calendar title said 'kisi camera ne'; the fact gate changed it to 'kisi TV camera ne' because photographs of the day exist.",
+ "chapters": ["0:00 Woh pari jo TV par nahi aayi", "0:20 Kisi ko ummeed nahi thi", "1:31 17 par 5: Tunbridge Wells", "2:49 Kaptaan ki pari", "5:14 Match abhi baaqi tha", "5:52 Camera kahan tha?", "6:41 Saat din: semi-final tak", "7:29 Lord's, 25 June 1983: final", "9:22 Aapka jawaab aur agla episode"],
+ "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-06-kapil-175-1983/CricketKahani_Film_Kapil_175_1983.mp4",
+ "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-06-kapil-175-1983/thumbnail.jpg",
+ "audio": "narration hi-IN-MadhurNeural +10% (edge-tts on the budget-probe lane); mix -14.0 LUFS integrated, true peak -2.3 dBTP; chapter cards (music and effects only) measure about -26 LUFS against about -13.5 LUFS for narrated scenes",
+ "metricool": {
+  "blogId": 8137061,
+  "id": 455443243,
+  "uuid": "-7695860471896649994",
+  "networks": ["youtube (video, public, SPORTS)", "facebook (video post)"],
+  "planner": "https://app.metricool.com/planner/calendar?blogId=8137061&openWithPostUuid=-7695860471896649994"
+ }
+}
