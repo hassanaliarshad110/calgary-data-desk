@@ -1,98 +1,14 @@
 [
 {
-"id": "h1",
-"text": "One guy buys coffee for the whole team... every day. Another never does. Who's more respected?",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n2",
-"text": "Machiavelli asked a version of this... in chapter sixteen of The Prince.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n3",
-"text": "The coffee guy is everyone's favourite. But the bill comes every day... and never stops.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n4",
-"text": "One morning, he can't pay. He borrows... from the people he was treating.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n5",
-"text": "Machiavelli's word for generosity is liberality.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "There is nothing wastes so rapidly as liberality... for even whilst you exercise it, you lose the power to do so.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n6",
-"text": "Give to be seen... and the giving runs you dry. That giver, he says, ends up...",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q2",
-"text": "Having offended many... and rewarded few.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
 "id": "n7",
-"text": "And the guy who never bought? Nobody called him generous. But when a teammate's car broke down... he could help.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n8",
-"text": "The hard part? Machiavelli would rather be called stingy. Stingy brings complaints. Going broke... then grabbing to cover it? That brings hatred.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n9",
-"text": "My take? Keep giving. Stop buying a reputation.",
+"text": "The guy who never bought? Nobody called him generous. But when a teammate's car broke down... he could help.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, pick one thing you spend on to look generous. Could you still do it a year from now? If not... swap it for something you can keep giving.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n11",
-"text": "What do you give that you can't keep up?",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n12",
-"text": "Follow Awaaz... and give what lasts.",
+"text": "Today, pick one thing you spend on to look generous. Could you still do it in a year? If not... swap it for something you can keep giving.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
