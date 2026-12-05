@@ -1,9 +1,19 @@
 {
  "v": [
-  "This giant rock came all the way from Jasper.",
-  "Big Rock, near Okotoks, is about the size of a three-storey apartment building.",
-  "In the last ice age, a rockslide dropped it onto a glacier.",
-  "The ice carried it nearly four hundred kilometres, then left it on the prairie.",
-  "Have you seen Big Rock? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh one, a Calgary paper printed a minister's warning that tourists were passing the city by.",
+  "A hundred and twenty-five years ago today, the Weekly Herald reported a talk by the Reverend James Herdman, of Knox church.",
+  "He said thousands of tourists from all over the world came for the Rockies, but passed Calgary by without thought.",
+  "He urged Calgarians to enjoy the mountains almost at their door, and hoped the Herald would print a guide for tourists.",
+  "Herdman was a climber himself, and when the Alpine Club of Canada was founded in nineteen oh six, he was an original member.",
+  "Today, that club's national office is in Canmore, about eighty kilometres west of Calgary.",
+  "Mountains or city: where would you spend your weekend?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
