@@ -1,21 +1,32 @@
-{"v": [
- "Twice in nineteen months, the same pipe, a few blocks apart, blew open under northwest Calgary. The first time, the City declared a local state of emergency. The second time, the water threw a car into the air, and thirteen people had to be rescued from their vehicles. So I wanted to know: was this just bad luck? Or did someone see it coming?",
- "This is the Bearspaw South Feeder Main. It was built in nineteen seventy-five, and it carries about sixty per cent of Calgary's drinking water from the Bearspaw treatment plant on the city's western edge. Around one and a half million people in and around Calgary rely on it. Until twenty twenty-four, most of them had probably never heard of it.",
- "It isn't a steel pipe. It's a prestressed concrete cylinder pipe. Picture a thin steel can, wrapped in concrete, then wound tight, like a spring, with high-strength steel wire. That wire holds the pressure in. Over it goes a coat of mortar to keep soil and water away from the wire. As long as the mortar holds, the wire stays dry.",
- "On June fifth, twenty twenty-four, the mortar lost. Engineers hired by the City dug up the failed section and found micro-cracks in the mortar. Soil had reached the wire. The wire was pitted and corroded, and much of it had snapped, some of it weakened by a process called hydrogen embrittlement.",
- "In places, the soil around the pipe was high in chloride, which is salt. The report pointed to road de-icers from the busy roads above as the likely source. In the months that followed, crews made twenty-nine repairs along the line. Calgary lived under water restrictions on and off until September twenty-second.",
- "But there's a line in that report that caught my eye. Chlorides, it says, can also build up on a pipe when the water table rises and falls. And this pipe runs under Bowness and Montgomery, two neighbourhoods where people were evacuated when the Bow River flooded in June twenty thirteen.",
- "Did the flood speed up the damage? Honestly, we don't know. None of the official reports we've read connects the two. It's a question no one has publicly answered.",
- "Calgary isn't alone. December twenty-third, two thousand eight. Bethesda, Maryland, just outside Washington. A sixty-six-inch prestressed concrete pipe bursts under River Road at rush hour, and helicopters lift drivers out of the water. Sound familiar?",
- "Pure Technologies, one of the firms that investigated Calgary's pipe, says this type of pipe made between nineteen seventy-two and nineteen seventy-eight has the highest distress rates of any era, because the standards of the day allowed thinner mortar and a type of wire known as Class Four. Calgary's pipe was built in nineteen seventy-five.",
- "The lesson from elsewhere is that this pipe can be watched. Utilities that listen for snapping wires can catch trouble before it bursts. Calgary now listens too, with fibre-optic acoustic monitoring along the line.",
- "So, did Calgary watch? The City first flagged the risk in this kind of pipe in two thousand four, after a different feeder main, McKnight, burst. The independent review panel found the risk was repeatedly deprioritized, due to its perceived low likelihood of failure.",
- "The same panel found the pipe was designated for inspection in twenty seventeen, twenty twenty, and twenty twenty-two. And no inspection happened.",
- "Meanwhile, a University of Calgary paper released in December twenty twenty-six, by economist Aidan Hollis, counts one point eight seven billion dollars moved from water, wastewater and stormwater revenue into the City's general funds, from two thousand four to twenty twenty-four. The City calls that payment a return on equity, a dividend the utility pays its owner. Hollis argues it was protected while the pipes were not.",
- "And a provincial inspection found the water utility under-spent its capital budget by about thirty-five per cent a year, on average, from two thousand six to twenty twenty-four.",
- "But it isn't that simple. The same provincial inspector said the evidence does not show that spending the full budgets would necessarily have prevented the failures. In twenty twenty-five, the utility spent ninety-seven per cent of its capital budget.",
- "And across the city, the small, everyday water mains got better. Breaks fell about seventy per cent, from five hundred and thirty-five in two thousand one, to one hundred and sixty in twenty twenty-five. The everyday pipes got attention. The one pipe that could take out most of the city's water didn't get the same.",
- "This month, a new steel pipe is being connected beside the old one, and Calgary is back under Stage Four water restrictions while the work is done. It's part of a recovery the City estimated earlier this year at four hundred and thirty-nine million dollars. The pipe is being replaced. The question is whether the system that let it get here is being replaced too.",
- "Should Calgary's council keep setting its own water rates, or should an independent regulator? Tell us in the comments. The full study is at calgary insight dot c a."
-],
-"_cfg": {"voice": {"v": "am_michael"}, "hook_speed": 1.0, "close_speed": 0.97}}
+{
+ "v": [
+  "Twice in nineteen months, the same pipe, a few blocks apart, blew open under northwest Calgary. The first time, the City declared a local state of emergency. The second time, the water threw a car into the air, and thirteen people had to be rescued from their vehicles. So I wanted to know: was this just bad luck? Or did someone see it coming?",
+  "This is the Bearspaw South Feeder Main. It was built in nineteen seventy-five, and it carries about sixty per cent of Calgary's drinking water from the Bearspaw treatment plant on the city's western edge. Around one and a half million people in and around Calgary rely on it.",
+  "It isn't a steel pipe. It's a prestressed concrete cylinder pipe. Picture a thin steel can, wrapped in concrete, then wound tight, like a spring, with high-strength steel wire. That wire holds the pressure in. Over it goes a coat of mortar to keep soil and water away from the wire. As long as the mortar holds, the wire stays dry.",
+  "On June fifth, twenty twenty-four, the mortar lost. Engineers hired by the City dug up the failed section and found micro-cracks in the mortar. Soil had reached the wire. The wire was pitted and corroded, and much of it had snapped, some of it weakened by a process called hydrogen embrittlement.",
+  "In places, the soil around the pipe was high in chloride, which is salt. The report pointed to road de-icers from the busy roads above as the likely source. In the months that followed, crews made twenty-nine repairs along the line. Calgary lived under water restrictions on and off until September twenty-second.",
+  "But there's a line in that report that caught my eye. Chlorides, it says, can also build up on a pipe when the water table rises and falls. And this pipe runs under Bowness and Montgomery, two neighbourhoods where people were evacuated when the Bow River flooded in June twenty thirteen.",
+  "Did the flood speed up the damage? Honestly, we don't know. None of the official reports we've read connects the two. It's a question no one has publicly answered.",
+  "Calgary isn't alone. December twenty-third, two thousand eight. Bethesda, Maryland. A sixty-six-inch prestressed concrete pipe bursts under River Road at rush hour, and helicopters lift drivers out of the water. Sound familiar?",
+  "Pure Technologies, one of the firms that investigated Calgary's pipe, says this type of pipe made between nineteen seventy-two and nineteen seventy-eight has the highest distress rates of any era, because the standards of the day allowed thinner mortar and a type of wire known as Class Four. Calgary's pipe was built in nineteen seventy-five.",
+  "The lesson from elsewhere is that this pipe can be watched. Utilities that listen for snapping wires can catch trouble before it bursts. Calgary now listens too, with fibre-optic acoustic monitoring along the line.",
+  "So, did Calgary watch? The City first flagged the risk in this kind of pipe in two thousand four, after a different feeder main, McKnight, burst. The independent review panel found the risk was repeatedly deprioritized, due to its perceived low likelihood of failure.",
+  "The same panel found the pipe was designated for inspection in twenty seventeen, twenty twenty, and twenty twenty-two. And no inspection happened.",
+  "Meanwhile, a University of Calgary paper released in December twenty twenty-six, by economist Aidan Hollis, counts one point eight seven billion dollars moved from water, wastewater and stormwater revenue into the City's general funds, from two thousand four to twenty twenty-four. The City calls that payment a return on equity, a dividend the utility pays its owner. Hollis argues it was protected while the pipes were not.",
+  "And a provincial inspection found the water utility under-spent its capital budget by about thirty-five per cent a year, on average, from two thousand six to twenty twenty-four.",
+  "But it isn't that simple. The same provincial inspector said the evidence does not show that spending the full budgets would necessarily have prevented the failures. In twenty twenty-five, the utility spent ninety-seven per cent of its capital budget.",
+  "And across the city, the small, everyday water mains got better. Breaks fell about seventy per cent, from five hundred and thirty-five in two thousand one, to one hundred and sixty in twenty twenty-five. The everyday pipes got attention. The one pipe that could take out most of the city's water didn't get the same.",
+  "This month, a new steel pipe is being connected beside the old one, and Calgary is back under Stage Four water restrictions while the work is done. It's part of a recovery that the City estimated earlier this year at four hundred and thirty-nine million dollars. The pipe is being replaced. The question is whether the system that let it get here is being replaced too.",
+  "Should Calgary's council keep setting its own water rates, or should an independent regulator? Tell us in the comments. The full study is at calgary insight dot c a."
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 1.06
+  },
+  "hook_speed": 1.0,
+  "close_speed": 0.97
+ }
+}
