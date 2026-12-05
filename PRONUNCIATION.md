@@ -70,7 +70,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Nolan Hill | NOH-lun hill | Calgary community; test heard 'Nallen Hill' |
 | Nykanen | NEE-kuh-nen | same, without accents |
 | Nykänen | NEE-kuh-nen | Matti Nykänen, 1988 ski jump champion; test heard 'Nikonon' |
-| Okotoks | OH-koh-toks | town south of Calgary |
+| Okotoks | OH-kuh-tohks | town south of Calgary: stressed long O, soft "kuh", last syllable rhymes with "oaks" (Hassan, Dec 4, 2026; it was ending like "tocks") |
 | Oshawa | OSH-uh-wuh | Oshawa, Ontario (Pat Burns story); test heard 'Ashawa' |
 | Palliser | PAL-iss-er | Fairmont Palliser, Captain John Palliser; Kokoro default 'pˈælaɪzɚ' heard as 'Palaiser' (QC Nov 29, 2026; moved from Checked) |
 | Palliser's | PAL-iss-erz | possessive (Palliser's Triangle); default heard 'Palizer's' (QC Nov 29, 2026) |
