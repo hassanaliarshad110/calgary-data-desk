@@ -15,21 +15,21 @@
 },
 {
 "id": "n3",
-"text": "He's everyone's favourite. But the bill comes every day... and never stops.",
+"text": "The coffee guy is everyone's favourite. But the bill comes every day... and never stops.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "One morning, he can't pay. People grumble. He borrows... from the people he was treating.",
+"text": "One morning, he can't pay. He borrows... from the people he was treating.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "Machiavelli's word for generosity is liberality. And he warns...",
+"text": "Machiavelli's word for generosity is liberality.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,7 +64,7 @@
 },
 {
 "id": "n8",
-"text": "The hard part? Machiavelli would rather be called stingy. Stingy brings complaints... going broke and grabbing brings hatred.",
+"text": "The hard part? Machiavelli would rather be called stingy. Stingy brings complaints. Going broke... then grabbing to cover it? That brings hatred.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -78,14 +78,14 @@
 },
 {
 "id": "n10",
-"text": "Today, pick one thing you spend on just to look generous. Could you still do it a year from now? If not... swap it.",
+"text": "Today, pick one thing you spend on to look generous. Could you still do it a year from now? If not... swap it for something you can keep giving.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "What do you give that you can't keep up? One word below.",
+"text": "What do you give that you can't keep up?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
