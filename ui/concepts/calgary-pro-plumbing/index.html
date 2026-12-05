@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Calgary Pro Plumbing · website concept</title>
+<meta name="description" content="Unofficial website concept for Calgary Pro Plumbing and Renovation Inc., prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Calgary Pro Plumbing and Renovation · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official Calgary Pro Plumbing and Renovation website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M32 12C32 12 18 28 18 38a14 14 0 0 0 28 0C46 28 32 12 32 12z' fill='%2345B3E0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7F8; --paper:#FFFFFF; --s2:#EDF1F4; --ink:#0B1A2B; --muted:#4E5D6C; --faint:#7A8794;
+  --navy:#0B2540; --water:#1C7FC4; --water-soft:#E3F1FA; --copper:#C2662D; --copper-soft:#FBEDE3;
+  --line:rgba(11,26,43,.10); --dark:#181818; --dark2:#272727;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Geist",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--water);color:#fff}
+h1,h2,h3,.heading-1,.heading-2,.heading-3,.heading-4,.heading-5,.heading-6{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+
+/* text styles */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--water);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:2px;background:currentColor;border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px;color:var(--muted)}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--navy);color:#fff;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:600}
+.skip{position:absolute;left:16px;top:-64px;z-index:80;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+.skip:focus{top:48px}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px}
+.nav-in{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 12px;border-radius:16px;background:rgba(255,255,255,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 8px 24px rgba(11,26,43,.06)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:32px;height:32px;border-radius:8px;background:var(--navy);display:grid;place-items:center;flex:none}
+.mark svg{width:20px;height:20px}
+.brand small{display:block;color:var(--faint)}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--ink);background:var(--s2)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:0;background:transparent;color:var(--ink);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(245,247,248,.95);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 48px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--water);outline-offset:2px}
+.btn-primary{background:var(--copper);color:#fff}
+.btn-primary:hover{background:#AD5A26}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:#12355A}
+.btn-ghost{border-color:rgba(11,26,43,.18);color:var(--ink);background:var(--paper)}
+.btn-ghost:hover{background:var(--s2)}
+.btn-lg{padding:12px 16px}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{padding:80px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 8px;border-radius:999px;background:var(--copper-soft);color:var(--copper);margin-bottom:24px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--copper);display:block;animation:pulse 2s var(--ease) infinite}
+@keyframes pulse{0%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}100%{opacity:1;transform:scale(1)}}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:32px;color:var(--muted)}
+.proof span{display:flex;align-items:center;gap:8px}
+.proof svg{width:16px;height:16px;color:var(--water)}
+
+/* hero card */
+.card-call{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 48px rgba(11,26,43,.08)}
+.card-call header{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.live{display:inline-flex;align-items:center;gap:8px;color:#1E8A4C}
+.live i{width:8px;height:8px;border-radius:50%;background:#1E8A4C;display:block}
+.choices{display:grid;gap:8px;padding:16px 0}
+.choice{display:flex;align-items:center;gap:16px;padding:12px;border-radius:16px;background:var(--bg);text-decoration:none;border:1px solid transparent;transition:transform .5s var(--ease),border-color .3s var(--ease),background-color .3s var(--ease)}
+.choice:hover{transform:translateY(-2px);border-color:var(--line);background:var(--paper)}
+.choice:active{transform:scale(.98)}
+.ic{width:40px;height:40px;border-radius:8px;display:grid;place-items:center;flex:none}
+.ic svg{width:24px;height:24px}
+.ic.w{background:var(--water-soft);color:var(--water)}
+.ic.c{background:var(--copper-soft);color:var(--copper)}
+.ic.n{background:var(--navy);color:#fff}
+.choice .t{flex:1;min-width:0}
+.choice .t span{display:block;color:var(--muted)}
+.choice .arrow{width:20px;height:20px;color:var(--faint);transition:transform .5s var(--ease)}
+.choice:hover .arrow{transform:translateX(4px)}
+.card-call footer{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:16px;border-top:1px solid var(--line)}
+.mini{background:var(--bg);border-radius:8px;padding:8px 12px}
+.mini b{display:block;font-weight:500}
+.mini span{color:var(--muted)}
+
+/* emergency band */
+.band{background:var(--dark);color:#F2F4F5;padding:80px 0}
+.band .eyebrow{color:#F2A36B}
+.band h2{color:#fff}
+.band .sec-head p{color:#B5BDC4}
+.em-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.em{background:var(--dark2);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+.em svg{width:24px;height:24px;color:#F2A36B;flex:none}
+.band .ctas{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.band .note{color:#B5BDC4}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,26,43,.07)}
+.svc .ic{margin-bottom:16px}
+.svc h3{margin-bottom:8px}
+.svc p{color:var(--muted);margin-bottom:16px}
+.svc ul{list-style:none;display:grid;gap:8px}
+.svc li{display:flex;gap:8px;align-items:flex-start;color:var(--ink)}
+.svc li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--water);margin-top:7px;flex:none}
+
+/* split: residential vs commercial */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.tile{border-radius:24px;padding:32px;background:var(--water-soft)}
+.tile.alt{background:var(--copper-soft)}
+.tile h3{margin-bottom:8px}
+.tile p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{background:rgba(255,255,255,.75);border-radius:999px;padding:4px 12px}
+
+/* renovation */
+.reno{background:var(--paper)}
+.reno-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.plan{background:var(--navy);border-radius:24px;padding:24px;color:#fff}
+.plan-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;color:#A9C4DC}
+.plan svg.floor{width:100%;height:auto}
+.plan-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;color:#A9C4DC}
+.plan-legend span{display:flex;align-items:center;gap:8px}
+.plan-legend i{width:12px;height:4px;border-radius:2px;display:block}
+.checks{list-style:none;display:grid;gap:16px;margin-top:32px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks svg{width:24px;height:24px;color:var(--copper);flex:none}
+.checks span{display:block;color:var(--muted)}
+
+/* tagline reveal */
+.tagline{padding:128px 0}
+.tagline p{max-width:880px;margin:0 auto;text-align:center}
+.tagline .w{color:rgba(11,26,43,.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--ink)}
+.tagline .w.hl.on{color:var(--water)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative}
+.num{width:40px;height:40px;border-radius:999px;background:var(--navy);color:#fff;display:grid;place-items:center;margin-bottom:24px}
+.step p{color:var(--muted);margin-top:8px}
+.price-note{margin-top:16px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center;color:var(--muted)}
+.price-note svg{width:24px;height:24px;color:var(--water);flex:none}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.about-card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:32px}
+.about-card p{color:var(--muted);margin-top:16px}
+.fill{margin-top:24px;border:1px dashed rgba(11,26,43,.25);border-radius:16px;padding:16px;color:var(--faint)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fact{background:var(--bg);border-radius:16px;padding:16px}
+.fact b{display:block;font-weight:600}
+.fact span{color:var(--muted)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+summary::-webkit-details-marker{display:none}
+summary svg{width:20px;height:20px;flex:none;transition:transform .5s var(--ease);color:var(--water)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:640px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px}
+.contact h2{color:#fff}
+.contact .lead{color:#A9C4DC;margin-top:16px;max-width:520px}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.contact .btn-ghost:hover{background:rgba(255,255,255,.08)}
+.info{display:grid;gap:8px}
+.info-row{background:rgba(255,255,255,.06);border-radius:16px;padding:16px;display:flex;gap:16px;align-items:flex-start}
+.info-row svg{width:24px;height:24px;color:#7CC4EC;flex:none}
+.info-row span{display:block;color:#A9C4DC}
+.info-row a{color:#fff;text-underline-offset:4px}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+
+footer.site{padding:48px 0 96px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:32px}
+.foot p{max-width:680px}
+.foot a{text-underline-offset:4px}
+
+/* mobile call bar */
+.callbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid,.reno-grid,.faq-grid,.contact{grid-template-columns:1fr}
+  .em-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .contact{padding:48px 32px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .wrap{padding:0 16px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .hero{padding:48px 0 64px}
+  .em-grid,.svc-grid,.split,.steps,.about-grid,.facts{grid-template-columns:1fr}
+  .nav-in{gap:8px;width:100%;justify-content:space-between}
+  .nav .btn-primary{display:none}
+  .contact{padding:32px 24px;border-radius:24px}
+  .tagline{padding:96px 0}
+  .card-call footer{grid-template-columns:1fr}
+  .callbar{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:40;gap:8px;opacity:0;transform:translateY(24px);pointer-events:none;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .callbar.show{opacity:1;transform:none;pointer-events:auto}
+  footer.site{padding-bottom:112px}
+  .callbar .btn{flex:1;box-shadow:0 8px 24px rgba(11,26,43,.18)}
+  .hero .ctas .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important}
+  .rv{transform:none;transition:opacity .3s linear}
+  .btn,.choice,.svc{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Calgary Pro Plumbing and Renovation website.</div>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Calgary Pro Plumbing and Renovation, top of page">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3s-6 6.8-6 11a6 6 0 0 0 12 0c0-4.2-6-11-6-11z" fill="#45B3E0"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <span><span class="title-4">Calgary Pro Plumbing</span><small class="caption-5">and Renovation Inc.</small></span>
+    </a>
+    <ul class="nav-links body-5">
+      <li><a href="#emergency">Emergency</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#renovations">Renovations</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+14034706575">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      403 470 6575
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="panel" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="panel heading-5" id="panel">
+  <a href="#emergency">Emergency service</a>
+  <a href="#services">Services</a>
+  <a href="#renovations">Basement suites and bathrooms</a>
+  <a href="#how">How it works</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact and hours</a>
+</div>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="pill caption-3"><i></i>24 hour emergency service</span>
+      <h1 class="heading-1">Plumbing, heating<br>and basement suites<br>for Calgary homes</h1>
+      <p class="sub body-3">Burst pipe at midnight or a legal basement suite next spring, one licensed team from Homestead in NE Calgary handles both. Call any time for emergencies, or email for a free quote.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14034706575">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call 403 470 6575
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:calgaryproplumbing@gmail.com?subject=Free%20quote%20request">Email for a free quote</a>
+      </div>
+      <div class="proof body-6">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Licensed professionals</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Residential and commercial</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Free quotes</span>
+      </div>
+    </div>
+
+    <div class="card-call rv" aria-label="Choose what you need">
+      <header>
+        <span class="title-3">What do you need today?</span>
+        <span class="live caption-3"><i></i>Line open 24/7</span>
+      </header>
+      <div class="choices">
+        <a class="choice" href="tel:+14034706575">
+          <span class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6 6.8-6 11a6 6 0 0 0 12 0c0-4.2-6-11-6-11z"/><path d="M12 10v4M12 17h.01"/></svg></span>
+          <span class="t"><b class="title-3">Water where it should not be</b><span class="body-6">Leak, burst pipe or backed up drain. Call now.</span></span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="choice" href="mailto:calgaryproplumbing@gmail.com?subject=Repair%20or%20install%20request">
+          <span class="ic w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 8h4M12 13v4"/></svg></span>
+          <span class="t"><b class="title-3">Repair or new install</b><span class="body-6">Water heater, softener, faucet or gas line.</span></span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="choice" href="mailto:calgaryproplumbing@gmail.com?subject=Renovation%20quote%20(basement%20or%20bathroom)">
+          <span class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
+          <span class="t"><b class="title-3">Plan a renovation</b><span class="body-6">Basement suite or bathroom, start to finish.</span></span>
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <footer>
+        <div class="mini"><b class="body-5">Office hours</b><span class="caption-5">Mon to Sat 9 to 5 · Sun 9 to 2</span></div>
+        <div class="mini"><b class="body-5">Based in</b><span class="caption-5">Homestead, NE Calgary</span></div>
+      </footer>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="emergency">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Emergency service</p>
+      <h2 class="heading-2">When it can’t wait until morning</h2>
+      <p class="body-3">Calgary winters freeze pipes and spring melts flood basements. The emergency line answers day or night for the jobs that cannot sit overnight.</p>
+    </div>
+    <div class="em-grid">
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6 6.8-6 11a6 6 0 0 0 12 0c0-4.2-6-11-6-11z"/></svg><div><b class="title-3">Water leak repair</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16M8 4v16M16 4v16"/></svg><div><b class="title-3">Frozen and leaking pipes</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="3"/><path d="M10 15h4"/></svg><div><b class="title-3">Hot water tank repair</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6l2-3 2 6 2-3h6"/></svg><div><b class="title-3">Sewer line cleaning</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M8 12h8"/></svg><div><b class="title-3">Backwater valve installation</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10a6 6 0 0 1 12 0v2"/><path d="M13 12h6v4h-6z"/></svg><div><b class="title-3">Drain replacement</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h18M6 14V9h12v5M9 9V6h6v3"/></svg><div><b class="title-3">Sewer line replacement</b></div></div>
+      <div class="em rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h8a4 4 0 0 1 4 4v2"/><path d="M6 7v6M18 19v1"/></svg><div><b class="title-3">Faucet repair</b></div></div>
+    </div>
+    <div class="ctas rv">
+      <a class="btn btn-primary btn-lg button-md" href="tel:+14034706575">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        Call the emergency line
+      </a>
+      <span class="note body-6">Tip while you wait: close the main water shut off, usually beside the meter in the basement.</span>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Services</p>
+      <h2 class="heading-2">Everything behind the walls and under the floor</h2>
+      <p class="body-3">From a dripping faucet to a trenchless sewer line, here is the full list in plain words, so you know before you call.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <span class="ic w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6a4 4 0 0 0-5.6 5.6L3 17l4 4 5.4-5.4A4 4 0 0 0 18 10l-3 1-2-2 1-3z"/></svg></span>
+        <h3 class="heading-6">Plumbing repairs</h3>
+        <p class="body-6">Leaks found and fixed, and the system checked so it doesn’t happen again.</p>
+        <ul class="body-6"><li>Plumbing leaks and drain repair</li><li>Faucet repair</li><li>Frozen pipes and pipe insulation</li><li>Backflow preventers and basement drains</li><li>Diagnosis, inspection and maintenance</li></ul>
+      </article>
+      <article class="svc rv">
+        <span class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 8h4M12 13v4"/></svg></span>
+        <h3 class="heading-6">Water heaters</h3>
+        <p class="body-6">Tank or tankless, repaired or replaced, with valves and shut offs that work.</p>
+        <ul class="body-6"><li>Water heater install and repair</li><li>Tankless water heaters and repair</li><li>Hot water dispensers</li><li>Water valves and shut offs</li></ul>
+      </article>
+      <article class="svc rv">
+        <span class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span>
+        <h3 class="heading-6">Drains and sewer</h3>
+        <p class="body-6">See the problem on camera first, then clear or replace it without tearing up the yard.</p>
+        <ul class="body-6"><li>Clogged drains and drain cleaning</li><li>HydroScrub drain jetting</li><li>Sewer camera inspection</li><li>Trenchless sewer repair and replacement</li><li>Garburators</li></ul>
+      </article>
+      <article class="svc rv">
+        <span class="ic w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-6 8v6l-4 2v-8z"/></svg></span>
+        <h3 class="heading-6">Water filters and softeners</h3>
+        <p class="body-6">Hard water leaves scale on fixtures and appliances. Treat it once at the source.</p>
+        <ul class="body-6"><li>Water filters</li><li>Water softener installation</li><li>Water line repair and replacement</li><li>Hose bib replacement</li></ul>
+      </article>
+      <article class="svc rv">
+        <span class="ic c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V6M10 20V6M14 20V6M18 20V6M4 6h16M4 20h16"/></svg></span>
+        <h3 class="heading-6">Heating</h3>
+        <p class="body-6">Hot water heat kept running through the cold months.</p>
+        <ul class="body-6"><li>Boiler repair</li><li>Radiator repair</li></ul>
+      </article>
+      <article class="svc rv">
+        <span class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg></span>
+        <h3 class="heading-6">Gas lines</h3>
+        <p class="body-6">Gas line work done by licensed professionals, never a weekend project.</p>
+        <ul class="body-6"><li>Gas line repair</li><li>Gas line replacement</li></ul>
+      </article>
+    </div>
+    <div class="split">
+      <div class="tile rv">
+        <p class="caption-3" style="color:var(--water)">Homes</p>
+        <h3 class="heading-5">Residential</h3>
+        <p class="body-6">Every service above for houses, duplexes and basement suites across Calgary.</p>
+        <div class="tags body-5"><span class="tag">Bathroom remodeling</span><span class="tag">Basement renovation</span><span class="tag">Water heaters</span><span class="tag">Gas lines</span></div>
+      </div>
+      <div class="tile alt rv">
+        <p class="caption-3" style="color:var(--copper)">Businesses</p>
+        <h3 class="heading-5">Commercial</h3>
+        <p class="body-6">The same team for shops, offices and rentals, plus the fixtures a busy building wears out.</p>
+        <div class="tags body-5"><span class="tag">Sump pump services</span><span class="tag">Sink repair</span><span class="tag">Toilet repair and replacement</span><span class="tag">Sewer and drain cleaning</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reno" id="renovations">
+  <div class="wrap reno-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Renovations</p>
+      <h2 class="heading-2">Basement suites built start to finish</h2>
+      <p class="body-3" style="color:var(--muted);margin-top:16px">Secondary suites and legal basement suites need plumbing, drains and gas done right before the drywall goes up. A plumbing company that also renovates means fewer trades to chase and one number to call.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><div><b class="title-3">Secondary and legal basement suite build up</b><span class="body-6">Full service renovation from bare concrete to move in ready.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><div><b class="title-3">Bathroom remodeling</b><span class="body-6">New fixtures, new layout, with the plumbing behind it done by the same crew.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><div><b class="title-3">Backwater valves and drains in the plan</b><span class="body-6">Flood protection built in while the floor is open.</span></div></li>
+      </ul>
+      <div class="ctas" style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-dark btn-lg button-md" href="mailto:calgaryproplumbing@gmail.com?subject=Basement%20suite%20quote">Ask about your basement</a>
+      </div>
+    </div>
+    <figure class="plan rv" aria-label="Illustrative floor plan of a basement suite">
+      <div class="plan-head caption-3"><span>Basement suite · sample layout</span><span>Illustration</span></div>
+      <svg class="floor" viewBox="0 0 400 280" fill="none">
+        <rect x="10" y="10" width="380" height="260" rx="6" stroke="#A9C4DC" stroke-width="3"/>
+        <path d="M150 10v120M10 130h220M230 130v140M300 130v60M300 190h90" stroke="#A9C4DC" stroke-width="2"/>
+        <text x="28" y="40" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Bedroom</text>
+        <text x="168" y="40" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Living</text>
+        <text x="28" y="160" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Kitchen</text>
+        <text x="246" y="160" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Bath</text>
+        <text x="304" y="150" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Mech.</text>
+        <text x="246" y="212" fill="#A9C4DC" font-family="Geist, sans-serif" font-size="12">Laundry</text>
+        <path class="pipe" d="M345 182V230H270M345 230H120V200M120 230H60V200" stroke="#45B3E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="pipe" d="M345 162V110H200V60" stroke="#E08A4F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="345" cy="172" r="10" fill="#0B2540" stroke="#45B3E0" stroke-width="3"/>
+        <circle cx="60" cy="200" r="5" fill="#45B3E0"/><circle cx="120" cy="200" r="5" fill="#45B3E0"/><circle cx="270" cy="230" r="5" fill="#45B3E0"/>
+        <circle cx="200" cy="60" r="5" fill="#E08A4F"/>
+      </svg>
+      <figcaption class="plan-legend caption-5"><span><i style="background:#45B3E0"></i>Water and drain</span><span><i style="background:#E08A4F"></i>Gas line</span><span>Drawn as an example only</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-2" id="tagline">One call for the leak tonight and the basement suite next spring.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 class="heading-2">Three steps from first call to finished job</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="num body-1">1</span><h3 class="heading-6">Call or email</h3><p class="body-6">Tell us what is happening. For quotes, a couple of phone photos of the problem or the space help a lot.</p></div>
+      <div class="step rv"><span class="num body-1">2</span><h3 class="heading-6">Get a free quote</h3><p class="body-6">We look at the job and give you a price before any work starts, so there are no surprises.</p></div>
+      <div class="step rv"><span class="num body-1">3</span><h3 class="heading-6">Licensed pros do the work</h3><p class="body-6">Repairs, installs or a full renovation, done by licensed professionals.</p></div>
+    </div>
+    <div class="price-note rv body-6">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <span>Starting prices for common jobs (water heater swap, drain cleaning, softener install) can be listed here once the owner confirms them. Customers call sooner when they can see a starting price.</span>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap about-grid">
+    <div class="about-card rv">
+      <p class="eyebrow caption-3">About</p>
+      <h2 class="heading-4">A Calgary company from Homestead, NE Calgary</h2>
+      <p class="body-3">Calgary Pro Plumbing and Renovation Inc. is a local plumbing and renovation company serving homes and businesses across Calgary, with an emergency line that is answered around the clock.</p>
+      <div class="fill body-6">Space for the owner’s story: who you are, your licence and trade tickets, years in the trade and a real photo of your crew. Written together with you before launch.</div>
+    </div>
+    <div class="about-card rv">
+      <p class="eyebrow caption-3">At a glance</p>
+      <div class="facts">
+        <div class="fact"><b class="body-1">24/7</b><span class="body-6">Emergency service</span></div>
+        <div class="fact"><b class="body-1">Free</b><span class="body-6">Quotes before work starts</span></div>
+        <div class="fact"><b class="body-1">Homes and businesses</b><span class="body-6">Residential and commercial</span></div>
+        <div class="fact"><b class="body-1">Plumbing to renovation</b><span class="body-6">Repairs, installs, suites, bathrooms</span></div>
+      </div>
+      <div class="fill body-6">Space for real Google reviews, quoted with the reviewer’s name and a link to the listing.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--paper)">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">FAQ</p>
+      <h2 class="heading-2">Questions people ask before they call</h2>
+      <p class="body-3" style="color:var(--muted);margin-top:16px">Not here? Call 403 470 6575 or email <a href="mailto:calgaryproplumbing@gmail.com">calgaryproplumbing@gmail.com</a>.</p>
+    </div>
+    <div class="rv">
+      <details><summary class="title-2">Do you answer emergency calls at night?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. There is a 24 hour emergency service line for leaks, burst or frozen pipes, backed up drains and broken water heaters.</p></details>
+      <details><summary class="title-2">What are your office hours?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Monday to Saturday 9:00 am to 5:00 pm, and Sunday 9:00 am to 2:00 pm. Emergencies are answered outside these hours.</p></details>
+      <details><summary class="title-2">Is the quote really free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. You get a free quote before any work begins, so you can decide with the price in front of you.</p></details>
+      <details><summary class="title-2">Can you build a legal basement suite?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Secondary suite and legal basement suite build up is part of our full service basement renovation, from start to finish.</p></details>
+      <details><summary class="title-2">Do you install tankless water heaters?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes, along with standard tank water heaters, tankless repair, hot water dispensers and the valves and shut offs around them.</p></details>
+      <details><summary class="title-2">Can you fix a sewer line without digging up the yard?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Often, yes. We start with a sewer camera inspection and offer trenchless sewer repair and replacement where the line allows it.</p></details>
+      <details><summary class="title-2">Do you install backwater valves?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Backwater valve installation is one of our services and a smart add while a basement is being renovated.</p></details>
+      <details><summary class="title-2">Do you work on commercial buildings?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Commercial services include plumbing repairs, sump pump services, sink and toilet repair and replacement, water heaters, drains and gas lines.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div>
+        <p class="eyebrow caption-3" style="color:#7CC4EC">Contact</p>
+        <h2 class="heading-2">Talk to a plumber today</h2>
+        <p class="lead body-3">Call for anything urgent. Email for quotes and renovations, and attach a photo or two if you can.</p>
+        <div class="ctas">
+          <a class="btn btn-primary btn-lg button-md" href="tel:+14034706575">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            Call 403 470 6575
+          </a>
+          <a class="btn btn-ghost btn-lg button-md" href="mailto:calgaryproplumbing@gmail.com?subject=Free%20quote%20request">Email us</a>
+        </div>
+      </div>
+      <div class="info">
+        <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b class="title-3">Homestead Drive NE</b><span class="body-6">Calgary, AB T3J 2G6 · serving all of Calgary</span></div></div>
+        <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b class="title-3"><a href="mailto:calgaryproplumbing@gmail.com">calgaryproplumbing@gmail.com</a></b><span class="body-6">Quotes and renovations</span></div></div>
+        <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b class="title-3">Hours</b><div class="hours body-6" style="color:#A9C4DC"><span>Mon to Sat</span><span>9:00 am to 5:00 pm</span><span>Sunday</span><span>9:00 am to 2:00 pm</span><span>Emergencies</span><span>24 hours</span></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot caption-5">
+    <p>Unofficial concept by Hassan Ali, <a href="https://calgaryinsight.ca/" target="_blank" rel="noopener">Calgary Insight</a>. Not the official Calgary Pro Plumbing and Renovation Inc. website. Services, hours and contact details come from the company’s public website; no logos or photos of the business are used, and the floor plan is an illustration.</p>
+    <p>© 2026 Calgary Pro Plumbing and Renovation Inc. (concept)</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary button-md" href="tel:+14034706575">Call now</a>
+  <a class="btn btn-dark button-md" href="mailto:calgaryproplumbing@gmail.com?subject=Free%20quote%20request">Free quote</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var body=document.body, btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var links=panel.querySelectorAll('a');
+  links.forEach(function(a,i){ a.style.transitionDelay = Math.min(i*60,340)+'ms'; });
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  btn.addEventListener('click',function(){ setMenu(!body.classList.contains('menu-open')); });
+  links.forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  var rv=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window) || reduce){ rv.forEach(function(el){el.classList.add('in');}); }
+  else{
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  var t=document.getElementById('tagline');
+  var txt=t.textContent.trim();
+  var hlFrom=txt.indexOf('the basement');
+  var pos=0, html='';
+  txt.split(/\s+/).forEach(function(w){
+    var idx=txt.indexOf(w,pos); pos=idx+w.length;
+    html+='<span class="w'+(idx>=hlFrom?' hl':'')+'">'+w+'</span> ';
+  });
+  t.innerHTML=html;
+  var ws=t.querySelectorAll('.w');
+  if(reduce){ ws.forEach(function(w){w.classList.add('on');}); }
+  else{
+    var ticking=false;
+    function update(){
+      ticking=false;
+      var line=window.innerHeight*0.62;
+      ws.forEach(function(w,i){ var r=w.getBoundingClientRect(); if(r.top + i*6 < line) w.classList.add('on'); });
+    }
+    window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  var cb=document.querySelector('.callbar'), heroCtas=document.querySelector('.hero .ctas');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ cb.classList.toggle('show', !es[0].isIntersecting && es[0].boundingClientRect.top<0); }).observe(heroCtas);
+  } else { cb.classList.add('show'); }
+
+  var navLinks=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); }); } });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['emergency','services','renovations','how','faq','contact'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
