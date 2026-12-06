@@ -1,20 +1,14 @@
 {
  "v": [
-  "On this day in nineteen oh seven, Calgary got word of a deal for government phones.",
-  "A hundred and nineteen years ago today, the Edmonton Daily Bulletin reported it.",
-  "The province would run its own telephone system on the city's streets.",
-  "Thirty dollars for a business. Fifteen for a house phone.",
-  "And downtown, the minister wanted the wires underground, not on poles.",
-  "In nineteen oh eight, the province bought Bell's Alberta lines.",
-  "Its nineteen oh nine automatic exchange in Inglewood still stands on Ninth Avenue.",
-  "Would you have paid fifteen dollars for a house phone? Yes or no?"
+  "Minus seven point six after midnight. Plus eight by nine this morning.",
+  "That's a jump of fifteen point six degrees within eight hours at the Calgary airport. These are preliminary readings, published by Environment Canada.",
+  "As it warmed, the wind swung from the south to the west, and the air dried out. Humidity fell from sixty-six percent to thirteen.",
+  "That's the signature of a chinook: a warm, dry, gusty west wind coming down off the Rockies.",
+  "Did you feel it this morning? Yes or no?"
  ],
  "_cfg": {
   "voice": {
-   "v": "am_michael"
-  },
-  "speed": {
-   "v": 0.9
+   "v": "af_heart"
   }
  }
 }
