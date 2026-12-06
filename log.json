@@ -7906,5 +7906,68 @@
    }
   ],
   "posting_note": "Scheduled at the series slot, 11:00 Calgary time: Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube. The only other Calgary Insight posts today are YouTube-only (10:00 film, 11:00 Short, 14:00 Short), so no Facebook or Instagram post is within 60 minutes."
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment",
+  "title": "Minus 7.6 after midnight, plus 8 by 9 a.m.: a chinook at the Calgary airport",
+  "status": "done",
+  "checked_at": "2026-12-06 10:45 Calgary (16:45 UTC)",
+  "trigger": "chinook rise >= 15 C within 24 h (PLAYBOOK s9): CYYC lowest hourly min -7.6 C (01:00-03:00 MST) to highest hourly max 8.0 C (08:00-09:00 MST) = 15.6 C within 8 h; wind S (183-194 deg) -> W (275-283 deg); RH 66% -> 13%; gusts 31.7-38.2 km/h",
+  "not_claimed": "no record/rarity: Dec 6 daily range >= 15.6 C in 20 of 100 years 1926-2025; today's high 8.0 so far ranks 19th for Dec 6",
+  "other_checks": {
+   "alerts": "0 (api.weather.gc.ca Calgary bbox)",
+   "traffic_incidents_today_so_far": "4 (365-day max 110, p99 58): not rare",
+   "news": "web search 10:50: nothing else rare confirmed"
+  },
+  "central_figure": "+15.6 C within 8 hours (-7.6 -> 8.0 C), CYYC, preliminary SWOB",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261206/CYYC/",
+   "https://thecanadianencyclopedia.ca/en/article/chinook",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ],
+  "length_s": 32.4,
+  "video_path": "studio-videos/2026-12-06-MOMENT-chinook-jump/chinook-jump-dec6.mp4",
+  "thumbnail": "studio-videos/2026-12-06-MOMENT-chinook-jump/chinook-jump-dec6-thumb.jpg",
+  "identity": "Data Explainer lead (drone hook, hourly range bars, compass + humidity gauge, chinook cross-section cutaway, closer)",
+  "narration_qc": {
+   "voice": "af_heart",
+   "mean_acc": 0.975,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "names_heard": "Calgary, Environment Canada, Chinook, Rockies all correct"
+  },
+  "qc": {
+   "stills": "0/0.5/1.0/1.5/2.4 s hook + busiest scenes + closer checked; WIND label and S3 landscape moved clear of captions",
+   "final": "contact sheet checked; 1080x1920 h264; -14.5 LUFS; 5.1 MB; no end card"
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "file": "audits/2026-12-06-MOMENT.md"
+  },
+  "evidence": "production/2026-12-06-MOMENT-chinook-jump/",
+  "package": "packages/2026-12-06-MOMENT-chinook-jump.md",
+  "site": "agent.py published fact added on main (commit 9d180fb); no video card (PLAYBOOK s9 / Hassan Nov 25: moments are social-only on the site's video page)",
+  "posted": [
+   {
+    "metricool_id": 456607678,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-795490791083651283",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-06T12:00:00 America/Edmonton",
+    "thumbnail": "set (accepted)"
+   }
+  ],
+  "next_check": "16:41 and 19:41 checks: a second moment only for an unrelated, truly exceptional event"
  }
 ]

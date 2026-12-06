@@ -109,6 +109,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 - [ ] 2026-11-14 · Almost fourteen degrees in mid-November: tied 5th since 1926 · YouTube: [Short](https://www.youtube.com/shorts/FkGbc05uwnM) · Facebook: [reel](https://facebook.com/reel/1706620387772145)
 - [ ] 2026-11-17 · Fourteen degrees on Sunday, a snowfall warning today · YouTube: [Short](https://www.youtube.com/shorts/iTd5hr4UyA4) · Facebook: [reel](https://facebook.com/reel/1954397502202468)
+- [ ] 2026-12-06 · Calgary airport jumped 15.6°C by 9 a.m.: a chinook · (scheduled, not published yet: 12:00 Instagram/Facebook Reel + YouTube Short)
 
 ## Not in a series (your call)
 
