@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.988
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Hockey fans gave this Calgary street a new name.",
+    "said": "Hockey fans gave this Calgary street a new name.",
+    "heard": "Hockey fans gave this Calgary street a new name.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.539,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "In two thousand four, the Flames knocked out Vancouver, and fans poured onto Seventeenth Avenue Southwest.",
+    "said": "In two thousand four, the Flames knocked out Vancouver, and fans poured onto Seventeenth Avenue Southwest.",
+    "heard": "In 2004, the flames knocked out Vancouver and fans poured onto 17th Avenue Southwest.",
+    "acc": 0.938,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.875
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.938
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.875
+     }
+    ],
+    "dur": 6.677,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A sea of red jerseys, tens of thousands strong. They called it the Red Mile.",
+    "said": "A sea of red jerseys, tens of thousands strong. They called it the Red Mile.",
+    "heard": "A sea of red jerseys, tens of thousands strong. They called it the Red Mile.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.588,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The Flames came one win short of the Stanley Cup. But the name stuck.",
+    "said": "The Flames came one win short of the Stanley Cup. But the name stuck.",
+    "heard": "The Flames came one win short of the Stanley Cup, but the name stuck.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.033,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Were you on the Red Mile? Yes or no? Drop your thoughts below.",
+    "said": "Were you on the Red Mile? Yes or no? Drop your thoughts below.",
+    "heard": "Were you on the red mile? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.725,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
