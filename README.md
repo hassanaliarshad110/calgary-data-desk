@@ -44,7 +44,7 @@ The one breakout (Arabic Hamza reel, Nov 23: 5,189 views) shows the page grows w
   No book citations in the caption (they stay in the episode's claims.md). No links.
 - Layout: text only inside y 250-1450 and clear of the right 120 px; small "SHIA VOICE" header from 3 s; the last ~3 s carry the question,
   COMMENT / FOLLOW chips and a tomorrow chip over the moving 3D scene (no separate static end card).
-- Template: the newest v2 episode (ep47 Shaykh al-Tusi is the newest Topic-1 scholar episode; ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
+- Template: the newest v2 episode (ep48 Ibn Qulawayh is the newest (Topic 2, scholar + shrine twist); ep47 Shaykh al-Tusi is the newest Topic-1 scholar episode; ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
   `TWIST_AT` in render.py from silencedetect on the twist line, and cityscape `clear` zones so no houses stand inside a courtyard). Its render.py serves the repo over local HTTP (ES modules) and runs WebGL on
   SwiftShader: `python3 render.py <lang> <audio_dir> preview|full|thumb`. Preview 0.0/0.5/1.0/1.5 s and the busiest frames before a full render.
 
@@ -59,6 +59,11 @@ stoneMat, whiteStone. ep46 render.py also takes STONE_AT / DATE_AT (measured bea
 ep47 (Shaykh al-Tusi) adds: fire (additive flame particles + embers + flickering light; userData.k(v) strength, keep size ~12 or the bloom whites out), smoke (dark rising puffs, normal blending; userData.k),
 kursi (scholar's raised teaching chair with arch back and steps; userData.char(u) burns it dark). ep47 page has burningLibrary() (library aisle + arches + fires) and a twist scene where
 fire takes the walls, then the shelves, then the chair (render.py HOUSE_AT / BOOKS_AT / TWIST_AT, measured with silencedetect -28dB d=0.05 on the twist line).
+ep48 (Ibn Qulawayh, Kamil al-Ziyarat) adds: openBook (open manuscript on curved pages with abstract script; userData.reveal(u) gold glow, flutter(v) turns a leaf), rahl (X book stand),
+twinShrine (Kadhimiya-type: two gold domes on one tiled hall, four minarets, gold iwan, arcaded court; userData.domes x offsets, domeTop), crowd (thousands of featureless figures as ONE InstancedMesh; v = walking speed, clear zones),
+bier (green-covered funeral bier on poles). ep48 page has a PROJ/project() helper that pins 2D chips to 3D anchors (call it inside update; it refreshes matrices), and a twist that CUTS
+from the exterior to a second set placed far away in the same scene (x=4000) instead of building a new scene. render.py: TWIST_AT / FEET_AT / NUM_AT measured beats and a "beside4" cue
+(impact 1.22 s after the cut, on the words that land the twist) for mix.py.
 Arabic names: «الطوسي/طوس» are misread by Hamed unless written «الشَّيْخُ الطُّوسيّ» and «مِن مَدِينَةِ طُوس» (lexicon); a "…" inside a line gives a ~1 s pause exactly where it is written.
 
 Hard rules

@@ -653,3 +653,82 @@ export function kursi({ s = 1, wood = null, gold = null, cloth = '#1d5a3a' } = {
   g.userData.char = u => mats.forEach((m, i) => { m.color.copy(base[i]).lerp(new THREE.Color('#120a06'), clamp(u)); if (m.emissive) m.emissive.setRGB(.35 * u * (1 - u) * 2, .1 * u * (1 - u) * 2, 0); });
   g.scale.setScalar(s); return g;
 }
+
+// ---------- ep48 (Ibn Qulawayh, Kamil al-Ziyarat): openBook, rahl, twinShrine, crowd, bier ----------
+// an open manuscript: leather boards, two gently curved pages of abstract script (NOT real text).
+// userData.reveal(u) lights the script gold right to left; userData.flutter(v) lifts the top leaf. Origin at the spine, pages in the XZ plane facing +Y.
+export function openBook({ w = 1.6, h = 2.2, seed = 48, cover = '#5a1e14' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const script = (col, bg) => canvasTex(512, 704, (c, W, H) => {
+    if (bg) { c.fillStyle = bg; c.fillRect(0, 0, W, H); const r0 = rng(seed + 3); for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(120,90,40,${r0() * .06})`; c.fillRect(r0() * W, r0() * H, 3 + r0() * 14, 3 + r0() * 14); }
+      c.strokeStyle = 'rgba(150,100,30,.8)'; c.lineWidth = 6; c.strokeRect(30, 30, W - 60, H - 60); c.lineWidth = 2; c.strokeRect(42, 42, W - 84, H - 84); }
+    const rr = rng(seed + (bg ? 0 : 0)); c.strokeStyle = col; c.fillStyle = col; c.lineCap = 'round';
+    for (let row = 0; row < 11; row++) { const y = 92 + row * 52; for (let x = W - 64; x > 64;) { const k = rr(); c.lineWidth = 4 + rr() * 2;
+      if (k < .45) { c.beginPath(); c.moveTo(x, y + 14); c.lineTo(x - 2, y - 10 - rr() * 8); c.stroke(); x -= 11 + rr() * 9; }
+      else if (k < .8) { const l = 22 + rr() * 46; c.beginPath(); c.moveTo(x, y + 8); c.bezierCurveTo(x - l * .2, y + 20, x - l * .8, y + 20, x - l, y + 4); c.stroke(); x -= l * .8; }
+      else { c.beginPath(); c.arc(x - 5, y - 6, 3.5, 0, 7); c.fill(); x -= 10; } } }
+    if (bg) { c.fillStyle = 'rgba(160,30,20,.85)'; c.beginPath(); c.arc(W / 2, 60, 9, 0, 7); c.fill(); }
+  });
+  const pageT = script('rgba(40,26,12,.9)', '#efe2c0'), glowT = script('#ffd36a', null);
+  const pageGeo = (side) => { const geo = new THREE.PlaneGeometry(w, h, 16, 1); const p = geo.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i) + w / 2; p.setZ(i, Math.sin(x / w * Math.PI) * w * .09 + x * .05); p.setX(i, side * x); }
+    geo.computeVertexNormals(); geo.rotateX(-Math.PI / 2); return geo; };
+  const bm = new THREE.MeshStandardMaterial({ color: cover, roughness: .7 });
+  const boards = new THREE.Mesh(new THREE.BoxGeometry(w * 2 + .12, .06, h + .12), bm); boards.position.y = -.04; g.add(boards);
+  const glows = [];
+  [-1, 1].forEach(side => { const pm = new THREE.MeshStandardMaterial({ map: pageT, roughness: .85, side: THREE.DoubleSide }); const pg = new THREE.Mesh(pageGeo(side), pm); pg.position.y = .04; g.add(pg);
+    for (let k = 1; k < 4; k++) { const st = new THREE.Mesh(pageGeo(side), new THREE.MeshStandardMaterial({ color: '#d8c8a0', roughness: 1 })); st.position.y = .04 - k * .012; st.scale.set(1, 1, 1 - k * .004); g.add(st); }
+    const gm = new THREE.MeshBasicMaterial({ map: glowT, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, color: new THREE.Color(1.1, .82, .4), opacity: 0 });
+    const gl = new THREE.Mesh(pageGeo(side), gm); gl.position.y = .05; g.add(gl); glows.push(gm); });
+  const leaf = new THREE.Mesh(pageGeo(1), new THREE.MeshStandardMaterial({ map: pageT, roughness: .85, side: THREE.DoubleSide })); leaf.position.y = .05; const lp = new THREE.Group(); lp.add(leaf); g.add(lp);
+  g.userData.reveal = u => glows.forEach(m => m.opacity = clamp(u));
+  g.userData.flutter = v => { lp.rotation.z = clamp(v) * Math.PI * .92; };
+  return g;
+}
+// a rahl: the folding X-shaped wooden book stand; origin floor centre; userData.top = height of the book rest
+export function rahl({ s = 1, wood = null } = {}) {
+  const g = new THREE.Group(); const wm = wood || new THREE.MeshStandardMaterial({ color: '#7a4a26', roughness: .55 }); const gm = MAT.gold();
+  [-1, 1].forEach(k => { const b = new THREE.Mesh(new THREE.BoxGeometry(1.9, .08, 1.3), wm); b.position.set(0, .62, k * .32); b.rotation.x = k * .62; g.add(b);
+    const tr = new THREE.Mesh(new THREE.BoxGeometry(1.9, .03, .05), gm); tr.position.set(0, .62 + .3, k * .02); g.add(tr); });
+  g.scale.setScalar(s); g.userData.top = 1.1 * s; return g;
+}
+// Kadhimiya-type twin shrine: two gold domes side by side on one tiled hall, four tall minarets, gold iwan, arcaded courtyard.
+// Original massing, not traced. Origin courtyard centre; hall at z = 0. userData.domes = [left, right] world x offsets
+export function twinShrine({ domeR = 10, gap = 26, minH = 66, court = 120, seed = 6 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold(); const tile = MAT.tile({ base: '#16507a', line: '#f1e6c8', accent: '#d9a640', repeat: [8, 2] });
+  const hw = gap + domeR * 2.6, hd = domeR * 3;
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(hw, domeR * 1.7, hd), tile); hall.position.y = domeR * .85; g.add(hall);
+  const cor = new THREE.Mesh(new THREE.BoxGeometry(hw + .6, domeR * .14, hd + .6), gold); cor.position.y = domeR * 1.7; g.add(cor);
+  const xs = [-gap / 2, gap / 2];
+  xs.forEach(x => { const d = dome({ r: domeR, h: domeR * 1.5, drumH: domeR * .65, mat: gold }); d.position.set(x, domeR * 1.7, 0); g.add(d); });
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const m = minaret({ h: minH, r: domeR * .2, gold, tile: MAT.tile({ base: '#e2b04f', line: '#6a4a10', accent: '#16507a', repeat: [3, 10] }) }); m.position.set(sx * (hw / 2 + 2), 0, sz * (hd / 2 + 2)); g.add(m); });
+  const iwan = archWall({ w: gap * .9, h: domeR * 2.5, aw: gap * .5, ah: domeR * 2.0, depth: 2.5, mat: gold, trim: tile }); iwan.position.set(0, 0, hd / 2 + 1.2); g.add(iwan);
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(gap * .5, domeR * 2.0), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, 1.2, .6) })); glow.position.set(0, domeR, hd / 2 + .05); g.add(glow);
+  const C = court / 2; const brick = MAT.brick();
+  [[0, -C, 0], [0, C, Math.PI], [-C, 0, Math.PI / 2], [C, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const a = arcade({ n: Math.round(court / 9), w: 9, h: 12, aw: 7, ah: 10, mat: brick, trim: tile }); a.position.set(x, 0, z); a.rotation.y = ry; g.add(a); });
+  const fl = tiledFloor({ w: court, d: court, base: '#e8dcc4', line: '#9a8a70', accent: '#16507a', rep: 16 }); fl.position.y = .05; g.add(fl);
+  g.userData.domes = xs; g.userData.domeTop = domeR * 1.7 + domeR * .65 + domeR * 1.5; return g;
+}
+// a dense crowd of featureless dark figures as ONE instanced mesh (cheap for thousands). Region w x d centred at origin; clear: [[x,z,r]] kept empty.
+// userData.update(t) adds a gentle sway / slow walk (v units/s along -z, wrapped)
+export function crowd({ n = 2500, w = 40, d = 120, seed = 48, v = 0, h = 1.72, clear = [], mat = null } = {}) {
+  const prof = [[0, 0], [.34, 0], [.3, .35], [.24, .62], [.22, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
+  const robe = new THREE.LatheGeometry(prof, 10); const head = new THREE.SphereGeometry(h * .085, 8, 6).translate(0, h * .93, 0);
+  const geo = mergeGeometries([robe.toNonIndexed(), head.toNonIndexed()]);
+  const im = new THREE.InstancedMesh(geo, mat || MAT.dark(), n); const r = rng(seed); const P = [];
+  for (let i = 0; i < n; i++) { let x, z, ok = false; for (let k = 0; k < 12 && !ok; k++) { x = (r() - .5) * w; z = (r() - .5) * d; ok = !clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr); }
+    P.push({ x, z, s: .9 + r() * .22, ph: r() * 6.3 }); }
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3();
+  const set = t => { P.forEach((p, i) => { let z = p.z - v * t; if (v) z = ((z + d / 2) % d + d) % d - d / 2; V.set(p.x + Math.sin(t * 1.3 + p.ph) * .06, Math.abs(Math.sin(t * (v ? 5 : 1.2) + p.ph)) * (v ? .05 : .015), z);
+    S.setScalar(p.s); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  set(0); im.frustumCulled = false; im.userData.update = set; return im;
+}
+// a funeral bier (na'sh) covered with a green cloth and a gold-trimmed edge, on four carrying poles; origin at the cloth centre
+export function bier({ l = 2.4, w = .8 } = {}) {
+  const g = new THREE.Group(); const wood = new THREE.MeshStandardMaterial({ color: '#4a2e18', roughness: .6 });
+  const cloth = new THREE.Mesh(new THREE.BoxGeometry(w, .45, l), new THREE.MeshStandardMaterial({ color: '#0f5a34', roughness: .85, emissive: '#06301a', emissiveIntensity: .4 })); g.add(cloth);
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(w * .5, w * .5, l, 16, 1, false, 0, Math.PI), cloth.material); top.rotation.z = Math.PI / 2; top.rotation.y = Math.PI / 2; top.rotation.x = 0; top.position.y = .22; top.scale.set(1, 1, .5); g.add(top);
+  const trim = new THREE.Mesh(new THREE.BoxGeometry(w + .04, .06, l + .04), MAT.gold()); trim.position.y = -.2; g.add(trim);
+  [-1, 1].forEach(s => { const pole = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, l + 1.6, 6), wood); pole.rotation.x = Math.PI / 2; pole.position.set(s * (w / 2 + .05), -.25, 0); g.add(pole); });
+  return g;
+}
