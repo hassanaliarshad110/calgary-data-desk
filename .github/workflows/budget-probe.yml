@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python probe/src_jalan.py _b
+      - run: python probe/src_jalan2.py _b
       - run: echo skip
         continue-on-error: true
       - if: always()
