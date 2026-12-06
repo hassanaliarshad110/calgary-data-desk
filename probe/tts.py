@@ -25,6 +25,30 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary moment-watch recheck block (2026-12-06 pre-post) ---
+import concurrent.futures as cf
+def _get(u, t=60):
+    err = ''
+    for _ in range(3):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t).read().decode('utf-8', 'replace')
+        except Exception as e:
+            err = 'ERR ' + repr(e)
+    return err
+mw = os.path.join(out, 'moment'); os.makedirs(mw, exist_ok=True)
+base = "https://dd.weather.gc.ca/today/observations/swob-ml/20261206/CYYC/"
+idx = _get(base); files = sorted(set(re.findall(r'href="([^"]+\.xml)"', idx)))
+def one(f):
+    x = _get(base + f); d = {}
+    for m in re.finditer(r'<element name="([^"]+)"[^>]*?value="([^"]*)"', x): d[m.group(1)] = m.group(2)
+    return f, d
+obs = {}
+with cf.ThreadPoolExecutor(16) as ex:
+    for f, d in ex.map(one, files): obs[f] = d
+json.dump(obs, open(os.path.join(mw, 'swob_20261206_recheck.json'), 'w'), indent=0)
+open(os.path.join(mw, 'alerts_recheck.txt'), 'w').write(_get('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'))
+print('recheck done'); sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
