@@ -1,5 +1,6 @@
 """Render the danger-first compilation graphics (comp9.html / comp9.js) with Playwright.
 Usage: python3 render_comp9_gfx.py <outdir> '<json {"n":9,"hook":"BANDAR KHATRE MEIN!","eps":[5,6,...]}>'
+optional "cells":["bandar","pilla","cat","bees"] picks the 4 thumbnail animals (bandar|gaay|cat|chidiya|pilla|bees)
 -> thumb_16x9.png/.jpg (1280x720), hook.png (1920x1080, transparent), badge.png + badge_s.png (75%), ep<N>.png (transparent)"""
 import os, sys, json, threading, functools, http.server, socketserver
 from playwright.sync_api import sync_playwright
@@ -10,7 +11,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(Q, directory=root)); srv.daemon_threads = True
 threading.Thread(target=srv.serve_forever, daemon=True).start()
-jobs = [('thumb', {'n': spec['n']}, 'thumb_16x9', False), ('hook', {'txt': spec['hook']}, 'hook', True), ('badge', {}, 'badge', True)] + [('ep', {'ep': e}, f'ep{e}', True) for e in spec['eps']]
+jobs = [('thumb', {'n': spec['n'], 'cells': spec.get('cells')}, 'thumb_16x9', False), ('hook', {'txt': spec['hook']}, 'hook', True), ('badge', {}, 'badge', True)] + [('ep', {'ep': e}, f'ep{e}', True) for e in spec['eps']]
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1920, 'height': 1080}); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/compilations/comp9.html'); pg.wait_for_function('document.getElementById("sk").contentWindow.SK_READY === true', timeout=60000)

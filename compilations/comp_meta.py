@@ -13,11 +13,18 @@ EP = {1: ('Mano Billi Ko Bachao', '-70Gg8PqdOM', 'Ped par khud mat chadhna, bado
       9: ('Garmi Mein Parinde', 'n1GPwRwROEk', 'Garmi mein chhat par parindon ke liye paani rakho'),
       10: ('School Ka Pehla Din', '7xgJD-3Wh50', 'Naye bachchon se dosti karo, aur chalti gaadi se door raho'),
       11: ('Train Ka Safar', '584pvKvvzIM', 'Hamesha Mama-Baba ke saath raho, aur platform ke kinaare se door raho'),
-      12: ('Cricket Final', 'zgPMgByOrkk', 'Galti ho jaaye to sach bolo, aur pipe ya deewar par kabhi mat chadho')}
+      12: ('Cricket Final', 'zgPMgByOrkk', 'Galti ho jaaye to sach bolo, aur pipe ya deewar par kabhi mat chadho'),
+      13: ('Dadi Ki Kahani', 'ID3gM7SCj7A', 'Badon ki izzat karo, unki baat suno aur unki madad karo'),
+      14: ('Mama Ko Shaq!', 'BDV9MmA0yeA', 'Shahad ki makkhiyon ke chhatte ko kabhi na chhedo, door raho aur badon ko batao'),
+      15: ('Rona Mana Hai!', 'pxmnCyIyMDc', 'Bijli ke taar mein phansi patang kabhi khud mat utaaro, seedha badon ko batao')}
+# one short danger phrase per episode for the description's 2nd line (episodes in chapter order)
+HOOK = {1: 'Mano billi ped par', 2: 'Moti pilla naale ki taraf', 3: 'kabootar manjhe mein', 4: 'kulfi ka thela dhalaan par', 5: 'Bandar Mama bijli ke khambe par',
+        6: 'nanhi Pari mele mein gum', 7: 'injection ka dar', 8: 'gaay ne poora shehar rok diya', 9: 'chidiya garmi mein giri', 10: 'school van apne aap chal padi',
+        11: 'Golu pilla patri par', 12: 'Basim toot-te pipe par', 13: 'Dadi toote jangle par', 14: 'madhumakhiyon ne Dada Abu ko ghera', 15: 'Basim bijli ke khambe par'}
 def ts(s): s = int(s); return f'{s // 60}:{s % 60:02d}'
 n = len(ch['chapters'])
 d = ["Mama ko nahi pata… Qasim hi hai SUUU-SUUU-MAN! 🤫🦸‍♂️",
-     "Bandar Mama bijli ke khambe par, school van apne aap chal padi, Golu pilla patri par, gaay ne poora shehar rok diya, Basim toot-te pipe par… Susuman sabko bachata hai! " + str(n) + " episodes ek saath, " + ts(ch['duration']).replace(':', ' min ') + " sec — TV par poori family ke saath dekhein. 📺",
+     ", ".join(HOOK[c['ep']] for c in ch['chapters'][:6]) + "… Susuman sabko bachata hai! " + str(n) + " episodes ek saath, " + ts(ch['duration']).replace(':', ' min ') + " sec — TV par poori family ke saath dekhein. 📺",
      "", "⏱️ Chapters"]
 d += [f"{ts(c['start'])} {c['chapter']} (Ep {c['ep']})" for c in ch['chapters']]
 d += ["", "▶️ Har episode alag se dekhein:"]
