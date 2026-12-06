@@ -1,0 +1,155 @@
+{{short description|4th-century BC Roman dictator and general}}
+{{Infobox person
+| name               = Marcus Furius Camillus
+| birth_date         = {{Circa|448&nbsp;BC}}
+| birth_place        = 
+| death_date         = {{Circa|365&nbsp;BC}}
+| death_place        = 
+| death_cause        = 
+| occupation         = Politician and soldier
+| office             = {{ubl
+| [[Roman censor|Censor]] (403&nbsp;BC)
+| [[Consular tribune]] (403, 401, 398&nbsp;BC)
+| [[Roman dictator|Dictator]] (396&nbsp;BC)
+| Consular tribune (394&nbsp;BC)
+| Dictator (390–389&nbsp;BC)
+| Consular tribune (386, 384, 381&nbsp;BC)
+| Dictator (368–367&nbsp;BC)
+}}
+|image=Domenico ghirlandaio, affreschi della sala dei gigli 02 furio camillo.jpg
+|caption=Portrait by [[Domenico Ghirlandaio]], {{circa|1483}}
+| party              = <!-- Populares and optimates not a thing; especially this early. See MA Robb, Beyond populares and optimates (2010). -->
+| children           = {{ubl
+| [[Lucius Furius Camillus (consul 338 BC)|L. Furius Camillus]]
+| Sp. Furius Camillus
+}}
+| parents            = 
+| relatives          = 
+}}
+
+'''Marcus Furius Camillus''' ({{IPAc-en|k|ə|ˈ|m|ɪ|l|ə|s}}; possibly {{circa|448}} – {{circa|365&nbsp;BC}}<ref>{{cite web |author=Digital Prosopography of the Roman Republic |title=M. Furius (44) L. f. Sp. n. Camillus |publisher=King's College London |url=https://romanrepublic.ac.uk/person/340/ |access-date=2022-10-02 }}</ref>) was a Roman statesman and politician during the early Roman republic who is most famous for his capture of [[Veii]] and defence of Rome from [[Gaul|Gallic]] sack after the [[Battle of the Allia]]. Modern scholars are dubious of Camillus' supposed exploits and believe many of them are wrongly attributed or otherwise wholly fictitious.
+
+== Historicity ==
+
+The traditional account of Camillus' life comes from Livy and Plutarch's eponymous ''Life''.<ref>See {{harvnb|Livy}} and {{harvnb|Plut. ''Cam.''}}.</ref> But these were based on a larger annalistic tradition which painted Camillus as the dominant figure in this period of history; Livy, for his part, organised his fifth and sixth books around Camillus' career (Camillus enters public office at the start of the fifth book and leaves it at the end of the sixth). Little evidence of this tradition survives, though fragments of [[Quintus Claudius Quadrigarius]]' work indicate that the myth of Camillus was well-established by the 80s and 70s&nbsp;BC.{{sfn|Forsythe|2005|p=255}}
+
+The ''name'' Camillus is attested in the Etruscan [[François Tomb]], built {{circa|300&nbsp;BC}} near [[Vulci]]. One of the paintings therein describes a "Gneve Tarchunies Rumach" (probably Gnaeus Tarquinius the Roman) being killed by a "Marce Camitlnas" (possibly Marcus Camitilius or Marcus Camillus). It is not known, however, what specific legend the tomb depicts. Some scholars have suggested that Camitlnas refers to the Camillus of this article, but such attribution is problematic.{{sfn|Lomas|2018|pp=129–30, 356}}
+
+Scholars believe Camillus qua ''person'' probably existed: the {{em|fasti}}, if believed, record his importance and influence in Roman public life at this time.{{sfn|Cornell|1995|p=319}} But, in general, the quality of the sources – which interject "plenty of myth, embellishment, and fantasy" – led [[Mary Beard (classicist)|Mary Beard]], in the book ''SPQR'', to write "Camillus is probably not much less fictional than the first Romulus".{{sfn|Beard|2015|p=138}} Mommsen, writing in ''Römisches Strafrecht'', called Camillus' legend "the most dishonest of all Roman legends".{{sfn|Münzer|1910|loc=col. 348}} Tim Cornell, writing of Camillus, calls him "the most artificially contrived of all Rome's heroes".{{sfn|Cornell|1995|p=317}}
+
+Other scholars have suggested that Camillus emerged from a popular oral tradition which linked the ''names'' Camillus, Manlius Capitolinus, and Sulpicius to inscriptions placed on the temple of [[Juno Moneta]] (erected in 345&nbsp;BC by [[Lucius Furius Camillus (consul 338 BC)|Lucius Furius Camillus]]).{{sfn|Forsythe|2005|p=256}}
+
+== Biography ==
+
+The [[cognomen]] {{lang|la|Camillus}} derives from the title of an aristocratic youth who helped in religious duties; it is possible that a young Camillus served in such a position. His filiation is identical with that of the consul of 413&nbsp;BC, [[Lucius Furius Medullinus (consular tribune 407 BC)|Lucius Furius Medullinus]], which may indicate that Medullinus and Camillus were brothers.{{sfn|Ogilvie|1970|p=631}}
+
+=== Early career ===
+
+Camillus is first firmly recorded as entering public office in 401&nbsp;BC. He served in that year and again in 398&nbsp;BC as [[consular tribune]] against the [[Falisci]] and the Capenates. Both were tribes near Rome and [[Veii]]. His first supposed office was that of [[Roman censor|censor]] (before having held any other public office) in the year 403&nbsp;BC.{{sfn|Drummond|2012}}
+
+He was then supposed to have, as [[Roman dictator|dictator]], completed a campaign against Veii which saw the city captured in 396&nbsp;BC.{{sfn|Drummond|2012}} The specific story of Veii's capture in Livy is mostly legendary.{{sfn|Cornell|1989a|p=298}} After a ten-year siege (the third Veientine war) – "obviously modelled on the Greek legend of the [[Trojan War|Trojan war]]" – the [[Alban Lake]] rises supernaturally after a supposed prophecy of Veii's destruction in its "Books of Fate". The Romans then circumvent the prophecy by building a tunnel to drain the lake after being so instructed by the [[oracle at Delphi]]. Camillus, as commander, then persuades Veii's goddess, Juno Regina, to leave the city and move to Rome.{{sfn|Cornell|1995|p=312}} Archaeological remains near Veii include blocked drainage tunnels from the fifth century, which may indicate the possibility that this story in Livy arises a Romans breakthrough into the city through them.{{sfn|Ogilvie|1970|p=672}}
+
+Following the capture of the city, Livy reports that Camillus had its free population sold into slavery before the land was resettled with Roman citizens with land allotments of seven [[jugera]].<ref>{{harvnb|Forsythe|2005|p=250|ps=, citing, {{harvnb|Livy|loc=5.22.1}}.}}</ref> Archaeological evidence points to Romans switching quarries: after the capture of Veii's better-quality quarries, Roman structures switch largely to using stone sourced therefrom, which may suggest enslaved Veientine quarry workers.{{sfn|Forsythe|2005|p=250}} Camillus then celebrates a [[Roman triumph|triumph]] and dedicates a temple of [[Juno (mythology)|Juno]] on the [[Aventine Hill|Aventine]].{{sfn|Lomas|2018|p=233}} It is likely that many of the details of his return in Livy were copied from the less historically distant triumphal entrances of [[Scipio Africanus]] or [[Sulla]].{{sfn|Ogilvie|1970|p=679}}
+[[File:Camille livre le maître d'école de Faléries à ses écoliers - Nicolas Poussin - Louvre.jpg|thumb|''Camille Delivers the Schoolmaster of Falerii to His Pupils'' ([[Nicolas Poussin]], 1637)]]
+In 394&nbsp;BC, he supposedly secured the surrender of the Falisci in their main town of Falerii Veteres (modern [[Civita Castellana]]) after refusing to accept pupils from a schoolmaster as hostages.{{sfnm|Drummond|2012|2a1=Ward-Perkins|2a2=Potter|2y=2012}} Much of the Livian narrative about the exchange with the schoolmaster is meant to recount an {{lang|la|exemplum}} which stresses the importance of Roman good will ({{langx|la|fides}}) and the importance of gentlemanly aristocratic behaviour.{{sfn|Ogilvie|1970|pp=685–86}}
+
+After taking Veii and Falisci, Camillus is supposed to have been prosecuted. Accounts differ: he may have been accused by the [[quaestor]]s of misappropriating spoils of war or of his extravagance in purchasing four white horses for his triumph. Whatever the charge, though a quaestorian trial for misappropriation is more likely,{{sfn|Ogilvie|1970|pp=699, 679–80}} Camillus was reportedly convicted and sent into exile. Historians believe this story of disgrace before the courts is modelled on fates of [[Achilles]] and [[Scipio Africanus]] and is meant to draw comparison with [[Themistocles]] and [[Gnaeus Marcius Coriolanus]].{{sfn|Drummond|2012}} The underlying source for the story likely postdates the Sullan period and is an "evident anachronism".{{sfn|Ogilvie|1970|p=694}} The story of conviction, however, likely did not happen and was instead adduced to place Camillus away from Rome when the Gallic sack occurs, excusing him of any blame for Rome's defeat.{{sfnm|Forsythe|2005|1p=255|Cornell|1995|2p=317}}<ref>{{harvnb|Ogilvie|1970|p=698}} believes Camillus was in voluntary exile but that his depicted return to save the city from the Gauls is a late invention and fictitious.</ref>
+
+=== Gallic sack ===
+
+In 390&nbsp;BC ([[Varronian]]), or more likely in 387&nbsp;BC,{{sfn|Cornell|1995|pp=313–14}} a large group of Gauls crossed the Apennines into northern Etruria.{{sfn|Cornell|1995|p=313}} They advanced until they reached Roman territory and there defeated Rome's army at the [[Battle of the Allia]]. In the following days, they entered Rome and sacked it. They then induced the surrender of Roman holdouts on the [[Capitoline Hill]] before receiving a large ransom of gold and withdrawing north. This account is corroborated by Greek sources as early as the 4th century BC; Polybius places the sack in the same year as the [[Peace of Antalcidas]] and the [[siege of Rhegium]].{{sfn|Cornell|1995|p=314}}
+
+<!-- historic present tense -->
+According to Livy, after the fall of the city, Camillus is recalled from exile at [[Ardea, Lazio|Ardea]] by the people and appointed again as dictator – even though a consular tribune was available to nominate a dictator in the normal fashion{{sfn|Ogilvie|1970|p=728}} – in the city's hour of need. Then, at the climax of the Gallic sack, when a thousand pounds of gold is being weighed out, Camillus and a hastily organised army returns and defeats the Gauls, saving the city and recovering the ransom.<ref>{{harvnb|Forsythe|2005|p=255}}; {{harvnb|Cornell|1995|pp=316–17}}; {{harvnb|Livy|loc=5.46.4–11, 5.48.8–49.5}}. The story was likely invented shortly before 52&nbsp;BC. {{harvnb|Ogilvie|1970|p=736}}.</ref> This story was probably a creation of Roman annalists during the first century BC;{{sfn|Forsythe|2005|p=255}} [[R. M. Ogilvie|Ogilvie]] in his ''Commentary on Livy'', calls it "one of the most daring fabrications in Roman history".{{sfn|Ogilvie|1970|p=727}} Other traditions have different narratives: for example, the [[Livia gens|Livii Drusi]] are supposed to have by single combat with a Gaul named Drausus recovered the same ransom;<ref>{{harvnb|Forsythe|2005|p=255}}; {{harvnb|Cornell|1995|p=317}}. Both citing Suet. ''Tib.'' 3.2.</ref>  Plutarch records a fragment of Aristotle asserting that "a certain Lucius" (probably a Lucius Albinius who is recorded to have secreted away the Vestal Virgins and sacred objects to [[Caere]]) having saved the city.<ref>{{harvnb|Cornell|1995|p=316|ps=, citing, {{harvnb|Plut. ''Cam.''|loc=22.3}}.}}</ref>
+
+Polybius reports that rather than being defeated by Camillus, the Gauls occupied the city for some seven months before the Romans bought them off and they departed of their own accord to deal with an invasion of their territory by the [[Adriatic Veneti|Veneti]].<ref>{{harvnb|Ogilvie|1970|p=727}}, citing Polyb., 2.18.2, 6.22.5; {{harvnb|Lomas|2018|p=208}}.</ref> While the literary sources assert Rome was sacked and had to be rebuilt, there is no archaeological evidence of major damage to pre-fourth century&nbsp;BC buildings in the [[Roman Forum|forum]], which indicates that the sack – if it occurred – consisted largely of stealing portable property.{{sfn|Lomas|2018|p=208}}
+
+After the sack, Camillus is supposed to have led the opposition to a proposal circulating among the plebs to relocate the city to Veii. This story also cannot be accepted and is more likely "a reflection of the tensions that arose concerning the distribution of the conquered territory of Veii" and to introduce "anti-plebeian elements" into the Camillan narrative.{{sfn|Cornell|1989a|p=307}} The speech does not appear in Polybius and may have been invented {{circa|122&nbsp;BC}} in order to oppose by historical precedent [[Gaius Gracchus]]' proposal to establish a colony at Carthage with further embellishment of its anti-Italian themes during the time of the [[Social War (91–87 BC)|Social War]].<ref>{{harvnb|Ogilvie|1970|p=742}}; much of the Livian speech itself ({{harvnb|Livy|loc=24.5–11}}) is borrowed from Ciceroean rhetoric. {{harvnb|Ogilvie|1970|p=743}}.</ref>
+
+Regardless, the ancient tradition records that within a year after Rome was reduced to ruins, the city had been completely rebuilt and all rebellions by Roman allies suppressed due to the extraordinary leadership of Camillus, who is therefore regarded as the city's "second founder".{{sfn|Cornell|1989b|p=309}} In these victories, he is supposed to have dedicated three gold saucers to Juno for victory against the [[Volscians]], [[Aequi]]ans, and [[Etruscans]] all the next year in 389&nbsp;BC.{{sfn|Forsythe|2005|p=257}} None of these achievements are mentioned in Polybius or Diodorus.{{sfn|Cornell|1989b|p=310}}
+
+=== Later career ===
+
+Livy next reports Rome sending Camillus to take the city of [[Tusculum]] in 381&nbsp;BC. The city, already surrounded by Roman territory, immediately surrenders and the inhabitants thereof are given Roman citizenship with some level of self-rule, becoming the first Roman ''[[municipium]]''.{{sfn|Cornell|1995|p=323}} Tusculum would be one of the first to revolt in the [[Second Latin War]].{{sfn|Cornell|1995|pp=323–24}}
+
+Both Camillus' role in Manlius' sedition and his later dictatorship (engaging the Gauls and plebeian reforms) may be anachronistic and fictitious insertions.<ref>{{harvnb|Drummond|2012|ps=. "His (apparently late) introduction into the trial of M. Manlius Capitolinus is a dramatizing invention, as may be the dictatorships of 368 ... and 367 ... His alleged creation of a temple of Concordia [in 367] is almost certainly anachronistic".}}</ref>
+
+==== Manlius ====
+The account of [[Cassius Dio|Dio]], coming from a Byzantine summary by [[Zonaras]], asserts Camillus was elected dictator in 384&nbsp;BC to put down the sedition of [[Marcus Manlius Capitolinus]], who is believed to be trying to make himself king. Camillus reportedly has Manlius arrested by a slave before a trial; Manlius is convicted and then thrown from the [[Tarpeian Rock]]. No such attribution is given in the accounts of Livy and Plutarch, who note Camillus merely as one of the six consular tribunes in that year.<ref>{{harvnb|Forsythe|2005|p=260|ps=, citing, Zonar. 7.23.10.}}</ref>
+
+==== Licinio-Sextian rogations ====
+According to Livy, there are ten years in which [[Gaius Licinius Stolo]] and [[Lucius Sextius Lateranus]] were elected [[plebeian tribune]]s continuously. During the last five or six years, they blocked the election of all magistrates in an attempt to pass what would become the [[Licinio-Sextian rogations]]. Camillus is alleged to have been elected dictator in 368&nbsp;BC and attempted to obstruct their attempts, without success.{{sfn|Drummond|2012}} But the next year, he is appointed dictator again. He then reconciles the plebeians and the patricians with a proposal to appoint a patrician-only [[praetor]] and [[curule aediles]] (in exchange for plebeian eligibility to the consulship); all accept the passage of the rogations and domestic harmony is restored; Camillus then constructs a temple to [[Concordia (mythology)|Concordia]].{{sfn|Drummond|2012}}<ref>{{harvnb|Cornell|1995|p=334}}, citing, {{harvnb|Livy|loc=6.35–42}}.</ref> "Very little of this narrative can be accepted as it stands".{{sfn|Cornell|1995|p=334}} While [[Diodorus Siculus]] reports the length of the anarchy to have been merely one year,{{sfn|Cornell|1995|p=334}} it is implausible that Rome could have been without magistrates for more than a few months.{{sfn|Forsythe|2005|p=263}} More damningly, a passage of [[Aulus Gellius]]' ''Attic Nights'' (5.4) preserves a fragment of Numerius Fabius Pictor that shows that alleged years where tribunes blocked all elections were a late annalistic invention, likely to line up Greek and Roman chronologies.{{sfn|Forsythe|2005|p=264}}
+
+The three alleged rogations touched on a number of topics. The first rogation was a mechanism for debt relief. The second imposed a possession limit of 500 [[jugera]] of public land. The third was the reform that abolished the consular tribunate and required the election of consuls, one of which had to be a plebeian. Gary Forsythe, in ''Critical history of early Rome'', accepts that the first law is consistent with voiced concerns over indebtedness from this period, that the second (limits on public land possession) is attested to in later speeches, and that the third is reflected in the [[Fasti Capitolini|consular fasti]].{{sfn|Forsythe|2005|p=265}}
+
+Livy includes in the same year of this compromise, 367&nbsp;BC, another alleged victory by Camillus over the Gauls. Modern scholars are especially suspicious of this report, especially because Livy notes confusion in his own sources over this victory, which is alternatively attributed to [[Titus Manlius Torquatus (347 BC)|Titus Manlius Torquatus]].{{sfn|Cornell|1989b|p=320}}
+
+==== Death ====
+According the ancient Roman tradition, Camillus died during an epidemic that hit Rome in 365&nbsp;BC. However, it is unlikely that any evidence of Camillus' death was known in later times: Münzer, writing in the ''[[Realencyclopädie]]'', believes later annalists simply assumed Camillus died in the epidemic.{{sfn|Münzer|1910|loc=col. 346}}
+
+== Legacy ==
+
+By the late republic, after centuries of embellishment from the fourth to the first century&nbsp;BC, the Romans believed that Camillus had captured Veii, saved the city from the Gallic sack, saved the city from foreign threats on all sides, opened the highest magistracies to the plebeians, ensured domestic harmony, and largely settled the struggle of the orders. Through it all, they believed he had held six consular tribunates and been dictator five times. For these reasons, he was hailed as the second founder of the city.{{sfn|Boatwright|2004|p=59}} A bronze statue of Camillus also bedecked itself on the [[rostra]] in the [[Roman Forum|Forum]].{{sfn|Münzer|1910|loc=col. 347}}
+
+His reputation by the late republic and early empire was such that Camillus was a source of {{lang|la|exempla}}: fables giving lessons for Romans on how to act in line both with morals and with Roman tradition and procedures.{{sfn|Chaplin|2015|p=103}} One of the most famous ones is during Camillus' capture of Faliscii: one of their schoolmasters defects, bringing with him to the camp his pupils who are Faliscan nobles' children. Camillus, displaying his exemplary {{lang|la|fides}}, has the schoolmaster reprimanded and punished by the pupils; the Faliscans then surrender the city before Camillus' good faith.<ref>{{harvnb|Chaplin|2015|p=102}}, citing, {{harvnb|Livy|loc=5.27.1–15}}.</ref> Camillus is similarly alleged to have resigned a dictatorship to which he was appointed merely because of faulty procedure; Livy mentions it – an event that "almost certainly never took place" – as an example of Roman legal scruples.<ref>{{harvnb|Chaplin|2015|p=103}}, citing, {{harvnb|Livy|loc=6.38.3–13}}.</ref> In all, Camillus is mentioned in Livy's ''Ab urbe condita'' as an example to be followed eight times, an "unusually high frequency", usually in relation to his alleged successes as a general, moderation in the face of hot-headed colleagues, and triumphant recall from exile.{{sfn|Chaplin|2015|pp=105 et seq, 107–8}}
+
+The memory of Camillus became part of the public image of the first Roman emperor [[Augustus]]. The history of Livy, for example, may have been written to coincide at the beginning of a {{em|great year}} consisting of 360–365 years.{{sfn|Mineo|2015a|p=140|ps=. See also n. 1 on p. 362 in the same book.}}{{sfn|Koptev|2010|p=22}} Starting with [[Romulus]], the cycle reaches a peak under king [[Servius Tullius]] before a second founding under Camillus, completing the cycle. The next cycle has a second peak in the time of [[Scipio Africanus]] before [[Augustus]] enters as the figure to re-found Rome again and restart the great year, with Livy suggesting that Romulus, Camillus, and Augustus are coequal heroic figures.{{sfn|Mineo|2015a|pp=140–41, 147}}
+
+== References ==
+=== Citations ===
+{{reflist|20em}}
+
+=== Modern sources ===
+{{refbegin|30em}}
+* {{Cite book |last=Beard |first=Mary |title=SPQR: a history of ancient Rome |year=2015 |isbn=978-0-87140-423-7 |edition=1st |location=New York |oclc=902661394 |publisher=Profile Books }}
+* {{Cite book |last=Boatwright |first=Mary |display-authors=etal |title=The Romans: from village to empire |date=2004 |publisher=Oxford University Press |isbn=0-1951-1875-8 |location=New York |oclc=52728992}}
+* {{Cite book |last=Cornell |first=Tim |title=The beginnings of Rome |date=1995 |publisher=Routledge |isbn=0-415-01596-0 |location=London |oclc=31515793 }}
+
+* {{Cite book |title=The Oxford classical dictionary |year=2012 |url=https://books.google.com/books?id=bVWcAQAAQBAJ |editor-last1=Hornblower |editor-first1=Simon |display-editors=etal |isbn=978-0-19-954556-8 |edition=4th |oclc=959667246 |publisher=Oxford University Press |ref={{harvid|OCD<sup>4</sup>|2012}} }}
+** {{harvc |last=Drummond |first=Andrew |c=Furius Camillus, Marcus |in=OCD<sup>4</sup> |year=2012 }} {{doi|10.1093/acrefore/9780199381135.013.2758}}
+** {{harvc |last=Ward-Perkins |first=John Bryan |last2=Potter |first2=TW |c=Faliscans |in=OCD<sup>4</sup> |year=2012 }} {{doi|10.1093/acrefore/9780199381135.013.2630}}
+
+* {{Cite book |last=Forsythe |first=Gary |title=A critical history of early Rome |date=2005 |publisher=University of California Press |isbn=978-0-520-94029-1 |location=Berkeley |oclc=70728478 }}
+* {{cite book |last=Koptev |year=2010 |first=Aleksandr |section=Timaeus of Tauromenium and Early Roman Chronology |pages=5–48 |title=Studies in Latin Literature and Roman History XV |editor-first=Carl |editor-last=Deroux |series=Collection Latomus |volume=323 |publisher=Éditions Latomus |place=Brussels |isbn=978-2-87031-264-3 |chapter-url=https://www.academia.edu/1072515 |url={{googlebooks|GlhCAQAAIAAJ|plainurl=y}} }}
+* {{cite book |last=Lomas |first=Kathryn |title=The rise of Rome |year=2018 |publisher=Harvard University Press |isbn=978-0-674-65965-0 |location=Cambridge |series=History of the Ancient World |doi=10.4159/9780674919938 |s2cid=239349186 }}
+
+* {{Cite book |editor-first=Bernard |editor-last=Mineo |title=A companion to Livy |date=2015 |isbn=978-1-118-33893-3 |location=Malden |publisher=Wiley Blackwell |oclc=885548069 }}
+** {{harvc |last=Chaplin |first=Jane D |c=Livy's use of exempla |in=Mineo |year=2015 |pages=102–13 }}
+** {{harvc |last=Mineo |first=Bernard |c=Livy's historical philosophy |in=Mineo |year=2015 |anchor-year=2015a |pages=139–52 }}
+
+* {{cite wikisource |last=Münzer |first=Friedrich |wslink=RE:Furius 44 |title=Furius 44 |encyclopedia=Realencyclopädie der classischen Altertumswissenschaft |year=1910 |volume=VII,1 |publisher=Butcher |location=Stuttgart |wslanguage=de |at=cols. 325–48 }}
+* {{cite book |last=Ogilvie |first=R M |author-link=R. M. Ogilvie |title=A Commentary on Livy: Books 1–5 |year=1970 |edition=Reprinted with corrections, 1st |publisher=Clarendon Press |location=Oxford |orig-year=First published 1965 }}
+
+* {{Cite book |title=The rise of Rome to 220 BC |series=Cambridge Ancient History |volume=7 Pt. 2 |edition=2nd |year=1989 |editor-last1=Walbank |editor-first1=FW |display-editors=etal |isbn=0-521-23446-8 |publisher=Cambridge University Press |ref={{harvid|CAH<sup>2</sup> 7.2|1989}} }}
+** {{harvc |last=Cornell |first=Tim J |c=Rome and Latium to 390&nbsp;BC |in=CAH<sup>2</sup> 7.2 |year=1989 |anchor-year=1989a |pages=243–308 }}
+** {{harvc |last=Cornell |first=Tim J |c=The recovery of Rome |in=CAH<sup>2</sup> 7.2 |year=1989 |anchor-year=1989b |pages=309–350 }}
+
+{{refend}}
+
+=== Ancient sources ===
+{{refbegin|30em}}
+* {{Cite wikisource |author=Livy |author-link=Livy |title=From the Founding of the City |translator-last=Roberts |translator-first=Canon |year=1905 |wslink=From the Founding of the City |orig-date=1st century AD |wslanguage=en |ref={{harvid|Livy}} }}
+* {{Cite book |author=Plutarch |chapter=Life of Camillus |title=Parallel Lives |chapter-url=https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Camillus*.html |publisher=Harvard University Press |series=Loeb Classical Library |year=1914 |orig-year=2nd century AD |volume=2 |translator-first=Bernadotte |translator-last=Perrin |oclc=40115288 |via=LacusCurtius |ref={{harvid|Plut. ''Cam.''}} }}
+{{refend}}
+
+== External links ==
+* {{DPRR |id=340 |name=M. Furius (44) L. f. Sp. n. Camillus }}
+
+{{Plutarch}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Furius Camillus, Marcus}}
+[[Category:440s BC births]]
+[[Category:365 BC deaths]]
+[[Category:Year of birth uncertain]]
+[[Category:Year of death uncertain]]
+[[Category:4th-century BC Romans]]
+[[Category:5th-century BC Romans]]
+[[Category:Ancient Roman dictators]]
+[[Category:Ancient Roman generals]]
+[[Category:Characters in Book VI of the Aeneid]]
+[[Category:Infectious disease deaths in Italy]]
+[[Category:Furii|Camillus, Marcus]]
+[[Category:Ancient Roman censors]]
+[[Category:Ancient Roman triumphators]]
