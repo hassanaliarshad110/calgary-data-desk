@@ -21,3 +21,7 @@ async def main():
 asyncio.run(main())
 json.dump(words, open(os.path.join(out, 'words.json'), 'w'), indent=0)
 json.dump(res, open(os.path.join(out, 'res.json'), 'w'), indent=1); print(res)
+# extra: Rumi page for the source note
+import urllib.request
+try: open(os.path.join(out, 'Rumi.wiki'), 'wb').write(urllib.request.urlopen(urllib.request.Request('https://en.wikipedia.org/w/index.php?action=raw&title=Rumi', headers={'User-Agent': 'AwazzzzResearch/1.0'}), timeout=60).read())
+except Exception as e: print('rumi', e)
