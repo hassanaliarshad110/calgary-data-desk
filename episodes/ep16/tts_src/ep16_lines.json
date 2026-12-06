@@ -1,0 +1,143 @@
+{
+ "kokoro": [
+  {
+   "id": "b1",
+   "text": "बचाओ! रस्सी खुल गई!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "d1",
+   "text": "कोई पानी में नहीं उतरेगा! बहुत गहरा है!",
+   "voice": "hm_omega",
+   "speed": 0.92
+  },
+  {
+   "id": "k1",
+   "text": "मामाऽऽ... मुझे डर लग रहा हैऽऽ... मेरा हाथ पकड़ोऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "b2",
+   "text": "झरना आ रहा है! बचाओऽऽ!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q1",
+   "text": "रस्सी पकड़ ली! घबराओ मत, बसीम!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b3",
+   "text": "रस्सी टूट गई!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "और ये रही तुम्हारी कश्ती!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "पानी के पास हमेशा बड़ों के साथ रहो, दोस्त!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k2",
+   "text": "बाबाऽऽ... मुझे भी कश्ती में बैठना हैऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "x2",
+   "text": "अरे! मुन्नी उड़ रही है!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "bb1",
+   "text": "بسیم، بیٹھے رہو! ہلنا مت!",
+   "asr": 0,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "m1",
+   "text": "آگے جھرنا ہے! وہاں پانی نیچے گرتا ہے!",
+   "asr": 0,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "a1",
+   "text": "ہائے! بسیم نے LIFE JACKET بھی نہیں پہنی!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "m2",
+   "text": "میں لمبی رسی لاتا ہوں!",
+   "asr": 0,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "a4",
+   "text": "اچھا اچھا، رو مت! ادھر آؤ میری جان!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "l1",
+   "text": "کشتی جھرنے سے گر رہی ہے!",
+   "asr": 0,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "m3",
+   "text": "آج سے سب LIFE JACKET پہنیں گے! اور کشتی مضبوط رسی سے بندھے گی!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "bb2",
+   "text": "میں نے دیکھا... ایک سپر ہیرو پانی کے اوپر اڑ رہا تھا!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "bb3",
+   "text": "بالکل نہیں! پہلے LIFE JACKET، پھر بابا کے ساتھ!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، پانی کے پاس ہمیشہ بڑوں کے ساتھ رہو، اور LIFE JACKET پہنو! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}

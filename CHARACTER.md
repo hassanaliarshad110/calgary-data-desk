@@ -177,3 +177,8 @@ All on the studio skeleton (`CAST.<key>` in engine/chars.js, branch `animation-s
 - Props: `kite15()` Basim's red kite, `zSparks()` electric sparks, `sneezeFx()` ACHHOO spray, `tear1()` Qasim's single fake tear, `charpaiLane()` + `babaOn()` Baba on a charpai with a razai, tissues (a cold).
 - Story functions: SAKINA's crying act fails on BABA (blocked nose and ears), works on Mama and on OFFICER GILL, and backfires at the end ("RONA MANA HAI!"); QASIM copies the act and fails (one drop); ZAHRA MISS and LATIFA return after 3+ episodes (Zahra warns the crowd, Latifa voices the Ep 16 flash); OFFICER GILL clears the street and calls the bijli daftar.
 - Voices: no new voices. Baba's two lines get a light nasal EQ (cold) on top of ur-IN-SalmanNeural; Zahra Miss = hi-IN-SwaraNeural (first lines in a while; Hassan to check); recurring clips reused from Ep 13/14.
+
+## Added in Ep 16 (Dec 6, 2026)
+- **Munni** (`CAST.munni`, studio skeleton, in episodes/ep16/engine/chars.js): little girl from the Sunday haat, yellow dress, teal skirt, ponytail, red earrings; first seen in the Ep 16 cliffhanger flash (lifting off with a giant balloon bunch), the lead of Ep 17.
+- **Basim in a life jacket** (`CAST.basimJ`): Basim with an orange vest top = his life jacket, from the Ep 16 rescue on.
+- New set (episodes/ep16/ep16_props.js `river16`): winter river picnic, 2.5D (far hills 6/4, far bank with trees + bhains 2, river 1.25 with the old stone JHARNA/weir, picnic WC hut + kikar trees 1.3, near bank with dari/tiffin/khoonta/KHATRA board 1, reeds .65). Props: `kashti16` wooden boat, `lifeJacket`, `ljStack`, `khoonta`, `warnBoard`.

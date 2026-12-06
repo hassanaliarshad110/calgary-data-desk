@@ -1,0 +1,303 @@
+{
+ "scenes": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "dur": 7.217
+  },
+  {
+   "id": "why",
+   "start": 7.217,
+   "dur": 12.188
+  },
+  {
+   "id": "gag",
+   "start": 19.405,
+   "dur": 14.497
+  },
+  {
+   "id": "power",
+   "start": 33.902,
+   "dur": 7.827
+  },
+  {
+   "id": "rescue",
+   "start": 41.729,
+   "dur": 40.381
+  },
+  {
+   "id": "secret",
+   "start": 82.11,
+   "dur": 17.949
+  },
+  {
+   "id": "cliff",
+   "start": 100.059,
+   "dur": 3.395
+  },
+  {
+   "id": "endcard",
+   "start": 103.454,
+   "dur": 14.975
+  }
+ ],
+ "lines": {
+  "x1": {
+   "scene": "cold",
+   "s": 0.25,
+   "d": 1.681,
+   "abs": 0.25,
+   "sp": "LATIFA",
+   "txt": "Arre!|Kashti beh rahi hai!"
+  },
+  "b1": {
+   "scene": "cold",
+   "s": 2.181,
+   "d": 1.57,
+   "abs": 2.181,
+   "sp": "BASIM",
+   "txt": "Bachao!|Rassi khul gayi!"
+  },
+  "bb1": {
+   "scene": "cold",
+   "s": 3.951,
+   "d": 2.866,
+   "abs": 3.951,
+   "sp": "BABA",
+   "txt": "Basim, baithe raho!|Hilna mat!"
+  },
+  "m1": {
+   "scene": "why",
+   "s": 0.2,
+   "d": 3.258,
+   "abs": 7.417,
+   "sp": "AMMAR",
+   "txt": "Aage jharna hai!|Wahan paani neeche girta hai!"
+  },
+  "d1": {
+   "scene": "why",
+   "s": 3.758,
+   "d": 3.233,
+   "abs": 10.975,
+   "sp": "DADA ABU",
+   "txt": "Koi paani mein nahi utrega!|Bahut gehra hai!"
+  },
+  "a1": {
+   "scene": "why",
+   "s": 7.29,
+   "d": 2.6,
+   "abs": 14.507,
+   "sp": "MAMA",
+   "txt": "Haaye! Basim ne|life jacket bhi nahi pehni!"
+  },
+  "m2": {
+   "scene": "why",
+   "s": 10.191,
+   "d": 1.597,
+   "abs": 17.407,
+   "sp": "AMMAR",
+   "txt": "Main lambi rassi|laata hoon!"
+  },
+  "qs": {
+   "scene": "gag",
+   "s": 0.2,
+   "d": 1.276,
+   "abs": 19.605,
+   "sp": "QASIM",
+   "txt": "Mama! Suusuu aayi hai!"
+  },
+  "pf": {
+   "scene": "gag",
+   "s": 1.676,
+   "d": 1.736,
+   "abs": 21.08,
+   "sp": "MAMA",
+   "txt": "Phir se?! Abhi to gaye the!"
+  },
+  "a3": {
+   "scene": "gag",
+   "s": 3.611,
+   "d": 2.027,
+   "abs": 23.016,
+   "sp": "MAMA",
+   "txt": "Abhi?!|Chalo, main saath chalti hoon!"
+  },
+  "k1": {
+   "scene": "gag",
+   "s": 6.038,
+   "d": 3.055,
+   "abs": 25.442,
+   "sp": "SAKINA",
+   "txt": "Mamaaa... mujhe dar lag raha haiii...|mera haath pakdooo..."
+  },
+  "a4": {
+   "scene": "gag",
+   "s": 9.493,
+   "d": 2.532,
+   "abs": 28.898,
+   "sp": "MAMA",
+   "txt": "Achha achha, ro mat!|Idhar aao meri jaan!"
+  },
+  "jj": {
+   "scene": "gag",
+   "s": 12.425,
+   "d": 0.972,
+   "abs": 31.83,
+   "sp": "SAKINA",
+   "txt": "Jaa jaldi!"
+  },
+  "n2": {
+   "scene": "power",
+   "s": 0.6,
+   "d": 3.628,
+   "abs": 34.502,
+   "sp": "NARR",
+   "txt": "Sirf Sakina jaanti hai...|har flush ke saath Qasim ban jata hai..."
+  },
+  "qp": {
+   "scene": "power",
+   "s": 5.028,
+   "d": 1.599,
+   "abs": 38.93,
+   "sp": "QASIM",
+   "txt": "SUUU-SUUU-MAN!"
+  },
+  "b2": {
+   "scene": "rescue",
+   "s": 1.0,
+   "d": 1.679,
+   "abs": 42.729,
+   "sp": "BASIM",
+   "txt": "Jharna aa raha hai!|Bachaooo!"
+  },
+  "q1": {
+   "scene": "rescue",
+   "s": 3.2,
+   "d": 2.106,
+   "abs": 44.929,
+   "sp": "QASIM",
+   "txt": "Rassi pakad li!|Ghabrao mat, Basim!"
+  },
+  "b3": {
+   "scene": "rescue",
+   "s": 12.0,
+   "d": 1.162,
+   "abs": 53.729,
+   "sp": "BASIM",
+   "txt": "Rassi toot gayi!"
+  },
+  "l1": {
+   "scene": "rescue",
+   "s": 14.0,
+   "d": 1.436,
+   "abs": 55.729,
+   "sp": "LATIFA",
+   "txt": "Kashti jharne se|gir rahi hai!"
+  },
+  "q4": {
+   "scene": "rescue",
+   "s": 18.3,
+   "d": 0.744,
+   "abs": 60.029,
+   "sp": "QASIM",
+   "txt": "Pakad liya!"
+  },
+  "q2": {
+   "scene": "rescue",
+   "s": 25.8,
+   "d": 1.496,
+   "abs": 67.529,
+   "sp": "QASIM",
+   "txt": "Aur ye rahi|tumhari kashti!"
+  },
+  "m3": {
+   "scene": "rescue",
+   "s": 28.0,
+   "d": 5.018,
+   "abs": 69.729,
+   "sp": "AMMAR",
+   "txt": "Aaj se sab life jacket pehnenge!|Aur kashti mazboot rassi se bandhegi!"
+  },
+  "q3": {
+   "scene": "rescue",
+   "s": 33.6,
+   "d": 2.726,
+   "abs": 75.329,
+   "sp": "QASIM",
+   "txt": "Paani ke paas hamesha|bado ke saath raho, dost!"
+  },
+  "b4": {
+   "scene": "rescue",
+   "s": 36.7,
+   "d": 1.281,
+   "abs": 78.429,
+   "sp": "BASIM",
+   "txt": "Shukriya, superhero!"
+  },
+  "a5": {
+   "scene": "secret",
+   "s": 0.4,
+   "d": 1.615,
+   "abs": 82.51,
+   "sp": "MAMA",
+   "txt": "Qasim!|Kahan the tum?"
+  },
+  "kn": {
+   "scene": "secret",
+   "s": 2.415,
+   "d": 1.102,
+   "abs": 84.525,
+   "sp": "QASIM",
+   "txt": "Kuch nahi Mama!"
+  },
+  "bb2": {
+   "scene": "secret",
+   "s": 3.917,
+   "d": 3.838,
+   "abs": 86.028,
+   "sp": "BABA",
+   "txt": "Maine dekha... ek superhero|paani ke upar udd raha tha!"
+  },
+  "q6": {
+   "scene": "secret",
+   "s": 8.056,
+   "d": 1.707,
+   "abs": 90.166,
+   "sp": "QASIM",
+   "txt": "Achha?|Mujhe to suusuu aayi thi!"
+  },
+  "k2": {
+   "scene": "secret",
+   "s": 10.262,
+   "d": 2.495,
+   "abs": 92.372,
+   "sp": "SAKINA",
+   "txt": "Babaaa... mujhe bhi|kashti mein baithna haiii..."
+  },
+  "bb3": {
+   "scene": "secret",
+   "s": 13.157,
+   "d": 3.992,
+   "abs": 95.267,
+   "sp": "BABA",
+   "txt": "Bilkul nahi! Pehle life jacket,|phir Baba ke saath!"
+  },
+  "x2": {
+   "scene": "cliff",
+   "s": 0.4,
+   "d": 1.395,
+   "abs": 100.459,
+   "sp": "BASIM",
+   "txt": "Arre!|Munni udd rahi hai!"
+  },
+  "n3": {
+   "scene": "endcard",
+   "s": 0.8,
+   "d": 6.575,
+   "abs": 104.254,
+   "sp": "NARR",
+   "txt": "Bachcho, paani ke paas hamesha|bado ke saath raho,|aur life jacket pehno!~Video achhi lagi to|LIKE aur SUBSCRIBE karo!"
+  }
+ },
+ "total": 118.429
+}

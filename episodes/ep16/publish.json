@@ -1,0 +1,8 @@
+{"episode": 16, "title_roman": "Kinaare Ki Kashti", "build": "2.5D (Dec 6 run)",
+ "status": "HELD - not posted. Metricool already had the Dec 4 '3D' Ep 16 scheduled (YouTube full 2026-12-07 18:30 PKT uuid -6874651135403276709; IG Reel 18:35 uuid -9092015920172741182; FB Reel 18:35 uuid 4678812009743732582; YouTube Short 2026-12-08 18:30 uuid 8304226283599775210; IG/FB Short Reels 2026-12-08 18:35 uuids -130499881873224483 / -7390773249100853540). Posting this build too would have uploaded the same episode twice.",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep16/v2_5d/",
+ "ready_metadata": {
+  "youtube_title": "कश्ती झरने की तरफ़ बह गई! 😱 Kashti Wala Cartoon | Susuman Ep 16 | Hindi Urdu Cartoon for Kids",
+  "short_title": "बसीम की कश्ती झरने की तरफ़! 😱 | Susuman | Hindi Urdu Cartoon #shorts",
+  "chapters": ["0:00 Kashti beh gayi!", "0:19 Mama! Suusuu aayi hai!", "0:34 SUUU-SUUU-MAN!", "0:42 Rassi pakad li… phir toot gayi!", "1:07 Kashti bhi bacha li + life jacket", "1:22 Kuch nahi Mama!", "1:40 Agle episode mein… + aaj ki seekh"]},
+ "notes": "New voices used: none new (all from voices.json). Baba's line bb2 ('…paani ke upar udd raha tha') ASR heard 'udd' as 'aur' - please listen; a re-voice with a zabar made it worse."}
