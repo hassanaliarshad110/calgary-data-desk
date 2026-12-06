@@ -9,7 +9,7 @@ def get(u):
     raise err
 res = {}
 # Machiavelli: Discourses (Thomson) + Prince (Marriott) from Standard Ebooks GitHub
-for name, repo in [('disc', 'niccolo-machiavelli_discourses-on-the-first-decade-of-titus-livius_ninian-hill-thomson'), ('prince', 'niccolo-machiavelli_the-prince_w-k-marriott')]:
+for name, repo in [('disc', 'niccolo-machiavelli_discourses-on-livy_ninian-hill-thomson')]:
     d = os.path.join(out, name)
     r = subprocess.run(['git', 'clone', '-q', '--depth', '1', f'https://github.com/standardebooks/{repo}', d + '_repo'], capture_output=True, text=True)
     res['clone:' + name] = r.returncode
@@ -21,7 +21,7 @@ for name, repo in [('disc', 'niccolo-machiavelli_discourses-on-the-first-decade-
         subprocess.run(['rm', '-rf', d + '_repo'])
         res['files:' + name] = sorted(os.listdir(d))[:400]
 # Rumi: Whinfield 1898, Whinfield 1887, Nicholson vol II (Books I-II tr.), vol IV (Books III-IV tr.)
-srcs = [('whin1898.txt', 'masnaviimanavisp00jala_0'), ('whin1887.txt', 'cu31924026910251'), ('nich_I_II.txt', 'mathnawiofjalalu0002unse')]
+srcs = []
 for name, ident in srcs:
     try:
         md = json.loads(get(f'https://archive.org/metadata/{ident}'))
