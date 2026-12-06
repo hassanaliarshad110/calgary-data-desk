@@ -7530,7 +7530,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 5 (nothing rare so far)",
+  "title": "Watched: Dec 5 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-05 10:41 Calgary (16:41 UTC)",
   "detection": {
@@ -7544,7 +7544,7 @@
    "traffic_incidents_today_so_far": "4 (local day, feed latest 16:02 UTC); prior 365-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies at 10:41 or 16:41",
+  "verdict": "nothing qualifies (final check 19:41: day max 4.9 C, min -7.7 C, rise 12.6 C; no alerts; 15 traffic incidents)",
   "watch_note": "Top-5 Dec 5 high needs >= 11.7 C; cold ranks need <= -27.2 C min or <= -19.8 C max. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
   "evidence": "production/2026-12-05-MOMENT-watch/check-1041/",
   "sources": [
@@ -7553,7 +7553,7 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=5&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "19:41",
+  "next_check": null,
   "checks": [
    {
     "checked_at": "2026-12-05 16:41 Calgary (22:41 UTC)",
@@ -7566,6 +7566,17 @@
     "verdict": "nothing qualifies",
     "evidence": "production/2026-12-05-MOMENT-watch/check-1641/",
     "watch_note": "At 19:41: chinook moment only if the rise from the -7.7 C 14Z low reaches 15 C (>= 7.3 C before 14Z Dec 6); top-5 high needs >= 11.7 C; otherwise only an ECCC warning, gust >= 80, traffic spike or confirmed news."
+   },
+   {
+    "checked_at": "2026-12-05 19:41 Calgary (01:41 UTC Dec 6)",
+    "temp": "CYYC SWOB 00Z/01Z Dec 6: max_air_temp_pst24hrs 4.9 C, min_air_temp_pst24hrs -7.7 C, latest 0.2 C at 01Z and falling; rise 12.6 C, below the 15 C chinook threshold; far below the 11.7 C needed for a top-5 Dec 5 high (20261205 SWOB folder already rolled off dd.weather.gc.ca/today: 404)",
+    "gust": "gust values MSNG in SWOB",
+    "gust_ge_80": false,
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts",
+    "traffic_incidents_today_so_far": "15 (local day, feed latest 01:19 UTC Dec 6); prior 365-day max 111, p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies",
+    "evidence": "production/2026-12-05-MOMENT-watch/check-1941/"
    }
   ]
  },
