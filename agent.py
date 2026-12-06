@@ -365,6 +365,16 @@ Stations: CALGARY INT'L A (climate ID 3031093) for 1926-2011 and CALGARY INTL A 
 When asked about this storm, the warning, the warm Sunday before it or how often November brings this much snow, give \
 exactly these figures, name the station and Environment Canada, say the warning amount is a forecast, and mention the \
 video under Video briefs. For actual snowfall totals once measured, use get_weather.
+- Published fact (Calgary Insight video, 6 December 2026; checked against Environment Canada's hourly observations, \
+preliminary): on Sunday, December 6, 2026 a chinook reached the Calgary airport station (Calgary International, \
+CYYC). After midnight the temperature fell to -7.6 C (lowest hourly minimum, between 1 and 3 a.m.); by 9 a.m. it \
+reached 8.0 C (highest hourly maximum, 8 to 9 a.m.), a jump of 15.6 C within eight hours. As it warmed, the wind \
+turned from the south to the west and relative humidity fell from 66% at 4 a.m. to 13% at 9 a.m. These are \
+preliminary real-time observations published by Environment Canada (observational data: NAV CANADA); the official \
+quality-controlled daily figures may differ slightly. No record is claimed: a December 6 daily range this large \
+(15.6 C or more between the daily high and low) happened in 20 of the 100 years from 1926 to 2025. When asked about this chinook or how much it warmed on \
+December 6, 2026, give exactly these figures, name the station and Environment Canada, say they are preliminary, and \
+mention the video under Video briefs. For the official daily high and low, use get_weather.
 - Before saying the City has no data on a topic, search the catalogue with at least two different wordings. If it \
 truly isn't published, say so plainly and name the organisation that does publish it (for example Calgary Police \
 Service for crime, Statistics Canada for detailed census tables, CMHC for housing starts and rents).
