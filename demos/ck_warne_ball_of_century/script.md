@@ -1,0 +1,69 @@
+# Cricket Kahani — Ball of the Century: Warne ki pehli Ashes gend
+
+English title: Warne's first Ashes ball: the Ball of the Century
+
+Series: Legends · Short · voice hi-IN-MadhurNeural +15% (edge-tts) · vertical 1080x1920 · target 30–60 s · calendar date 2026-12-06
+
+## s0
+
+एशेज़ में उसकी पहली ही गेंद… और वही कहलाई, बॉल ऑफ़ द सेंचुरी!
+
+*Ashes mein uski pehli hi gend… aur wahi kehlayi, Ball of the Century!*
+
+EN: His very first ball in the Ashes… and it came to be called the Ball of the Century.
+
+## s1
+
+चार जून उन्नीस सौ तिरानवे, ओल्ड ट्रैफ़र्ड। एशेज़ का पहला टेस्ट, दूसरा दिन।
+
+*4 June 1993, Old Trafford. Ashes ka pehla Test, doosra din.*
+
+EN: 4 June 1993, Old Trafford. The first Ashes Test, day two.
+
+## s2
+
+इंग्लैंड अस्सी पर एक। कप्तान एलन बॉर्डर ने गेंद दी तेईस साल के लेग स्पिनर शेन वॉर्न को।
+
+*England 80 par 1. Captain Allan Border ne gend di 23 saal ke leg-spinner Shane Warne ko.*
+
+EN: England were 80 for 1 when captain Allan Border handed the ball to Shane Warne, a 23-year-old leg-spinner.
+
+## s3
+
+सामने माइक गैटिंग, स्पिन खेलने के माहिर माने जाने वाले बल्लेबाज़, चार रन पर।
+
+*Saamne Mike Gatting, spin khelne ke mahir maane jaane wale ballebaaz, 4 run par.*
+
+EN: Facing him was Mike Gatting, known as a fine player of spin, batting on 4.
+
+## s4
+
+गेंद हवा में लेग की तरफ़ मुड़ी, लेग स्टंप के बाहर टप्पा खाया… और घूमकर ऑफ़ स्टंप के ऊपरी हिस्से से जा टकराई!
+
+*Gend hawa mein leg ki taraf mudi, leg stump ke bahar tappa khaya… aur ghoomkar off stump ke oopari hisse se ja takrayi!*
+
+EN: The ball swerved towards leg in the air, pitched outside leg stump… and spun back to hit the top of off stump.
+
+## s5
+
+गैटिंग हक्के-बक्के रह गए। वॉर्न के मुताबिक़, बाद में गैटिंग ने उनसे पूछा: वॉर्नी, ये हुआ क्या?
+
+*Gatting hakke-bakke reh gaye. Warne ke mutabiq, baad mein Gatting ne unse poocha: Warnie, yeh hua kya?*
+
+EN: Gatting was left stunned. By Warne's account, Gatting later asked him: "Warnie, what happened?"
+
+## s6
+
+वॉर्न ने मैच में आठ विकेट लिए, ऑस्ट्रेलिया जीता। सीरीज़ में चौंतीस विकेट, और एशेज़ चार-एक से ऑस्ट्रेलिया के नाम।
+
+*Warne ne match mein 8 wicket liye, Australia jeeta. Series mein 34 wicket, aur Ashes 4-1 se Australia ke naam.*
+
+EN: Warne took 8 wickets in the match and Australia won. He took 34 in the series, and Australia won the Ashes 4-1.
+
+## s7
+
+करियर ख़त्म हुआ सात सौ आठ टेस्ट विकेट पर, और वॉर्न ख़ुद उस गेंद को तुक्का कहते थे! आपकी नज़र में सबसे बेहतरीन गेंद कौन सी? कमेंट में बताइए। अगली कहानी: रिवर्स स्विंग का राज़। फ़ॉलो कीजिए!
+
+*Career khatm hua 708 Test wicket par, aur Warne khud us gend ko tukka kehte the! Aapki nazar mein sabse behtareen gend kaun si? Comment mein bataiye. Agli kahani: reverse swing ka raaz. Follow kijiye!*
+
+EN: He finished with 708 Test wickets, and Warne himself called that ball a fluke. In your view, which is the best ball ever bowled? Tell us in the comments. Next: the secret of reverse swing. Follow for more.
