@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>All One Heating &amp; Cooling · website concept</title>
+<meta name="description" content="Unofficial website concept for All One Heating & Cooling Ltd., prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="All One Heating & Cooling · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official All One Heating & Cooling website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312161C'/%3E%3Cpath d='M32 12a20 20 0 0 0 0 40z' fill='%23E2541B'/%3E%3Cpath d='M32 12a20 20 0 0 1 0 40z' fill='%232F7DC4'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%2312161C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F5F1; --surface:#FFFFFF; --s2:#EEECE6; --ink:#12161C; --muted:#5A6068; --faint:#868B92;
+  --line:rgba(18,22,28,.10); --heat:#D9501A; --heat-soft:#FBE9E0; --cool:#2F7DC4; --cool-soft:#E3EEF8;
+  --dark:#131209; --dark2:#1F1F1F; --dark3:#272727;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Geist",system-ui,sans-serif;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--heat);color:#fff}
+.skip{position:absolute;left:16px;top:-80px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:48px}
+
+/* text styles */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-4{font-size:14px;line-height:20px;font-weight:600}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.mono{font-family:"Geist Mono",ui-monospace,monospace}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--dark);color:#F4F1EA;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:500}
+.concept a{color:#F4F1EA}
+
+/* layout */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--heat);margin-bottom:16px}
+.eyebrow::before{content:"";width:24px;height:2px;border-radius:2px;background:currentColor}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;transition:transform .5s var(--ease),background-color .3s var(--ease),opacity .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--cool);outline-offset:2px}
+.btn-lg{padding:12px 16px}
+.btn-heat{background:var(--heat);color:#fff}
+.btn-heat:hover{background:#C24414}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--s2)}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-outline-light{border-color:rgba(255,255,255,.24);color:#fff}
+.btn-outline-light:hover{background:rgba(255,255,255,.08)}
+.btn svg{width:20px;height:20px}
+
+/* nav */
+.nav-shell{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(255,255,255,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 8px 32px rgba(18,22,28,.06)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+.brand .t{font-size:16px;line-height:20px;font-weight:600;letter-spacing:-0.01em}
+.brand .t small{display:block;font-size:12px;line-height:16px;font-weight:500;color:var(--muted);letter-spacing:0}
+.links{display:flex;gap:4px}
+.links a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.links a:hover,.links a[aria-current="true"]{color:var(--ink);background:var(--s2)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;width:16px;height:2px;border-radius:2px;background:var(--ink);transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(246,245,241,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+.panel .btn{margin-top:24px;border-bottom:0}
+
+/* hero */
+.hero{padding:80px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 8px;border-radius:999px;background:var(--surface);border:1px solid var(--line);margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 4px rgba(46,158,91,.16);animation:pulse 2s var(--ease) infinite}
+@keyframes pulse{50%{opacity:.45}}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:32px;color:var(--muted)}
+.proof span{display:inline-flex;align-items:center;gap:8px}
+.proof svg{width:20px;height:20px;color:var(--ink)}
+
+/* hero visual: status card */
+.status{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 64px rgba(18,22,28,.08)}
+.status-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.dial{position:relative;width:224px;height:224px;margin:0 auto}
+.dial svg{width:224px;height:224px}
+.dial .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dial .temp{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.03em}
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px;padding:4px;border-radius:16px;background:var(--s2)}
+.mode button{font:inherit;border:0;background:transparent;padding:8px 12px;border-radius:12px;cursor:pointer;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:8px;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.mode button svg{width:20px;height:20px}
+.mode button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px rgba(18,22,28,.08)}
+.status-rows{margin-top:24px;display:grid;gap:12px}
+.row{display:flex;justify-content:space-between;gap:16px;padding-top:12px;border-top:1px solid var(--line)}
+.row span:last-child{text-align:right}
+#arc{transition:stroke .5s var(--ease)}
+
+/* strip */
+.strip{background:var(--dark);color:#F4F1EA;padding:32px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip-item{display:flex;gap:12px;align-items:flex-start}
+.strip-item svg{width:24px;height:24px;flex:none;color:#F2A77F}
+.strip-item p{color:#ABA59A}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:transform .5s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.ico{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.ico svg{width:24px;height:24px}
+.ico.h{background:var(--heat-soft);color:var(--heat)}
+.ico.c{background:var(--cool-soft);color:var(--cool)}
+.card ul{list-style:none;display:grid;gap:4px;margin-top:4px}
+.card li{display:flex;gap:8px;color:var(--muted)}
+.card li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--faint);margin-top:8px;flex:none}
+
+/* furnace focus */
+.focus{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.focus-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.fix-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fix{display:flex;gap:12px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.fix svg{width:24px;height:24px;color:var(--heat);flex:none}
+.note{margin-top:24px;padding:16px;border-radius:16px;background:var(--heat-soft);color:#7A2C0C;display:flex;gap:12px}
+.note svg{width:24px;height:24px;flex:none}
+
+/* tagline */
+.tagline{padding:128px 0}
+.tagline p{max-width:880px}
+.tagline .w{color:rgba(18,22,28,.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--ink)}
+.tagline .w.on.heat{color:var(--heat)}
+.tagline .w.on.cool{color:var(--cool)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+.step .n{font-family:"Geist Mono",monospace;font-weight:600;color:var(--heat);font-size:14px;line-height:20px}
+.step h3{margin:12px 0 8px}
+
+/* reviews */
+.reviews{background:var(--dark);color:#F4F1EA}
+.reviews .eyebrow{color:#F2A77F}
+.reviews .sec-head p{color:#ABA59A}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--dark2);border:1px solid rgba(244,241,234,.10);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.stars{display:flex;gap:4px;color:#F5A524}
+.stars svg{width:16px;height:16px}
+.rev blockquote{color:#E6E2DA}
+.rev .who{margin-top:auto;color:#ABA59A}
+.src{margin-top:24px;color:#ABA59A}
+.src a{color:#F4F1EA}
+
+/* financing */
+.fin{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fin-main{background:var(--cool);color:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:16px}
+.fin-main .big{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.fin-main p{color:rgba(255,255,255,.84)}
+.fin-side{display:grid;gap:16px}
+.fin-side .card{flex-direction:row;align-items:flex-start;gap:16px}
+.fin-side .card:hover{transform:none}
+
+/* area */
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.area{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;align-items:center;gap:16px}
+.area svg{width:24px;height:24px;color:var(--cool);flex:none}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:24px 0;border-radius:4px}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:24px;height:24px;flex:none;position:relative}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:5px;top:11px;width:14px;height:2px;border-radius:2px;background:var(--ink);transition:transform .5s var(--ease)}
+summary .pm::after{transform:rotate(90deg)}
+details[open] summary .pm::after{transform:rotate(0)}
+details p{padding:0 0 24px;color:var(--muted);max-width:640px}
+
+/* contact */
+.contact{background:var(--dark);color:#F4F1EA;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.contact h2{background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:680px}
+.contact .sub{color:#ABA59A;margin-top:16px;max-width:560px}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.c-list{display:grid;gap:12px}
+.c-item{display:flex;gap:16px;align-items:flex-start;padding:16px;border-radius:16px;background:var(--dark2);border:1px solid rgba(244,241,234,.10);text-decoration:none}
+.c-item svg{width:24px;height:24px;color:#F2A77F;flex:none}
+.c-item small{display:block;color:#ABA59A}
+
+footer{padding:48px 0 120px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:32px}
+.foot p{max-width:560px}
+
+/* mobile call bar */
+.callbar{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:40;gap:8px;padding:8px;border-radius:20px;background:rgba(18,22,28,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.callbar .btn{flex:1}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .strip-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.focus-grid,.faq-grid,.contact,.fin{grid-template-columns:1fr;gap:48px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .links,.nav .btn{display:none}
+  .menu-btn{display:block}
+  .nav{gap:16px;width:100%;justify-content:space-between}
+  .callbar{display:flex}
+  .nav-shell{top:56px}
+  .panel{padding-top:160px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 64px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .svc-grid,.strip-grid,.steps,.rev-grid,.area-grid,.fix-list{grid-template-columns:1fr}
+  .contact{padding:32px 24px;border-radius:24px}
+  .fin-main{padding:24px}
+  .fin-main .big{font-size:36px;line-height:40px}
+  .tagline{padding:80px 0}
+  .hero .ctas .btn,.contact .ctas .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:opacity .3s linear!important}
+  .reveal{transform:none}
+  .tagline .w{color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official All One Heating &amp; Cooling website.</div>
+
+<div class="nav-shell" id="navshell">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="All One Heating and Cooling, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#12161C"/><path d="M16 6a10 10 0 0 0 0 20z" fill="#D9501A"/><path d="M16 6a10 10 0 0 1 0 20z" fill="#2F7DC4"/><circle cx="16" cy="16" r="4.5" fill="#12161C"/></svg>
+      <span class="t">All One<small>Heating &amp; Cooling</small></span>
+    </a>
+    <div class="links body-5">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#financing">Financing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-heat button-sm" href="tel:+14034041986">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg>
+      (403) 404&#8209;1986
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+<div class="panel heading-5" id="panel" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#how">How it works</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#financing">Financing</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <a class="btn btn-heat btn-lg button-md" href="tel:+14034041986">Call (403) 404&#8209;1986</a>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill caption-1"><span class="dot" aria-hidden="true"></span>Open 24/7 · emergency service available</div>
+      <h1 class="heading-1">Furnace quit tonight?<br>We answer 24/7.</h1>
+      <p class="sub title-2">All One Heating &amp; Cooling is a locally owned HVAC contractor serving Calgary, Chestermere and Airdrie. Furnaces, air conditioning, heat pumps, water heaters and gas lines, with an estimate before any work starts.</p>
+      <div class="ctas">
+        <a class="btn btn-heat btn-lg button-md" href="tel:+14034041986">
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg>
+          Call (403) 404&#8209;1986
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="#services">See what we fix</a>
+      </div>
+      <div class="proof body-5">
+        <span><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 114.79V56a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8v58.77c0 84.18-71.31 112.07-85.54 116.8a7.54 7.54 0 0 1-4.92 0C111.31 226.86 40 199 40 114.79z"/><polyline points="88 136 112 160 168 104"/></svg>BBB Accredited, A+ rating</span>
+        <span><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="32" y="48" width="192" height="160" rx="8"/><line x1="76" y1="96" x2="180" y2="96"/><line x1="76" y1="136" x2="148" y2="136"/></svg>Licence BL228135</span>
+        <span><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24s-80 56-80 120a80 80 0 0 0 160 0c0-64-80-120-80-120z"/></svg>Certified gas fitters</span>
+      </div>
+    </div>
+
+    <div class="status" aria-label="Service summary">
+      <div class="status-top">
+        <span class="caption-3 muted">Your home, your comfort</span>
+        <span class="caption-1" style="display:inline-flex;align-items:center;gap:8px"><span class="dot" aria-hidden="true"></span>Line open</span>
+      </div>
+      <div class="dial">
+        <svg viewBox="0 0 224 224" aria-hidden="true">
+          <circle cx="112" cy="112" r="92" fill="none" stroke="#EEECE6" stroke-width="14" stroke-linecap="round" stroke-dasharray="433 145" transform="rotate(135 112 112)"/>
+          <circle id="arc" cx="112" cy="112" r="92" fill="none" stroke="#D9501A" stroke-width="14" stroke-linecap="round" stroke-dasharray="300 278" transform="rotate(135 112 112)"/>
+        </svg>
+        <div class="read">
+          <span class="caption-3 muted" id="modeLabel">Heating</span>
+          <span class="temp mono" id="temp">21°</span>
+          <span class="caption-5 muted">Example setting</span>
+        </div>
+      </div>
+      <div class="mode" role="group" aria-label="Show heating or cooling services">
+        <button class="button-sm" aria-pressed="true" data-mode="heat"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M112 32s-48 40-48 96a64 64 0 0 0 128 0c0-56-48-96-48-96l-16 40z"/></svg>Heat</button>
+        <button class="button-sm" aria-pressed="false" data-mode="cool"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="128" y1="24" x2="128" y2="232"/><line x1="38" y1="76" x2="218" y2="180"/><line x1="38" y1="180" x2="218" y2="76"/><polyline points="96 40 128 72 160 40"/><polyline points="96 216 128 184 160 216"/></svg>Cool</button>
+      </div>
+      <div class="status-rows body-6" id="rows">
+        <div class="row"><span class="muted">Hours</span><span class="body-5">Mon to Sun, open 24/7</span></div>
+        <div class="row"><span class="muted" id="r2k">Service</span><span class="body-5" id="r2v">Furnace repair &amp; replacement</span></div>
+        <div class="row"><span class="muted">Warranty</span><span class="body-5">1 year on labour + equipment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div class="strip-item"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="128" r="96"/><polyline points="128 72 128 128 184 128"/></svg><div><div class="title-3">Open 24/7</div><p class="body-6">Emergency heating and AC repair, any day of the week.</p></div></div>
+    <div class="strip-item"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="40" width="176" height="176" rx="8"/><line x1="80" y1="96" x2="176" y2="96"/><line x1="80" y1="136" x2="176" y2="136"/><line x1="80" y1="176" x2="128" y2="176"/></svg><div><div class="title-3">Estimates up front</div><p class="body-6">You hear the cost before any work begins.</p></div></div>
+    <div class="strip-item"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 114.79V56a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8v58.77c0 84.18-71.31 112.07-85.54 116.8a7.54 7.54 0 0 1-4.92 0C111.31 226.86 40 199 40 114.79z"/><polyline points="88 136 112 160 168 104"/></svg><div><div class="title-3">1 year warranty</div><p class="body-6">On labour and equipment, plus a satisfaction guarantee.</p></div></div>
+    <div class="strip-item"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="56" width="208" height="144" rx="8"/><line x1="24" y1="96" x2="232" y2="96"/><line x1="168" y1="160" x2="200" y2="160"/></svg><div><div class="title-3">0% for 9 months</div><p class="body-6">No payment and no interest for the first 9 months through Financeit.</p></div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">Services</div>
+      <h2 class="heading-2">One call for everything that heats, cools or runs on gas</h2>
+      <p class="title-2 muted">Residential and commercial work across Calgary, Chestermere and Airdrie. Installations, repairs and regular maintenance.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card reveal">
+        <div class="ico h"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M112 32s-48 40-48 96a64 64 0 0 0 128 0c0-56-48-96-48-96l-16 40z"/></svg></div>
+        <h3 class="heading-6">Furnaces</h3>
+        <p class="body-6 muted">Repair, replacement and tune ups for gas furnaces, home and commercial.</p>
+        <ul class="body-6"><li>Emergency heating repair</li><li>New furnace installation</li><li>Seasonal maintenance</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="128" y1="24" x2="128" y2="232"/><line x1="38" y1="76" x2="218" y2="180"/><line x1="38" y1="180" x2="218" y2="76"/></svg></div>
+        <h3 class="heading-6">Air conditioning</h3>
+        <p class="body-6 muted">Keep the house cool through Calgary's hot spells, without the wait.</p>
+        <ul class="body-6"><li>Repair and emergency repair</li><li>Installation and upgrades</li><li>Maintenance and inspections</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M48 96h112a32 32 0 1 0-32-32"/><path d="M32 128h176a32 32 0 1 1-32 32"/><path d="M64 160h48"/></svg></div>
+        <h3 class="heading-6">Heat pumps</h3>
+        <p class="body-6 muted">Heat pump service for homes and commercial buildings.</p>
+        <ul class="body-6"><li>Installation</li><li>Repairs</li><li>Maintenance</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico h"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="72" y="24" width="112" height="208" rx="16"/><line x1="72" y1="72" x2="184" y2="72"/><path d="M128 120s-20 20-20 36a20 20 0 0 0 40 0c0-16-20-36-20-36z"/></svg></div>
+        <h3 class="heading-6">Water heaters</h3>
+        <p class="body-6 muted">Replacement and installation, starting with a no obligation consultation.</p>
+        <ul class="body-6"><li>Free written estimate</li><li>Gas water heaters</li><li>Extended warranties available</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico h"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 104h56v48H24zM176 104h56v48h-56z"/><line x1="80" y1="128" x2="176" y2="128"/><line x1="128" y1="128" x2="128" y2="200"/></svg></div>
+        <h3 class="heading-6">Gas fitting</h3>
+        <p class="body-6 muted">Certified gas fitters, fully licensed and insured. Gas leaks get priority.</p>
+        <ul class="body-6"><li>Leak inspections</li><li>Gas line repair and installation</li><li>BBQs, patio heaters, stoves, fireplaces, boilers</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 88h120a28 28 0 1 0-28-28"/><path d="M32 128h176a28 28 0 1 1-28 28"/><path d="M32 168h80"/></svg></div>
+        <h3 class="heading-6">Indoor air quality</h3>
+        <p class="body-6 muted">Testing and improvement for the air you breathe, at home or at work.</p>
+        <ul class="body-6"><li>Air quality testing</li><li>Monitor installation</li><li>Carbon monoxide, mould, smoke</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico h"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 216h224"/><path d="M40 216V88l64-40v168"/><path d="M104 216V104l112 32v80"/><line x1="152" y1="160" x2="176" y2="160"/></svg></div>
+        <h3 class="heading-6">Commercial HVAC</h3>
+        <p class="body-6 muted">Heating, furnaces, heat pumps and AC for businesses, with the same 24/7 line.</p>
+        <ul class="body-6"><li>Installations</li><li>Repairs</li><li>Maintenance</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="40" width="176" height="176" rx="8"/><line x1="40" y1="96" x2="216" y2="96"/><line x1="96" y1="96" x2="96" y2="216"/></svg></div>
+        <h3 class="heading-6">Ducts &amp; thermostats</h3>
+        <p class="body-6 muted">The parts around the furnace that decide whether every room feels right.</p>
+        <ul class="body-6"><li>Duct services</li><li>Thermostat repair</li><li>Filter replacements</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FURNACE FOCUS -->
+<section class="focus" id="furnace">
+  <div class="wrap focus-grid">
+    <div class="reveal">
+      <div class="eyebrow caption-3">Winter in Calgary</div>
+      <h2 class="heading-3">It's that time of year again. Is your furnace ready?</h2>
+      <p class="title-2 muted" style="margin-top:16px">When the heat stops, you want someone who shows up fast, finds the fault and tells you the price first. These are the furnace problems we fix most.</p>
+      <div class="note body-6"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M128 24s-80 56-80 120a80 80 0 0 0 160 0c0-64-80-120-80-120z"/><line x1="128" y1="104" x2="128" y2="144"/><circle cx="128" cy="176" r="4" fill="currentColor"/></svg><span>Smell gas? Leave the house first, then call. Emergency gas leaks get priority.</span></div>
+    </div>
+    <div class="fix-list reveal">
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Filter replacements</div>
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Duct services</div>
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Faulty starting mechanisms</div>
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Broken thermostats</div>
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Damaged limit switches</div>
+      <div class="fix body-5"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="40 136 96 192 216 72"/></svg>Heat exchanger problems</div>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE -->
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-2" id="tag">Quality and care for the air you <span class="heat">heat</span> and <span class="cool">cool.</span><br>Locally owned, answering 24/7, and honest about the price.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">How it works</div>
+      <h2 class="heading-2">Three steps from cold house to warm</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">01</span><h3 class="heading-5">Call, any hour</h3><p class="body-6 muted">Phone (403) 404&#8209;1986. The line is open Monday to Sunday, around the clock, for emergencies and regular bookings.</p></div>
+      <div class="step reveal"><span class="n">02</span><h3 class="heading-5">Hear the price first</h3><p class="body-6 muted">A certified technician finds the problem and gives you an estimate up front, before any work begins.</p></div>
+      <div class="step reveal"><span class="n">03</span><h3 class="heading-5">Fixed and covered</h3><p class="body-6 muted">The job is done with a 1 year warranty on labour and equipment, plus a satisfaction guarantee.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">Reviews</div>
+      <h2 class="heading-2">What customers say</h2>
+      <p class="title-2">Quoted word for word from the testimonials page on the current All One website.</p>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg></div>
+        <blockquote class="body-3">“Our air conditioner stopped working on one of the hottest days of the year. I called All One at 7 pm at night. Nader answered and said he could come right over. He was there in 20 minutes. Got the air conditioner going with a temporary fix so we could cool the house down enough to sleep. Was back with the correct part for a permanent fix at 8:15 the next morning.”</blockquote>
+        <figcaption class="who body-5">Frances W</figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg></div>
+        <blockquote class="body-3">“Great service! Promptly showed up and located the issue within my AC unit. Advise me up front the cost of what was needed and had it quickly repaired within a half hour! I definitely recommend for any air conditioning needs.”</blockquote>
+        <figcaption class="who body-5">Darin O</figcaption>
+      </figure>
+      <figure class="rev reveal">
+        <div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg><svg viewBox="0 0 256 256" fill="currentColor"><path d="M234.5 114.38l-45.1 39.36 13.51 58.6a16 16 0 0 1-23.84 17.34l-51.11-31-51 31a16 16 0 0 1-23.84-17.34l13.49-58.54-45.11-39.42a16 16 0 0 1 9.11-28.06l59.46-5.15 23.21-55.36a15.95 15.95 0 0 1 29.44 0L166 81.17l59.44 5.15a16 16 0 0 1 9.11 28.06z"/></svg></div>
+        <blockquote class="body-3">“Nader found a technician who was able to fix the AC hot valve in a condo rental unit. The services were professional and timely. Great quality, service and work ethics. … Locally owned and operated.”</blockquote>
+        <figcaption class="who body-5">Angela T R</figcaption>
+      </figure>
+    </div>
+    <p class="src body-6 reveal">Source: <a href="https://alloneheatingandcooling.com/about-us/testimonials/" rel="noopener">alloneheatingandcooling.com/about-us/testimonials</a>. On the finished site, this section would pull in your Google reviews too.</p>
+  </div>
+</section>
+
+<!-- FINANCING -->
+<section id="financing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">Financing &amp; payment</div>
+      <h2 class="heading-2">A new furnace now, payments that fit</h2>
+    </div>
+    <div class="fin">
+      <div class="fin-main reveal">
+        <span class="caption-3">Financing through Financeit</span>
+        <span class="big">0% for 9 months</span>
+        <p class="title-2">No payment and no interest for the first 9 months. Get pre approved for up to $100,000 within seconds, choose monthly or biweekly payments, and pay it off early without penalty.</p>
+        <div><a class="btn btn-light btn-lg button-md" href="https://alloneheatingandcooling.com/finance-it/" rel="noopener">See financing details</a></div>
+      </div>
+      <div class="fin-side">
+        <div class="card reveal"><div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="56" width="208" height="144" rx="8"/><circle cx="128" cy="128" r="28"/></svg></div><div><h3 class="heading-6">Ways to pay</h3><p class="body-6 muted" style="margin-top:4px">Cash, e‑Transfer or certified cheque.</p></div></div>
+        <div class="card reveal"><div class="ico h"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="40" width="176" height="176" rx="8"/><line x1="80" y1="96" x2="176" y2="96"/><line x1="80" y1="136" x2="176" y2="136"/></svg></div><div><h3 class="heading-6">Free written estimates</h3><p class="body-6 muted" style="margin-top:4px">For water heater replacements, after a no obligation consultation.</p></div></div>
+        <div class="card reveal"><div class="ico c"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 114.79V56a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8v58.77c0 84.18-71.31 112.07-85.54 116.8a7.54 7.54 0 0 1-4.92 0C111.31 226.86 40 199 40 114.79z"/><polyline points="88 136 112 160 168 104"/></svg></div><div><h3 class="heading-6">Licensed and insured</h3><p class="body-6 muted" style="margin-top:4px">Certified HVAC contractors and gas fitters. Licence BL228135. BBB Accredited with an A+ rating.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section id="area" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">Where we work</div>
+      <h2 class="heading-3">Based in NE Calgary, serving the whole city and nearby</h2>
+    </div>
+    <div class="area-grid">
+      <div class="area reveal"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="104" r="32"/><path d="M208 104c0 72-80 128-80 128s-80-56-80-128a80 80 0 0 1 160 0z"/></svg><div><div class="heading-6">Calgary</div><p class="body-6 muted">Every quadrant</p></div></div>
+      <div class="area reveal"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="104" r="32"/><path d="M208 104c0 72-80 128-80 128s-80-56-80-128a80 80 0 0 1 160 0z"/></svg><div><div class="heading-6">Chestermere</div><p class="body-6 muted">East of the city</p></div></div>
+      <div class="area reveal"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="104" r="32"/><path d="M208 104c0 72-80 128-80 128s-80-56-80-128a80 80 0 0 1 160 0z"/></svg><div><div class="heading-6">Airdrie</div><p class="body-6 muted">North of the city</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="sec-head reveal">
+      <div class="eyebrow caption-3">FAQ</div>
+      <h2 class="heading-2">Questions people ask before they call</h2>
+      <p class="title-2 muted">Anything else, call (403) 404&#8209;1986 or email info@alloneheatingandcooling.com.</p>
+    </div>
+    <div class="reveal">
+      <details><summary class="heading-6">Can you come tonight if my furnace stops?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes. The line is open 24/7, Monday to Sunday, and emergency heating and air conditioning repair is available at any hour.</p></details>
+      <details><summary class="heading-6">Will I know the price before you start?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes. You get an estimate up front on every service, before any work begins. Water heater replacements come with a free written estimate.</p></details>
+      <details><summary class="heading-6">What does the warranty cover?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Work comes with a 1 year warranty on labour and equipment, plus a satisfaction guarantee. Extended warranties are available on water heaters.</p></details>
+      <details><summary class="heading-6">Can I finance a new furnace or AC?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes, through Financeit: no payment and 0% interest for the first 9 months, approval for up to $100,000 within seconds, and early payoff without penalty.</p></details>
+      <details><summary class="heading-6">Do you work outside Calgary?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes. All One serves Calgary, Chestermere, Airdrie and the surrounding area.</p></details>
+      <details><summary class="heading-6">Are your gas fitters licensed?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Yes. All gas work is done by certified gas fitters, and the company is fully licensed and insured (licence BL228135).</p></details>
+      <details><summary class="heading-6">How do I pay?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Cash, e‑Transfer or certified cheque, or spread the cost with Financeit.</p></details>
+      <details><summary class="heading-6">How often should I check my furnace filter?<span class="pm" aria-hidden="true"></span></summary><p class="body-3">Check it about once a month and change it when it looks dirty. A clean filter helps the furnace run efficiently and keeps dust out of the air.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2 class="heading-2">Cold house? Call now.<br>We pick up 24/7.</h2>
+        <p class="sub title-2">Furnace, AC, heat pump, water heater or gas line. Tell us what's happening and we'll tell you the price before we start.</p>
+        <div class="ctas">
+          <a class="btn btn-heat btn-lg button-md" href="tel:+14034041986">Call (403) 404&#8209;1986</a>
+          <a class="btn btn-outline-light btn-lg button-md" href="mailto:info@alloneheatingandcooling.com">Email us</a>
+        </div>
+      </div>
+      <div class="c-list">
+        <a class="c-item" href="tel:+14034041986"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11a16 16 0 0 0-15.92 2L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71a16 16 0 0 0 1.89-15.83L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg><span class="body-2">(403) 404&#8209;1986<small class="body-6">Mon to Sun, open 24/7</small></span></a>
+        <a class="c-item" href="mailto:info@alloneheatingandcooling.com"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="32" y="56" width="192" height="144" rx="8"/><polyline points="32 64 128 144 224 64"/></svg><span class="body-2" style="word-break:break-all">info@alloneheatingandcooling.com<small class="body-6" style="word-break:normal">For quotes and non urgent questions</small></span></a>
+        <div class="c-item"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="128" cy="104" r="32"/><path d="M208 104c0 72-80 128-80 128s-80-56-80-128a80 80 0 0 1 160 0z"/></svg><span class="body-2">NE Calgary, T2E<small class="body-6">Serving Calgary, Chestermere and Airdrie</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot body-6">
+    <p><strong class="body-4">All One Heating &amp; Cooling Ltd.</strong> · Locally owned HVAC contractor · Licence BL228135</p>
+    <p>Unofficial design concept by Hassan Ali, <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official All One Heating &amp; Cooling website. Content is drawn from the business's public website.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-heat btn-lg button-md" href="tel:+14034041986">Call 24/7</a>
+  <a class="btn btn-outline-light btn-lg button-md" href="mailto:info@alloneheatingandcooling.com">Email</a>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, body=document.body;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* menu */
+  var btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var plinks=panel.querySelectorAll('a');
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',!open);
+    body.style.overflow=open?'hidden':'';
+    plinks.forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});
+  }
+  btn.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'));});
+  plinks.forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+
+  /* heat / cool toggle */
+  var arc=document.getElementById('arc'), temp=document.getElementById('temp'), lab=document.getElementById('modeLabel'), r2v=document.getElementById('r2v');
+  document.querySelectorAll('.mode button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.mode button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      var heat=b.dataset.mode==='heat';
+      arc.setAttribute('stroke',heat?'#D9501A':'#2F7DC4');
+      arc.setAttribute('stroke-dasharray',heat?'300 278':'230 348');
+      temp.textContent=heat?'21°':'23°';
+      lab.textContent=heat?'Heating':'Cooling';
+      r2v.textContent=heat?'Furnace repair & replacement':'AC repair & installation';
+    });
+  });
+
+  /* reveals */
+  var els=document.querySelectorAll('.reveal');
+  if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});}
+  else{
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  }
+
+  /* tagline: split into words, light each as it crosses the trigger line */
+  var tag=document.getElementById('tag');
+  function split(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var frag=document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(t){
+          if(!t)return;
+          if(/^\s+$/.test(t)){frag.appendChild(document.createTextNode(t));return;}
+          var s=document.createElement('span');s.className='w';s.textContent=t;
+          if(node.classList&&node.classList.contains('heat'))s.classList.add('heat');
+          if(node.classList&&node.classList.contains('cool'))s.classList.add('cool');
+          frag.appendChild(s);
+        });
+        n.parentNode.replaceChild(frag,n);
+      } else if(n.nodeType===1 && n.tagName!=='BR'){split(n);}
+    });
+  }
+  split(tag);
+  var words=tag.querySelectorAll('.w');
+  if(reduce){words.forEach(function(w){w.classList.add('on');});}
+  else{
+    var ticking=false;
+    function update(){
+      ticking=false;
+      var line=window.innerHeight*0.72;
+      words.forEach(function(w){ if(w.getBoundingClientRect().top<line) w.classList.add('on'); });
+    }
+    window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  /* current section in nav */
+  var navLinks=document.querySelectorAll('.links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(en){
+      en.forEach(function(e){ if(e.isIntersecting){
+        navLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); });
+      }});
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['services','how','reviews','financing','faq'].forEach(function(id){var s=document.getElementById(id); if(s) so.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
