@@ -1,98 +1,469 @@
 [
 {
 "id": "h1",
-"text": "The king's doctors... and every cure made her sicker. Why?",
+"text": "Your best friend just got the job you both wanted. You type... congratulations. So why does it burn?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n1",
+"text": "That burn has a name. Envy. And most of us would rather admit to almost anything else.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "It's the first story in Rumi's Masnavi. A king's handmaiden falls ill... and his doctors boast a cure for every pain.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "The more cures and remedies they applied... the more did the illness increase.",
+"text": "About five hundred years ago, Machiavelli watched envy wreck the plans of a decent man he worked for. He wrote about it... coldly.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "Then a stranger comes. A healer. He examines her... and sees what they missed.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q2",
-"text": "Well in body... but stricken in heart.",
+"text": "Centuries before him, Rumi told a story about a king, two servants... and a test set for their tongues.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "But for whom? He sends everyone out... takes her pulse... asks about home.",
+"text": "So is envy a fire that burns you... or a signal pointing somewhere? Today... Mind versus Heart.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n5",
-"text": "Town after town... nothing. Then... Samarcand. Her pulse jumps.",
+"id": "c1a",
+"text": "Start in the thirteenth century, in the city of Konya. Rumi is writing the Masnavi... a long poem made of stories.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n6",
-"text": "The sickness wasn't in her body. She'd been parted from a goldsmith... in Samarcand.",
+"id": "c1b",
+"text": "In Book Two, a king buys two servants. The first is quick-witted... a sweet talker. The king is charmed.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n7",
-"text": "Rumi adds a picture. A donkey with a thorn jumps... and the thorn goes deeper.",
+"id": "c1c",
+"text": "The second has bad breath and black teeth. The king tells him, gently enough... sit a little farther away.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n8",
-"text": "That's us when work or a habit goes wrong. New app. New planner. More coffee. More jumping.",
+"id": "c1d",
+"text": "Then he sends the charming one off to the bath house... and sets a test.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n9",
-"text": "When every fix fails... stop stacking new ones. Look for the thorn.",
+"id": "c1e",
+"text": "He tells the plain servant... your friend says you are a thief. Dishonest. Badly behaved.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n10",
-"text": "Pick one problem you keep patching. Ask what changed... right before it started.",
+"id": "c1f",
+"text": "The servant doesn't explode. My friend has always been truthful, he says. Then he adds this.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n11",
-"text": "Where's your thorn hiding right now? Drop it below.",
+"id": "q1",
+"text": "Maybe, he sees in me faults I do not see in myself, O King.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n12",
-"text": "Follow Awaaz... and find the thorn.",
+"id": "c1g",
+"text": "The king pushes. Fine... now tell me his faults. And the servant lists them. Affection. Loyalty. Generosity.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1h",
+"text": "Then the charming one comes back from the bath, fresh and handsome. The king praises his looks... and sighs. If only it weren't for what your friend says about you.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1i",
+"text": "He asks for one hint. Double-faced, says the king. And he boils over. Insult after insult... until the king puts a hand over his mouth. Enough.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q2",
+"text": "In you the spirit is foul... and in your companion only the mouth.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1j",
+"text": "Notice what the king had done. Each servant heard the same bait... a rival speaking ill of him. Only one of them took it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1k",
+"text": "Rumi gives the whole test one line, near the start of the story.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q3",
+"text": "Man is concealed underneath his tongue. This tongue is the curtain over the gate of the soul.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1l",
+"text": "When you hear something about a rival... what you say next pulls back the curtain.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2a",
+"text": "A little earlier in the same book, Rumi speaks to the envious person directly. He even writes their excuse for them.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q4",
+"text": "You are envious, saying, I am inferior to so and so. But indeed envy is another defect and fault... nay, it is worse than all inferiorities.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2b",
+"text": "Read that again. Being behind someone isn't the real problem, he says. The envy is.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2c",
+"text": "Then he notices something sharp. In essence... no one envies what is far above them. We envy the person we think is just like us.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2d",
+"text": "That's why you don't envy a billionaire on the other side of the world. You envy your cousin. Your classmate. The colleague who started the same week you did.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2e",
+"text": "Envy looks sideways... at the people on your level. And those are the people you talk to every day. That's why it leaks out.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2f",
+"text": "In Book One, Rumi says what envy does to the one who carries it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q5",
+"text": "When you practise deceit and envy against one who is without envy... from that envy black stains arise in your heart.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2g",
+"text": "For Rumi, envy is a stain on the inside. You don't cure it by beating the other person. You cure it where it grows.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3a",
+"text": "Now jump to Florence, in the early fifteen hundreds. Machiavelli is a senior official of the republic... and its head, for ten years, is a man called Piero Soderini.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3b",
+"text": "Years later, in his Discourses on Livy, Book Three, chapter thirty, Machiavelli looks back at Soderini... and at envy.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3c",
+"text": "His point is cold. Envy often stops good people from getting the authority they need... to do anything important.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3d",
+"text": "Soderini had a plan for the people who envied him. Kindness. Be gentle. Do favours. Give it time... and win them over.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3e",
+"text": "Machiavelli says Soderini did not know four things.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q6",
+"text": "Time stays not, worth suffices not, fortune shifts, and malice will not be won over by any benefit.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3f",
+"text": "In fifteen twelve, the Medici returned to power. Soderini was forced into exile... and Machiavelli lost his job.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3g",
+"text": "Machiavelli also names a darker cure for envy. Rivals who are gone... by natural death, or by violence. That part we study, we don't copy.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3h",
+"text": "The useful part is the warning. Being good is not a shield. Some envy will never be won over... by any favour.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3i",
+"text": "Picture it today. You get the promotion. One old teammate goes cold. You buy the coffee... you praise them in meetings... and it only gets worse.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3j",
+"text": "Stay decent. But stop paying for their approval. Protect your work, your record, and your time.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4a",
+"text": "So is there a better way? Machiavelli opens that same chapter with one. Rome is in danger... enemies gathering on several sides.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4b",
+"text": "The Romans want one man, Camillus, to take charge. His fellow commanders agree. And Livy, the Roman historian, says they felt nothing was taken from them... by what was added to him.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4c",
+"text": "Why no envy? Machiavelli says Camillus had served again and again for the public good... not for his private advantage. And so he...",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q7",
+"text": "had brought men to fear nothing from his advancement.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4d",
+"text": "Modern historians doubt many of the stories about Camillus. But the idea is solid. People stop envying your rise when it doesn't threaten them.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4e",
+"text": "He adds that real danger helps too. When everyone could go under, private ambition goes quiet. But you can't wait for a crisis.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4f",
+"text": "So, in today's terms... share the credit out loud. Make your win useful to the people around you. A rise that lifts others is hard to resent.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5a",
+"text": "So here they are, side by side.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5b",
+"text": "Machiavelli looks outward. Envy is a force in other people. You don't wish it away... you plan around it. Expect it. Don't count on favours. And rise in a way others don't have to fear.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5c",
+"text": "Rumi looks inward. The envy that matters most is the one in you. It stains you... and sooner or later, it speaks. Through your tongue.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5d",
+"text": "So, fire or signal? My take... it's both. Envy is a fire the moment you let it talk. It burns your words, your friendships, your peace.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5e",
+"text": "But before it talks, it's a signal. It points at something you want. Not their whole life... one specific thing in it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5f",
+"text": "The mind reads the signal. The heart keeps the fire from speaking.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6a",
+"text": "So here is one move... for today.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6b",
+"text": "Think of the person you envy most right now. On paper, write the one thing they have that you want. Not everything. One thing.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6c",
+"text": "That line is your signal. It's a goal... in disguise.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6d",
+"text": "Then do what the second servant did. Say one true, good thing about that person... out loud, to someone else.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6e",
+"text": "It will feel strange. That's the curtain moving.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6f",
+"text": "One line below, no names. What did envy once point you toward?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6g",
+"text": "If this one hit home... follow Awaaz.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sH",
+"text": "A king tested two servants... with one lie.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sA",
+"text": "In Rumi's Masnavi, he tells the plain servant... your friend says you are a thief.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sB",
+"text": "Then he tells the charming one... your friend says you are double-faced. And he boils over. Insult after insult... until the king says, enough.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sT",
+"text": "Same bait. Two answers. What you say about a rival... shows what is inside you.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sD",
+"text": "So today, say one true, good thing about someone you envy. Out loud.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sC",
+"text": "Who's the hardest person for you to praise? No names.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sF",
+"text": "Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
