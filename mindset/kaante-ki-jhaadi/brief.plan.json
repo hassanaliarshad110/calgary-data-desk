@@ -1,0 +1,406 @@
+{
+ "brief": {
+  "channel": "news",
+  "title": "Every Tomorrow Waters the Thornbush (Rumi, Masnavi Book II)",
+  "script": "Dawn desert road, a man plants a thornbush in the middle of the road, travellers with torn cloaks, governor points, calendar time-lapse with sun rising and setting, the bush grows huge while an old digger with a spade bends, quote card, modern phone with an email draft growing, thorns with habit labels, a watering can pours onto the bush, a hand pulls up a seedling at sunrise, checklist, comment bubble"
+ },
+ "channel": "news",
+ "matched_terms": [
+  "barrier",
+  "bends",
+  "book",
+  "bubble",
+  "bush",
+  "calendar",
+  "can",
+  "car",
+  "card",
+  "checklist",
+  "cloaks",
+  "comment",
+  "cone",
+  "dawn",
+  "desert",
+  "digger",
+  "draft",
+  "email",
+  "every",
+  "governor",
+  "growing",
+  "grows",
+  "habit",
+  "hand",
+  "huge",
+  "labels",
+  "lapse",
+  "man",
+  "masnavi",
+  "middle",
+  "modern",
+  "old",
+  "phone",
+  "plants",
+  "points",
+  "pours",
+  "pulls",
+  "quote",
+  "rising",
+  "road",
+  "rumi",
+  "seedling",
+  "setting",
+  "spade",
+  "street",
+  "sun",
+  "sunrise",
+  "thornbush",
+  "thorns",
+  "time",
+  "tomorrow",
+  "torn",
+  "travellers",
+  "watering",
+  "waters"
+ ],
+ "slots": {
+  "characters": [
+   {
+    "id": "CHR-001",
+    "name": "Daniel Okafor (News anchor; in Susuman: TV anchor reporting sightings of a golden mystery hero)",
+    "score": 8.5,
+    "path": "engine/chars.js#CAST.daniel",
+    "usage": "drawChar(CAST.daniel, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   },
+   {
+    "id": "CHR-002",
+    "name": "Amara Singh (News co-anchor / reporter; in Susuman: the TV field reporter)",
+    "score": 6.5,
+    "path": "engine/chars.js#CAST.amara",
+    "usage": "drawChar(CAST.amara, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   },
+   {
+    "id": "CHR-007",
+    "name": "Zahra (Explainer host; in Susuman: Zahra Miss, Qasim's school teacher)",
+    "score": 5.0,
+    "path": "engine/chars.js#CAST.zahra",
+    "usage": "drawChar(CAST.zahra, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   }
+  ],
+  "motions": [
+   {
+    "id": "MOV-027",
+    "name": "Motion: holdPhone",
+    "score": 7.0,
+    "path": "engine/chars.js#MOVES.holdPhone",
+    "usage": "MOVES.holdPhone(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-025",
+    "name": "Motion: scared",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.scared",
+    "usage": "MOVES.scared(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-026",
+    "name": "Motion: holdHead",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.holdHead",
+    "usage": "MOVES.holdHead(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-008",
+    "name": "Motion: talk",
+    "score": 4.5,
+    "path": "engine/chars.js#MOVES.talk",
+    "usage": "MOVES.talk(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-031",
+    "name": "Motion: present",
+    "score": 4.5,
+    "path": "engine/chars.js#MOVES.present",
+    "usage": "MOVES.present(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   }
+  ],
+  "environments": [
+   {
+    "id": "ENV-008",
+    "name": "Environment: newsroom",
+    "score": 6.5,
+    "path": "engine/sets.js#SETS.newsroom",
+    "usage": "drawSet('newsroom', t, cam)",
+    "attribution": false
+   },
+   {
+    "id": "3DS-001",
+    "name": "Realistic 3D downtown Calgary (OpenStreetMap buildings, river, parks, LRT, Plus 15 footbridges)",
+    "score": 6.0,
+    "path": "engine/city3d.js",
+    "usage": "await City3D.init(); composite(City3D.render(CAM3D.orbit(t), {p15glow:1}), 0,0,1920,1080)",
+    "attribution": true
+   },
+   {
+    "id": "ENV-003",
+    "name": "Environment: city street",
+    "score": 5.0,
+    "path": "engine/sets.js#SETS.city_street",
+    "usage": "drawSet('city_street', t, cam)",
+    "attribution": false
+   }
+  ],
+  "props": [
+   {
+    "id": "PRP-006",
+    "name": "Prop: schoolDesk",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.schoolDesk",
+    "usage": "PROPS.schoolDesk(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-009",
+    "name": "Prop: bookshelf",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.bookshelf",
+    "usage": "PROPS.bookshelf(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-011",
+    "name": "Prop: lamp",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.lamp",
+    "usage": "PROPS.lamp(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-012",
+    "name": "Prop: plant",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.plant",
+    "usage": "PROPS.plant(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-013",
+    "name": "Prop: clock",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.clock",
+    "usage": "PROPS.clock(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-017",
+    "name": "Prop: phone",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.phone",
+    "usage": "PROPS.phone(x, y, scale, ...)",
+    "attribution": false
+   }
+  ],
+  "vfx": [],
+  "graphics": [
+   {
+    "id": "GFX-018",
+    "name": "Graphic: titleCard",
+    "score": 7.0,
+    "path": "engine/graphics.js#GFX.titleCard",
+    "usage": "GFX.titleCard(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-024",
+    "name": "Graphic: endCard",
+    "score": 7.0,
+    "path": "engine/graphics.js#GFX.endCard",
+    "usage": "GFX.endCard(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-011",
+    "name": "Graphic: lowerThird",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.lowerThird",
+    "usage": "GFX.lowerThird(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-012",
+    "name": "Graphic: breakingBanner",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.breakingBanner",
+    "usage": "GFX.breakingBanner(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-013",
+    "name": "Graphic: ticker",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.ticker",
+    "usage": "GFX.ticker(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-014",
+    "name": "Graphic: clockBug",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.clockBug",
+    "usage": "GFX.clockBug(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-015",
+    "name": "Graphic: liveBug",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.liveBug",
+    "usage": "GFX.liveBug(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-017",
+    "name": "Graphic: sting",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.sting",
+    "usage": "GFX.sting(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   }
+  ],
+  "maps_data": [
+   {
+    "id": "GEO-001",
+    "name": "ne_110m_admin_0_countries.geojson",
+    "score": 4.5,
+    "path": "acquired/geo/naturalearth/ne_110m_admin_0_countries.geojson",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": false
+   },
+   {
+    "id": "GEO-002",
+    "name": "ne_50m_admin_0_countries.geojson",
+    "score": 4.5,
+    "path": "acquired/geo/naturalearth/ne_50m_admin_0_countries.geojson",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": false
+   },
+   {
+    "id": "GEO-003",
+    "name": "ne_50m_admin_1_states_provinces.geojson",
+    "score": 4.5,
+    "path": "acquired/geo/naturalearth/ne_50m_admin_1_states_provinces.geojson",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": false
+   }
+  ],
+  "camera": [
+   {
+    "id": "CAM-009",
+    "name": "Camera preset: handheld",
+    "score": 5.0,
+    "path": "engine/core.js#CAM.handheld",
+    "usage": "const cam = CAM.handheld(...); drawSet(name, t, cam)",
+    "attribution": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "TRN-013",
+    "name": "Transition: newsSwoosh",
+    "score": 4.5,
+    "path": "engine/core.js#TRANS.newsSwoosh",
+    "usage": "transition('newsSwoosh', t, t0, dur, drawA, drawB)",
+    "attribution": false
+   }
+  ],
+  "music": [
+   {
+    "id": "MUS-002",
+    "name": "Music: news bed 120bpm",
+    "score": 4.5,
+    "path": "assets/audio/music/news_bed_120bpm.wav",
+    "usage": "from audio import *; M.add(news_bed_120bpm(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "ACM-002",
+    "name": "Hitman.mp3",
+    "score": 4.5,
+    "path": "acquired/audio/music_ccby/Hitman.mp3",
+    "usage": "Music bed. Credit in description: \"Hitman Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\"",
+    "attribution": true
+   }
+  ],
+  "sfx": [
+   {
+    "id": "SFX-027",
+    "name": "Sfx: cartoon run",
+    "score": 5.0,
+    "path": "assets/audio/sfx/cartoon_run.wav",
+    "usage": "from audio import *; M.add(cartoon_run(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "SFX-002",
+    "name": "Sfx: swoosh news",
+    "score": 4.5,
+    "path": "assets/audio/sfx/swoosh_news.wav",
+    "usage": "from audio import *; M.add(swoosh_news(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "SFX-021",
+    "name": "Sfx: ticker blip",
+    "score": 4.5,
+    "path": "assets/audio/sfx/ticker_blip.wav",
+    "usage": "from audio import *; M.add(ticker_blip(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "SFX-030",
+    "name": "Sfx: news sting",
+    "score": 4.5,
+    "path": "assets/audio/sfx/news_sting.wav",
+    "usage": "from audio import *; M.add(news_sting(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "AMB-006",
+    "name": "Ambience: newsroom",
+    "score": 4.5,
+    "path": "assets/audio/ambience/newsroom.wav",
+    "usage": "from audio import *; M.add(newsroom(), at, gain)  (or the WAV file)",
+    "attribution": false
+   }
+  ],
+  "fonts": [
+   {
+    "id": "FNT-002",
+    "name": "Oswald[wght].ttf",
+    "score": 6.0,
+    "path": "acquired/fonts/oswald/Oswald[wght].ttf",
+    "usage": "Add @font-face, use in text()",
+    "attribution": false
+   },
+   {
+    "id": "FNT-003",
+    "name": "BebasNeue-Regular.ttf",
+    "score": 6.0,
+    "path": "acquired/fonts/bebasneue/BebasNeue-Regular.ttf",
+    "usage": "Add @font-face, use in text()",
+    "attribution": false
+   }
+  ]
+ },
+ "licence_notes": [
+  "3DS-001 Realistic 3D downtown Calgary (OpenStreetMap buildings, river, parks, LRT, Plus 15 footbridges): Code original; map data ODbL (credit \"\u00a9 OpenStreetMap contributors\")",
+  "ACM-002 Hitman.mp3: CC BY 4.0 - credit \"Kevin MacLeod (incompetech.com)\""
+ ]
+}
