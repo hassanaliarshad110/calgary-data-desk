@@ -3,7 +3,8 @@
    Load as an ES module from an episode page served over local HTTP (render.py starts the server), with an importmap:
      "three": "../../lib3d/vendor/three/build/three.module.js", "three/addons/": "../../lib3d/vendor/three/jsm/"
    Pieces: makeStage (renderer + bloom + grade), skyDome, stars, envFromSky, terrain, dome, minaret, archWall, arcade, tiledFloor,
-           lantern, lightShaft, godRays, holyLight3D, silhouette, bookshelf, library, scroll, particles, cityscape, shrine, camKeys.
+           lantern, lightShaft, godRays, holyLight3D, silhouette, bookshelf, library, scroll, particles, cityscape, shrine, camKeys
+           (+ later episodes' pieces, listed in README; ep49: graveyard, qubba, cityWall, turbans, lightProcession).
    Rules: holy personalities appear ONLY as holyLight3D (never a figure); everyone else only as silhouette() (featureless, dark). */
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -730,5 +731,83 @@ export function bier({ l = 2.4, w = .8 } = {}) {
   const top = new THREE.Mesh(new THREE.CylinderGeometry(w * .5, w * .5, l, 16, 1, false, 0, Math.PI), cloth.material); top.rotation.z = Math.PI / 2; top.rotation.y = Math.PI / 2; top.rotation.x = 0; top.position.y = .22; top.scale.set(1, 1, .5); g.add(top);
   const trim = new THREE.Mesh(new THREE.BoxGeometry(w + .04, .06, l + .04), MAT.gold()); trim.position.y = -.2; g.add(trim);
   [-1, 1].forEach(s => { const pole = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, l + 1.6, 6), wood); pole.rotation.x = Math.PI / 2; pole.position.set(s * (w / 2 + .05), -.25, 0); g.add(pole); });
+  return g;
+}
+
+// ---------- ep49 (Bab al-Saghir, Damascus): graveyard, qubba, cityWall, turbans, lightProcession ----------
+// an old Muslim cemetery: rows of weathered upright headstones (rounded tops) and low raised cenotaphs, as two InstancedMeshes,
+// on a dusty ground; paths are kept free by clear: [[x, z, r], ...] and lanes: [[x, halfWidth], ...] (strips along z). Origin ground centre.
+export function graveyard({ w = 80, d = 120, n = 900, seed = 49, clear = [], lanes = [], tint = '#c9bca4' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const stoneM = new THREE.MeshStandardMaterial({ color: tint, roughness: .95 });
+  const shp = new THREE.Shape(); shp.moveTo(-.22, 0); shp.lineTo(-.22, .55); shp.quadraticCurveTo(-.22, .8, 0, .82); shp.quadraticCurveTo(.22, .8, .22, .55); shp.lineTo(.22, 0); shp.closePath();
+  const head = new THREE.ExtrudeGeometry(shp, { depth: .1, bevelEnabled: false, curveSegments: 6 }); head.translate(0, 0, -.05);
+  const box = new THREE.BoxGeometry(.7, .32, 1.8); box.translate(0, .16, 0);
+  const cen = new THREE.BoxGeometry(.5, .14, 1.6); cen.translate(0, .39, 0); const tomb = mergeGeometries([box, cen]);
+  const hs = new THREE.InstancedMesh(head, stoneM, n), tb = new THREE.InstancedMesh(tomb, stoneM, Math.round(n * .6));
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), C = new THREE.Color(); let ih = 0, it = 0;
+  const free = (x, z) => !clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr) && !lanes.some(([lx, hw]) => Math.abs(x - lx) < hw);
+  const rows = Math.round(d / 2.6), cols = Math.round(w / 1.5), keep = Math.min(.9, n / (rows * cols));   // spread n stones over the whole field
+  for (let i = 0; i < rows && ih < n; i++) for (let j = 0; j < cols && ih < n; j++) {
+    if (r() > keep) continue; const x = -w / 2 + (j + .5) * w / cols + (r() - .5) * .4, z = -d / 2 + (i + .5) * d / rows + (r() - .5) * .5; if (!free(x, z)) continue;
+    const s = .8 + r() * .6; E.set((r() - .5) * .12, (r() - .5) * .2, (r() - .5) * .14); Q.setFromEuler(E);
+    M.compose(new THREE.Vector3(x, 0, z - .95), Q, new THREE.Vector3(s, s * (.8 + r() * .6), s)); hs.setMatrixAt(ih, M); hs.setColorAt(ih, C.set(tint).offsetHSL(0, (r() - .5) * .05, (r() - .5) * .18)); ih++;
+    if (r() < .62 && it < tb.count) { Q.setFromEuler(E.set(0, (r() - .5) * .06, 0)); M.compose(new THREE.Vector3(x, 0, z), Q, new THREE.Vector3(.9 + r() * .2, .7 + r() * .6, .9 + r() * .2)); tb.setMatrixAt(it, M); tb.setColorAt(it, C.set(tint).offsetHSL(0, 0, (r() - .5) * .2)); it++; } }
+  hs.count = ih; tb.count = it; g.add(hs, tb);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w * 3, d * 2), new THREE.MeshStandardMaterial({ map: canvasTex(512, 512, (c, W, H) => { c.fillStyle = '#8a7a60'; c.fillRect(0, 0, W, H); const q = rng(seed + 1);
+    for (let i = 0; i < 2600; i++) { const v = q() < .5 ? 0 : 1; c.fillStyle = `rgba(${v ? 196 : 70},${v ? 176 : 58},${v ? 140 : 40},${q() * .18})`; c.fillRect(q() * W, q() * H, 2 + q() * 9, 2 + q() * 9); } }, { repeat: [8, 8] }), roughness: 1 }));
+  fl.rotation.x = -Math.PI / 2; g.add(fl); g.userData.counts = [ih, it]; return g;
+}
+// a small domed tomb (qubba / maqam): white stone cube, arched door with green-lit interior, drum and a plain or green dome. Origin at the base.
+export function qubba({ s = 5, domeCol = '#2f7a4e', gold = false, doorGlow = '#9cffb8', seed = 1 } = {}) {
+  const g = new THREE.Group(); const ws = whiteStone();
+  const cube = new THREE.Mesh(new THREE.BoxGeometry(s, s * .8, s), ws); cube.position.y = s * .4; g.add(cube);
+  const door = archWall({ w: s * .7, h: s * .7, aw: s * .34, ah: s * .56, depth: .3, mat: ws, trim: MAT.tile({ base: '#1d6a4a', repeat: [3, 1] }) }); door.position.set(0, 0, s / 2 + .1); g.add(door);
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(s * .34, s * .56), new THREE.MeshBasicMaterial({ color: new THREE.Color(doorGlow).multiplyScalar(.75) })); glow.position.set(0, s * .28, s / 2 - .02); g.add(glow);
+  const dm = dome({ r: s * .42, h: s * .5, drumH: s * .22, onion: 1.02, ribs: 0, windows: 6, finial: true,
+    mat: gold ? MAT.gold() : new THREE.MeshStandardMaterial({ color: domeCol, roughness: .45, metalness: .15 }), drumMat: ws }); dm.position.y = s * .8; g.add(dm);
+  g.userData = { door: glow, dome: dm }; return g;
+}
+// an old city wall with a small arched gate at x=0 flanked by two square towers, crenellations along the top; wall runs along x (face +z). Origin ground at the gate.
+export function cityWall({ len = 120, h = 11, gateW = 4.2, gateH = 6.4, towerW = 7, towerH = 15, depth = 3, seed = 2, mat = null } = {}) {
+  const g = new THREE.Group(); const m = mat || stoneMat('#cbb894'); const r = rng(seed);
+  const gw = archWall({ w: gateW + 6, h, aw: gateW, ah: gateH, depth, mat: m }); g.add(gw);
+  const sideL = (len - gateW - 6) / 2;
+  [-1, 1].forEach(sx => { const wl = new THREE.Mesh(new THREE.BoxGeometry(sideL, h, depth), m); wl.position.set(sx * (gateW / 2 + 3 + sideL / 2), h / 2, 0); g.add(wl);
+    const tw = new THREE.Mesh(new THREE.BoxGeometry(towerW, towerH, depth + 3), m); tw.position.set(sx * (gateW / 2 + 3 + towerW / 2), towerH / 2, .8); g.add(tw);
+    const tw2 = new THREE.Mesh(new THREE.BoxGeometry(towerW, towerH * .85, depth + 3), m); tw2.position.set(sx * (len * .38), towerH * .85 / 2, .8); g.add(tw2); });
+  const nm = Math.round(len / 1.6); const mer = new THREE.InstancedMesh(new THREE.BoxGeometry(.9, 1.2, depth * .9), m, nm + 40); const M = new THREE.Matrix4(); let k = 0;
+  for (let i = 0; i < nm; i++) { const x = -len / 2 + (i + .5) * len / nm; const nearT = [gateW / 2 + 3 + towerW / 2, len * .38].some(tx => Math.abs(Math.abs(x) - tx) < towerW / 2); const y = (nearT ? towerH * (Math.abs(Math.abs(x) - len * .38) < towerW / 2 ? .85 : 1) : h) + .6;
+    M.makeTranslation(x, y, nearT ? .8 : 0); mer.setMatrixAt(k++, M); }
+  mer.count = k; g.add(mer);
+  const lintel = new THREE.Mesh(new THREE.BoxGeometry(gateW + 1.2, .5, depth + .3), MAT.tile({ base: '#1d5a4a', repeat: [3, 1] })); lintel.position.set(0, gateH + .6, 0); g.add(lintel);
+  return g;
+}
+// sixteen (n) small turbans in rows on a green-draped platform (symbols of the martyrs' heads; objects, never people).
+// userData.light(u): 0..1 lights them one by one with a soft glow; origin platform centre.
+export function turbans({ n = 16, cols = 8, gap = .42, s = .17, seed = 16 } = {}) {
+  const g = new THREE.Group(); const rows = Math.ceil(n / cols); // NB: inside a zarih, place the platform just above its green cover (y ≈ .45 h)
+  const plat = new THREE.Mesh(new THREE.BoxGeometry(cols * gap + .3, .14, rows * gap + .3), new THREE.MeshStandardMaterial({ color: '#0f5a34', roughness: .85, emissive: '#06301a', emissiveIntensity: .5 })); plat.position.y = .07; g.add(plat);
+  const items = []; const r = rng(seed);
+  for (let i = 0; i < n; i++) { const c = i % cols, rw = Math.floor(i / cols);
+    const t = new THREE.Group(); const white = r() < .5;
+    const m = new THREE.MeshStandardMaterial({ color: white ? '#f4f0e6' : '#1e6a3e', roughness: .7, emissive: '#ffd890', emissiveIntensity: 0 });
+    for (let k = 0; k < 3; k++) { const tor = new THREE.Mesh(new THREE.TorusGeometry(s * (1 - k * .18), s * .34, 8, 20), m); tor.rotation.x = Math.PI / 2; tor.rotation.z = k * .6; tor.position.y = s * (.3 + k * .42); t.add(tor); }
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(s * .62, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), m); cap.position.y = s * 1.05; t.add(cap);
+    t.position.set((c - (cols - 1) / 2) * gap, .14, (rw - (rows - 1) / 2) * gap); g.add(t);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,236,190,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.setScalar(s * 3.6); halo.position.copy(t.position); halo.position.y += s * .8; g.add(halo);
+    items.push({ m, halo }); }
+  g.userData.light = u => items.forEach((o, i) => { const k = clamp(u * n - i); o.m.emissiveIntensity = .45 * k; o.halo.material.opacity = .22 * k; });
+  g.userData.light(0); return g;
+}
+// a procession of soft lights (a holy family shown ONLY as light): n glowing orbs on a line along -z with a gentle sway; userData.update(t) moves them at v units/s.
+export function lightProcession({ n = 9, spacing = 3.2, v = 2.2, size = 2.4, color = 'rgba(255,240,205,1)', seed = 61 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const O = [];
+  for (let i = 0; i < n; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex(color), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .9 }));
+    const k = .7 + r() * .5; sp.scale.setScalar(size * k); g.add(sp); O.push({ sp, z: -i * spacing, x: (r() - .5) * .8, ph: r() * 6, k }); }
+  const motes = particles({ n: 220, box: [3, 3, n * spacing], center: [0, 1.6, -n * spacing / 2], color: '#fff0c0', size: 2, speed: .8, seed }); g.add(motes);
+  const L = new THREE.PointLight('#ffe6b8', 20, 26, 1.6); g.add(L);
+  g.userData.update = t => { O.forEach(o => { o.sp.position.set(o.x + Math.sin(t * .9 + o.ph) * .15, 1.4 + Math.sin(t * 2 + o.ph) * .08, o.z - v * t); o.sp.material.opacity = .8 + .15 * Math.sin(t * 3 + o.ph); });
+    motes.position.z = -v * t; motes.userData.update(t); L.position.set(0, 2, -v * t - n * spacing / 2); };
   return g;
 }
