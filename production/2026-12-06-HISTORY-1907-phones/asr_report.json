@@ -1,0 +1,280 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "mean_acc": 0.957
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh seven, Calgary got word of a deal for government phones.",
+    "said": "On this day in nineteen oh seven, Calgary got word of a deal for government phones.",
+    "heard": "On this day in 1907, Calgary got word of a deal for government phones.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.568,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and nineteen years ago today, the Edmonton Daily Bulletin reported it.",
+    "said": "A hundred and nineteen years ago today, the Edmuntn Daily Bulletin reported it.",
+    "heard": "119 years ago today, the Edmonton Daily Bulletin reported it.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.923
+     }
+    ],
+    "dur": 5.611,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The province would run its own telephone system on the city's streets.",
+    "said": "The province would run its own telephone system on the city's streets.",
+    "heard": "The province would run its own telephone system on the city streets.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.245,
+    "input_lufs": -23.3,
+    "flow_fixed": [
+     {
+      "after": "system",
+      "before": "on",
+      "at": 2.81,
+      "was": 0.21,
+      "words": [
+       [
+        "system",
+        2.18,
+        2.72
+       ],
+       [
+        "on",
+        2.72,
+        3.22
+       ],
+       [
+        "the",
+        3.22,
+        3.36
+       ],
+       [
+        "city",
+        3.36,
+        3.64
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Thirty dollars for a business. Fifteen for a house phone.",
+    "said": "Thirty dollars for a business. Fifteen for a house phone.",
+    "heard": "$30 for a business, $15 for a house phone.",
+    "acc": 0.9,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.9
+     }
+    ],
+    "dur": 4.055,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "And downtown, the minister wanted the wires underground, not on poles.",
+    "said": "And downtown, the minister wanted the wires underground, not on poles.",
+    "heard": "In downtown, the minister wanted the wires underground, not on poles.",
+    "acc": 0.909,
+    "mismatches": [
+     "and->in"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.909
+     }
+    ],
+    "dur": 5.099,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "In nineteen oh eight, the province bought Bell's Alberta lines.",
+    "said": "In nineteen oh eight, the province bought Bell's Alberta lines.",
+    "heard": "In 1908, the province bought Bell's Alberta lines.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.224,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Its nineteen oh nine automatic exchange in Inglewood still stands on Ninth Avenue.",
+    "said": "Its nineteen oh nine automatic exchange in Inglewood still stands on Ninth Avenue.",
+    "heard": "It's 1909. Automatic exchange in Inglewood still stands on 9th Avenue.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.771,
+    "input_lufs": -23.3,
+    "flow_fixed": [
+     {
+      "after": "nine",
+      "before": "automatic",
+      "at": 1.53,
+      "was": 0.42,
+      "words": [
+       [
+        "oh",
+        0.36,
+        1.24
+       ],
+       [
+        "nine",
+        0.36,
+        1.24
+       ],
+       [
+        "automatic",
+        2.06,
+        2.46
+       ],
+       [
+        "exchange",
+        2.46,
+        3.14
+       ]
+      ]
+     },
+     {
+      "after": "in",
+      "before": "inglewood",
+      "at": 4.1,
+      "was": 0.35,
+      "words": [
+       [
+        "in",
+        3.14,
+        3.52
+       ],
+       [
+        "inglewood",
+        3.52,
+        4.12
+       ],
+       [
+        "still",
+        4.12,
+        4.7
+       ],
+       [
+        "stands",
+        4.7,
+        5.16
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Would you have paid fifteen dollars for a house phone? Yes or no?",
+    "said": "Would you have paid fifteen dollars for a house phone? Yes or no?",
+    "heard": "Would you have paid $15 for a house phone, yes or no?",
+    "acc": 0.923,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 0.923
+     },
+     {
+      "speed": 0.908,
+      "acc": 0.923
+     },
+     {
+      "speed": 0.838,
+      "acc": 0.923
+     }
+    ],
+    "dur": 4.773,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

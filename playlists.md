@@ -128,6 +128,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-06 · On this day in Calgary, 1907: a paper reported Calgary's deal for government phones · (scheduled for 11:00 Calgary time, not published yet)
 - [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · Facebook: [reel](https://facebook.com/reel/1127107636835031) · Instagram: [reel](https://www.instagram.com/reel/DgkySqDhECv/)
 - [ ] 2026-12-04 · On this day in Calgary, 1905: one big flood could have swept this bridge away · Facebook: [reel](https://facebook.com/reel/1752130676329778) · Instagram: [reel](https://www.instagram.com/reel/DgiNNa9BMKx/)
 - [ ] 2026-12-03 · On this day in Calgary, 1908: a Calgary newspaper was reported banned from the mail · Facebook: [reel](https://facebook.com/reel/1223303186943462) · Instagram: [reel](https://www.instagram.com/reel/Dgfoif7hhtk/)

@@ -47,6 +47,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Gaelic | GAL-ik | Scottish Gaelic is said GAL-ik |
 | Herb | HURB | Herb Armstrong, first UCalgary president; Kokoro dropped the h (QC Dec 1, 2026) |
 | Hidy | HY-dee | Hidy and Howdy, 1988 Olympic mascots; test heard 'Heide' |
+| Inglewood | ING-gul-wood | Calgary community; Dec 6, 2026: Kokoro's default stressed the second syllable, heard as 'Inglooood' in the On This Day narration; now IPA ˈɪŋɡəlwʊd |
 | Inarritu | in-YAR-ih-too | same, without accents |
 | Ingels | ING-ulz | Bjarke Ingels; test lost the word |
 | Iyarhe | ee-YAH-hay | same, without accents |
@@ -105,7 +106,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 
 Tested on the studio-probe lane on Nov 27, 2026 (Kokoro af_heart, listen-back check). No fix needed; leave them out of the voice list unless a future check flags one.
 
-Abbeydale, Acadia, Airdrie, Ang Lee, Assiniboine, Bearspaw, Beddington, Bonavista, Bridlewood, Britannia, Calatrava, Cambrian, Canmore, Cantonese, Carrington, Carthy, Chaparral, Chestermere, Clamato, Connaught, Cougar Ridge, Crowchild, cul-de-sac, Currie Barracks, Dalhousie, Dashmesh, Devonian, DiCaprio, Diefenbaker, Diefenbunker, Douglasdale, Eau Claire, Edworthy, Erlton, Falconridge, Fortress Mountain, Glamorgan, Glenbow, Glenmore, Gondek, Gurdwara, Gyllenhaal, Haysboro, Heath Ledger, Hextall, Hillhurst, Hogmanay, Howdy, Inglewood, Jann Arden, Kainai, Kensington, Khalsa, Kincora, Mahogany, Marlborough, Martindale, McKenzie Towne, McMahon, Midnapore, Millican, Montgomery, Nenshi, Niitsitapi, Notre Dame, Ogden, Orser, Paskapoo, Penbrooke, Penhold, Punjabi, Ralph Klein, Ramsay, Renfrew, Rouleau, Roxboro, Rundle, Saddledome, Sarcee, Savanna, Scarboro, Seton, Shaughnessy, Sikh, Siksika, Silverado, Springbank, Spruce Meadows, Stoney Nakoda, Strathcona, Tagalog, Taradale, Tegan and Sara Quin, Thorncliffe, Tuscany, Tuxedo, Vaisakhi, Walden, Weaselhead, Werklund, Windermere, WinSport.
+Abbeydale, Acadia, Airdrie, Ang Lee, Assiniboine, Bearspaw, Beddington, Bonavista, Bridlewood, Britannia, Calatrava, Cambrian, Canmore, Cantonese, Carrington, Carthy, Chaparral, Chestermere, Clamato, Connaught, Cougar Ridge, Crowchild, cul-de-sac, Currie Barracks, Dalhousie, Dashmesh, Devonian, DiCaprio, Diefenbaker, Diefenbunker, Douglasdale, Eau Claire, Edworthy, Erlton, Falconridge, Fortress Mountain, Glamorgan, Glenbow, Glenmore, Gondek, Gurdwara, Gyllenhaal, Haysboro, Heath Ledger, Hextall, Hillhurst, Hogmanay, Howdy, Jann Arden, Kainai, Kensington, Khalsa, Kincora, Mahogany, Marlborough, Martindale, McKenzie Towne, McMahon, Midnapore, Millican, Montgomery, Nenshi, Niitsitapi, Notre Dame, Ogden, Orser, Paskapoo, Penbrooke, Penhold, Punjabi, Ralph Klein, Ramsay, Renfrew, Rouleau, Roxboro, Rundle, Saddledome, Sarcee, Savanna, Scarboro, Seton, Shaughnessy, Sikh, Siksika, Silverado, Springbank, Spruce Meadows, Stoney Nakoda, Strathcona, Tagalog, Taradale, Tegan and Sara Quin, Thorncliffe, Tuscany, Tuxedo, Vaisakhi, Walden, Weaselhead, Werklund, Windermere, WinSport.
 
 ## Reference only (103 words)
 

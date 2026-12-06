@@ -7803,5 +7803,108 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1907: a paper reported Calgary's deal for government phones",
+  "topic_used": "Edmonton Daily Bulletin, Fri Dec 6, 1907, p. 1, col. 3, 'TELEPHONES FOR CALGARY' (Bulletin Special, Calgary, Dec. 6): the minister of public works (Hon. W. H. Cushing) and the city reached an agreement letting the province use Calgary's streets for a government telephone system; rates $30 for business houses, $15 for house telephones; he would have the lines underground in the central portion of the city. Background: the province bought Bell's Alberta lines in 1908; its 1909 automatic exchange at 1311 9 Ave SE in Inglewood still stands (Provincial Historic Resource, 2009).",
+  "changed_from_calendar": null,
+  "paper": "The Edmonton Daily Bulletin (Edmonton, Alta., daily), Vol. V No. 286",
+  "page": 1,
+  "year": 1907,
+  "issue_date": "1907-12-06",
+  "archive_id": "EDH_1907120601",
+  "scan_shown": "real page images: page-1 masthead strip with the date line (cropped above every headline), column-3 article (column 3 only; the column-5 mine-tragedy headline is outside both crops)",
+  "sources": [
+   "https://archive.org/details/EDH_1907120601",
+   "https://archive.org/metadata/EDH_1907120601",
+   "https://archive.org/download/EDH_1907120601/page/n0_w2400.jpg",
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=12409&pid=0",
+   "https://hermis.alberta.ca/ARHP/Details.aspx?DeptID=1&ObjectID=4665-0733",
+   "https://albertashistoricplaces.com/2012/06/07/inglewood-telephone-exchange-calgary/",
+   "https://en.wikipedia.org/wiki/Alberta_Government_Telephones"
+  ],
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-06-HISTORY.md",
+   "note": "R1 (audits/2026-12-06-HISTORY-round1.md): line 0/hook dated the deal to Dec 6 (meeting was 'yesterday', agreement still to go to council) and the underground key line read as done and citywide; caption stated it as fact (fixed: 'got word of a deal', 'Calgary's government phone deal: $15 for a house phone', 'MINISTER WANTED DOWNTOWN WIRES UNDERGROUND', HIS PLAN label, caption attributed). R2 (-round2.md): only the first-comment link text did not match the page (fixed). R3: APPROVED."
+  },
+  "stories_dropped": [
+   "1900 and 1901 Dec 6 issues: years used Nov 29 and Dec 5",
+   "1902, 1903: no Dec 6 issue (Dec 7, 1903 Bulletin: Bell long-distance line Calgary-Edmonton about to be connected; kept as backup)",
+   "1904 Dec 6 Bulletin: CPR tourist cars east from Calgary (weak)",
+   "1905: year used Dec 4",
+   "1906 Dec 6 Bulletin: tender for the Calgary Normal School's plumbing (Normal School was the Dec 2 Origins subject)"
+  ],
+  "backups": [
+   "Edmonton Bulletin 1903-12-07: Bell long-distance line between Calgary and Edmonton to be connected 'some time next week'",
+   "Calgary Eye Opener 1913-12-06 (not read)",
+   "Edmonton Bulletin 1904-12-06: tourist cars east from Calgary"
+  ],
+  "no_repeat_note": "Tomorrow's flagship (Dec 7) is about Inglewood; today's reel names Inglewood once as the exchange's location, with no Inglewood hashtag or link (auditors R2/R3: acceptable). The minister (Cushing, also in the Dec 4 bridge episode) is not named in the narration.",
+  "length_s": 44.39,
+  "video_path": "studio-videos/2026-12-06-HISTORY-1907-phones/calgary-on-this-day-2026-12-06.mp4",
+  "thumbnail": "studio-videos/2026-12-06-HISTORY-1907-phones/calgary-on-this-day-2026-12-06-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-06-HISTORY-1907-phones/calgary-on-this-day-2026-12-06.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-06-HISTORY-1907-phones/calgary-on-this-day-2026-12-06-thumb.jpg"
+  },
+  "package": "packages/2026-12-06-HISTORY-1907-phones.md",
+  "scene": "production/2026-12-06-HISTORY-1907-phones/scene.js",
+  "identity": "Storyteller lead (real newspaper scans as torn clippings, sepia film, B&W drawn ringing candlestick phone and telephone poles as the hook) + Civic word highlights on the scan + Explainer rate cards, street cross-section (his plan), dated points, drawn map with Inglewood pin and facade",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (Actions run for commit 31eb345, re-voiced after adding Inglewood to the voice list)",
+   "asr_mean_acc": 0.957,
+   "check_lines": [],
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "pauses_closed_note": "silencedetect on v_2 and v_6: no silence over 0.12 s remains; v_4's 0.40 s pause sits at the comma after 'underground'",
+   "durs": [
+    5.568,
+    5.611,
+    4.245,
+    4.055,
+    5.099,
+    4.224,
+    5.771,
+    4.773
+   ],
+   "lexicon_added": "Inglewood (ˈɪŋɡəlwʊd): first voicing heard 'Inglooood'",
+   "treatment": "vintage band-pass 200-4500 Hz, mid lift, light saturation; new music-box tune in G (3/4), crackle, projector hum, synthesised two-bell telephone ring under the hook and the close; -14.0 LUFS"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; hook drawing moved below the hook text, clock off the title, street section moved below its key line, masthead zoomed to the date line, poles recoloured to show on the desk)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.0,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "200 via studio-probe lane, 2026-12-06 ('Explore Calgary: trip planner, map and ideas')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 456388026,
+    "uuid": "5317171901567290801",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5317171901567290801",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-06T11:00 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the series slot, 11:00 Calgary time: Instagram REEL (showReelOnFeed, isAiGenerated false) + Facebook REEL; no YouTube. The only other Calgary Insight posts today are YouTube-only (10:00 film, 11:00 Short, 14:00 Short), so no Facebook or Instagram post is within 60 minutes."
  }
 ]
