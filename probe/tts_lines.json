@@ -1,10 +1,20 @@
 {
  "v": [
-  "The river through Calgary ends up in Hudson Bay.",
-  "The Bow begins in Banff National Park, fed by a glacier.",
-  "Past Calgary, it joins the Oldman River to form the South Saskatchewan.",
-  "The water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
-  "Then the Nelson River carries it to Hudson Bay.",
-  "Did you know where the Bow goes? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh seven, Calgary got word of a deal for government phones.",
+  "A hundred and nineteen years ago today, the Edmonton Daily Bulletin reported it.",
+  "The province would run its own telephone system on the city's streets.",
+  "Thirty dollars for a business. Fifteen for a house phone.",
+  "And downtown, the minister wanted the wires underground, not on poles.",
+  "In nineteen oh eight, the province bought Bell's Alberta lines.",
+  "Its nineteen oh nine automatic exchange in Inglewood still stands on Ninth Avenue.",
+  "Would you have paid fifteen dollars for a house phone? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
