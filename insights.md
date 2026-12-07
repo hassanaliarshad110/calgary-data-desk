@@ -4,6 +4,136 @@ Newest week at the top. Written by the Monday weekly review (PLAYBOOK section 0b
 
 ---
 
+## Week of Nov 30-Dec 6, 2026 (review run Dec 7, 2026)
+
+**Total: 370,382 views on 37 videos** (Facebook 325,499 · Instagram 44,349 · YouTube 534). Week before (Nov 23-29): 306,753 views on 16 videos, so **+63,629 (+20.7%)**. Without each week's biggest video: 266,612 vs 159,253 (+67%), so the lift is broad, not one viral post. Median video: **3,709 views** (last week 6,498): many more posts went out (seven On This Day episodes, four Origins parts, a six-part electoral map series), and most of the extra posts were small. Median Instagram 3-second skip: **50.4%** (last week 46.8%). Instagram + YouTube shares: 264 (last week 412, when the boundary film alone had 237); Instagram saves: 143 (last week 205). Facebook +23%, Instagram +6%; Facebook is 88% of all views.
+
+How this was measured: per post from Metricool on Dec 7 (Facebook Reels FBRE02/05/10/11/13/07/08, Instagram Reels IGRE02/03/23/11/24/27/28/30/21/12/07, YouTube YTVP02/17/06/08/09/11/12 published in range), lifetime counts, matched to log.json by caption first line and post time, worked out in Python (`performance/2026-12-07-weekly/`: data.py, analyze.py, analysis.txt). Metricool's timestamps run 6 h ahead of Calgary time. Facebook gives no reach (0), shares or saves per reel. "Avg watch" is weighted by views over every platform. *Comments: Instagram (minus our own first-comment link) + YouTube. YouTube posts after Dec 4 17:06 are not yet in Metricool (shown as –). The high-speed train news reel has no Facebook row in Metricool (Instagram and YouTube only). † = not in the studio log (posted by Hassan or another task: the downtown time lapse, the electoral map series, the police study update, the Calgary vs Edmonton film); included in totals.
+
+### Per video (sorted by total views)
+
+| Video | Slot | Topic | Hook type | Length | First post (Calgary) | Total | FB | IG | YT | Avg watch (all) | IG 3-s skip | Shares | IG saves | Comments* | IG shares per 1k reached | Link page |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| The Bow ends up in Hudson Bay | PM | places | place with a twist | 23 s | Sat 18:30 | **103,770** | 101,125 | 2,645 | – | 12.9 s | 37.1% | 18 | 14 | 1 | 8.1 | /visit/river/ |
+| Time lapse: this used to be empty prairie † | EXTRA | growth | place was different (map) | ? | Sat 10:07 | **47,286** | 45,853 | 1,433 | – | 25.9 s | 59.1% | 5 | 13 | 0 | 4.2 | none |
+| Big Rock came from Jasper | PM | places | place with a twist | 22 s | Fri 18:30 | **43,788** | 42,416 | 1,372 | – | 9.0 s | 39.7% | 16 | 7 | 3 | 13.6 | /visit/explore/ |
+| Nose Hill was almost a suburb (flagship) | FLAGSHIP | growth | hidden past ('was once') | 53 s | Tue 12:32 | 29,610 | 25,537 | 4,026 | 47 | 19.9 s | 43.8% | 20 | 11 | 3 | 5.9 | /visit/river/ |
+| Calgary's zoo is on an island (flagship) | FLAGSHIP | places | place with a twist | 61 s | Sat 12:31 | 28,939 | 26,188 | 2,751 | – | 20.1 s | 36.6% | 21 | 10 | 1 | 8.7 | /visit/explore/ |
+| Chinook: freezing overnight, mild by breakfast | MOMENT | news | lived-today moment | 32 s | Sun 12:04 | 17,355 | 9,938 | 7,417 | – | 11.1 s | 37.9% | 62 | 17 | 3 | 9.8 | none (moment) |
+| Lake Bonavista used to be prairie | PM | places | hidden past ('was once') | 22 s | Thu 19:45 | 15,364 | 14,279 | 1,026 | 59 | 9.9 s | 41.9% | 1 | 1 | 1 | 1.1 | /communities/lake-bonavista/ |
+| Centre Street Bridge lions aren't the originals | PM | places | myth to break | 24 s | Wed 19:30 | 8,562 | 7,090 | 1,392 | 80 | 9.9 s | 38.7% | 2 | 5 | 2 | 1.6 | /visit/explore/ |
+| Hockey fans named the Red Mile | PM | places | hidden past ('was once') | 24 s | Sun 18:30 | 5,966 | 4,285 | 1,681 | – | 11.1 s | 40.9% | 1 | 1 | 0 | 0.7 | /visit/explore/ |
+| Bridgeland was Germantown | PM | places | hidden past ('was once') | 26 s | Mon 18:30 | 5,947 | 4,959 | 978 | 10 | 8.8 s | 50.0% | 1 | 1 | 1 | 1.2 | /communities/bridgeland-riverside/ |
+| Police and fire chiefs make their case | CIVIC | money and bills | headline | 44 s | Wed 15:06 | 4,400 | 2,966 | 1,424 | 10 | 12.4 s | 35.9% | 17 | 2 | 3 | 14.1 | /?view=citynews |
+| Mission was a French village | PM | places | hidden past ('was once') | 25 s | Tue 19:30 | 4,310 | 2,854 | 1,444 | 12 | 7.8 s | 43.7% | 10 | 9 | 1 | 7.7 | /communities/mission/ |
+| On This Day 1901: tourists passed Calgary by | HISTORY | history | date-led (on this day) | 49 s | Sat 11:09 | 4,297 | 3,821 | 476 | – | 11.8 s | 61.0% | 0 | 1 | 0 | 0.0 | /visit/mountains/ |
+| On This Day 1905: the Louise Bridge | HISTORY | history | date-led (on this day) | 47 s | Fri 11:07 | 4,120 | 3,754 | 366 | – | 12.0 s | 61.1% | 0 | 0 | 0 | 0.0 | /visit/river/ |
+| Remember This: garden on top of a mall | NOSTALGIA | places | nostalgia | 36 s | Thu 14:06 | 4,013 | 2,972 | 921 | 120 | 9.8 s | 53.0% | 4 | 3 | 2 | 4.9 | none |
+| Origins Part 4: U of C's first degree | ORIGINS | history | surprising fact | ? | Sat 10:05 | 3,861 | 2,600 | 1,261 | – | 10.4 s | 50.8% | 12 | 5 | 0 | 10.7 | YouTube film |
+| Today in History Nov 30: a town not even located yet | HISTORY | history | question | 72 s | Mon 11:03 | 3,723 | 3,385 | 338 | – | 14.9 s | 63.6% | 6 | 0 | 0 | 20.7 | / (home) |
+| Origins Part 2: a university that couldn't grant degrees | ORIGINS | history | surprising fact | ? | Thu 10:05 | 3,695 | 1,477 | 2,208 | 10 | 18.4 s | 49.1% | 14 | 15 | 1 | 7.5 | YouTube film |
+| Electoral map Part 5: Calgary is the battleground † | STUDY | news | headline | ? | Sat 15:04 | 3,471 | 2,126 | 1,345 | – | 15.7 s | 43.8% | 4 | 1 | 0 | 3.3 | study page |
+| Christmas tree lot charges nothing | EXTRA | places | place with a twist | 35 s | Mon 20:15 | 3,091 | 1,739 | 1,343 | 9 | 7.8 s | 57.6% | 16 | 6 | 1 | 13.3 | /visit/mountains/ |
+| Scotsman's Hill: the Stampede's free seat (flagship) | FLAGSHIP | places | place with a twist | 58 s | Thu 12:32 | 2,686 | 2,350 | 332 | 4 | 8.9 s | 56.7% | 4 | 1 | 1 | 13.9 | /visit/explore/ |
+| On This Day 1907: government phones | HISTORY | history | date-led (on this day) | 44 s | Sun 11:10 | 2,659 | 2,428 | 231 | – | 10.8 s | 57.8% | 0 | 0 | 0 | 0.0 | /visit/explore/ |
+| Origins Part 3: U of A sold the land | ORIGINS | history | surprising fact | ? | Fri 10:05 | 2,306 | 1,507 | 785 | 14 | 13.7 s | 51.8% | 2 | 0 | 1 | 2.9 | YouTube film |
+| Water restrictions stay a few days longer | CIVIC | news | headline | 34 s | Mon 15:04 | 2,075 | 1,545 | 525 | 5 | 7.9 s | 63.0% | 1 | 1 | 1 | 2.2 | /?view=citynews |
+| On This Day Dec 1: Calgary's lost college name | HISTORY | history | question | 70 s | Tue 11:13 | 1,955 | 1,117 | 838 | – | 12.5 s | 60.6% | 6 | 6 | 0 | 8.3 | / (home) |
+| Origins Part 1: promised south of the river | ORIGINS | history | surprising fact | ? | Wed 10:10 | 1,856 | 1,331 | 516 | 9 | 12.2 s | 62.0% | 0 | 1 | 1 | 0.0 | YouTube film |
+| Electoral map Part 1: one of them is yours † | STUDY | news | you/your line | ? | Tue 18:30 | 1,849 | 1,438 | 405 | 6 | 12.3 s | 47.2% | 0 | 0 | 0 | 0.0 | study page |
+| High-speed train: Alberta asks for proposals | CIVIC | news | question | 39 s | Fri 17:05 | 1,754 | – | 1,739 | 15 | 12.5 s | 44.4% | 12 | 3 | 3 | 8.1 | /news/<rail> |
+| Electoral map Part 3: how much is your vote worth † | STUDY | news | you/your line | ? | Thu 18:30 | 1,622 | 766 | 848 | 8 | 16.4 s | 42.4% | 0 | 3 | 0 | 0.0 | study page |
+| Police response time: study update † | STUDY | money and bills | question | ? | Fri 16:02 | 1,537 | 259 | 1,267 | 11 | 18.3 s | 44.0% | 8 | 3 | 2 | 7.2 | /studies/calgary-police/ |
+| On This Day 1908: Eye Opener banned from the mail | HISTORY | history | date-led (on this day) | 40 s | Thu 11:09 | 1,253 | 954 | 299 | – | 8.8 s | 73.7% | 0 | 0 | 0 | 0.0 | /city-stories/ |
+| On This Day 1909: horse show | HISTORY | history | date-led (on this day) | 36 s | Wed 16:50 | 1,129 | 893 | 236 | – | 6.7 s | 64.1% | 0 | 0 | 0 | 0.0 | none |
+| Electoral map Part 2: who drew the map † | STUDY | news | headline | ? | Wed 18:30 | 1,040 | 705 | 329 | 6 | 8.4 s | 65.1% | 0 | 2 | 0 | 0.0 | study page |
+| Electoral map Part 4: same votes, three maps † | STUDY | news | headline | ? | Fri 15:05 | 1,004 | 842 | 152 | 10 | 10.0 s | 76.4% | 0 | 1 | 0 | 0.0 | study page |
+| Origins full film: Calgary's lost university (YouTube) | ORIGINS | history | - | ~9 min | Wed 09:46 | 40 | – | – | 40 | 148.0 s | – | 1 | 0 | 1 | – | /communities/ |
+| Calgary vs Edmonton: why not the capital (YouTube) † | OTHER | history | - | ? | Fri 16:24 | 27 | – | – | 27 | 208.0 s | – | 0 | 0 | 0 | – | - |
+| Electoral map full study film (YouTube) † | STUDY | news | - | ? | Tue 17:06 | 22 | – | – | 22 | 78.0 s | – | 0 | 0 | 0 | – | study page |
+
+YouTube is still small (534 views). Best Shorts: Remember This (120), the lions (80), Lake Bonavista (59). The long films held viewers longest (Calgary vs Edmonton 208 s, the Origins film 148 s) but got 22-40 views.
+
+### Medians (reel videos only, YouTube-only films left out)
+
+| Group | Videos | Median views | Median FB | Median IG | Median IG skip | Median avg watch |
+|---|---|---|---|---|---|---|
+| **Slot:** FLAGSHIP | 3 | 28,939 | 25,537 | 2,751 | 44% | 19.9 s |
+| EXTRA | 2 | 25,188 | 23,796 | 1,388 | 58% | 16.8 s |
+| MOMENT | 1 | 17,355 | 9,938 | 7,417 | 38% | 11.1 s |
+| PM | 7 | 8,562 | 7,090 | 1,392 | 41% | 9.9 s |
+| NOSTALGIA | 1 | 4,013 | 2,972 | 921 | 53% | 9.8 s |
+| ORIGINS | 4 | 3,000 | 1,492 | 1,023 | 51% | 13.0 s |
+| HISTORY | 7 | 2,659 | 2,428 | 338 | 61% | 11.8 s |
+| CIVIC | 3 | 2,075 | 1,545 | 1,424 | 44% | 12.4 s |
+| STUDY | 6 | 1,580 | 804 | 626 | 46% | 14.0 s |
+| **Topic:** growth | 2 | 38,448 | 35,695 | 2,730 | 51% | 22.9 s |
+| places | 11 | 5,966 | 4,959 | 1,372 | 42% | 9.8 s |
+| money and bills | 2 | 2,968 | 1,612 | 1,346 | 40% | 15.4 s |
+| history | 11 | 2,659 | 1,507 | 476 | 61% | 12.0 s |
+| news | 8 | 1,802 | 1,140 | 686 | 46% | 11.7 s |
+| **Hook:** place was different (map) | 1 | 47,286 | 45,853 | 1,433 | 59% | 25.9 s |
+| place with a twist | 5 | 28,939 | 26,188 | 1,372 | 40% | 9.0 s |
+| lived-today moment | 1 | 17,355 | 9,938 | 7,417 | 38% | 11.1 s |
+| myth to break | 1 | 8,562 | 7,090 | 1,392 | 39% | 9.9 s |
+| hidden past ('was once') | 5 | 5,966 | 4,959 | 1,444 | 44% | 9.9 s |
+| nostalgia | 1 | 4,013 | 2,972 | 921 | 53% | 9.8 s |
+| surprising fact | 4 | 3,000 | 1,492 | 1,023 | 51% | 13.0 s |
+| date-led (on this day) | 5 | 2,659 | 2,428 | 299 | 61% | 10.8 s |
+| headline | 5 | 2,075 | 1,545 | 525 | 63% | 10.0 s |
+| question | 4 | 1,854 | 688 | 1,052 | 52% | 13.7 s |
+| you/your line | 2 | 1,736 | 1,102 | 626 | 45% | 14.4 s |
+| **Length:** <=25 s | 5 | 15,364 | 14,279 | 1,392 | 40% | 9.9 s |
+| 46-75 s | 7 | 4,120 | 3,754 | 476 | 61% | 12.5 s |
+| 26-45 s | 11 | 3,091 | 2,428 | 978 | 53% | 8.8 s |
+| unknown | 11 | 1,856 | 1,438 | 848 | 51% | 13.7 s |
+| **Time:** midday 12-14 | 4 | 23,147 | 17,738 | 3,388 | 41% | 15.5 s |
+| evening 17-20 | 11 | 5,947 | 4,285 | 1,372 | 42% | 9.9 s |
+| morning 9-11 | 5 | 3,695 | 1,507 | 1,261 | 52% | 13.7 s |
+| late morning 11-12 | 6 | 3,191 | 2,906 | 352 | 61% | 11.9 s |
+| night 20+ | 1 | 3,091 | 1,739 | 1,343 | 58% | 7.8 s |
+| afternoon 14-17 | 7 | 2,075 | 1,545 | 921 | 53% | 10.0 s |
+
+Small groups (1-3 videos) are a hint, not proof. "Unknown" length = posts not made by the studio (no length in the log) and the Origins parts.
+
+### Top 3 and bottom 3
+
+- **Top 3: "The river through Calgary ends up in Hudson Bay." (103,770), the downtown time lapse "This used to be empty prairie where two rivers meet." (47,286 †), "This giant rock near Calgary came all the way from Jasper." (43,788).** What they share: the land itself, a river, a rock, the downtown flats, that every Calgarian has seen, with a surprising journey or origin said in one plain sentence; the picture is the payoff from the first frame; all three went out on Friday or Saturday; 97% of their views came from Facebook. The two fun facts were 22-23 s with the week's lowest Instagram skips (37% and 40%); the time lapse held the longest watch of the week (26 s).
+- **Bottom 3: On This Day 1909, the horse show (1,129), electoral map Part 4 "Same votes. Three maps." (1,004 †) and Part 2 "who drew the map" (1,040 †).** What they share: nothing to look at that viewers can place in their own city (an old newspaper notice, a process, vote-swing arithmetic), 0 shares, and 64-76% Instagram skip. Among studio-made posts the bottom 3 are all On This Day episodes (horse show 1,129; Eye Opener 1,253; Dec 1 college name 1,955).
+
+### Findings in plain words
+
+1. **Fun facts carried the week.** Seven 18:30-19:45 fun facts had a median of 7,090 Facebook views (last week 6,249), and Hudson Bay is our biggest fun fact yet. The winners are landscape stories: where a river goes, where a rock came from, what a lake used to be. Videos of 25 s or less had a median of 15,364 views, against 3,091 for 26-45 s and 4,120 for 46-75 s.
+2. **The "place was different" picture still wins.** The downtown time lapse (prairie to skyline) got 47,286 with 26 s average watch; Nose Hill ("This hill was almost a suburb.", 29,610) and the zoo ("Calgary's zoo is on an island.", 28,939) held about 20 s. Scotsman's Hill ("This hill is the Stampede's free seat.") was the flagship that missed (2,686, 9 s watch, 57% skip): the hook needs the Stampede picture to make sense, and the answer ("two stories, nobody knows") has no payoff.
+3. **Instagram still answers to same-day moments.** The Sunday chinook reel was the best Instagram post of the week (7,417 views, 62 shares, 17 saves, 38% skip, 9.8 shares per 1,000 reached). The next best on Instagram was Nose Hill (4,026).
+4. **Calgary, On This Day is the weakest regular series** (7 episodes: median 2,659 total, 299 on Instagram, 61% skip, 0 shares on 5 of 7). Every episode opens on a year and a newspaper report. The two that named a place people know (the Louise Bridge, the Rockies) did a little better (4,120 and 4,297) than the ones about a notice (horse show, Eye Opener: 1,129 and 1,253).
+5. **Origins parts, first full week:** 1,856-3,861 per part, 49-62% skip. Part 2 ("a university that was never allowed to grant a degree") was the best on Instagram (2,208, 15 saves). The full film got 40 YouTube views.
+6. **News and civic:** police and fire chiefs (4,400) held the week's lowest Instagram skip (36%) and 17 shares. It opened on two people viewers know and a yes/no money question. The electoral map series (6 parts) had a median of about 1,300 per part; Part 5 ("Alberta's closest seats are all in one city.") did best (3,471) because it pointed at Calgary.
+7. **Times:** the Friday and Saturday 18:30 fun facts did best (42,416 and 101,125 on Facebook); the weekday ones at 19:30-19:45 got 2,854-14,279; Monday and Sunday 18:30 got 4,285-4,959. That's only one week of data, so it's a hint. Flagships at 12:30 held 25,000+ on Facebook. Metricool's best times for Dec 7-13 did not move: Facebook weekdays 10:00, then 12:00 (Wednesday 12:00 the strongest); weekends 10:00, Sunday also 18:00. Instagram: 19:00-20:00 most days, Wednesday 16:00, Friday 11:00. Section 7's table was not changed.
+
+### What to change (applied in PLAYBOOK 0b "What's working")
+
+- Fun facts: pick the landscape everyone knows with a surprising journey or origin (rivers, rocks, hills, lakes, the downtown flats); one plain twist sentence over the place at frame 0; 15-25 s.
+- Keep making the "place was different" picture (maps, then-and-now, time lapse) for flagships; link /communities/ where the story is about a neighbourhood.
+- Avoid openings with nothing to look at: a date and a newspaper notice, a process headline, a "first/oldest X" institution. Name the place and show it first; on news, open on the people or the thing viewers see.
+- Same-day moments stay the Instagram lever; post one whenever section 9 qualifies.
+
+### For Hassan to decide (not changed: these touch rules outside "What's working")
+
+- **Calgary, On This Day** (section 10 is your rule set): the episodes open on a year and a newspaper report and are the weakest series (median 2,659, 61% Instagram skip). Two options: open on the place (a map or photo of the Louise Bridge, Inglewood) with the twist in one sentence and the year second, or post it three times a week instead of daily so the strongest days get the slot.
+- **A "Where does it come from / where does it go?" landscape series** (the Bow to Hudson Bay, Big Rock from Jasper, your tap water from the Rockies), weekly on Friday or Saturday at 18:30: the two landscape fun facts made 147,558 of this week's views.
+- **Electoral map series:** parts that pointed at Calgary did best (Part 5, 3,471); parts about process did worst (about 1,000). Future study series could lead every part with the Calgary map.
+
+### Calendar swaps made this week
+
+- Dec 9 PM "The City's oldest surviving school buildings" → "Calgary's tap water started as Rocky Mountain snow" (a "first/oldest X" institution story → a landscape journey like Hudson Bay).
+- Dec 14 PM "Calgary's oldest restaurant still open" → "The Weaselhead: a wild river delta hiding inside the city" (same reason).
+- Dec 16 PM "The Calgary Zoo is on an island" → "Paskapoo Slopes: a bison hunting site beside Canada Olympic Park" (the zoo hook was the Dec 5 flagship: a repeat).
+- Dec 23 AM "The Centre Street Bridge lions" → open pick: a natural landmark with a surprising origin (the lions were posted Dec 2: a repeat).
+All four were checked against log.json and calendar.json for repeats; calendar.csv was updated to match. The daily run still applies the 7b topic test and the fact audit (Paskapoo is marked "verify; if not confirmed, use another").
+
+---
+
 ## Week of Nov 23-29, 2026 (review run Nov 30, 2026)
 
 **Total: 306,753 views on 16 videos** (Facebook 264,793 · Instagram 41,696 · YouTube 264). Week before (Nov 16-22): 39,912 views on 24 videos, so **+266,841 (+669%, about 7.7×) with fewer videos**. Without each week's biggest video: 159,253 vs 31,984 (about 5×). Median video: **6,498 views** (last week 963). Median Instagram 3-second skip: **46.8%** (last week 49%). Instagram + YouTube shares: 412 (last week 208); Instagram saves: 205 (last week 75). Instagram alone grew 68% (41,696 vs 24,755); Facebook grew about 18× and is now 86% of all views.
