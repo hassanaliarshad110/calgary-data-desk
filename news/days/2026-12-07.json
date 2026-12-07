@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-07",
+ "published_at": "2026-12-07T23:42:37Z",
+ "articles": [
+  {
+   "title": "Calgary police step up Checkstops for December after three impaired-driving deaths this year",
+   "dek": "Officers will be more visible on Calgary roads through the holiday season, and impaired-driving charges this year have already passed the full-year totals for 2024 and 2025.",
+   "section": "Public safety",
+   "body": [
+    "The Calgary Police Service says it is putting more officers on city streets this month to catch impaired drivers, as December marks Impaired Driving Awareness month on the Alberta Traffic Safety Calendar [1][2]. Police were scheduled to speak publicly about the holiday Checkstop campaign on Monday, December 7 [3].",
+    "According to the police release issued Monday morning, three people have died this year in Calgary collisions where impaired driving was a factor [1]. Insp. Rob Patterson of the Calgary Police Service Traffic Unit said in the release, \"Every impaired driving death is a preventable one.\" [1]",
+    "Figures in the release show 29 fatal collisions in Calgary in 2026 up to November 30, with alcohol or drugs involved in three of them [1]. That compares with 38 fatal collisions in 2025, six of which involved alcohol or drugs, and 29 in 2024, also with six involving impairment [1]. Police note that toxicology results can change these numbers after the fact [1].",
+    "Enforcement numbers have climbed. Officers laid 178 impaired-driving or refusal charges under the Criminal Code in 2026 up to November 30 [1]. That is already more than the full-year totals for 2024 (112) and 2025 (156), and close to the 182 charges laid in 2023 and 183 in 2022 [1].",
+    "Police also issued 2,303 Impaired Immediate Roadside Sanctions in 2026 up to November 30, compared with 2,399 in all of 2025 and 2,290 in 2024 [1]. Those sanctions are administrative penalties issued at the roadside under Alberta's system [1].",
+    "Police remind drivers that officers can stop vehicles at random and carry out roadside tests for alcohol or drugs even when there is no suspicion of impairment [1][2]. Anyone found impaired risks criminal charges, CTV News reported [2]. CTV said the service is adding more officers to crack down on impaired drivers over the holidays; the police release itself speaks of an increased presence on Calgary streets but does not give a number of officers [1][2]."
+   ],
+   "key_facts": [
+    "3 deaths in 2026 in Calgary collisions involving impaired driving (to Nov. 30)",
+    "178 impaired or refusal charges so far in 2026, versus 156 in all of 2025",
+    "2,303 roadside sanctions so far in 2026",
+    "Police can test drivers for alcohol or drugs at random"
+   ],
+   "topics": [
+    "Public safety",
+    "Roads and traffic"
+   ],
+   "image_query": "police checkstop Calgary",
+   "charts": [
+    {
+     "title": "Impaired or refusal Criminal Code charges in Calgary",
+     "kind": "bar",
+     "labels": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026 (to Nov. 30)"
+     ],
+     "series": [
+      {
+       "name": "Charges",
+       "values": [
+        183,
+        182,
+        112,
+        156,
+        178
+       ]
+      }
+     ],
+     "unit": "charges",
+     "source": 1
+    },
+    {
+     "title": "Fatal collisions in Calgary, and how many involved alcohol or drugs",
+     "kind": "bar",
+     "labels": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026 (to Nov. 30)"
+     ],
+     "series": [
+      {
+       "name": "Fatal collisions",
+       "values": [
+        19,
+        24,
+        29,
+        38,
+        29
+       ]
+      },
+      {
+       "name": "Alcohol or drugs involved",
+       "values": [
+        7,
+        7,
+        6,
+        6,
+        3
+       ]
+      }
+     ],
+     "unit": "collisions",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Police target impaired driving in December",
+     "outlet": "City of Calgary Newsroom (Calgary Police Service)",
+     "url": "https://newsroom.calgary.ca/police-target-impaired-driving-in-december5",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Calgary police warn of dangers of impaired driving as Checkstop campaign begins",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-police-warn-of-dangers-of-impaired-driving-as-checkstop-campaign-begins/",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Today in Calgary: Sunshine all week | Checkstops ramping up during the holiday season",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-sunshine-week-checkstops-130012166.html",
+     "published": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-07-calgary-police-step-up-checkstops-for-december-after-three-impaired-dr",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T23:42:37Z",
+   "words": 325
+  },
+  {
+   "title": "City says Stage 4 water restrictions should lift this week as Sunday use stayed just under the limit",
+   "dek": "Calgary used 499 million litres on Sunday, inside the 500-million-litre green zone, and the city still expects to end its outdoor watering ban during the week of December 7.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-06-sunny-mild-week-ahead-with-highs-up-to-10-c-as-calgary-expects-to-lift",
+   "body": [
+    "The City of Calgary says it remains on track to lift Stage 4 water restrictions this week [1][2]. The city's water restrictions page, updated Monday, says that if everything goes as planned the restrictions will be lifted during the week of December 7 [1]. No specific day had been announced as of Monday [1][2].",
+    "City-wide Stage 4 restrictions have been in force since November 4 and ban all outdoor water use, with fines starting at $3,000 [1]. The city says Calgarians used 499 million litres of water on Sunday, December 6 [1]. That total included about 10 million litres drawn from the Bearspaw Treatment Plant to fill and flush the original feeder main, and it kept the city in the green zone, which tops out at 500 million litres a day [1].",
+    "The restrictions can come off before the new Bearspaw South Feeder Main opens because the existing pipe has been temporarily put back into service [1]. The new main is connected to the system and is ready for commissioning; it still has to be pressure tested, cleaned, flushed, refilled and pass water quality tests before it starts operating later in December [1].",
+    "While the feeder main is shut down, the Glenmore plant supplies about 80 per cent of the city's water and Bearspaw about 20 per cent, the city says; normally Bearspaw supplies about 60 per cent [1]. The city's page also notes a conditional permission, set out in a letter dated December 6, allowing WinSport to run limited snowmaking at about 40 per cent of capacity when weather allows [1].",
+    "The weather is co-operating with outdoor work. CTV News forecast a warm and windy Monday, with gusts near 100 km/h expected in the afternoon and many communities in and around the city above zero early in the day [3]. The Calgary Herald said sunshine should last most of the week, with a high near 6 C on Monday and a low around 2 C overnight, along with gusts up to 50 km/h [4]. The two outlets gave different wind figures, and residents should check Environment and Climate Change Canada for any wind warnings [3][4]."
+   ],
+   "key_facts": [
+    "499 million litres used Sunday, under the 500-million-litre green-zone limit",
+    "Restrictions expected to lift during the week of December 7",
+    "New Bearspaw South Feeder Main to start operating later in December",
+    "Stage 4 fines start at $3,000"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Weather"
+   ],
+   "image_query": "Bearspaw Water Treatment Plant Calgary",
+   "charts": [
+    {
+     "title": "Share of Calgary's water supply by treatment plant",
+     "kind": "hbar",
+     "labels": [
+      "Glenmore (feeder main shut)",
+      "Bearspaw (feeder main shut)",
+      "Bearspaw (normal)"
+     ],
+     "series": [
+      {
+       "name": "Share of supply",
+       "values": [
+        80,
+        20,
+        60
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stage 4 water restrictions in effect",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/planning/water/bearspaw-feeder-main/water-restrictions.html",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Calgary water restrictions should be lifted this week",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-water-restrictions-should-be-lifted-this-week/",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Calgary weather: Warm, windy Monday with gusts near 100 km/h in the afternoon",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-weather-warm-windy-monday-with-gusts-near-100-kmh-in-the-afternoon/",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Today in Calgary: Sunshine all week | Checkstops ramping up during the holiday season",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-sunshine-week-checkstops-130012166.html",
+     "published": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-07-city-says-stage-4-water-restrictions-should-lift-this-week-as-sunday-u",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T23:42:37Z",
+   "words": 356
+  },
+  {
+   "title": "Premier Smith offers to raise Calgary's CTrain tariff problem with Ottawa",
+   "dek": "The province says it can flag the counter-tariff facing 28 Siemens light rail cars held in California, adding its voice to the city's request for relief.",
+   "section": "Transit and roads",
+   "updated_from": "2026-12-05-farkas-asks-ottawa-for-tariff-relief-as-28-new-ctrain-cars-wait-in-cal",
+   "body": [
+    "Premier Danielle Smith says the Alberta government can also bring Calgary's CTrain tariff issue to the attention of the federal government, CTV News reported on Saturday, December 6 [1]. Smith described the city's order from an American supplier as Calgary's best option, according to CTV's summary of her comments [1]. The full details of what Smith said, and any response from the city or Ottawa, were not available in the coverage reviewed for this article.",
+    "The offer follows last week's news that 28 light rail vehicles ordered by Calgary Transit are sitting at Siemens' plant in Sacramento, California [2]. Bringing them across the border would expose them to Canada's 25 per cent retaliatory tariff on U.S. goods, which transit officials told council could cost upwards of $49 million [2].",
+    "Calgary's order covers 40 light rail vehicles bought in three lots at an average of roughly $6.6 million to $7 million each, Global News reported [2]. Twelve have arrived, and some entered service in June [2]. The original target for delivering the whole order was March 2028; the latest schedule points to June 2028 [2]. The new cars are meant to replace the last of the aging U2 cars, many of which have been running since the 1980s [2].",
+    "Calgary Transit director Sharon Fleming told council the order was placed at least four years ago and that city officials are working to reduce the tariff risk [2]. She said Siemens is working with the Government of Canada to have the counter-tariff waived, but that the process takes time [2]. Once the tariff risk is resolved, she said, the cars can be brought over the border [2].",
+    "The cars for the separate Green Line project come from a different manufacturer in Spain and are not part of this dispute [2]. No federal decision on an exemption had been reported as of Monday [1][2]."
+   ],
+   "key_facts": [
+    "28 Siemens light rail cars waiting in Sacramento, California",
+    "Possible counter-tariff bill upwards of $49 million",
+    "12 of 40 cars in the order have arrived",
+    "Full delivery now targeted for June 2028"
+   ],
+   "topics": [
+    "Transit",
+    "Provincial",
+    "Federal",
+    "Economy"
+   ],
+   "image_query": "Calgary CTrain",
+   "charts": [
+    {
+     "title": "Calgary's order of 40 Siemens light rail vehicles",
+     "kind": "bar",
+     "labels": [
+      "Delivered",
+      "Waiting in California"
+     ],
+     "series": [
+      {
+       "name": "Cars",
+       "values": [
+        12,
+        28
+       ]
+      }
+     ],
+     "unit": "cars",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Danielle Smith offers to help Calgary lobby Ottawa for tariff relief on new C-Train cars",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/danielle-smith-offers-to-help-calgary-lobby-ottawa-for-tariff-relief-on-new-c-train-cars/",
+     "published": "2026-12-06"
+    },
+    {
+     "title": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/",
+     "published": "2026-12-03"
+    }
+   ],
+   "id": "2026-12-07-premier-smith-offers-to-raise-calgary-s-ctrain-tariff-problem-with-ott",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T23:42:37Z",
+   "words": 311
+  },
+  {
+   "title": "Calgary Transit's winter service changes start December 21 with a new Route 122 and nine routes cancelled",
+   "dek": "The winter schedule reshapes bus service in several areas, including the first phase of a new Fish Creek network, two weeks from now.",
+   "section": "Transit and roads",
+   "body": [
+    "Calgary Transit's winter service changes take effect on Monday, December 21, the transit service says in a notice published November 30 [1]. Riders on several routes will see new route numbers, new paths or replacement service [1].",
+    "The biggest change is a redesigned network in the Fish Creek area, which is being rolled out in two phases [1]. Phase one begins December 21 and phase two is planned for March 15, 2027 [1]. Communities named in the notice include Evergreen, Walden and Legacy, and Silverado and Belmont [1].",
+    "A new Route 122 Centre Ave NE combines Route 27 with the western half of Route 127, and Route 27 will be discontinued [1]. Routes 11, 14, 27, 37, 44, 78, 83, 126 and 194 are cancelled and replaced by other routes listed in the notice [1].",
+    "New routes 25, 30, 31, 103, 107, 112 and 507 are being added, while routes 12, 28, 29, 35, 52, 56, 63, 81, 102, 108, 125 and 503 are being revised [1]. Route 156 Aspen Woods will now loop clockwise, and Route 157 changes its path in Jacksonport [1].",
+    "Other adjustments include changes to Route 23 school trips, stop removals on routes 60 and 61, and stop additions on many routes [1]. Calgary Transit has posted updated Red Line and Blue Line station maps and terminal maps alongside the notice, and riders can check the trip planner for their own trips [1]."
+   ],
+   "key_facts": [
+    "Changes take effect Monday, December 21",
+    "Fish Creek network phase two planned for March 15, 2027",
+    "Nine routes cancelled and replaced; seven new routes added",
+    "New Route 122 replaces Route 27"
+   ],
+   "topics": [
+    "Transit",
+    "City services"
+   ],
+   "image_query": "Calgary Transit bus",
+   "communities": [
+    "Evergreen",
+    "Walden",
+    "Legacy",
+    "Silverado",
+    "Belmont",
+    "Aspen Woods"
+   ],
+   "charts": [
+    {
+     "title": "Route changes in Calgary Transit's winter 2026 service update",
+     "kind": "hbar",
+     "labels": [
+      "Routes cancelled and replaced",
+      "New routes added",
+      "Routes revised"
+     ],
+     "series": [
+      {
+       "name": "Routes",
+       "values": [
+        9,
+        7,
+        12
+       ]
+      }
+     ],
+     "unit": "routes",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Winter Service Changes",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/winter-service-changes-2026.html",
+     "published": "2026-11-30"
+    }
+   ],
+   "id": "2026-12-07-calgary-transit-s-winter-service-changes-start-december-21-with-a-new-",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T23:42:37Z",
+   "words": 237
+  },
+  {
+   "title": "Menorah lighting at City Hall tonight, and the CPKC Holiday Train stops at Anderson Station on Friday",
+   "dek": "A Hanukkah celebration downtown and a rolling holiday concert for food banks headline a busy week of seasonal events in Calgary.",
+   "section": "Community and events",
+   "body": [
+    "Calgary's Jewish community holds its annual Hanukkah menorah lighting at Calgary City Hall on Monday evening, December 7, the Calgary Herald reported [1].",
+    "Earlier on Monday, Calgary Flames forward Mikael Backlund and friends were packing holiday comfort kits for caregivers of people living with ALS, the Herald said [1].",
+    "Later in the week, the CPKC Holiday Train makes its Calgary stop on Friday, December 11, at Anderson CTrain Station in the city's south [2]. The 30-minute show is scheduled to start at 7 p.m. and features the Sam Roberts Band and Owen Riegling [2]. There is no charge to attend, and Calgary Transit says cash or non-perishable food donations are encouraged; the train raises support for local food banks and is in its 28th year [2].",
+    "Calgary Transit is urging people to take transit to the event because parking at Anderson Station will be very limited [2]. Red Line CTrain service and the Anderson bus loop will run as usual, the transit service says [2].",
+    "The Herald also noted that the final Teddy Bear Toss at the Scotiabank Saddledome on Sunday, December 6, collected 25,189 plush toys after a Calgary Hitmen goal against the Prince George Cougars [1]."
+   ],
+   "key_facts": [
+    "Menorah lighting at City Hall Monday evening, December 7",
+    "CPKC Holiday Train at Anderson Station Friday, December 11, 7 p.m.",
+    "Food bank donations encouraged; parking at Anderson very limited",
+    "25,189 plush toys collected at the last Saddledome Teddy Bear Toss"
+   ],
+   "topics": [
+    "Community",
+    "Events",
+    "Arts and culture"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "location": {
+    "lat": 50.9586,
+    "lon": -114.0717,
+    "label": "Anderson CTrain Station"
+   },
+   "sources": [
+    {
+     "title": "Today in Calgary: Sunshine all week | Checkstops ramping up during the holiday season",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-sunshine-week-checkstops-130012166.html",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Take Calgary Transit to see CPKC's 2026 Holiday Train!",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/CPKC-holiday-train-2026.html",
+     "published": "2026-12-04"
+    }
+   ],
+   "id": "2026-12-07-menorah-lighting-at-city-hall-tonight-and-the-cpkc-holiday-train-stops",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T23:42:37Z",
+   "words": 198
+  }
+ ]
+}
