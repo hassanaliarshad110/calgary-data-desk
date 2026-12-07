@@ -8163,7 +8163,7 @@
   },
   "link": "https://calgaryinsight.ca/visit/stampede/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "page fetched Dec 7, 2026 via the studio-probe lane ('The Calgary Stampede: a visitor's guide')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 457737350,
@@ -8174,8 +8174,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-07T11:00 America/Edmonton",
-    "status": "PENDING (scheduled)",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1517987500278351",
+     "instagram": "https://www.instagram.com/reel/Dgp7-JHB7f4/"
+    },
+    "confirmed_at": "2026-12-07 CIVIC run"
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot (60 min after the 10:00 YouTube Short; next post 16:00)."
@@ -8287,9 +8292,13 @@
     ],
     "publish_at": "2026-12-07T12:30 America/Edmonton",
     "file": "inglewood-beat-the-penetrator-short.mp4",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgqJVjEB-my/"
+    },
+    "confirmed_at": "2026-12-07 CIVIC run"
    },
    {
     "metricool_id": 458136523,
@@ -8300,9 +8309,13 @@
     ],
     "publish_at": "2026-12-07T12:30 America/Edmonton",
     "file": "inglewood-beat-the-penetrator-short.mp4",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1144706458171228"
+    },
+    "confirmed_at": "2026-12-07 CIVIC run"
    },
    {
     "metricool_id": 458136564,
@@ -8331,5 +8344,86 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "The last Teddy Bear Toss at the Saddledome",
+  "topic_used": "News explained: on Sun Dec 6, 2026 the Calgary Hitmen held their final Teddy Bear Toss at the Scotiabank Saddledome (vs Prince George; first-period goal at 9:44); fans threw 25,189 stuffed toys; first toss Dec 16, 1995 (1,323), record 29,635 (Dec 9, 2018); toys donated to 55+ local agencies incl. Alberta Children's Hospital from Mon Dec 7; next December the toss moves a block north to Scotia Place.",
+  "changed_from_calendar": null,
+  "why_this_story": "Most-talked-about Calgary story of the past 48 h with an official source (Calgary Hitmen release on chl.ca, Dec 6) and independent reports (CTV News Calgary, Culture Alberta, Calgary Citizen, Calgary Herald); not in log.json; we published it in Calgary News on Dec 6. Passed over: water restrictions (CTV Dec 7: 'still on track to be lifted this week', the fourth update in a fortnight, nothing materially new yet).",
+  "central_figure": "25,189 stuffed toys at the final Saddledome Teddy Bear Toss, Dec 6, 2026 (Calgary Hitmen release on chl.ca; Culture Alberta)",
+  "sources": [
+   "https://chl.ca/whl-hitmen/article/calgary-hitmen-fans-toss-25189-plush-toys-at-2026-teddy-bear-toss-powered-by-enmax",
+   "https://www.ctvnews.ca/calgary/article/bode-laylin-fires-the-goal-that-triggers-the-final-teddy-bear-toss-at-saddledome/",
+   "https://www.culturealberta.com/articles/calgary-hitmen-fans-throw-25189-bears-in-the-final-teddy-bear-toss-at-the-saddledome",
+   "https://calgarycitizen.com/p/hitmen-teddy-bear-toss-2026-saddledome"
+  ],
+  "length_s": 43.86,
+  "video_path": "studio-videos/2026-12-07-CIVIC/last-saddledome-teddy-bear-toss.mp4",
+  "thumbnail": "studio-videos/2026-12-07-CIVIC/last-saddledome-teddy-bear-toss-thumb.jpg",
+  "package": "packages/2026-12-07-CIVIC-last-saddledome-teddy-bear-toss.md",
+  "scene": "production/2026-12-07-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (real-map push-in to the Saddledome pin with date and VERIFIED chips, record board, flow to 55+ agencies with hospital card, site-move map Saddledome to Scotia Place) + Storyteller frame-0 rain of bears over a stylised rink + Data Explainer counter slam and bar timeline",
+  "link": "https://calgaryinsight.ca/news/2026-12-06-hitmen-fans-fill-the-ice-with-stuffed-toys-at-the-last-teddy-bear-toss/?utm_source=facebook&utm_medium=social&utm_campaign=last-saddledome-teddy-bear-toss",
+  "link_check": "Not fetched: WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED), as in earlier runs. Page confirmed from the source: the story (with body) is in news/days/2026-12-06.json on the news branch, and the site's news pages are built from it (Website workflow on main completed Dec 7 14:29 UTC).",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-07-CIVIC.md",
+   "note": "R1 APPROVED, all 8 PASS, nothing flagged; optional chip-wording note kept as approved."
+  },
+  "narration": {
+   "lines": 7,
+   "durs": [
+    5.245,
+    4.629,
+    6.039,
+    8.172,
+    7.339,
+    4.331,
+    4.725
+   ],
+   "asr_mean_acc": 0.97,
+   "asr_check": [],
+   "pauses_closed": [
+    0
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Saddledome": "heard 'saddle dome' (correct; on the checked list)",
+    "Hitmen": "hˈɪtmɛn (correct; heard 'hitmen'/'hitman's', same syllables)",
+    "Scotia Place": "skˈoʊʃə (correct)",
+    "Alberta Children's Hospital": "heard correctly"
+   },
+   "lane_note": "First studio-probe run stuck in 'queued' with no job for 30+ min (GitHub Actions delay); a resubmit with a stray 'note' key failed (tts.py voices every key); third push with only 'v' succeeded in about 2 min."
+  },
+  "qc": {
+   "stills": "frames 0.0/0.5/1.0/1.5 s and every scene checked; fixed: hook line overlap (one kinetic hook), record-board rows under captions, agencies label/chip under captions, 'Next season' chip under captions, follow pill over the S3 header (moved above the captions before the 2026 row appears)",
+   "final": "contact sheet checked; 43.86 s, 1080x1920, 30 fps, 5.7 MB, -14.6 LUFS, no end card; captions = approved narration word for word",
+   "scores": "all 2 except ending 1 (closing question to last frame about 5.4 s vs 4 s target, the question line itself is 4.7 s); no 0"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 458355215,
+    "uuid": "3977141619781881036",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3977141619781881036",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-07T15:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "time_note": "Fixed CIVIC time 15:00; 60+ min from every other Calgary Insight post today (12:30 flagship; 16:00 Hassan's Lost Capital film (draft), 16:30 Lost Capital Part 1, 17:30 flagship film, 18:30 fun fact).",
+    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Zoo Short, 15:00 this, 16:30 Lost Capital Part 1 Short, 17:30 Inglewood film = 4 (section 0 cap); Hassan's 16:00 Lost Capital film is a draft and would make 5 if he publishes it. Today's PM fun fact (18:30) should defer its YouTube copy."
+   }
+  ]
  }
 ]

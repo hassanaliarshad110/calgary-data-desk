@@ -1,0 +1,202 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.97
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "More than twenty-five thousand stuffed toys rained onto the Saddledome ice. For the last time.",
+    "said": "More than twenty-five thousand stuffed toys rained onto the Saddledome ice. For the last time.",
+    "heard": "More than 25,000 stuffed toys rained onto the saddle dome ice for the last time.",
+    "acc": 0.938,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 0.938
+     },
+     {
+      "speed": 1.092,
+      "acc": 0.938
+     },
+     {
+      "speed": 1.008,
+      "acc": 0.938
+     }
+    ],
+    "dur": 5.245,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "toys",
+      "before": "rained",
+      "at": 2.18,
+      "was": 0.32,
+      "words": [
+       [
+        "toys",
+        1.6,
+        2.14
+       ],
+       [
+        "rained",
+        2.14,
+        2.8
+       ],
+       [
+        "onto",
+        2.8,
+        2.98
+       ],
+       [
+        "the",
+        2.98,
+        3.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "On Sunday, the Calgary Hitmen held their final Teddy Bear Toss in the Saddledome.",
+    "said": "On Sunday, the Calgary Hitmen held their final Teddy Bear Toss in the Saddledome.",
+    "heard": "On Sunday, the Calgary hitmen held their final teddy bear toss in the saddle dome.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.629,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A first-period goal set it off. Fans threw twenty-five thousand, one hundred and eighty-nine toys.",
+    "said": "A first-period goal set it off. Fans threw twenty-five thousand, one hundred and eighty-nine toys.",
+    "heard": "A first-period goal set it off. Fans threw 25,000, 189 toys.",
+    "acc": 0.944,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.039,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The Hitmen's first toss, in nineteen ninety-five, brought about thirteen hundred bears. The record, in twenty eighteen, is almost thirty thousand.",
+    "said": "The Hitmen's first toss, in nineteen ninety-five, brought about thirteen hundred bears. The record, in twenty eighteen, is almost thirty thousand.",
+    "heard": "The hitman's first toss in 1995 brought about 1,300 bears. The record in 2018 is almost 30,000.",
+    "acc": 0.909,
+    "mismatches": [
+     "thirteen->one",
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 8.172,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The toys are donated to more than fifty-five local agencies, including the Alberta Children's Hospital, starting Monday.",
+    "said": "The toys are donated to more than fifty-five local agencies, including the Alberta Children's Hospital, starting Monday.",
+    "heard": "The toys are donated to more than 55 local agencies, including the Alberta Children's Hospital, starting Monday.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.339,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Next season, the toss moves a block north, to the new Scotia Place arena.",
+    "said": "Next season, the toss moves a block north, to the new Scotia Place arena.",
+    "heard": "Next season, the toss moves a block north to the New Scotia Place Arena.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.331,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Have you ever thrown a bear? Yes or no? Drop your thoughts below.",
+    "said": "Have you ever thrown a bear? Yes or no? Drop your thoughts below.",
+    "heard": "Have you ever thrown a bear? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.725,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

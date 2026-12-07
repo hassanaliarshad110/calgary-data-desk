@@ -36,7 +36,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · YouTube: [Short](https://www.youtube.com/shorts/VJlCZPs54Ng) / [film](https://www.youtube.com/watch?v=iF7JfL1pDHY) · Facebook: [reel](https://facebook.com/reel/1166163365998057) · Instagram: [reel](https://www.instagram.com/reel/DgaoWcIP9hO/)
 - [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: [Short](https://www.youtube.com/shorts/QIm7wYzQ-bo) / [film](https://www.youtube.com/watch?v=lqhqBepfNuA) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
 - [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: [film](https://www.youtube.com/watch?v=gf1cfbleF8Q) / [Short](https://www.youtube.com/shorts/DqXVBBwfUrk)
-- [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-07 12:30, YouTube film 2026-12-07 17:30, YouTube Short 2026-12-08 14:00)
+- [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · (YouTube film 2026-12-07 17:30 and Short 2026-12-08 14:00 scheduled, not published yet)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
@@ -88,6 +88,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
+- [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · (scheduled, not published yet: Instagram Reel + Facebook Reel + YouTube Short 2026-12-07 15:00)
 
 - [ ] 2026-11-09 · Calgary's 2027 budget: what the preliminary numbers say · YouTube: [Short](https://www.youtube.com/shorts/JHlV0Ik29jU) · Facebook: [reel](https://facebook.com/reel/1777468610218016)
 - [ ] 2026-11-11 · Calgary's proposed budget: what it means for a typical home · YouTube: [Short](https://www.youtube.com/shorts/T1V7weO-uj4) · Facebook: [reel](https://facebook.com/reel/2351127165426353)
@@ -131,7 +132,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · (scheduled for 11:00, not published yet)
+- [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)
 - [ ] 2026-12-06 · On this day in Calgary, 1907: a paper reported Calgary's deal for government phones · Facebook: [reel](https://facebook.com/reel/1182737134505634) · Instagram: [reel](https://www.instagram.com/reel/DgnXDf-Ktk2/)
 - [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · Facebook: [reel](https://facebook.com/reel/1127107636835031) · Instagram: [reel](https://www.instagram.com/reel/DgkySqDhECv/)
 - [ ] 2026-12-04 · On this day in Calgary, 1905: one big flood could have swept this bridge away · Facebook: [reel](https://facebook.com/reel/1752130676329778) · Instagram: [reel](https://www.instagram.com/reel/DgiNNa9BMKx/)
