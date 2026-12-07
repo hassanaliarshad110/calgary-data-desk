@@ -44,7 +44,7 @@ The one breakout (Arabic Hamza reel, Nov 23: 5,189 views) shows the page grows w
   No book citations in the caption (they stay in the episode's claims.md). No links.
 - Layout: text only inside y 250-1450 and clear of the right 120 px; small "SHIA VOICE" header from 3 s; the last ~3 s carry the question,
   COMMENT / FOLLOW chips and a tomorrow chip over the moving 3D scene (no separate static end card).
-- Template: the newest v2 episode (ep49 Bab al-Saghir is the newest (Topic 1, cemetery/shrine: graveyard flight hook, city gate, captives as a procession of light, cut-inside twist with 16 turbans + inscribed stone + name chips); ep48 Ibn Qulawayh (Topic 2, scholar + shrine twist); ep47 Shaykh al-Tusi is the newest Topic-1 scholar episode; ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
+- Template: the newest v2 episode (ep50 Sayyid Muhammad, Balad is the newest (Topic 2, shrine: palm-grove flight hook to a gold dome, Samarra night with the spiral minaret, a mourning-gathering twist where a hanging black cloth tears and a light rises through it; TEAR_AT / TWIST_AT measured beats); ep49 Bab al-Saghir (Topic 1, cemetery/shrine: graveyard flight hook, city gate, captives as a procession of light, cut-inside twist with 16 turbans + inscribed stone + name chips); ep48 Ibn Qulawayh (Topic 2, scholar + shrine twist); ep47 Shaykh al-Tusi is the newest Topic-1 scholar episode; ep44 first: Sayyid Murtada; ep46 Sayyida Ruqayya shrine adds the souq hook, mirror room + zarih and ruins + stone twist; ep45 Goharshad Mosque adds the exterior shrine-complex scene, a measured twist time
   `TWIST_AT` in render.py from silencedetect on the twist line, and cityscape `clear` zones so no houses stand inside a courtyard). Its render.py serves the repo over local HTTP (ES modules) and runs WebGL on
   SwiftShader: `python3 render.py <lang> <audio_dir> preview|full|thumb`. Preview 0.0/0.5/1.0/1.5 s and the busiest frames before a full render.
 
@@ -69,6 +69,10 @@ qubba (small white domed tomb with a green-lit arched door; domeCol or gold), ci
 turbans (n small turbans on a green platform — symbols, never people; userData.light(u) lights them one by one; inside a zarih put them just above its cover, y ≈ .45 h),
 lightProcession (a family shown ONLY as a line of soft lights moving along -z with motes and a travelling light). ep49 render.py takes TWIST_AT / STONE_AT / NAMES_AT;
 scene 4's interior uses a per-frame opt object (exposure drops to ~.55 inside the mirror room so the lit turbans don't white out).
+ep50 (Sayyid Muhammad ibn al-Imam al-Hadi, Balad) adds: palmGrove (date-palm orchard, merged trunks + fronds; clear zones), canal (S-curved water ribbon with banks and glints: the Dujayl canal, or a wide river with w=60),
+malwiya (Samarra-type spiral minaret: tapering core + external ramp), rug (original medallion carpet), tornCloth (hanging black mourning cloth; userData.tear(u) parts it along a jagged seam with a light line — symbolic grief, never on a figure).
+ep50 page: baladBase() (smallShrine + palms + canal + road + lanterns), a room set built from arcades + rug + seated silhouettes in a ring; render.py TEAR_AT / TWIST_AT (silencedetect on the twist line).
+Arabic at rate +0% ran 49 s for 64 words on ep50 (over budget): keep Arabic to ~55-58 words. Urdu «دجیل» (not «دُجَیل») and «تفسیر قُمی» read best (lexicon); Arabic «سَبُعَ الدُّجَيْل» is heard right in a full line.
 Urdu «فضہ» is heard as "Fizza" only without the izafat («حضرت فضہ», not «جنابِ فضہ»); Arabic «فِضَّةُ» (not «فِضّة»), «مُظاهِر» with tashkeel (lexicon).
 Arabic names: «الطوسي/طوس» are misread by Hamed unless written «الشَّيْخُ الطُّوسيّ» and «مِن مَدِينَةِ طُوس» (lexicon); a "…" inside a line gives a ~1 s pause exactly where it is written.
 

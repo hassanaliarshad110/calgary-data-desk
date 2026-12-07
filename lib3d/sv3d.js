@@ -811,3 +811,71 @@ export function lightProcession({ n = 9, spacing = 3.2, v = 2.2, size = 2.4, col
     motes.position.z = -v * t; motes.userData.update(t); L.position.set(0, 2, -v * t - n * spacing / 2); };
   return g;
 }
+
+// ---------- ep50 (Sayyid Muhammad, Balad): palmGrove, canal, malwiya, rug, tornCloth ----------
+// a date-palm orchard over w x d (merged trunks + fronds, one draw call each); clear: [[x, z, r], ...] kept free. Origin ground centre.
+// userData.update(t) sways the fronds gently.
+export function palmGrove({ n = 260, w = 200, d = 200, seed = 50, clear = [], hMin = 8, hMax = 15 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const tg = [], lg = [];
+  for (let i = 0, k = 0; i < n * 4 && k < n; i++) { const x = (r() - .5) * w, z = (r() - .5) * d; if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) continue; k++;
+    const th = hMin + r() * (hMax - hMin), lean = (r() - .5) * .18;
+    tg.push(new THREE.CylinderGeometry(.3, .48, th, 6, 4).translate(0, th / 2, 0).rotateZ(lean).translate(x, 0, z));
+    const tx = x - Math.sin(lean) * th, ty = Math.cos(lean) * th;
+    for (let f = 0; f < 9; f++) { const a = f / 9 * Math.PI * 2 + r() * .4; const lf = new THREE.PlaneGeometry(1.2, 5.6, 1, 4); const p = lf.attributes.position;
+      for (let v = 0; v < p.count; v++) { const yy = p.getY(v) + 2.8; p.setY(v, yy); p.setZ(v, -Math.pow(yy / 5.6, 2) * 2.2); p.setX(v, p.getX(v) * (1 - yy / 6.5)); }
+      lf.rotateX(-.95 - r() * .3); lf.rotateY(a); lf.translate(tx, ty, z); lg.push(lf); } }
+  const trunk = new THREE.MeshStandardMaterial({ color: '#4a3420', roughness: 1 });
+  const leaf = new THREE.MeshStandardMaterial({ color: '#3d5a26', roughness: .85, side: THREE.DoubleSide, emissive: '#0e1a06', emissiveIntensity: .3 });
+  g.add(new THREE.Mesh(mergeGeometries(tg), trunk)); const L = new THREE.Mesh(mergeGeometries(lg), leaf); g.add(L);
+  g.userData.update = t => { L.rotation.y = Math.sin(t * .7) * .004; L.position.x = Math.sin(t * .9) * .05; };
+  return g;
+}
+// a slow canal / river ribbon (e.g. the Dujayl canal) along -z with a gentle S-curve: glossy water with moving glints. Origin at its start.
+export function canal({ len = 600, w = 16, amp = 18, freq = .008, color = '#3e6f86', seed = 51 } = {}) {
+  const g = new THREE.Group(); const geo = new THREE.PlaneGeometry(w, len, 6, 160); geo.rotateX(-Math.PI / 2); geo.translate(0, 0, -len / 2);
+  const p = geo.attributes.position; for (let i = 0; i < p.count; i++) p.setX(i, p.getX(i) + Math.sin(p.getZ(i) * freq) * amp);
+  const water = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color, roughness: .08, metalness: .75 })); water.position.y = .25; g.add(water);
+  const bank = new THREE.PlaneGeometry(w + 6, len, 6, 160); bank.rotateX(-Math.PI / 2); bank.translate(0, 0, -len / 2); const q = bank.attributes.position;
+  for (let i = 0; i < q.count; i++) q.setX(i, q.getX(i) + Math.sin(q.getZ(i) * freq) * amp);
+  const b = new THREE.Mesh(bank, new THREE.MeshStandardMaterial({ color: '#6a5a3e', roughness: 1 })); b.position.y = .12; g.add(b);
+  const r = rng(seed), pts = []; for (let i = 0; i < 500; i++) { const z = -r() * len; pts.push(Math.sin(z * freq) * amp + (r() - .5) * w * .8, .35, z); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
+  const glint = new THREE.Points(pg, new THREE.PointsMaterial({ color: '#fff0c8', size: .9, transparent: true, opacity: .7, blending: THREE.AdditiveBlending, depthWrite: false })); g.add(glint);
+  g.userData.update = t => { glint.material.opacity = .45 + .3 * Math.sin(t * 3.1); glint.position.z = (t * .8) % 3; };
+  return g;
+}
+// a spiral minaret of the Samarra type (malwiya): a tapering core wrapped by an external ramp that winds up `turns` times, small pavilion on top. Origin at base.
+export function malwiya({ h = 52, r0 = 16, r1 = 4, turns = 5, mat = null } = {}) {
+  const g = new THREE.Group(); const m = mat || new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c49a6a', mortar: '#9a7450', repeat: [10, 10] }), roughness: .95 });
+  const base = new THREE.Mesh(new THREE.BoxGeometry(r0 * 2.3, 3, r0 * 2.3), m); base.position.y = 1.5; g.add(base);
+  const core = new THREE.Mesh(new THREE.CylinderGeometry(r1 * .9, r0 * .82, h, 32), m); core.position.y = h / 2 + 3; g.add(core);
+  const N = 420, ramp = []; for (let i = 0; i < N; i++) { const u = i / N, a = u * turns * Math.PI * 2, rr = lerp(r0, r1 + 1.5, u), y = 3 + u * h;
+    ramp.push(new THREE.BoxGeometry(2.4, h / turns * .55, rr * 2 * Math.PI / N * turns * 1.15).translate(rr - 1.0, y, 0).rotateY(-a)); }
+  g.add(new THREE.Mesh(mergeGeometries(ramp), m));
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(r1 * .8, r1 * .9, 5, 16), m); top.position.y = h + 5.5; g.add(top);
+  return g;
+}
+// a hand-knotted style carpet (abstract medallion + borders, original pattern) lying on the floor, w x d. Origin centre.
+export function rug({ w = 6, d = 4, seed = 52, base = '#7a1e1e', field = '#a83a2a', border = '#1e2a4a', gold = '#d8a848' } = {}) {
+  const tex = canvasTex(1024, Math.round(1024 * d / w), (G, W, H) => { const r = rng(seed);
+    G.fillStyle = border; G.fillRect(0, 0, W, H); G.fillStyle = base; G.fillRect(W * .06, H * .08, W * .88, H * .84); G.fillStyle = field; G.fillRect(W * .1, H * .14, W * .8, H * .72);
+    G.strokeStyle = gold; G.lineWidth = 6; G.strokeRect(W * .06, H * .08, W * .88, H * .84); G.strokeRect(W * .1, H * .14, W * .8, H * .72);
+    for (let i = 0; i < 40; i++) { const x = W * (.07 + .86 * i / 39); G.fillStyle = i % 2 ? gold : '#e8dcc0'; G.beginPath(); G.arc(x, H * .04, 7, 0, 7); G.arc(x, H * .96, 7, 0, 7); G.fill(); }
+    G.save(); G.translate(W / 2, H / 2); for (let k = 5; k > 0; k--) { G.fillStyle = k % 2 ? gold : border; G.beginPath(); G.ellipse(0, 0, W * .07 * k, H * .065 * k, 0, 0, 7); G.fill(); }
+    G.fillStyle = '#e8dcc0'; for (let a = 0; a < 16; a++) { G.rotate(Math.PI / 8); G.beginPath(); G.ellipse(W * .2, 0, 22, 9, 0, 0, 7); G.fill(); } G.restore();
+    for (let i = 0; i < 260; i++) { G.fillStyle = ['#e8dcc0', gold, border, '#2a5a3a'][Math.floor(r() * 4)]; G.globalAlpha = .55; const x = W * (.12 + .76 * r()), y = H * (.16 + .68 * r()); if (Math.hypot((x - W / 2) / W, (y - H / 2) / H) < .22) continue; G.fillRect(x, y, 8, 8); } G.globalAlpha = 1; });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({ map: tex, roughness: .95 })); m.rotation.x = -Math.PI / 2; m.position.y = .02; return m;
+}
+// a hanging dark cloth that TEARS along a jagged vertical seam: userData.tear(u) (0 whole → 1 torn: the two halves part and sag apart, a thin light line through the gap).
+// Symbolic only (grief): never attached to a figure. Origin at the top centre.
+export function tornCloth({ w = 3, h = 4.4, color = '#0b0b0e', trim = '#c99a3a', seed = 53 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const seam = []; const N = 14; for (let i = 0; i <= N; i++) seam.push([(r() - .5) * w * .1, -h * i / N]);
+  const half = s => { const sh = new THREE.Shape(); sh.moveTo(s * w / 2, 0); sh.lineTo(seam[0][0], 0); seam.forEach(([x, y]) => sh.lineTo(x, y)); sh.lineTo(s * w / 2, -h); sh.lineTo(s * w / 2, 0);
+    const geo = new THREE.ShapeGeometry(sh, 6); const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color, roughness: .9, side: THREE.DoubleSide, emissive: '#050505' }));
+    const tr = new THREE.Mesh(new THREE.BoxGeometry(w / 2, .08, .04), new THREE.MeshStandardMaterial({ color: trim, metalness: .8, roughness: .3 })); tr.position.set(s * w / 4, -.04, .02);
+    const p = new THREE.Group(); p.add(mesh, tr); return p; };
+  const L = half(-1), R = half(1); g.add(L, R);
+  const line = new THREE.Mesh(new THREE.PlaneGeometry(.06, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 2.0, 1.3), transparent: true, opacity: 0 })); line.position.set(0, -h / 2, -.05); g.add(line);
+  g.userData.tear = u => { const k = clamp(u); L.position.x = -k * w * .16; R.position.x = k * w * .16; L.rotation.z = k * .07; R.rotation.z = -k * .07; line.scale.x = 1 + k * 8; line.material.opacity = k * .9; };
+  g.userData.tear(0); return g;
+}
