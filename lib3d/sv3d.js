@@ -879,3 +879,87 @@ export function tornCloth({ w = 3, h = 4.4, color = '#0b0b0e', trim = '#c99a3a',
   g.userData.tear = u => { const k = clamp(u); L.position.x = -k * w * .16; R.position.x = k * w * .16; L.rotation.z = k * .07; R.rotation.z = -k * .07; line.scale.x = 1 + k * 8; line.material.opacity = k * .9; };
   g.userData.tear(0); return g;
 }
+
+// ---------- ep51 (Jannat al-Baqi): stoneMounds, greenDomeMosque, fourGraves, thornTrees, lowWall ----------
+// a field of plain low graves (al-Baqi today): low earth mounds, each marked by small rough upright stones at head and foot, scattered pebbles.
+// Instanced (one draw call per kind). clear: [[x, z, r]], lanes: [[x, halfWidth]] or [[x, hw, 'z']] for lanes along x at z. Origin ground centre.
+export function stoneMounds({ w = 120, d = 160, n = 2600, seed = 51, clear = [], lanes = [], tint = '#c8b896', earth = '#b49c76' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const em = new THREE.MeshStandardMaterial({ color: earth, roughness: 1 }), sm = new THREE.MeshStandardMaterial({ color: tint, roughness: .95, flatShading: true });
+  const mound = new THREE.SphereGeometry(1, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2); mound.scale(.42, .11, .95);
+  const stone = new THREE.DodecahedronGeometry(.13, 0); stone.scale(1, 1.9, .7); stone.translate(0, .17, 0);
+  const pebble = new THREE.DodecahedronGeometry(.06, 0);
+  const mm = new THREE.InstancedMesh(mound, em, n), st = new THREE.InstancedMesh(stone, sm, n * 2), pb = new THREE.InstancedMesh(pebble, sm, n * 3);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), C = new THREE.Color(), V = new THREE.Vector3(), S = new THREE.Vector3();
+  const free = (x, z) => !clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr) && !lanes.some(([lx, hw, ax]) => ax === 'z' ? Math.abs(z - lx) < hw : Math.abs(x - lx) < hw);
+  const rows = Math.round(d / 2.3), cols = Math.round(w / 1.25), keep = Math.min(.92, n / (rows * cols)); let k = 0, ks = 0, kp = 0;
+  for (let i = 0; i < rows && k < n; i++) for (let j = 0; j < cols && k < n; j++) {
+    if (r() > keep) continue; const x = -w / 2 + (j + .5) * w / cols + (r() - .5) * .35, z = -d / 2 + (i + .5) * d / rows + (r() - .5) * .4; if (!free(x, z)) continue;
+    const ry = (r() - .5) * .12, s = .85 + r() * .35; Q.setFromEuler(E.set(0, ry, 0));
+    M.compose(V.set(x, 0, z), Q, S.set(s, .8 + r() * .6, s)); mm.setMatrixAt(k, M); mm.setColorAt(k, C.set(earth).offsetHSL(0, (r() - .5) * .04, (r() - .5) * .12)); k++;
+    [-1, 1].forEach(e => { if (r() < .15) return; Q.setFromEuler(E.set((r() - .5) * .3, r() * 3, (r() - .5) * .3)); const ss = .7 + r() * .7;
+      M.compose(V.set(x + (r() - .5) * .1, 0, z + e * .9 * s), Q, S.set(ss, ss * (.7 + r() * .6), ss)); st.setMatrixAt(ks, M); st.setColorAt(ks, C.set(tint).offsetHSL(0, 0, (r() - .5) * .22)); ks++; });
+    for (let p = 0; p < 3; p++) { M.compose(V.set(x + (r() - .5) * .8, .08 + r() * .05, z + (r() - .5) * 1.6), Q, S.set(1, 1, 1)); pb.setMatrixAt(kp, M); pb.setColorAt(kp, C.set(tint).offsetHSL(0, 0, (r() - .5) * .3)); kp++; } }
+  mm.count = k; st.count = ks; pb.count = kp; g.add(mm, st, pb);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w * 3, d * 2), new THREE.MeshStandardMaterial({ map: canvasTex(512, 512, (c, W, H) => { c.fillStyle = '#a08a66'; c.fillRect(0, 0, W, H); const q = rng(seed + 2);
+    for (let i = 0; i < 3000; i++) { const v = q() < .55; c.fillStyle = `rgba(${v ? 210 : 96},${v ? 190 : 80},${v ? 150 : 56},${q() * .2})`; c.fillRect(q() * W, q() * H, 2 + q() * 8, 2 + q() * 8); } }, { repeat: [10, 10] }), roughness: 1 }));
+  fl.rotation.x = -Math.PI / 2; g.add(fl); g.userData.counts = [k, ks, kp]; return g;
+}
+// a large white arcaded mosque with a GREEN dome and n slender minarets (an original Madinah-type landmark, not a copy). Faces +z. Origin ground centre.
+export function greenDomeMosque({ w = 90, d = 70, h = 14, domeR = 7, minH = 70, seed = 51, lampCol = '#fff0c0' } = {}) { // lampCol: minaret lamp rings (dim it by day)
+  const g = new THREE.Group(); const ws = whiteStone(); const r = rng(seed);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({ color: '#b8ae9a', roughness: .85 })); body.position.y = h / 2; g.add(body);
+  [[0, d / 2 + .6, 0, w], [0, -d / 2 - .6, Math.PI, w], [w / 2 + .6, 0, Math.PI / 2, d], [-w / 2 - .6, 0, -Math.PI / 2, d]].forEach(([x, z, ry, span]) => {
+    const a = arcade({ n: Math.round(span / 6), w: 6, h: h * .9, aw: 4, ah: h * .62, depth: 1.2, mat: new THREE.MeshStandardMaterial({ color: '#c9bea8', roughness: .85 }), trim: new THREE.MeshStandardMaterial({ color: '#c8b48a', roughness: .6 }) }); a.position.set(x, 0, z); a.rotation.y = ry; g.add(a); });
+  const domeMat = new THREE.MeshStandardMaterial({ color: '#2f8a4e', roughness: .38, metalness: .2, emissive: '#1a6a34', emissiveIntensity: .55 });
+  const dm = dome({ r: domeR, h: domeR * 1.15, drumH: domeR * .7, onion: 1.03, ribs: 12, windows: 10, mat: domeMat, drumMat: ws }); dm.position.set(-w * .22, h, d * .18); g.add(dm);
+  // small silver-grey domes on the roof
+  const sd = new THREE.MeshStandardMaterial({ color: '#cfd2d4', roughness: .35, metalness: .6 });
+  for (let i = 0; i < 18; i++) { const sx = (r() - .5) * w * .8, sz = (r() - .5) * d * .8; if (Math.hypot(sx + w * .22, sz - d * .18) < domeR * 2) continue;
+    const s = new THREE.Mesh(new THREE.SphereGeometry(2.2, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), sd); s.position.set(sx, h, sz); g.add(s); }
+  const mt = MAT.tile({ base: '#efe6d2', line: '#c8b48a', accent: '#2f8a4e', repeat: [3, 12] });
+  [[-w / 2, d / 2], [w / 2, d / 2], [-w / 2, -d / 2], [w / 2, -d / 2], [-w * .22 - domeR * 1.8, d * .18 + domeR * 1.6]].forEach(([x, z], i) => {
+    const m = minaret({ h: minH * (i === 4 ? .8 : 1), r: 2.1, tile: mt, gold: new THREE.MeshStandardMaterial({ color: '#d8d0b8', metalness: .5, roughness: .3 }), balconies: 3, lightCol: lampCol }); m.position.set(x, 0, z); g.add(m); });
+  g.userData = { dome: dm, domeTop: new THREE.Vector3(-w * .22, h + domeR * 2.4, d * .18) }; return g;
+}
+// four plain graves side by side inside a low stone kerb (the Imams of al-Baqi). userData.light(i, u) lights grave i (0..3) with a soft gold glow;
+// userData.anchors[i] = Object3D above each grave for 2D chips. Graves run along x, gap apart. Origin ground centre.
+export function fourGraves({ gap = 1.6, kerbH = .35, seed = 51 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const sm = new THREE.MeshStandardMaterial({ color: '#c4b08a', roughness: .95, flatShading: true });
+  const kerb = new THREE.Group(); const W = gap * 4 + .8, D = 3.4; const km = new THREE.MeshStandardMaterial({ color: '#d6c6a4', roughness: .9 });
+  [[0, D / 2, W, .25], [0, -D / 2, W, .25], [W / 2, 0, .25, D], [-W / 2, 0, .25, D]].forEach(([x, z, sx, sz]) => { const b = new THREE.Mesh(new THREE.BoxGeometry(sx, kerbH, sz), km); b.position.set(x, kerbH / 2, z); kerb.add(b); });
+  g.add(kerb);
+  const items = [], anchors = [];
+  for (let i = 0; i < 4; i++) { const x = (i - 1.5) * gap; const em = new THREE.MeshStandardMaterial({ color: '#8f7a58', roughness: 1, emissive: '#ffcf70', emissiveIntensity: 0 });
+    const m = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), em); m.scale.set(.5, .2, 1.15); m.position.set(x, 0, 0); g.add(m);
+    const stM = new THREE.MeshStandardMaterial({ color: '#d2c09a', roughness: .9, flatShading: true, emissive: '#ffd890', emissiveIntensity: 0 });
+    [-1, 1].forEach(e => { const s = new THREE.Mesh(new THREE.DodecahedronGeometry(.16, 0), stM); s.scale.set(1, 2, .7); s.position.set(x, .26, e * 1.1); s.rotation.y = r() * 3; g.add(s); });
+    for (let p = 0; p < 10; p++) { const pb = new THREE.Mesh(new THREE.DodecahedronGeometry(.07, 0), sm); pb.position.set(x + (r() - .5) * .8, .12 + r() * .06, (r() - .5) * 2); g.add(pb); }
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,232,170,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(2.2, 2.6, 1); halo.position.set(x, .7, 0); g.add(halo);
+    const beam = lightShaft({ rTop: .25, rBottom: .7, len: 9, color: '#ffe2a0', opacity: 0 }); beam.position.set(x, 9, 0); g.add(beam);
+    const pl = new THREE.PointLight('#ffd890', 0, 6, 1.6); pl.position.set(x, 1, 0); g.add(pl);
+    const a = new THREE.Object3D(); a.position.set(x, 2.2, 0); g.add(a); anchors.push(a);
+    items.push({ em, stM, halo, beam, pl }); }
+  g.userData.light = (i, u) => { const o = items[i], k = clamp(u); o.em.emissiveIntensity = .5 * k; o.stM.emissiveIntensity = .7 * k; o.halo.material.opacity = .32 * k; o.beam.material.uniforms.opacity.value = .2 * k; o.pl.intensity = 3 * k; };
+  g.userData.update = t => items.forEach(o => o.beam.userData.update(t));
+  g.userData.anchors = anchors; for (let i = 0; i < 4; i++) g.userData.light(i, 0); return g;
+}
+// scrubby thorn trees (gharqad / boxthorn-like shrubs): twisted short trunk + clumped dark-green crowns, instanced; clear zones. Origin ground centre.
+export function thornTrees({ n = 60, w = 80, d = 80, seed = 52, clear = [] } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const tg = [], cg = [];
+  for (let i = 0, k = 0; i < n * 4 && k < n; i++) { const x = (r() - .5) * w, z = (r() - .5) * d; if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) continue; k++;
+    const h = 1.6 + r() * 1.8, lean = (r() - .5) * .4;
+    const tr = new THREE.CylinderGeometry(.06, .14, h, 5); tr.translate(0, h / 2, 0); tr.rotateZ(lean); tr.translate(x, 0, z); tg.push(tr);
+    for (let c = 0; c < 4; c++) { const s = .5 + r() * .7; const cr = new THREE.IcosahedronGeometry(s, 0); cr.scale(1.2, .7, 1.1); cr.translate(x + Math.sin(lean) * -h + (r() - .5) * 1.1, h * (.8 + r() * .3), z + (r() - .5) * 1.1); cg.push(cr); } }
+  g.add(new THREE.Mesh(mergeGeometries(tg), new THREE.MeshStandardMaterial({ color: '#4a3a28', roughness: 1 })));
+  g.add(new THREE.Mesh(mergeGeometries(cg), new THREE.MeshStandardMaterial({ color: '#4e5e34', roughness: 1, flatShading: true })));
+  return g;
+}
+// a low white perimeter wall around a w x d rectangle with a gate gap on the +z side at gateX. Origin ground centre.
+export function lowWall({ w = 120, d = 160, h = 3.2, t = .8, gateX = 0, gateW = 8 } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: '#c4b8a0', roughness: .9 });
+  const seg = (x, z, sx, sz) => { const b = new THREE.Mesh(new THREE.BoxGeometry(sx, h, sz), m); b.position.set(x, h / 2, z); g.add(b); const c = new THREE.Mesh(new THREE.BoxGeometry(sx + .2, .25, sz + .2), new THREE.MeshStandardMaterial({ color: '#b8a888', roughness: .7 })); c.position.set(x, h + .12, z); g.add(c); };
+  seg(0, -d / 2, w, t); seg(-w / 2, 0, t, d); seg(w / 2, 0, t, d);
+  const l1 = gateX - gateW / 2 + w / 2, l2 = w / 2 - (gateX + gateW / 2); seg(-w / 2 + l1 / 2, d / 2, l1, t); seg(w / 2 - l2 / 2, d / 2, l2, t);
+  return g;
+}
