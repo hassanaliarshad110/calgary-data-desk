@@ -8169,5 +8169,35 @@
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot (60 min after the 10:00 YouTube Short; next post 16:00)."
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 7 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-07 10:42 Calgary (16:42 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): max 4.7 C (max_air_temp_pst1hr 12Z), min -3.0 C (min_air_temp_pst1hr 08Z), latest 3.4 C at 16Z. Dec 7 history 1926-2025 (100 years): top-5 highs 14.2 (2020), 13.6 (2017), 12.5 (1984), 11.3 (2006), 11.1 (1928); coldest highs -28.3 (1977), -26.1 (1972), -24.4 (1927), -22.2 (1995), -21.1 (1932); coldest mins -36.7 (1972), -34.0 (1977), -32.2 (1995), -32.0 (1980), -31.7 (1927); warmest mins 2.5 (2024), 2.2 (1938), 2.1 (2020), 1.6 (1990), -1.1 (1940). Today: high so far reached in 27 of 100 years; no rank.",
+   "chinook_ge_15": false,
+   "chinook_note": "today's range so far 7.7 C (-3.0 to 4.7); Dec 6 chinook already posted",
+   "gust": "gust fields MSNG in SWOB; 2-min wind 29.2 km/h from 281 deg at 16Z",
+   "gust_ge_80": false,
+   "first_snow": "no (already Nov 17); snow depth 2 cm at 12Z",
+   "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts (16:44 UTC)",
+   "traffic_incidents_today_so_far": "7 (local day, feed latest 15:04 UTC); prior 365-day max 111, p99 58: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualifies at 10:42",
+  "watch_note": "Top-5 Dec 7 high needs >= 11.1 C; warm-min top 5 needs >= 1.6 C (already -3.0); cold ranks need <= -31.7 C min or <= -21.1 C max. At 16:41/19:41 only new triggers (ECCC warning, gust >= 80, 15 C chinook rise, traffic spike, confirmed news) can qualify.",
+  "evidence": "production/2026-12-07-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261207/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
+  ],
+  "next_check": "16:41"
  }
 ]
