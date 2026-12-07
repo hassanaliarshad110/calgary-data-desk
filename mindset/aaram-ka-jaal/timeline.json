@@ -1,0 +1,196 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.538
+},
+{
+"id": "sc2",
+"start": 2.538,
+"lines": [
+"n2"
+],
+"dur": 6.459
+},
+{
+"id": "sc3",
+"start": 8.997,
+"lines": [
+"n3"
+],
+"dur": 3.634
+},
+{
+"id": "sc4",
+"start": 12.631,
+"lines": [
+"n4"
+],
+"dur": 4.546
+},
+{
+"id": "sc5",
+"start": 17.177,
+"lines": [
+"n5",
+"q1"
+],
+"dur": 6.822
+},
+{
+"id": "sc6",
+"start": 23.999,
+"lines": [
+"n6"
+],
+"dur": 5.677
+},
+{
+"id": "sc7",
+"start": 29.676,
+"lines": [
+"q2"
+],
+"dur": 4.654
+},
+{
+"id": "sc8",
+"start": 34.33,
+"lines": [
+"n7"
+],
+"dur": 3.614
+},
+{
+"id": "sc9",
+"start": 37.944,
+"lines": [
+"n8"
+],
+"dur": 6.217
+},
+{
+"id": "sc10",
+"start": 44.161,
+"lines": [
+"n9"
+],
+"dur": 2.766
+},
+{
+"id": "sc11",
+"start": 46.927,
+"lines": [
+"n10"
+],
+"dur": 7.063
+},
+{
+"id": "sc12",
+"start": 53.99,
+"lines": [
+"n11"
+],
+"dur": 1.933
+},
+{
+"id": "sc13",
+"start": 55.923,
+"lines": [
+"n12"
+],
+"dur": 2.705
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.348,
+"kind": "N",
+"cap": "He won his city back... then lost it for good."
+},
+"n2": {
+"start": 2.598,
+"dur": 6.259,
+"kind": "N",
+"cap": "Milan, 1499. A French army is coming. Duke Ludovico Sforza doesn't make a stand. He flees."
+},
+"n3": {
+"start": 9.057,
+"dur": 3.484,
+"kind": "N",
+"cap": "Months later, he hires Swiss soldiers... and takes Milan back."
+},
+"n4": {
+"start": 12.691,
+"dur": 4.296,
+"kind": "N",
+"cap": "Then the Swiss won't fight. He's caught in disguise... and dies a prisoner in France."
+},
+"n5": {
+"start": 17.237,
+"dur": 2.987,
+"kind": "N",
+"cap": "Machiavelli names the Duke of Milan... and won't blame luck."
+},
+"q1": {
+"start": 20.524,
+"dur": 3.285,
+"kind": "Q",
+"cap": "\"\u2026do not let our princes accuse fortune\u2026 but rather their own sloth\u2026\""
+},
+"n6": {
+"start": 24.059,
+"dur": 5.427,
+"kind": "N",
+"cap": "In calm years, they never imagined change. When trouble came, they ran... and hoped to be called back."
+},
+"q2": {
+"start": 29.736,
+"dur": 4.354,
+"kind": "Q",
+"cap": "\"\u2026you would never wish to fall because you trusted to be able to find someone later on to restore you.\""
+},
+"n7": {
+"start": 34.39,
+"dur": 3.414,
+"kind": "N",
+"cap": "Like losing your starting spot... and just waiting for the coach to call you back."
+},
+"n8": {
+"start": 38.004,
+"dur": 6.017,
+"kind": "N",
+"cap": "Machiavelli calls that a last resort. A comeback that rests on others won't hold. Ludovico's rested on hired soldiers."
+},
+"n9": {
+"start": 44.221,
+"dur": 2.566,
+"kind": "N",
+"cap": "Hope is a fine backup... and a terrible plan A."
+},
+"n10": {
+"start": 46.987,
+"dur": 6.863,
+"kind": "N",
+"cap": "Whatever you're hoping to get back... a spot, a client, a chance... do the part nobody has to approve. Today, before anyone calls."
+},
+"n11": {
+"start": 54.05,
+"dur": 1.683,
+"kind": "N",
+"cap": "What's the spot you're done waiting for?"
+},
+"n12": {
+"start": 55.983,
+"dur": 2.245,
+"kind": "N",
+"cap": "Win it back yourself... and follow Awazzzz."
+}
+},
+"total": 58.628
+}

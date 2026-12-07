@@ -1,0 +1,14 @@
+h1 [N] He won his city back... then lost it for good.
+n2 [N] Milan, 1499. A French army is coming. Duke Ludovico Sforza doesn't make a stand. He flees.
+n3 [N] Months later, he hires Swiss soldiers... and takes Milan back.
+n4 [N] Then the Swiss won't fight. He's caught in disguise... and dies a prisoner in France.
+n5 [N] Machiavelli names the Duke of Milan... and won't blame luck.
+q1 [Q] "…do not let our princes accuse fortune… but rather their own sloth…"
+n6 [N] In calm years, they never imagined change. When trouble came, they ran... and hoped to be called back.
+q2 [Q] "…you would never wish to fall because you trusted to be able to find someone later on to restore you."
+n7 [N] Like losing your starting spot... and just waiting for the coach to call you back.
+n8 [N] Machiavelli calls that a last resort. A comeback that rests on others won't hold. Ludovico's rested on hired soldiers.
+n9 [N] Hope is a fine backup... and a terrible plan A.
+n10 [N] Whatever you're hoping to get back... a spot, a client, a chance... do the part nobody has to approve. Today, before anyone calls.
+n11 [N] What's the spot you're done waiting for?
+n12 [N] Win it back yourself... and follow Awazzzz.
