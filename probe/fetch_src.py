@@ -1,12 +1,14 @@
-import sys, os, urllib.request, time
+import os, sys, urllib.request
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-U = ['https://sacred-texts.com/isl/masnavi/msn01.htm', 'https://www.sacred-texts.com/isl/masnavi/msn01.htm',
-     'https://www.intratext.com/IXT/ENG0134/_INDEX.HTM'] + [f'https://www.intratext.com/IXT/ENG0134/_P{i}.HTM' for i in range(1, 12)]
-for u in U:
-    n = u.split('//')[1].replace('/', '_')
-    for k in range(3):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'}), timeout=30)
-            open(os.path.join(out, n), 'wb').write(r.read()); print('ok', u); break
-        except Exception as e:
-            print('fail', u, e); time.sleep(3)
+U = {
+ 'prince_ch24.xhtml': 'https://raw.githubusercontent.com/standardebooks/niccolo-machiavelli_the-prince_w-k-marriott/master/src/epub/text/chapter-24.xhtml',
+ 'prince_ch25.xhtml': 'https://raw.githubusercontent.com/standardebooks/niccolo-machiavelli_the-prince_w-k-marriott/master/src/epub/text/chapter-25.xhtml',
+ 'gutenberg_1232.htm': 'https://www.gutenberg.org/files/1232/1232-h/1232-h.htm',
+ 'wiki_ludovico.json': 'https://en.wikipedia.org/w/index.php?title=Ludovico_Sforza&action=raw',
+ 'wiki_frederick_naples.json': 'https://en.wikipedia.org/w/index.php?title=Frederick_of_Naples&action=raw',
+}
+for f, u in U.items():
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (research; hassanaliarshad110)'}), timeout=60)
+        open(os.path.join(out, f), 'wb').write(r.read()); print('ok', f)
+    except Exception as e: print('fail', f, e)
