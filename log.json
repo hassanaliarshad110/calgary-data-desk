@@ -8431,11 +8431,103 @@
      "youtube short"
     ],
     "publish_at": "2026-12-07T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "published",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "time_note": "Fixed CIVIC time 15:00; 60+ min from every other Calgary Insight post today (12:30 flagship; 16:00 Hassan's Lost Capital film (draft), 16:30 Lost Capital Part 1, 17:30 flagship film, 18:30 fun fact).",
-    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Zoo Short, 15:00 this, 16:30 Lost Capital Part 1 Short, 17:30 Inglewood film = 4 (section 0 cap); Hassan's 16:00 Lost Capital film is a draft and would make 5 if he publishes it. Today's PM fun fact (18:30) should defer its YouTube copy."
+    "youtube_count_note": "Today's YouTube uploads with this one: 10:00 Zoo Short, 15:00 this, 16:30 Lost Capital Part 1 Short, 17:30 Inglewood film = 4 (section 0 cap); Hassan's 16:00 Lost Capital film is a draft and would make 5 if he publishes it. Today's PM fun fact (18:30) should defer its YouTube copy.",
+    "confirmed": "2026-12-07 (PM fun-fact run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1183704860858655",
+     "instagram": "https://www.instagram.com/reel/DgqWk3-zMzW/",
+     "youtube": "https://www.youtube.com/shorts/mo6xYDQecAs"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Calgary Expo started on half a floor",
+  "topic_used": "Calgary Expo began in 2006 on half the top floor of the Big Four Building at Stampede Park (50 advance tickets, about 3,400 came); next year it expanded into the BMO Centre; by 2019 it regularly drew about 100,000",
+  "changed_from_calendar": null,
+  "why_this_story": "Calendar topic kept; passes 0b.7b: a giant familiar event shown surprisingly small at its start (0b.2b), not a milestone or statistic study.",
+  "central_figure": "half the top floor of the Big Four Building (2006)",
+  "sources": [
+   "https://amp.cbc.ca/news/canada/calgary/calgary-expo-origin-story-started-small-1.5110813",
+   "https://en.wikipedia.org/wiki/Calgary_Expo"
+  ],
+  "length_s": 25.16,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-PM/calgary-expo-half-a-floor.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-PM/calgary-expo-half-a-floor-thumb.jpg",
+  "package": "packages/2026-12-07-PM-expo-half-a-floor.md",
+  "scene": "production/2026-12-07-PM/scene.js",
+  "identity": "Data Explainer lead + Storyteller crowd + Civic counter",
+  "link": "https://calgaryinsight.ca/visit/stampede/?utm_source=<facebook|youtube>&utm_medium=social&utm_campaign=calgary-expo-half-a-floor",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this unattended run (PROVENANCE_REQUIRED) and the shell proxy blocks the site; /visit/stampede/ loaded 200 via the studio-probe lane in today's 11:00 HISTORY run ('The Calgary Stampede: a visitor's guide'), and its 'Stampede Park all year' section (web/visit_content.py on main) names the BMO Centre for shows and conventions.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-07-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lines": 5,
+   "mean_acc": 0.952,
+   "check": [],
+   "pauses_closed": [],
+   "names_heard": "Calgary Expo, Big Four Building, BMO Centre (b-m-o) all heard as written"
+  },
+  "qc": {
+   "stills": "pass (hook on screen at 0.0 s, map push-in moving at 0.0/0.5/1.0/1.5 s; labels moved clear of the caption band after the first stills)",
+   "final": "pass (contact sheet checked; counter slam ghost removed; closing frame shows question, Drop your thoughts below and calgaryinsight.ca; no end card)",
+   "scores": {
+    "opening": 2,
+    "every_scene_informs": 2,
+    "rendered": 2,
+    "transitions": 2,
+    "style": 2,
+    "data_map_accuracy": 2,
+    "not_slideshow": 2,
+    "house_style": 2,
+    "safe_areas": 1,
+    "captions_match": 2,
+    "sound": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.6,
+   "format": "1080x1920 30 fps H.264, 8.6 MB"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 458608842,
+    "uuid": "8794524932841359972",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8794524932841359972",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-07T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 458608856,
+    "uuid": "4249297376728992655",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4249297376728992655",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-08T11:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true,
+    "note": "Dec 7 already had 4 YouTube uploads (10:00 zoo Short, 15:00 news, 16:30 Lost Capital Part 1, 17:30 Inglewood film), so the YouTube copy moved to Dec 8 11:00. Dec 8 now has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00): Dec 8's own fun fact should defer its YouTube copy."
    }
   ]
  }

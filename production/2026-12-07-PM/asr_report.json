@@ -1,0 +1,133 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.952
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary Expo started on half a floor.",
+    "said": "Calgary Expo started on half a floor.",
+    "heard": "Calgary Expo started on half a floor.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.155,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "In two thousand six, it filled half the top floor of the Big Four Building.",
+    "said": "In two thousand six, it filled half the top floor of the Big Four Building.",
+    "heard": "In 2006, it filled half the top floor of the Big Four building.",
+    "acc": 0.933,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 4.011,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Only fifty advance tickets sold. Then about three thousand four hundred fans showed up.",
+    "said": "Only fifty advance tickets sold. Then about three thousand four hundred fans showed up.",
+    "heard": "Only 50 advance tickets sold. Then about 3,400 fans showed up.",
+    "acc": 0.929,
+    "mismatches": [
+     "thousand->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.929
+     }
+    ],
+    "dur": 5.015,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The next year, it expanded into the BMO Centre. By twenty nineteen, it regularly drew about a hundred thousand fans.",
+    "said": "The next year, it expanded into the BMO Centre. By twenty nineteen, it regularly drew about a hundred thousand fans.",
+    "heard": "The next year, it expanded into the BMO Center. By 2019, it regularly drew about 100,000 fans.",
+    "acc": 0.9,
+    "mismatches": [
+     "a->one",
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 7.297,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Have you been to Calgary Expo? Yes or no? Drop your thoughts below.",
+    "said": "Have you been to Calgary Expo? Yes or no? Drop your thoughts below.",
+    "heard": "Have you been to Calgary Expo? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.003,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

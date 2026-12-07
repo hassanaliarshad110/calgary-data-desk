@@ -47,6 +47,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - The daily 18:30 fun fact, plus mini-story specials.
 
 ### To add
+- [ ] 2026-12-07 · Calgary Expo Started on Half a Floor · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-07 18:30; YouTube Short 2026-12-08 11:00)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -88,7 +89,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
-- [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · (scheduled, not published yet: Instagram Reel + Facebook Reel + YouTube Short 2026-12-07 15:00)
+- [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · YouTube: [Short](https://www.youtube.com/shorts/mo6xYDQecAs) · Facebook: [reel](https://facebook.com/reel/1183704860858655)
 
 - [ ] 2026-11-09 · Calgary's 2027 budget: what the preliminary numbers say · YouTube: [Short](https://www.youtube.com/shorts/JHlV0Ik29jU) · Facebook: [reel](https://facebook.com/reel/1777468610218016)
 - [ ] 2026-11-11 · Calgary's proposed budget: what it means for a typical home · YouTube: [Short](https://www.youtube.com/shorts/T1V7weO-uj4) · Facebook: [reel](https://facebook.com/reel/2351127165426353)
