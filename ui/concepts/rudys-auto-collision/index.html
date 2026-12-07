@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Rudy's Auto Refinishing &amp; Collision · website concept</title>
+<meta name="description" content="Unofficial website concept for Rudy's Auto Refinishing & Collision, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Rudy's Auto Refinishing & Collision · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official Rudy's Auto Refinishing & Collision website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3261E'/%3E%3Cpath d='M20 46V18h14a9 9 0 0 1 0 18H20m14 0 10 10' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4F0; --s1:#FFFFFF; --s2:#EFECE6; --s3:#E4E0D8;
+  --text:#141414; --muted:#5C5A55; --faint:#8A877F;
+  --accent:#B3261E; --accent-2:#8E1C16; --accent-soft:rgba(179,38,30,.08);
+  --dark:#181818; --dark-2:#272727;
+  --line:rgba(20,20,20,.10);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Geist",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--accent);color:#fff}
+
+/* text styles */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+/* layout */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--accent);border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--dark);color:#F4F1EA;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:600}
+
+.skip{position:absolute;left:16px;top:-64px;z-index:80;background:var(--text);color:var(--bg);padding:8px 12px;border-radius:8px;text-decoration:none}
+.skip:focus{top:48px}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px}
+.nav-in{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 12px;border-radius:16px;background:rgba(255,255,255,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 8px 24px rgba(20,20,20,.06)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:32px;height:32px;border-radius:8px;background:var(--accent);display:grid;place-items:center;flex:none;color:#fff}
+.mark svg{width:20px;height:20px}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--text);background:rgba(20,20,20,.05)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:0;background:transparent;color:var(--text);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(246,244,240,.95);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 48px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{border-color:rgba(20,20,20,.2);color:var(--text);background:transparent}
+.btn-ghost:hover{background:rgba(20,20,20,.04)}
+.btn-lg{padding:12px 16px}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:32px;color:var(--muted)}
+.proof svg{width:20px;height:20px;color:var(--accent);flex:none}
+
+/* repair card */
+.card{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 64px rgba(20,20,20,.08);position:relative}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px dashed var(--s3)}
+.tag{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block;animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.steps{list-style:none;display:grid;gap:4px;padding:16px 0}
+.steps li{display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:center;padding:8px;border-radius:12px}
+.steps li.now{background:var(--s2)}
+.dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--s2);color:var(--faint)}
+.dot svg{width:16px;height:16px}
+.done .dot{background:var(--text);color:#fff}
+.now .dot{background:var(--accent);color:#fff}
+.steps small{color:var(--faint)}
+.swatches{display:flex;gap:8px;padding-top:16px;border-top:1px dashed var(--s3);align-items:center}
+.sw{width:32px;height:32px;border-radius:8px;border:1px solid var(--line)}
+.swatches span{margin-left:auto;color:var(--muted)}
+.badge{position:absolute;right:24px;top:-24px;background:var(--dark);color:#fff;border-radius:12px;padding:8px 12px;display:flex;align-items:center;gap:8px;animation:float 6s var(--ease) infinite alternate}
+.badge svg{width:16px;height:16px}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+
+/* strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;background:var(--s1)}
+.strip ul{display:flex;flex-wrap:wrap;gap:8px 32px;list-style:none;justify-content:center;color:var(--muted)}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip svg{width:16px;height:16px;color:var(--accent)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.svc{grid-column:span 2;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.svc.wide{grid-column:span 3}
+.svc:hover{transform:translateY(-4px);border-color:rgba(179,38,30,.35)}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:24px;height:24px}
+.svc p{margin-top:8px;color:var(--muted)}
+
+/* choice */
+.choice{background:var(--dark);color:#F4F1EA;border-radius:32px;margin:0 24px;padding:80px 0}
+.choice .eyebrow{color:#FF8A80}
+.choice .eyebrow::before{background:#FF8A80}
+.choice .muted{color:#ABA59A}
+.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.law{background:var(--dark-2);border-radius:24px;padding:32px}
+.law blockquote{font-size:24px;line-height:32px;font-weight:500}
+.law cite{display:block;margin-top:16px;color:#ABA59A;font-style:normal}
+.flow{list-style:none;display:grid;gap:12px;counter-reset:f}
+.flow li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:16px;border-radius:16px;background:var(--dark-2)}
+.flow li::before{counter-increment:f;content:counter(f);width:40px;height:40px;border-radius:12px;background:#F4F1EA;color:var(--dark);display:grid;place-items:center;font-weight:600}
+.flow p{color:#ABA59A;margin-top:4px}
+
+/* tagline reveal */
+.reveal{padding:128px 0}
+.reveal p{max-width:880px;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.reveal .w{color:rgba(20,20,20,.25);transition:color .6s var(--ease)}
+.reveal .w.on{color:var(--text)}
+.reveal .w.on.hl{color:var(--accent)}
+
+/* hail */
+.hail-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hail-list{list-style:none;display:grid;gap:12px;margin-top:24px}
+.hail-list li{display:flex;gap:12px;align-items:flex-start}
+.hail-list svg{width:24px;height:24px;color:var(--accent);flex:none}
+.panel-art{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px;display:grid;gap:16px}
+.meter{display:grid;gap:8px}
+.meter-row{display:flex;justify-content:space-between;color:var(--muted)}
+.bar{height:8px;border-radius:999px;background:var(--s2);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--accent);transform-origin:left;transform:scaleX(0);transition:transform 1.2s var(--ease)}
+.in .bar i{transform:scaleX(var(--v))}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.monogram{aspect-ratio:1/1;border-radius:32px;background:var(--accent);display:grid;place-items:center;color:#fff;position:relative;overflow:hidden}
+.monogram svg{width:45%;height:45%}
+.monogram > span{position:absolute;bottom:24px;left:24px;right:24px;display:flex;justify-content:space-between;color:rgba(255,255,255,.8)}
+.about-grid p+p{margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.fact{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-size:24px;line-height:32px;font-weight:600}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px}
+.hours{width:100%;border-collapse:collapse;margin-top:16px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--accent);font-weight:600}
+.contact-list{list-style:none;display:grid;gap:16px;margin-top:16px}
+.contact-list li{display:flex;gap:12px;align-items:flex-start}
+.contact-list svg{width:24px;height:24px;color:var(--accent);flex:none}
+.contact-list a{text-underline-offset:4px;word-break:break-word}
+
+/* faq */
+.faq{max-width:800px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary svg{width:20px;height:20px;flex:none;transition:transform .5s var(--ease);color:var(--accent)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:680px}
+
+/* final cta */
+.final{background:var(--accent);color:#fff;border-radius:32px;margin:0 24px 96px;padding:80px 24px;text-align:center}
+.final h2{max-width:680px;margin:0 auto}
+.final p{max-width:560px;margin:16px auto 0;color:rgba(255,255,255,.85)}
+.final .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.final .btn-primary{background:#fff;color:var(--accent)}
+.final .btn-primary:hover{background:#F6F4F0}
+.final .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.final .btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+footer{border-top:1px solid var(--line);padding:48px 0 96px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;color:var(--muted)}
+.foot a{text-underline-offset:4px}
+
+/* mobile call bar */
+.callbar{display:none}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.choice-grid,.hail-grid,.about-grid{grid-template-columns:1fr;gap:48px}
+  .svc,.svc.wide{grid-column:span 3}
+  .nav-links{display:none}
+  .menu-btn{display:block}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  .reveal{padding:80px 0}
+  .reveal p{font-size:30px;line-height:36px}
+  .wrap{padding:0 16px}
+  .svc,.svc.wide{grid-column:span 6}
+  .visit-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .fact{padding:12px}
+  .fact b{font-size:20px;line-height:28px}
+  .choice,.final{margin-left:8px;margin-right:8px;border-radius:24px}
+  .choice{padding:64px 0}
+  .law{padding:24px}
+  .law blockquote{font-size:20px;line-height:28px}
+  .box{padding:24px}
+  .nav-in .btn span{display:none}
+  .nav{top:56px}
+  .badge{right:16px}
+  .callbar{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:40;gap:8px;padding:8px;border-radius:16px;background:rgba(24,24,24,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .callbar .btn{flex:1}
+  .callbar .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;scroll-behavior:auto!important}
+  .rv{transform:none;transition:opacity .3s linear}
+  .bar i{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Rudy's Auto Refinishing &amp; Collision website.</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Rudy's Auto Refinishing and Collision, top of page">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V5h6a4.5 4.5 0 0 1 0 9H7m6 0 5 5"/></svg></span>
+      <span class="title-3">Rudy's</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#choice">Shop of choice</a></li>
+      <li><a href="#hail">Hail</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+14032485889"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>403.248.5889</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="panel heading-5" id="panel" aria-label="Mobile">
+  <a href="#services">Services</a>
+  <a href="#choice">Shop of choice</a>
+  <a href="#hail">Hail damage</a>
+  <a href="#about">About</a>
+  <a href="#visit">Visit and hours</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow caption-3">Auto body and refinishing · NE Calgary</p>
+      <h1 class="heading-1">Collision repair and paint,<br>done right since 1998</h1>
+      <p class="sub title-2">A family owned body shop on 28 Street NE. Frame, body, paint, fibreglass and hail repair with factory original (OEM) parts, and a rental car available while yours is with us.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14032485889"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call for an estimate</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:info@rudysautorefinishingcollision.ca?subject=Estimate%20request">Email the shop</a>
+      </div>
+      <p class="proof body-5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Owned and run by Frazer and Mary Lou since 1998</p>
+    </div>
+    <div class="rv" aria-label="Example of how a repair moves through the shop">
+      <div class="card">
+        <div class="badge caption-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="3"/><path d="M7 17v2M17 17v2M3 12h18"/></svg>Rental available</div>
+        <div class="card-top">
+          <div>
+            <p class="caption-3 muted">Your repair</p>
+            <p class="heading-6">Front bumper and fender</p>
+          </div>
+          <span class="tag caption-3"><i></i>In paint</span>
+        </div>
+        <ol class="steps">
+          <li class="done"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="title-4">Estimate and parts order</span><small class="caption-5">OEM parts</small></li>
+          <li class="done"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span><span class="title-4">Frame and body work</span><small class="caption-5">Straight and true</small></li>
+          <li class="now"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></span><span class="title-4">Paint and colour match</span><small class="caption-5">Today</small></li>
+          <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M7 17l2-6h6l2 6M8 21v-2M16 21v-2"/></svg></span><span class="title-4">Ready for pickup</span><small class="caption-5">We call you</small></li>
+        </ol>
+        <div class="swatches">
+          <i class="sw" style="background:#B3261E"></i><i class="sw" style="background:#1D2B3A"></i><i class="sw" style="background:#C9CCD1"></i><i class="sw" style="background:#F2F1EC"></i>
+          <span class="caption-5">Colour matched in house</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <ul class="wrap body-5">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Complete frame</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Full body and paint</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Hail damage</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Fibreglass and PWC</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Rental car available</li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Services</p>
+      <h2 class="heading-2">Everything your car needs after a bad day</h2>
+      <p class="title-2 muted">From a scraped bumper to a bent frame, the whole repair happens under one roof at 920 28 Street NE.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc wide rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15l2-5a3 3 0 0 1 3-2h8a3 3 0 0 1 3 2l2 5v3a1 1 0 0 1-1 1h-2a2 2 0 0 1-4 0H10a2 2 0 0 1-4 0H4a1 1 0 0 1-1-1z"/><path d="M5 15h14"/></svg></div>
+        <h3 class="heading-6">Full service auto body</h3>
+        <p class="body-3">Collision repair from start to finish, with professional auto painting and expert colour matching so the repair disappears into the rest of the car.</p>
+      </article>
+      <article class="svc wide rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16M7 7v10M17 7v10M7 12h10"/></svg></div>
+        <h3 class="heading-6">Complete frame</h3>
+        <p class="body-3">Frame and structural repair after a collision, so the car sits, drives and wears its tires the way it did before.</p>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15a5 5 0 1 1 9.6-2A4 4 0 1 1 17 21H8a4 4 0 0 1-1-6"/><path d="M9 10l-1 2M13 9l-1 2"/></svg></div>
+        <h3 class="heading-6">Hail damage repair</h3>
+        <p class="body-3">Dents and damaged paint after a Calgary storm, repaired and refinished.</p>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3 2 6 2 9 0s6-2 9 0"/><path d="M5 14l3-6h7l4 6z"/></svg></div>
+        <h3 class="heading-6">Fibreglass and speciality</h3>
+        <p class="body-3">Fibreglass repair and refinishing, including personal watercraft (PWC).</p>
+      </article>
+      <article class="svc rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></div>
+        <h3 class="heading-6">Rental available</h3>
+        <p class="body-3">Ask for a rental car when you book, so the repair does not stop your week.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="choice" id="choice">
+  <div class="wrap choice-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Your shop of choice</p>
+      <h2 class="heading-2">Your car, your choice of body shop</h2>
+      <p class="title-2 muted" style="margin-top:16px">After a collision, someone may suggest a shop for you. Where your car gets fixed is still your call.</p>
+      <div class="law" style="margin-top:32px">
+        <blockquote>You have the right, by law, to have your car repaired at your shop of choice.</blockquote>
+        <cite class="body-6">Ask for Rudy's by name when you report the claim.</cite>
+      </div>
+    </div>
+    <ol class="flow rv">
+      <li><div><p class="title-3">Call or drop in</p><p class="body-6">Phone 403.248.5889 or bring the car to Unit 4, 920 28 Street NE for a look.</p></div></li>
+      <li><div><p class="title-3">Name Rudy's as your shop</p><p class="body-6">Tell your insurer where you want the work done. It is your decision.</p></div></li>
+      <li><div><p class="title-3">We repair with OEM parts</p><p class="body-6">Factory original parts, then paint and colour matching in house.</p></div></li>
+      <li><div><p class="title-3">Drive a rental in the meantime</p><p class="body-6">A rental car is available while yours is in the shop.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="reveal" aria-label="Our promise">
+  <div class="wrap">
+    <p id="tagline">One family. One shop on 28 Street NE. Every repair since 1998 finished like it was our own car.</p>
+  </div>
+</section>
+
+<section id="hail">
+  <div class="wrap hail-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Hail damage</p>
+      <h2 class="heading-2">When a summer storm hits, call before the line gets long</h2>
+      <p class="title-2 muted" style="margin-top:16px">Calgary storms come in hard and fast, with little time to get the car under cover. Afterwards, we put the panels and the paint back the way they were.</p>
+      <ul class="hail-list body-3">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Dented hoods, roofs and trunk lids</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Damaged paint refinished and colour matched</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Rental car while yours is being repaired</li>
+      </ul>
+      <div class="ctas" style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14032485889">Book a hail estimate</a>
+      </div>
+    </div>
+    <div class="panel-art rv" aria-label="Illustration of a hail repair checklist">
+      <p class="caption-3 muted">Hail repair checklist</p>
+      <div class="meter"><div class="meter-row body-5"><span>Hood</span><span>Repaired</span></div><div class="bar"><i style="--v:1"></i></div></div>
+      <div class="meter"><div class="meter-row body-5"><span>Roof</span><span>Repaired</span></div><div class="bar"><i style="--v:1"></i></div></div>
+      <div class="meter"><div class="meter-row body-5"><span>Trunk lid</span><span>In progress</span></div><div class="bar"><i style="--v:.62"></i></div></div>
+      <div class="meter"><div class="meter-row body-5"><span>Paint and clear coat</span><span>Next</span></div><div class="bar"><i style="--v:.18"></i></div></div>
+      <p class="caption-5 muted">Example only. Every car gets its own estimate.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap about-grid">
+    <div class="monogram rv" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V5h6a4.5 4.5 0 0 1 0 9H7m6 0 5 5"/></svg>
+      <span class="caption-3"><span>Est. 1998</span><span>28 Street NE</span></span>
+    </div>
+    <div class="rv">
+      <p class="eyebrow caption-3">About Rudy's</p>
+      <h2 class="heading-2">A family owned body shop, not a chain</h2>
+      <p class="title-2 muted" style="margin-top:16px">Buying Rudy's in 1998 was a dream come true for Frazer and Mary Lou, and they still run the shop together.</p>
+      <p class="body-3 muted">Frazer discovered his passion for auto body repair more than 26 years ago. Mary Lou has loved cars since she was a kid, always tinkering, repairing or maintaining one car or another. Many of the people who bring their cars to Rudy's have been coming back since the start.</p>
+      <div class="facts">
+        <div class="fact"><b>1998</b><span class="caption-5 muted">Owned by Frazer and Mary Lou</span></div>
+        <div class="fact"><b>OEM</b><span class="caption-5 muted">Factory original parts</span></div>
+        <div class="fact"><b>NE</b><span class="caption-5 muted">Unit 4, 920 28 St NE</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Visit</p>
+      <h2 class="heading-2">Find us off 28 Street NE</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="box rv">
+        <h3 class="heading-6">Shop hours</h3>
+        <table class="hours body-3" aria-label="Shop hours">
+          <tbody>
+            <tr data-d="1"><td>Monday</td><td>6:30 am to 5:00 pm</td></tr>
+            <tr data-d="2"><td>Tuesday</td><td>6:30 am to 5:00 pm</td></tr>
+            <tr data-d="3"><td>Wednesday</td><td>6:30 am to 5:00 pm</td></tr>
+            <tr data-d="4"><td>Thursday</td><td>6:30 am to 5:00 pm</td></tr>
+            <tr data-d="5"><td>Friday</td><td>8:00 am to 5:30 pm</td></tr>
+            <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+            <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="box rv">
+        <h3 class="heading-6">Contact</h3>
+        <ul class="contact-list body-3">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=920+28+St+NE+Calgary+AB+T2A+6K1" target="_blank" rel="noopener">Unit 4, 920 28 St NE<br>Calgary, AB T2A 6K1</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+14032485889">403.248.5889</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@rudysautorefinishingcollision.ca">info@rudysautorefinishingcollision.ca</a></li>
+        </ul>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+          <a class="btn btn-primary button-md" href="https://www.google.com/maps/search/?api=1&amp;query=920+28+St+NE+Calgary+AB+T2A+6K1" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">FAQ</p>
+      <h2 class="heading-2">Questions drivers ask us</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary class="title-2">Can I choose Rudy's if my insurer suggests another shop?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. You have the right, by law, to have your car repaired at your shop of choice. Tell your insurer you want the work done at Rudy's.</p></details>
+      <details><summary class="title-2">What parts do you use?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Repairs are done with factory original (OEM) parts.</p></details>
+      <details><summary class="title-2">Can I get a rental car?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes, a rental is available while your car is in the shop. Ask when you call to book.</p></details>
+      <details><summary class="title-2">Do you repair hail damage?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Hail dents and damaged paint are repaired and refinished, with colour matching done in house.</p></details>
+      <details><summary class="title-2">Do you work on fibreglass or watercraft?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Fibreglass and speciality repairs include personal watercraft (PWC).</p></details>
+      <details><summary class="title-2">When are you open?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Monday to Thursday 6:30 am to 5:00 pm and Friday 8:00 am to 5:30 pm. Closed on weekends.</p></details>
+      <details><summary class="title-2">How do I get an estimate?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Call 403.248.5889 or email info@rudysautorefinishingcollision.ca, then bring the car to Unit 4, 920 28 Street NE.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="final rv">
+  <h2 class="heading-2">Get your car looking right again</h2>
+  <p class="title-2">Call the shop, tell us what happened, and we will take it from there.</p>
+  <div class="ctas">
+    <a class="btn btn-primary btn-lg button-md" href="tel:+14032485889">Call 403.248.5889</a>
+    <a class="btn btn-ghost btn-lg button-md" href="mailto:info@rudysautorefinishingcollision.ca?subject=Estimate%20request">Email the shop</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap foot body-6">
+    <p>Rudy's Auto Refinishing &amp; Collision (1998) Ltd. · Unit 4, 920 28 St NE, Calgary, AB T2A 6K1</p>
+    <p>Unofficial design concept by <a href="https://calgaryinsight.ca">Hassan Ali · Calgary Insight</a>. Not the official Rudy's website.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary button-sm" href="tel:+14032485889">Call the shop</a>
+  <a class="btn btn-ghost button-sm" href="https://www.google.com/maps/search/?api=1&amp;query=920+28+St+NE+Calgary+AB+T2A+6K1" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var body=document.body, btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var links=panel.querySelectorAll('a');
+  links.forEach(function(a,i){ a.style.transitionDelay = Math.min(i*60,340)+'ms'; });
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  btn.addEventListener('click',function(){ setMenu(!body.classList.contains('menu-open')); });
+  links.forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  var rv=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window) || reduce){ rv.forEach(function(el){el.classList.add('in');}); }
+  else{
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  var t=document.getElementById('tagline');
+  var src=t.textContent;
+  var hlFrom=src.indexOf('finished');
+  var words=src.trim().split(/\s+/), pos=0, html='';
+  words.forEach(function(w){ var idx=src.indexOf(w,pos); pos=idx+w.length; html+='<span class="w'+(idx>=hlFrom?' hl':'')+'">'+w+'</span> '; });
+  t.innerHTML=html;
+  var ws=t.querySelectorAll('.w');
+  if(reduce){ ws.forEach(function(w){w.classList.add('on');}); }
+  else{
+    var ticking=false;
+    function update(){ ticking=false; var line=window.innerHeight*0.62; ws.forEach(function(w){ if(w.getBoundingClientRect().top < line) w.classList.add('on'); }); }
+    window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  // highlight today's hours (Calgary time)
+  try{
+    var d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Edmonton'})).getDay();
+    var row=document.querySelector('.hours tr[data-d="'+d+'"]'); if(row) row.classList.add('today');
+  }catch(e){}
+
+  var navLinks=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); }); } });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['services','choice','hail','about','visit','faq'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
