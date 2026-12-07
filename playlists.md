@@ -34,8 +34,9 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-27 · Built to Stay Empty: Calgary's Flood Defences Since 2013 · YouTube: [Short](https://www.youtube.com/shorts/UjnLqWdNr5Y) / [film](https://www.youtube.com/watch?v=0alFTGcngJc) · Instagram: [reel](https://www.instagram.com/reel/DgQVKaBKdLD/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1407792627825134)
 - [ ] 2026-11-29 · What's Left of Calgary's 1988 Winter Olympics · YouTube: [Short](https://www.youtube.com/shorts/nq-Rwy9P2GA) / [film](https://www.youtube.com/watch?v=j_bezCeiyXY) · Instagram: [reel](https://www.instagram.com/reel/DgVeq9_uVh-/) · Facebook: [video](https://facebook.com/122097271263547631/posts/1964594961569089) / [teaser reel](https://facebook.com/reel/2074058369778471)
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · YouTube: [Short](https://www.youtube.com/shorts/VJlCZPs54Ng) / [film](https://www.youtube.com/watch?v=iF7JfL1pDHY) · Facebook: [reel](https://facebook.com/reel/1166163365998057) · Instagram: [reel](https://www.instagram.com/reel/DgaoWcIP9hO/)
-- [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: Short (scheduled Dec 6 11:00, not published yet) / [film](https://www.youtube.com/watch?v=lqhqBepfNuA) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
-- [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: [film](https://www.youtube.com/watch?v=gf1cfbleF8Q) / Short (scheduled Dec 7 10:00), not published yet
+- [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: [Short](https://www.youtube.com/shorts/QIm7wYzQ-bo) / [film](https://www.youtube.com/watch?v=lqhqBepfNuA) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
+- [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: [film](https://www.youtube.com/watch?v=gf1cfbleF8Q) / [Short](https://www.youtube.com/shorts/DqXVBBwfUrk)
+- [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-07 12:30, YouTube film 2026-12-07 17:30, YouTube Short 2026-12-08 14:00)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
@@ -76,7 +77,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · YouTube: [Short](https://www.youtube.com/shorts/uiqu-vK0rnY)
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · YouTube: Short (scheduled Dec 6 14:00, not published yet) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/)
 - [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: Short (scheduled Dec 8 10:00, Metricool 455897334), not published yet
-- [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · (scheduled, not published yet: Instagram Reel + Facebook Reel + YouTube Short 2026-12-06 18:30, Metricool 456982366)
+- [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · YouTube: [Short](https://www.youtube.com/shorts/84UCpoEuN5g) · Facebook: [reel](https://facebook.com/reel/1698924431640378) · Instagram: [reel](https://www.instagram.com/reel/DgoJecEBx8_/)
 
 ## Calgary News Explained
 

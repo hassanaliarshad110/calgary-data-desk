@@ -1,0 +1,410 @@
+{
+ "summary": {
+  "v": {
+   "lines": 15,
+   "check": [],
+   "pauses_closed": [
+    6,
+    7
+   ],
+   "mean_acc": 0.989
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's oldest neighbourhood was once planned for industry, and a six-lane highway.",
+    "said": "Calgary's oldest neighbourhood was once planned for industry, and a six-lane highway.",
+    "heard": "Calgary's oldest neighborhood was once planned for industry and a six-lane highway.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.501,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "This is Inglewood. It grew up beside Fort Calgary, east of the Elbow River, from eighteen seventy-five.",
+    "said": "This is Inglewood. It grew up beside Fort Calgary, east of the Elbow River, from eighteen seventy-five.",
+    "heard": "This is Inglewood. It grew up beside Fort Calgary, east of the Elbow River, from 1875.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.295,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "In eighteen eighty-four, the settlement moved west of the Elbow, to the railway's new townsite.",
+    "said": "In eighteen eighty-four, the settlement moved west of the Elbow, to the railway's new townsite.",
+    "heard": "In 1884, the settlement moved west of the Elbow to the railway's new town site.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.376,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "East Calgary stayed behind: homes and industry, with its own main street, today's Ninth Avenue Southeast.",
+    "said": "East Calgary stayed behind: homes and industry, with its own main street, today's Ninth Avenue Southeast.",
+    "heard": "East Calgary stayed behind. Homes and industry, with its own main street, today's 9th Avenue Southeast.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.571,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Its name, Inglewood, came from Colonel James Walker's home nearby.",
+    "said": "Its name, Inglewood, came from Colonel James Walker's home nearby.",
+    "heard": "Its name, Inglewood, came from Colonel James Walker's home nearby.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.053,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Then, in nineteen sixty, Calgary's general plan labelled the area industrial.",
+    "said": "Then, in nineteen sixty, Calgary's general plan labelled the area industrial.",
+    "heard": "Then, in 1960, Calgary's general plan labeled the area industrial.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.864,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "By the late nineteen sixties, plans to expand Blackfoot and Bow trails threatened the very future of Inglewood and Ramsay.",
+    "said": "By the late nineteen sixties, plans to expand Blackfoot and Boe trails threatened the very future of Inglewood and Ramsay.",
+    "heard": "By the late 1960s, plans to expand Blackfoot and bow trails threatened the very future of Inglewood and Ramse.",
+    "acc": 0.9,
+    "mismatches": [
+     "nineteen->1960s",
+     "sixties->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 6.537,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "late",
+      "before": "nineteen",
+      "at": 1.46,
+      "was": 0.39,
+      "words": [
+       [
+        "late",
+        0.26,
+        0.44
+       ],
+       [
+        "1960s",
+        0.44,
+        1.76
+       ],
+       [
+        "plans",
+        2.0,
+        2.12
+       ],
+       [
+        "to",
+        2.12,
+        2.34
+       ]
+      ]
+     },
+     {
+      "after": "trails",
+      "before": "threatened",
+      "at": 4.19,
+      "was": 0.34,
+      "words": [
+       [
+        "trails",
+        3.7,
+        4.12
+       ],
+       [
+        "threatened",
+        4.12,
+        4.74
+       ],
+       [
+        "the",
+        4.74,
+        5.0
+       ],
+       [
+        "very",
+        5.0,
+        5.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In nineteen seventy-two came a six-lane highway plan to bring suburban traffic downtown, with an unforgettable name: the East Calgary Downtown Penetrator.",
+    "said": "In nineteen seventy-two came a six-lane highway plan to bring suburban traffic downtown, with an unforgettable name: the East Calgary Downtown Penetrator.",
+    "heard": "In 1972 came a six-lane highway plan to bring suburban traffic downtown with an unforgettable name, the East Calgary Downtown Penetrator.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.527,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "two",
+      "before": "came",
+      "at": 1.39,
+      "was": 0.24,
+      "words": [
+       [
+        "two",
+        0.16,
+        1.04
+       ],
+       [
+        "came",
+        1.04,
+        1.74
+       ],
+       [
+        "a",
+        1.74,
+        1.9
+       ],
+       [
+        "six",
+        1.9,
+        2.14
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Dozens of homes stood in its way.",
+    "said": "Dozens of homes stood in its way.",
+    "heard": "Dozens of homes stood in its way.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.728,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Residents fought back. Architect Jack Long, later the area's alderman, helped lead them.",
+    "said": "Residents fought back. Architect Jack Long, later the area's alderman, helped lead them.",
+    "heard": "Residents fought back. Architect Jack Long, later the area's alderman, helped lead them.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.271,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "In nineteen seventy-four, with the community associations taking part, a new plan brought zoning changes and funding for homes.",
+    "said": "In nineteen seventy-four, with the community associations taking part, a new plan brought zoning changes and funding for homes.",
+    "heard": "In 1974, with the community associations taking part, a new plan brought zoning changes and funding for homes.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.744,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "And by nineteen seventy-six, they had won. That was the end of the penetrator.",
+    "said": "And by nineteen seventy-six, they had won. That was the end of the penetrator.",
+    "heard": "And by 1976, they had one. That was the end of the penetrator.",
+    "acc": 0.933,
+    "mismatches": [
+     "won->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 4.695,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "In twenty fourteen, Canada's planners named Inglewood the country's greatest neighbourhood.",
+    "said": "In twenty fourteen, Canada's planners named Inglewood the country's greatest neighbourhood.",
+    "heard": "In 2014, Canada's planners named Inglewood the country's greatest neighbourhood.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.885,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Highway or neighbourhood?",
+    "said": "Highway or neighbourhood?",
+    "heard": "highway or neighborhood.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.28,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Which would you have picked? Drop your thoughts below.",
+    "said": "Which would you have picked? Drop your thoughts below.",
+    "heard": "Which would you have picked? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.173,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

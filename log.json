@@ -7719,8 +7719,12 @@
     ],
     "publish_at": "2026-12-07T10:00 America/Edmonton",
     "file": "zoo-on-an-island-short.mp4",
-    "status": "scheduled",
-    "youtube_deferred": true
+    "status": "PUBLISHED",
+    "youtube_deferred": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/DqXVBBwfUrk"
+    },
+    "confirmed_by": "2026-12-07 FLAGSHIP run"
    }
   ],
   "status": "done"
@@ -8070,9 +8074,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-06T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1698924431640378",
+     "instagram": "https://www.instagram.com/reel/DgoJecEBx8_/",
+     "youtube": "https://www.youtube.com/shorts/84UCpoEuN5g"
+    },
+    "confirmed_by": "2026-12-07 FLAGSHIP run"
    }
   ]
  },
@@ -8199,5 +8209,127 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
   "next_check": "16:41"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator (Calgary Insight Origins)",
+  "topic_used": "Inglewood's second near-erasure: beside Fort Calgary from 1875; the settlement moved west to the CPR townsite in 1884 and East Calgary stayed behind (homes, industry, main street now 9 Avenue SE); named for Colonel James Walker's home; the 1960 general plan labelled it industrial; late-1960s plans to expand Blackfoot and Bow trails threatened Inglewood and Ramsay; 1972 East Calgary Downtown Penetrator (six lanes, suburbs to downtown, dozens of homes); residents led in part by architect Jack Long fought back; 1974 plan (zoning changes, funding for homes); by 1976 they had won; 2014 CIP Great Neighbourhood grand prize ('Canada's greatest neighbourhood').",
+  "changed_from_calendar": "Angle changed within the calendar topic: the 1883-84 railway decision is Calgary Origins Ep 1 ('The Town That Moved Across the River', Nov 11) and 9 Ave SE/Atlantic Avenue was in the Nov 17 avenues flagship, so the railway move is one line of context and the story is the 1960s-70s industrial zoning and freeway threat (the Downtown Penetrator from the Inglewood/Ramsay side; the Nov 13 Chinatown flagship covered only Chinatown's side).",
+  "central_figure": "1875 / 1884 / 1960 industrial / late 1960s / 1972 six-lane East Calgary Downtown Penetrator, dozens of homes / 1974 plan / 1976 won / 2014 Great Neighbourhood grand prize",
+  "sources": [
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/inglewoodwalkingtour",
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=5137",
+   "https://www.calgary.ca/content/dam/www/engage/documents/historic-east-calgary-arp/hec-local-area-plan.pdf",
+   "https://escholarship.mcgill.ca/downloads/kp78gh68z",
+   "https://amp.cbc.ca/news/canada/calgary/calgary-downtown-penetrator-analysis-1.7234411",
+   "https://amp.cbc.ca/news/canada/calgary/inglewood-calgary-development-battleground-1.5650866",
+   "https://amp.cbc.ca/news/canada/calgary/inglewood-named-canada-s-greatest-neighbourhood-1.2827676",
+   "https://newswire.ca/news-releases/canadas-2014-great-places-announced-516340401.html"
+  ],
+  "length_s": {
+   "short": 64.4,
+   "wide": 83.9
+  },
+  "video_path": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-FLAGSHIP/inglewood-beat-the-penetrator-short.mp4",
+   "wide": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-FLAGSHIP/inglewood-beat-the-penetrator-youtube.mp4",
+   "thumb": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-FLAGSHIP/inglewood-beat-the-penetrator-thumb.jpg",
+   "thumb_yt": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-FLAGSHIP/inglewood-beat-the-penetrator-thumb-yt.jpg"
+  },
+  "package": "packages/2026-12-07-FLAGSHIP-inglewood-beat-the-penetrator.md",
+  "production": "production/2026-12-07-FLAGSHIP/",
+  "identity": "storyteller lead (night map dive onto Inglewood, real City of Calgary community boundaries for Inglewood and Ramsay, OSM rivers/buildings, Fort Calgary pin) + data-explainer stamps and 6-lanes counter + civic-analyst document cards (Walker's home, 1960 plan, penetrator name); schematic planned-road bands, lane widening, flashing homes, residents converging, relight",
+  "library": "select_assets.py run (production/.../library_brief.json); no library asset fitted better than the engine's own Calgary geography and 'story' bed",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 17,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-07-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 15,
+   "asr_mean": 0.989,
+   "lines_checked": 0,
+   "pauses_closed": [
+    6,
+    7
+   ],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (12 items), see production/2026-12-07-FLAGSHIP/qc.md",
+   "loudness": {
+    "short": -14.6,
+    "wide": -14.5
+   },
+   "size_mb": {
+    "short": 7.6,
+    "wide": 9.2
+   }
+  },
+  "link": "https://calgaryinsight.ca/communities/inglewood/ (utm per platform, campaign inglewood-beat-the-penetrator)",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed from the site generator on main (web/seo_pages.py writes communities/<slug>/ for every community) and loaded 200 in the Dec 6 HISTORY run's check.",
+  "posting_time_note": "Post A at 12:30 on Instagram and Facebook as two posts (per-platform utm in the first comment; FACEBOOK RULE: Facebook gets only this vertical Reel). YouTube Short deferred to Tue Dec 8 14:00 (section 0 daily cap: Dec 7 already has the zoo Short 10:00, Hassan's Lost Capital film 16:00 and Part 1 16:30, plus this flagship's widescreen film 17:30 = 4; Dec 8 then has 4 with the Bow Short 10:00, Part 2 16:00 and the evening fun fact). Post B widescreen to YouTube only at 17:30. No teaser, no pending_link.",
+  "posted": [
+   {
+    "metricool_id": 458136220,
+    "uuid": "-2260102643645856916",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2260102643645856916",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-07T12:30 America/Edmonton",
+    "file": "inglewood-beat-the-penetrator-short.mp4",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 458136523,
+    "uuid": "-4375872436937865977",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4375872436937865977",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-07T12:30 America/Edmonton",
+    "file": "inglewood-beat-the-penetrator-short.mp4",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 458136564,
+    "uuid": "4679523342932135660",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4679523342932135660",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-08T14:00 America/Edmonton",
+    "file": "inglewood-beat-the-penetrator-short.mp4",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 458152107,
+    "uuid": "-2520590915092855602",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2520590915092855602",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-07T17:30 America/Edmonton",
+    "file": "inglewood-beat-the-penetrator-youtube.mp4",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]
