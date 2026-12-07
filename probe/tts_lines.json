@@ -4,10 +4,17 @@
   "A hundred and twenty-six years ago today, the Edmonton Bulletin printed it.",
   "Calgary's fair had started out as a fall fair.",
   "But at its annual meeting, it chose midsummer for future exhibitions.",
-  "Its new vice-president was Alfred Ernest Cross.",
+  "Its newly elected vice-president was Alfred Ernest Cross.",
   "In nineteen twelve, he was one of the Big Four who backed the first Stampede.",
-  "Today, those grounds are Stampede Park, and the show runs every July.",
+  "Today, the fair's grounds are Stampede Park, and the show runs every July.",
   "Summer or fall: when would you hold Calgary's big fair?"
  ],
- "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
