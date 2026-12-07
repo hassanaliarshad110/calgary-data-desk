@@ -1,14 +1,13 @@
 {
  "v": [
-  "Hockey fans gave this Calgary street a new name.",
-  "In two thousand four, the Flames knocked out Vancouver, and fans poured onto Seventeenth Avenue Southwest.",
-  "A sea of red jerseys, tens of thousands strong. They called it the Red Mile.",
-  "The Flames came one win short of the Stanley Cup. But the name stuck.",
-  "Were you on the Red Mile? Yes or no? Drop your thoughts below."
+  "On this day in nineteen hundred, Calgary's fair made the news: it planned a move to summer.",
+  "A hundred and twenty-six years ago today, the Edmonton Bulletin printed it.",
+  "Calgary's fair had started out as a fall fair.",
+  "But at its annual meeting, it chose midsummer for future exhibitions.",
+  "Its new vice-president was Alfred Ernest Cross.",
+  "In nineteen twelve, he was one of the Big Four who backed the first Stampede.",
+  "Today, those grounds are Stampede Park, and the show runs every July.",
+  "Summer or fall: when would you hold Calgary's big fair?"
  ],
- "_cfg": {
-  "voice": {
-   "v": "af_heart"
-  }
- }
+ "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
 }
