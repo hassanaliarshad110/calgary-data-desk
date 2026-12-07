@@ -1,0 +1,216 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    4
+   ],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 88,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen hundred, Calgary's fair made the news: it planned a move to summer.",
+    "said": "On this day in nineteen hundred, Calgary's fair made the news: it planned a move to summer.",
+    "heard": "On this day in 1900, Calgary's fair made the news. It planned a move to summer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.983,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 0.941
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.909,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-six years ago today, the Edmonton Bulletin printed it.",
+    "said": "A hundred and twenty-six years ago today, the Edmuntn Bulletin printed it.",
+    "heard": "126 years ago today, the Edmonton Bulletin printed it.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.923
+     }
+    ],
+    "dur": 5.035,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Calgary's fair had started out as a fall fair.",
+    "said": "Calgary's fair had started out as a fall fair.",
+    "heard": "Calgary's fair had started out as a fall fair.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.093,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "But at its annual meeting, it chose midsummer for future exhibitions.",
+    "said": "But at its annual meeting, it chose midsummer for future exhibitions.",
+    "heard": "But at its annual meeting, it chose Midsummer for future exhibitions.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.779,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Its newly elected vice-president was Alfred Ernest Cross.",
+    "said": "Its newly elected vice-president was Alfred Ernest Cross.",
+    "heard": "Its newly elected vice president was Alfred Ernest Cross.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.012,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "president",
+      "before": "was",
+      "at": 2.11,
+      "was": 0.4,
+      "words": [
+       [
+        "president",
+        1.46,
+        2.04
+       ],
+       [
+        "was",
+        2.04,
+        2.62
+       ],
+       [
+        "alfred",
+        2.62,
+        3.14
+       ],
+       [
+        "ernest",
+        3.14,
+        3.6
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "In nineteen twelve, he was one of the Big Four who backed the first Stampede.",
+    "said": "In nineteen twelve, he was one of the Big Four who backed the first Stampede.",
+    "heard": "In 1912, he was one of the big four who backed the first stampede.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.12,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Today, the fair's grounds are Stampede Park, and the show runs every July.",
+    "said": "Today, the fair's grounds are Stampede Park, and the show runs every July.",
+    "heard": "Today the fair's grounds are Stampede Park and the show runs every July.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.397,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Summer or fall: when would you hold Calgary's big fair?",
+    "said": "Summer or fall: when would you hold Calgary's big fair?",
+    "heard": "Summer or fall, when would you hold Calgary's big fair?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.011,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -8075,5 +8075,99 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer",
+  "topic_used": "Edmonton Bulletin, Fri Dec 7, 1900, p. 2, col. 2, 'INTER-WESTERN PACIFIC EXHIBITION.': the exhibition association's annual meeting in Calgary (Wed Nov 28) decided to offer to lease the exhibition grounds from the city for 21 years with option of purchase, 'Also to hold future exhibitions at mid-summer'; A. E. Cross, M.L.A., elected vice-president. Background: the fair began as a fall fair (first fair 1886); Cross was one of the Big Four who financed the first Stampede in 1912; the grounds (Victoria Park) are today's Stampede Park; the Stampede runs every July.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Bulletin (Edmonton, Alta., semi-weekly)",
+  "page": 2,
+  "year": 1900,
+  "issue_date": "1900-12-07",
+  "archive_id": "EDD_1900120701",
+  "scan_shown": "real page images: page-2 running head 'EDMONTON BULLETIN, EDMONTON, ALBERTA, DECEMBER 7 1900' (above every headline) and the column-2 article only (between the rules above and below it)",
+  "sources": [
+   "https://archive.org/details/EDD_1900120701",
+   "https://archive.org/metadata/EDD_1900120701",
+   "https://archive.org/download/EDD_1900120701/page/n1_w2400.jpg",
+   "https://samcentre.calgarystampede.com/explore-and-learn/stampede-through-the-years/chapter-1",
+   "https://en.wikipedia.org/wiki/Calgary_Stampede",
+   "https://en.wikipedia.org/wiki/Alfred_Ernest_Cross",
+   "https://en.wikipedia.org/wiki/The_Big_Four_(Calgary)",
+   "https://www.aupress.ca/app/uploads/120142_99Z_Foran_2008-Calgary_Stampede.pdf",
+   "https://ucalgary.scholaris.ca/server/api/core/bitstreams/c4d9afbf-8c32-4309-b293-ae0028dc346b/content",
+   "https://www.calgarystampede.com/"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-07-HISTORY.md",
+   "note": "R1 (audits/2026-12-07-HISTORY-round1.md): only a citation page error (Foran p. 153 -> p. 150); recommended 'the fair's grounds' (line 6) and 'newly elected' vice-president (line 4, key line, caption), both taken and re-voiced. R2: APPROVED."
+  },
+  "stories_dropped": [
+   "1901: year used Dec 5; 1902: Dec 7 a Sunday (Dec 8 issue: Calgary only in ads)",
+   "1903 Daily Edmonton Bulletin Dec 7: Bell long-distance wire Calgary-Edmonton (telephones were the Dec 6 subject)",
+   "1904 Dec 7 Bulletin: Calgary only in classified ads",
+   "1905, 1907-1910: years used in the last 7 days",
+   "1906 Dec 7 Bulletin: Normal School tender (Dec 2 Origins subject), lodge notes",
+   "Same 1900 issue, other Calgary items: passing notes (travels, Calgary Herald's new eight-page form, an NWMP appointment, an election declaration made at Calgary)"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin 1911-12-07: Dominion Bridge Company to locate its plant at Calgary",
+   "Edmonton Saturday Mirror 1912-12-07: Albertan report that city lots sold for $31,167 were worth $1,313,500",
+   "Edmonton Daily Bulletin 1911-12-07: Calgary College deputation (weak; college was Dec 1)"
+  ],
+  "no_repeat_note": "1900 last used Nov 29 (8 days before). A. E. Cross/Big Four were in the Nov 18 Origins film and Stampede Park in the Dec 3 flagship; today's subject (the fair's 1900 decision to go to midsummer) is new, the Stampede is only the today beat.",
+  "length_s": 42.41,
+  "video_path": "studio-videos/2026-12-07-HISTORY-1900-midsummer-fair/calgary-on-this-day-2026-12-07.mp4",
+  "thumbnail": "studio-videos/2026-12-07-HISTORY-1900-midsummer-fair/calgary-on-this-day-2026-12-07-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-HISTORY-1900-midsummer-fair/calgary-on-this-day-2026-12-07.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-07-HISTORY-1900-midsummer-fair/calgary-on-this-day-2026-12-07-thumb.jpg"
+  },
+  "package": "packages/2026-12-07-HISTORY-1900-midsummer-fair.md",
+  "scene": "production/2026-12-07-HISTORY-1900-midsummer-fair/scene.js",
+  "identity": "storyteller (+ civic document highlight, explainer key lines)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.99,
+   "lines_checked": 8,
+   "pauses_closed": [
+    4
+   ],
+   "pause_listen": "line 4: silencedetect shows no gap over 0.12 s inside the line after the close"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; hook calendar moved above the caption band, fall-fair scene re-laid out, masthead zoom widened to show the full date line, Cross key line split into two lines, scan zoom widened to show 'vice-')",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.0,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/visit/stampede/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "page fetched Dec 7, 2026 via the studio-probe lane ('The Calgary Stampede: a visitor's guide')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 457737350,
+    "uuid": "1329146096466218376",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1329146096466218376",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-07T11:00 America/Edmonton",
+    "status": "PENDING (scheduled)",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the 11:00 slot (60 min after the 10:00 YouTube Short; next post 16:00)."
  }
 ]
