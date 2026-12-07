@@ -8213,7 +8213,20 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "16:41"
+  "next_check": "19:41",
+  "checks": [
+   {
+    "checked_at": "2026-12-07 16:41 Calgary (22:41 UTC)",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): max 7.0 C (max_air_temp_pst1hr 20Z), min -3.0 C (08Z), latest 6.0 C at 22Z; Dec 7 top-5 high needs >= 11.1 C: no rank",
+    "chinook": "rise -3.0 (08Z) to 7.0 (20Z) = 10.0 C < 15",
+    "gust": "max_wnd_gst_spd_10m_pst10mts max 54.0 km/h at 21Z (< 80)",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts (22:43 UTC)",
+    "traffic_incidents_today_so_far": "15 (feed latest 22:32 UTC); prior 364-day max 110, p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies at 16:41",
+    "evidence": "production/2026-12-07-MOMENT-watch/check-1641/"
+   }
+  ]
  },
  {
   "date": "2026-12-07",
