@@ -1,0 +1,12 @@
+h1 [N] Why do good habits feel so bad... at first?
+n2 [N] Rumi tells of a tanner. All day he works with hides... and the stink is normal to him.
+n3 [N] One day he walks into the perfumers' bazaar. Musk, everywhere... and it nearly kills him.
+n4 [N] What brings him round? The smell he's used to... dung.
+q1 [Q] "Whoso was born in the stove-room and never saw purity, the smell of sweet musk is disagreeable to him."
+n6 [N] The stove-room is a bathhouse furnace. Live by the smoke long enough... and clean air feels wrong.
+n7 [N] So here's a myth: if it's good for you, you'll enjoy it. Not at first.
+n8 [N] Phone in another room. Ten minutes into a book... your brain begs for the feed. That's the tanner in the bazaar.
+n9 [N] His nose wasn't broken... just trained. And training goes both ways.
+n10 [N] Today, give one good thing ten minutes, even if it feels strange. When you want to run... stay one more minute.
+n11 [N] Which good thing do you keep running from? Write it in the comments.
+n12 [N] One more minute... that's when the musk starts to smell sweet. Follow Awazzzz.
