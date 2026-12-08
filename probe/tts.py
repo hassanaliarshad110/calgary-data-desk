@@ -25,47 +25,50 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary archive fetch block (2026-12-08 HISTORY stage 1) ---
-import gzip, concurrent.futures as cf, urllib.parse
-def _get(u, t=90, b=False):
-    err = ''
+# --- temporary archive fetch block (2026-12-08 HISTORY stage 2: page images + xml + link check) ---
+import concurrent.futures as cf, gzip
+def _get(u, t=180):
     for _ in range(3):
         try:
             r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (calgaryinsight research)'}), timeout=t)
-            d = r.read(); return d if b else d.decode('utf-8', 'replace')
+            return r.read()
         except Exception as e:
-            err = 'ERR ' + repr(e)
-    return err if not b else None
-aw = os.path.join(out, 'archive'); os.makedirs(aw, exist_ok=True)
-found = {}
-def search(y):
-    res = {}
-    for q in ['date:[%d-12-08 TO %d-12-14] AND mediatype:texts' % (y, y), 'identifier:*_%d120*' % y, 'identifier:*_%d121*' % y]:
-        u = 'https://archive.org/advancedsearch.php?' + urllib.parse.urlencode({'q': q, 'fl[]': ['identifier','title','date','collection','imagecount'], 'rows': 1000, 'output': 'json'}, doseq=True)
-        t = _get(u)
-        try:
-            for d in json.loads(t)['response']['docs']: res[d['identifier']] = d
-        except Exception as e:
-            res['_err_' + q] = str(t)[:300]
-    return y, res
-with cf.ThreadPoolExecutor(8) as ex:
-    for y, r in ex.map(search, range(1900, 1970)): found[y] = r
-json.dump(found, open(os.path.join(aw, 'search.json'), 'w'), indent=0)
-pat = re.compile(r'^[A-Z]{2,4}_(\d{4})(\d{2})(\d{2})\d{2}$')
-want = []
-for y, r in found.items():
-    for i, d in r.items():
-        m = pat.match(i)
-        if m and int(m.group(1)) <= 1940 and m.group(2) == '12' and 8 <= int(m.group(3)) <= 14: want.append(i)
-def txt(i):
-    t = _get('https://archive.org/download/%s/%s_djvu.txt' % (i, i), 120)
-    if t and not t.startswith('ERR'):
-        open(os.path.join(aw, i + '.txt.gz'), 'wb').write(gzip.compress(t.encode()))
-    return i, (len(t) if t else 0)
-with cf.ThreadPoolExecutor(12) as ex: sizes = dict(ex.map(txt, sorted(want)))
-json.dump(sizes, open(os.path.join(aw, 'sizes.json'), 'w'), indent=0)
-print('archive fetch done', len(want))
-sys.exit(0)
+            last = repr(e)
+    return None
+log = {}
+for ID in ['EDE_1903120801']:
+    aw = os.path.join(out, 'pages', ID); os.makedirs(aw, exist_ok=True); lg = log[ID] = {}
+    m = _get('https://archive.org/metadata/' + ID)
+    open(os.path.join(aw, 'metadata.json'), 'wb').write(m or b'')
+    x = _get('https://archive.org/download/%s/%s_djvu.xml' % (ID, ID), 300)
+    if x: open(os.path.join(aw, ID + '_djvu.xml.gz'), 'wb').write(gzip.compress(x))
+    lg['djvu_xml'] = len(x or b'')
+    def page(i):
+        for u in ['https://archive.org/download/%s/page/n%d_w2400.jpg' % (ID, i), 'https://iiif.archive.org/iiif/%s$%d/full/2400,/0/default.jpg' % (ID, i)]:
+            d = _get(u)
+            if d and d[:2] == b'\xff\xd8':
+                open(os.path.join(aw, 'p%02d.jpg' % i), 'wb').write(d); return i, u, len(d)
+        return i, None, 0
+    with cf.ThreadPoolExecutor(6) as ex: lg['pages'] = list(ex.map(page, range(4)))
+    def full(i):
+        d = _get('https://iiif.archive.org/iiif/%s$%d/full/full/0/default.jpg' % (ID, i), 300)
+        if d and d[:2] == b'\xff\xd8': open(os.path.join(aw, 'p%02d_full.jpg' % i), 'wb').write(d); return i, len(d)
+        return i, 0
+    with cf.ThreadPoolExecutor(4) as ex: lg['full'] = list(ex.map(full, [0, 2]))
+bg = os.path.join(out, 'bg'); os.makedirs(bg, exist_ok=True)
+U = ['https://calgaryinsight.ca/?view=elections', 'https://calgaryinsight.ca/wards/', 'https://calgaryinsight.ca/',
+ 'https://en.wikipedia.org/wiki/Silas_Alexander_Ramsay', 'https://en.wikipedia.org/wiki/1903_Calgary_municipal_election',
+ 'https://en.wikipedia.org/wiki/Thomas_Underwood', 'https://en.wikipedia.org/wiki/List_of_mayors_of_Calgary',
+ 'https://en.wikipedia.org/wiki/2025_Calgary_municipal_election',
+ 'https://freepages.rootsweb.com/~database/history/THE%20MAYORS%20AND%20COUNCILS%20OF%20THE%20CORPORATION%20OF%20CALGARY.htm',
+ 'https://www.electionscalgary.ca/results/2025-results.html', 'https://newsroom.calgary.ca/official-results-for-the-2025-general-election/']
+def fetch(u):
+    d = _get(u, 120); fn = re.sub(r'[^A-Za-z0-9]+', '_', u)[8:120]
+    if d: open(os.path.join(bg, fn + ('.pdf' if d[:4] == b'%PDF' else '.html')), 'wb').write(d)
+    return u, len(d or b'')
+with cf.ThreadPoolExecutor(8) as ex: log['bg'] = list(ex.map(fetch, U))
+json.dump(log, open(os.path.join(out, 'fetch_log.json'), 'w'), indent=1)
+print('stage 2 done'); sys.exit(0)
 # --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
