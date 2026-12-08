@@ -66,25 +66,24 @@ def do_og():
         if m: fetch(html.unescape(m.group(1)), f"out/assets/{o['prefix']}.jpg")
         else: man.append(dict(name=o["prefix"], url=o["url"], http="no-og", page_bytes=len(h), ok=False))
 def do_pdf():
+    import fitz
     for p in P.get("pdf", []):
         dest = f"out/assets/{p['name']}.pdf"; got = False
         for u in ([p["url"]] if "url" in p else p["urls"]):
             if fetch(u, dest, maxtime=p.get("maxtime", 240), headers=p.get("headers", ())) and open(dest, "rb").read(5) == b"%PDF-": got = True; break
             if os.path.exists(dest): os.remove(dest)
         if not got: continue
-        pages = []
+        doc = fitz.open(dest); pages = []
         if p.get("find"):
-            n = int(re.search(r"Pages:\s+(\d+)", sh(["pdfinfo", dest]).stdout).group(1)); hits = {}
-            for i in range(1, n + 1):
-                t = sh(["pdftotext", "-layout", "-f", str(i), "-l", str(i), dest, "-"]).stdout
-                if any(w in t for w in p["find"]): pages.append(i); hits[i] = t
+            hits = {}
+            for i in range(len(doc)):
+                t = doc[i].get_text()
+                if any(w in t for w in p["find"]): pages.append(i + 1); hits[i + 1] = t
             pages = pages[: p.get("maxpages", 6)]
             open(f"out/assets/{p['name']}_hits.txt", "w").write("\n".join(f"=== page {i} ===\n{hits[i]}" for i in pages))
-        else: pages = p.get("pages", [1])
-        for i in pages:
-            sh(["pdftoppm", "-f", str(i), "-l", str(i), "-r", str(p.get("dpi", 200)), "-png", dest, f"out/assets/{p['name']}_p{i}"])
-            if p.get("images"): sh(["pdfimages", "-f", str(i), "-l", str(i), "-png", dest, f"out/assets/{p['name']}_img_p{i}"])
-        man.append(dict(name=p["name"], pages=pages, ok=True))
+        else: pages = [i for i in p.get("pages", [1]) if i <= len(doc)]
+        for i in pages: doc[i - 1].get_pixmap(dpi=p.get("dpi", 200)).save(f"out/assets/{p['name']}_p{i}.png")
+        man.append(dict(name=p["name"], pages=pages, npages=len(doc), ok=True))
         if not p.get("keep"): os.remove(dest)
 def do_ia():
     for a in P.get("ia", []):
@@ -132,24 +131,22 @@ def do_commons():
             man.append(dict(name=os.path.relpath(dest, "out/assets"), url=u, http=r2.stdout, ok=ok, title=pg.get("title"), descurl=ii.get("descriptionurl"), meta=em, w=ii.get("width"), h=ii.get("height"))); cnt["ok" if ok else "bad"] += 1
             time.sleep(1.0)
 def do_tiles():
+    from PIL import Image
     for t in P.get("tiles", []):
         z = t["z"]; n = 2 ** z
         def xy(lon, lat): return (lon + 180) / 360 * n, (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
         x0, y0 = xy(t["w"], t["n"]); x1, y1 = xy(t["e"], t["s"]); X0, X1, Y0, Y1 = int(x0), int(x1), int(y0), int(y1)
-        d = f"/tmp/tiles_{t['name']}"; os.makedirs(d, exist_ok=True); rows = []
+        mos = Image.new("RGB", ((X1 - X0 + 1) * 256, (Y1 - Y0 + 1) * 256)); miss = 0
         for y in range(Y0, Y1 + 1):
-            row = []
             for x in range(X0, X1 + 1):
-                f = f"{d}/{x}_{y}.png"
-                sh(["curl", "-sS", "-L", "--connect-timeout", "15", "--max-time", "40", "--retry", "2", "-o", f, t.get("url", "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png").format(z=z, x=x % n, y=y)])
-                row.append(f)
-            sh(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", f] for f in row), []), "-filter_complex", f"hstack=inputs={len(row)}" if len(row) > 1 else "null", f"{d}/row_{y}.png"])
-            rows.append(f"{d}/row_{y}.png")
-        os.makedirs("out/assets/tiles", exist_ok=True); out = f"out/assets/tiles/{t['name']}.png"
-        sh(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", f] for f in rows), []), "-filter_complex", f"vstack=inputs={len(rows)}" if len(rows) > 1 else "null", out])
-        ok = os.path.exists(out)
-        man.append(dict(name=f"tiles/{t['name']}.png", z=z, x0=X0, x1=X1, y0=Y0, y1=Y1, ok=ok, bytes=os.path.getsize(out) if ok else 0)); cnt["ok" if ok else "bad"] += 1
+                f = "/tmp/tile.png"
+                r = sh(["curl", "-sS", "-L", "--connect-timeout", "15", "--max-time", "40", "--retry", "2", "-o", f, "-w", "%{http_code}", t.get("url", "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png").format(z=z, x=x % n, y=y)])
+                try: mos.paste(Image.open(f).convert("RGB"), ((x - X0) * 256, (y - Y0) * 256))
+                except Exception: miss += 1
+        os.makedirs("out/assets/tiles", exist_ok=True); out = f"out/assets/tiles/{t['name']}.png"; mos.save(out)
+        man.append(dict(name=f"tiles/{t['name']}.png", z=z, x0=X0, x1=X1, y0=Y0, y1=Y1, missing=miss, ok=miss == 0, bytes=os.path.getsize(out))); cnt["ok" if miss == 0 else "bad"] += 1
 def do_video():
+    import imageio_ffmpeg; FF = imageio_ffmpeg.get_ffmpeg_exe()
     for v in P.get("video", []):
         src = "/tmp/" + os.path.basename(v["name"]); os.makedirs(os.path.dirname("out/assets/" + v["name"]), exist_ok=True)
         r = sh(["curl", "-sS", "-L", "--connect-timeout", "30", "--max-time", "900", "--retry", "1", "-A", UA, "-o", src, "-w", "%{http_code}", v["url"]])
@@ -157,13 +154,13 @@ def do_video():
         base = "out/assets/" + v["name"]; e = dict(name=v["name"], url=v["url"], http=r.stdout, bytes=os.path.getsize(src) if os.path.exists(src) else 0, ok=ok)
         man.append(e); cnt["ok" if ok else "bad"] += 1
         if not ok: continue
-        e["probe"] = json.loads(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate", "-of", "json", src]).stdout or "{}")
+        info = sh([FF, "-hide_banner", "-i", src]).stderr; e["probe"] = [l.strip() for l in info.splitlines() if "Duration" in l or "Stream" in l][:4]
         if v.get("sheet"):
-            sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps=1/{v['sheet']},scale=320:-2,tile=8x6", "-q:v", "5", base + "_sheet_%02d.jpg"])
+            sh([FF, "-y", "-loglevel", "error", "-i", src, "-vf", f"fps=1/{v['sheet']},scale=320:-2,tile=8x6", "-q:v", "5", base + "_sheet_%02d.jpg"])
         if v.get("proxy"):
-            sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-an", "-vf", "scale=-2:360", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(v.get("proxy_crf", 31)), base + "_proxy.mp4"])
+            sh([FF, "-y", "-loglevel", "error", "-i", src, "-an", "-vf", "scale=-2:360", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(v.get("proxy_crf", 31)), base + "_proxy.mp4"])
         for i, (a, d) in enumerate(v.get("cuts", [])):
-            sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-i", src, "-t", str(d), "-an", "-c:v", "libx264", "-preset", "slow", "-crf", str(v.get("crf", 16)), "-pix_fmt", "yuv420p", f"{base}_cut{i:02d}.mp4"])
+            sh([FF, "-y", "-loglevel", "error", "-ss", str(a), "-i", src, "-t", str(d), "-an", "-c:v", "libx264", "-preset", "slow", "-crf", str(v.get("crf", 16)), "-pix_fmt", "yuv420p", f"{base}_cut{i:02d}.mp4"])
         if v.get("keep"): os.replace(src, base)
 for name, fn in (("get", do_get), ("scrape", do_scrape), ("og", do_og), ("pdf", do_pdf), ("ia", do_ia), ("tiles", do_tiles), ("video", do_video), ("overpass", do_overpass), ("commons", do_commons)):
     step(name, fn)

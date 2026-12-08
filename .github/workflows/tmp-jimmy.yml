@@ -14,7 +14,7 @@ jobs:
       REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils ffmpeg > /dev/null
+      - run: timeout 240 python3 -m pip install --quiet pillow imageio-ffmpeg pymupdf
       - run: python3 job.py run
       - if: always()
         run: python3 job.py pack
