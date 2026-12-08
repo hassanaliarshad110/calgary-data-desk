@@ -1,0 +1,182 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.462
+},
+{
+"id": "sc2",
+"start": 2.462,
+"lines": [
+"n2"
+],
+"dur": 8.195
+},
+{
+"id": "sc3",
+"start": 10.657,
+"lines": [
+"n3"
+],
+"dur": 4.853
+},
+{
+"id": "sc4",
+"start": 15.51,
+"lines": [
+"n4"
+],
+"dur": 4.678
+},
+{
+"id": "sc5",
+"start": 20.188,
+"lines": [
+"q1"
+],
+"dur": 3.86
+},
+{
+"id": "sc6",
+"start": 24.048,
+"lines": [
+"n5"
+],
+"dur": 3.442
+},
+{
+"id": "sc7",
+"start": 27.49,
+"lines": [
+"n6",
+"q2"
+],
+"dur": 5.438
+},
+{
+"id": "sc8",
+"start": 32.928,
+"lines": [
+"n7"
+],
+"dur": 6.49
+},
+{
+"id": "sc9",
+"start": 39.418,
+"lines": [
+"n8"
+],
+"dur": 8.376
+},
+{
+"id": "sc10",
+"start": 47.794,
+"lines": [
+"n9"
+],
+"dur": 6.361
+},
+{
+"id": "sc11",
+"start": 54.155,
+"lines": [
+"n10"
+],
+"dur": 1.9
+},
+{
+"id": "sc12",
+"start": 56.055,
+"lines": [
+"n11"
+],
+"dur": 3.016
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.222,
+"kind": "N",
+"cap": "Why does nobody take your \"no\" seriously?"
+},
+"n2": {
+"start": 2.522,
+"dur": 7.995,
+"kind": "N",
+"cap": "Picture a new team captain. Practice at six, she says. Someone groans... so, seven. Someone else complains... fine, skip it."
+},
+"n3": {
+"start": 10.717,
+"dur": 4.603,
+"kind": "N",
+"cap": "By week three, nobody listens. Not because she's harsh... because every rule bends."
+},
+"n4": {
+"start": 15.57,
+"dur": 4.378,
+"kind": "N",
+"cap": "500 years ago, Machiavelli named this trap... in chapter 19 of The Prince."
+},
+"q1": {
+"start": 20.248,
+"dur": 3.61,
+"kind": "Q",
+"cap": "\"It makes him contemptible to be considered fickle, frivolous\u2026 irresolute\u2026\""
+},
+"n5": {
+"start": 24.108,
+"dur": 3.242,
+"kind": "N",
+"cap": "Contempt. Not hate... people simply stop counting your word."
+},
+"n6": {
+"start": 27.55,
+"dur": 2.611,
+"kind": "N",
+"cap": "His fix? Let them see that your decisions stick."
+},
+"q2": {
+"start": 30.411,
+"dur": 2.277,
+"kind": "Q",
+"cap": "\"\u2026let him show that his judgments are irrevocable\u2026\""
+},
+"n7": {
+"start": 32.988,
+"dur": 6.24,
+"kind": "N",
+"cap": "Then, he says, nobody hopes to fool you... or get round you. If one groan changes your mind... everyone learns to groan."
+},
+"n8": {
+"start": 39.478,
+"dur": 8.126,
+"kind": "N",
+"cap": "Careful. The same chapter warns against being hated. Firm isn't harsh. Listen first... then decide once. New facts can change it. Groans can't."
+},
+"n9": {
+"start": 47.854,
+"dur": 6.111,
+"kind": "N",
+"cap": "Today, make one small call... a time, a price, a plan. Say it once, kindly. Then hold it."
+},
+"n10": {
+"start": 54.215,
+"dur": 1.65,
+"kind": "N",
+"cap": "Where does your word bend too easily?"
+},
+"n11": {
+"start": 56.115,
+"dur": 2.556,
+"kind": "N",
+"cap": "Follow Awazzzz... one rule, every morning."
+}
+},
+"total": 59.071
+}
