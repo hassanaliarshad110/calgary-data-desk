@@ -133,6 +133,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: 11:00, Metricool 459310008)
 - [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)
 - [ ] 2026-12-06 · On this day in Calgary, 1907: a paper reported Calgary's deal for government phones · Facebook: [reel](https://facebook.com/reel/1182737134505634) · Instagram: [reel](https://www.instagram.com/reel/DgnXDf-Ktk2/)
 - [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · Facebook: [reel](https://facebook.com/reel/1127107636835031) · Instagram: [reel](https://www.instagram.com/reel/DgkySqDhECv/)

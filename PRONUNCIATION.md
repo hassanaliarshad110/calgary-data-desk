@@ -85,6 +85,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | SAIT | SAYT (one word) | SAIT polytechnic, said as one word 'sate', not letters |
 | Saskatchewan | sas-KATCH-uh-wun | Province / North Saskatchewan River; Kokoro said SASK-a-choo-en (QC Dec 1, 2026) |
 | Shaganappi | shag-uh-NAP-ee | Shaganappi Trail |
+| Silas | SY-luss | Silas Alexander Ramsay, Calgary's mayor in 1904; Kokoro said 'SEE-las', heard as "Cela's" (QC Dec 8, 2026, On This Day) |
 | Shouldice | SHOLE-dice | Shouldice Park, said SHOLE-dice; test heard 'Shuddus' |
 | Sien Lok | SEEN LOK | Sien Lok Park in Chinatown; test heard 'Scene Loke' |
 | Stampeders | STAMP-ee-derz | Calgary Stampeders (CFL); Kokoro said 'stamp-ters', heard as 'stampters' (QC Nov 29, 2026) |

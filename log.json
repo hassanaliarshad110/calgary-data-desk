@@ -8541,5 +8541,98 @@
     "note": "Dec 7 already had 4 YouTube uploads (10:00 zoo Short, 15:00 news, 16:30 Lost Capital Part 1, 17:30 Inglewood film), so the YouTube copy moved to Dec 8 11:00. Dec 8 now has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00): Dec 8's own fun fact should defer its YouTube copy."
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote",
+  "topic_used": "Daily Edmonton Bulletin, Tue Dec 8, 1903, p. 1, col. 1, 'CALGARY NOMINATIONS / RAMSAY FOR MAYOR BY ACCLAMATION' (dateline Calgary, Dec. 8): at nominations the day before (Dec 7), 'Mayor, Ald. Ramsay, by acclamation'; the outgoing mayor, Thomas Underwood, was nominated for council in Ward three. Background: Silas Alexander Ramsay, 14th mayor (in office Jan 5, 1904); Underwood mayor 1902-1904; acclamation as defined by Elections Calgary; today beat: 2025 election, nine mayoral candidates, 349,815 voters.",
+  "changed_from_calendar": null,
+  "paper": "Daily Edmonton Bulletin (Edmonton, Alta., daily), Vol. 1, No. 284",
+  "page": 1,
+  "year": 1903,
+  "issue_date": "1903-12-08",
+  "archive_id": "EDE_1903120801",
+  "scan_shown": "real page images: page-1 nameplate and date line 'EDMONTON, ALBERTA, TUESDAY, DECEMBER 8 1903' and the column-1 article only (from TELEGRAPHIC to its last line, above the NEWS OF THE WORLD column)",
+  "sources": [
+   "https://archive.org/details/EDE_1903120801",
+   "https://archive.org/metadata/EDE_1903120801",
+   "https://archive.org/download/EDE_1903120801/page/n0_w2400.jpg",
+   "https://en.wikipedia.org/wiki/Silas_Alexander_Ramsay",
+   "https://en.wikipedia.org/wiki/1903_Calgary_municipal_election",
+   "https://en.wikipedia.org/wiki/Thomas_Underwood",
+   "https://en.wikipedia.org/wiki/List_of_mayors_of_Calgary",
+   "https://en.wikipedia.org/wiki/2025_Calgary_municipal_election",
+   "https://newsroom.calgary.ca/official-results-for-the-2025-general-election/",
+   "https://www.electionscalgary.ca/results/2025-results.html",
+   "https://calgaryinsight.ca/wards/"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-08-HISTORY.md",
+   "note": "R1 (audits/2026-12-08-HISTORY-round1.md) NOT APPROVED: line 0, frame-0 hook and caption line 1 dated the acclamation to Dec 8 (it was at nominations Dec 7; the paper reported it Dec 8) -> 'made the news' / 'IN THE NEWS:' / 'the paper reported'; 1903 card '0 VOTES' -> 'MAYOR: 1 NAME · NO VOTE NEEDED' (wards 1 and 3 were contested). Line 0 re-voiced. R2: APPROVED."
+  },
+  "stories_dropped": [
+   "1900, 1901, 1905, 1907-1910: years used in the last 7 days",
+   "1902 Dec 8 Edmonton Bulletin: Calgary only in ads, hotel arrivals and travel notes; next weekly issues only passing notes",
+   "1904 Dec 8 Edmonton Bulletin: Calgary only in a classified ad",
+   "1906 Dec 8 Edmonton Bulletin: Gleichen by-election (not Calgary) and an evangelists' visit (weak)",
+   "Today beat 'the Ramsay neighbourhood is named after him' dropped: sources conflict (Wikipedia Ramsay, Calgary names William Thomson Ramsay), and Ramsay the place was in the Dec 3 and Dec 7 flagships"
+  ],
+  "backups": [
+   "Wetaskiwin Times 1902-12-11: Calgary to stop taking American silver dollars at par after New Year",
+   "Edmonton Bulletin 1906-12-08: evangelists Crossley and Hunter to visit Calgary",
+   "Edmonton Daily Bulletin Dec 8, 1911-1913: Calgary-dateline sports and livestock items"
+  ],
+  "no_repeat_note": "1903 not used in the previous 7 days (Dec 1: 1910 ... Dec 7: 1900). No earlier post about a Calgary mayor, an election or an acclamation; Silas Ramsay and Thomas Underwood new. The Ramsay neighbourhood is not mentioned.",
+  "length_s": 44.43,
+  "video_path": "studio-videos/2026-12-08-HISTORY-1903-ramsay-acclaimed/calgary-on-this-day-2026-12-08.mp4",
+  "thumbnail": "studio-videos/2026-12-08-HISTORY-1903-ramsay-acclaimed/calgary-on-this-day-2026-12-08-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-08-HISTORY-1903-ramsay-acclaimed/calgary-on-this-day-2026-12-08.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-08-HISTORY-1903-ramsay-acclaimed/calgary-on-this-day-2026-12-08-thumb.jpg"
+  },
+  "package": "packages/2026-12-08-HISTORY-1903-ramsay-acclaimed.md",
+  "scene": "production/2026-12-08-HISTORY-1903-ramsay-acclaimed/scene.js",
+  "identity": "storyteller (+ civic document highlight and definition card, explainer key lines, counters and then-vs-now cards)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.992,
+   "lines_checked": 7,
+   "pauses_closed": [],
+   "voice_list_added": "Silas (sˈaɪləs; default sˈiːləz heard as \"Cela's\"), also in PRONUNCIATION.md",
+   "pause_listen": "no pauses closed; silencedetect gaps over 0.12 s all fall at commas/colons"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; hook counter moved right to clear the box; scene-4 key line cut to one line so it no longer hits the Underwood chip)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/wards/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "page fetched Dec 8, 2026 via the studio-probe lane ('Calgary wards and councillors: residents, 311 and crime by ward | Calgary Insight')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 459310008,
+    "uuid": "-708992301089009982",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-708992301089009982",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-08T11:00 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the 11:00 slot. Today's other posts: 10:00 YouTube-only Short, 11:00 YouTube-only Short (Calgary Expo, deferred YouTube copy: different platform, no Instagram/Facebook post within 60 minutes), 14:00 YouTube Short, 16:00 Origins Part 2 (Instagram/YouTube and Facebook)."
  }
 ]

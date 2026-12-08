@@ -1,0 +1,19 @@
+{
+ "v": [
+  "On this day in nineteen oh three, Calgary's next mayor made the news: he won without a single vote.",
+  "A hundred and twenty-three years ago today, the Edmonton Bulletin printed the news.",
+  "When nominations closed, only one name stood for mayor: Alderman Silas Ramsay.",
+  "No one ran against him, so he won by acclamation.",
+  "Even the outgoing mayor, Thomas Underwood, was on the list, running for alderman.",
+  "Compare twenty twenty-five: nine people ran for mayor, and nearly three hundred and fifty thousand Calgarians voted.",
+  "Should a mayor ever win without a vote? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}

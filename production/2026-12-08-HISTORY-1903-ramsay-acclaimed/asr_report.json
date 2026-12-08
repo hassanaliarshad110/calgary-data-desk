@@ -1,0 +1,166 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.992
+  }
+ },
+ "lexicon_entries": 89,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh three, Calgary's next mayor made the news: he won without a single vote.",
+    "said": "On this day in nineteen oh three, Calgary's next mayor made the news: he won without a single vote.",
+    "heard": "On this day in 1903, Calgary's next mayor made the news. He won without a single vote.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.699,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-three years ago today, the Edmonton Bulletin printed the news.",
+    "said": "A hundred and twenty-three years ago today, the Edmuntn Bulletin printed the news.",
+    "heard": "A hundred and twenty-three years ago today, the Edmonton Bulletin printed the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.461,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "When nominations closed, only one name stood for mayor: Alderman Silas Ramsay.",
+    "said": "When nominations closed, only one name stood for mayor: Alderman Sylus Ramsay.",
+    "heard": "When nominations closed, only one name stood for mayor, Alderman Silas Ramsey.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.123,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "No one ran against him, so he won by acclamation.",
+    "said": "No one ran against him, so he won by acclamation.",
+    "heard": "No one ran against him, so he won by acclamation.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.648,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Even the outgoing mayor, Thomas Underwood, was on the list, running for alderman.",
+    "said": "Even the outgoing mayor, Thomas Underwood, was on the list, running for alderman.",
+    "heard": "Even the outgoing mayor, Thomas Underwood, was on the list, running for alderman.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Compare twenty twenty-five: nine people ran for mayor, and nearly three hundred and fifty thousand Calgarians voted.",
+    "said": "Compare twenty twenty-five: nine people ran for mayor, and nearly three hundred and fifty thousand Calgarians voted.",
+    "heard": "Compare 2025, 9 people ran for mayor and nearly 350,000 Calgarians voted.",
+    "acc": 0.944,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 7.915,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Should a mayor ever win without a vote? Yes or no?",
+    "said": "Should a mayor ever win without a vote? Yes or no?",
+    "heard": "Should a mayor ever win without a vote, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.368,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
