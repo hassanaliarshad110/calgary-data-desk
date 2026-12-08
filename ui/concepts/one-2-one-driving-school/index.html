@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>One 2 One Driving School · website concept</title>
+<meta name="description" content="Unofficial website concept for One 2 One Driving School, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="One 2 One Driving School · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official One 2 One Driving School website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E3B43'/%3E%3Cpath d='M22 44V20l-5 4M42 44V20l-5 4' fill='none' stroke='%23F2B705' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F6F3; --s1:#FFFFFF; --s2:#ECEEEA; --s3:#DDE1DB;
+  --text:#101A1C; --muted:#53605F; --faint:#85908E;
+  --accent:#0E3B43; --accent-2:#0A2C32; --accent-soft:rgba(14,59,67,.08);
+  --sun:#F2B705; --sun-soft:rgba(242,183,5,.16);
+  --dark:#131209; --dark-2:#1F1F1F;
+  --line:rgba(16,26,28,.10);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--sun);color:var(--text)}
+
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:4px;background:var(--sun);border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+.concept{position:sticky;top:0;z-index:60;background:var(--dark);color:#F4F1EA;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:600}
+.skip{position:absolute;left:16px;top:-64px;z-index:80;background:var(--text);color:var(--bg);padding:8px 12px;border-radius:8px;text-decoration:none}
+.skip:focus{top:48px}
+
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px}
+.nav-in{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 12px;border-radius:16px;background:rgba(255,255,255,.74);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,26,28,.06)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:32px;height:32px;border-radius:8px;background:var(--accent);display:grid;place-items:center;flex:none;color:var(--sun)}
+.mark svg{width:20px;height:20px}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="true"]{color:var(--text);background:rgba(16,26,28,.05)}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:0;background:transparent;color:var(--text);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(245,246,243,.95);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 48px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-sun{background:var(--sun);color:var(--text)}
+.btn-sun:hover{background:#E0A800}
+.btn-ghost{border-color:rgba(16,26,28,.2);color:var(--text);background:transparent}
+.btn-ghost:hover{background:rgba(16,26,28,.04)}
+.btn-lg{padding:12px 16px}
+.btn svg{width:20px;height:20px;flex:none}
+
+.hero{padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:32px;color:var(--muted)}
+.proof svg{width:20px;height:20px;color:var(--accent);flex:none}
+
+/* route card */
+.card{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 64px rgba(16,26,28,.08);position:relative}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px dashed var(--s3)}
+.tag{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;padding:4px 8px;border-radius:999px;background:var(--sun-soft);color:#7A5C00}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:block;animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.route{position:relative;list-style:none;display:grid;gap:4px;padding:16px 0}
+.route::before{content:"";position:absolute;left:23px;top:32px;bottom:32px;width:2px;background:repeating-linear-gradient(to bottom,var(--s3) 0 8px,transparent 8px 16px)}
+.route li{position:relative;display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:center;padding:8px;border-radius:12px}
+.route li.now{background:var(--s2)}
+.dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--s2);color:var(--faint);position:relative;z-index:1}
+.dot svg{width:16px;height:16px}
+.done .dot{background:var(--accent);color:#fff}
+.now .dot{background:var(--sun);color:var(--text)}
+.route small{color:var(--faint)}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;border-top:1px dashed var(--s3);color:var(--muted)}
+.card-foot b{color:var(--text)}
+.badge{position:absolute;right:24px;top:-24px;background:var(--accent);color:#fff;border-radius:12px;padding:8px 12px;display:flex;align-items:center;gap:8px;animation:float 6s var(--ease) infinite alternate}
+.badge svg{width:16px;height:16px;color:var(--sun)}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;background:var(--s1)}
+.strip ul{display:flex;flex-wrap:wrap;gap:8px 32px;list-style:none;justify-content:center;color:var(--muted)}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip svg{width:16px;height:16px;color:var(--accent)}
+
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.svc{grid-column:span 2;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.svc.wide{grid-column:span 3}
+.svc:hover{transform:translateY(-4px);border-color:rgba(14,59,67,.35)}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:24px;height:24px}
+.svc p{margin-top:8px;color:var(--muted)}
+.svc .price{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted)}
+.svc .price b{color:var(--text)}
+
+.reveal{padding:128px 0}
+.reveal p{max-width:880px;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.reveal .w{color:rgba(16,26,28,.25);transition:color .6s var(--ease)}
+.reveal .w.on{color:var(--text)}
+.reveal .w.on.hl{color:var(--accent)}
+
+.how{background:var(--dark);color:#F4F1EA;border-radius:32px;margin:0 24px;padding:80px 0}
+.how .eyebrow{color:var(--sun)}
+.how .muted{color:#ABA59A}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stepc{background:var(--dark-2);border-radius:24px;padding:32px}
+.stepc .n{width:40px;height:40px;border-radius:12px;background:var(--sun);color:var(--text);display:grid;place-items:center;font-weight:600;margin-bottom:24px}
+.stepc p{color:#ABA59A;margin-top:8px}
+
+.car-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.car-list{list-style:none;display:grid;gap:12px;margin-top:24px}
+.car-list li{display:flex;gap:12px;align-items:flex-start}
+.car-list svg{width:24px;height:24px;color:var(--accent);flex:none}
+.ticket{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px;position:relative;overflow:hidden}
+.ticket .amt{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em;margin:16px 0 8px}
+.ticket .rows{display:grid;gap:0;margin-top:24px}
+.ticket .rows div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ticket .rows span:last-child{color:var(--muted);text-align:right}
+.ticket .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.lane{position:absolute;right:-8px;top:24px;display:flex;flex-direction:column;gap:12px}
+.lane i{display:block;width:40px;height:8px;border-radius:4px;background:var(--sun);opacity:.8}
+
+.area-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.map{aspect-ratio:1/1;border-radius:32px;background:var(--accent);position:relative;overflow:hidden;color:#fff}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:var(--s1);border:1px solid var(--line)}
+.chip.pick{background:var(--sun-soft);border-color:rgba(242,183,5,.5)}
+.chip svg{width:16px;height:16px;color:var(--accent)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.fact{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-size:24px;line-height:32px;font-weight:600}
+.src{margin-top:12px;color:var(--faint)}
+
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px}
+.contact-list{list-style:none;display:grid;gap:16px;margin-top:16px}
+.contact-list li{display:flex;gap:12px;align-items:flex-start}
+.contact-list svg{width:24px;height:24px;color:var(--accent);flex:none}
+.contact-list a{text-underline-offset:4px;word-break:break-word}
+
+.faq{max-width:800px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 0;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary svg{width:20px;height:20px;flex:none;transition:transform .5s var(--ease);color:var(--accent)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:680px}
+
+.final{background:var(--accent);color:#fff;border-radius:32px;margin:0 24px 96px;padding:80px 24px;text-align:center}
+.final h2{max-width:680px;margin:0 auto}
+.final p{max-width:560px;margin:16px auto 0;color:rgba(255,255,255,.85)}
+.final .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.final .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.final .btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+footer{border-top:1px solid var(--line);padding:48px 0 96px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;color:var(--muted)}
+.foot a{text-underline-offset:4px}
+
+.callbar{display:none}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.car-grid,.area-grid{grid-template-columns:1fr;gap:48px}
+  .how-grid{grid-template-columns:1fr}
+  .svc,.svc.wide{grid-column:span 3}
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .map{max-width:480px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  .reveal{padding:80px 0}
+  .reveal p{font-size:30px;line-height:36px}
+  .wrap{padding:0 16px}
+  .svc,.svc.wide{grid-column:span 6}
+  .visit-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr;gap:8px}
+  .fact{padding:12px}
+  .fact b{font-size:20px;line-height:28px}
+  .how,.final{margin-left:8px;margin-right:8px;border-radius:24px}
+  .how{padding:64px 0}
+  .stepc{padding:24px}
+  .box,.ticket{padding:24px}
+  .ticket .amt{font-size:48px;line-height:48px}
+  .nav-in .btn span{display:none}
+  .nav{top:56px}
+  .badge{right:16px}
+  .callbar{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:40;gap:8px;padding:8px;border-radius:16px;background:rgba(19,18,9,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .callbar .btn{flex:1}
+  .callbar .btn-ghost{color:#fff;border-color:rgba(255,255,255,.3)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;scroll-behavior:auto!important}
+  .rv{transform:none;transition:opacity .3s linear}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official One 2 One Driving School website.</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="One 2 One Driving School, top of page">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19V5L5 7.5M17 19V5l-3 2.5"/></svg></span>
+      <span class="title-3">One 2 One</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#testcar">Test car</a></li>
+      <li><a href="#areas">Areas</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+14034020498">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+      <span>403 402 0498</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="panel heading-5" id="panel" aria-label="Mobile">
+  <a href="#courses">Courses</a>
+  <a href="#how">How it works</a>
+  <a href="#testcar">Road test car</a>
+  <a href="#areas">Areas and pickup</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Alberta Government approved driving school</p>
+      <h1 class="heading-1">Calm, patient lessons<br>that get you to<br>road test day ready</h1>
+      <p class="sub body-3">One 2 One Driving School teaches new and nervous drivers across NE Calgary, Chestermere, Langdon and Strathmore, with in class and in car training, free pickup in NE Calgary, and a car you can rent for your road test.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14034020498">
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+          Call to book a lesson
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="#courses">See courses</a>
+      </div>
+      <p class="proof body-5">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M225.86 102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28 23.51 138.44 16 128 16s-18.27 7.51-25.18 14.14c-3.94 3.77-8 7.67-11.57 9.14-3.25 1.36-8.69 1.44-13.94 1.52-9.76.15-20.82.31-28.51 8s-7.8 18.75-8 28.51c-.08 5.25-.16 10.67-1.52 13.94-1.47 3.56-5.37 7.63-9.14 11.57C23.51 109.72 16 117.56 16 128s7.51 18.27 14.14 25.18c3.77 3.94 7.67 8 9.14 11.57 1.36 3.27 1.44 8.69 1.52 13.94.15 9.76.31 20.82 8 28.51s18.75 7.85 28.51 8c5.25.08 10.67.16 13.94 1.52 3.56 1.47 7.63 5.37 11.57 9.14C109.72 232.49 117.56 240 128 240s18.27-7.51 25.18-14.14c3.94-3.77 8-7.67 11.57-9.14 3.27-1.36 8.69-1.44 13.94-1.52 9.76-.15 20.82-.31 28.51-8s7.85-18.75 8-28.51c.08-5.25.16-10.67 1.52-13.94 1.47-3.56 5.37-7.63 9.14-11.57C232.49 146.28 240 138.44 240 128s-7.51-18.27-14.14-25.18Zm-52.2 6.84-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32Z"/></svg>
+        20 years of teaching and more than 5,000 graduates, as stated by One 2 One
+      </p>
+    </div>
+
+    <div class="card rv" aria-label="Example path to a full licence">
+      <div class="badge body-5">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240 112h-10.8l-27.78-62.5A16 16 0 0 0 186.8 40H69.2a16 16 0 0 0-14.62 9.5L26.8 112H16a8 8 0 0 0 0 16h8v80a16 16 0 0 0 16 16h24a16 16 0 0 0 16-16v-16h96v16a16 16 0 0 0 16 16h24a16 16 0 0 0 16-16v-80h8a8 8 0 0 0 0-16ZM80 160H64a8 8 0 0 1 0-16h16a8 8 0 0 1 0 16Zm112 0h-16a8 8 0 0 1 0-16h16a8 8 0 0 1 0 16ZM44.31 112l24.89-56h117.6l24.89 56Z"/></svg>
+        Free pickup in NE Calgary
+      </div>
+      <div class="card-top">
+        <div>
+          <p class="caption-3 muted">Your route</p>
+          <p class="heading-6">Learner to licensed</p>
+        </div>
+        <span class="tag caption-3"><i></i>Class 5</span>
+      </div>
+      <ol class="route">
+        <li class="done"><span class="dot"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg></span><span class="title-4">Call and pick your lesson times</span><small class="caption-5">Step 1</small></li>
+        <li class="done"><span class="dot"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg></span><span class="title-4">Novice course, in class</span><small class="caption-5">Step 2</small></li>
+        <li class="now"><span class="dot"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24Zm0 56a48 48 0 1 1-48 48 48.05 48.05 0 0 1 48-48Z"/></svg></span><span class="title-4">In car lessons with your instructor</span><small class="caption-5">Now</small></li>
+        <li><span class="dot"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 40a88 88 0 1 0 88 88 88.1 88.1 0 0 0-88-88Z"/></svg></span><span class="title-4">Road test practice</span><small class="caption-5">Step 4</small></li>
+        <li><span class="dot"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 40a88 88 0 1 0 88 88 88.1 88.1 0 0 0-88-88Z"/></svg></span><span class="title-4">Test day in a rented Honda Civic</span><small class="caption-5">Step 5</small></li>
+      </ol>
+      <div class="card-foot body-6"><span>Road test car rental</span><b class="title-3">$94.50 incl.</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <ul class="body-5 wrap">
+    <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Alberta Government approved</li>
+    <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>In class and in car training</li>
+    <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Nervous learners welcome</li>
+    <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Defensive driving course</li>
+    <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Car for your road test</li>
+  </ul>
+</div>
+
+<section id="courses">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Courses</p>
+      <h2 class="heading-2">Everything between your learner's licence and your road test</h2>
+      <p class="body-3 muted">Pick the course that fits where you are today. Call for current prices and the next class dates.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc wide rv">
+        <span class="ico"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M251.76 88.94l-120-64a8 8 0 0 0-7.52 0l-120 64a8 8 0 0 0 0 14.12L32 117.87v48.42a15.91 15.91 0 0 0 4.06 10.65C49.16 191.53 78.51 216 128 216a130 130 0 0 0 48-8.76V240a8 8 0 0 0 16 0v-40.49a115.63 115.63 0 0 0 27.94-22.57 15.91 15.91 0 0 0 4.06-10.65v-48.42l27.76-14.81a8 8 0 0 0 0-14.12ZM128 200c-43.27 0-68.72-21.14-80-33.71V126.4l76.24 40.66a8 8 0 0 0 7.52 0L176 143.47v46.34c-12.6 5.88-28.48 10.19-48 10.19Zm80-33.75a97.83 97.83 0 0 1-16 14.25v-45.57l16-8.53Z"/></svg></span>
+        <h3 class="heading-6">Novice driver course</h3>
+        <p class="body-3">The Alberta approved beginner course for new drivers, with classroom sessions and lessons behind the wheel.</p>
+        <div class="price body-6"><span>In class plus in car</span><b class="title-4">Call for price</b></div>
+      </article>
+      <article class="svc wide rv">
+        <span class="ico"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M240 112h-10.8l-27.78-62.5A16 16 0 0 0 186.8 40H69.2a16 16 0 0 0-14.62 9.5L26.8 112H16a8 8 0 0 0 0 16h8v80a16 16 0 0 0 16 16h24a16 16 0 0 0 16-16v-16h96v16a16 16 0 0 0 16 16h24a16 16 0 0 0 16-16v-80h8a8 8 0 0 0 0-16ZM80 160H64a8 8 0 0 1 0-16h16a8 8 0 0 1 0 16Zm112 0h-16a8 8 0 0 1 0-16h16a8 8 0 0 1 0 16ZM44.31 112l24.89-56h117.6l24.89 56Z"/></svg></span>
+        <h3 class="heading-6">In car driving lessons</h3>
+        <p class="body-3">Street and highway skills with a certified instructor, including the moves learners worry about most, like parallel parking.</p>
+        <div class="price body-6"><span>Free pickup in NE Calgary</span><b class="title-4">Call for price</b></div>
+      </article>
+      <article class="svc rv">
+        <span class="ico"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M232 208a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8V48a8 8 0 0 1 16 0v108.69l50.34-50.35a8 8 0 0 1 11.32 0L128 132.69 180.69 80H160a8 8 0 0 1 0-16h40a8 8 0 0 1 8 8v40a8 8 0 0 1-16 0V91.31l-58.34 58.35a8 8 0 0 1-11.32 0L96 123.31l-56 56V200h184a8 8 0 0 1 8 8Z"/></svg></span>
+        <h3 class="heading-6">Road test preparation</h3>
+        <p class="body-3">Focused practice before your road test, so test day feels familiar instead of new.</p>
+        <div class="price body-6"><span>Before your test</span><b class="title-4">Call for price</b></div>
+      </article>
+      <article class="svc rv">
+        <span class="ico"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M176 112a48 48 0 1 1-48-48 48 48 0 0 1 48 48Zm-48 64a87.6 87.6 0 0 0-61.14 24.85 8 8 0 0 0 11.18 11.45 71.77 71.77 0 0 1 99.92 0 8 8 0 0 0 11.18-11.45A87.6 87.6 0 0 0 128 176Z"/></svg></span>
+        <h3 class="heading-6">Lessons for nervous learners</h3>
+        <p class="body-3">Nervous learners are a specialty here. Lessons start where you are comfortable and build from there.</p>
+        <div class="price body-6"><span>At your pace</span><b class="title-4">Call for price</b></div>
+      </article>
+      <article class="svc rv">
+        <span class="ico"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-34.32 69.66l-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32Z"/></svg></span>
+        <h3 class="heading-6">Defensive driving course</h3>
+        <p class="body-3">For drivers who want sharper hazard awareness and safer habits on Calgary roads.</p>
+        <div class="price body-6"><span>Ask for dates</span><b class="title-4">Call for price</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" aria-label="Our promise">
+  <div class="wrap">
+    <p id="tagline">Nervous at the wheel today. Ready and confident on road test day.</p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 class="heading-2">Three steps to your road test</h2>
+      <p class="body-3 muted">No forms and no waiting for an email back. One phone call gets you started.</p>
+    </div>
+    <div class="how-grid">
+      <div class="stepc rv"><span class="n">1</span><h3 class="heading-6">Call or text 403 402 0498</h3><p class="body-3">Tell us where you are: brand new learner, nervous driver, or a road test date already booked.</p></div>
+      <div class="stepc rv"><span class="n">2</span><h3 class="heading-6">Learn in class and in the car</h3><p class="body-3">Take the novice course and your in car lessons. In NE Calgary, your instructor can pick you up for free.</p></div>
+      <div class="stepc rv"><span class="n">3</span><h3 class="heading-6">Pass your road test</h3><p class="body-3">Practise the test, then rent the school's Honda Civic for test day at the Chestermere Registry.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="testcar">
+  <div class="wrap car-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Road test car rental</p>
+      <h2 class="heading-2">No car for your test? Use ours</h2>
+      <p class="body-3 muted" style="margin-top:16px">Book the school's automatic Honda Civic for your Alberta road test. Booking is one text message.</p>
+      <ul class="car-list body-3">
+        <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Available for tests at the Chestermere Registry, subject to availability</li>
+        <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>Text your name, test date and time to book</li>
+        <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg>One clear price shown up front</li>
+      </ul>
+    </div>
+    <div class="ticket rv">
+      <div class="lane" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="caption-3 muted">Test day rental</p>
+      <p class="amt">$94.50</p>
+      <p class="body-6 muted">Price as listed on 121driving.com</p>
+      <div class="rows body-6">
+        <div><span>Car</span><span>Honda Civic, automatic</span></div>
+        <div><span>Where</span><span>Chestermere Registry</span></div>
+        <div><span>How to book</span><span>Text 403 402 0498</span></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-sun button-md" href="sms:+14034020498">Text to book the car</a>
+        <a class="btn btn-ghost button-md" href="tel:+14034020498">Call instead</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap area-grid">
+    <div class="map rv" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <path d="M-20 300 C 80 280, 120 200, 200 190 S 330 120, 420 90" stroke="rgba(255,255,255,.18)" stroke-width="40" stroke-linecap="round"/>
+        <path d="M-20 300 C 80 280, 120 200, 200 190 S 330 120, 420 90" stroke="#F2B705" stroke-width="3" stroke-dasharray="14 12" stroke-linecap="round"/>
+        <path d="M120 -20 C 140 100, 110 200, 160 420" stroke="rgba(255,255,255,.12)" stroke-width="28" stroke-linecap="round"/>
+        <g font-family="Manrope, sans-serif" font-size="14" font-weight="600" fill="#fff">
+          <circle cx="110" cy="250" r="8" fill="#F2B705"/><text x="126" y="255">NE Calgary</text>
+          <circle cx="250" cy="170" r="8" fill="#F2B705"/><text x="236" y="210">Chestermere</text>
+          <circle cx="330" cy="124" r="6" fill="#fff"/><text x="330" y="100" text-anchor="middle">Langdon</text>
+          <circle cx="70" cy="110" r="6" fill="#fff"/><text x="86" y="115">NW Calgary</text>
+          <circle cx="350" cy="270" r="6" fill="#fff"/><text x="336" y="275" text-anchor="end">Strathmore</text>
+        </g>
+      </svg>
+    </div>
+    <div class="rv">
+      <p class="eyebrow caption-3">Areas and pickup</p>
+      <h2 class="heading-2">Lessons that start at your door</h2>
+      <p class="body-3 muted" style="margin-top:16px">One 2 One teaches across Calgary's north side and the towns to the east. Free pickup is offered in NE Calgary, Chestermere, Langdon and Strathmore.</p>
+      <div class="chips body-5">
+        <span class="chip pick"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg>NE Calgary · free pickup</span>
+        <span class="chip pick"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg>Chestermere · free pickup</span>
+        <span class="chip pick"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg>Langdon · free pickup</span>
+        <span class="chip pick"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg>Strathmore · free pickup</span>
+        <span class="chip"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg>NW Calgary</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>20</b><span class="body-6 muted">Years of teaching</span></div>
+        <div class="fact"><b>5,000+</b><span class="body-6 muted">Graduates</span></div>
+        <div class="fact"><b>5</b><span class="body-6 muted">Instructors</span></div>
+        <div class="fact"><b>2</b><span class="body-6 muted">Locations</span></div>
+      </div>
+      <p class="src caption-5">Figures as stated on 121driving.com.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Questions</p>
+      <h2 class="heading-2">Before you book</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary class="title-2">Is One 2 One an approved driving school?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Yes. One 2 One is an Alberta Government approved driving school, and its instructors are certified.</p></details>
+      <details><summary class="title-2">Where do lessons start?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Free pickup is offered in NE Calgary, Chestermere, Langdon and Strathmore. The school is based at 594 Marina Drive in Chestermere.</p></details>
+      <details><summary class="title-2">I am very nervous about driving. Is that a problem?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Not at all. Nervous learners are one of the school's specialties, and lessons move at a pace you are comfortable with.</p></details>
+      <details><summary class="title-2">Can I rent a car for my road test?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Yes. An automatic Honda Civic is available for tests at the Chestermere Registry for $94.50, subject to availability. Text your name, test date and time to 403 402 0498.</p></details>
+      <details><summary class="title-2">What does the novice course include?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Classroom sessions plus in car lessons. Call for the current hours, price and next start date.</p></details>
+      <details><summary class="title-2">Do you teach defensive driving?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Yes, a defensive driving course is offered. Call to ask about the next session.</p></details>
+      <details><summary class="title-2">How do I book?<svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-3">Call or text 403 402 0498, or email safedriving@live.ca with your name and the course you want.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Contact</p>
+      <h2 class="heading-2">Talk to a real instructor</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="box rv">
+        <h3 class="heading-5">Call, text or email</h3>
+        <ul class="contact-list body-3">
+          <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg><a href="tel:+14034020498">403 402 0498</a></li>
+          <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.57 16L128 133.15 52.57 64ZM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19V192Z"/></svg><a href="mailto:safedriving@live.ca">safedriving@live.ca</a></li>
+          <li><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/></svg><a href="https://www.google.com/maps/search/?api=1&query=594+Marina+Drive+Chestermere+AB+T1X+0N9" target="_blank" rel="noopener">594 Marina Drive, Chestermere, AB T1X 0N9</a></li>
+        </ul>
+      </div>
+      <div class="box rv">
+        <h3 class="heading-5">Read what students say</h3>
+        <p class="body-3 muted" style="margin-top:16px">On the finished site, this card would show real Google reviews with names and dates, pulled from One 2 One's public profile.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+          <a class="btn btn-ghost button-md" href="https://www.google.com/maps/search/?api=1&query=One+2+One+Driving+School+Chestermere" target="_blank" rel="noopener">See reviews on Google</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;padding-bottom:0">
+  <div class="final rv">
+    <h2 class="heading-2">Your road test is closer than it feels</h2>
+    <p class="body-3">Call or text One 2 One to book your first lesson. Free pickup in NE Calgary.</p>
+    <div class="ctas">
+      <a class="btn btn-sun btn-lg button-md" href="tel:+14034020498">Call 403 402 0498</a>
+      <a class="btn btn-ghost btn-lg button-md" href="mailto:safedriving@live.ca">Email the school</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot body-6">
+    <p>One 2 One Driving School Ltd · 594 Marina Drive, Chestermere, AB</p>
+    <p>Unofficial design concept by <a href="https://calgaryinsight.ca">Hassan Ali · Calgary Insight</a>. Not the official One 2 One Driving School website.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-sun button-md" href="tel:+14034020498">Call to book</a>
+  <a class="btn btn-ghost button-md" href="sms:+14034020498">Text</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var body=document.body, btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var links=panel.querySelectorAll('a');
+  links.forEach(function(a,i){ a.style.transitionDelay = Math.min(i*60,340)+'ms'; });
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  }
+  btn.addEventListener('click',function(){ setMenu(!body.classList.contains('menu-open')); });
+  links.forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  var rv=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window) || reduce){ rv.forEach(function(el){el.classList.add('in');}); }
+  else{
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  var t=document.getElementById('tagline');
+  var src=t.textContent;
+  var hlFrom=src.indexOf('Ready');
+  var words=src.trim().split(/\s+/), pos=0, html='';
+  words.forEach(function(w){ var idx=src.indexOf(w,pos); pos=idx+w.length; html+='<span class="w'+(idx>=hlFrom?' hl':'')+'">'+w+'</span> '; });
+  t.innerHTML=html;
+  var ws=t.querySelectorAll('.w');
+  if(reduce){ ws.forEach(function(w){w.classList.add('on');}); }
+  else{
+    var ticking=false;
+    function update(){ ticking=false; var line=window.innerHeight*0.62; ws.forEach(function(w){ if(w.getBoundingClientRect().top < line) w.classList.add('on'); }); }
+    window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  var navLinks=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false'); }); } });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['courses','how','testcar','areas','faq'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
