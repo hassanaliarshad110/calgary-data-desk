@@ -8654,7 +8654,7 @@
    "traffic_incidents_today_so_far": "6 (local day, feed latest 16:14 UTC); prior 366-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies at 10:41",
+  "verdict": "nothing qualifies (16:41 check: max 8.6 C so far, no alerts, gust 59.4, 13 incidents)",
   "watch_note": "Top-5 Dec 8 high needs >= 11.8 C (record 15.6, 1957); warm-min top 5 needs >= -0.3 C (already -2.2); cold ranks need <= -26.7 C min. At 16:41/19:41: a high >= 11.8 C, ECCC warning, gust >= 80, 15 C swing, traffic spike or confirmed news.",
   "evidence": "production/2026-12-08-MOMENT-watch/check-1041/",
   "sources": [
@@ -8663,8 +8663,20 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "16:41",
-  "checks": []
+  "next_check": "19:41",
+  "checks": [
+   {
+    "checked_at": "2026-12-08 16:41 Calgary (22:41 UTC)",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): max 8.6 C (max_air_temp_pst1hr 20Z), min -2.2 C (min_air_temp_pst1hr 12Z), latest 6.8 C at 22Z; Dec 8 top-5 high needs >= 11.8 C: no rank",
+    "chinook": "rise -2.2 (12Z) to 8.6 (20Z) = 10.8 C < 15",
+    "gust": "max_wnd_gst_spd_10m_pst10mts max 59.4 km/h at 08:11Z (< 80)",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts (22:43 UTC)",
+    "traffic_incidents_today_so_far": "13 (local day, feed latest 21:36 UTC); prior 365-day max 110, p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies at 16:41",
+    "evidence": "production/2026-12-08-MOMENT-watch/check-1641/"
+   }
+  ]
  },
  {
   "date": "2026-12-09",
