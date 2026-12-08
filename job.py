@@ -22,9 +22,10 @@ if sys.argv[1] == "pack":
 
 os.makedirs("out/assets", exist_ok=True)
 man = []; cnt = dict(ok=0, bad=0)
-def fetch(url, dest, maxbytes=1_500_000_000, extra=None):
+def fetch(url, dest, maxbytes=1_500_000_000, extra=None, maxtime=180, headers=()):
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
-    r = sh(["curl", "-sS", "-L", "--max-time", "1200", "--retry", "3", "--retry-delay", "3", "-A", UA, "--max-filesize", str(maxbytes),
+    hs = sum((["-H", h] for h in headers), [])
+    r = sh(["curl", "-sS", "-L", "--connect-timeout", "20", "--max-time", str(maxtime), "--retry", "1", "--retry-delay", "2", "-A", UA, *hs, "--max-filesize", str(maxbytes),
             "-o", dest, "-w", "%{http_code} %{content_type}", url])
     code = (r.stdout or "000").split(" ")[0]; ctype = " ".join((r.stdout or "").split(" ")[1:])
     ok = code.startswith("2") and os.path.exists(dest) and os.path.getsize(dest) > 0
@@ -34,14 +35,17 @@ def fetch(url, dest, maxbytes=1_500_000_000, extra=None):
     if extra: e.update(extra)
     man.append(e); cnt["ok" if ok else "bad"] += 1; return ok
 def page(url):
-    r = sh(["curl", "-sS", "-L", "--max-time", "120", "--retry", "2", "-A", UA, url]); return r.stdout or ""
+    r = sh(["curl", "-sS", "-L", "--connect-timeout", "20", "--max-time", "90", "--retry", "1", "-A", UA, url]); return r.stdout or ""
 def step(name, fn):
     try: fn()
     except Exception as ex: man.append(dict(name=name, error=repr(ex)[:300], ok=False)); cnt["bad"] += 1
+    json.dump(man, open("out/assets/manifest.json", "w"), indent=0)
     print("step", name, cnt, flush=True)
 
 def do_get():
-    for g in P.get("get", []): fetch(g["url"], "out/assets/" + g["name"])
+    for g in P.get("get", []):
+        for u in ([g["url"]] if "url" in g else g["urls"]):
+            if fetch(u, "out/assets/" + g["name"], maxtime=g.get("maxtime", 180), headers=g.get("headers", ())): break
 IMG = re.compile(r'''(?:src|href|content|data-src|srcset|data-srcset)\s*=\s*["']([^"']+?\.(?:jpe?g|png|gif|webp)(?:\?[^"' ]*)?)''', re.I)
 def do_scrape():
     for s in P.get("scrape", []):
@@ -63,8 +67,11 @@ def do_og():
         else: man.append(dict(name=o["prefix"], url=o["url"], http="no-og", page_bytes=len(h), ok=False))
 def do_pdf():
     for p in P.get("pdf", []):
-        dest = f"out/assets/{p['name']}.pdf"
-        if not fetch(p["url"], dest): continue
+        dest = f"out/assets/{p['name']}.pdf"; got = False
+        for u in ([p["url"]] if "url" in p else p["urls"]):
+            if fetch(u, dest, maxtime=p.get("maxtime", 240), headers=p.get("headers", ())) and open(dest, "rb").read(5) == b"%PDF-": got = True; break
+            if os.path.exists(dest): os.remove(dest)
+        if not got: continue
         pages = []
         if p.get("find"):
             n = int(re.search(r"Pages:\s+(\d+)", sh(["pdfinfo", dest]).stdout).group(1)); hits = {}
@@ -81,30 +88,49 @@ def do_pdf():
         if not p.get("keep"): os.remove(dest)
 def do_ia():
     for a in P.get("ia", []):
-        x = f"/tmp/{a['id']}.xml"
-        sh(["curl", "-sS", "-L", "--max-time", "900", "-A", UA, "-o", x, f"https://archive.org/download/{a['id']}/{a['id']}_djvu.xml"])
-        leafs = []
-        if os.path.exists(x):
-            objs = re.split(r"<OBJECT ", open(x, errors="ignore").read())[1:]
-            for i, o in enumerate(objs):
-                if all(w in o for w in a["words"]): leafs.append(i)
-        man.append(dict(name="ia/" + a["id"], leafs=leafs, ok=bool(leafs)))
-        for i in leafs[:3]:
-            if not fetch(f"https://archive.org/download/{a['id']}/page/n{i}_w2600.jpg", f"out/assets/ia/{a['id']}_n{i}.jpg"):
-                fetch(f"https://archive.org/download/{a['id']}/page/n{i}.jpg", f"out/assets/ia/{a['id']}_n{i}.jpg")
+        try: files = [f["name"] for f in json.loads(page(f"https://archive.org/metadata/{a['id']}")).get("files", [])]
+        except Exception: files = []
+        xmls = [f for f in files if f.endswith("_djvu.xml")]; leafs = []; note = ""
+        if xmls:
+            x = f"/tmp/{a['id']}.xml"; sh(["curl", "-sS", "-L", "--connect-timeout", "20", "--max-time", "400", "-A", UA, "-o", x, f"https://archive.org/download/{a['id']}/{urllib.parse.quote(xmls[0])}"])
+            if os.path.exists(x):
+                objs = re.split(r"<OBJECT ", open(x, errors="ignore").read())[1:]
+                for words in a["words"]:
+                    leafs = [i for i, o in enumerate(objs) if all(w in o for w in words)]
+                    if leafs: note = " ".join(words); break
+        man.append(dict(name="ia/" + a["id"], files=len(files), xml=bool(xmls), leafs=leafs, matched=note, ok=bool(files)))
+        for i in ([0] + leafs[:3]):
+            fetch(f"https://archive.org/download/{a['id']}/page/n{i}_w2400.jpg", f"out/assets/ia/{a['id']}_n{i}.jpg", maxtime=240)
+def do_overpass():
+    for o in P.get("overpass", []):
+        dest = "out/assets/" + o["name"]; os.makedirs(os.path.dirname(dest), exist_ok=True)
+        for ep in ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"):
+            r = sh(["curl", "-sS", "--connect-timeout", "20", "--max-time", "200", "-A", "archive-fetch/1.0 (research script)", "-o", dest, "-w", "%{http_code}", "--data-urlencode", "data=" + o["q"], ep])
+            ok = r.stdout.startswith("2") and os.path.exists(dest) and os.path.getsize(dest) > 2000 and open(dest, "rb").read(1) == b"{"
+            man.append(dict(name=o["name"], url=ep, http=r.stdout, bytes=os.path.getsize(dest) if os.path.exists(dest) else 0, ok=ok)); cnt["ok" if ok else "bad"] += 1
+            if ok: break
+            if os.path.exists(dest): os.remove(dest)
 def do_commons():
+    import time; t_end = time.time() + P.get("commons_budget", 300); CUA = "archive-fetch/1.0 (research script)"
     for c in P.get("commons", []):
+        if time.time() > t_end: man.append(dict(name="commons/" + c["prefix"], error="time budget used up", ok=False)); continue
         q = urllib.parse.urlencode(dict(action="query", format="json", generator="search", gsrnamespace=6, gsrlimit=c.get("max", 5), gsrsearch=c["q"],
-                                        prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=c.get("width", 2400)))
-        try: pages = json.loads(page("https://commons.wikimedia.org/w/api.php?" + q)).get("query", {}).get("pages", {})
+                                        prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=c.get("width", 1600)))
+        r = sh(["curl", "-sS", "--connect-timeout", "15", "--max-time", "40", "-A", CUA, "https://commons.wikimedia.org/w/api.php?" + q])
+        try: pages = json.loads(r.stdout).get("query", {}).get("pages", {})
         except Exception: pages = {}
         for k, pg in sorted(pages.items(), key=lambda kv: kv[1].get("index", 0)):
             ii = (pg.get("imageinfo") or [{}])[0]; mime = ii.get("mime", "")
-            if not mime.startswith("image/") or mime in ("image/svg+xml", "image/gif"): continue
+            if not mime.startswith("image/") or mime in ("image/svg+xml", "image/gif") or time.time() > t_end: continue
             em = {k2: re.sub(r"<[^>]+>", "", str(v.get("value", "")))[:300] for k2, v in (ii.get("extmetadata") or {}).items()
                   if k2 in ("LicenseShortName", "Artist", "Credit", "DateTimeOriginal", "ImageDescription", "UsageTerms", "AttributionRequired")}
-            u = ii.get("thumburl") or ii.get("url"); ext = ".png" if u.lower().endswith(".png") else ".jpg"
-            fetch(u, f"out/assets/commons/{c['prefix']}_{pg.get('index', 0):02d}{ext}", extra=dict(title=pg.get("title"), descurl=ii.get("descriptionurl"), meta=em, w=ii.get("width"), h=ii.get("height")))
+            u = ii.get("thumburl") or ii.get("url"); ext = ".png" if u.lower().endswith(".png") else ".jpg"; dest = f"out/assets/commons/{c['prefix']}_{pg.get('index', 0):02d}{ext}"
+            os.makedirs("out/assets/commons", exist_ok=True)
+            r2 = sh(["curl", "-sS", "-L", "--connect-timeout", "15", "--max-time", "45", "-A", CUA, "-o", dest, "-w", "%{http_code}", u])
+            ok = r2.stdout.startswith("2") and os.path.exists(dest) and os.path.getsize(dest) > 1000
+            if not ok and os.path.exists(dest): os.remove(dest)
+            man.append(dict(name=os.path.relpath(dest, "out/assets"), url=u, http=r2.stdout, ok=ok, title=pg.get("title"), descurl=ii.get("descriptionurl"), meta=em, w=ii.get("width"), h=ii.get("height"))); cnt["ok" if ok else "bad"] += 1
+            time.sleep(1.0)
 def do_tiles():
     for t in P.get("tiles", []):
         z = t["z"]; n = 2 ** z
@@ -115,7 +141,7 @@ def do_tiles():
             row = []
             for x in range(X0, X1 + 1):
                 f = f"{d}/{x}_{y}.png"
-                sh(["curl", "-sS", "-L", "--max-time", "60", "--retry", "3", "-o", f, t.get("url", "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png").format(z=z, x=x % n, y=y)])
+                sh(["curl", "-sS", "-L", "--connect-timeout", "15", "--max-time", "40", "--retry", "2", "-o", f, t.get("url", "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png").format(z=z, x=x % n, y=y)])
                 row.append(f)
             sh(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", f] for f in row), []), "-filter_complex", f"hstack=inputs={len(row)}" if len(row) > 1 else "null", f"{d}/row_{y}.png"])
             rows.append(f"{d}/row_{y}.png")
@@ -126,7 +152,7 @@ def do_tiles():
 def do_video():
     for v in P.get("video", []):
         src = "/tmp/" + os.path.basename(v["name"]); os.makedirs(os.path.dirname("out/assets/" + v["name"]), exist_ok=True)
-        r = sh(["curl", "-sS", "-L", "--max-time", "1500", "--retry", "3", "-A", UA, "-o", src, "-w", "%{http_code}", v["url"]])
+        r = sh(["curl", "-sS", "-L", "--connect-timeout", "30", "--max-time", "900", "--retry", "1", "-A", UA, "-o", src, "-w", "%{http_code}", v["url"]])
         ok = r.stdout.startswith("2") and os.path.exists(src) and os.path.getsize(src) > 10000
         base = "out/assets/" + v["name"]; e = dict(name=v["name"], url=v["url"], http=r.stdout, bytes=os.path.getsize(src) if os.path.exists(src) else 0, ok=ok)
         man.append(e); cnt["ok" if ok else "bad"] += 1
@@ -139,7 +165,6 @@ def do_video():
         for i, (a, d) in enumerate(v.get("cuts", [])):
             sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-i", src, "-t", str(d), "-an", "-c:v", "libx264", "-preset", "slow", "-crf", str(v.get("crf", 16)), "-pix_fmt", "yuv420p", f"{base}_cut{i:02d}.mp4"])
         if v.get("keep"): os.replace(src, base)
-for name, fn in (("get", do_get), ("scrape", do_scrape), ("og", do_og), ("pdf", do_pdf), ("ia", do_ia), ("commons", do_commons), ("tiles", do_tiles), ("video", do_video)):
+for name, fn in (("get", do_get), ("scrape", do_scrape), ("og", do_og), ("pdf", do_pdf), ("ia", do_ia), ("tiles", do_tiles), ("video", do_video), ("overpass", do_overpass), ("commons", do_commons)):
     step(name, fn)
-json.dump(man, open("out/assets/manifest.json", "w"), indent=0)
 print("done", cnt, flush=True)
