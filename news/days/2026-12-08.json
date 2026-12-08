@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-08",
+ "published_at": "2026-12-08T23:41:23Z",
+ "articles": [
+  {
+   "title": "Calgary council faces an 11:59 p.m. Thursday deadline to finish its four-year budget",
+   "dek": "With fewer than 40 of more than 120 amendments voted on by Monday, city finance staff say the 2027-2030 budget must be approved by the end of December 10 or about $2.4 million in revenue is at risk.",
+   "section": "City Hall",
+   "body": [
+    "Calgary city council has until 11:59 p.m. on Thursday, December 10, to approve the City's 2027-2030 budget, chief financial officer Les Tochor told council on Monday [1]. The deadline allows new transit and recreation rates to be in place for January, and missing it would put about $2.4 million in expected revenue for next year at risk [1].",
+    "Council began debating the draft budget on November 23 [1]. The deliberations have already run longer than the five-day 2022 budget debate, and council spent eight days on last year's mid-cycle adjustments [1]. By the end of Monday, council had voted on fewer than 40 of the more than 120 amendments before it [1].",
+    "Mayor Jeromy Farkas said council may have to vote on the budget as it stands by the end of Thursday, calling the December 10 deadline the end of the runway [1]. Tochor told council the timing risk had not been part of the original plan. \"We didn't have this on our original timeline for risks,\" he said [1].",
+    "Several decisions have already been made. The planned 2027 property tax increase was trimmed from 15 per cent to 14.93 per cent [1]. Council reduced the expected increases in arena rental fees for youth sports and in minor sports rentals of outdoor fields and artificial turf [1]. It voted against redirecting police funding to the fire department, against ending no-cost transit for children aged 6 to 12, and against cutting the Downtown Office Conversion program, while reducing funding for the RouteAhead strategic transit plan [1]. Council also adjusted CTrain park-and-ride reservation rates, which will rise by $40 a month starting in 2027 [2].",
+    "Monday's session was delayed by a morning executive committee meeting and ended early when City Hall closed for a menorah lighting [1]. Council held a long public hearing on Tuesday and is scheduled to resume budget debate on Wednesday morning, with an unrelated committee meeting on Thursday morning also on the calendar [1]."
+   ],
+   "key_facts": [
+    "Budget deadline: 11:59 p.m. Thursday, December 10",
+    "About $2.4 million in 2027 revenue at risk if missed",
+    "Fewer than 40 of 120-plus amendments decided as of Monday",
+    "2027 property tax increase now 14.93 per cent, down from 15"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Transit"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "charts": [
+    {
+     "title": "Planned 2027 property tax increase",
+     "kind": "bar",
+     "labels": [
+      "Draft budget",
+      "After amendments"
+     ],
+     "series": [
+      {
+       "name": "Increase",
+       "values": [
+        15,
+        14.93
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary budget talks drag on with Thursday deadline approaching",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-budget-talks-drag-thursday-130434452.html",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Today in Calgary: Sunny weather continues all week | Flames take on Nashville",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-sunny-weather-continues-130158608.html",
+     "published": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-08-calgary-council-faces-an-11-59-p-m-thursday-deadline-to-finish-its-fou",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 326
+  },
+  {
+   "title": "Bearspaw South feeder main construction finished as Calgary prepares to restart the original pipe",
+   "dek": "The mayor says work on the new feeder main is complete and Stage 4 water restrictions should lift by the weekend if water use stays under the 500-million-litre daily limit.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-07-city-says-stage-4-water-restrictions-should-lift-this-week-as-sunday-u",
+   "body": [
+    "Construction on Calgary's new Bearspaw South feeder main is complete, Mayor Jeromy Farkas announced on Tuesday morning, adding that Stage 4 outdoor water restrictions should lift by the weekend if the city stays in the green zone [1]. The city has kept water use in the green zone since November 4 [1].",
+    "The City is now staging the return of the original feeder main to service [2]. According to the City, operators were to begin slowly opening valves and turning on pumps at the Bearspaw Water Treatment Plant on Wednesday, December 9, in a process expected to take about a day [2]. Chlorine levels were raised while the pipe was refilled, and samples from the original main tested safe to drink [2]. Crews are flushing and cycling water through the pipe and confirming quality with test samples before the valves and pumps are opened [1].",
+    "Residents of Calgary and the surrounding communities that draw on the city's water are being asked to stay in the green zone a little longer [2]. When the pumps start, some people may notice cloudy cold water or a brief chlorine smell; northwest Calgary and Airdrie are most likely to notice [2]. The new feeder main itself is on track to go into service later this month, the City said [2].",
+    "Average daily water use rose from 488 million litres on Thursday to 499 million litres on Sunday, close to the 500-million-litre daily limit [1]. Farkas urged residents to keep conserving. \"We need that same determination to see us through to the weekend,\" he said [1].",
+    "Work to replace the Bearspaw South feeder main began in March after two breaks within 18 months, and a leak found near the end of November has been repaired [1]. The pipe is one of several City assets rated in poor or very poor condition, and the proposed 2027-2030 budget includes roughly $5.5 billion for infrastructure reliability [1]."
+   ],
+   "key_facts": [
+    "New feeder main construction complete, mayor says",
+    "Valves and pumps at Bearspaw plant to open starting December 9",
+    "Sunday use: 499 million litres against a 500-million-litre limit",
+    "Restrictions expected to lift later this week if use stays in the green zone"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "Bearspaw Dam Calgary",
+   "charts": [
+    {
+     "title": "Average daily water use vs. daily limit",
+     "kind": "bar",
+     "labels": [
+      "Thursday",
+      "Sunday"
+     ],
+     "series": [
+      {
+       "name": "Water use",
+       "values": [
+        488,
+        499
+       ]
+      },
+      {
+       "name": "Daily limit",
+       "values": [
+        500,
+        500
+       ]
+      }
+     ],
+     "unit": "million litres",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary mayor celebrates 'finished' Bearspaw South feeder main, says water restrictions will lift soon",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/08/calgary-mayor-celebrates-finished-bearspaw-south-feeder-main-says-water-restrictions-will-lift-soon/",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Calgary Returns Original Feeder Main to Service",
+     "outlet": "Wisevoter",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/08/calgary-original-feeder-main-return-service",
+     "published": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-08-bearspaw-south-feeder-main-construction-finished-as-calgary-prepares-t",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 319
+  },
+  {
+   "title": "Chinook brings December warmth and strong gusts as a wind warning covers southern Alberta",
+   "dek": "Calgary was near 10 C on Tuesday morning with gusts up to 60 km/h, and the dry, mild pattern is expected to last until Friday before a cold front cools the weekend.",
+   "section": "Environment and weather",
+   "body": [
+    "Chinook winds kept Calgary unusually warm on Tuesday [3]. The temperature was near 10 C during the morning commute, compared with a normal low of minus 13 C for this time of year, and gusts of 60 km/h were observed in the city on Tuesday morning [2].",
+    "Environment and Climate Change Canada issued a yellow-level wind warning for southern Alberta, where gusts of up to 100 km/h were forecast [2]. Gusts reached 90 to 95 km/h overnight in the province's southwest corner, and Pincher Creek recorded gusts above 80 km/h [2]. In Calgary, sustained winds of 20 to 40 km/h were expected for most of the day, with gusts of 40 to 60 km/h [2].",
+    "The weather agency warned that driving conditions would likely be difficult, that high-sided vehicles could be pushed around, and that roofs, fences, branches and soft-sided shelters could be damaged [2]. Road surfaces may also be slippery or icy in the mornings [2].",
+    "The forecast for Tuesday called for a partly cloudy start turning sunny, with a high of 9 C, and a partly cloudy night with gusts up to 20 km/h and a low of 0 C [1]. Calgary is expected to stay dry until Friday, with existing snow melting, and temperatures are forecast to stay above seasonal levels for the next few days [2]. Cooler weather is expected to return for the weekend after a cold front crosses Western Canada [2].",
+    "The mild, dry stretch comes as the City asks residents to keep water use low while it returns the Bearspaw South feeder main to service [1]."
+   ],
+   "key_facts": [
+    "Near 10 C Tuesday morning; normal low is minus 13 C",
+    "Calgary gusts observed at 60 km/h; up to 100 km/h forecast in southern Alberta",
+    "Dry and mild until Friday; cooler weekend after a cold front"
+   ],
+   "topics": [
+    "Weather",
+    "Environment"
+   ],
+   "image_query": "Chinook arch Calgary",
+   "charts": [
+    {
+     "title": "Tuesday morning temperature vs. seasonal normal low",
+     "kind": "bar",
+     "labels": [
+      "Tuesday morning",
+      "Normal low"
+     ],
+     "series": [
+      {
+       "name": "Temperature",
+       "values": [
+        10,
+        -13
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Today in Calgary: Sunny weather continues all week | Flames take on Nashville",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-sunny-weather-continues-130158608.html",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Southern Alberta to Face Yellow Wind Warning",
+     "outlet": "Wisevoter",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/08/southern-alberta-yellow-wind-warning",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Warm, windy weather to continue in Calgary on Tuesday",
+     "outlet": "CTV News Calgary",
+     "url": "https://ctvnews.ca/calgary/article/warm-windy-weather-to-continue-in-calgary-on-tuesday",
+     "published": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-08-chinook-brings-december-warmth-and-strong-gusts-as-a-wind-warning-cove",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 263
+  },
+  {
+   "title": "City bills Ecco $4.2 million for southeast landfill fire as court hearing on injunction set for Wednesday",
+   "dek": "The City of Calgary has invoiced Ecco Recycling and Energy Corp. for costs tied to a smouldering fire at its southeast landfill, and an expedited hearing on the City's injunction is scheduled for December 9.",
+   "section": "Environment and weather",
+   "body": [
+    "The City of Calgary has sent Ecco Recycling and Energy Corp. a $4.2-million invoice for costs linked to the fire that has smouldered under the company's southeast Calgary landfill since early September, according to a City memo obtained by LiveWire Calgary [1]. The invoice was issued November 22 and covers costs up to the end of October; further costs are still being tallied [1].",
+    "According to the memo, the amount will be added to the tax roll of Ecco's property at 10114 24 St. S.E. and will fall into arrears only if it is unpaid by January 1, 2027 [1]. The memo also says the City may take other steps to collect [1].",
+    "An expedited court hearing on the City's injunction application is set for Wednesday, December 9 [1]. The injunction covers stopping landfill operations at the site and the required decommissioning, grading, capping and landscaping [1].",
+    "Mayor Jeromy Farkas said the Alberta Court of King's Bench ordered the removal of stockpiled materials from the site in September, and that the materials had not been removed by the end of October [1]. The City has started contempt proceedings and is seeking daily fines, though a date for the contempt matter is still pending, according to the memo [1]. \"Every business has a responsibility to follow the law,\" Farkas said [1].",
+    "Ward 11 Coun. Rob Ward was named for his work on the file [1]."
+   ],
+   "key_facts": [
+    "$4.2-million invoice issued November 22, covering costs to end of October",
+    "Unpaid amount goes on the property's tax roll; arrears after January 1, 2027",
+    "Expedited injunction hearing set for December 9",
+    "City has started contempt proceedings and seeks daily fines"
+   ],
+   "topics": [
+    "Environment",
+    "City services",
+    "Courts",
+    "Public safety"
+   ],
+   "image_query": "landfill Calgary",
+   "sources": [
+    {
+     "title": "$4.2 million tab sent to Ecco; hearing on City of Calgary injunction this week",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/07/4-2-million-tab-sent-to-ecco-hearing-on-city-of-calgary-injunction-this-week/",
+     "published": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-08-city-bills-ecco-4-2-million-for-southeast-landfill-fire-as-court-heari",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 234
+  },
+  {
+   "title": "Calgary police chief says crime held steady in 2026 as the service seeks more officers in the next budget",
+   "dek": "In a year-end interview, Chief Katie McLellan said overall crime levels changed little this year but threats to officers and the public grew more serious, as the service asks for more funding in the 2027-2030 budget.",
+   "section": "Public safety",
+   "body": [
+    "Calgary Police Service Chief Katie McLellan said crime numbers held steady in 2026, but that threats faced by officers and civilians became more serious, in a year-end interview on December 7 [1]. Property crime is slightly higher than last year so far, while violent crime and disorder have barely changed, as the city's population nears two million [1].",
+    "Calls for service last year were six per cent above the five-year average, and 63 per cent of calls came from residents, according to the service [1]. McLellan described the workload as heavy. \"We're doing what we can with the little resources that we have,\" she said [1].",
+    "In the City's 2027-2030 budget, the police service is requesting $132 million in operating funding and $191 million in capital funding, which would include more than 660 sworn officers and 214 civilian staff [1].",
+    "The chief also discussed Operation Order, a public disorder initiative launched in November 2025 [1]. Since then, the service has run four more single-day operations and three multi-month sweeps between February and November 2026, and plans to keep holding them every quarter [1]. Across three of the single-day operations, police recorded 1,846 community engagements and 714 referrals to social supports and agencies [1]. Areas of focus have included 17 Avenue S.E. in Forest Lawn, Stephen Avenue downtown and Taradale in the northeast [1].",
+    "On the roads, 10 pedestrians have died so far this year, one fewer than last year's total, which was the highest in 11 years [1]. The service is running a traffic safety campaign with Mothers Against Drunk Driving [1]."
+   ],
+   "key_facts": [
+    "Crime held steady in 2026; property crime slightly higher",
+    "Calls for service 6 per cent above the five-year average",
+    "Budget request: $132 million operating, $191 million capital",
+    "10 pedestrian deaths so far this year"
+   ],
+   "topics": [
+    "Public safety",
+    "Budget and taxes",
+    "Roads and traffic"
+   ],
+   "image_query": "Calgary Police Service vehicle",
+   "charts": [
+    {
+     "title": "Calgary Police Service 2027-2030 budget request",
+     "kind": "bar",
+     "labels": [
+      "Operating",
+      "Capital"
+     ],
+     "series": [
+      {
+       "name": "Request",
+       "values": [
+        132,
+        191
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary police chief reflects on a 'rewarding, challenging' 2026",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/07/calgary-police-chief-reflects-on-a-rewarding-challenging-2026/",
+     "published": "2026-12-07"
+    }
+   ],
+   "id": "2026-12-08-calgary-police-chief-says-crime-held-steady-in-2026-as-the-service-see",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 262
+  },
+  {
+   "title": "Second court challenge filed against Alberta's new electoral maps, including west Calgary divisions",
+   "dek": "Public Interest Alberta and 12 voters have asked the Court of King's Bench to strike down the province's redrawn electoral boundaries, a week after the NDP filed its own challenge.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Public Interest Alberta and a group of 12 voters filed a legal challenge on Monday, December 7, in the Court of King's Bench in Edmonton against Alberta's newly redrawn provincial electoral map [1]. They argue the boundaries violate Charter rights to fair representation, particularly for urban voters and residents of Lethbridge [1].",
+    "The applicants are seeking an expedited hearing and want the court to declare the maps unconstitutional [1]. They are also asking that the provincial election scheduled for October 18, 2027, be held using the boundaries recommended by the majority of the earlier public electoral boundaries commission [1]. They argue the advisory panel that drew the new map did not follow the provincial law governing redistribution [1].",
+    "Among the contested areas are new hybrid rural-urban electoral divisions on Calgary's west side, as well as Lethbridge, which would go from two urban divisions to four, one urban and three hybrid [1]. Brad Lafortune, executive director of Public Interest Alberta, described the case as a defence of fair representation. \"That's what we're asking the court to protect,\" he said [1]. Former Lethbridge mayor Chris Spearman is also involved [1].",
+    "Premier Danielle Smith's United Conservative majority approved the maps in the legislature last month, and they became law last week [1]. Justice Minister Mickey Amery's office said on Monday the government will defend the maps in court [1]. The Opposition NDP filed its own court challenge last week with similar arguments [1].",
+    "Earlier this year, the government voted down changes recommended by the bipartisan commission and started over with a new advisory panel, with a target of 91 electoral divisions, up from 87 [1]. The panel has two appointees each from the NDP and UCP and is chaired by a retired judge chosen by a legislature committee with a UCP majority; the acting chief justice declined to help pick the chair, calling the process irregular [1]."
+   ],
+   "key_facts": [
+    "Challenge filed December 7 in Court of King's Bench, Edmonton",
+    "Applicants ask that the October 18, 2027 election use the earlier commission's map",
+    "New map raises electoral divisions from 87 to 91",
+    "Province says it will defend the maps; NDP filed a separate challenge last week"
+   ],
+   "topics": [
+    "Provincial",
+    "Elections",
+    "Courts"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "charts": [
+    {
+     "title": "Provincial electoral divisions",
+     "kind": "bar",
+     "labels": [
+      "Before",
+      "New map"
+     ],
+     "series": [
+      {
+       "name": "Electoral divisions",
+       "values": [
+        87,
+        91
+       ]
+      }
+     ],
+     "unit": "divisions",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Second legal challenge filed against Alberta's redrawn electoral maps",
+     "outlet": "The Canadian Press (via Calgary Journal)",
+     "url": "https://calgaryjournal.ca/2026/12/08/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/",
+     "published": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-08-second-court-challenge-filed-against-alberta-s-new-electoral-maps-incl",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T23:41:23Z",
+   "words": 314
+  }
+ ]
+}
