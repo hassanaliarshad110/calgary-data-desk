@@ -1026,3 +1026,78 @@ export function tombChamber({ w = 7, d = 7, h = 5.6, seed = 52 } = {}) {
   g.userData.glow = u => { gl.intensity = 18 * u; halo.material.opacity = .45 * u; };
   g.userData.zarih = z; g.userData.glow(.6); return g;
 }
+
+// ---------- ep53 (the demolition of al-Baqi): baqiMausoleum (collapsible / rebuildable white domed tomb), woodenCasket ----------
+// baqiMausoleum: the historic tomb over the Imams of al-Baqi as an original model: a square white-plastered hall (two arched doors, N and S),
+// a cornice, a flat roof, an octagonal drum with small windows, and a tall white dome with a small finial. Every wall panel, drum face and
+// dome slice is its own piece, so userData.fall(u) (0 = standing, 1 = fallen) throws them outward and down, raises a rubble mound and a dust
+// cloud; run u backwards (1 → 0) to rebuild it. userData.clear(v) sinks the rubble and the fallen pieces away (the bare field after);
+// userData.lamp(v) lights the interior (warm glow through the doors). ghost:true builds it as a faint additive gold outline instead
+// (a "memory" of the dome; userData.ghostA(a) sets its strength). Origin = hall floor centre; doors on -z and +z.
+export function baqiMausoleum({ size = 12, wallH = 7.5, domeR = 5.4, domeH = 8.5, drumH = 2.6, ghost = false, seed = 53, dust = true } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const ws = ghost ? new THREE.MeshBasicMaterial({ color: '#e8a848', transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.FrontSide, fog: false })
+    : new THREE.MeshStandardMaterial({ color: '#e2d7c4', roughness: .78, side: THREE.DoubleSide });
+  const trimM = ghost ? ws : new THREE.MeshStandardMaterial({ color: '#d4c6aa', roughness: .8 });
+  const winM = ghost ? ws : new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffb347', emissiveIntensity: 0 });
+  const parts = [];
+  const add = (m, dir, d0 = 0) => { g.add(m); parts.push({ m, p0: m.position.clone(), r0: m.rotation.clone(), dir: dir.normalize(), d: d0 + r() * .25, ry: (r() - .5) * 1.4, rx: (r() - .5) * 1.8, rz: (r() - .5) * 1.4, h: .25 + r() * .5, sp: 2 + r() * 4 }); };
+  const S = size / 2, pw = size / 3;
+  [[0, -1, 0, true], [0, 1, Math.PI, true], [1, 0, -Math.PI / 2, false], [-1, 0, Math.PI / 2, false]].forEach(([sx, sz, ry, door]) => {
+    const tx = Math.cos(ry), tz = -Math.sin(ry);
+    for (let k = -1; k <= 1; k++) { let geo;
+      if (k === 0 && door) geo = new THREE.ExtrudeGeometry(archShape(pw, wallH, 2.6, 4.8), { depth: .8, bevelEnabled: false, curveSegments: 12 });
+      else { const s = new THREE.Shape(); s.moveTo(-pw / 2, 0); s.lineTo(pw / 2, 0); s.lineTo(pw / 2, wallH); s.lineTo(-pw / 2, wallH); s.closePath();
+        if (k === 0) { const hole = new THREE.Path(); hole.moveTo(-.5, wallH * .55); hole.lineTo(.5, wallH * .55); hole.lineTo(.5, wallH * .72); hole.quadraticCurveTo(0, wallH * .82, -.5, wallH * .72); hole.closePath(); s.holes.push(hole); }
+        geo = new THREE.ExtrudeGeometry(s, { depth: .8, bevelEnabled: false, curveSegments: 8 }); }
+      geo.translate(0, 0, -.4); const m = new THREE.Mesh(geo, ws); m.position.set(sx * S + tx * k * pw, 0, sz * S + tz * k * pw); m.rotation.y = ry;
+      add(m, new THREE.Vector3(sx + tx * k * .4, 0, sz + tz * k * .4), .1); }
+    const c = new THREE.Mesh(new THREE.BoxGeometry(size + 1, .5, 1.2), trimM); c.position.set(sx * S, wallH + .25, sz * S); c.rotation.y = ry; add(c, new THREE.Vector3(sx, 0, sz), .05);
+  });
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(size, .4, size), ws); roof.position.y = wallH + .3; add(roof, new THREE.Vector3(r() - .5, 0, r() - .5), .12);
+  const R = domeR * 1.02, y0 = wallH + .5;
+  for (let i = 0; i < 8; i++) { const a0 = i / 8 * Math.PI * 2; const geo = new THREE.CylinderGeometry(R, R, drumH, 1, 1, true, a0, Math.PI / 4);
+    const m = new THREE.Mesh(geo, ws); m.position.y = y0 + drumH / 2; const am = a0 + Math.PI / 8; add(m, new THREE.Vector3(Math.sin(am), 0, Math.cos(am)), 0);
+    const w = new THREE.Mesh(new THREE.BoxGeometry(.5, drumH * .5, .2), winM); w.position.set(Math.sin(am) * R * .93, y0 + drumH * .5, Math.cos(am) * R * .93); w.rotation.y = am; add(w, new THREE.Vector3(Math.sin(am), 0, Math.cos(am)), 0); }
+  const prof = onionProfile(domeR, domeH, 1.03); const nS = 12;
+  for (let i = 0; i < nS; i++) { const a0 = i / nS * Math.PI * 2; const m = new THREE.Mesh(new THREE.LatheGeometry(prof, 6, a0, Math.PI * 2 / nS), ws); m.position.y = y0 + drumH;
+    const am = a0 + Math.PI / nS; add(m, new THREE.Vector3(Math.sin(am), .3, Math.cos(am)), -.12); }
+  const fin = new THREE.Group(); const fm = ghost ? ws : MAT.gold();
+  const b1 = new THREE.Mesh(new THREE.SphereGeometry(.35, 12, 8), fm); fin.add(b1); const rod = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, 1.6, 6), fm); rod.position.y = .8; fin.add(rod);
+  const cr = new THREE.Mesh(new THREE.TorusGeometry(.32, .07, 6, 20, Math.PI * 1.3), fm); cr.position.y = 1.7; cr.rotation.z = Math.PI * .85; fin.add(cr);
+  fin.position.y = y0 + drumH + domeH; add(fin, new THREE.Vector3(r() - .5, .5, r() - .5), -.15);
+  // interior: floor + warm lamp
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(size - .8, size - .8), ghost ? ws : new THREE.MeshStandardMaterial({ color: '#cbb89a', roughness: .9 })); fl.rotation.x = -Math.PI / 2; fl.position.y = .03; if (!ghost) g.add(fl);
+  const lamp = new THREE.PointLight('#ffc070', 0, size * 2.2, 1.6); lamp.position.y = wallH * .6; g.add(lamp);
+  // rubble mound + dust
+  const rub = new THREE.Group(); const nb = 160; const im = new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1, 0), ghost ? ws : new THREE.MeshStandardMaterial({ color: '#d8cfbe', roughness: .95, flatShading: true }), nb); const M = new THREE.Matrix4();
+  for (let i = 0; i < nb; i++) { const a = r() * 6.283, rr = Math.sqrt(r()) * size * .75, s = .25 + r() * .7; const hy = Math.max(0, 1 - rr / (size * .75)) * 2.6;
+    M.compose(new THREE.Vector3(Math.cos(a) * rr, hy * r() + s * .3, Math.sin(a) * rr), new THREE.Quaternion().setFromEuler(new THREE.Euler(r() * 3, r() * 3, r() * 3)), new THREE.Vector3(s * 1.3, s * .8, s)); im.setMatrixAt(i, M); }
+  rub.add(im); rub.visible = false; if (!ghost) g.add(rub);
+  let dc = null; if (dust && !ghost) { dc = smoke({ n: 220, w: size * 1.8, h: 26, size: 260, seed: seed + 7, color: '#b49c78', opacity: .38 }); dc.userData.k(0); g.add(dc); }
+  let FU = 0, CV = 0;
+  const apply = () => { parts.forEach(P => { const ui = FU > 0 ? clamp((FU - Math.max(0, P.d)) / .62) : 0, e = easeIn(ui), o = easeOut(ui);
+      P.m.position.set(P.p0.x + P.dir.x * P.sp * o, lerp(P.p0.y, P.h, e) + Math.sin(ui * Math.PI) * P.dir.y * 2 - CV * 4, P.p0.z + P.dir.z * P.sp * o);
+      P.m.rotation.set(P.r0.x + P.rx * o, P.r0.y + P.ry * o, P.r0.z + P.rz * o); P.m.visible = CV < .98; });
+    rub.visible = FU > .02 && CV < .98; fl.visible = CV < .3; rub.scale.set(1, easeOut(clamp((FU - .2) / .6)) * (1 - CV), 1); rub.position.y = -CV * 1.5; };
+  g.userData.fall = u => { FU = clamp(u); apply(); if (dc) dc.userData.k(Math.sin(clamp(u) * Math.PI) * 1.1 + (u >= 1 ? 0 : 0)); };
+  g.userData.dust = v => { if (dc) dc.userData.k(v); };
+  g.userData.clear = v => { CV = clamp(v); apply(); };
+  g.userData.lamp = v => { lamp.intensity = 16 * v; if (!ghost) winM.emissiveIntensity = 1.6 * v; };
+  g.userData.ghostA = a => { ws.opacity = .07 * clamp(a); g.visible = a > .005; };
+  g.userData.height = y0 + drumH + domeH + 2;
+  apply(); return g;
+}
+// woodenCasket: a carved wooden box (sanduq) over a grave: dark wood frame, abstract carved lattice panels, a green cloth on top. Origin floor centre.
+export function woodenCasket({ w = 4.2, d = 2.6, h = 1.7, seed = 53, cloth = '#1d5a3a' } = {}) {
+  const g = new THREE.Group(); const wood = new THREE.MeshStandardMaterial({ color: '#5a3820', roughness: .6 });
+  const pan = canvasTex(256, 128, (c, W, H) => { c.fillStyle = '#4a2c16'; c.fillRect(0, 0, W, H); c.strokeStyle = '#a8743c'; c.lineWidth = 5;
+    for (let x = 0; x < W; x += 32) for (let y = 0; y < H; y += 32) { c.beginPath(); c.moveTo(x + 16, y); c.lineTo(x + 32, y + 16); c.lineTo(x + 16, y + 32); c.lineTo(x, y + 16); c.closePath(); c.stroke(); c.beginPath(); c.arc(x + 16, y + 16, 5, 0, 7); c.stroke(); }
+    c.lineWidth = 10; c.strokeRect(5, 5, W - 10, H - 10); }, { repeat: [Math.round(w / 1.4), 1] });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({ map: pan, roughness: .6 })); body.position.y = h / 2; g.add(body);
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const p = new THREE.Mesh(new THREE.BoxGeometry(.18, h + .25, .18), wood); p.position.set(sx * w / 2, (h + .25) / 2, sz * d / 2); g.add(p);
+    const k = new THREE.Mesh(new THREE.SphereGeometry(.13, 10, 8), MAT.gold()); k.position.set(sx * w / 2, h + .32, sz * d / 2); g.add(k); });
+  const rail = new THREE.Mesh(new THREE.BoxGeometry(w + .2, .14, d + .2), wood); rail.position.y = h + .05; g.add(rail);
+  const cl = new THREE.Mesh(new THREE.BoxGeometry(w * .96, .12, d * .9), new THREE.MeshStandardMaterial({ color: cloth, roughness: .85 })); cl.position.y = h + .16; g.add(cl);
+  const a = new THREE.Object3D(); a.position.y = h + 1.2; g.add(a); g.userData.anchor = a; return g;
+}
