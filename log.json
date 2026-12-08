@@ -8665,5 +8665,285 @@
   ],
   "next_check": "16:41",
   "checks": []
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "category": "Calgary Origins",
+  "series": "Calgary Insight Origins",
+  "title": "From a Grass Field to YYC: The Origins of Calgary's Airport",
+  "topic_used": "1914-2018: Calgary's first airport in Bowness (1914, grass strip and a hut that was hangar and terminal, about 10 km NW of downtown); Katherine Stinson at the 1918 Calgary Industrial Exhibition (4th US woman pilot licence; Curtiss Special built 1917; Dec 1917 San Diego-San Francisco non-stop, ~980 km converted); July 9, 1918 airmail (reported 259 letters), forced landing on a farm that now borders the airport's north edge, back to Calgary, along the railway, Edmonton just after 8 p.m., western Canada's first airmail; Fred McCall (in Calgary from 1906; 37 victories per Glenbow; DSO, MC and bar, DFC; McCall Aero, Wop May, barnstorming; opened the 1919 Exhibition landing on the infield; July 5, 1919 stall over the grounds with the manager's two sons, chose the merry-go-round over the midway, nobody hurt, 25 cents to see it; Curtiss Jenny replica at The Hangar Flight Museum; nitroglycerin flight from Shelby, Montana); Renfrew municipal airport by 1929, Renfrew Air and the Rutledge Hangar (folded 1931; provincial historic site; hangars still used); 1938 move to the northeast, McCall Field; TCA hangar; 1940 federal takeover, 4 runways and 5 hangars; BCATP drill hall (No. 37 SFTS), No. 3 SFTS at Currie Barracks, No. 2 Wireless School at Heritage Hall SAIT, 131,000+ trained nationally; 1943 US refuelling base for Alaska flights; return to the City; McCall died Jan 22, 1949; Marilyn Monroe 1953; 1956 terminal obsolete with jets; 1966 sale to Transport Canada for $2 million; 1977 terminal; Calgary Airport Authority July 1, 1992, $4 billion+ invested; 2014 parallel runway, more than 4 km, longest in Canada; Oct 31, 2016 renovated and modernized international terminal; WestJet's 2018 centenary airmail flight (259 letters).",
+  "changed_from_calendar": null,
+  "central_figure": "Calgary's first airport (1914, Bowness) was a small grass strip and a hut that served as hangar and terminal; the airport has been in the northeast since 1938 (YYC, Our Story)",
+  "sources": [
+   "https://amp.cbc.ca/news/canada/calgary/calgary-airport-jane-s-walk-richard-de-boer-marilyn-monroe-1.5118603",
+   "https://cahf.ca/?p=2343",
+   "https://calgaryheritage.org/wp/?p=4754",
+   "https://en.wikipedia.org/wiki/Calgary_International_Airport",
+   "https://samcentre.calgarystampede.com/explore-and-learn/stampede-through-the-years/chapter-2",
+   "https://westjet.mediaroom.com/2018-07-09-WestJet-commemorates-Western-Canadas-inaugural-air-mail-flight",
+   "https://www.glenbow.org/wp-content/uploads/2024/10/McCall_Freddie.pdf",
+   "https://www.sfu.ca/geog351fall04/etc_webdesigns/cal_hist.htm",
+   "https://www.vintagewings.ca/stories/youve-got-mail",
+   "https://yyc.com/Our-Story"
+  ],
+  "package": "packages/2026-12-09-ORIGINS-calgary-airport.md",
+  "production": "production/2026-12-09-ORIGINS/",
+  "identity": "Storyteller lead (painted parallax prairie airfields: 1914 strip and hut, 1918/1919 fairground and carousel, Renfrew's Rutledge Hangar, McCall Field at war, 1956/1977/2016 terminals, jet climb-out) + Data Explainer counters and a top-down runway build + Civic Analyst document cards, schematic route maps (1918 airmail along the railway; 1943 Alaska route) and real Calgary maps (Bowness, Renfrew and the airport outlines, cumulative route line); library: MUS-001 documentary bed; synthesised engine and jet effects",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<platform>&utm_medium=social&utm_campaign=origins-calgary-airport-part-<n>",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this run (PROVENANCE_REQUIRED; the shell proxy also refuses the host), as in earlier runs; page confirmed from the site generator on main (web/seo_pages.py writes communities/index.html).",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 58,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-ORIGINS.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "speed": 0.92,
+   "asr_mean_acc": 0.99,
+   "lines": 65,
+   "check_lines_note": "0 film lines flagged; the CTA line flagged only because the listen-back model wrote 'calgaryinsight.ca'; Bowness heard as 'bonus' (already fixed in the voice list), Rutledge heard as 'ruttle' once and correctly once (Kokoro default phonemes ɹˈʌɾəldʒ checked); pauses closed by the flow check in 20 lines",
+   "lexicon_added": []
+  },
+  "length_s": 482.1,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "A Hut and a Grass Strip",
+    "t": "0:00"
+   },
+   {
+    "n": 2,
+    "title": "The Merry-Go-Round",
+    "t": "1:54"
+   },
+   {
+    "n": 3,
+    "title": "McCall Field",
+    "t": "4:04"
+   },
+   {
+    "n": 4,
+    "title": "Becoming YYC",
+    "t": "6:10"
+   }
+  ],
+  "video_path": "social-media/social/calgary-origins-calgary-airport/calgary-airport-film.mp4, calgary-airport-part1..4.mp4 (+ thumbnails)",
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "stills pass fixed: vertical hook overflow (MERRY-GO-ROUND), thumbnail and hook label overlaps, two map framings, stall plane under the lower-third, runway label off-frame",
+    "film re-encoded at 1.3 Mbps to stay under GitHub's 100 MB limit"
+   ]
+  },
+  "website": "not added: this run's task forbids touching main/the website (playbook section 8 website step skipped; Hassan can add the film card by hand)",
+  "status": "done",
+  "blocked_reason": null,
+  "posted": [
+   {
+    "metricool_id": 459961584,
+    "uuid": "358475141863720636",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=358475141863720636",
+    "providers": [
+     "youtube-video"
+    ],
+    "file": "calgary-airport-film.mp4",
+    "publish_at": "2026-12-09T09:30",
+    "status": "scheduled",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-thumb-yt.jpg"
+   }
+  ],
+  "pending_link": [
+   {
+    "part": 1,
+    "file": "calgary-airport-part1.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part1.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part1-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Western Canada's First Airmail, Forced Down Near YYC | Part 1 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Calgary airport",
+       "YYC",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Western Canada's first airmail flight was forced down on a farm that now borders Calgary's airport.\nCalgary Insight Origins, Part 1 of 4: Katherine Stinson went back, took off again, and followed the railway all the way to Edmonton.\nWould you have flown with her? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #YYCAirport #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-calgary-airport-part-one",
+    "first_comment_instagram": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-calgary-airport-part-one",
+    "first_comment_youtube": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-calgary-airport-part-one",
+    "post_at": "2026-12-09T10:00",
+    "link_to": 459961584,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 62.5,
+    "status": "pending_link"
+   },
+   {
+    "part": 2,
+    "file": "calgary-airport-part2.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part2.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part2-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "The Calgary Pilot Who Landed on a Merry-Go-Round | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Calgary airport",
+       "YYC",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "A Calgary pilot once landed his plane on top of a merry-go-round.\nCalgary Insight Origins, Part 2 of 4: Fred McCall's plane stalled above the busy Exhibition grounds, and he chose the merry-go-round over the crowded midway. Nobody was hurt.\nMidway or merry-go-round: which would you have picked? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #YYCAirport #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-calgary-airport-part-two",
+    "first_comment_instagram": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-calgary-airport-part-two",
+    "first_comment_youtube": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-calgary-airport-part-two",
+    "post_at": "2026-12-10T10:00",
+    "link_to": 459961584,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 68.2,
+    "status": "pending_link"
+   },
+   {
+    "part": 3,
+    "file": "calgary-airport-part3.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part3.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part3-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "The Airport Named for the Merry-Go-Round Pilot | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Calgary airport",
+       "YYC",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Calgary's airport was once named after the pilot who landed on a merry-go-round.\nCalgary Insight Origins, Part 3 of 4: McCall Field went to war, training air crew and helping flights to and from Alaska.\nShould it have kept the name McCall Field? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #YYCAirport #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-calgary-airport-part-three",
+    "first_comment_instagram": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-calgary-airport-part-three",
+    "first_comment_youtube": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-calgary-airport-part-three",
+    "post_at": "2026-12-11T10:00",
+    "link_to": 459961584,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 61.5,
+    "status": "pending_link"
+   },
+   {
+    "part": 4,
+    "file": "calgary-airport-part4.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part4.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-calgary-airport/calgary-airport-part4-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL"
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Calgary Has Canada's Longest Runway | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Calgary airport",
+       "YYC",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Calgary's airport has the longest runway in Canada.\nCalgary Insight Origins, Part 4 of 4: a sale to Transport Canada, the terminal we still see today, a new airport authority and a modernized international terminal.\nHave you ever flown out of Calgary's airport? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #YYCAirport #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-calgary-airport-part-four",
+    "first_comment_instagram": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-calgary-airport-part-four",
+    "first_comment_youtube": "🔗 Find Bowness, Renfrew and your own community: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-calgary-airport-part-four",
+    "post_at": "2026-12-12T10:00",
+    "link_to": 459961584,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 62.1,
+    "status": "pending_link"
+   }
+  ]
  }
 ]

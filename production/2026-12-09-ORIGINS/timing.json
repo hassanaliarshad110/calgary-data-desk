@@ -1,0 +1,609 @@
+{
+ "film": [
+  {
+   "i": "S00",
+   "in": "00:00.00",
+   "out": "00:06.17",
+   "dur": 6.17,
+   "scene": "P1 hook",
+   "cap": "L0",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S01",
+   "in": "00:06.17",
+   "out": "00:12.80",
+   "dur": 6.63,
+   "scene": "P1 citymap",
+   "cap": "L1",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S02",
+   "in": "00:12.80",
+   "out": "00:18.48",
+   "dur": 5.68,
+   "scene": "P1 chapter",
+   "cap": "L2",
+   "sfx": "crowd_murmur, wind"
+  },
+  {
+   "i": "S03",
+   "in": "00:18.48",
+   "out": "00:26.82",
+   "dur": 8.34,
+   "scene": "P1 land",
+   "cap": "L3",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S04",
+   "in": "00:26.82",
+   "out": "00:34.06",
+   "dur": 7.24,
+   "scene": "P1 land",
+   "cap": "L4",
+   "sfx": "wind"
+  },
+  {
+   "i": "S05",
+   "in": "00:34.06",
+   "out": "00:43.98",
+   "dur": 9.92,
+   "scene": "P1 name",
+   "cap": "L5",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S06",
+   "in": "00:43.98",
+   "out": "00:49.07",
+   "dur": 5.1,
+   "scene": "P1 stats",
+   "cap": "L6",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S07",
+   "in": "00:49.07",
+   "out": "00:55.49",
+   "dur": 6.42,
+   "scene": "P1 land",
+   "cap": "L7",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S08",
+   "in": "00:55.49",
+   "out": "01:04.64",
+   "dur": 9.15,
+   "scene": "P1 stats",
+   "cap": "L8",
+   "sfx": "impact, ticks, whoosh"
+  },
+  {
+   "i": "S09",
+   "in": "01:04.64",
+   "out": "01:14.27",
+   "dur": 9.62,
+   "scene": "P1 stats",
+   "cap": "L9",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S10",
+   "in": "01:14.27",
+   "out": "01:18.80",
+   "dur": 4.54,
+   "scene": "P1 land",
+   "cap": "L10",
+   "sfx": "prop, thud, wind"
+  },
+  {
+   "i": "S11",
+   "in": "01:18.80",
+   "out": "01:24.16",
+   "dur": 5.35,
+   "scene": "P1 citymap",
+   "cap": "L11",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S12",
+   "in": "01:24.16",
+   "out": "01:29.94",
+   "dur": 5.78,
+   "scene": "P1 flight",
+   "cap": "L12",
+   "sfx": "prop"
+  },
+  {
+   "i": "S13",
+   "in": "01:29.94",
+   "out": "01:39.02",
+   "dur": 9.09,
+   "scene": "P1 flight",
+   "cap": "L13",
+   "sfx": "prop, tick"
+  },
+  {
+   "i": "S14",
+   "in": "01:39.02",
+   "out": "01:44.83",
+   "dur": 5.8,
+   "scene": "P1 flight",
+   "cap": "L14",
+   "sfx": "crowd_murmur, prop"
+  },
+  {
+   "i": "S15",
+   "in": "01:44.83",
+   "out": "01:50.08",
+   "dur": 5.25,
+   "scene": "P1 doc",
+   "cap": "L15",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S16",
+   "in": "01:50.08",
+   "out": "01:54.83",
+   "dur": 4.75,
+   "scene": "P1 question",
+   "cap": "L16",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S18",
+   "in": "01:54.83",
+   "out": "02:01.29",
+   "dur": 6.46,
+   "scene": "P2 hook",
+   "cap": "L18",
+   "sfx": "impact, prop, whoosh"
+  },
+  {
+   "i": "S19",
+   "in": "02:01.29",
+   "out": "02:07.22",
+   "dur": 5.93,
+   "scene": "P2 name",
+   "cap": "L19",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S20",
+   "in": "02:07.22",
+   "out": "02:15.65",
+   "dur": 8.43,
+   "scene": "P2 stats",
+   "cap": "L20",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S21",
+   "in": "02:15.65",
+   "out": "02:23.35",
+   "dur": 7.7,
+   "scene": "P2 doc",
+   "cap": "L21",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S22",
+   "in": "02:23.35",
+   "out": "02:35.01",
+   "dur": 11.66,
+   "scene": "P2 land",
+   "cap": "L22",
+   "sfx": "prop, wind"
+  },
+  {
+   "i": "S23",
+   "in": "02:35.01",
+   "out": "02:45.17",
+   "dur": 10.16,
+   "scene": "P2 land",
+   "cap": "L23",
+   "sfx": "crowd_murmur, prop, wind"
+  },
+  {
+   "i": "S24",
+   "in": "02:45.17",
+   "out": "02:54.13",
+   "dur": 8.96,
+   "scene": "P2 land",
+   "cap": "L24",
+   "sfx": "click, prop, wind"
+  },
+  {
+   "i": "S25",
+   "in": "02:54.13",
+   "out": "02:58.27",
+   "dur": 4.14,
+   "scene": "P2 land",
+   "cap": "L25",
+   "sfx": "crowd_murmur, prop, wind"
+  },
+  {
+   "i": "S26",
+   "in": "02:58.27",
+   "out": "03:05.76",
+   "dur": 7.49,
+   "scene": "P2 land",
+   "cap": "L26",
+   "sfx": "crowd_murmur, prop, thud, wind"
+  },
+  {
+   "i": "S27",
+   "in": "03:05.76",
+   "out": "03:08.29",
+   "dur": 2.54,
+   "scene": "P2 land",
+   "cap": "L27",
+   "sfx": "crowd_murmur, whoosh, wind"
+  },
+  {
+   "i": "S28",
+   "in": "03:08.29",
+   "out": "03:16.15",
+   "dur": 7.85,
+   "scene": "P2 stats",
+   "cap": "L28",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S29",
+   "in": "03:16.15",
+   "out": "03:25.51",
+   "dur": 9.37,
+   "scene": "P2 land",
+   "cap": "L29",
+   "sfx": "wind"
+  },
+  {
+   "i": "S30",
+   "in": "03:25.51",
+   "out": "03:31.74",
+   "dur": 6.23,
+   "scene": "P2 land",
+   "cap": "L30",
+   "sfx": "prop, wind"
+  },
+  {
+   "i": "S31",
+   "in": "03:31.74",
+   "out": "03:41.87",
+   "dur": 10.13,
+   "scene": "P2 citymap",
+   "cap": "L31",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S32",
+   "in": "03:41.87",
+   "out": "03:50.15",
+   "dur": 8.28,
+   "scene": "P2 land",
+   "cap": "L32",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S33",
+   "in": "03:50.15",
+   "out": "03:59.83",
+   "dur": 9.68,
+   "scene": "P2 citymap",
+   "cap": "L33",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S34",
+   "in": "03:59.83",
+   "out": "04:04.86",
+   "dur": 5.03,
+   "scene": "P2 question",
+   "cap": "L34",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S35",
+   "in": "04:04.86",
+   "out": "04:15.68",
+   "dur": 10.82,
+   "scene": "P3 hook",
+   "cap": "L35",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S36",
+   "in": "04:15.68",
+   "out": "04:23.82",
+   "dur": 8.15,
+   "scene": "P3 citymap",
+   "cap": "L36",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S37",
+   "in": "04:23.82",
+   "out": "04:30.50",
+   "dur": 6.68,
+   "scene": "P3 land",
+   "cap": "L37",
+   "sfx": "wind"
+  },
+  {
+   "i": "S38",
+   "in": "04:30.50",
+   "out": "04:39.93",
+   "dur": 9.43,
+   "scene": "P3 land",
+   "cap": "L38",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S39",
+   "in": "04:39.93",
+   "out": "04:44.16",
+   "dur": 4.23,
+   "scene": "P3 runway",
+   "cap": "L39",
+   "sfx": "pop, riser"
+  },
+  {
+   "i": "S40",
+   "in": "04:44.16",
+   "out": "04:54.66",
+   "dur": 10.5,
+   "scene": "P3 land",
+   "cap": "L40",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S41",
+   "in": "04:54.66",
+   "out": "05:01.38",
+   "dur": 6.72,
+   "scene": "P3 stats",
+   "cap": "L41",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S42",
+   "in": "05:01.38",
+   "out": "05:09.42",
+   "dur": 8.04,
+   "scene": "P3 citymap",
+   "cap": "L42",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S43",
+   "in": "05:09.42",
+   "out": "05:16.64",
+   "dur": 7.22,
+   "scene": "P3 citymap",
+   "cap": "L43",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S44",
+   "in": "05:16.64",
+   "out": "05:26.16",
+   "dur": 9.53,
+   "scene": "P3 flight",
+   "cap": "L44",
+   "sfx": "click, prop"
+  },
+  {
+   "i": "S45",
+   "in": "05:26.16",
+   "out": "05:30.20",
+   "dur": 4.03,
+   "scene": "P3 land",
+   "cap": "L45",
+   "sfx": "wind"
+  },
+  {
+   "i": "S46",
+   "in": "05:30.20",
+   "out": "05:38.34",
+   "dur": 8.14,
+   "scene": "P3 citymap",
+   "cap": "L46",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S47",
+   "in": "05:38.34",
+   "out": "05:44.53",
+   "dur": 6.19,
+   "scene": "P3 name",
+   "cap": "L47",
+   "sfx": "wind"
+  },
+  {
+   "i": "S48",
+   "in": "05:44.53",
+   "out": "05:51.41",
+   "dur": 6.89,
+   "scene": "P3 land",
+   "cap": "L48",
+   "sfx": "click, crowd_murmur, wind"
+  },
+  {
+   "i": "S49",
+   "in": "05:51.41",
+   "out": "05:57.15",
+   "dur": 5.74,
+   "scene": "P3 land",
+   "cap": "L49",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S50",
+   "in": "05:57.15",
+   "out": "06:04.64",
+   "dur": 7.49,
+   "scene": "P3 land",
+   "cap": "L50",
+   "sfx": "jet, wind"
+  },
+  {
+   "i": "S51",
+   "in": "06:04.64",
+   "out": "06:10.09",
+   "dur": 5.45,
+   "scene": "P3 question",
+   "cap": "L51",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S52",
+   "in": "06:10.09",
+   "out": "06:16.74",
+   "dur": 6.65,
+   "scene": "P4 hook",
+   "cap": "L52",
+   "sfx": "impact, jet, whoosh"
+  },
+  {
+   "i": "S53",
+   "in": "06:16.74",
+   "out": "06:24.88",
+   "dur": 8.15,
+   "scene": "P4 stats",
+   "cap": "L53",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S54",
+   "in": "06:24.88",
+   "out": "06:32.76",
+   "dur": 7.87,
+   "scene": "P4 land",
+   "cap": "L54",
+   "sfx": "click, whoosh, wind"
+  },
+  {
+   "i": "S55",
+   "in": "06:32.76",
+   "out": "06:40.99",
+   "dur": 8.23,
+   "scene": "P4 stats",
+   "cap": "L55",
+   "sfx": "impact, ticks, whoosh"
+  },
+  {
+   "i": "S56",
+   "in": "06:40.99",
+   "out": "06:46.42",
+   "dur": 5.43,
+   "scene": "P4 stats",
+   "cap": "L56",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S57",
+   "in": "06:46.42",
+   "out": "06:54.51",
+   "dur": 8.08,
+   "scene": "P4 runway",
+   "cap": "L57",
+   "sfx": "click, impact, riser"
+  },
+  {
+   "i": "S58",
+   "in": "06:54.51",
+   "out": "07:06.67",
+   "dur": 12.16,
+   "scene": "P4 land",
+   "cap": "L58",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S59",
+   "in": "07:06.67",
+   "out": "07:11.36",
+   "dur": 4.69,
+   "scene": "P4 land",
+   "cap": "L59",
+   "sfx": "jet, wind"
+  },
+  {
+   "i": "S60",
+   "in": "07:11.36",
+   "out": "07:23.42",
+   "dur": 12.07,
+   "scene": "P4 flight",
+   "cap": "L60",
+   "sfx": "click, jet"
+  },
+  {
+   "i": "S61",
+   "in": "07:23.42",
+   "out": "07:33.06",
+   "dur": 9.64,
+   "scene": "P4 citymap",
+   "cap": "L61",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S62",
+   "in": "07:33.06",
+   "out": "07:38.63",
+   "dur": 5.56,
+   "scene": "P4 citymap",
+   "cap": "L62",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S63",
+   "in": "07:38.63",
+   "out": "07:48.77",
+   "dur": 10.14,
+   "scene": "P4 question",
+   "cap": "L63",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "END",
+   "in": "07:48.77",
+   "out": "08:02.15",
+   "dur": 13.38,
+   "scene": "end card",
+   "cap": "END",
+   "sfx": "swell, click"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "A Hut and a Grass Strip",
+   "t": "0:00"
+  },
+  {
+   "n": 2,
+   "title": "The Merry-Go-Round",
+   "t": "1:54"
+  },
+  {
+   "n": 3,
+   "title": "McCall Field",
+   "t": "4:04"
+  },
+  {
+   "n": 4,
+   "title": "Becoming YYC",
+   "t": "6:10"
+  }
+ ],
+ "total": 482.15,
+ "parts": {
+  "1": 62.517,
+  "2": 68.16999999999999,
+  "3": 61.504,
+  "4": 62.067
+ }
+}

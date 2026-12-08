@@ -38,6 +38,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: [film](https://www.youtube.com/watch?v=gf1cfbleF8Q) / [Short](https://www.youtube.com/shorts/DqXVBBwfUrk)
 - [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · (YouTube film 2026-12-07 17:30 and Short 2026-12-08 14:00 scheduled, not published yet)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
+- [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
 ## Calgary Fun Facts
 
