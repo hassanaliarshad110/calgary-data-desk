@@ -7819,9 +7819,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-08T10:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/WFk4T_uQmKQ"
+    },
+    "confirmed_by": "2026-12-08 PM run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -8350,9 +8354,13 @@
     ],
     "publish_at": "2026-12-08T14:00 America/Edmonton",
     "file": "inglewood-beat-the-penetrator-short.mp4",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/GGy627erZYg"
+    },
+    "confirmed_by": "2026-12-08 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 458152107,
@@ -8523,9 +8531,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-07T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1854171012490926",
+     "instagram": "https://www.instagram.com/reel/DgquXsVIP1Y/"
+    },
+    "confirmed_by": "2026-12-08 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 458608856,
@@ -8535,10 +8548,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-08T11:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
     "videoThumbnailUrl": true,
-    "note": "Dec 7 already had 4 YouTube uploads (10:00 zoo Short, 15:00 news, 16:30 Lost Capital Part 1, 17:30 Inglewood film), so the YouTube copy moved to Dec 8 11:00. Dec 8 now has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00): Dec 8's own fun fact should defer its YouTube copy."
+    "note": "Dec 7 already had 4 YouTube uploads (10:00 zoo Short, 15:00 news, 16:30 Lost Capital Part 1, 17:30 Inglewood film), so the YouTube copy moved to Dec 8 11:00. Dec 8 now has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00): Dec 8's own fun fact should defer its YouTube copy.",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/OhRL8-GT_OU"
+    },
+    "confirmed_by": "2026-12-08 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -8630,7 +8647,8 @@
     ],
     "publish_at": "2026-12-08T11:00 America/Edmonton",
     "status": "PENDING",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publish_at_now": "2026-12-08T17:30 America/Edmonton (getScheduledPosts at 17:2x: id 459600380, PENDING)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot. Today's other posts: 10:00 YouTube-only Short, 11:00 YouTube-only Short (Calgary Expo, deferred YouTube copy: different platform, no Instagram/Facebook post within 60 minutes), 14:00 YouTube Short, 16:00 Origins Part 2 (Instagram/YouTube and Facebook)."
@@ -8957,5 +8975,93 @@
     "status": "pending_link"
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary museum will be free. Forever.",
+  "topic_used": "Glenbow: closed since 2021, reopening fall 2027 with free general admission forever; former storage floors open to the public for the first time",
+  "changed_from_calendar": "Same subject as the calendar row ('The Glenbow's long renovation'), told through its twist (free forever + storage floors opening) to pass the 0b.7b topic test.",
+  "central_figure": "free general admission, forever (Glenbow); reopening fall 2027",
+  "sources": [
+   "https://www.glenbow.org/reopening/",
+   "https://www.cbc.ca/1.7427545",
+   "https://dailyhive.com/calgary/calgary-glenbow-museum-reopen"
+  ],
+  "length_s": 22.18,
+  "video_path": "studio-videos/2026-12-08-PM/glenbow-free-forever.mp4",
+  "thumbnail": "studio-videos/2026-12-08-PM/glenbow-free-forever-thumb.jpg",
+  "identity": "Data Explainer lead (kinetic hook, timeline bar, stamp) + Civic cutaway + Storyteller warmth",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 8,
+   "verdict": "APPROVED"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "glenbow_heard": "Glenbow"
+  },
+  "loudness_lufs": -14.5,
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 is the wide map push-in: Glenbow small but ringed in gold, hook fully on screen",
+    "layout fixed after stills (timeline glow removed, cutaway labels moved clear of captions)"
+   ]
+  },
+  "link": "https://calgaryinsight.ca/visit/downtown/ (WebFetch was refused for provenance in this run and the shell cannot reach the site; the page is built from web/visit_content.py slug \"downtown\" by web/visit_pages.py on main)",
+  "posted": [
+   {
+    "metricool_id": 460094506,
+    "uuid": "-4149014276923766893",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4149014276923766893",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-08T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 460094517,
+    "uuid": "-9088771867204695612",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-9088771867204695612",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-10T10:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true,
+    "note": "Dec 8 already has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00) and Dec 9 already has 5 planned (09:30 film, 12:30 flagship, 15:00 news, 16:00 Lost Capital Part 3, 18:30 fun fact), so the YouTube copy goes to Dec 10 10:00 (Dec 10 then 4: 10:00, 14:00, 16:00, 18:30; 24-hour window count 8)."
+   }
+  ],
+  "status": "done"
  }
 ]

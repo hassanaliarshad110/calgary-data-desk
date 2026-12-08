@@ -36,7 +36,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-01 · This Hill Was Almost a Suburb: How Calgarians Saved Nose Hill · YouTube: [Short](https://www.youtube.com/shorts/VJlCZPs54Ng) / [film](https://www.youtube.com/watch?v=iF7JfL1pDHY) · Facebook: [reel](https://facebook.com/reel/1166163365998057) · Instagram: [reel](https://www.instagram.com/reel/DgaoWcIP9hO/)
 - [ ] 2026-12-03 · The Stampede's Free Seat: Why Is It Called Scotsman's Hill? · YouTube: [Short](https://www.youtube.com/shorts/QIm7wYzQ-bo) / [film](https://www.youtube.com/watch?v=lqhqBepfNuA) · Facebook: [reel](https://facebook.com/reel/2902813843421931) · Instagram: [reel](https://www.instagram.com/reel/DgfyCYvBHMt/)
 - [ ] 2026-12-05 · Calgary's Zoo Is on an Island · Instagram: [reel](https://www.instagram.com/reel/Dgk7exZOupS/) · Facebook: [reel](https://facebook.com/reel/1887716435565864) · YouTube: [film](https://www.youtube.com/watch?v=gf1cfbleF8Q) / [Short](https://www.youtube.com/shorts/DqXVBBwfUrk)
-- [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · (YouTube film 2026-12-07 17:30 and Short 2026-12-08 14:00 scheduled, not published yet)
+- [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · YouTube: [film](https://www.youtube.com/watch?v=RhzW3hPqDYA) / [Short](https://www.youtube.com/shorts/GGy627erZYg)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 
@@ -48,7 +48,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - The daily 18:30 fun fact, plus mini-story specials.
 
 ### To add
-- [ ] 2026-12-07 · Calgary Expo Started on Half a Floor · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-07 18:30; YouTube Short 2026-12-08 11:00)
+- [ ] 2026-12-07 · Calgary Expo Started on Half a Floor · YouTube: [Short](https://www.youtube.com/shorts/OhRL8-GT_OU) · Facebook: [reel](https://facebook.com/reel/1854171012490926) · Instagram: [reel](https://www.instagram.com/reel/DgquXsVIP1Y/)
+- [ ] 2026-12-08 · This Calgary Museum Will Be Free Forever · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-08 18:30, Metricool 460094506; YouTube Short 2026-12-10 10:00, Metricool 460094517)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -78,7 +79,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-03 · This Calgary Lake Used to Be Prairie (Lake Bonavista) · YouTube: [Short](https://www.youtube.com/shorts/AEdArZ6WmI0) · Facebook: [reel](https://facebook.com/reel/1842962403699436) · Instagram: [reel](https://www.instagram.com/reel/DggjnBwPrH9/)
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · YouTube: [Short](https://www.youtube.com/shorts/uiqu-vK0rnY)
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · YouTube: Short (scheduled Dec 6 14:00, not published yet) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/)
-- [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: Short (scheduled Dec 8 10:00, Metricool 455897334), not published yet
+- [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: [Short](https://www.youtube.com/shorts/WFk4T_uQmKQ)
 - [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · YouTube: [Short](https://www.youtube.com/shorts/84UCpoEuN5g) · Facebook: [reel](https://facebook.com/reel/1698924431640378) · Instagram: [reel](https://www.instagram.com/reel/DgoJecEBx8_/)
 
 ## Calgary News Explained
@@ -134,7 +135,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: 11:00, Metricool 459310008)
+- [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
 - [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)
 - [ ] 2026-12-06 · On this day in Calgary, 1907: a paper reported Calgary's deal for government phones · Facebook: [reel](https://facebook.com/reel/1182737134505634) · Instagram: [reel](https://www.instagram.com/reel/DgnXDf-Ktk2/)
 - [ ] 2026-12-05 · On this day in Calgary, 1901: a paper reported a minister's warning that tourists passed Calgary by · Facebook: [reel](https://facebook.com/reel/1127107636835031) · Instagram: [reel](https://www.instagram.com/reel/DgkySqDhECv/)

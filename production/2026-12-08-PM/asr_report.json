@@ -1,0 +1,351 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "mean_acc": 1.0
+  },
+  "e": {
+   "lines": 5,
+   "check": [
+    0
+   ],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.977
+  }
+ },
+ "lexicon_entries": 89,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary museum will be free. Forever.",
+    "said": "This Calgary museum will be free. Forever.",
+    "heard": "This Calgary Museum will be free. Forever.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.966,
+    "takes": [
+     {
+      "speed": 0.966,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.005,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.927,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.881,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Glenbow has been closed for its renovation since twenty twenty-one.",
+    "said": "Glenbow has been closed for its renovation since twenty twenty-one.",
+    "heard": "Glenbow has been closed for its renovation since 2021.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.515,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "renovation",
+      "before": "since",
+      "at": 2.29,
+      "was": 0.3,
+      "words": [
+       [
+        "renovation",
+        1.56,
+        2.04
+       ],
+       [
+        "since",
+        2.04,
+        2.76
+       ],
+       [
+        "twenty",
+        2.76,
+        3.36
+       ],
+       [
+        "twenty",
+        2.76,
+        3.36
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "When it reopens in fall twenty twenty-seven, general admission will be free for everyone, forever.",
+    "said": "When it reopens in fall twenty twenty-seven, general admission will be free for everyone, forever.",
+    "heard": "When it reopens in Fall 2027, general admission will be free for everyone, forever.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.717,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "And floors that were once storage will open to the public for the first time.",
+    "said": "And floors that were once storage will open to the public for the first time.",
+    "heard": "and floors that were once storage will open to the public for the first time.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.987,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "public",
+      "before": "for",
+      "at": 2.92,
+      "was": 0.19,
+      "words": [
+       [
+        "public",
+        2.52,
+        2.82
+       ],
+       [
+        "for",
+        2.82,
+        3.2
+       ],
+       [
+        "the",
+        3.2,
+        3.34
+       ],
+       [
+        "first",
+        3.34,
+        3.56
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Will you go? Yes or no? Drop your thoughts below.",
+    "said": "Will you go? Yes or no? Drop your thoughts below.",
+    "heard": "Will you go? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.892,
+    "takes": [
+     {
+      "speed": 0.892,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.928,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.857,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.341,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ],
+  "e": [
+   {
+    "i": 0,
+    "text": "For more Calgary stories, studies and analysis, visit calgary insight dot c a. Follow Calgary Insight for more, and tell us what you think in the comments.",
+    "said": "For more Calgary stories, studies and analysis, visit calgary insight dot c a. Follow Calgary Insight for more, and tell us what you think in the comments.",
+    "heard": "For more Calgary stories, studies, and analysis, visit calgaryinsight.ca. Follow Calgary Insight for more, and tell us what you think in the comments.",
+    "acc": 0.885,
+    "mismatches": [
+     "calgary->calgaryinsight",
+     "insight->(missing)",
+     "dot->(missing)"
+    ],
+    "speed": 0.966,
+    "takes": [
+     {
+      "speed": 0.966,
+      "acc": 0.885
+     },
+     {
+      "speed": 1.005,
+      "acc": 0.885
+     },
+     {
+      "speed": 0.927,
+      "acc": 0.885
+     },
+     {
+      "speed": 0.908,
+      "acc": 0.885
+     },
+     {
+      "speed": 1.024,
+      "acc": 0.885
+     }
+    ],
+    "dur": 9.179,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "insight",
+      "before": "dot",
+      "at": 5.08,
+      "was": 0.44,
+      "words": [
+       [
+        "calgaryinsight",
+        3.42,
+        4.3
+       ],
+       [
+        "ca",
+        4.3,
+        5.0
+       ],
+       [
+        "follow",
+        5.62,
+        5.84
+       ],
+       [
+        "calgary",
+        5.84,
+        6.28
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 1,
+    "text": "That was part one of four. The full film is on our YouTube channel.",
+    "said": "That was part one of four. The full film is on our YouTube channel.",
+    "heard": "That was part one of four. The full film is on our YouTube channel.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.097,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "That was part two of four. The full film is on our YouTube channel.",
+    "said": "That was part two of four. The full film is on our YouTube channel.",
+    "heard": "That was part 2 of 4. The full film is on our YouTube channel.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.076,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "That was part three of four. The full film is on our YouTube channel.",
+    "said": "That was part three of four. The full film is on our YouTube channel.",
+    "heard": "That was part 3 of 4. The full film is on our YouTube channel.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.92,
+    "takes": [
+     {
+      "speed": 0.92,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.119,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "That was part four of four. The full film is on our YouTube channel.",
+    "said": "That was part four of four. The full film is on our YouTube channel.",
+    "heard": "That was Part 4 of 4. The full film is on our YouTube channel.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.892,
+    "takes": [
+     {
+      "speed": 0.892,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.928,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.857,
+      "acc": 0.929
+     }
+    ],
+    "dur": 4.268,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
