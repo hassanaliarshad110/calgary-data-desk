@@ -1,0 +1,145 @@
+# Plain fetch job: downloads the public files listed in payload.json and pushes them, zipped, to "<branch>-out".
+import json, os, re, sys, subprocess, hashlib, zipfile, urllib.parse, html, math
+REPO = os.environ["REPO"]; TOK = os.environ["GH_TOKEN"]; BR = open("trigger.txt").read().split()[0]
+URL = f"https://x-access-token:{TOK}@github.com/{REPO}"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+def sh(cmd, **kw): return subprocess.run(cmd, capture_output=True, text=True, **kw)
+P = json.load(open("payload.json"))
+if sys.argv[1] == "pack":
+    os.makedirs("/tmp/o", exist_ok=True); z = "/tmp/assets.zip"; zf = zipfile.ZipFile(z, "w", zipfile.ZIP_STORED)
+    for d, _, fs in os.walk("out/assets"):
+        for f in sorted(fs): zf.write(os.path.join(d, f), os.path.relpath(os.path.join(d, f), "out/assets"))
+    zf.close(); n = 0
+    with open(z, "rb") as f:
+        while True:
+            c = f.read(40 << 20)
+            if not c: break
+            open(f"/tmp/o/assets.zip.{n:03d}", "wb").write(c); n += 1
+    for c in (["init", "-q", "-b", BR + "-out"], ["config", "user.name", "github-actions[bot]"], ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"],
+              ["add", "-A"], ["commit", "-q", "-m", "Temporary fetch output"], ["push", "-q", "-f", URL, BR + "-out"]):
+        r = sh(["git", *c], cwd="/tmp/o"); print("git", c[0], r.returncode, flush=True)
+    print("packed", os.path.getsize(z), "parts", n, flush=True); sys.exit(0)
+
+os.makedirs("out/assets", exist_ok=True)
+man = []; cnt = dict(ok=0, bad=0)
+def fetch(url, dest, maxbytes=1_500_000_000, extra=None):
+    os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
+    r = sh(["curl", "-sS", "-L", "--max-time", "1200", "--retry", "3", "--retry-delay", "3", "-A", UA, "--max-filesize", str(maxbytes),
+            "-o", dest, "-w", "%{http_code} %{content_type}", url])
+    code = (r.stdout or "000").split(" ")[0]; ctype = " ".join((r.stdout or "").split(" ")[1:])
+    ok = code.startswith("2") and os.path.exists(dest) and os.path.getsize(dest) > 0
+    size = os.path.getsize(dest) if os.path.exists(dest) else 0
+    if not ok and os.path.exists(dest): os.remove(dest)
+    e = dict(name=os.path.relpath(dest, "out/assets"), url=url, http=code, ctype=ctype, bytes=size, ok=ok)
+    if extra: e.update(extra)
+    man.append(e); cnt["ok" if ok else "bad"] += 1; return ok
+def page(url):
+    r = sh(["curl", "-sS", "-L", "--max-time", "120", "--retry", "2", "-A", UA, url]); return r.stdout or ""
+def step(name, fn):
+    try: fn()
+    except Exception as ex: man.append(dict(name=name, error=repr(ex)[:300], ok=False)); cnt["bad"] += 1
+    print("step", name, cnt, flush=True)
+
+def do_get():
+    for g in P.get("get", []): fetch(g["url"], "out/assets/" + g["name"])
+IMG = re.compile(r'''(?:src|href|content|data-src|srcset|data-srcset)\s*=\s*["']([^"']+?\.(?:jpe?g|png|gif|webp)(?:\?[^"' ]*)?)''', re.I)
+def do_scrape():
+    for s in P.get("scrape", []):
+        h = page(s["url"]); found = []
+        for m in IMG.finditer(h):
+            u = html.unescape(m.group(1)).split(" ")[0]; u = urllib.parse.urljoin(s["url"], u)
+            if s["pattern"] in u and u not in found: found.append(u)
+        for i, u in enumerate(found[: s.get("max", 40)]):
+            base = re.sub(r"[^A-Za-z0-9._-]", "_", urllib.parse.urlparse(u).path.split("/")[-1])[-60:]
+            fetch(u, f"out/assets/{s['prefix']}/{i:02d}_{base}")
+        if s.get("text"):
+            t = re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", h)); t = re.sub(r"\s+", " ", html.unescape(t))
+            os.makedirs("out/assets/" + s["prefix"], exist_ok=True); open(f"out/assets/{s['prefix']}/page.txt", "w").write(t[:300000])
+        man.append(dict(name=s["prefix"] + "/", url=s["url"], page_bytes=len(h), found=len(found), ok=bool(found)))
+def do_og():
+    for o in P.get("og", []):
+        h = page(o["url"]); m = re.search(r'''<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)''', h) or re.search(r'''content=["']([^"']+)["'][^>]+property=["']og:image''', h)
+        if m: fetch(html.unescape(m.group(1)), f"out/assets/{o['prefix']}.jpg")
+        else: man.append(dict(name=o["prefix"], url=o["url"], http="no-og", page_bytes=len(h), ok=False))
+def do_pdf():
+    for p in P.get("pdf", []):
+        dest = f"out/assets/{p['name']}.pdf"
+        if not fetch(p["url"], dest): continue
+        pages = []
+        if p.get("find"):
+            n = int(re.search(r"Pages:\s+(\d+)", sh(["pdfinfo", dest]).stdout).group(1)); hits = {}
+            for i in range(1, n + 1):
+                t = sh(["pdftotext", "-layout", "-f", str(i), "-l", str(i), dest, "-"]).stdout
+                if any(w in t for w in p["find"]): pages.append(i); hits[i] = t
+            pages = pages[: p.get("maxpages", 6)]
+            open(f"out/assets/{p['name']}_hits.txt", "w").write("\n".join(f"=== page {i} ===\n{hits[i]}" for i in pages))
+        else: pages = p.get("pages", [1])
+        for i in pages:
+            sh(["pdftoppm", "-f", str(i), "-l", str(i), "-r", str(p.get("dpi", 200)), "-png", dest, f"out/assets/{p['name']}_p{i}"])
+            if p.get("images"): sh(["pdfimages", "-f", str(i), "-l", str(i), "-png", dest, f"out/assets/{p['name']}_img_p{i}"])
+        man.append(dict(name=p["name"], pages=pages, ok=True))
+        if not p.get("keep"): os.remove(dest)
+def do_ia():
+    for a in P.get("ia", []):
+        x = f"/tmp/{a['id']}.xml"
+        sh(["curl", "-sS", "-L", "--max-time", "900", "-A", UA, "-o", x, f"https://archive.org/download/{a['id']}/{a['id']}_djvu.xml"])
+        leafs = []
+        if os.path.exists(x):
+            objs = re.split(r"<OBJECT ", open(x, errors="ignore").read())[1:]
+            for i, o in enumerate(objs):
+                if all(w in o for w in a["words"]): leafs.append(i)
+        man.append(dict(name="ia/" + a["id"], leafs=leafs, ok=bool(leafs)))
+        for i in leafs[:3]:
+            if not fetch(f"https://archive.org/download/{a['id']}/page/n{i}_w2600.jpg", f"out/assets/ia/{a['id']}_n{i}.jpg"):
+                fetch(f"https://archive.org/download/{a['id']}/page/n{i}.jpg", f"out/assets/ia/{a['id']}_n{i}.jpg")
+def do_commons():
+    for c in P.get("commons", []):
+        q = urllib.parse.urlencode(dict(action="query", format="json", generator="search", gsrnamespace=6, gsrlimit=c.get("max", 5), gsrsearch=c["q"],
+                                        prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=c.get("width", 2400)))
+        try: pages = json.loads(page("https://commons.wikimedia.org/w/api.php?" + q)).get("query", {}).get("pages", {})
+        except Exception: pages = {}
+        for k, pg in sorted(pages.items(), key=lambda kv: kv[1].get("index", 0)):
+            ii = (pg.get("imageinfo") or [{}])[0]; mime = ii.get("mime", "")
+            if not mime.startswith("image/") or mime in ("image/svg+xml", "image/gif"): continue
+            em = {k2: re.sub(r"<[^>]+>", "", str(v.get("value", "")))[:300] for k2, v in (ii.get("extmetadata") or {}).items()
+                  if k2 in ("LicenseShortName", "Artist", "Credit", "DateTimeOriginal", "ImageDescription", "UsageTerms", "AttributionRequired")}
+            u = ii.get("thumburl") or ii.get("url"); ext = ".png" if u.lower().endswith(".png") else ".jpg"
+            fetch(u, f"out/assets/commons/{c['prefix']}_{pg.get('index', 0):02d}{ext}", extra=dict(title=pg.get("title"), descurl=ii.get("descriptionurl"), meta=em, w=ii.get("width"), h=ii.get("height")))
+def do_tiles():
+    for t in P.get("tiles", []):
+        z = t["z"]; n = 2 ** z
+        def xy(lon, lat): return (lon + 180) / 360 * n, (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
+        x0, y0 = xy(t["w"], t["n"]); x1, y1 = xy(t["e"], t["s"]); X0, X1, Y0, Y1 = int(x0), int(x1), int(y0), int(y1)
+        d = f"/tmp/tiles_{t['name']}"; os.makedirs(d, exist_ok=True); rows = []
+        for y in range(Y0, Y1 + 1):
+            row = []
+            for x in range(X0, X1 + 1):
+                f = f"{d}/{x}_{y}.png"
+                sh(["curl", "-sS", "-L", "--max-time", "60", "--retry", "3", "-o", f, t.get("url", "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png").format(z=z, x=x % n, y=y)])
+                row.append(f)
+            sh(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", f] for f in row), []), "-filter_complex", f"hstack=inputs={len(row)}" if len(row) > 1 else "null", f"{d}/row_{y}.png"])
+            rows.append(f"{d}/row_{y}.png")
+        os.makedirs("out/assets/tiles", exist_ok=True); out = f"out/assets/tiles/{t['name']}.png"
+        sh(["ffmpeg", "-y", "-loglevel", "error", *sum((["-i", f] for f in rows), []), "-filter_complex", f"vstack=inputs={len(rows)}" if len(rows) > 1 else "null", out])
+        ok = os.path.exists(out)
+        man.append(dict(name=f"tiles/{t['name']}.png", z=z, x0=X0, x1=X1, y0=Y0, y1=Y1, ok=ok, bytes=os.path.getsize(out) if ok else 0)); cnt["ok" if ok else "bad"] += 1
+def do_video():
+    for v in P.get("video", []):
+        src = "/tmp/" + os.path.basename(v["name"]); os.makedirs(os.path.dirname("out/assets/" + v["name"]), exist_ok=True)
+        r = sh(["curl", "-sS", "-L", "--max-time", "1500", "--retry", "3", "-A", UA, "-o", src, "-w", "%{http_code}", v["url"]])
+        ok = r.stdout.startswith("2") and os.path.exists(src) and os.path.getsize(src) > 10000
+        base = "out/assets/" + v["name"]; e = dict(name=v["name"], url=v["url"], http=r.stdout, bytes=os.path.getsize(src) if os.path.exists(src) else 0, ok=ok)
+        man.append(e); cnt["ok" if ok else "bad"] += 1
+        if not ok: continue
+        e["probe"] = json.loads(sh(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate", "-of", "json", src]).stdout or "{}")
+        if v.get("sheet"):
+            sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps=1/{v['sheet']},scale=320:-2,tile=8x6", "-q:v", "5", base + "_sheet_%02d.jpg"])
+        if v.get("proxy"):
+            sh(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-an", "-vf", "scale=-2:360", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(v.get("proxy_crf", 31)), base + "_proxy.mp4"])
+        for i, (a, d) in enumerate(v.get("cuts", [])):
+            sh(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(a), "-i", src, "-t", str(d), "-an", "-c:v", "libx264", "-preset", "slow", "-crf", str(v.get("crf", 16)), "-pix_fmt", "yuv420p", f"{base}_cut{i:02d}.mp4"])
+        if v.get("keep"): os.replace(src, base)
+for name, fn in (("get", do_get), ("scrape", do_scrape), ("og", do_og), ("pdf", do_pdf), ("ia", do_ia), ("commons", do_commons), ("tiles", do_tiles), ("video", do_video)):
+    step(name, fn)
+json.dump(man, open("out/assets/manifest.json", "w"), indent=0)
+print("done", cnt, flush=True)
