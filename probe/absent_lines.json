@@ -1,0 +1,14 @@
+{"v": [
+"Here's a strange idea from three University of Calgary researchers. Almost all data is missing.",
+"Their paper is called, Almost All Data is Absent Data, by Karly Ross, Pratim Sengupta and Wesley Willett.",
+"We usually picture data as a full picture, with a few small holes we just need to fill.",
+"They flip that around. Any dataset is a tiny speck, in a huge, dark field of everything we could have measured.",
+"Data goes missing because of the limits of sensors, how much effort people can give, and the systems that do the counting.",
+"And sometimes, it's missing simply because nobody thought it was worth counting.",
+"The paper uses Calgary itself. One sketch places what communities know beside City data, on a tile map of Calgary communities.",
+"Another starts from the City of Calgary's open data on bike parking. It's an early tool, where people add their own photos as counter-data.",
+"Their advice for anyone working with data: don't just fill the gaps. Ask what the gaps are telling you.",
+"We've seen this in our own work. In Calgary Insight's study of three one one, communities with more non-English speakers report far fewer problems per person.",
+"Quiet in the data doesn't always mean fewer problems. It can mean people who aren't being heard.",
+"So next time a neighbourhood looks quiet on a chart, ask who wasn't counted. Read the full paper, linked below. This has been calgary insight dot c a."
+]}
