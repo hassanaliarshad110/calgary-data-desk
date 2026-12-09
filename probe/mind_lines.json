@@ -1,14 +1,14 @@
 [
 {
 "id": "h1",
-"text": "His most loyal friend... dropped a rock on his face.",
+"text": "His loyal friend... smashed a stone into his face.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Rewind. In Rumi's Masnavi, a man saves a bear... from a dragon.",
+"text": "Rewind. A story from the Masnavi. A man saves a bear... from a dragon.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,14 +64,14 @@
 },
 {
 "id": "n9",
-"text": "A stranger hurt him... and saved him. A friend loved him... and crushed him.",
+"text": "One man was hurt by a stranger... and saved. Another was loved by a friend... and crushed.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, when a friend vents, ask first. Fix it... or just listen?",
+"text": "Before you help anyone today, ask one question. Do you want a fix... or an ear?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
