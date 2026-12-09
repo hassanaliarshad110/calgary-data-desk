@@ -449,5 +449,25 @@
   "say": "Suncore",
   "why": "Suncor Energy Centre: said SUN-core; Kokoro's default 'sun-ker' was heard as 'Sunker' (Dec 9, 2026 flagship QC)",
   "ipa": "sˈʌnkɔːɹ"
+ },
+ "Nieuwendyk": {
+  "say": "Nooendike",
+  "why": "Joe Nieuwendyk, Flames great, said NOO-en-dike; default heard 'Neuwendik' (QC Dec 9, 2026)",
+  "ipa": "nˈuːəndaɪk"
+ },
+ "Iginla": {
+  "say": "Igginla",
+  "why": "Jarome Iginla, Flames great, said ih-GIN-luh (hard g); default phonemes had a soft g, 'ij-in-la' (QC Dec 9, 2026)",
+  "ipa": "ɪɡˈɪnlə"
+ },
+ "MacInnis": {
+  "say": "Mackinnis",
+  "why": "Al MacInnis, Flames great, said muh-KIN-iss; default stressed the last syllable, heard 'Mackinness' (QC Dec 9, 2026)",
+  "ipa": "məkˈɪnɪs"
+ },
+ "Fleury": {
+  "say": "Floory",
+  "why": "Theoren Fleury, Flames great, said FLOOR-ee; default heard 'Flurry' (QC Dec 9, 2026)",
+  "ipa": "flˈʊɹi"
  }
 }
