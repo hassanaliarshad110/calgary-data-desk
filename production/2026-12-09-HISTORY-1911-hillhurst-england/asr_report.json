@@ -1,0 +1,246 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 89,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen eleven, Calgary's Hillhurst soccer team was in the news for its tour of England.",
+    "said": "On this day in nineteen eleven, Calgary's Hillhurst soccer team was in the news for its tour of England.",
+    "heard": "On this day in 1911, Calgary's Hillhurst soccer team was in the news for its tour of England.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.869,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and fifteen years ago today, an Edmonton weekly printed the story.",
+    "said": "A hundred and fifteen years ago today, an Edmuntn weekly printed the story.",
+    "heard": "115 years ago today, and Edmonton Weekly printed the story.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.923
+     }
+    ],
+    "dur": 5.355,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It said Hillhurst opened against Liverpool's reserves, and lost by one goal in a nine-goal game.",
+    "said": "It said Hillhurst opened against Liverpool's reserves, and lost by one goal in a nine-goal game.",
+    "heard": "It said Hillhurst opened against Liverpool's reserves and lost by one goal in a nine-goal game.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.876,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "goal",
+      "before": "in",
+      "at": 5.25,
+      "was": 0.16,
+      "words": [
+       [
+        "goal",
+        4.74,
+        5.14
+       ],
+       [
+        "in",
+        5.14,
+        5.5
+       ],
+       [
+        "a",
+        5.5,
+        5.66
+       ],
+       [
+        "nine",
+        5.66,
+        5.94
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "But first, England's Football Association had warned them not to play the touring Corinthians.",
+    "said": "But first, England's Football Association had warned them not to play the touring Corinthians.",
+    "heard": "But first, England's Football Association had warned them not to play the touring Corinthians.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.229,
+    "input_lufs": -23.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "They played anyway, and still got their games in England.",
+    "said": "They played anyway, and still got their games in England.",
+    "heard": "They played anyway and still got their games in England.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.733,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "In nineteen twenty-two, Hillhurst became the first Alberta team to win Canada's soccer championship.",
+    "said": "In nineteen twenty-two, Hillhurst became the first Alberta team to win Canada's soccer championship.",
+    "heard": "In 1922, Hillhurst became the first Alberta team to win Canada's Soccer Championship.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.891,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Today, Hillhurst is an inner-city community on the Bow River.",
+    "said": "Today, Hillhurst is an inner-city community on the Boe River.",
+    "heard": "Today, Hillhurst is an inner-city community on the Bow River.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.211,
+    "input_lufs": -23.3,
+    "flow_fixed": [
+     {
+      "after": "community",
+      "before": "on",
+      "at": 3.04,
+      "was": 0.18,
+      "words": [
+       [
+        "community",
+        2.34,
+        2.8
+       ],
+       [
+        "on",
+        2.8,
+        3.4
+       ],
+       [
+        "the",
+        3.4,
+        3.54
+       ],
+       [
+        "bow",
+        3.54,
+        3.74
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Would you have risked the warning? Yes or no?",
+    "said": "Would you have risked the warning? Yes or no?",
+    "heard": "Would you have risked the warning? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.749,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

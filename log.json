@@ -9065,5 +9065,101 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England",
+  "topic_used": "The Saturday News (Edmonton), Sat Dec 9, 1911, p. 4, 'In the Athletic World' (reprinting London Truth): the recent Calgary football team tour in Great Britain; when the touring Corinthians came to Calgary, the Football Association's secretary warned the Hillhurst team that if they played the Corinthians they would be unable to meet FA clubs in England; the Hillhurst men first decided not to play, ultimately took the field, and were now playing in England; they opened against the Liverpool reserves, who beat them by the odd goal in nine. Background: Corinthians played Calgary Aug 26, 1911 with Hillhurst players (Colin Jose); Hillhurst toured England from October 1911; Calgary Hillhurst won the Dominion championship in 1922, the first for Alberta (Canada Soccer); Hillhurst today an inner-city community on the Bow River.",
+  "changed_from_calendar": null,
+  "paper": "The Saturday News (Edmonton, Alta., weekly), Sixth Year No. 52",
+  "page": 4,
+  "year": 1911,
+  "issue_date": "1911-12-09",
+  "archive_id": "SDN_1911120901",
+  "scan_shown": "real page images: page-1 nameplate and date line 'EDMONTON, ALBERTA, SATURDAY, DECEMBER, 9, 1911.' (price kept outside the window) and page-4 column 1 only (from the 'IN THE ATHLETIC WORLD' drawing to 'However that may')",
+  "sources": [
+   "https://archive.org/details/SDN_1911120901",
+   "https://archive.org/metadata/SDN_1911120901",
+   "https://archive.org/download/SDN_1911120901/page/n3_w2400.jpg",
+   "https://archive.org/download/SDN_1911120901/page/n0_w2400.jpg",
+   "http://www.canadiansoccerhistory.com/Alberta/Alberta-%20The%20Early%20Years.html",
+   "http://www.canadiansoccerhistory.com/British_Tours_to%20Canada/Corinthians1911.html",
+   "https://canadasoccer.com/championship/challengeTrophyChamp/1922/",
+   "https://en.wikipedia.org/wiki/Calgary_Hillhurst_FC",
+   "https://archive.org/stream/N023953/N023953_djvu.txt",
+   "https://en.wikipedia.org/wiki/Hillhurst,_Calgary",
+   "https://calgaryinsight.ca/communities/hillhurst/"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 15,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-HISTORY.md",
+   "note": "R1 (audits/2026-12-09-HISTORY-round1.md) NOT APPROVED: line 0 'was in the news, touring England' read as touring on Dec 9 (Liverpool match was in October) -> 'was in the news for its tour of England' (re-voiced); caption line 1 to past/reported tense; caption line 2 to start 'First, England's Football Association…'; package no-repeat note to disclose the Nov 23 Cavalry FC soccer post. R2: APPROVED."
+  },
+  "stories_dropped": [
+   "1900, 1901, 1903, 1905, 1907, 1908, 1909: years used in the last 7 days",
+   "1902: no Dec 9 issue; Dec 10-12 issues only travel notes, ads and a one-line silver-dollar item",
+   "1904 Dec 9 Daily Edmonton Bulletin: Calgary only in ads",
+   "1906 Dec 10 Edmonton Daily Bulletin: Normal School plumbing tenders (Dec 2 Origins subject: repeat), Elks officers (weak), a bribery charge refuted (crime-adjacent)",
+   "1910 Dec 9: Calgary College renamed (Dec 1 episode subject: repeat); Calgary charter amendments (procedural); Boy Scouts provincial council formed in Calgary (list of names, weak hook); Dec 10 mine disaster (tragedy)"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin 1910-12-09: Boy Scouts provincial council for Alberta formed at a Calgary meeting",
+   "Edmonton Capital 1910-12-09: Calgary charter amendments (street railway extensions, annexation of suburbs)",
+   "Edmonton Daily Bulletin 1913-12-09: Mayor Sinnott's municipal packing plant plan"
+  ],
+  "no_repeat_note": "1911 not used in the previous 7 days (Dec 2: 1909 ... Dec 8: 1903). No earlier post about Hillhurst FC, the Corinthians or a Calgary team touring abroad; the one soccer post in 30 days (Nov 23 Cavalry FC league result) is a different story and team. Today's other post (09:30 Origins film) is about the airport.",
+  "length_s": 48.93,
+  "video_path": "studio-videos/2026-12-09-HISTORY-1911-hillhurst-england/calgary-on-this-day-2026-12-09.mp4",
+  "thumbnail": "studio-videos/2026-12-09-HISTORY-1911-hillhurst-england/calgary-on-this-day-2026-12-09-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-HISTORY-1911-hillhurst-england/calgary-on-this-day-2026-12-09.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-HISTORY-1911-hillhurst-england/calgary-on-this-day-2026-12-09-thumb.jpg"
+  },
+  "package": "packages/2026-12-09-HISTORY-1911-hillhurst-england.md",
+  "scene": "production/2026-12-09-HISTORY-1911-hillhurst-england/scene.js",
+  "identity": "storyteller (+ civic document highlight, explainer key lines and counter, real-geography map for the today beat)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.99,
+   "lines_checked": 8,
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "pause_listen": "silencedetect on lines 2 and 6: remaining gaps over 0.12 s fall at commas ('reserves,' 0.36 s, 'Today,' 0.19 s) plus one 0.15 s in line 6; no human listen",
+   "voice_list_added": null
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; scene-3 key line shrunk off the chip; duplicate map label removed; masthead push starts tighter so the price stays off screen)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.0,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/communities/hillhurst/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "page fetched Dec 9, 2026 via the studio-probe lane ('Hillhurst, Calgary: population, 311 requests and crime | Calgary Insight')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 460850299,
+    "uuid": "-8252408444849141110",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8252408444849141110",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-09T11:00 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the 11:00 slot (created 07:31). Today's other posts: 09:30 Origins film (YouTube only); 16:00 Lost Capital Part 3 drafts (stopped series, left as drafts)."
  }
 ]
