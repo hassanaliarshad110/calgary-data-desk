@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Gurukul Dance Studio · website concept</title>
+<meta name="description" content="Unofficial website concept for Gurukul Dance Studio, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Gurukul Dance Studio · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official Gurukul Dance Studio website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236E1A36'/%3E%3Cpath d='M32 14c-9 0-16 8-16 18s7 18 16 18c7 0 12-4 14-10H33' fill='none' stroke='%23F2A93B' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6EF; --s1:#FFFFFF; --s2:#F4ECE1; --s3:#E9DDCC;
+  --text:#1E1014; --muted:#5E4E50; --faint:#8F7F7F;
+  --accent:#6E1A36; --accent-2:#541228; --accent-soft:rgba(110,26,54,.08);
+  --gold:#F2A93B; --gold-soft:rgba(242,169,59,.18);
+  --dark:#181818; --dark-2:#1F1F1F; --dark-3:#272727;
+  --line:rgba(30,16,20,.10);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Poppins",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--gold);color:var(--text)}
+
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:4px;background:var(--gold);border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+.skip{position:absolute;left:16px;top:-64px;background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none;transition:transform 300ms var(--ease)}
+.skip:focus{top:48px}
+.concept{position:sticky;top:0;z-index:60;background:var(--dark);color:#F6EEE3;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:500}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;padding:0 16px;margin-top:16px}
+.nav-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(251,246,239,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text)}
+.mark{width:32px;height:32px;border-radius:8px;background:var(--accent);color:var(--gold);display:grid;place-items:center}
+.mark svg{width:20px;height:20px}
+.nav-links{display:flex;gap:4px;list-style:none;margin-left:auto}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:background-color 300ms var(--ease),color 300ms var(--ease)}
+.nav-links a:hover,.nav-links a.cur{background:var(--accent-soft);color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform 500ms var(--ease),background-color 300ms var(--ease),color 300ms var(--ease)}
+.btn svg{width:16px;height:16px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.nav-links a:focus-visible,.menu-btn:focus-visible,summary:focus-visible,.tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{background:var(--s1);color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{background:var(--s2)}
+.btn-gold{background:var(--gold);color:var(--text)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--s1);position:relative;cursor:pointer}
+.menu-btn span{position:absolute;left:12px;width:16px;height:2px;border-radius:2px;background:var(--text);transition:transform 500ms var(--ease),opacity 300ms var(--ease)}
+.menu-btn span:nth-child(1){top:13px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:25px}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(251,246,239,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:160px 24px 48px;opacity:0;pointer-events:none;transition:opacity 500ms var(--ease)}
+.panel.open{opacity:1;pointer-events:auto}
+.panel ul{list-style:none;display:grid;gap:8px}
+.panel li{opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.panel.open li{opacity:1;transform:none}
+.panel a{display:block;padding:12px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{padding:80px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{max-width:680px;padding-bottom:8px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;gap:12px;align-items:flex-start;margin-top:40px;max-width:480px}
+.proof-bar{width:4px;align-self:stretch;border-radius:2px;background:var(--gold);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{padding:4px 12px;border-radius:999px;background:var(--s1);border:1px solid var(--line);color:var(--muted)}
+.art{position:relative;aspect-ratio:1/1;border-radius:24px;background:var(--accent);overflow:hidden}
+.art svg.rings{position:absolute;inset:0;width:100%;height:100%}
+.spin{transform-origin:200px 200px;animation:spin 40s linear infinite}
+.spin.r{animation-duration:60s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.art-card{position:absolute;left:24px;right:24px;bottom:24px;background:rgba(251,246,239,.94);border-radius:16px;padding:16px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.art-card .price{color:var(--accent)}
+.art-tag{position:absolute;top:24px;left:24px;background:var(--gold);color:var(--text);border-radius:999px;padding:4px 12px}
+
+/* tagline */
+.tagline{background:var(--dark);color:#fff;padding:128px 0}
+.tagline p{max-width:840px}
+.tagline .w{color:rgba(255,255,255,.3);transition:color 600ms var(--ease)}
+.tagline .w.on{color:#fff}
+.tagline .w.gold.on{color:var(--gold)}
+
+/* classes */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform 500ms var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card .ic{width:40px;height:40px;border-radius:12px;background:var(--gold-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:22px;height:22px}
+.card p{margin-top:8px}
+.tag{display:inline-block;margin-top:16px;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+
+/* fees */
+.fees{background:var(--s2)}
+.fee-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fee{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:8px}
+.fee.pop{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fee.pop .muted{color:rgba(255,255,255,.75)}
+.fee .amt{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em;margin-top:8px}
+.fee .amt small{font-size:16px;line-height:24px;font-weight:500}
+.fee .btn{margin-top:auto;align-self:flex-start}
+.fee-note{margin-top:24px;max-width:680px}
+
+/* programs */
+.prog{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.prog .card{display:flex;flex-direction:column}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts span{padding:4px 12px;border-radius:999px;background:var(--s2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{border-radius:16px;padding:24px;background:var(--s1);border:1px solid var(--line)}
+.step .n{width:32px;height:32px;border-radius:999px;background:var(--gold);display:grid;place-items:center;font-weight:600;margin-bottom:16px}
+.step p{margin-top:8px}
+
+/* schedule */
+.tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.tab{padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--s1);cursor:pointer;font:inherit;font-size:14px;line-height:20px;font-weight:600;color:var(--muted);transition:background-color 300ms var(--ease),color 300ms var(--ease)}
+.tab[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sched{display:none;background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sched.on{display:block}
+.row{display:grid;grid-template-columns:120px 1fr auto;gap:16px;padding:16px 24px;border-top:1px solid var(--line);align-items:center}
+.row:first-child{border-top:0}
+.row .day{color:var(--accent)}
+.hours{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+
+/* instructor */
+.inst{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.monogram{aspect-ratio:4/5;border-radius:24px;background:var(--s2);display:grid;place-items:center;position:relative;overflow:hidden}
+.monogram svg{width:70%;height:auto}
+.inst ul{list-style:none;display:grid;gap:12px;margin-top:24px}
+.inst li{display:flex;gap:12px}
+.inst li svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+
+/* reviews */
+.reviews{background:var(--dark);color:#fff}
+.reviews .eyebrow{color:var(--gold)}
+.reviews .muted{color:rgba(255,255,255,.7)}
+.rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rv{background:var(--dark-3);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.rv q{quotes:"\201C" "\201D"}
+.rv .who{margin-top:auto;display:flex;justify-content:space-between;gap:8px;align-items:center;color:rgba(255,255,255,.7)}
+.stars{display:flex;gap:2px;color:var(--gold)}
+.stars svg{width:16px;height:16px}
+
+/* faq */
+.faq-list{max-width:800px;display:grid;gap:8px}
+details{background:var(--s1);border:1px solid var(--line);border-radius:16px}
+summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center;border-radius:16px}
+summary::-webkit-details-marker{display:none}
+summary .pl{width:24px;height:24px;flex:none;transition:transform 500ms var(--ease)}
+details[open] summary .pl{transform:rotate(45deg)}
+details p{padding:0 24px 16px;color:var(--muted)}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.visit-card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:32px}
+.vlist{list-style:none;display:grid;gap:16px;margin-top:24px}
+.vlist li{display:flex;gap:12px}
+.vlist svg{width:20px;height:20px;flex:none;color:var(--accent);margin-top:2px}
+.vlist a{text-decoration:none;border-bottom:1px solid var(--line)}
+.cta-final{background:var(--accent);color:#fff;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.cta-final .muted{color:rgba(255,255,255,.78)}
+.cta-final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+
+footer{padding:48px 0;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-start}
+.foot a{text-decoration:none;border-bottom:1px solid var(--line)}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .hero-grid,.inst,.visit-grid{grid-template-columns:1fr}
+  .grid-3,.rv-grid,.steps,.fee-grid{grid-template-columns:1fr 1fr}
+  .art{max-width:520px}
+}
+@media (max-width:760px){
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .nav-in .btn-primary{margin-left:auto}
+  section{padding:64px 0}
+  .hero{padding:48px 0 64px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .grid-3,.rv-grid,.steps,.fee-grid,.prog,.hours{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:4px;padding:16px}
+  .tagline{padding:80px 0}
+  .inst .monogram{max-width:360px;aspect-ratio:1/1}
+  .nav-in .btn-primary .lbl{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto}
+  .spin{animation:none}
+  .reveal{transform:none;transition:opacity 300ms linear}
+  .btn:hover,.card:hover{transform:none}
+  .panel li{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Gurukul Dance Studio website.</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Gurukul Dance Studio, top of page">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 7.5A7 7 0 1 0 19 13h-6"/></svg></span>
+      <span class="title-3">Gurukul Dance Studio</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#fees">Fees</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#nisha">Instructor</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+15878369832" aria-label="Call Gurukul Dance Studio at 587 836 9832">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+      <span class="lbl">587 836 9832</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="panel" id="panel" aria-hidden="true">
+  <ul class="heading-5">
+    <li><a href="#classes">Classes</a></li>
+    <li><a href="#fees">Fees</a></li>
+    <li><a href="#programs">Camps and weddings</a></li>
+    <li><a href="#schedule">Schedule and hours</a></li>
+    <li><a href="#nisha">Instructor</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#visit">Visit the studio</a></li>
+  </ul>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="eyebrow caption-3">Dance classes in NE Calgary · kids and adults</p>
+      <h1 class="heading-1">Bollywood, Kathak<br>and Bhangra<br>in NE Calgary</h1>
+      <p class="sub title-2">Learn with Nisha and the Gurukul team at our studio on 34 Street NE. Kids and adults pay the same simple monthly fee, starting at $75 for one class a week.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+15878369832">
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+          Call to book your first class
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="#fees">See monthly fees</a>
+      </div>
+      <div class="chips body-6">
+        <span class="chip">Bollywood</span><span class="chip">Kathak</span><span class="chip">Bhangra &amp; Giddha</span><span class="chip">Hip hop</span><span class="chip">Zumba</span><span class="chip">Wedding choreography</span>
+      </div>
+      <div class="proof">
+        <span class="proof-bar" aria-hidden="true"></span>
+        <p class="body-6 muted"><span class="body-5" style="color:var(--text)">&ldquo;The best kept fitness secret in town.&rdquo;</span><br>Peeyush, student testimonial on gurukuldancestudio.com</p>
+      </div>
+    </div>
+    <div class="art reveal" aria-hidden="true">
+      <svg class="rings" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+        <g class="spin">
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#F2A93B" stroke-opacity=".55" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <circle cx="200" cy="200" r="110" fill="none" stroke="#FBF6EF" stroke-opacity=".18" stroke-width="1"/>
+        </g>
+        <g class="spin r">
+          <g fill="none" stroke="#F2A93B" stroke-width="2" stroke-opacity=".9">
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(45 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(90 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(135 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(180 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(225 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(270 200 200)"/>
+            <path d="M200 70c22 40 22 90 0 130c-22-40-22-90 0-130Z" transform="rotate(315 200 200)"/>
+          </g>
+        </g>
+        <circle cx="200" cy="200" r="18" fill="#F2A93B"/>
+        <circle cx="200" cy="200" r="190" fill="none" stroke="#FBF6EF" stroke-opacity=".12" stroke-width="1"/>
+      </svg>
+      <span class="art-tag caption-3">Kids 5 to 12 · adults</span>
+      <div class="art-card">
+        <div><p class="title-4 muted">One class a week</p><p class="heading-5 price">$75 / month</p></div>
+        <div style="text-align:right"><p class="title-4 muted">Studio</p><p class="body-5">3825 34 St NE, Unit 113</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE -->
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-2" id="tagline">One class a week is enough to start. <span class="gold">Keep coming,</span> <span class="gold">and the stage is waiting.</span></p>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section id="classes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Classes</p>
+      <h2 class="heading-2">From Kathak to Zumba, under one roof</h2>
+      <p class="body-3 muted">From classical Kathak to a high energy Zumba hour, every class is taught at the studio in NE Calgary. Not sure where to start? Call and tell us what you enjoy.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3 class="heading-6">Bollywood</h3><p class="body-6 muted">Film song choreography with big, joyful moves. A favourite for kids and adults alike.</p><span class="tag caption-3">Kids · adults</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5Z"/></svg></div><h3 class="heading-6">Classical Kathak</h3><p class="body-6 muted">Footwork, spins and storytelling from the classical tradition, including a 12 week Kathak program.</p><span class="tag caption-3">12 week program</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div><h3 class="heading-6">Bhangra &amp; Giddha</h3><p class="body-6 muted">Punjabi folk energy for weddings, Vaisakhi stages and pure fun.</p><span class="tag caption-3">Folk</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c4-8 12-8 16 0"/><path d="M8 18c2-4 6-4 8 0"/></svg></div><h3 class="heading-6">Bollywood Fusion</h3><p class="body-6 muted">Bollywood mixed with contemporary and western styles for a modern look on stage.</p><span class="tag caption-3">Fusion</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1.5 3 1.5 6 0 9c-1.5-3-1.5-6 0-9Z"/><path d="M5 21c2-5 5-8 7-10c2 2 5 5 7 10"/></svg></div><h3 class="heading-6">Semi Classical</h3><p class="body-6 muted">Graceful classical technique set to popular songs. A gentle bridge into Kathak.</p><span class="tag caption-3">Adults</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="10" rx="3"/><path d="M7 8V6M17 8V6M8 13h0M12 13h0M16 13h0"/></svg></div><h3 class="heading-6">Hip hop</h3><p class="body-6 muted">Grooves, isolations and street style choreography with plenty of attitude.</p><span class="tag caption-3">Kids · adults</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7Z"/></svg></div><h3 class="heading-6">Zumba</h3><p class="body-6 muted">A dance workout set to Latin and world rhythms. No routine to memorise, just move.</p><span class="tag caption-3">Fitness</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12M4 9v6M20 9v6M2 11v2M22 11v2"/></svg></div><h3 class="heading-6">Strong Nation</h3><p class="body-6 muted">A strength and cardio class where every move is driven by the music.</p><span class="tag caption-3">Fitness</span></article>
+      <article class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 20c0-2.5 1-4.5 3-4.5s3 2 3 4.5"/></svg></div><h3 class="heading-6">Adult dance classes</h3><p class="body-6 muted">Classes made for grown ups, whether you danced years ago or never have.</p><span class="tag caption-3">Adults</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- FEES -->
+<section class="fees" id="fees">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Monthly fees</p>
+      <h2 class="heading-2">Simple pricing, the same for kids and adults</h2>
+      <p class="body-3 muted">Pick how many classes a week you want. Fees are paid monthly.</p>
+    </div>
+    <div class="fee-grid">
+      <div class="fee reveal"><p class="title-3">Once a week</p><p class="amt">$75<small> / month</small></p><p class="body-6 muted">One class every week in the style you choose.</p><a class="btn btn-ghost button-sm" href="tel:+15878369832">Call to join</a></div>
+      <div class="fee pop reveal"><p class="title-3">Twice a week</p><p class="amt">$95<small> / month</small></p><p class="body-6 muted">Two classes a week in the same dance form. Only $20 more than once a week.</p><a class="btn btn-gold button-sm" href="tel:+15878369832">Call to join</a></div>
+      <div class="fee reveal"><p class="title-3">Three times a week</p><p class="amt">$130<small> / month</small></p><p class="body-6 muted">Three classes a week in the same dance form, for students preparing for the stage.</p><a class="btn btn-ghost button-sm" href="tel:+15878369832">Call to join</a></div>
+    </div>
+    <p class="fee-note body-6 muted reveal">Prices as listed on gurukuldancestudio.com. Ask the studio about current fees for camps, workshops and wedding choreography.</p>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Beyond weekly classes</p>
+      <h2 class="heading-2">Camps, weddings and the studio itself</h2>
+    </div>
+    <div class="prog">
+      <article class="card reveal">
+        <h3 class="heading-5">Summer dance camp</h3>
+        <p class="body-3 muted">A full day of dance for kids aged 6 to 12, from mid morning to mid afternoon.</p>
+        <div class="facts body-5"><span>Ages 6 to 12</span><span>9:30 AM to 3:30 PM</span><span>2026: $249 early bird, $299 regular, plus GST</span></div>
+        <a class="btn btn-ghost button-sm" style="margin-top:24px;align-self:flex-start" href="mailto:info@gurukuldancestudio.com?subject=Summer%20camp%20dates">Ask about next summer</a>
+      </article>
+      <article class="card reveal">
+        <h3 class="heading-5">Wedding choreography</h3>
+        <p class="body-3 muted">Routines for your sangeet or reception, taught step by step at the studio until you feel ready for the big night.</p>
+                <a class="btn btn-ghost button-sm" style="margin-top:24px;align-self:flex-start" href="mailto:info@gurukuldancestudio.com?subject=Wedding%20choreography">Email about your wedding</a>
+      </article>
+      <article class="card reveal">
+        <h3 class="heading-5">Workshops and summer sessions</h3>
+        <p class="body-3 muted">Short series such as the Alfaaz workshop and the adult Kathak summer sessions, a good way to try something new.</p>
+        <div class="facts body-5"><span>Adult Kathak</span><span>Special classes</span></div>
+      </article>
+      <article class="card reveal">
+        <h3 class="heading-5">Studio rental</h3>
+        <p class="body-3 muted">Need a space to rehearse? The studio offers a winter rental special. Email for availability and rates.</p>
+        <a class="btn btn-ghost button-sm" style="margin-top:24px;align-self:flex-start" href="mailto:gdscalgary@gmail.com?subject=Studio%20rental">Email about rental</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">How to start</p>
+      <h2 class="heading-2">Start dancing in three steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">1</span><h3 class="heading-6">Pick a style and a day</h3><p class="body-6 muted">Browse the classes and the timetable below. Kids classes are for ages 5 to 12.</p></div>
+      <div class="step reveal"><span class="n">2</span><h3 class="heading-6">Call or email the studio</h3><p class="body-6 muted">Tell us the class you like and we will save your spot and answer any questions.</p></div>
+      <div class="step reveal"><span class="n">3</span><h3 class="heading-6">Come dance</h3><p class="body-6 muted">Pay the monthly fee and join your class at Unit 113, 3825 34 St NE.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" style="background:var(--s2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Schedule</p>
+      <h2 class="heading-2">Find a class that fits your week</h2>
+      <p class="body-3 muted">Sample timetable from the studio's published North West schedule. Times change by season, so call to confirm before your first class.</p>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="Class groups">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="kids" id="t-kids">Kids 5 to 12</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="adults" id="t-adults">Adults</button>
+    </div>
+    <div class="sched on reveal" id="kids" role="tabpanel" aria-labelledby="t-kids">
+      <div class="row"><span class="title-3 day">Tuesday</span><span class="body-3">Kathak</span><span class="body-5 muted">6:30 to 7:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Wednesday</span><span class="body-3">Bollywood</span><span class="body-5 muted">5:30 to 6:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Thursday</span><span class="body-3">Kathak</span><span class="body-5 muted">5:30 to 6:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Friday</span><span class="body-3">Bollywood</span><span class="body-5 muted">6:00 to 7:00 PM</span></div>
+    </div>
+    <div class="sched" id="adults" role="tabpanel" aria-labelledby="t-adults">
+      <div class="row"><span class="title-3 day">Monday</span><span class="body-3">Semi Classical</span><span class="body-5 muted">6:30 to 7:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Tuesday</span><span class="body-3">Kathak</span><span class="body-5 muted">5:30 to 6:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Wednesday</span><span class="body-3">Bollywood</span><span class="body-5 muted">6:30 to 7:30 PM and 7:30 to 8:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Thursday</span><span class="body-3">Kathak</span><span class="body-5 muted">6:30 to 7:30 PM</span></div>
+      <div class="row"><span class="title-3 day">Sunday</span><span class="body-3">12 week Kathak series</span><span class="body-5 muted">Call for time</span></div>
+    </div>
+    <div class="hours reveal">
+      <div class="card"><h3 class="heading-6">Studio hours</h3>
+        <p class="body-6 muted" style="margin-top:12px">Tuesday, Thursday, Friday: 3:00 to 8:00 PM<br>Saturday: 10:00 AM to 2:00 PM<br>Sunday: 10:00 AM to 5:00 PM</p></div>
+      <div class="card"><h3 class="heading-6">North East timetable</h3>
+        <p class="body-6 muted" style="margin-top:12px">North East class times are set separately. Call <a href="tel:+15878369832">587 836 9832</a> or email <a href="mailto:info@gurukuldancestudio.com">info@gurukuldancestudio.com</a> for this season's list.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section id="nisha">
+  <div class="wrap inst">
+    <div class="monogram reveal" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none">
+        <circle cx="100" cy="100" r="84" stroke="#6E1A36" stroke-opacity=".18" stroke-width="2"/>
+        <circle cx="100" cy="100" r="64" stroke="#F2A93B" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+        <path d="M76 132V68l48 64V68" stroke="#6E1A36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow caption-3">Meet your instructor</p>
+      <h2 class="heading-2">Nisha has taught at Gurukul for over 8 years</h2>
+      <p class="body-3 muted" style="margin-top:16px">Nisha started dancing at 8 and joined a competition team at 12. Students describe her classes as high energy, patient and full of encouragement.</p>
+      <ul class="body-3">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Diploma in classical Kathak dance</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Trained at Shaimak Davar Academy in Delhi</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Trained in Bollywood, Kathak, jazz, lyrical, hip hop and Bhangra Giddha</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Health and safety certification in Alberta</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Winner of multiple contest awards</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">In their words</p>
+      <h2 class="heading-2">What students say</h2>
+      <p class="body-3 muted">Short excerpts from testimonials on gurukuldancestudio.com and from public Google reviews.</p>
+    </div>
+    <div class="rv-grid">
+      <figure class="rv reveal"><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg></div><blockquote class="title-2"><q>Absolutely love my Bollywood dance class!</q></blockquote><figcaption class="who body-6"><span>Archana</span><span>Google review</span></figcaption></figure>
+      <figure class="rv reveal"><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg></div><blockquote class="title-2"><q>Nisha is a phenomenal dancer, choreographer and teacher.</q></blockquote><figcaption class="who body-6"><span>Emaan</span><span>Google review</span></figcaption></figure>
+      <figure class="rv reveal"><div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .5-5.5 4.5L18 21l-6-4-6 4 1.5-7L2 9.5 9 9Z"/></svg></div><blockquote class="title-2"><q>Nisha is absolutely amazing and extremely experienced.</q></blockquote><figcaption class="who body-6"><span>Sukhpreet</span><span>Google review</span></figcaption></figure>
+      <figure class="rv reveal"><blockquote class="title-2"><q>I love dancing with Nisha, she has so much energy and gives it her all every time.</q></blockquote><figcaption class="who body-6"><span>Bindi</span><span>Studio testimonial</span></figcaption></figure>
+      <figure class="rv reveal"><blockquote class="title-2"><q>HIGHLY recommend! Nisha is a dedicated trainer, always going above and beyond to keep me motivated.</q></blockquote><figcaption class="who body-6"><span>Anmol</span><span>Studio testimonial</span></figcaption></figure>
+      <figure class="rv reveal"><blockquote class="title-2"><q>The best kept fitness secret in town.</q></blockquote><figcaption class="who body-6"><span>Peeyush</span><span>Studio testimonial</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Questions</p>
+      <h2 class="heading-2">Before your first class</h2>
+    </div>
+    <div class="faq-list reveal">
+      <details><summary class="title-3">How much do classes cost?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">$75 a month for one class a week, $95 for two and $130 for three. The two and three class prices are for the same dance form. Kids and adults pay the same.</p></details>
+      <details><summary class="title-3">What ages do you teach?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Kids classes are for ages 5 to 12, summer camp is for ages 6 to 12, and there are dedicated adult classes, including Kathak, Bollywood and Semi Classical.</p></details>
+      <details><summary class="title-3">Which dance styles can I learn?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Bollywood, Bollywood Fusion, classical Kathak, Semi Classical, Bhangra and Giddha, hip hop, Zumba and Strong Nation, plus wedding choreography.</p></details>
+      <details><summary class="title-3">Where is the studio?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Unit 113, 3825 34 St NE, Calgary, AB T1Y 6Z8.</p></details>
+      <details><summary class="title-3">When is the studio open?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Tuesday, Thursday and Friday from 3:00 to 8:00 PM, Saturday from 10:00 AM to 2:00 PM and Sunday from 10:00 AM to 5:00 PM. Some evening classes run on Monday and Wednesday too, so check the timetable.</p></details>
+      <details><summary class="title-3">Can you choreograph our wedding sangeet?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Yes. Wedding choreography is one of the studio's programs. Email info@gurukuldancestudio.com with your date and group size for a plan and price.</p></details>
+      <details><summary class="title-3">Can I rent the studio?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">The studio runs a winter rental special. Email gdscalgary@gmail.com for dates and rates.</p></details>
+      <details><summary class="title-3">How do I sign up?<svg class="pl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><p class="body-3">Call 587 836 9832 or email info@gurukuldancestudio.com with the class you would like. Monthly fees can then be paid to the studio.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" style="padding-top:0">
+  <div class="wrap visit-grid">
+    <div class="visit-card reveal">
+      <p class="eyebrow caption-3">Visit</p>
+      <h2 class="heading-3">Gurukul Dance Studio</h2>
+      <ul class="vlist body-3">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Gurukul+Dance+Studio+3825+34+St+NE+Calgary" target="_blank" rel="noopener">Unit 113, 3825 34 St NE, Calgary, AB T1Y 6Z8</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+15878369832">587 836 9832</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:info@gurukuldancestudio.com">info@gurukuldancestudio.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Tue, Thu, Fri 3 to 8 PM · Sat 10 AM to 2 PM · Sun 10 AM to 5 PM</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h0"/></svg><span><a href="https://www.instagram.com/gurukuldancestudio/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/gurukuldancestudioinc" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/channel/UCECfhsjsuoKqZpfJMCdtDnA" target="_blank" rel="noopener">YouTube</a></span></li>
+      </ul>
+    </div>
+    <div class="cta-final reveal">
+      <h2 class="heading-3">Your first class is one call away</h2>
+      <p class="body-3 muted">Tell us the style you want to try and whether it is for you or your child. We will find the right class.</p>
+      <div class="hero-ctas" style="margin-top:8px">
+        <a class="btn btn-gold btn-lg button-md" href="tel:+15878369832">Call to book your first class</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:info@gurukuldancestudio.com?subject=First%20dance%20class">Email the studio</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p class="title-3">Gurukul Dance Studio</p>
+      <p class="body-6 muted" style="margin-top:4px">Unit 113, 3825 34 St NE, Calgary, AB T1Y 6Z8</p>
+    </div>
+    <div class="body-6 muted" style="max-width:520px">
+      <p>Unofficial design concept by Hassan Ali, <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official Gurukul Dance Studio website. Facts are taken from the studio's public website and listings; the mark is our own drawing.</p>
+      <div class="foot-links" style="margin-top:8px"><a href="#top">Back to top</a><a href="https://gurukuldancestudio.com/">Current studio website</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // reveals
+  var rv=[].slice.call(document.querySelectorAll('.reveal'));
+  if(!('IntersectionObserver' in window)){ rv.forEach(function(el){el.classList.add('in');}); }
+  else{
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  }
+  // tagline words
+  var tg=document.getElementById('tagline');
+  var parts=[];
+  [].slice.call(tg.childNodes).forEach(function(n){
+    var gold=n.nodeType===1;
+    (n.textContent||'').split(/(\s+)/).forEach(function(t){ if(!t) return; if(/^\s+$/.test(t)){parts.push(document.createTextNode(t));} else { var s=document.createElement('span'); s.className='w'+(gold?' gold':''); s.textContent=t; parts.push(s);} });
+  });
+  tg.textContent=''; parts.forEach(function(p){tg.appendChild(p);});
+  var words=[].slice.call(tg.querySelectorAll('.w'));
+  if(reduce||!('IntersectionObserver' in window)){ words.forEach(function(w){w.classList.add('on');}); }
+  else{
+    var wo=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); wo.unobserve(e.target);} }); },{rootMargin:'0px 0px -38% 0px'});
+    words.forEach(function(w){wo.observe(w);});
+  }
+  // menu
+  var btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  var items=[].slice.call(panel.querySelectorAll('li'));
+  function setMenu(open){
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.classList.toggle('open',open);
+    panel.setAttribute('aria-hidden',open?'false':'true');
+    items.forEach(function(li,i){ li.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms'; });
+    document.body.style.overflow=open?'hidden':'';
+  }
+  btn.addEventListener('click',function(){ setMenu(btn.getAttribute('aria-expanded')!=='true'); });
+  panel.addEventListener('click',function(e){ if(e.target.tagName==='A') setMenu(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){ t.addEventListener('click',function(){
+    tabs.forEach(function(x){ x.setAttribute('aria-selected', x===t?'true':'false'); document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on', x===t); });
+    var p=document.getElementById(t.getAttribute('aria-controls')); p.classList.add('in');
+  });});
+  // current nav item
+  var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a,i){ a.classList.toggle('cur', secs[i]===e.target); }); } }); },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){ if(s) so.observe(s); });
+    var hero=document.querySelector('.hero'); if(hero) so.observe(hero);
+  }
+})();
+</script>
+</body>
+</html>
