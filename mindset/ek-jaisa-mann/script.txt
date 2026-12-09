@@ -1,0 +1,14 @@
+h1 [N] One win makes you cocky? Then one loss will make you quit.
+n2 [N] Machiavelli traced it... in two powers.
+n3 [N] Rome, after Cannae. Hannibal had crushed them. Rome won't beg for peace... it arms even old men and slaves, and fights on.
+n4 [N] Venice, 1509. It thought its luck was talent. One half-defeat... and in four days, it's begging the Pope.
+n5 [N] Rome took the harder blow... and stood. Livy has the Roman leader Camillus say:
+q1 [Q] "My courage came not with my dictatorship nor went with my exile."
+n6 [N] Machiavelli's lesson:
+q2 [Q] "…a great man is constantly the same through all vicissitudes of Fortune…"
+n7 [N] The twist? The fall starts in the win... when you credit yourself with strengths you never built.
+n8 [N] A striker scores twice... and skips practice. Then misses one penalty... and wants to quit.
+n9 [N] His fix: train on the calm days... so the hard day finds you ready.
+n10 [N] Today, before you check any score... marks, sales, likes... do your usual work first.
+n11 [N] Which score decides your mood? Tell me below.
+n12 [N] Follow Awazzzz... same mind, every morning.

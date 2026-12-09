@@ -1,0 +1,196 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.12
+},
+{
+"id": "sc2",
+"start": 3.12,
+"lines": [
+"n2"
+],
+"dur": 2.485
+},
+{
+"id": "sc3",
+"start": 5.605,
+"lines": [
+"n3"
+],
+"dur": 7.068
+},
+{
+"id": "sc4",
+"start": 12.673,
+"lines": [
+"n4"
+],
+"dur": 6.51
+},
+{
+"id": "sc5",
+"start": 19.183,
+"lines": [
+"n5"
+],
+"dur": 4.483
+},
+{
+"id": "sc6",
+"start": 23.666,
+"lines": [
+"q1"
+],
+"dur": 3.634
+},
+{
+"id": "sc7",
+"start": 27.3,
+"lines": [
+"n6",
+"q2"
+],
+"dur": 5.249
+},
+{
+"id": "sc8",
+"start": 32.549,
+"lines": [
+"n7"
+],
+"dur": 4.478
+},
+{
+"id": "sc9",
+"start": 37.027,
+"lines": [
+"n8"
+],
+"dur": 5.203
+},
+{
+"id": "sc10",
+"start": 42.23,
+"lines": [
+"n9"
+],
+"dur": 3.789
+},
+{
+"id": "sc11",
+"start": 46.019,
+"lines": [
+"n10"
+],
+"dur": 5.089
+},
+{
+"id": "sc12",
+"start": 51.108,
+"lines": [
+"n11"
+],
+"dur": 2.519
+},
+{
+"id": "sc13",
+"start": 53.627,
+"lines": [
+"n12"
+],
+"dur": 3.101
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.88,
+"kind": "N",
+"cap": "One win makes you cocky? Then one loss will make you quit."
+},
+"n2": {
+"start": 3.18,
+"dur": 2.235,
+"kind": "N",
+"cap": "Machiavelli traced it... in two powers."
+},
+"n3": {
+"start": 5.665,
+"dur": 6.768,
+"kind": "N",
+"cap": "Rome, after Cannae. Hannibal had crushed them. Rome won't beg for peace... it arms even old men and slaves, and fights on."
+},
+"n4": {
+"start": 12.733,
+"dur": 6.21,
+"kind": "N",
+"cap": "Venice, 1509. It thought its luck was talent. One half-defeat... and in four days, it's begging the Pope."
+},
+"n5": {
+"start": 19.243,
+"dur": 4.183,
+"kind": "N",
+"cap": "Rome took the harder blow... and stood. Livy has the Roman leader Camillus say:"
+},
+"q1": {
+"start": 23.726,
+"dur": 3.384,
+"kind": "Q",
+"cap": "\"My courage came not with my dictatorship nor went with my exile.\""
+},
+"n6": {
+"start": 27.36,
+"dur": 1.24,
+"kind": "N",
+"cap": "Machiavelli's lesson:"
+},
+"q2": {
+"start": 28.75,
+"dur": 3.509,
+"kind": "Q",
+"cap": "\"\u2026a great man is constantly the same through all vicissitudes of Fortune\u2026\""
+},
+"n7": {
+"start": 32.609,
+"dur": 4.228,
+"kind": "N",
+"cap": "The twist? The fall starts in the win... when you credit yourself with strengths you never built."
+},
+"n8": {
+"start": 37.087,
+"dur": 4.953,
+"kind": "N",
+"cap": "A striker scores twice... and skips practice. Then misses one penalty... and wants to quit."
+},
+"n9": {
+"start": 42.29,
+"dur": 3.539,
+"kind": "N",
+"cap": "His fix: train on the calm days... so the hard day finds you ready."
+},
+"n10": {
+"start": 46.079,
+"dur": 4.839,
+"kind": "N",
+"cap": "Today, before you check any score... marks, sales, likes... do your usual work first."
+},
+"n11": {
+"start": 51.168,
+"dur": 2.269,
+"kind": "N",
+"cap": "Which score decides your mood? Tell me below."
+},
+"n12": {
+"start": 53.687,
+"dur": 2.541,
+"kind": "N",
+"cap": "Follow Awazzzz... same mind, every morning."
+}
+},
+"total": 56.728
+}

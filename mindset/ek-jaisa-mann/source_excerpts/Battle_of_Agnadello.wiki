@@ -1,0 +1,68 @@
+{{Short description|1509 battle, League of Cambrai versus Venice}}
+{{Infobox military conflict
+| image       = Bataille d'Agnadel.jpg
+| image_size  = 270
+| caption     = ''Battle of Agnadel, 14th May 1509'', painting by [[Pierre-Jules Jollivet]]
+| part_of     = the [[War of the League of Cambrai]]
+| conflict    = Battle of Agnadello
+| date        = 14 May 1509
+| location    = Near Agnadello, between [[Milan]] and [[Bergamo]], present-day [[Italy]]
+| result      = French victory
+| combatant1  = [[Kingdom of France]]
+| combatant2  = [[Republic of Venice]]
+| commander1  = [[Louis XII of France|Louis XII]]<br>[[Charles II d'Amboise]]
+| commander2  = [[Bartolomeo d'Alviano]]{{POW}}
+| strength1   = 30,000
+| strength2   = 8,000
+| casualties1 = 
+| casualties2 = 4,000+
+}}
+{{Campaignbox War of the League of Cambrai}}
+
+The '''Battle of Agnadello''', also known as '''Vailà''', was fought on 14 May 1509 between the army of King [[Louis XII|Louis XII of France]] and the Venetian rear-guard elements commanded by [[Bartolomeo d'Alviano]]. After a three hour struggle, and after Bartolomeo found himself abandoned by a part of his army, the Venetians were defeated with losses in excess of 4,000 men. Louis then occupied the rest of Lombardy.
+
+It was one of the most significant engagements of the [[War of the League of Cambrai]] and a pivotal episode in the broader context of the [[Italian Wars]], with [[Niccolò Machiavelli|Machiavelli]] describing it as Venice losing in a single day the territorial gains of eight centuries.
+
+==Background==
+On 15 April 1509, a French army under the command of [[Louis XII of France|Louis XII]] left [[Milan]] and invaded [[Republic of Venice|Venetian]] territory.{{sfn|Tucker|2010|p=479}}  To oppose its advance, Venice had massed a [[mercenary]] army near Bergamo, jointly commanded by the [[Orsini family|Orsini]] cousins, [[Bartolomeo d'Alviano]] and [[Niccolò di Pitigliano]]. The Orsini had orders to avoid a direct confrontation with the advancing French, and spent the next several weeks engaged in light [[skirmish]]ing.
+
+By 9 May, however, Louis had crossed the [[Adda River]] at [[Cassano d'Adda]].{{sfn|Mallett|Shaw|2012|p=89}} Alviano and Pitigliano, encamped around the town of [[Treviglio]], disagreed on how to deal with Louis, since Alviano wanted to attack the French in defiance of his orders; they finally decided to move south towards the [[Po River]] in search of better positions.
+
+==Battle==
+On 14 May, as the Venetian army moved south, Alviano's rearguard, commanded by [[Pietro_Monte|Piero del Monte]] and Saccoccio da Spoleto, was attacked by a French detachment under [[Charles II d'Amboise]], who had massed his troops around the village of [[Agnadello]].{{sfn|Mallett|Shaw|2012|p=89}} Alviano, who was at Pandino, hurried back to position his forces,{{sfn|Mallett|Shaw|2012|p=89}} numbering around eight thousand, on a ridge overlooking some vineyards.{{sfn|Tucker|2010|p=479}} Charles attempted to attack, first with cavalry and then with [[Swiss mercenaries|Swiss]] [[pikemen]].{{sfn|Tucker|2010|p=479}} However, the French army, forced to march up a hillside crossed with irrigation ditches, which were soon filled with mud from the pouring rain, were unable to breach the Venetian lines.{{sfn|Tucker|2010|p=479}}
+
+Pitigliano had been moving ahead of Alviano, and was several miles away when the French began their attack.{{sfn|Tucker|2010|p=479}} In reply to Alviano's request for help, he sent a note suggesting that a pitched battle should be avoided, and continued his march south.{{sfn|Tucker|2010|p=479}}
+
+Meanwhile, Louis, with the remainder of the French army, had reached Agnadello. The French, now numbering 30,000 men, surrounded Alviano on three sides and proceeded to destroy his forces over the next three hours.{{sfn|Tucker|2010|p=479}} The Venetian cavalry charged the center of the French army to relieve the pressure on the infantry. Despite being initially successful, the Venetian cavalry was soon outnumbered and surrounded; when Alviano himself was wounded and captured,{{sfn|Tucker|2010|p=479}} the formation collapsed and the Venetian forces were defeated.{{sfn|Thevet|2010|p=61}} Of Alviano's command, more than four thousand were killed, including his commanders Spoleto and del Monte, and 30 pieces of artillery were captured.{{sfn|Mallett|Shaw|2012|p=90}}
+
+==Aftermath==
+Although Pitigliano had avoided engaging the French directly, news of the battle reached him by that evening, and the majority of his forces had deserted by morning.{{sfn|Tucker|2010|p=479}} Faced with the continued advance of the French army, he hurriedly retreated towards [[Treviso]] and [[Venice]].{{sfn|Tucker|2010|p=479}} Louis then proceeded to occupy the remainder of Lombardy.{{sfn|Tucker|2010|p=479}} 
+
+The battle is mentioned in [[Machiavelli]]'s ''[[The Prince]]'', noting that in one day, the Venetians "lost what it had taken them eight hundred years' exertion to conquer."{{sfn|Machiavelli|2003|p=77}}
+
+The economic historian, Niall Ferguson suggests that the collapse of the Venetian ''monte nuovo'' bonds from 102 percent of their face value to 40 percent was a direct consequence of the Venetians' defeat at Agnadello.{{sfn|Ferguson|2009|p=74}}
+
+==References==
+{{reflist}}
+
+==Sources==
+*{{cite book |last=Ferguson |first=Niall |title=The Ascent of Money: A Financial History of the World |publisher=Penguin Books |year=2009 |isbn=978-0143116172 }}
+*{{cite book |last=Machiavelli |first=Niccolò |title=The Prince |translator-first=Rufus |translator-last=Goodwin |year=2003 |publisher=Dante University Press |isbn=0-937832-38-3}}
+*{{cite book |first1=Michael |last1=Mallett |first2=Christine |last2=Shaw |title=The Italian Wars: 1494–1559 |publisher=Pearson Education Limited |year=2012 |isbn=978-0-582-05758-6 }}
+*{{cite book |first=André |last=Thevet |title=Portraits from the French Renaissance and the Wars of Religion |translator-first=Edward |translator-last=Benson |editor-first=Roger |editor-last=Schlesinger |publisher=Truman University Press |year=2010 |isbn=978-1931112987 }}
+*{{cite encyclopedia |title=Southern Europe: Italy: War of the League of Cambrai: Battle of Agnadello |encyclopedia=A Global Chronology of Conflict: From the Ancient World to the Modern Middle East |volume=II: 1500-1774 |editor-first=Spencer C. |editor-last=Tucker |editor-link=Spencer C. Tucker|publisher=ABC-CLIO |year=2010 |isbn=978-1-85109-667-1 }}
+
+==External links==
+* [http://www.boglewood.com/timeline/agnadello.html The Battle of Agnadello]
+
+{{coord|45.4500|N|9.5667|E|source:wikidata|display=title}}
+{{Use dmy dates|date=March 2017}}
+
+[[Category:1509 in Italy]]
+[[Category:Battles involving France|Agnadello 1509]]
+[[Category:Battles of the War of the League of Cambrai|Agnadello 1509]]
+[[Category:Battles involving the Republic of Venice|Agnadello 1509]]
+[[Category:Military history of Lombardy|Agnadello 1509]]
+[[Category:1509 conflicts|Agnadello]]
+[[Category:France–Republic of Venice relations]]
+[[Category:Louis XII]]
