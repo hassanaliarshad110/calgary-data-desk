@@ -39,7 +39,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · YouTube: [film](https://www.youtube.com/watch?v=RhzW3hPqDYA) / [Short](https://www.youtube.com/shorts/GGy627erZYg)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
-- [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: Short (scheduled 12:30, not published yet), film (scheduled 17:30, not published yet) · Facebook: reel (scheduled 12:30, not published yet)
+- [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
 
 ## Calgary Fun Facts
 
@@ -93,6 +93,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
 - [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · YouTube: [Short](https://www.youtube.com/shorts/mo6xYDQecAs) · Facebook: [reel](https://facebook.com/reel/1183704860858655)
+- [ ] 2026-12-09 · Calgary Budget Deadline: What It Means for Your Property Tax · YouTube: [Short] (scheduled Dec 10 11:00, not published yet) · Instagram: [reel] (scheduled Dec 9 15:00, not published yet) · no Facebook (fails the 0d topic test)
 
 - [ ] 2026-11-09 · Calgary's 2027 budget: what the preliminary numbers say · YouTube: [Short](https://www.youtube.com/shorts/JHlV0Ik29jU) · Facebook: [reel](https://facebook.com/reel/1777468610218016)
 - [ ] 2026-11-11 · Calgary's proposed budget: what it means for a typical home · YouTube: [Short](https://www.youtube.com/shorts/T1V7weO-uj4) · Facebook: [reel](https://facebook.com/reel/2351127165426353)
@@ -136,7 +137,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · (scheduled, not published yet: 11:00, Metricool 460850299)
+- [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
 - [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)
 - [ ] 2026-12-06 · On this day in Calgary, 1907: a paper reported Calgary's deal for government phones · Facebook: [reel](https://facebook.com/reel/1182737134505634) · Instagram: [reel](https://www.instagram.com/reel/DgnXDf-Ktk2/)

@@ -9255,8 +9255,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-09T11:00 America/Edmonton",
-    "status": "PENDING",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/977431198559453",
+     "instagram": "https://www.instagram.com/reel/DgvFV5EI1Mg/"
+    },
+    "confirmed": "2026-12-09 (CIVIC run)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot (created 07:31). Today's other posts: 09:30 Origins film (YouTube only); 16:00 Lost Capital Part 3 drafts (stopped series, left as drafts)."
@@ -9359,9 +9364,13 @@
     ],
     "file": "calgary-tower-husky-tower-short.mp4",
     "publish_at": "2026-12-09T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1535862275268855"
+    },
+    "confirmed": "2026-12-09 (CIVIC run)"
    },
    {
     "metricool_id": 461204041,
@@ -9372,9 +9381,13 @@
     ],
     "file": "calgary-tower-husky-tower-short.mp4",
     "publish_at": "2026-12-09T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgvOsSThzU_/"
+    },
+    "confirmed": "2026-12-09 (CIVIC run)"
    },
    {
     "metricool_id": 461204065,
@@ -9385,8 +9398,12 @@
     ],
     "file": "calgary-tower-husky-tower-short.mp4",
     "publish_at": "2026-12-09T12:30 America/Edmonton",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/vKdHzSAZVG0"
+    },
+    "confirmed": "2026-12-09 (CIVIC run)"
    },
    {
     "metricool_id": 461214931,
@@ -9402,5 +9419,99 @@
    }
   ],
   "youtube_count_today": "4 on Dec 9 (09:30 Origins film, 10:00 Origins Part 1 Short, 12:30 this Short, 17:30 this film)"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary's budget has a Thursday-night deadline",
+  "topic_used": "News explained: CFO Les Tochor told council Mon Dec 7, 2026 the 2027-2030 budget must be approved by 11:59 p.m. Thu Dec 10 so new transit and recreation rates are ready for January (missing it puts roughly $2.3-2.4M of 2027 revenue at risk); by Monday night just over 30 amendments decided with dozens to go; proposed 2027 property tax increase trimmed from 15% to 14.93%; Mayor Farkas: council may have to vote on the budget as it stands.",
+  "changed_from_calendar": null,
+  "why_this_story": "Most-talked-about Calgary story of the past 48 h: council's budget deadline (CBC Dec 8, Calgary Herald Dec 8, Global Dec 7, The Sprawl Dec 9; we published it in Calgary News on Dec 8). Materially new since the Dec 2 budget video (police/fire asks): the hard deadline, the amendment backlog and the mayor's 'vote as it stands' warning. Passed over: water restrictions (fourth update in two weeks; expected to lift by the weekend), chinook wind warning (moments watch), landfill-fire bill (one source, court matter).",
+  "facebook_topic_test": "FAIL (budget/council process story, PLAYBOOK 0d.1): posted to Instagram + YouTube only, no Facebook.",
+  "central_figure": "Budget deadline 11:59 p.m. Thu Dec 10, 2026 (CFO Les Tochor to council, Mon Dec 7; CBC News, Calgary Herald)",
+  "sources": [
+   "https://ca.news.yahoo.com/calgary-budget-talks-drag-thursday-130434452.html",
+   "https://ca.news.yahoo.com/end-runway-calgary-council-budget-195121328.html",
+   "https://globalnews.ca/news/12182583/proposed-tax-increase-sits-at-14-93-as-calgary-city-council-continues-marathon-debate/",
+   "https://www.sprawlcalgary.com/city-council-budget-2027-2030"
+  ],
+  "length_s": 41.02,
+  "video_path": "studio-videos/2026-12-09-CIVIC/calgary-budget-deadline-thursday.mp4",
+  "thumbnail": "studio-videos/2026-12-09-CIVIC/calgary-budget-deadline-thursday-thumb.jpg",
+  "package": "packages/2026-12-09-CIVIC-calgary-budget-deadline-thursday.md",
+  "scene": "production/2026-12-09-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (real-map dive and pin on City Hall, date/VERIFIED/attribution chips, amendment board, fork + mayor's quote card) + Storyteller frame-0 drone dive with a gold deadline clock + Data Explainer counter slams ($2M+, 15% to 14.93%)",
+  "link": "https://calgaryinsight.ca/news/2026-12-08-calgary-council-faces-an-11-59-p-m-thursday-deadline-to-finish-its-fou/?utm_source=instagram&utm_medium=social&utm_campaign=calgary-budget-deadline-thursday",
+  "link_check": "Not fetched: WebFetch of calgaryinsight.ca timed out on the unattended run's permission gate (PROVENANCE_REQUIRED), as in earlier runs. Page confirmed from the source: the story is in news/days/2026-12-08.json on the news branch (index updated Dec 8 23:41 UTC) and the Website workflow on main completed successfully Dec 9 11:10 UTC.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-CIVIC.md",
+   "note": "R1: quote shortened without ellipsis + 'four-year' in caption; R2: caption first line could read as a tax-payment deadline; R3 APPROVED, all 9 PASS, no flags."
+  },
+  "narration": {
+   "lines": 7,
+   "durs": [
+    4.224,
+    6.001,
+    7.505,
+    5.099,
+    5.985,
+    4.757,
+    4.24
+   ],
+   "asr_mean_acc": 0.979,
+   "asr_check": [
+    4
+   ],
+   "asr_check_note": "line 4 'check' is a number-format artefact: heard '14.93 percent' for 'fourteen point nine three per cent' (correct); line 2 heard '$2 million' for 'two million dollars' (correct)",
+   "pauses_closed": [
+    1,
+    2,
+    4
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Calgary": "checked list",
+    "City's": "heard 'city's' (correct)"
+   }
+  },
+  "qc": {
+   "stills": "frames 0.0/0.5/1.0/1.5 s and every scene checked; fixed: chips, labels and quote card moved above the caption band (captions sit at y 1215-1420), 'WHY IT MATTERS' title overlap with the calendar card, counter replaced by a slam (a count-up briefly showed $1.9M, not an audited figure), S4 label/chip overlap, follow pill placed under the S3 title",
+   "final": "contact sheet checked; 41.02 s, 1080x1920, 30 fps, 6.6 MB, -14.5 LUFS, hook word on screen at frame 0, no end card; captions = approved narration word for word",
+   "scores": "all 2 except ending 1 (closing question to last frame about 4.8 s vs 4 s target; the closing line itself is 4.24 s); no 0"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 461376964,
+    "uuid": "3440129295353660328",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3440129295353660328",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-09T15:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "time_note": "Fixed CIVIC time 15:00; 60+ min from today's other posts (12:30 flagship, 17:30 flagship film, 18:30 fun fact; the 16:00 Lost Capital Part 3 items are drafts and must stay unposted)."
+   },
+   {
+    "metricool_id": 461377099,
+    "uuid": "-1011964560576658782",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1011964560576658782",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-10T11:00 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "youtube_deferred": true,
+    "youtube_count_note": "YouTube posts in the 24 h around today 15:00 were already 8 (Dec 8 16:00 Lost Capital Part 2, Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short), so the YouTube copy moved to the next slot under the cap: Thu Dec 10 11:00 (still before the 11:59 p.m. deadline). Dec 10 YouTube so far: 10:00 x2 + this = 3."
+   }
+  ]
  }
 ]
