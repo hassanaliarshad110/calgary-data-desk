@@ -1101,3 +1101,61 @@ export function woodenCasket({ w = 4.2, d = 2.6, h = 1.7, seed = 53, cloth = '#1
   const cl = new THREE.Mesh(new THREE.BoxGeometry(w * .96, .12, d * .9), new THREE.MeshStandardMaterial({ color: cloth, roughness: .85 })); cl.position.y = h + .16; g.add(cl);
   const a = new THREE.Object3D(); a.position.y = h + 1.2; g.add(a); g.userData.anchor = a; return g;
 }
+
+// ---------- ep54 (Bibi Fatima Masuma, Qom): camel, howdah, tent ----------
+// stylised camel, featureless, built from primitives (body, hump, S-neck, head, four legs). Faces -z. h = shoulder height.
+// userData.walk(ph) swings the legs and bobs the neck (call with t * speed); userData.saddleY = top of the hump (seat for a howdah).
+export function camel({ h = 2.1, col = '#6a4a2c', mat = null } = {}) {
+  const g = new THREE.Group(); const m = mat || new THREE.MeshStandardMaterial({ color: col, roughness: .95 });
+  const body = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), m); body.scale.set(h * .25, h * .2, h * .5); body.position.y = h * 1.0; g.add(body);
+  const hump = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); hump.scale.set(h * .2, h * .26, h * .26); hump.position.set(0, h * 1.12, h * .02); g.add(hump);
+  const neckG = new THREE.Group(); neckG.position.set(0, h * 1.02, -h * .46); g.add(neckG);
+  const nc = new THREE.CatmullRomCurve3([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, -h * .05, -h * .22), new THREE.Vector3(0, h * .18, -h * .38), new THREE.Vector3(0, h * .48, -h * .42)]);
+  neckG.add(new THREE.Mesh(new THREE.TubeGeometry(nc, 20, h * .085, 10, false), m));
+  const head = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), m); head.scale.set(h * .07, h * .075, h * .15); head.position.set(0, h * .52, -h * .5); neckG.add(head);
+  [-1, 1].forEach(s => { const e = new THREE.Mesh(new THREE.ConeGeometry(h * .014, h * .035, 6), m); e.position.set(s * h * .045, h * .585, -h * .45); neckG.add(e); });
+  const legs = []; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz], i) => { const lg = new THREE.Group(); lg.position.set(sx * h * .14, h * .92, sz * h * .36);
+    const up = new THREE.Mesh(new THREE.CylinderGeometry(h * .075, h * .055, h * .5, 8).translate(0, -h * .25, 0), m); lg.add(up);
+    const lo = new THREE.Group(); lo.position.y = -h * .5; lo.add(new THREE.Mesh(new THREE.CylinderGeometry(h * .05, h * .042, h * .42, 8).translate(0, -h * .21, 0), m));
+    const foot = new THREE.Mesh(new THREE.CylinderGeometry(h * .055, h * .06, h * .04, 10), m); foot.position.y = -h * .42; lo.add(foot); lg.add(lo); g.add(lg); legs.push({ lg, lo, ph: [0, Math.PI, Math.PI, 0][i] }); });
+  const tail = new THREE.Mesh(new THREE.CylinderGeometry(h * .015, h * .01, h * .35, 5).translate(0, -h * .17, 0), m); tail.position.set(0, h * 1.05, h * .5); tail.rotation.x = .25; g.add(tail);
+  g.userData.saddleY = h * 1.3;
+  g.userData.walk = ph => { legs.forEach(L => { const a = Math.sin(ph + L.ph); L.lg.rotation.x = a * .32; L.lo.rotation.x = Math.max(0, -Math.cos(ph + L.ph)) * .5; });
+    neckG.rotation.x = Math.sin(ph * 2) * .05; body.position.y = h * 1.0 + Math.abs(Math.sin(ph)) * h * .02; };
+  return g;
+}
+// covered litter (howdah / kajawa) for a camel's back: wooden base, curtained frame, rounded cloth canopy, gold trim.
+// The person inside is NEVER shown: userData.glow(u) lights a soft holy glow from within (curtains translucent at the seams). Origin = base centre.
+export function howdah({ w = 1.1, d = 1.4, h = 1.25, cloth = '#1d5a3a', trim = '#d8a848' } = {}) {
+  const g = new THREE.Group(); const wood = MAT.wood(); const gold = new THREE.MeshStandardMaterial({ color: trim, metalness: .9, roughness: .3, emissive: '#3a2400', emissiveIntensity: .4 });
+  const cm = new THREE.MeshStandardMaterial({ color: cloth, roughness: .85, side: THREE.DoubleSide, emissive: cloth, emissiveIntensity: .05 });
+  const base = new THREE.Mesh(new THREE.BoxGeometry(w, .14, d), wood); base.position.y = .07; g.add(base);
+  const walls = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 4, 1, true).rotateY(Math.PI / 4), cm); walls.scale.set(w * .7, h * .62, d * .7); walls.position.y = .14 + h * .31; g.add(walls);
+  const roof = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), cm); roof.scale.set(w * .56, h * .45, d * .56); roof.position.y = .14 + h * .62; g.add(roof);
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const p = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, h * .66, 6), gold); p.position.set(sx * w * .48, .14 + h * .33, sz * d * .48); g.add(p); });
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(1, .03, 6, 32), gold); rim.scale.set(w * .56, d * .56, 1); rim.rotation.x = Math.PI / 2; rim.position.y = .14 + h * .62; g.add(rim);
+  const fin = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), gold); fin.position.y = .14 + h * 1.08; g.add(fin);
+  const seamM = new THREE.MeshBasicMaterial({ color: '#fff2c8', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
+  [[0, d * .5 + .01, 0], [0, -d * .5 - .01, Math.PI], [w * .5 + .01, 0, Math.PI / 2], [-w * .5 - .01, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const s = new THREE.Mesh(new THREE.PlaneGeometry(.07, h * .58), seamM); s.position.set(x, .14 + h * .31, z); s.rotation.y = ry; g.add(s); });
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,244,214,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); glow.scale.set(w * 2.6, h * 2.4, 1); glow.position.y = .14 + h * .5; g.add(glow);
+  const L = new THREE.PointLight('#fff0c8', 0, 9, 1.6); L.position.y = h * .6; g.add(L);
+  g.userData.glow = (u, t = 0) => { const k = u * (.9 + .1 * Math.sin(t * 2.3)); glow.material.opacity = .55 * k; seamM.opacity = .9 * k; L.intensity = 8 * k; cm.emissiveIntensity = .05 + .35 * k; };
+  return g;
+}
+// desert tent (black goat-hair style): ridge tent on poles with guy ropes; open front (-z) with a warm glow inside. userData.glow(u).
+export function tent({ w = 6, d = 4, h = 2.6, col = '#2a2018', seed = 54 } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: col, roughness: 1, side: THREE.DoubleSide });
+  const shape = new THREE.BufferGeometry(); const hw = w / 2, hd = d / 2;
+  const v = [-hw, 0, -hd, -hw, h, 0, -hw, 0, hd, hw, 0, -hd, hw, h, 0, hw, 0, hd]; // two gable triangles' corners
+  shape.setAttribute('position', new THREE.Float32BufferAttribute([
+    -hw, 0, hd, hw, 0, hd, hw, h, 0, -hw, 0, hd, hw, h, 0, -hw, h, 0,   // back slope (+z)
+    -hw, 0, -hd * .2, -hw, h, 0, hw, h, 0, -hw, 0, -hd * .2, hw, h, 0, hw, 0, -hd * .2,   // short front awning slope (open front)
+    hw, 0, hd, hw, 0, -hd * .2, hw, h, 0, -hw, 0, hd, -hw, h, 0, -hw, 0, -hd * .2], 3)); shape.computeVertexNormals();
+  g.add(new THREE.Mesh(shape, m));
+  const pm = MAT.wood(); [-hw, 0, hw].forEach(x => { const p = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, h, 6), pm); p.position.set(x, h / 2, 0); g.add(p); });
+  const rug = new THREE.Mesh(new THREE.PlaneGeometry(w * .8, d * .6), new THREE.MeshStandardMaterial({ color: '#7a1e1e', roughness: 1 })); rug.rotation.x = -Math.PI / 2; rug.position.set(0, .02, hd * .3); g.add(rug);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,214,150,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); glow.scale.set(w * .9, h * 1.2, 1); glow.position.set(0, h * .45, hd * .1); g.add(glow);
+  const L = new THREE.PointLight('#ffc47a', 0, 12, 1.6); L.position.set(0, h * .5, 0); g.add(L);
+  g.userData.glow = u => { glow.material.opacity = .6 * u; L.intensity = 10 * u; };
+  return g;
+}
