@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-09",
+ "published_at": "2026-12-09T23:35:54Z",
+ "articles": [
+  {
+   "title": "Council trims proposed 2027 tax increase to about 13 per cent as budget amendments continue",
+   "dek": "With a Thursday night deadline, council worked through dozens of amendments on Wednesday and moved confidential staffing items to a closed-door session.",
+   "section": "City Hall",
+   "updated_from": "2026-12-08-calgary-council-faces-an-11-59-p-m-thursday-deadline-to-finish-its-fou",
+   "body": [
+    "Calgary city council spent Wednesday, Dec. 9, voting on amendments to the city's 2027-30 budget, and by about 4 p.m. had brought the proposed 2027 property tax increase down from 15 per cent to 12.97 per cent [1]. Council had dealt with roughly 60 of more than 100 amendments by that point [1].",
+    "The budget must be approved by 11:59 p.m. on Thursday, Dec. 10, the city's chief financial officer, Les Tochor, told council earlier in the week, so that 2027 fee increases and the 2027 tax instalment plan can take effect [3]. Council added a day to what had been a three-week process [2].",
+    "According to the Calgary Herald, the city's chief financial officer told council that the provincial education tax freeze and a decline in assessed property values could bring the increase on tax bills as low as 5.5 per cent [1]. Each percentage point of the property tax bill is worth $25.6 million [1].",
+    "Among Wednesday's decisions, an amendment from Ward 10 Coun. Andre Chabot to take $25.1 million from the operating budget for Calgary Transit's low-income transit pass, drawing instead on the parking capital reserve in 2027 and returning it to the base operating budget in 2028, failed at first and then passed 13-2 on reconsideration [1]. A proposal from Ward 11 Coun. Rob Ward to remove $10 million from the chief housing office's land-acquisition budget passed 8-7, with Mayor Jeromy Farkas voting in favour [1]. A proposal from Ward 14 Coun. Landon Johnston to cut $18 million for the Indigenous housing strategy failed 4-11, and his proposal to end city operating grants to Vibrant Communities Calgary, Platform Calgary and Contemporary Calgary also failed [1].",
+    "Earlier in the day, Farkas ruled that amendments grouped as confidential, which concern sensitive staffing matters, would go to the Dec. 10 meeting to be discussed in camera [2]. Several councillors objected, though the question was not put to a formal vote [2]. Ward 13 Coun. Dan McLean called it a \"really, really terrible precedent\" [2]. Jennifer Kapala, the city's general manager of people and corporate services, told council that some staff had learned on the council floor that their positions were affected [2].",
+    "Council is scheduled to continue its budget deliberations on Thursday [2][3]."
+   ],
+   "key_facts": [
+    "Proposed 2027 property tax increase cut from 15% to 12.97% by mid-afternoon Wednesday",
+    "Each point of tax equals $25.6 million",
+    "Budget must pass by 11:59 p.m. Thursday, Dec. 10",
+    "Confidential staffing amendments moved to Thursday's closed-door session"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Transit",
+    "Housing"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "location": {
+    "lat": 51.0453,
+    "lon": -114.0577,
+    "label": "Calgary Municipal Building"
+   },
+   "charts": [
+    {
+     "title": "Proposed 2027 property tax increase",
+     "kind": "bar",
+     "labels": [
+      "Original proposal",
+      "After about 60 amendments (Dec. 9)"
+     ],
+     "series": [
+      {
+       "name": "Increase",
+       "values": [
+        15,
+        12.97
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Council votes on flurry of budget amendments",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/council-votes-flurry-budget-amendments-222439344.html",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "'Terrible precedent': Calgary councillors push back on closed-door budget talks",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/09/terrible-precedent-calgary-councillors-push-back-on-closed-door-budget-talks/",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Today in Calgary: Council on tight budget deadline",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/today-calgary-council-tight-budget-131628197.html",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-09-council-trims-proposed-2027-tax-increase-to-about-13-per-cent-as-budge",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T23:35:54Z",
+   "words": 374
+  },
+  {
+   "title": "Calgary expected to get a centre where police can take intoxicated people",
+   "dek": "Police Chief Katie McLellan says the province is expected to announce the facility on Thursday, modelled on a centre already running in Edmonton.",
+   "section": "Public safety",
+   "body": [
+    "Calgary is expected to get a facility where police can take people who are publicly intoxicated or in a mental health crisis, Calgary Police Chief Katie McLellan said in a year-end interview with CBC Radio's Calgary Eyeopener [1]. The provincial government is expected to announce the centre on Thursday, Dec. 10 [1].",
+    "No location, opening date or cost has been made public [1].",
+    "A similar centre already operates in Edmonton. The Edmonton Police Service opened an Integrated Stabilization Centre run with Recovery Alberta and staffed by social workers, recovery coaches and clinicians [1]. It has 10 beds and admitted 559 people between Aug. 28 and Nov. 30, of whom 86 went on to the Alberta Recovery Centre or a hospital [1]. Edmonton police use the Gaming, Liquor and Cannabis Act to hold intoxicated people for up to a day [1].",
+    "In Calgary, police enforcement blitzes have led to arrests, warrants being carried out and referrals to social services, but McLellan said privacy laws mean police do not know whether people follow through on those referrals [1].",
+    "Dr. Monty Ghosh, an addictions specialist and assistant professor at the University of Calgary, questioned what happens to people after they leave such a facility and said he has not seen data showing that these centres work [1].",
+    "The details of Calgary's facility, including who will run it, are not yet confirmed and are expected with the provincial announcement [1]."
+   ],
+   "key_facts": [
+    "Province expected to announce the Calgary centre on Thursday",
+    "Edmonton's 10-bed centre admitted 559 people from Aug. 28 to Nov. 30",
+    "86 of those went on to a recovery centre or hospital",
+    "No location or opening date announced for Calgary"
+   ],
+   "topics": [
+    "Public safety",
+    "Health",
+    "Provincial"
+   ],
+   "image_query": "Calgary Police Service headquarters",
+   "charts": [
+    {
+     "title": "Edmonton stabilization centre, Aug. 28 to Nov. 30",
+     "kind": "hbar",
+     "labels": [
+      "People admitted",
+      "Went on to recovery centre or hospital"
+     ],
+     "series": [
+      {
+       "name": "People",
+       "values": [
+        559,
+        86
+       ]
+      }
+     ],
+     "unit": "people",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary set to get facility for police to temporarily detain intoxicated people",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-set-facility-police-temporarily-222728443.html",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-09-calgary-expected-to-get-a-centre-where-police-can-take-intoxicated-peo",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T23:35:54Z",
+   "words": 236
+  },
+  {
+   "title": "Charges laid over copper-wire thefts that damaged CTrain signals at three stations",
+   "dek": "Police say four thefts in September at Shawnessy, Canyon Meadows and Fish Creek-Lacombe stations caused more than $44,000 in repairs.",
+   "section": "Transit and roads",
+   "body": [
+    "A 45-year-old Calgary man has been charged after copper wire was stolen from CTrain stations, damaging the system's signals, the Calgary Police Service said on Wednesday, Dec. 9 [1][2].",
+    "Police say four thefts happened between Tuesday, Sept. 8 and Wednesday, Sept. 30, at the Shawnessy, Canyon Meadows and Fish Creek-Lacombe CTrain stations [1]. CTV News described the thefts as coming from three stations [2]. According to police, wiring was cut and removed from restricted track areas, damaging the CTrain signalling system and causing more than $44,000 in repair costs [1].",
+    "Investigators used security camera video, recycling transaction records and help from Calgary Transit staff to identify a suspect [1]. Police allege that stripped wire was sold to a local metal-recycling business on the day of each theft, for about $5,880 in total [1].",
+    "The man faces three counts of theft over $5,000, one count of theft under $5,000, four counts of trafficking in property obtained by crime under $5,000, and four counts of damaging essential infrastructure [1]. The charges were laid by the District 8 General Investigations Unit, and his next court appearance is set for Tuesday, Jan. 19, 2027 [1]. The charges have not been proven in court.",
+    "Police say the investigation is continuing and ask anyone with information to call the non-emergency line at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Four thefts, Sept. 8 to Sept. 30, at three south CTrain stations",
+    "More than $44,000 in signal repairs",
+    "Wire allegedly sold for about $5,880",
+    "Next court date Jan. 19, 2027"
+   ],
+   "topics": [
+    "Transit",
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary CTrain",
+   "communities": [
+    "Shawnessy",
+    "Canyon Meadows"
+   ],
+   "charts": [
+    {
+     "title": "Copper-wire thefts: repair cost vs. sale value",
+     "kind": "bar",
+     "labels": [
+      "Repair costs (more than)",
+      "Wire sold for (about)"
+     ],
+     "series": [
+      {
+       "name": "Dollars",
+       "values": [
+        44000,
+        5880
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Charges laid in copper-wire thefts at CTrain stations",
+     "outlet": "City of Calgary Newsroom (Calgary Police Service)",
+     "url": "https://newsroom.calgary.ca/charges-laid-in-copper-wire-thefts-at-ctrain-stations/",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Calgary man charged in copper wire thefts from 3 different CTrain stations",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-man-charged-in-copper-wire-thefts-from-3-different-ctrain-stations/",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-09-charges-laid-over-copper-wire-thefts-that-damaged-ctrain-signals-at-th",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T23:35:54Z",
+   "words": 218
+  },
+  {
+   "title": "City unveils new plan for long-vacant former Ernest Manning school site at Westbrook Station",
+   "dek": "The proposal calls for mid-rise and 12-storey residential buildings, shops, a park and non-market housing on the 4.2-hectare site.",
+   "section": "Housing and development",
+   "body": [
+    "The City of Calgary has released a proposed plan for the 4.2-hectare site at 17 Avenue and 33 Street S.W., next to the Westbrook CTrain station, Global News reported on Tuesday, Dec. 8 [1]. The site was home to the former Ernest Manning High School, which was demolished for the Blue Line LRT extension, and has sat vacant for more than a decade [1].",
+    "After a 2014 concept plan, the city sold the land to Matco Developments, then bought it back two years ago when contractual obligations to build were not met [1]. The new proposal is the city's second plan for the site [1].",
+    "The plan calls for six-storey mid-rise buildings and 12-storey residential towers with ground-floor commercial space across four development blocks [1]. It also includes a public laneway from Westbrook Station to 33 Street S.W., a road connection extending 35 Street S.W., a dedicated park in the southwest corner of the site, and non-market housing [1].",
+    "Ward 8 Coun. Nathaniel Schmidt said, \"It's the perfect site,\" and Mayor Jeromy Farkas also spoke in support of building near the station [1].",
+    "A second round of public consultation runs until Jan. 1, 2027, and a public hearing is expected in 2027 [1]. According to the city, engineering and infrastructure work could start in 2027 or 2028, with construction as soon as 2029 [1]."
+   ],
+   "key_facts": [
+    "4.2-hectare site at 17 Avenue and 33 Street S.W.",
+    "Six-storey and 12-storey buildings, park and non-market housing proposed",
+    "Public feedback open until Jan. 1, 2027",
+    "Construction could begin as soon as 2029"
+   ],
+   "topics": [
+    "Development",
+    "Housing",
+    "Transit"
+   ],
+   "image_query": "Westbrook station Calgary",
+   "communities": [
+    "Westbrook"
+   ],
+   "wards": [
+    8
+   ],
+   "location": {
+    "lat": 51.0381,
+    "lon": -114.1406,
+    "label": "17 Avenue and 33 Street S.W. (Westbrook Station)"
+   },
+   "sources": [
+    {
+     "title": "City of Calgary unveils proposal for long vacant site at Westbrook CTrain station",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12183739/calgary-westbrook-ctrain-station-proposal/",
+     "published": "2026-12-08"
+    }
+   ],
+   "id": "2026-12-09-city-unveils-new-plan-for-long-vacant-former-ernest-manning-school-sit",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T23:35:54Z",
+   "words": 224
+  },
+  {
+   "title": "Police seize fentanyl, meth and more than $23,000 cash in downtown parking lot arrest",
+   "dek": "A 46-year-old man faces trafficking and proceeds-of-crime charges after an arrest on Sixth Avenue S.W. on Sunday.",
+   "section": "Public safety",
+   "body": [
+    "A 46-year-old Calgary man has been charged with drug trafficking after an arrest in a downtown parking lot on Sunday, Dec. 6, the Calgary Police Service said on Wednesday [1][2].",
+    "Police say officers on patrol saw suspicious activity at about 2:10 p.m. in a parking lot in the 800 block of Sixth Avenue S.W., approached a group of people and arrested a man they say was selling drugs [1].",
+    "Officers seized about 24 grams of fentanyl with an estimated street value of $235, about 64 grams of methamphetamine valued at about $320, $23,275.50 in Canadian cash, $275 in casino chips, bear spray and drug paraphernalia, according to police [1].",
+    "The man faces three counts of possession for the purpose of trafficking, one count of possession of proceeds of crime over $5,000 and one count of possession of an imitation weapon for a dangerous purpose [1]. He was scheduled to appear in court on Wednesday, Dec. 9 [1]. The charges have not been proven in court.",
+    "District 1 Insp. Paul Ralstin said open-air drug use and trafficking will not be tolerated in the city [1]. CTV News also reported the arrest [2]. Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Arrest Sunday, Dec. 6, about 2:10 p.m., 800 block of Sixth Avenue S.W.",
+    "About 24 g of fentanyl and 64 g of methamphetamine seized",
+    "$23,275.50 in cash and $275 in casino chips seized"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary downtown street",
+   "communities": [
+    "Downtown Commercial Core"
+   ],
+   "charts": [
+    {
+     "title": "Cash and drugs seized, by police estimate",
+     "kind": "hbar",
+     "labels": [
+      "Cash",
+      "Casino chips",
+      "Methamphetamine (street value)",
+      "Fentanyl (street value)"
+     ],
+     "series": [
+      {
+       "name": "Dollars",
+       "values": [
+        23275.5,
+        275,
+        320,
+        235
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Police charge man with drug trafficking in downtown parking lot",
+     "outlet": "City of Calgary Newsroom (Calgary Police Service)",
+     "url": "https://newsroom.calgary.ca/police-charge-man-with-drug-trafficking-in-downtown-parking-lot",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Calgary man charged in downtown drug-trafficking operation",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-man-charged-in-downtown-drug-trafficking-operation/",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-09-police-seize-fentanyl-meth-and-more-than-23-000-cash-in-downtown-parki",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T23:35:54Z",
+   "words": 200
+  }
+ ]
+}
