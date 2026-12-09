@@ -1,0 +1,157 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Your tap water starts in the Rocky Mountains.",
+    "said": "Your tap water starts in the Rocky Mountains.",
+    "heard": "Your tap water starts in the Rocky Mountains.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.24,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Rain and melting snow run down creeks into the Bow and Elbow rivers.",
+    "said": "Rain and melting snow run down creeks into the Boe and Elbow rivers.",
+    "heard": "Rain and melting, snow run down creeks into the Bow and Elbow Rivers.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.054,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "melting",
+      "before": "snow",
+      "at": 0.89,
+      "was": 0.23,
+      "words": [
+       [
+        "and",
+        0.24,
+        0.4
+       ],
+       [
+        "melting",
+        0.4,
+        0.76
+       ],
+       [
+        "snow",
+        1.12,
+        1.48
+       ],
+       [
+        "run",
+        1.48,
+        1.78
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The Bow feeds the Bearspaw plant, which mostly serves the north of the city.",
+    "said": "The Boe feeds the Bearspaw plant, which mostly serves the north of the city.",
+    "heard": "The bow feeds the bearspaw plant, which mostly serves the north of the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.117,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The Elbow fills the Glenmore Reservoir, and the Glenmore plant serves the south.",
+    "said": "The Elbow fills the Glenmore Reservoir, and the Glenmore plant serves the south.",
+    "heard": "The elbow fills the Glenmore reservoir, and the Glenmore plant serves the south.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.501,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Which river is in your tap, Bow or Elbow? Drop your thoughts below.",
+    "said": "Which river is in your tap, Boe or Elbow? Drop your thoughts below.",
+    "heard": "Which river is in your tap, bow or elbow? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.304,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

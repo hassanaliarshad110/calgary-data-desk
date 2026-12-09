@@ -9505,10 +9505,14 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-09T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "time_note": "Fixed CIVIC time 15:00; 60+ min from today's other posts (12:30 flagship, 17:30 flagship film, 18:30 fun fact; the 16:00 Lost Capital Part 3 items are drafts and must stay unposted)."
+    "time_note": "Fixed CIVIC time 15:00; 60+ min from today's other posts (12:30 flagship, 17:30 flagship film, 18:30 fun fact; the 16:00 Lost Capital Part 3 items are drafts and must stay unposted).",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgvgIqfCCAt/"
+    },
+    "confirmed": "2026-12-09 PM run (getScheduledPosts 17:2x)"
    },
    {
     "metricool_id": 461377099,
@@ -9608,5 +9612,108 @@
    }
   ],
   "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/backlund-passes-nieuwendyk.mp4"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Your tap water starts in the Rocky Mountains",
+  "topic_used": "Where Calgary's tap water comes from: Rocky Mountain rain and snowmelt run down creeks into the Bow and Elbow rivers; the Bow feeds the Bearspaw plant (mostly the north of the city), the Elbow fills the Glenmore Reservoir and the Glenmore plant supplies the south (City of Calgary, Calgary's water supply).",
+  "changed_from_calendar": null,
+  "repeat_check": "Not the Bearspaw feeder main (Nov 9 flagship, Nov 27/30 news, Hassan's Dec 11 16:00 YouTube film 'Why Did Calgary's Biggest Water Pipe Burst Twice?') and not the Bow's route to Hudson Bay (Dec 5 PM, downstream): this is the source rivers and which plant serves which part of the city. Weekly review placed it as a sibling of the Hudson Bay winner (0d rule 2).",
+  "facebook_topic_test": "pass (Bow, Elbow, Glenmore Reservoir: places every Calgarian knows, one-sentence twist)",
+  "central_figure": null,
+  "sources": [
+   "https://www.calgary.ca/water/drinking-water/water-supply.html",
+   "https://www.calgary.ca/water/drinking-water.html"
+  ],
+  "length_s": 20.93,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-PM/tap-water-starts-in-the-rockies.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-PM/tap-water-starts-in-the-rockies-thumb.jpg",
+  "package": "packages/2026-12-09-PM-tap-water-starts-in-the-rockies.md",
+  "production": "production/2026-12-09-PM/",
+  "identity": "Data Explainer lead (kinetic hook, stamps, chips, fast camera) + Storyteller drawn plates (tap and window onto the Rockies, snowy peaks) + Civic-style evidence map on real City of Calgary geography with a cumulative reveal (rivers light, Bearspaw pin labelled approx., Glenmore Reservoir fills, simplified north/south tints)",
+  "link": "https://calgaryinsight.ca/visit/river/?utm_campaign=tap-water-starts-in-the-rockies (WebFetch of calgaryinsight.ca was refused for provenance in this run; page checked from its source on main: web/visit_content.py slug 'river', River & pathways: Bow and Elbow)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-PM.md",
+   "round1": "audits/2026-12-09-PM-round1.md (C1-C6 pass; M1 on-screen 'approx.'/'simplified' labels missing, fixed)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "note": "heard text read for every name (Bow said 'Boe', Elbow, Bearspaw, Glenmore heard correctly); pause after 'melting' (0.23 s) closed by the lane"
+  },
+  "qc": {
+   "stills": "pass (fixed after first stills: TWO RIVERS stamp clear of the chips, BEARSPAW/MOSTLY THE NORTH and GLENMORE/ELBOW labels no longer overlap, city map raised clear of the caption band, mountain band widened)",
+   "final": "pass (frames 0/0.5/1/1.5 s: tap pouring with push-in and the full hook on screen from frame 0, whip to the Rockies at 1.3 s; 20.93 s; -14.5 LUFS; 4.1 MB; 1080x1920 30 fps; captions == narration; no end card, closing question + Drop your thoughts below + calgaryinsight.ca held 0.7 s after the voice)",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 motion is the push-in and the flowing water stream; first cut at 1.3 s"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 461656080,
+    "uuid": "42985459180978883",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-09T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=42985459180978883",
+    "note": "Facebook-only post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 461656102,
+    "uuid": "2090692562887921368",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-09T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2090692562887921368"
+   },
+   {
+    "metricool_id": 461656127,
+    "uuid": "-3279076323623743894",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-13T11:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3279076323623743894",
+    "youtube_count_note": "Dec 9 already has 5 YouTube uploads (09:30 film, 10:00 part, 12:30 short, 17:30 film, 22:15 Right Now) and the 24 h around 18:30 is over 8; Dec 10 is full (10:00 x2, 11:00, Thursday 14:00 Remember This), Dec 11 has 10:00 Part 3, 16:00 pipe film plus flagship and news, Dec 12 has 10:00 Part 4 and the 15:00 long video; Dec 13 11:00 is the first 10/11/14 slot under both caps. Fun-fact Shorts are lowest priority."
+   }
+  ]
  }
 ]
