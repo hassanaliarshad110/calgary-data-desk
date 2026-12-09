@@ -9295,8 +9295,19 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "2026-12-09 16:41 Calgary",
-  "checks": []
+  "next_check": "2026-12-09 19:41 Calgary",
+  "checks": [
+   {
+    "checked_at": "2026-12-09 16:41 Calgary (22:41 UTC)",
+    "evidence": "production/2026-12-09-MOMENT-watch/check-1641/",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): max 6.8 C (max_air_temp_pst1hr 20Z and 21Z), min -0.1 C (min_air_temp_pst1hr 09Z, unchanged), latest 2.8 C at 22Z (2.3 C at 21:50Z, falling). High 6.8 C: no top-5 rank (5th is 9.0, 2011). Warm-min candidate still alive: -0.1 C would be 4th warmest Dec 9 minimum if it holds to 07Z Dec 10.",
+    "gust": "max_wnd_gst_spd_10m_pst10mts max 43.6 km/h (11Z) (< 80)",
+    "alerts": "api.weather.gc.ca bbox: 3 wind warnings, all outside the city (Foothills Co. near Okotoks and De Winton; Foothills Co. near Priddis and Brown-Lowery; Rocky View Co. near Bragg Creek and Tsuu T'ina). None for the City of Calgary: does not qualify. Re-check at 19:41 in case it extends to Calgary.",
+    "traffic_incidents_today_so_far": "15 (local day, feed latest 22:28 UTC); prior 366-day max 111, p99 58: not rare",
+    "news": "web search 16:4x: no confirmed rare Calgary event today",
+    "verdict": "still watching (warm min -0.1 C holds; temperature falling at 2.3-2.8 C); nothing else qualifies"
+   }
+  ]
  },
  {
   "date": "2026-12-09",

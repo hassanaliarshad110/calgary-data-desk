@@ -1,0 +1,31 @@
+{
+ "https://dd.weather.gc.ca/today/observations/swob-ml/20261209/CYYC/": [
+  "2026-12-09-0000-CYYC-MAN-swob.xml",
+  "2026-12-09-0052-CYYC-MAN-swob.xml",
+  "2026-12-09-0100-CYYC-MAN-swob.xml",
+  "2026-12-09-0200-CYYC-MAN-swob.xml",
+  "2026-12-09-0300-CYYC-MAN-swob.xml",
+  "2026-12-09-0400-CYYC-MAN-swob.xml",
+  "2026-12-09-0500-CYYC-MAN-swob.xml",
+  "2026-12-09-0600-CYYC-MAN-swob.xml",
+  "2026-12-09-0700-CYYC-MAN-swob.xml",
+  "2026-12-09-0800-CYYC-MAN-swob.xml",
+  "2026-12-09-0822-CYYC-MAN-swob.xml",
+  "2026-12-09-0900-CYYC-MAN-swob.xml",
+  "2026-12-09-1000-CYYC-MAN-swob.xml",
+  "2026-12-09-1100-CYYC-MAN-swob.xml",
+  "2026-12-09-1200-CYYC-MAN-swob.xml",
+  "2026-12-09-1300-CYYC-MAN-swob.xml",
+  "2026-12-09-1312-CYYC-MAN-swob.xml",
+  "2026-12-09-1400-CYYC-MAN-swob.xml",
+  "2026-12-09-1500-CYYC-MAN-swob.xml",
+  "2026-12-09-1600-CYYC-MAN-swob.xml",
+  "2026-12-09-1700-CYYC-MAN-swob.xml",
+  "2026-12-09-1800-CYYC-MAN-swob.xml",
+  "2026-12-09-1900-CYYC-MAN-swob.xml",
+  "2026-12-09-2000-CYYC-MAN-swob.xml",
+  "2026-12-09-2100-CYYC-MAN-swob.xml",
+  "2026-12-09-2150-CYYC-MAN-swob.xml",
+  "2026-12-09-2200-CYYC-MAN-swob.xml"
+ ]
+}
