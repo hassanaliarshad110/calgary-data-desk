@@ -8672,7 +8672,7 @@
    "traffic_incidents_today_so_far": "6 (local day, feed latest 16:14 UTC); prior 366-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies (16:41 check: max 8.6 C so far, no alerts, gust 59.4, 13 incidents)",
+  "verdict": "nothing qualifies; day closed with no moment (19:41 check: high 8.6 C, no alerts, gust < 80, 20 incidents)",
   "watch_note": "Top-5 Dec 8 high needs >= 11.8 C (record 15.6, 1957); warm-min top 5 needs >= -0.3 C (already -2.2); cold ranks need <= -26.7 C min. At 16:41/19:41: a high >= 11.8 C, ECCC warning, gust >= 80, 15 C swing, traffic spike or confirmed news.",
   "evidence": "production/2026-12-08-MOMENT-watch/check-1041/",
   "sources": [
@@ -8681,7 +8681,7 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "19:41",
+  "next_check": null,
   "checks": [
    {
     "checked_at": "2026-12-08 16:41 Calgary (22:41 UTC)",
@@ -8693,6 +8693,17 @@
     "news": "web search 16:45: no confirmed rare Calgary event today",
     "verdict": "nothing qualifies at 16:41",
     "evidence": "production/2026-12-08-MOMENT-watch/check-1641/"
+   },
+   {
+    "checked_at": "2026-12-08 19:41 Calgary (01:41 UTC Dec 9)",
+    "temp": "CYYC SWOB 00Z-01Z Dec 9: max_air_temp_pst1hr 6.3 C (00Z), 5.4 C (01Z), latest 2.1 C at 01Z, falling; 20261208 folder no longer on dd 'today' (404). Day high stays 8.6 C (16:41 check); Dec 8 top-5 high needs >= 11.8 C: no rank; min -2.2 C: no rank",
+    "chinook": "no 15 C rise",
+    "gust": "max_wnd_gst_spd_10m_pst10mts 27.7 km/h at 00Z (< 80)",
+    "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts (01:45 UTC)",
+    "traffic_incidents_today_so_far": "20 (feed latest 01:06 UTC Dec 9); prior 364-day max 111, p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies at 19:41; day closed with no moment",
+    "evidence": "production/2026-12-08-MOMENT-watch/check-1941/"
    }
   ]
  },
