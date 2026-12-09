@@ -39,6 +39,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · YouTube: [film](https://www.youtube.com/watch?v=RhzW3hPqDYA) / [Short](https://www.youtube.com/shorts/GGy627erZYg)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
+- [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: Short (scheduled 12:30, not published yet), film (scheduled 17:30, not published yet) · Facebook: reel (scheduled 12:30, not published yet)
 
 ## Calgary Fun Facts
 

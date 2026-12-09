@@ -90,6 +90,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Sien Lok | SEEN LOK | Sien Lok Park in Chinatown; test heard 'Scene Loke' |
 | Stampeders | STAMP-ee-derz | Calgary Stampeders (CFL); Kokoro said 'stamp-ters', heard as 'stampters' (QC Nov 29, 2026) |
 | Sunalta | sun-AL-tuh | Calgary community, said sun-AL-tuh; test heard 'Sinalta' |
+| Suncor | SUN-core | Suncor Energy Centre; Kokoro's default was heard as 'Sunker' (Dec 9, 2026 flagship QC); fixed in the voice list |
 | Syne | SYNE (rhymes with line) | Auld Lang Syne: 'syne' rhymes with 'line' |
 | TELUS | TELL-us | TELUS Sky, TELUS Spark: a word, not letters |
 | Tregillus | trih-GILL-us | William John Tregillus, Calgary College backer (QC Dec 1, 2026) |

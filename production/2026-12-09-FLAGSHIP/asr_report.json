@@ -1,0 +1,394 @@
+{
+ "summary": {
+  "v": {
+   "lines": 15,
+   "check": [
+    7
+   ],
+   "pauses_closed": [
+    0,
+    10
+   ],
+   "mean_acc": 0.98
+  }
+ },
+ "lexicon_entries": 90,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Nothing in Calgary used to be taller than this.",
+    "said": "Nothing in Calgary used to be taller than this.",
+    "heard": "Nothing in Calgary used to be taller than this.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.38,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "used",
+      "at": 1.11,
+      "was": 0.24,
+      "words": [
+       [
+        "calgary",
+        0.58,
+        0.98
+       ],
+       [
+        "used",
+        0.98,
+        1.46
+       ],
+       [
+        "to",
+        1.46,
+        1.6
+       ],
+       [
+        "be",
+        1.6,
+        1.7
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "And it wasn't even called the Calgary Tower.",
+    "said": "And it wasn't even called the Calgary Tower.",
+    "heard": "And it wasn't even called the Calgary Tower.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.112,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It opened in nineteen sixty-eight as the Husky Tower, built by Husky Oil and Marathon Realty, the railway's property company.",
+    "said": "It opened in nineteen sixty-eight as the Husky Tower, built by Husky Oil and Marathon Realty, the railway's property company.",
+    "heard": "It opened in 1968 as the Husky Tower, built by Husky Oil and Marathon Realty, the railway's property company.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.701,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The idea was to honour Canada's hundredth birthday, and to help renew downtown.",
+    "said": "The idea was to honour Canada's hundredth birthday, and to help renew downtown.",
+    "heard": "The idea was to honor Canada's 100th birthday and to help renew downtown.",
+    "acc": 0.923,
+    "mismatches": [
+     "(extra)->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 4.629,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Building it took about fifteen months, and cost three and a half million dollars at the time.",
+    "said": "Building it took about fifteen months, and cost three and a half million dollars at the time.",
+    "heard": "Building it took about 15 months and cost three and a half million dollars at the time.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.651,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "At about a hundred and ninety-one metres, it was the tallest structure in the city.",
+    "said": "At about a hundred and ninety-one metres, it was the tallest structure in the city.",
+    "heard": "At about 191 meters, it was the tallest structure in the city.",
+    "acc": 0.938,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.938
+     }
+    ],
+    "dur": 4.437,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "In nineteen seventy-one, it was renamed the Calgary Tower, as a tribute to Calgarians.",
+    "said": "In nineteen seventy-one, it was renamed the Calgary Tower, as a tribute to Calgarians.",
+    "heard": "In 1971, it was renamed the Calgary Tower as a tribute to Calgarians.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.141,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Then, in the nineteen seventies boom, office towers went up across downtown.",
+    "said": "Then, in the nineteen seventies boom, office towers went up across downtown.",
+    "heard": "Then, in the 1970s boom, office towers went up across downtown.",
+    "acc": 0.833,
+    "mismatches": [
+     "nineteen->1970s",
+     "seventies->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.833
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.833
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.833
+     }
+    ],
+    "dur": 4.544,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 8,
+    "text": "In nineteen eighty-three, the west tower of the Petro-Canada Centre finally passed it. Today, that's the Suncor Energy Centre.",
+    "said": "In nineteen eighty-three, the west tower of the Petro-Canada Centre finally passed it. Today, that's the Suncore Energy Centre.",
+    "heard": "In 1983, the West Tower of the Petro Canada Centre finally passed it. Today, that's the Suncor Energy Centre.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.297,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "For the nineteen eighty-eight Winter Olympics, a gas-fired cauldron went on top, as an official Olympic flame.",
+    "said": "For the nineteen eighty-eight Winter Olympics, a gas-fired cauldron went on top, as an official Olympic flame.",
+    "heard": "For the 1988 Winter Olympics, a gas-fired cauldron went on top as an official Olympic flame.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.4,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Its flame was officially lit as the Games opened.",
+    "said": "Its flame was officially lit as the Games opened.",
+    "heard": "Its flame was officially lit as the games opened.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.641,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "lit",
+      "before": "as",
+      "at": 1.49,
+      "was": 0.32,
+      "words": [
+       [
+        "officially",
+        0.7,
+        1.12
+       ],
+       [
+        "lit",
+        1.12,
+        1.5
+       ],
+       [
+        "as",
+        1.5,
+        1.92
+       ],
+       [
+        "the",
+        1.92,
+        2.04
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Today, the tallest building in Calgary is Brookfield Place East, at two hundred and forty-seven metres.",
+    "said": "Today, the tallest building in Calgary is Brookfield Place East, at two hundred and forty-seven metres.",
+    "heard": "Today, the tallest building in Calgary is Brookfield Place East, at 247 meters.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.037,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "But for almost fifteen years, nothing here stood higher than this tower.",
+    "said": "But for almost fifteen years, nothing here stood higher than this tower.",
+    "heard": "But for almost 15 years, nothing here stood higher than this tower.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.669,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Have you been to the top?",
+    "said": "Have you been to the top?",
+    "heard": "Have you been to the top?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.301,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

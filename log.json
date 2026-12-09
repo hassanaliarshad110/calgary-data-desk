@@ -8371,8 +8371,12 @@
     ],
     "publish_at": "2026-12-07T17:30 America/Edmonton",
     "file": "inglewood-beat-the-penetrator-youtube.mp4",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=RhzW3hPqDYA"
+    },
+    "confirmed_by": "2026-12-09 FLAGSHIP run (getScheduledPosts 10:45)"
    }
   ],
   "status": "done"
@@ -8646,9 +8650,14 @@
      "facebook"
     ],
     "publish_at": "2026-12-08T11:00 America/Edmonton",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "thumbnail": "videoThumbnailUrl accepted",
-    "publish_at_now": "2026-12-08T17:30 America/Edmonton (getScheduledPosts at 17:2x: id 459600380, PENDING)"
+    "publish_at_now": "2026-12-08T17:30 America/Edmonton (getScheduledPosts at 17:2x: id 459600380, PENDING)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1878185173187032",
+     "instagram": "https://www.instagram.com/reel/DgtMMquCVy-/"
+    },
+    "confirmed_by": "2026-12-09 FLAGSHIP run (getScheduledPosts 10:45)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot. Today's other posts: 10:00 YouTube-only Short, 11:00 YouTube-only Short (Calgary Expo, deferred YouTube copy: different platform, no Instagram/Facebook post within 60 minutes), 14:00 YouTube Short, 16:00 Origins Part 2 (Instagram/YouTube and Facebook)."
@@ -9131,9 +9140,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-08T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1173689975148805",
+     "instagram": "https://www.instagram.com/reel/DgtTDLOhiL-/"
+    },
+    "confirmed_by": "2026-12-09 FLAGSHIP run (getScheduledPosts 10:45)"
    },
    {
     "metricool_id": 460094517,
@@ -9278,5 +9292,115 @@
   ],
   "next_check": "2026-12-09 16:41 Calgary",
   "checks": []
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins)",
+  "topic_used": "The Calgary Tower opened in 1968 as the Husky Tower (Husky Oil + Marathon Realty), was the tallest structure in Calgary until the Petro-Canada Centre west tower passed it in 1983, renamed in 1971, gas-fired Olympic cauldron for 1988",
+  "changed_from_calendar": null,
+  "angle_note": "Calendar topic kept; built to the Facebook formula (place everyone knows + one surprise at frame 0; 'watch it change' sibling of the downtown time-lapse). Cost kept as one beat; Olympic flame one beat. Dec 15 PM row ('Calgary Tower's flame') flagged in calendar.json as a 7b repeat.",
+  "central_figure": "Tallest structure in Calgary from 1968 until 1983 (about 14.5 years); 190.8 m",
+  "sources": [
+   "https://www.calgarytower.com/tower-history",
+   "https://www.calgarytower.com/architecture",
+   "https://en.wikipedia.org/wiki/Calgary_Tower",
+   "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Calgary",
+   "https://en.wikipedia.org/wiki/Suncor_Energy_Centre",
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/yycskyscrapers-kdw9f",
+   "https://www.skyscrapercenter.com/building/wd/9606",
+   "https://www.skyscrapercenter.com/building/wd/1350",
+   "https://amp.cbc.ca/lite/story/1.4009770",
+   "https://elevatorworld.com/article/calgary-tower-celebrates-50-years",
+   "https://dailyhive.com/calgary/calgary-tower-history",
+   "https://www.pressreader.com/canada/calgary-herald/20130209/282024734652387"
+  ],
+  "length_s": {
+   "short": 48.7,
+   "wide": 73.2
+  },
+  "video_path": [
+   "studio-videos/2026-12-09-FLAGSHIP/calgary-tower-husky-tower-short.mp4",
+   "studio-videos/2026-12-09-FLAGSHIP/calgary-tower-husky-tower-youtube.mp4"
+  ],
+  "thumbnails": [
+   "studio-videos/2026-12-09-FLAGSHIP/calgary-tower-husky-tower-thumb.jpg",
+   "studio-videos/2026-12-09-FLAGSHIP/calgary-tower-husky-tower-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-09-FLAGSHIP-calgary-tower-husky-tower.md",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 24,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-FLAGSHIP.md"
+  },
+  "identity": "Storyteller lead (night 3D downtown from real OSM footprints and heights, orbit/crane moves, buildings lowered to stubs for the 1968 picture, reverse time-lapse callback, flame FX); Data Explainer counters, measuring ruler and comparison bars; Civic Analyst document card",
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (11 items + 7b)",
+   "asr_mean": 0.98,
+   "lufs": -14.5,
+   "report": "production/2026-12-09-FLAGSHIP/qc.md"
+  },
+  "link": "https://calgaryinsight.ca/visit/downtown/ (utm per platform, campaign calgary-tower-husky-tower)",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this unattended run (PROVENANCE_REQUIRED) and the shell proxy refuses the host; page confirmed from web/visit_content.py on main (slug 'downtown', first place 'Calgary Tower, 101 9 Ave SW'); same page used by the Dec 8 PM post.",
+  "pronunciation": "Suncor added to probe/lexicon.json and PRONUNCIATION.md (heard 'Sunker' on first voicing)",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 461204013,
+    "uuid": "5937676261479238224",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5937676261479238224",
+    "providers": [
+     "facebook REEL"
+    ],
+    "file": "calgary-tower-husky-tower-short.mp4",
+    "publish_at": "2026-12-09T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 461204041,
+    "uuid": "8748184398777304685",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8748184398777304685",
+    "providers": [
+     "instagram REEL"
+    ],
+    "file": "calgary-tower-husky-tower-short.mp4",
+    "publish_at": "2026-12-09T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 461204065,
+    "uuid": "-1657389531700114089",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1657389531700114089",
+    "providers": [
+     "youtube short"
+    ],
+    "file": "calgary-tower-husky-tower-short.mp4",
+    "publish_at": "2026-12-09T12:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 461214931,
+    "uuid": "4439551517816603370",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4439551517816603370",
+    "providers": [
+     "youtube video"
+    ],
+    "file": "calgary-tower-husky-tower-youtube.mp4",
+    "publish_at": "2026-12-09T17:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   }
+  ],
+  "youtube_count_today": "4 on Dec 9 (09:30 Origins film, 10:00 Origins Part 1 Short, 12:30 this Short, 17:30 this film)"
  }
 ]
