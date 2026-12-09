@@ -8825,10 +8825,6 @@
       "showReelOnFeed": true
      },
      {
-      "network": "facebook",
-      "type": "REEL"
-     },
-     {
       "network": "youtube",
       "type": "short",
       "title": "Western Canada's First Airmail, Forced Down Near YYC | Part 1 of 4 | Calgary Insight Origins #shorts",
@@ -8854,7 +8850,8 @@
     "link_to": 459961584,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 62.5,
-    "status": "pending_link"
+    "status": "pending_link",
+    "facebook_note": "Hassan Dec 8, 2026 (PLAYBOOK 0d rule 4): Facebook gets one Origins Reel per episode; this part goes to Instagram and YouTube only"
    },
    {
     "part": 2,
@@ -8866,10 +8863,6 @@
       "network": "instagram",
       "type": "REEL",
       "showReelOnFeed": true
-     },
-     {
-      "network": "facebook",
-      "type": "REEL"
      },
      {
       "network": "youtube",
@@ -8897,7 +8890,8 @@
     "link_to": 459961584,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 68.2,
-    "status": "pending_link"
+    "status": "pending_link",
+    "facebook_note": "Hassan Dec 8, 2026 (PLAYBOOK 0d rule 4): Facebook gets one Origins Reel per episode; this part goes to Instagram and YouTube only"
    },
    {
     "part": 3,
@@ -8909,10 +8903,6 @@
       "network": "instagram",
       "type": "REEL",
       "showReelOnFeed": true
-     },
-     {
-      "network": "facebook",
-      "type": "REEL"
      },
      {
       "network": "youtube",
@@ -8940,7 +8930,8 @@
     "link_to": 459961584,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line; Facebook is its own post with '▶ Full film on our YouTube channel: Calgary Insight' and the YouTube link as line 1 of firstCommentText, then first_comment. No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 61.5,
-    "status": "pending_link"
+    "status": "pending_link",
+    "facebook_note": "Hassan Dec 8, 2026 (PLAYBOOK 0d rule 4): Facebook gets one Origins Reel per episode; this part goes to Instagram and YouTube only"
    },
    {
     "part": 4,
