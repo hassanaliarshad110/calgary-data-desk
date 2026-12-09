@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [
+    0
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.911
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Backlund just passed Nieuwendyk.",
+    "said": "Backlund just passed Nooendike.",
+    "heard": "Backlund just passed Neuendijk.",
+    "acc": 0.75,
+    "mismatches": [
+     "nieuwendyk->neuendijk"
+    ],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 0.75
+     },
+     {
+      "speed": 1.092,
+      "acc": 0.75
+     },
+     {
+      "speed": 1.008,
+      "acc": 0.75
+     },
+     {
+      "speed": 0.987,
+      "acc": 0.75
+     },
+     {
+      "speed": 1.113,
+      "acc": 0.75
+     }
+    ],
+    "dur": 1.515,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 1,
+    "text": "Last night at the Saddledome, he had a goal and two assists in a six to five win over Nashville.",
+    "said": "Last night at the Saddledome, he had a goal and two assists in a six to five win over Nashville.",
+    "heard": "Last night at the Saddle Dome, he had a goal and two assists in a 6-5 win over Nashville.",
+    "acc": 0.95,
+    "mismatches": [
+     "to->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.95
+     }
+    ],
+    "dur": 5.269,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "That's six hundred and eighteen points as a Flame, two more than Nieuwendyk.",
+    "said": "That's six hundred and eighteen points as a Flame, two more than Nooendike.",
+    "heard": "That's 618 points as a flame, two more than Nuendijk.",
+    "acc": 0.923,
+    "mismatches": [
+     "nieuwendyk->nuendijk"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 3.904,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Only three players in Flames history have more: Jarome Iginla, Theoren Fleury and Al MacInnis.",
+    "said": "Only three players in Flames history have more: Jerome Igginla, Theoren Floory and Al Mackinnis.",
+    "heard": "Only three players in Flames history have more. Jerome Eginla, Theorin Fleury, and Al McInnis.",
+    "acc": 0.933,
+    "mismatches": [
+     "macinnis->mcinnis"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 5.803,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Is Backlund a Flames legend? Yes or no?",
+    "said": "Is Backlund a Flames legend? Yes or no?",
+    "heard": "Is Backlund a Flame's Legend? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.131,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

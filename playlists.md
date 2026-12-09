@@ -161,3 +161,14 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
 
+
+## Calgary Right Now
+
+- Playlist name (YouTube): **Calgary Right Now**
+- Playlist description: What Calgary is dealing with or talking about today: weather you feel, last night's result, this week's closures and events, map reveals and wildlife. New every evening.
+- Series hashtag: `#CalgaryRightNow`
+- Daily Instagram-first reel from Dec 9, 2026 (PLAYBOOK section 12). Instagram Reel + YouTube Short only, never Facebook.
+
+### To add
+
+- [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: Short (scheduled 22:15, not published yet) · Instagram: reel (scheduled 19:45, not published yet)

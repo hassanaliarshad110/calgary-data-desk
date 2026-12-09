@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (86 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (91 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -44,14 +44,17 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Enmax | EN-max | ENMAX, Ride the Wind; test heard 'NMACS' |
 | ENMAX | EN-max | same, capitals |
 | Ephrem | EF-rem | French first name of Inspector Brisebois; uses Kokoro's own reading of 'Éphrem' (QC Nov 17: 'ˈeɪfɹɛm' heard as 'Afram', 'eɪfɹˈɛm' ran into Brisebois) |
+| Fleury | FLOO-ree | Theoren Fleury, Flames great; Kokoro said 'Flurry' (QC Dec 9, 2026) |
 | Gaelic | GAL-ik | Scottish Gaelic is said GAL-ik |
 | Herb | HURB | Herb Armstrong, first UCalgary president; Kokoro dropped the h (QC Dec 1, 2026) |
 | Hidy | HY-dee | Hidy and Howdy, 1988 Olympic mascots; test heard 'Heide' |
-| Inglewood | ING-gul-wood | Calgary community; Dec 6, 2026: Kokoro's default stressed the second syllable, heard as 'Inglooood' in the On This Day narration; now IPA ˈɪŋɡəlwʊd |
+| Iginla | ih-GIN-luh | Jarome Iginla, Flames great (hard g); default had a soft g (QC Dec 9, 2026) |
 | Inarritu | in-YAR-ih-too | same, without accents |
 | Ingels | ING-ulz | Bjarke Ingels; test lost the word |
+| Inglewood | ING-gul-wood | Calgary community; Dec 6, 2026: Kokoro's default stressed the second syllable, heard as 'Inglooood' in the On This Day narration; now IPA ˈɪŋɡəlwʊd |
 | Iyarhe | ee-YAH-hay | same, without accents |
 | Iñárritu | in-YAR-ih-too | Alejandro González Iñárritu (The Revenant); test heard 'Inuredu' |
+| Jarome | juh-ROHM | Jarome Iginla, said like Jerome; default stressed the first syllable, heard 'Jarrow' (QC Dec 9, 2026) |
 | Kananaskis | kan-uh-NASS-kiss | Kananaskis Country |
 | Kirtan | KEER-tun | same |
 | Lacombe | luh-KOHM | Father Albert Lacombe, the Oblate missionary; said luh-KOHM (as the town of Lacombe, Alberta) |
@@ -59,6 +62,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Longabaugh | LONG-uh-baw | Harry Longabaugh, the Sundance Kid |
 | Lougheed | LAW-heed | Peter Lougheed, Lougheed House |
 | LRT | L R T | letter by letter |
+| MacInnis | muh-KIN-iss | Al MacInnis, Flames great; default stressed the last syllable (QC Dec 9, 2026) |
 | Macleod | muh-KLOWD | Macleod Trail, Fort Macleod, Colonel James Macleod |
 | McMahon | mik-MAN | McMahon Stadium (QC Dec 1, 2026) |
 | Metis | MAY-tee | same, without the accent |
@@ -68,6 +72,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Métis | MAY-tee | French pronunciation used in Canada |
 | Nagar Kirtan | NUG-ur KEER-tun | Calgary's Nagar Kirtan (Sikh procession); test heard 'Nagar curtain' |
 | Nakiska | nuh-KISS-kuh | Nakiska ski area (1988 Olympics); test heard 'Nachiska' |
+| Nieuwendyk | NOO-en-dike | Joe Nieuwendyk, Flames great; default heard 'Neuwendik' (QC Dec 9, 2026) |
 | Nolan Hill | NOH-lun hill | Calgary community; test heard 'Nallen Hill' |
 | Nykanen | NEE-kuh-nen | same, without accents |
 | Nykänen | NEE-kuh-nen | Matti Nykänen, 1988 ski jump champion; test heard 'Nikonon' |
@@ -85,9 +90,9 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | SAIT | SAYT (one word) | SAIT polytechnic, said as one word 'sate', not letters |
 | Saskatchewan | sas-KATCH-uh-wun | Province / North Saskatchewan River; Kokoro said SASK-a-choo-en (QC Dec 1, 2026) |
 | Shaganappi | shag-uh-NAP-ee | Shaganappi Trail |
-| Silas | SY-luss | Silas Alexander Ramsay, Calgary's mayor in 1904; Kokoro said 'SEE-las', heard as "Cela's" (QC Dec 8, 2026, On This Day) |
 | Shouldice | SHOLE-dice | Shouldice Park, said SHOLE-dice; test heard 'Shuddus' |
 | Sien Lok | SEEN LOK | Sien Lok Park in Chinatown; test heard 'Scene Loke' |
+| Silas | SY-luss | Silas Alexander Ramsay, Calgary's mayor in 1904; Kokoro said 'SEE-las', heard as "Cela's" (QC Dec 8, 2026, On This Day) |
 | Stampeders | STAMP-ee-derz | Calgary Stampeders (CFL); Kokoro said 'stamp-ters', heard as 'stampters' (QC Nov 29, 2026) |
 | Sunalta | sun-AL-tuh | Calgary community, said sun-AL-tuh; test heard 'Sinalta' |
 | Suncor | SUN-core | Suncor Energy Centre; Kokoro's default was heard as 'Sunker' (Dec 9, 2026 flagship QC); fixed in the voice list |

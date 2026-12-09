@@ -9513,5 +9513,89 @@
     "youtube_count_note": "YouTube posts in the 24 h around today 15:00 were already 8 (Dec 8 16:00 Lost Capital Part 2, Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short), so the YouTube copy moved to the next slot under the cap: Thu Dec 10 11:00 (still before the 11:59 p.m. deadline). Dec 10 YouTube so far: 10:00 x2 + this = 3."
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points | Calgary Right Now",
+  "topic": "Last night's Flames milestone: in the 6-5 home win over Nashville (Tue Dec 8, 2026, Scotiabank Saddledome) Mikael Backlund had a goal and two assists, reaching 618 Flames points, two ahead of Joe Nieuwendyk (616) and fourth on the Flames' all-time points list behind Iginla 1,095, Fleury 830, MacInnis 822.",
+  "hook": "Backlund just passed Nieuwendyk.",
+  "why_this_story": "Most-talked-about Calgary sport result of the past 24 h with a franchise-list milestone (CP/TSN, AP, NHL.com, Flamesnation, CBS). Not weather: today's MOMENT (warm minimum) was still being watched and could post after 20:45. Not in log.json in the last 14 days (Dec 7 Hitmen Teddy Bear Toss and Dec 6 Red Mile are different subjects). First RIGHTNOW entry, so no kind clash.",
+  "central_figure": "618 Flames career points, fourth all-time (TSN/The Canadian Press, AP, Hockey-Reference, Dec 8-9, 2026)",
+  "sources": [
+   "https://www.nhl.com/news/nashville-predators-calgary-flames-game-recap-december-8-2026",
+   "https://www.tsn.ca/nhl/article/backlund-has-three-point-night-to-ignite-flames-in-win-over-predators/",
+   "https://abcnews.com/Sports/wireStory/backlunds-3-point-game-coronatos-3rd-period-goal-138775571",
+   "https://www.espn.com/nhl/recap?gameId=401892888",
+   "https://www.hockey-reference.com/teams/CGY/leaders_career.html",
+   "https://everythinggp.com/2026/12/08/backlund-ignites-flames-response-in-6-5-bounce-back-win-over-predators/",
+   "https://flamesnation.ca/news/calgary-flames-mikael-backlund-passes-joe-nieuwendyk-joel-farabee-milestones",
+   "https://www.cbssports.com/fantasy/hockey/news/flames-mikael-backlund-fourth-in-franchise-history-in-points/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12); sport results also fail 0d.1.",
+  "length_s": 21.44,
+  "identity": "Data Explainer lead (counter slam, kinetic hook, rank swap, ranked bars) + Civic map pin on the real Saddledome footprint",
+  "package": "packages/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk.md",
+  "production": "production/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/",
+  "video_path": "studio-videos/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/backlund-passes-nieuwendyk.mp4",
+  "thumbnail": "studio-videos/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/backlund-passes-nieuwendyk-thumb.jpg",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-09-RIGHTNOW.md",
+   "round1": "audits/2026-12-09-RIGHTNOW-round1.md (NOT APPROVED: S4 counter started at 616, implying a pre-game total Backlund never had; fixed to roll up from 0)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.911,
+   "lines": 5,
+   "check_lines": [
+    0
+   ],
+   "check_note": "line 0 flagged only for the spelling of Nieuwendyk; heard 'Neuendijk' = NOO-en-dike as set in the voice list, same syllable count",
+   "pauses_closed": [],
+   "pronunciation": "Nieuwendyk, Iginla, MacInnis, Fleury, Jarome added to probe/lexicon.json and PRONUNCIATION.md (defaults heard 'Neuwendik', soft-g Iginla, 'Mackinness', 'Flurry', 'Jarrow'); final heard 'Jerome Eginla, Theorin Fleury, and Al McInnis'"
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: 618 and the first hook word on screen at frame 0, hook complete by 0.5 s, 618 slam + moving spotlights",
+   "final": "contact sheet + check frames: fixed S6 bars overlapping captions (moved up), bar values shown only at final audited values, closer under 4 s (3.7 s), 1080x1920, 21.4 s, -14.5 LUFS, 6.6 MB, no end card",
+   "scores": "all pass"
+  },
+  "link": "https://calgaryinsight.ca/visit/after-dark/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+  "link_check": "WebFetch of calgaryinsight.ca refused on this unattended run (PROVENANCE_REQUIRED), as in earlier runs; page confirmed from the site source on main: web/visit_pages.py builds visit/<slug>/ for every page in web/visit_content.py PAGES, which includes 'after-dark' with 'Flames at the Saddledome'.",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 461536172,
+    "uuid": "5592102144253051147",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5592102144253051147",
+    "providers": [
+     "instagram"
+    ],
+    "instagram_type": "REEL (normal; Wednesday)",
+    "publish_at": "2026-12-09T19:45 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 461536353,
+    "uuid": "8333397288916828650",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8333397288916828650",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-09T22:15 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "youtube_deferred": true,
+    "youtube_count_note": "Same count as the Dec 9 CIVIC run (YouTube posts within 24 h either side): around 19:45 there were already 8 (Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short, Dec 10 11:00 budget Short). At 22:15 the Dec 8 20:30 upload is out of the window, so this Short is the 8th. Deferred to 22:15 tonight rather than Dec 10 because the narration says 'last night'. Drafts (Lost Capital) not counted."
+   }
+  ],
+  "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/backlund-passes-nieuwendyk.mp4"
  }
 ]
