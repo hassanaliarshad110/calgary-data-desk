@@ -9246,5 +9246,37 @@
    }
   ],
   "posting_note": "Scheduled at the 11:00 slot (created 07:31). Today's other posts: 09:30 Origins film (YouTube only); 16:00 Lost Capital Part 3 drafts (stopped series, left as drafts)."
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watching: Dec 9 warm night (preliminary 4th-warmest minimum for the date since 1926)",
+  "status": "watching",
+  "checked_at": "2026-12-09 10:41 Calgary (16:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): max 5.4 C (max_air_temp_pst1hr 07Z; 5.2 C from 08Z), min -0.1 C (min_air_temp_pst1hr 09Z), latest 3.0 C at 16Z. Dec 9 history 1926-2025 (100 years): top-5 highs 15.4 (2017), 11.1 (1934), 10.4 (2002), 9.7 (2014), 9.0 (2011); warmest mins 3.4 (2005), 2.5 (2017), 1.1 (1934), -0.2 (2015), -1.6 (2014); coldest mins -35.7 (1977), -30.6 (1948), -28.9 (1927), -27.8 (1937), -27.2 (1966). High so far reached or beaten in 30 of 100 years: no rank. Min so far -0.1 C would rank 4th warmest Dec 9 minimum (ahead of -0.2 in 2015) IF it holds through the end of the day.",
+   "warm_min_top5_candidate": true,
+   "chinook_ge_15": false,
+   "chinook_note": "range so far -0.1 to 5.4 C; Dec 8 rise -2.2 to 8.6 (10.8 C)",
+   "gust": "max_wnd_gst_spd_10m_pst10mts max 43.6 km/h (11Z) (< 80)",
+   "gust_ge_80": false,
+   "first_snow": "no (already Nov 17); snow depth 2 cm at 12Z",
+   "alerts": "api.weather.gc.ca bbox Calgary: 0 alerts (16:5x UTC)",
+   "traffic_incidents_today_so_far": "8 (local day, feed latest 16:17 UTC); prior 366-day max 111, p99 58: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "watching: warm minimum is a top-5 candidate but needs the day to finish; nothing else qualifies",
+  "watch_note": "Warm-min moment only if the day's min stays >= -1.6 C (top 5) through 07Z Dec 10; rank 4 needs > -0.2 C (if it ends exactly -0.2 C it ties 2015 for 4th: show as a tie). Confirm with the ECCC daily CSV (station 50430) when published, since SWOB hourly mins may differ from the official daily min. Weak hook on its own (a warm night, not a felt event); the 19:41 check decides whether it is strong enough to post (Calgary Right Now posts 19:45, so a moment would go after 20:45, before 21:30). Otherwise only a top-5 high (>= 9.0 C), ECCC warning, gust >= 80, 15 C swing, traffic spike or confirmed news.",
+  "evidence": "production/2026-12-09-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261209/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
+  ],
+  "next_check": "2026-12-09 16:41 Calgary",
+  "checks": []
  }
 ]
