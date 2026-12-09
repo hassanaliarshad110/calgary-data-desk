@@ -1,0 +1,189 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.039
+},
+{
+"id": "sc2",
+"start": 3.039,
+"lines": [
+"n2"
+],
+"dur": 4.589
+},
+{
+"id": "sc3",
+"start": 7.628,
+"lines": [
+"n3"
+],
+"dur": 2.212
+},
+{
+"id": "sc4",
+"start": 9.84,
+"lines": [
+"n4"
+],
+"dur": 3.961
+},
+{
+"id": "sc5",
+"start": 13.801,
+"lines": [
+"n5"
+],
+"dur": 4.518
+},
+{
+"id": "sc6",
+"start": 18.319,
+"lines": [
+"n6"
+],
+"dur": 3.53
+},
+{
+"id": "sc7",
+"start": 21.849,
+"lines": [
+"q1"
+],
+"dur": 5.104
+},
+{
+"id": "sc8",
+"start": 26.953,
+"lines": [
+"n7"
+],
+"dur": 3.574
+},
+{
+"id": "sc9",
+"start": 30.527,
+"lines": [
+"n8"
+],
+"dur": 6.721
+},
+{
+"id": "sc10",
+"start": 37.248,
+"lines": [
+"n9"
+],
+"dur": 5.25
+},
+{
+"id": "sc11",
+"start": 42.498,
+"lines": [
+"n10"
+],
+"dur": 4.565
+},
+{
+"id": "sc12",
+"start": 47.063,
+"lines": [
+"n11"
+],
+"dur": 2.476
+},
+{
+"id": "sc13",
+"start": 49.539,
+"lines": [
+"n12"
+],
+"dur": 5.742
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.799,
+"kind": "N",
+"cap": "His loyal friend... smashed a stone into his face."
+},
+"n2": {
+"start": 3.099,
+"dur": 4.389,
+"kind": "N",
+"cap": "Rewind. A story from the Masnavi: a man saves a bear... from a dragon."
+},
+"n3": {
+"start": 7.688,
+"dur": 1.992,
+"kind": "N",
+"cap": "The grateful bear never leaves his side."
+},
+"n4": {
+"start": 9.9,
+"dur": 3.711,
+"kind": "N",
+"cap": "A passer-by warns him... drive it away. The man calls him jealous."
+},
+"n5": {
+"start": 13.861,
+"dur": 4.318,
+"kind": "N",
+"cap": "He naps. Flies land on his face. The bear swats... they come back."
+},
+"n6": {
+"start": 18.379,
+"dur": 3.18,
+"kind": "N",
+"cap": "So the bear fetches a huge stone... and strikes at the flies."
+},
+"q1": {
+"start": 21.909,
+"dur": 4.704,
+"kind": "Q",
+"cap": "\"The love of a fool is for sure the love of a bear: his hate is love and his love is hate.\""
+},
+"n7": {
+"start": 27.013,
+"dur": 3.274,
+"kind": "N",
+"cap": "Ever had a coworker defend you... with a reply-all to the whole office?"
+},
+"n8": {
+"start": 30.587,
+"dur": 6.421,
+"kind": "N",
+"cap": "Right before this, Rumi tells the opposite. A rider sees a snake crawl into a sleeper's mouth... and beats him till he throws it up."
+},
+"n9": {
+"start": 37.308,
+"dur": 4.95,
+"kind": "N",
+"cap": "One man was hurt by a stranger... and saved. Another was loved by a friend... and crushed."
+},
+"n10": {
+"start": 42.558,
+"dur": 4.265,
+"kind": "N",
+"cap": "Before you help anyone today, ask one question: do you want a fix... or an ear?"
+},
+"n11": {
+"start": 47.123,
+"dur": 2.226,
+"kind": "N",
+"cap": "Who's the bear in your life... or were you the bear?"
+},
+"n12": {
+"start": 49.599,
+"dur": 4.182,
+"kind": "N",
+"cap": "The flies always come back. Choose who holds the stone. Follow Awazzzz."
+}
+},
+"total": 55.281
+}
