@@ -72,6 +72,7 @@ The Nov 14 "almost 14 °C" reel reached 1,790 people on Instagram (2,109 views; 
 3. **One Facebook video per topic, ever (extends the Dec 1 FACEBOOK RULE to every slot).** Never a second Facebook post of a topic already on Facebook in the last 30 days, including link-up copies "pointing to YouTube" (Nov data: the copy always got 1–20% of the original: 780 vs 141,281, 1,702 vs 48,856, 3,507 vs 17,124).
 4. **Calgary Origins on Facebook = one Reel per episode, not four parts.** Parts 1–4 keep going to Instagram and YouTube; Facebook gets only the single part (or a 60–90 s cut) whose hook best fits the formula, posted once (split parts did 220–2,600 on Facebook). Mark it in log.json by keeping the facebook provider only on that part's `pending_link` item.
 5. Facebook times stay as section 7 (Friday/Saturday 18:30 fun facts did best).
+6. **Stopped series (Hassan, Dec 8, 2026): "The Lost Capital" (why Edmonton is the capital, Calgary vs Edmonton).** Parts 3 and 4 are drafts in Metricool and must stay unposted on every platform; no task makes, reposts, compiles or links anything from that series.
 
 What 30 days of Metricool data showed (Nov 8 – Dec 8, 2026; full write-up: https://claude.ai/artifact/EWJ3D4sMVNTt24NhKgoXim):
 - Facebook 970k views; Instagram 133k; YouTube 5.5k. Instagram followers are about two-thirds 25–44 and two-thirds men (not teens). YouTube is mixed (35–44 22%, 25–34 19%, 45–54 17%, 65+ 15%).
