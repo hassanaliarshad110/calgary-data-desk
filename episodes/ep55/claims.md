@@ -1,0 +1,19 @@
+# ep55 — al-Fadl ibn Shadhan of Nishapur (Topic 1, 29 Jumada II 1448 / Dec 9 2026)
+Sources: WS = https://en.wikishia.net/view/Fadl_b._Shadhan · IJ = https://ijtihadnet.com/?p=10638 · WP = https://en.wikipedia.org/wiki/Al-Fadl_ibn_Shadhan ·
+AK1 = https://forums.alkafeel.net/node/60579 (al-Kafeel forum article citing Rijal al-Kashshi) · AK2 = https://forums.alkafeel.net/node/52128 · IV = https://www.ivisitiran.com/en/tourist-attraction/about/1547/Tomb-of-Fazl-ibn-Shazan
+
+| # | Claim in the script / on screen | Source |
+|---|---|---|
+| 1 | Al-Fadl ibn Shadhan was from Nishapur (Khurasan) | WS ("originally from Nishapur"; grave in Nishapur); WP ("lived and grew up in Nishapur"); AK2 («ابو محمد النيسابوري الازدي») |
+| 2 | More than 180 works are attributed to him («تصانیف بتائی جاتی ہیں» / «تُنسَب إليه»; on screen "180+ works") | WS / IJ ("His works are said to be over 180 books and essays"); WP ("more than 180 titles"); IV ("180 books") |
+| 3 | Because of his Shi'ism, the governor of Khurasan ('Abd Allah ibn Tahir, 214-230 AH) exiled him (chip: «عبداللہ بن طاہر» / «عبدالله بن طاهر») | WS / IJ ("During the government of 'Abd Allah b. Tahir in Khorasan ... went under inquisitions because of his belief in Shiism and was then deported from there", citing al-Tusi, Ikhtiyar ma'rifat al-rijal 539-540); WP ("exiled by the Tahirid governor for reportedly practicing Shi'ism") |
+| 4 | Years later (marked «برسوں بعد» / «بعد سنين»: the exile was 214-230 AH, the saying near al-Fadl's death c. 260 AH, when the Imam denied a rumour that he had cursed him) Imam Hasan al-Askari (a.s.) said: «رحم الله الفضل» "May Allah have mercy on al-Fadl" | AK1 (quote, footnoted Rijal al-Kashshi 2/818 h.1023); AK2 («نعم كذبوا عليه، رحم اللّه الفضل»); WS (al-Kashshi has reports in which the Imam "praised and admired" him) |
+| 5 | TWIST: in a narration the Imam said «أغبط أهل خراسان بمكان الفضل بن شاذان وكونه بين أظهرهم» "I envy the people of Khurasan for al-Fadl's place and his being among them" (attributed: «ایک روایت میں» / «وفي روايةٍ»; chip "رجال الکشی") | AK1 (quote, footnoted Rijal al-Kashshi 2/818 h.1027); AK2 (same wording, from al-Kashshi) |
+| 6 | His grave is in Nishapur and is visited (close question; chip «بہشتِ فضل» = Nishapur's main cemetery, named after being beside his tomb) | WS ("His grave is located in Nishapur"); AK1 («وقبره معروف يُزار»); IV ("Behesht-e Fazl is the major cemetery of Nishapur that is called after being adjacent to tomb of Fazl ibn Shazan") |
+| 7 | Era chip: died 260 AH | WS / IJ ("died in early 260/873"); AK1 («تُوفّي عام 260ه بمدينة نيشابور») |
+| 8 | Tomorrow (Topic 1): Wiladat Imam Muhammad Baqir (a.s.), 1 Rajab | calendar row 2026-12-10 |
+
+Arabic line 4 is ordered quote-first («رَحِمَ اللهُ الفَضلَ»، قالها الإمامُ الحسنُ العسكريُّ عليه السلام، بعدَ سنين) because Hamed clipped «الفضل» at the end of a sentence; same meaning as the Urdu.
+Fact-check: round 1 (independent agent) — line 2 overstated (fixed: "more than 180 works are attributed to him"), line 3→4 "but" implied the Imam answered the exile decades earlier (fixed: "years later"), Urdu hook aligned to «اہلِ خراسان»; round 2 APPROVED.
+Dropped: the calendar hook "He studied under three Imams" — his direct narration from Imam al-Rida is doubted (WS: "it is strange to find hadiths ... in which Ibn Shadhan directly heard hadiths from Imam al-Rida"); al-Tusi lists him among the companions of Imam al-Hadi. Also not used: the "book Yawm wa Layla read by the Imam" story and death while fleeing the Kharijites (only in a forum summary, not corroborated on a page read this run); the theological controversies in WS (not part of this story).
+Visuals: original procedural 3D. Al-Fadl appears only as a featureless dark silhouette; Imam al-Askari (a.s.) appears only as light (holyLight3D). The Nishapur tomb is a generic original model, not copied from a photo.

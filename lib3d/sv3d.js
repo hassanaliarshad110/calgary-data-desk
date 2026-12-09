@@ -1159,3 +1159,49 @@ export function tent({ w = 6, d = 4, h = 2.6, col = '#2a2018', seed = 54 } = {})
   g.userData.glow = u => { glow.material.opacity = .6 * u; L.intensity = 10 * u; };
   return g;
 }
+
+// ---------- ep55 (al-Fadl ibn Shadhan, Nishapur): lightComet, bookPile, khurasanTomb ----------
+// a travelling light (comet) with a fading trail of glow sprites; userData.at(x, y, z, t) moves it (trail follows its past positions), userData.k(v) strength.
+export function lightComet({ color = 'rgba(255,236,190,1)', size = 6, trail = 26, seed = 55 } = {}) {
+  const g = new THREE.Group(); const tex = glowTex(color);
+  const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .95 })); head.scale.setScalar(size); g.add(head);
+  const core = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,255,250,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 1 })); core.scale.setScalar(size * .35); g.add(core);
+  const tail = []; for (let i = 0; i < trail; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); s.scale.setScalar(size * (1 - i / trail) * .8); g.add(s); tail.push(s); }
+  const L = new THREE.PointLight('#ffe2a8', 30, size * 12, 1.4); g.add(L); const hist = []; let K = 1;
+  g.userData.k = v => { K = v; };
+  g.userData.at = (x, y, z) => { hist.unshift([x, y, z]); if (hist.length > trail * 2) hist.pop();
+    head.position.set(x, y, z); core.position.set(x, y, z); L.position.set(x, y, z); head.material.opacity = .95 * K; core.material.opacity = K; L.intensity = 30 * K;
+    tail.forEach((s, i) => { const p = hist[Math.min(hist.length - 1, i * 2 + 1)] || [x, y, z]; s.position.set(...p); s.material.opacity = K * .5 * (1 - i / tail.length); }); };
+  return g;
+}
+// a pile of books that grows: n books stacked in a few leaning columns; userData.grow(u) 0..1 shows them bottom-up (each drops in). Origin at the base centre.
+export function bookPile({ n = 60, cols = 5, seed = 55, bw = .5, bd = .36 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const books = [];
+  const geo = new THREE.BoxGeometry(1, 1, 1); const pageM = new THREE.MeshStandardMaterial({ color: '#efe2c0', roughness: .9 });
+  for (let i = 0; i < n; i++) { const c = i % cols, row = Math.floor(i / cols); const th = .07 + r() * .05;
+    const m = new THREE.MeshStandardMaterial({ color: new THREE.Color(SPINES[Math.floor(r() * SPINES.length)]).multiplyScalar(.8 + r() * .5), roughness: .65 });
+    const b = new THREE.Group(); const cov = new THREE.Mesh(geo, m); cov.scale.set(bw * (.85 + r() * .3), th, bd * (.85 + r() * .3)); b.add(cov);
+    const pg = new THREE.Mesh(geo, pageM); pg.scale.set(cov.scale.x * .96, th * .8, cov.scale.z * .9); pg.position.x = .02; b.add(pg);
+    const ang = (c / cols) * Math.PI * 2; b.userData = { x: Math.cos(ang) * .55 + (r() - .5) * .06, z: Math.sin(ang) * .55 + (r() - .5) * .06, ry: (r() - .5) * .5, th };
+    g.add(b); books.push(b); }
+  const ys = new Array(cols).fill(0); books.forEach((b, i) => { b.userData.y = ys[i % cols] + b.userData.th / 2; ys[i % cols] += b.userData.th; });
+  g.userData.grow = u => { const k = u * n; books.forEach((b, i) => { const v = clamp(k - i); b.visible = v > 0; const d = (1 - easeOut(v)) * 1.6;
+    b.position.set(b.userData.x, b.userData.y + d, b.userData.z); b.rotation.set(0, b.userData.ry + d * .8, 0); }); };
+  g.userData.grow(1); return g;
+}
+// a Khurasan-type tomb (original): octagonal brick-and-tile body with a pointed iwan on every face, a tiled drum and a ribbed turquoise dome
+// (gold finial), set on a low platform. userData.glow(u) lights the iwans from inside. Origin at the base centre.
+export function khurasanTomb({ r = 7, h = 8, domeR = 5.6, domeCol = '#2aa8b0', seed = 55 } = {}) {
+  const g = new THREE.Group(); const brick = MAT.brick(); const tile = MAT.tile({ base: '#1c6f8a', line: '#f4ecd8', accent: '#e0b040', repeat: [2, 2] });
+  const plat = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.45, r * 1.5, .6, 8), stoneMat('#cbb894')); plat.position.y = .3; g.add(plat);
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 8), brick); body.rotation.y = Math.PI / 8; body.position.y = .6 + h / 2; g.add(body);
+  const side = 2 * r * Math.sin(Math.PI / 8), apo = r * Math.cos(Math.PI / 8); const glowM = new THREE.MeshBasicMaterial({ color: '#2a1a08' }); const glows = [];
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; const w = archWall({ w: side * .98, h: h * .92, aw: side * .55, ah: h * .62, depth: .35, mat: tile }); w.position.set(Math.sin(a) * (apo + .05), .6, Math.cos(a) * (apo + .05)); w.rotation.y = a; g.add(w);
+    const n = new THREE.Mesh(new THREE.PlaneGeometry(side * .55, h * .62), glowM.clone()); n.position.set(Math.sin(a) * (apo - .25), .6 + h * .31, Math.cos(a) * (apo - .25)); n.rotation.y = a; g.add(n); glows.push(n); }
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; const b = calligraphyBand({ w: side * .98, h: 1.0, seed: seed + i }); b.position.set(Math.sin(a) * (apo + .3), .6 + h - .75, Math.cos(a) * (apo + .3)); b.rotation.y = a; g.add(b); b.userData.reveal && b.userData.reveal(1); }
+  const dmat = new THREE.MeshStandardMaterial({ color: domeCol, roughness: .3, metalness: .2, emissive: '#0a3a40', emissiveIntensity: .25 });
+  const dm = dome({ r: domeR, h: domeR * 1.55, drumH: domeR * .55, onion: 1.0, mat: dmat, drumMat: MAT.tile({ base: '#14307a', line: '#f1e6c8', repeat: [10, 1] }), ribs: 16, windows: 8 }); dm.position.y = .6 + h; g.add(dm);
+  const L = new THREE.PointLight('#ffc070', 0, r * 3, 1.5); L.position.y = h * .4; g.add(L);
+  g.userData = { dome: dm, height: .6 + h + domeR * 2.1, glow: u => { glows.forEach(n => n.material.color.set('#2a1a08').lerp(new THREE.Color('#ffc878'), u)); L.intensity = 20 * u; } };
+  return g;
+}
