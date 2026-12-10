@@ -138,6 +138,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · (scheduled, not published yet: 11:00, Metricool 462496027)
 - [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
 - [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)

@@ -1,0 +1,66 @@
+{"alternate_locations":{"servers":[{"server":"dn721803.ca.archive.org","dir":"/0/items/CHR_1913121101"}],"workable":[{"server":"dn721803.ca.archive.org","dir":"/0/items/CHR_1913121101"}]},"created":1796911093,"d1":"ia601403.us.archive.org","d2":"ia801403.us.archive.org","dir":"/23/items/CHR_1913121101","files":[{"name":"1913121101.xml","source":"original","mtime":"1662798199","size":"22240","md5":"66047960ed87fd2f41e800c3a32a9008","crc32":"34f004f0","sha1":"4041712f95331d983d7a40eda9eb484ee2e6d1e4","format":"Metadata"},{"name":"CHR.xml","source":"original","mtime":"1662798214","size":"3599","md5":"cd85a3ec3bb03fac35ac62e2edee92af","crc32":"b5c6bd2b","sha1":"7b93eea9fae266789e7ccf991e033232cb5524f6","format":"Metadata"},{"name":"CHR_1913121101.pdf","source":"derivative","pdf_module_version":"0.0.19","format":"Text PDF","original":"CHR_1913121101_page_numbers.json","mtime":"1662799365","size":"10438532","md5":"3f2882c423e419b774faca0dda99c77c","crc32":"c897d3a9","sha1":"bbc862cbe9d4ac60bd3598a0854420efd1f4f231"},{"name":"CHR_1913121101_archive.torrent","source":"metadata","btih":"030c126ac76ea2e3bf378372cc67a9ef212bd0fd","mtime":"1684277279","size":"6605","md5":"00318352c375fa4d86a097776a6dd990","crc32":"6e484b81","sha1":"34d86a260aabc3e8fc03f31506f05716a05c100f","format":"Archive BitTorrent"},{"name":"CHR_1913121101_chocr.html.gz","source":"derivative","ocr":"tesseract 5.2.0-1-gc42a","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.7363","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"chOCR","original":"CHR_1913121101_jp2.zip","mtime":"1662798847","size":"2258700","md5":"77a99726d12cd83752ff9d6a32dd4c92","crc32":"3a8c2e14","sha1":"63f46645a717fed8a98e16745580a05fcdc8f753"},{"name":"CHR_1913121101_djvu.txt","source":"derivative","format":"DjVuTXT","original":"CHR_1913121101_djvu.xml","mtime":"1662799248","size":"156851","md5":"6ce6b441eca7d7d43566a6adb95d115e","crc32":"2110991f","sha1":"0941b4cde44a53abc7a04090cf4c3b1ebb126691"},{"name":"CHR_1913121101_djvu.xml","source":"derivative","format":"Djvu XML","original":"CHR_1913121101_hocr.html","mtime":"1662799190","size":"2265760","md5":"c280528bec68c73e3daa3853a61e2adf","crc32":"b045efbf","sha1":"692ca2fa19fdf2487511692df2d0accdd96f7ac4"},{"name":"CHR_1913121101_files.xml","source":"original","format":"Metadata","md5":"f7c24b1ed5cc17397824903b5ce6c113","summation":"md5"},{"name":"CHR_1913121101_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.1.0","hocr_char_to_word_hocr_version":"1.1.15","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.7363","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"hOCR","original":"CHR_1913121101_chocr.html.gz","mtime":"1662799169","size":"4356883","md5":"4a0ddbd9597108f8bd9701b60bb92bbf","crc32":"7772a9b9","sha1":"968eda6158a417d4f1a521ff592617091b422f4d"},{"name":"CHR_1913121101_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"CHR_1913121101_hocr.html","mtime":"1662799204","size":"136","md5":"793c5bd6a129de321fcf52f701ad17ee","crc32":"ec074dfa","sha1":"7eadb3e615b741adba9ca0a61616709058440cbb"},{"name":"CHR_1913121101_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"1649","word_conf_11_20":"675","word_conf_21_30":"847","word_conf_31_40":"836","word_conf_41_50":"880","word_conf_51_60":"993","word_conf_61_70":"1198","word_conf_71_80":"1770","word_conf_81_90":"3436","word_conf_91_100":"15768","format":"OCR Search Text","original":"CHR_1913121101_hocr.html","mtime":"1662799237","size":"74922","md5":"a0e044b77b8fa54aa7eac8ec2f782d34","crc32":"ea144577","sha1":"b485ef27ff5434303ec7340fff260d290d67703a"},{"name":"CHR_1913121101_images.zip","source":"original","mtime":"1662798220","size":"22350868","md5":"668378168e36680b28d440fcd4abd453","crc32":"467d5483","sha1":"c4eda57fc91d207ecfcd66ced4a8fd6e2c7c3ab6","format":"Generic Raw Book Zip","filecount":"8"},{"name":"CHR_1913121101_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"CHR_1913121101_images.zip","mtime":"1662798270","size":"22370340","md5":"6701c676bcbda2371f0fd44c9bb8e3ef","crc32":"58e8082b","sha1":"f32ca7de7d49f2a27403e87cd1ba152e08926c35","filecount":"8"},{"name":"CHR_1913121101_meta.sqlite","source":"original","mtime":"1662798224","size":"57344","md5":"3d3c8cbd38be6219ec52f2a79d48edfa","crc32":"82f1a03a","sha1":"fa8311993faf4187b21ff777e9616dba961aa595","format":"Metadata"},{"name":"CHR_1913121101_meta.xml","source":"original","mtime":"1684277273","size":"5183","md5":"c2552f7e2c4536781b3992b0330f01e8","crc32":"75e442db","sha1":"1aeb3a2cfcebbe386beecd41b33f4b53166ce196","format":"Metadata"},{"name":"CHR_1913121101_page_numbers.json","source":"derivative","format":"Page Numbers JSON","original":"CHR_1913121101_djvu.xml","mtime":"1662799265","size":"1384","md5":"55bea02704d49b66a6db1c28e49e1d04","crc32":"853e4477","sha1":"97ef85a2626c9f1f43b083aecc972ccd9d746f29"},{"name":"CHR_1913121101_scandata.xml","source":"derivative","format":"Scandata","original":"CHR_1913121101_djvu.xml","mtime":"1662799260","size":"2590","md5":"9e316ae8dd5c3bbfa31773f06de6d05b","crc32":"a118a78d","sha1":"a20783f210c8425044d139d0760a4666db5e9e96"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1662799389","size":"20056","md5":"b6de7dca879c4e0d16ae4e8a7f87b288","crc32":"f1f7160b","sha1":"2a79764a09107192e9a1b1229fa58477257c338e","format":"Item Tile","rotation":"0"},{"name":"articles_1913121101.xml","source":"original","mtime":"1662798211","size":"192810","md5":"4f4ebbf185010c2e0eb5a56cb266d67e","crc32":"1e530282","sha1":"0b86ce20a526678ad18a93ddde75a9301f6d48e4","format":"Metadata"}],"files_count":19,"item_last_updated":1684277279,"item_size":64584803,"metadata":{"identifier":"CHR_1913121101","adaptive_ocr":"true","collection":["peel_newspapers","peel","university_of_alberta_libraries","toronto"],"collective_title":"Claresholm review","coverage":"Canada;Alberta;Claresholm","date":"1913-12-11","description":"Page 1: \n \n - Financial Statement Town of Claresholm \n \n - Nick Scores Another \n \n - Want Packing Plant \n \n - Rather Easy Victims \n \n - Suggested Fair Circuit \n \n - Thoroughbred Poultry \n \n - Claresholm and District \n \n - Pres. Ladies Entertain \n \nPage 2: \n \n - Chapter X \n \n - A Hard Luck Story \n \n - A Soaring Skyscraper \n \n - Making His Point \n \n - To Develop Zinc Mines \n \n - Cooking a Hedgehog \n \n - Testing Butter Moisture \n \n - Follows Instructions \n \n - A Fine Voice \n \n - Tragic \n \n - A Stage Episode \n \n - Local News \n \n - An Old New York Grave \n \n - That Settles It \n \n - Local News \n \n - Explained at Last \n \n - Possible Mourner \n \n - Local News \n \n - Signature Experts \n \n - A Statesman \n \n - Local News \n \n - Force of Habit \n \n - Men Are So Uncertain \n \n - The Fixed Charge \n \n - Not So Bad \n \n - An Even Break \n \n - Local News \n \n - Local News \n \n - Local News \n \nPage 3: \n \n - Wrecked by Locusts \n \n - Bread in Germany \n \n - Fish in the Sea of Gallice \n \n - Deserves No Credit \n \n - What They Wood in Germany \n \n - Why Geroge Exploded \n \n - A Bourget Tale \n \n - Increase of Militia \n \n - Local News \n \n - Genius of a Painter \n \n - A Famous Woman Detective \n \n - Patriotism is Remebered \n \n - Doctors Condemn Oily Liniments \n \n - All is Well \n \n - Delicacy Did the Trick \n \n - A Safe Prediction \n \n - Local News \n \n - Who Left the Auto \n \n - Local News \n \n - Local News \n \n - Southern Hospitality \n \n - Largest Tree Trunk \n \n - Local News \n \n - His Design \n \n - Calendars \n \n - Local News \n \n - Local News \n \n - No Guch Luck \n \nPage 4: \n \n - Mission Circle Tea and Sale \n \n - New Fire Chief \n \n - Election Rsults Elsewhere \n \n - December Rod and Gun \n \n - Coming and Going \n \n - Clear Lakers Dance \n \n - Fire at Carmangay \n \n - Old's School Scorched \n \nPage 5: \n \n - A Poultry Lecture \n \n - R. M. Council 1914 \n \n - Said to be Good \n \n - Pres. Anniversary Service \n \n - Shoot at Smedstad's \n \n - Little Bow R. M. Qrangized \n \n - Winter Comfort for You \n \n - Local News \n \n - Xmas Trees for All \n \nPage 6: \n \n - An Historic Spot \n \n - A Forgotten Burns Poem \n \n - Gentle Reminder \n \n - Why the Burglar Iaughed \n \n - Domestic Change Only \n \n - A Suggestion \n \n - New York's Speedway \n \n - Local News \n \n - County Fairs \n \n - A Bridge of Ants \n \n - Education \n \n - Even Britons Admit It \n \n - Local News \n \n - Local News \n \n - Not His Job \n \n - Local News \n \n - Pictures to Teach Farmers \n \n - Local News \n \n - Translatic Record \n \n - Glass Windows \n \n - Local News \n \n - Any Man \n \n - Local News \n \n - Extroardinary Kindness \n \n - A Severe Blow \n \n - A Soft Answer \n \n - A Leagend of Lace \n \n - Animal Ages \n \n - Local News \n \n - His Task \n \n - Local News \n \n - Local News \n \nPage 7: \n \n - Gripped by a Lion \n \n - The Livelight in His Eyes \n \n - Tour Milinery \n \n - Baby Midshipmen \n \n - Our Useless Buffaloes \n \n - Courage of Napoleon \n \n - Japanese \"Movies\" \n \n - Traveler's Lunch \n \n - Putting Trees to Bed \n \n - Basketball \n \n - But She Hadn't \n \n - Shut Her Off \n \n - Old China \n \n - Fox Hunting \n \n - Deviled Macaroni \n \n - An Optimist's Epitaph \n \n - Impertant to Him \n \n - Mother's Tongue \n \n - Universal \n \n - Spanish Pessants \n \n - Mestly All Talk \n \n - Local News \n \n - Palpitation of the Heart \n \n - Is Link with Nelson \n \n - Chatty Welshmen \n \n - Of Holland \n \n - Tale of a Lost Will \n \n - Tidy to the Last \n \n - The Maifestation \n \n - In a Way \n \nPage 8: \n \n - Construction Commences \n \n \n","extent":"v. : ill.","genre":"Newspaper","issuance":"continuing","language":"English","mediatype":"texts","notes":"[public]: Weekly. Imprint varies. Published 1904 to 16 March 1916. 7 April 1916, merged with &lt;i&gt;Claresholm advertiser&lt;/i&gt; to form the &lt;i&gt;Claresholm review-advertiser&lt;/i&gt;.  ","publisher":"L.D. Shilling","scanner":"Internet Archive Python library 2.1.0","title":"Claresholm review (1913-12-11)","uploader":"digitization.IAscript@ualberta.ca","publicdate":"2022-09-10 08:23:32","addeddate":"2022-09-10 08:23:32","identifier-access":"http://archive.org/details/CHR_1913121101","identifier-ark":"ark:/13960/s2c378r0hm2","imagecount":"8","ocr":"tesseract 5.2.0-1-gc42a","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.7363","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","pdf_module_version":"0.0.19","subject":"Claresholm review"},"page_numbers":{
+    "identifier": "/var/tmp/autoclean/derive/chr_1913121101/chr_1913121101",
+    "confidence": 0,
+    "pages": [
+        {
+            "leafNum": 1,
+            "ocr_value": [
+                "I"
+            ],
+            "confidence": 0,
+            "pageNumber": "1"
+        },
+        {
+            "leafNum": 2,
+            "ocr_value": [
+                "Li",
+                "1"
+            ],
+            "confidence": 0,
+            "pageNumber": "2"
+        },
+        {
+            "leafNum": 3,
+            "ocr_value": [
+                "1"
+            ],
+            "confidence": 0,
+            "pageNumber": "3"
+        },
+        {
+            "leafNum": 4,
+            "ocr_value": [
+                "4"
+            ],
+            "confidence": 0,
+            "pageNumber": "4"
+        },
+        {
+            "leafNum": 5,
+            "ocr_value": [
+                "2"
+            ],
+            "confidence": 0,
+            "pageNumber": "5"
+        },
+        {
+            "leafNum": 6,
+            "ocr_value": [
+                "19",
+                "I"
+            ],
+            "confidence": 0,
+            "pageNumber": "6"
+        },
+        {
+            "leafNum": 7,
+            "ocr_value": [
+                "34",
+                "4",
+                "c"
+            ],
+            "confidence": 0,
+            "pageNumber": "7"
+        }
+    ]
+},"server":"ia801403.us.archive.org","uniq":66508346,"workable_servers":["ia801403.us.archive.org","ia601403.us.archive.org"]}

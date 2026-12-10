@@ -9724,5 +9724,105 @@
     "youtube_count_note": "Dec 9 already has 5 YouTube uploads (09:30 film, 10:00 part, 12:30 short, 17:30 film, 22:15 Right Now) and the 24 h around 18:30 is over 8; Dec 10 is full (10:00 x2, 11:00, Thursday 14:00 Remember This), Dec 11 has 10:00 Part 3, 16:00 pipe film plus flagship and news, Dec 12 has 10:00 Part 4 and the 15:00 long video; Dec 13 11:00 is the first 10/11/14 slot under both caps. Fun-fact Shorts are lowest priority."
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes",
+  "topic_used": "Edmonton Daily Capital (Last Edition), Wed Dec 10, 1913, p. 10, 'WOMAN ELECTED IN CALGARY.': Calgary, Dec. 10 dispatch: the complete returns of the municipal election showed the sweeping victory of Miss Anna G. Foote, women's candidate for school trustee, who defeated Colonel James Walker, chairman of the school board, by a majority of 1,000. Supporting: Claresholm Review Dec 11, 1913 p. 4 ('she heads the list with 3,194 votes'). Background: CBE (first woman trustee elected in the city; retired Calgary teacher; Annie Foote School in Temple); City of Calgary (Annie Gale, first woman alderman in Canada, elected December 1917).",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Capital (Edmonton, Alta., daily), Last Edition, Vol. IV",
+  "page": 10,
+  "year": 1913,
+  "issue_date": "1913-12-10",
+  "archive_id": "EDO_1913121001",
+  "scan_shown": "real page images: page-1 nameplate and date line 'EDMONTON, WEDNESDAY, DECEMBER 10, 1913' (front-page headlines kept outside the crop) and the page-10 item only (headline to 'by a majority of 1,000.')",
+  "sources": [
+   "https://archive.org/details/EDO_1913121001",
+   "https://archive.org/metadata/EDO_1913121001",
+   "https://archive.org/download/EDO_1913121001/page/n9.jpg",
+   "https://archive.org/download/EDO_1913121001/page/n0.jpg",
+   "https://archive.org/details/CHR_1913121101",
+   "https://archive.org/download/CHR_1913121101/CHR_1913121101_djvu.txt",
+   "https://anniefoote.cbe.ab.ca/school",
+   "https://en.wikipedia.org/wiki/1913_Calgary_municipal_election",
+   "https://www.calgary.ca/arts-culture/heritage-sites/city-hall-annie-gale.html",
+   "https://www.calgary.ca/info-requests/archives/calgary-votes.html",
+   "https://calgaryinsight.ca/communities/temple/"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-10-HISTORY.md",
+   "note": "R1 (audits/2026-12-10-HISTORY-round1.md) NOT APPROVED: second trustee's name 'J. C. McNEIL' on the drawn result board unconfirmed (OCR 'MeNedil', Wikipedia 'John C. McNeill') -> removed; board shows only 1. ANNIE FOOTE · HEADS THE LIST. R2: APPROVED (all 14 claims pass; C14 link lane-checked)."
+  },
+  "stories_dropped": [
+   "1900, 1901, 1903, 1905, 1907, 1908, 1911: years used in the last 7 days",
+   "1902 (Edmonton Bulletin Dec 12, Wetaskiwin Times Dec 11, Ponoka Herald Dec 12): travel notes, ads, hotel arrivals only",
+   "1904 (Edmonton Bulletin Dec 10): a Calgary cattle-sale line and hotel arrivals; Ponoka Herald Dec 16: a one-line political view: weak",
+   "1906 (Edmonton Bulletin Dec 10, Red Deer News Dec 11, Saturday News Dec 15): election bribery charge refuted (crime-adjacent), Elks officers, Normal School tenders (Dec 2 Origins subject), Canadian Club forming (thin), mayor elected (mayor story 2 days after Dec 8)",
+   "1909 (Crossfield Chronicle, Edmonton Bulletin Dec 10): local notes; a hunting accident (excluded); council attendance quip (thin)",
+   "1910 (Dec 10 papers): Bellevue mine disaster dispatch (tragedy), court house money (thin), Calgary university bill (Dec 1 subject), national soccer win (Dec 9 was soccer), gas franchise for Strathmore",
+   "1912 (Edmonton Bulletin Dec 10): 'Oil Rush at Calgary' (oil claims from Okotoks to beyond Cochrane): strong, but the Turner Valley oil boom was the Nov 25 flagship on Facebook (0d rule 3)"
+  ],
+  "backups": [
+   "Edmonton Bulletin 1912-12-10: oil-claims rush at the Calgary land office (Facebook topic rule)",
+   "Wetaskiwin Times 1913-12-11: Mayor Sinnott's municipal packing plant plan (Calgary, Dec 8)",
+   "Red Deer News 1906-12-11: steps to form a Canadian Club in Calgary"
+  ],
+  "no_repeat_note": "1913 not used in the previous 7 days (Dec 3-9: 1908, 1905, 1901, 1907, 1900, 1903, 1911). No earlier post about Annie Foote, Annie Gale, women trustees or the school board. Dec 8 HISTORY was a mayoral acclamation (different subject, person and office; soccer episode in between). Colonel James Walker appeared as background in the Dec 7 Inglewood flagship; here only named in the paper's words.",
+  "length_s": 43.63,
+  "video_path": "studio-videos/2026-12-10-HISTORY-1913-annie-foote/calgary-on-this-day-2026-12-10.mp4",
+  "thumbnail": "studio-videos/2026-12-10-HISTORY-1913-annie-foote/calgary-on-this-day-2026-12-10-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-HISTORY-1913-annie-foote/calgary-on-this-day-2026-12-10.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-HISTORY-1913-annie-foote/calgary-on-this-day-2026-12-10-thumb.jpg"
+  },
+  "package": "packages/2026-12-10-HISTORY-1913-annie-foote.md",
+  "scene": "production/2026-12-10-HISTORY-1913-annie-foote/scene.js",
+  "identity": "storyteller (+ civic document highlight, explainer key lines and stamp, drawn result board, real-geography map for the today beat)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.966,
+   "lines_checked": 8,
+   "pauses_closed": [],
+   "check_lines": [
+    4
+   ],
+   "check_note": "line 4 'Claresholm' is spoken from the voice list (said 'Clairzhome'); ASR heard 'Claire's home', the correct local pronunciation (two words to the ASR); line 1 'a hundred and thirteen' transcribed as digits; line 6 'in Temple' heard 'and temple' (ASR); all names (Foote, Walker, Annie Gale, Temple, Edmonton) heard correctly",
+   "voice_list_added": null,
+   "voiced_before_audit": "voiced while the audit ran to save time; the approved script is word for word the voiced lines (lines_used.json = tts_lines.json), so no re-voice was needed"
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; the falling ballot moved below the hook text; ballot box raised clear of the caption band; Temple map re-framed so no empty edge shows)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "peak_dbfs": -4.3,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/communities/temple/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "200 via the studio-probe lane, Dec 10, 2026 ('Temple, Calgary: population, 311 requests and crime | Calgary Insight')",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 462496027,
+    "uuid": "2492682604287314267",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2492682604287314267",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-10T11:00 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the 11:00 series slot. The only other post at 11:00 today is a YouTube-only deferred budget Short (no Instagram/Facebook), the same arrangement as Dec 8; Instagram/Facebook posts today: 10:00 (Origins Part 2, Instagram)."
  }
 ]
