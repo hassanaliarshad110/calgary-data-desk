@@ -1,64 +1,41 @@
-"""On This Day archive fetch v2, 2026-12-10 (temporary; tts.py is restored right after). Threaded, hard time budget."""
-import json, os, re, sys, time, urllib.request, urllib.parse, threading
-from concurrent.futures import ThreadPoolExecutor
+"""On This Day scan fetch, 2026-12-10 (temporary; tts.py is restored right after)."""
+import json, os, re, sys, time, urllib.request
+import xml.etree.ElementTree as ET
 sys.stdout.reconfigure(line_buffering=True)
-T0 = time.time(); BUDGET = 16 * 60
-out = sys.argv[1]; os.makedirs(out + '/ocr', exist_ok=True); os.makedirs(out + '/hits', exist_ok=True)
+out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 UA = {'User-Agent': 'CalgaryInsight-archive-reader/1.0 (calgaryinsight.ca)'}
-def get(url, tries=2, to=25):
-    err = None
+def get(url, to=60, tries=3):
     for i in range(tries):
-        if time.time() - T0 > BUDGET: return None
-        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=to).read().decode('utf-8', 'replace')
-        except Exception as e: err = e; time.sleep(2)
-    print('FAIL', url, err); return None
-cols = set()
-for ident in ('SDN_1911120901', 'EDD_1907120601'):
-    m = get(f'https://archive.org/metadata/{ident}/metadata')
-    print('meta', ident, (m or '')[:300])
-    if m:
-        c = json.loads(m).get('result', {}).get('collection', [])
-        cols.update([c] if isinstance(c, str) else c)
-cols = sorted(c for c in cols if c not in ('americana', 'additional_collections')) or ['peel']
-print('collections', cols, round(time.time() - T0))
-json.dump(cols, open(out + '/collections.json', 'w'))
-colq = ' OR '.join(f'collection:{c}' for c in cols)
-SKIP = {1900, 1901, 1903, 1905, 1907, 1908, 1911}
-def search(y):
-    q = f'date:[{y}-12-10 TO {y}-12-16] AND mediatype:texts AND ({colq})'
-    r = get('https://archive.org/advancedsearch.php?' + urllib.parse.urlencode({'q': q, 'fl[]': ['identifier', 'title', 'date'], 'rows': 1000, 'output': 'json'}, doseq=True), to=40)
-    try: docs = json.loads(r)['response']['docs'] if r else []
-    except Exception: docs = []
-    for d in docs: d['year'] = y
-    print('search', y, len(docs), round(time.time() - T0)); return docs
-allitems = []
-with ThreadPoolExecutor(6) as ex:
-    for docs in ex.map(search, range(1900, 1970)): allitems += docs
-json.dump(allitems, open(out + '/items.json', 'w'), indent=0)
-first = {}
-for d in sorted(allitems, key=lambda d: str(d.get('date', ''))):
-    m = re.match(r'^([A-Z0-9]+)_(\d{8})\d\d$', d['identifier'])
-    if not m: continue
-    first.setdefault((d['year'], m.group(1)), d)
-sel = [d for (y, p), d in sorted(first.items()) if y not in SKIP and y <= 1930]
-print('ocr to fetch', len(sel), round(time.time() - T0))
-index = []; lock = threading.Lock()
-def ocr(d):
-    ident = d['identifier']
-    t = get(f'https://archive.org/download/{ident}/{ident}_djvu.txt', to=40)
-    rec = {**d, 'ocr': bool(t)}
-    if t:
-        open(f'{out}/ocr/{ident}.txt', 'w').write(t)
-        pages = t.split('\f'); hits = []
-        for pi, pg in enumerate(pages):
-            for m in re.finditer(r'(?i)calga\w*|ca1gary|calgarv', pg): hits.append((pi, m.start(), pg[max(0, m.start() - 700): m.start() + 900]))
-        txt = []; last = (-1, -10000)
-        for pi, st, ctx in hits:
-            if pi == last[0] and st - last[1] < 900: continue
-            txt.append(f'=== {ident} page-index {pi} (of {len(pages)}) offset {st} ===\n{ctx}\n'); last = (pi, st)
-        if txt: open(f'{out}/hits/{ident}.txt', 'w').write('\n'.join(txt))
-        rec.update(pages=len(pages), calgary_hits=len(hits))
-    with lock: index.append(rec)
-with ThreadPoolExecutor(8) as ex: list(ex.map(ocr, sel))
-json.dump(sorted(index, key=lambda d: d['identifier']), open(out + '/index.json', 'w'), indent=1)
-print('done', len(index), round(time.time() - T0))
+        try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=to).read()
+        except Exception as e: print('retry', url, e); time.sleep(3)
+    return None
+for ident, keys in (('EDO_1913121001', ['WOMAN', 'ELECTED', 'IN', 'CALGARY']), ('CHR_1913121101', ['Annie', 'Foote'])):
+    m = get(f'https://archive.org/metadata/{ident}')
+    if m: open(f'{out}/{ident}_metadata.json', 'wb').write(m)
+    x = get(f'https://archive.org/download/{ident}/{ident}_djvu.xml', to=120)
+    if not x: print('no xml', ident); continue
+    root = ET.fromstring(x)
+    objs = root.iter('OBJECT'); found = None; pages = []
+    for pi, obj in enumerate(root.iter('OBJECT')):
+        w = int(obj.get('width')); h = int(obj.get('height')); words = []
+        for wd in obj.iter('WORD'):
+            c = [int(v) for v in wd.get('coords').split(',')[:4]]   # l,b,r,t
+            words.append([wd.text or '', c[0], c[3], c[2], c[1]])
+        pages.append((w, h, words))
+        toks = [a[0].strip(',.') for a in words]
+        for i in range(len(toks) - len(keys) + 1):
+            if all(toks[i + k].lower().startswith(keys[k].lower()) for k in range(len(keys))):
+                found = pi if found is None else found
+    print(ident, 'pages', len(pages), 'found', found)
+    json.dump({'found_page_index': found, 'sizes': [(p[0], p[1]) for p in pages]}, open(f'{out}/{ident}_pages.json', 'w'))
+    for pi in sorted({0, found if found is not None else 0}):
+        w, h, words = pages[pi]
+        json.dump({'width': w, 'height': h, 'words': words}, open(f'{out}/{ident}_p{pi}_words.json', 'w'))
+        img = get(f'https://archive.org/download/{ident}/page/n{pi}_w2400.jpg', to=120)
+        if img: open(f'{out}/{ident}_n{pi}_w2400.jpg', 'wb').write(img)
+        full = get(f'https://archive.org/download/{ident}/page/n{pi}.jpg', to=180)
+        if full: open(f'{out}/{ident}_n{pi}_full.jpg', 'wb').write(full)
+for u, n in (('https://calgaryinsight.ca/communities/', 'ci_communities.html'),):
+    b = get(u)
+    if b: open(f'{out}/{n}', 'wb').write(b)
+print('done')
