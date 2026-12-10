@@ -1,9 +1,13 @@
 {
  "v": [
-  "Your tap water starts in the Rocky Mountains.",
-  "Rain and melting snow run down creeks into the Bow and Elbow rivers.",
-  "The Bow feeds the Bearspaw plant, which mostly serves the north of the city.",
-  "The Elbow fills the Glenmore Reservoir, and the Glenmore plant serves the south.",
-  "Which river is in your tap, Bow or Elbow? Drop your thoughts below."
- ]
+  "On this day in nineteen thirteen, Calgary's first woman school trustee was in the news.",
+  "A hundred and thirteen years ago today, an Edmonton daily printed the result.",
+  "It said Miss Foote, the women's candidate, won a sweeping victory.",
+  "She beat the school board's own chairman, Colonel James Walker, by a thousand votes.",
+  "A Claresholm paper said she topped the whole list.",
+  "Four years later, Calgary elected Annie Gale, the first woman alderman in Canada.",
+  "Today, a school in Temple, in northeast Calgary, carries Annie Foote's name.",
+  "Would you have voted for her? Yes or no?"
+ ],
+ "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
 }
