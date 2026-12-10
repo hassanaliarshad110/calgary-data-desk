@@ -25,6 +25,53 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary RIGHTNOW evidence fetch (2026-12-10 evening) ---
+import concurrent.futures as cf
+def _get(u, t=60):
+    err = ''
+    for _ in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t)
+            return r.read().decode('utf-8', 'replace')
+        except Exception as e:
+            err = 'ERR ' + repr(e)
+    return err
+mw = os.path.join(out, 'rightnow'); os.makedirs(mw, exist_ok=True)
+base = "https://dd.weather.gc.ca/today/observations/swob-ml/20261210/CYYC/"
+idx = _get(base)
+files = sorted(set(re.findall(r'href="([^"]+\.xml)"', idx))) if not idx.startswith('ERR') else []
+obs = {}
+def one(f):
+    x = _get(base + f); d = {}
+    for m in re.finditer(r'<element name="([^"]+)"[^>]*?value="([^"]*)"', x): d[m.group(1)] = m.group(2)
+    return f, d
+with cf.ThreadPoolExecutor(16) as ex:
+    for f, d in ex.map(one, files): obs[f] = d
+json.dump(obs, open(os.path.join(mw, 'swob_20261210.json'), 'w'), indent=0)
+jobs = [('alerts_api.json','https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'),
+        ('citypage_ab52.json','https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en'),
+        ('citypage_index_today.html','https://dd.weather.gc.ca/today/citypage_weather/AB/'),
+        ('citypage_old.xml','https://dd.weather.gc.ca/citypage_weather/xml/AB/s0000047_e.xml'),
+        ('weather_gc_calgary.html','https://weather.gc.ca/en/location/index.html?coords=51.046,-114.057'),
+        ('eccc_daily_2026_12.csv','https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2026&Month=12&Day=1&timeframe=2&submit=Download+Data'),
+        ('cal_newsroom.html','https://newsroom.calgary.ca/'),
+        ('cal_roads.html','https://www.calgary.ca/roads/conditions.html')]
+def dl(j): open(os.path.join(mw, j[0]), 'w').write(_get(j[1], 90))
+with cf.ThreadPoolExecutor(8) as ex: list(ex.map(dl, jobs))
+# follow citypage index to latest Calgary file
+try:
+    ix = open(os.path.join(mw,'citypage_index_today.html')).read()
+    hrs = sorted(set(re.findall(r'href="(\d\d)/"', ix)))
+    for h in hrs[-2:]:
+        l = _get('https://dd.weather.gc.ca/today/citypage_weather/AB/' + h + '/')
+        fs = sorted(set(re.findall(r'href="([^"]*s0000047_en\.xml)"', l)))
+        if fs:
+            open(os.path.join(mw, 'citypage_latest_%s.xml' % h), 'w').write(_get('https://dd.weather.gc.ca/today/citypage_weather/AB/' + h + '/' + fs[-1]))
+            open(os.path.join(mw, 'citypage_latest_%s_name.txt' % h), 'w').write(fs[-1])
+except Exception as e:
+    open(os.path.join(mw,'citypage_err.txt'),'w').write(repr(e))
+print('rightnow fetch done'); sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
