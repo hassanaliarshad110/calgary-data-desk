@@ -15,3 +15,7 @@ IH = https://im.imamhussain.org/english/personalities/2663 (text credited to ima
 Not used: who poisoned him (reports differ: Hisham ibn Abd al-Malik / Ibrahim ibn al-Walid — WSB); "first person descended from both" (no page read says "first"); his presence at Karbala as a child (Topic 1's ground today); the dome over the Imams and its 1925 demolition (ep53).
 Visuals: original procedural 3D. The Imams appear only as light (holyLight3D / lit graves); lineage shown as two travelling lights that merge. Baqi models reused from ep51/ep53 (not copied from photos).
 Fact-check (independent subagent) round 1: APPROVED (all six lines OK; non-blocking notes: minority birth date 3 Safar and other death years 117/118 AH exist; 1 Rajab / 114 AH are the main view in both sources; Imam al-Hasan = 'his father's uncle' in WSB and maternal grandfather via #3 — same person).
+Published Dec 10 2026: Facebook Reels via Metricool — Urdu 13:00 Dubai (post 461769075), Arabic 16:00 Dubai (post 461769092); files on branch social-media shia-voice/ep56_baqir-grave-baqi_ur|ar.mp4/.jpg. Length ur 48.0 s, ar 47.3 s.
+Facebook captions (no citations, no links):
+ur: آج پیدا ہونے والے امام… کس کے پہلو میں دفن ہیں؟ / کیا آپ نے جنت البقیع میں امام باقر (ع) کو سلام کیا ہے؟ کمنٹ کریں 👇 / #امام_باقر #جنت_البقیع #یکم_رجب #مدینہ #ShiaVoice
+ar: الإمامُ الذي وُلِدَ اليوم… بجانبِ مَن دُفِن؟ / هل سلّمتم على الإمام الباقر (ع) في البقيع؟ اكتبوا تعليقاً 👇 / #الإمام_الباقر #البقيع #الأول_من_رجب #المدينة_المنورة #ShiaVoice

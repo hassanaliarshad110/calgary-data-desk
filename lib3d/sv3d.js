@@ -4,7 +4,7 @@
      "three": "../../lib3d/vendor/three/build/three.module.js", "three/addons/": "../../lib3d/vendor/three/jsm/"
    Pieces: makeStage (renderer + bloom + grade), skyDome, stars, envFromSky, terrain, dome, minaret, archWall, arcade, tiledFloor,
            lantern, lightShaft, godRays, holyLight3D, silhouette, bookshelf, library, scroll, particles, cityscape, shrine, camKeys
-           (+ later episodes' pieces, listed in README; ep49: graveyard, qubba, cityWall, turbans, lightProcession).
+           (+ later episodes' pieces, listed in README; ep49: graveyard, qubba, cityWall, turbans, lightProcession; ep56: crescent, mudHouses, lightArc).
    Rules: holy personalities appear ONLY as holyLight3D (never a figure); everyone else only as silhouette() (featureless, dark). */
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
@@ -1203,5 +1203,51 @@ export function khurasanTomb({ r = 7, h = 8, domeR = 5.6, domeCol = '#2aa8b0', s
   const dm = dome({ r: domeR, h: domeR * 1.55, drumH: domeR * .55, onion: 1.0, mat: dmat, drumMat: MAT.tile({ base: '#14307a', line: '#f1e6c8', repeat: [10, 1] }), ribs: 16, windows: 8 }); dm.position.y = .6 + h; g.add(dm);
   const L = new THREE.PointLight('#ffc070', 0, r * 3, 1.5); L.position.y = h * .4; g.add(L);
   g.userData = { dome: dm, height: .6 + h + domeR * 2.1, glow: u => { glows.forEach(n => n.material.color.set('#2a1a08').lerp(new THREE.Color('#ffc878'), u)); L.intensity = 20 * u; } };
+  return g;
+}
+
+// ---------- added ep56 (Imam al-Baqir's grave): new crescent moon, early-Madinah mud houses, lineage arc ----------
+// thin new crescent (e.g. the first night of a Hijri month) as a sprite facing the camera, with a soft earthshine disc and halo.
+// Place it far away (distance ~800-1500) in the sky; userData.k(v) sets brightness. Origin = moon centre.
+export function crescent({ r = 40, phase = .22, tilt = -.5, color = '#fff6dc' } = {}) {
+  const g = new THREE.Group();
+  const tex = canvasTex(256, 256, (c, w, h) => { const R = w * .38, cx = w / 2, cy = h / 2; c.clearRect(0, 0, w, h);
+    c.fillStyle = 'rgba(190,200,230,.10)'; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill();            // earthshine
+    c.save(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.clip(); c.fillStyle = color; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill();
+    c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(cx + R * 2 * phase, cy - R * .06, R * 1.02, 0, 7); c.fill(); c.restore(); });
+  const m = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, fog: false, rotation: tilt }); const s = new THREE.Sprite(m); s.scale.setScalar(r * 2.4); g.add(s);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(230,236,255,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .35, fog: false })); halo.scale.setScalar(r * 7); g.add(halo);
+  g.userData.k = v => { m.opacity = clamp(v); halo.material.opacity = .35 * clamp(v); };
+  return g;
+}
+// early Madinah: low flat-roofed mud-brick houses with small courtyards, parapets and protruding palm-trunk roof beams, instanced (one draw call per part).
+// clear: [[x, z, r]] kept free; userData.door(i) gives no doors — use userData.lots (centres) to place lights/props in a house. Origin ground centre.
+export function mudHouses({ n = 160, w = 220, d = 220, seed = 56, clear = [], col = '#b8936a' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), C = new THREE.Color();
+  const mat = new THREE.MeshStandardMaterial({ color: col, roughness: 1 }); const beamM = new THREE.MeshStandardMaterial({ color: '#4a3420', roughness: 1 });
+  const walls = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, n * 4); const beams = new THREE.InstancedMesh(new THREE.CylinderGeometry(.09, .09, 1, 5).rotateZ(Math.PI / 2), beamM, n * 6);
+  let kw = 0, kb = 0; const lots = [];
+  for (let i = 0; i < n * 4 && lots.length < n; i++) { const x = (r() - .5) * w, z = (r() - .5) * d;
+    if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr) || lots.some(l => Math.hypot(x - l[0], z - l[1]) < 9)) continue;
+    const sx = 6 + r() * 4, sz = 6 + r() * 4, h = 3 + r() * 1.6, ry = (r() - .5) * .25; Q.setFromEuler(new THREE.Euler(0, ry, 0)); lots.push([x, z, sx, sz, h, ry]);
+    const tint = c => C.set(col).offsetHSL((r() - .5) * .02, (r() - .5) * .08, (r() - .5) * .1);
+    // an L of two rooms around a small open court
+    const parts = [[0, -sz * .25, sx, sz * .5, h], [-sx * .3, sz * .2, sx * .4, sz * .4, h * .85], [sx * .32, sz * .38, sx * .36, .4, h * .55]];
+    parts.forEach(([ox, oz, a, b, hh]) => { const v = new THREE.Vector3(ox, hh / 2, oz).applyQuaternion(Q).add(new THREE.Vector3(x, 0, z));
+      M.compose(v, Q, new THREE.Vector3(a, hh, b)); walls.setMatrixAt(kw, M); walls.setColorAt(kw, tint()); kw++; });
+    for (let b = 0; b < 4; b++) { const v = new THREE.Vector3((b - 1.5) * sx * .24, h - .3, -sz * .5 - .25).applyQuaternion(Q).add(new THREE.Vector3(x, 0, z));
+      M.compose(v, new THREE.Quaternion().setFromEuler(new THREE.Euler(0, ry + Math.PI / 2, 0)), new THREE.Vector3(.7, 1, 1)); beams.setMatrixAt(kb++, M); } }
+  walls.count = kw; beams.count = kb; g.add(walls); g.add(beams); g.userData.lots = lots; return g;
+}
+// a glowing arc of light between two points (a lineage / a bond shown as light), drawn progressively: userData.set(a:[x,y,z], b:[x,y,z], lift), userData.draw(u) 0..1.
+export function lightArc({ color = '#ffd98a', width = .18, seg = 64, opacity = .9 } = {}) {
+  const g = new THREE.Group(); const pts = new Float32Array((seg + 1) * 3); const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pts, 3));
+  const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(new THREE.Vector3(), new THREE.Vector3(0, .01, 0)), 2, width, 6), new THREE.MeshBasicMaterial({ color, transparent: true, opacity, blending: THREE.AdditiveBlending, depthWrite: false })); g.add(tube);
+  const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,240,200,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); head.scale.setScalar(width * 18); g.add(head);
+  let curve = null, U = 0;
+  g.userData.set = (a, b, lift = 3) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), Mid = A.clone().add(B).multiplyScalar(.5); Mid.y += lift; curve = new THREE.QuadraticBezierCurve3(A, Mid, B); g.userData.draw(U); };
+  g.userData.draw = u => { U = clamp(u); if (!curve) return; tube.geometry.dispose(); const n = Math.max(2, Math.round(seg * U));
+    const sub = new THREE.CatmullRomCurve3(Array.from({ length: n + 1 }, (_, i) => curve.getPoint(Math.max(.001, U) * i / n)));
+    tube.geometry = new THREE.TubeGeometry(sub, n, width, 6); tube.visible = U > .01; head.position.copy(curve.getPoint(U)); head.material.opacity = U > .01 && U < .995 ? 1 : (U >= .995 ? .5 : 0); };
   return g;
 }
