@@ -25,6 +25,17 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary MOMENT watch traffic fetch (2026-12-10 16:41) ---
+import urllib.parse
+mw = os.path.join(out, 'moment1641b'); os.makedirs(mw, exist_ok=True)
+q = urllib.parse.quote("start_dt_utc >= '2026-12-10T07:00:00'")
+for name, u in [('traffic_today.json','https://data.calgary.ca/resource/35ra-9556.json?$where=' + q + '&$limit=5000&$order=start_dt_utc'),
+                ('traffic_latest.json','https://data.calgary.ca/resource/35ra-9556.json?$limit=20&$order=start_dt_utc%20DESC')]:
+    try: v = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=90).read().decode()
+    except Exception as e: v = 'ERR ' + repr(e)
+    open(os.path.join(mw, name), 'w').write(v)
+print('traffic fetch done'); sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
