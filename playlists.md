@@ -174,4 +174,5 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 
-- [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: Short (scheduled 22:15, not published yet) · Instagram: reel (scheduled 19:45, not published yet)
+- [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
+- [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: Short (scheduled 19:45, not published yet) · Instagram: reel (scheduled 19:45, not published yet)

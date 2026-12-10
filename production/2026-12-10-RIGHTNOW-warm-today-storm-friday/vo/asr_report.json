@@ -1,0 +1,205 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    2
+   ],
+   "mean_acc": 0.986
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Today was the warm one, Calgary.",
+    "said": "Today was the warm one, Calgary.",
+    "heard": "Today was the warm one, Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.771,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Eleven and a half degrees at the airport so far.",
+    "said": "Eleven and a half degrees at the airport so far.",
+    "heard": "eleven and a half degrees at the airport so far.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.7
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.859,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Tomorrow, Environment Canada says a winter storm moves through Alberta.",
+    "said": "Tomorrow, Environment Canada says a winter storm moves through Alberta.",
+    "heard": "Tomorrow, Environment Canada, says a winter storm, moves through Alberta.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.175,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "storm",
+      "before": "moves",
+      "at": 2.99,
+      "was": 0.28,
+      "words": [
+       [
+        "winter",
+        2.28,
+        2.52
+       ],
+       [
+        "storm",
+        2.52,
+        2.94
+       ],
+       [
+        "moves",
+        3.3,
+        3.52
+       ],
+       [
+        "through",
+        3.52,
+        3.8
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Snow is expected to be heaviest in the morning commute, likely under five centimetres.",
+    "said": "Snow is expected to be heaviest in the morning commute, likely under five centimetres.",
+    "heard": "Snow is expected to be heaviest in the morning commute, likely under 5 centimeters.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Calgary's forecast: north winds gusting to seventy kilometres an hour.",
+    "said": "Calgary's forecast: north winds gusting to seventy kilometres an hour.",
+    "heard": "Calgary's forecast, north winds gusting to 70 km an hour.",
+    "acc": 0.9,
+    "mismatches": [
+     "kilometres->km"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 4.203,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "And falling to minus two, with a wind chill of minus ten by afternoon.",
+    "said": "And falling to minus two, with a wind chill of minus ten by afternoon.",
+    "heard": "and falling to minus 2 with a wind chill of minus 10 by afternoon.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.032,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Ready for it? Yes or no?",
+    "said": "Ready for it? Yes or no?",
+    "heard": "Ready for it. Yes or no.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.384,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

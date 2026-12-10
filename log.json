@@ -9965,5 +9965,90 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 1,
+  "category": "Calgary Right Now",
+  "title": "Calgary Weather Whiplash: Warm Today, Winter Storm Friday | Calgary Right Now",
+  "topic": "Weather whiplash: YYC reached 11.5 C so far on Thu Dec 10, 2026 (preliminary, NAV CANADA observation via ECCC SWOB, 12:00-13:00 ABT); ECCC special weather statement in effect for the City of Calgary: a potent winter storm moves through Alberta on Friday Dec 11 (snow heaviest in the morning commute, likely under 5 cm along the QE2 corridor including Calgary); Calgary forecast (4:00 PM ABT issue): north 50 km/h gusting to 70 diminishing in the afternoon, temperature falling to minus 2 in the afternoon, wind chill minus 10 in the afternoon.",
+  "hook": "Today was the warm one, Calgary. (on screen: WARM TODAY. STORM TOMORROW. + 11.5°C)",
+  "why_this_story": "The weather swing every Calgarian feels in the next 24 hours, reported by ECCC (statement for the City of Calgary) and CTV ('weather whiplash'), CJWE, Heartland. Kind 1 differs from the last RIGHTNOW (Dec 9, kind 2 sport). No MOMENT posted today (watch: nothing rare). Not in log.json in the last 14 days (Dec 6 MOMENT was an overnight chinook jump, a different event). Today is Thursday: normal REEL.",
+  "central_figure": "11.5 C so far at YYC (preliminary); Friday forecast falling to minus 2, wind chill minus 10 (ECCC)",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261210/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/",
+   "https://weather.gc.ca/en/location/index.html?coords=51.05,-114.06",
+   "https://weather.gc.ca/warnings/report_e.html?ab12",
+   "https://www.ctvnews.ca/calgary/article/potent-winter-storm-triggers-special-weather-statements-for-southern-alberta/",
+   "https://cjwe.ca/2026/12/10/winter-storm-and-yellow-wind-warnings-to-hit-alberta-qeii-travel-expected-to-be-impacted-friday/",
+   "https://heartlandnews.ca/2026/12/10/alberta-braces-for-a-rough-friday-as-snow-and-powerful-winds-move-in/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "22:01 UTC (4:01 PM ABT): statement unchanged (City of Calgary, expires 02:45 UTC Dec 11); YYC max so far still 11.5; ECCC 4:00 PM forecast changed Friday from 'steady near minus 1, wind chill minus 11' to 'falling to minus 2 in the afternoon, wind chill minus 10 in the afternoon' (gusts to 70 now diminish in the afternoon) -> line 5, S7, S8, thumbnail and claims updated, line 5 re-voiced, video re-rendered, round 3 audit. Evidence: production/2026-12-10-RIGHTNOW-warm-today-storm-friday/evidence/recheck_2201Z/",
+  "length_s": 27.2,
+  "identity": "Data Explainer lead (counter slams, kinetic hook, thermometer fill) + Civic map (real city limits, roads, rivers; airport pin; snow over the Deerfoot/Glenmore commute with traffic dots); weather particles and storm-cloud band; full frame edge to edge",
+  "package": "packages/2026-12-10-RIGHTNOW-warm-today-storm-friday.md",
+  "production": "production/2026-12-10-RIGHTNOW-warm-today-storm-friday/",
+  "video_path": "studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4",
+  "thumbnail": "studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday-thumb.jpg",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-10-RIGHTNOW.md",
+   "round1": "audits/2026-12-10-RIGHTNOW-round1.md (NOT APPROVED: forecasts needed attribution/hedging; hook 'Enjoy today's warmth' stale after sunset; thumbnail needed so-far/forecast labels; credit NAV CANADA; ABT is UTC-6) -> fixed",
+   "round2": "audits/2026-12-10-RIGHTNOW-round2.md (APPROVED, conditional on the pre-post re-check)",
+   "round3": "audits/2026-12-10-RIGHTNOW-round3.md (forecast update audited; first verdict NOT APPROVED only because the video/thumbnail were not yet re-rendered; after re-voice and re-render the same auditor's frame check: APPROVED)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 7,
+   "asr_mean_acc": 0.986,
+   "check_lines": [],
+   "pauses_closed": [
+    2
+   ],
+   "note": "line 2 pause after 'storm' (0.28 s) closed by the lane; first voicing flagged line 1 only because the listen-back model wrote '11.5' for 'eleven and a half' (heard correctly on the v2 voicing); 'kilometres' transcribed as 'km' (line 4) is the ASR's spelling",
+   "durs": [
+    1.771,
+    2.859,
+    4.175,
+    4.928,
+    4.203,
+    4.032,
+    2.384
+   ]
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: 11.5°C mid-slam and 'WARM' at frame 0, full hook + chip by 0.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "12-frame contact sheet + check frames (0, 3, 7, 11, 13, 17, 20.4, 22.5, 25.5 s): fixed hook overflow (11.5 at 250 px), N-arrow/chip collision, thermometer/chip overlap, faint storm clouds, thumbnail hook/number overlap; S7 −2°C and S8 −10 verified after the forecast update",
+   "scores": "no zeros; 1080x1920, 27.2 s, -14.6 LUFS, 5.9 MB, ending 2.4 s question + 1.5 s hold, no end card"
+  },
+  "link": "https://calgaryinsight.ca/?view=cameras&utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "calgaryinsight.ca/?view=cameras fetched through the studio-probe lane at 22:05 UTC (HTML served); the Traffic cameras tab (data-view=cameras) is in ui/index.html on main. WebFetch of calgaryinsight.ca was not permitted for the auditor this run.",
+  "youtube_24h_count": "YouTube posts within 24 h either side of 19:45: Dec 9 22:15 Backlund Short, Dec 10 10:00 Glenbow Short, 10:00 Origins Part 2, 11:00 budget Short, 14:00 Remember This, Dec 11 10:00 Origins Part 3, 16:00 Bearspaw film = 7 (Lost Capital drafts not counted); this Short is the 8th. Later runs that add YouTube posts in that window must defer.",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 463131031,
+    "uuid": "3823753965571426925",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3823753965571426925",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal; Thursday)",
+    "publish_at": "2026-12-10T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "note": "one post for Instagram + YouTube: the shared text is the Instagram caption (YouTube description = same text, line 2 answers the question in plain words); first comment utm_source=social"
+   }
+  ],
+  "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4"
  }
 ]
