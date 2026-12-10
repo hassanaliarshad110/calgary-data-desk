@@ -1,0 +1,227 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This art gallery used to be Calgary's science centre.",
+    "said": "This art gallery used to be Calgary's science centre.",
+    "heard": "This art gallery used to be Calgary's Science Centre.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.66,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "gallery",
+      "before": "used",
+      "at": 0.93,
+      "was": 0.28,
+      "words": [
+       [
+        "gallery",
+        0.44,
+        0.88
+       ],
+       [
+        "used",
+        0.88,
+        1.38
+       ],
+       [
+        "to",
+        1.38,
+        1.54
+       ],
+       [
+        "be",
+        1.54,
+        1.64
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It opened in nineteen sixty-seven as the Centennial Planetarium, for Canada's hundredth birthday.",
+    "said": "It opened in nineteen sixty-seven as the Centennial Planetarium, for Canada's hundredth birthday.",
+    "heard": "It opened in 1967 as the Centennial Planetarium for Canada's 100th birthday.",
+    "acc": 0.929,
+    "mismatches": [
+     "(extra)->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.929
+     }
+    ],
+    "dur": 5.933,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "seven",
+      "before": "as",
+      "at": 2.01,
+      "was": 0.25,
+      "words": [
+       [
+        "seven",
+        0.76,
+        1.64
+       ],
+       [
+        "as",
+        1.64,
+        2.38
+       ],
+       [
+        "the",
+        2.38,
+        2.54
+       ],
+       [
+        "centennial",
+        2.54,
+        3.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "In nineteen eighty-four, the Calgary Science Centre moved in.",
+    "said": "In nineteen eighty-four, the Calgary Science Centre moved in.",
+    "heard": "In 1984, the Calgary Science Centre moved in.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.392,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It stayed for twenty-seven years, with a giant dome theatre.",
+    "said": "It stayed for twenty-seven years, with a giant dome theatre.",
+    "heard": "It stayed for 27 years with a giant dome theater.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.264,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "In twenty eleven, the science centre moved to the northeast, as Telus Spark.",
+    "said": "In twenty eleven, the science centre moved to the northeast, as Telus Spark.",
+    "heard": "In 2011, the Science Center moved to the Northeast as TELUS Spark.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.544,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today it's Contemporary Calgary, an art gallery, and the dome is still there.",
+    "said": "Today it's Contemporary Calgary, an art gallery, and the dome is still there.",
+    "heard": "Today it's contemporary Calgary, an art gallery, and the dome is still there.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.416,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Did you see a show under the dome? Yes or no? Drop your memories below.",
+    "said": "Did you see a show under the dome? Yes or no? Drop your memories below.",
+    "heard": "Did you see a show under the dome? Yes or no? Drop your memories below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.067,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

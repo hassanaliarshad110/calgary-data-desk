@@ -162,6 +162,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
+- [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · (scheduled, not published yet: 14:00 Calgary time; Instagram Reel, Facebook Reel, YouTube Short; Metricool 462703847)
 
 
 ## Calgary Right Now

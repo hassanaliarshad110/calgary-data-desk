@@ -9157,10 +9157,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-10T10:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
     "videoThumbnailUrl": true,
-    "note": "Dec 8 already has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00) and Dec 9 already has 5 planned (09:30 film, 12:30 flagship, 15:00 news, 16:00 Lost Capital Part 3, 18:30 fun fact), so the YouTube copy goes to Dec 10 10:00 (Dec 10 then 4: 10:00, 14:00, 16:00, 18:30; 24-hour window count 8)."
+    "note": "Dec 8 already has 4 YouTube uploads (10:00, 11:00, 14:00, 16:00) and Dec 9 already has 5 planned (09:30 film, 12:30 flagship, 15:00 news, 16:00 Lost Capital Part 3, 18:30 fun fact), so the YouTube copy goes to Dec 10 10:00 (Dec 10 then 4: 10:00, 14:00, 16:00, 18:30; 24-hour window count 8).",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/EW7SQctxls8"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    }
   ],
   "status": "done"
@@ -9434,8 +9438,12 @@
     ],
     "file": "calgary-tower-husky-tower-youtube.mp4",
     "publish_at": "2026-12-09T17:30 America/Edmonton",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=Of69ALR8_Xs"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    }
   ],
   "youtube_count_today": "4 on Dec 9 (09:30 Origins film, 10:00 Origins Part 1 Short, 12:30 this Short, 17:30 this film)"
@@ -9603,8 +9611,12 @@
     ],
     "instagram_type": "REEL (normal; Wednesday)",
     "publish_at": "2026-12-09T19:45 America/Edmonton",
-    "status": "scheduled",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgwASuGykNP/"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    },
    {
     "metricool_id": 461536353,
@@ -9614,10 +9626,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-09T22:15 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
     "youtube_deferred": true,
-    "youtube_count_note": "Same count as the Dec 9 CIVIC run (YouTube posts within 24 h either side): around 19:45 there were already 8 (Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short, Dec 10 11:00 budget Short). At 22:15 the Dec 8 20:30 upload is out of the window, so this Short is the 8th. Deferred to 22:15 tonight rather than Dec 10 because the narration says 'last night'. Drafts (Lost Capital) not counted."
+    "youtube_count_note": "Same count as the Dec 9 CIVIC run (YouTube posts within 24 h either side): around 19:45 there were already 8 (Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short, Dec 10 11:00 budget Short). At 22:15 the Dec 8 20:30 upload is out of the window, so this Short is the 8th. Deferred to 22:15 tonight rather than Dec 10 because the narration says 'last night'. Drafts (Lost Capital) not counted.",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/EiQixJR6_fQ"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    }
   ],
   "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-09-RIGHTNOW-backlund-passes-nieuwendyk/backlund-passes-nieuwendyk.mp4"
@@ -9692,11 +9708,15 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-09T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=42985459180978883",
-    "note": "Facebook-only post because the Instagram caption has its own first line (0d)"
+    "note": "Facebook-only post because the Instagram caption has its own first line (0d)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/5712409305649828"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    },
    {
     "metricool_id": 461656102,
@@ -9705,10 +9725,14 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-09T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2090692562887921368"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2090692562887921368",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dgv31zvs9d2/"
+    },
+    "confirmed_by": "2026-12-10 NOSTALGIA run"
    },
    {
     "metricool_id": 461656127,
@@ -9824,5 +9848,91 @@
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. The only other post at 11:00 today is a YouTube-only deferred budget Short (no Instagram/Facebook), the same arrangement as Dec 8; Instagram/Facebook posts today: 10:00 (Origins Part 2, Instagram)."
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "NOSTALGIA",
+  "type": "nostalgia",
+  "series": "Remember This, Calgary?",
+  "category": "nostalgia",
+  "episode": 2,
+  "title": "Calgary's Old Science Centre Is Now an Art Gallery | Remember This, Calgary?",
+  "topic": "The Centennial Planetarium (701 11 Street SW): opened 1967 for Canada's centennial; Calgary Science Centre 1984-2011 (27 years, dome theatre); science centre moved to Telus Spark in the northeast in 2011; today Contemporary Calgary, an art gallery, dome still there",
+  "topic_used": "Centennial Planetarium / old Calgary Science Centre",
+  "decade": "1980s",
+  "years": "1984 (Science Centre moved in) to 2011; building opened 1967; THEN -> NOW today",
+  "hook": "This art gallery used to be Calgary's science centre.",
+  "changed_from_calendar": null,
+  "central_figure": "1984-2011 (27 years); opened 1967",
+  "sources": [
+   "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/07/building-canada-strong-by-investing-in-40-million-in-the-contemporary-calgary-centennial-planetarium-transformation-project.html",
+   "https://newsroom.calgary.ca/a-step-forward-for-the-former-centennial-planetarium/",
+   "https://www.contemporarycalgary.com/new-blog/remember-the-planetarium",
+   "https://en.wikipedia.org/wiki/Centennial_Planetarium",
+   "https://en.wikipedia.org/wiki/Telus_Spark_Science_Centre",
+   "https://thecommonscalgary.com/resources/2025/4/23/history-at-contemporary-calgary"
+  ],
+  "image_rights": "all engine-drawn; names as plain text, no logos; map OSM + City of Calgary Open Data (credited); no photos or people",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-10-NOSTALGIA.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "lines": 7,
+   "mean_acc": 0.99,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ],
+   "durs": [
+    2.66,
+    5.933,
+    3.392,
+    3.264,
+    4.544,
+    4.416,
+    5.067
+   ],
+   "note": "pauses closed by the lane: line 0 after 'gallery' (0.28 s), line 1 after 'seven' (0.25 s); names heard right (Telus, Centennial, Planetarium, Contemporary)"
+  },
+  "length_s": 33.0,
+  "loudness_lufs": -14.1,
+  "size_mb": 3.9,
+  "video_path": "studio-videos/2026-12-10-NOSTALGIA-planetarium-science-centre/planetarium-science-centre.mp4",
+  "thumbnail": "studio-videos/2026-12-10-NOSTALGIA-planetarium-science-centre/planetarium-science-centre-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-NOSTALGIA-planetarium-science-centre/planetarium-science-centre.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-NOSTALGIA-planetarium-science-centre/planetarium-science-centre-thumb.jpg"
+  },
+  "identity": "explainer lead + storyteller map journey (11 St SW -> Telus Spark NE) + THEN->NOW wipe; retro VHS finish; original synth bed",
+  "qc": {
+   "stills": "pass (0.0/0.5/1.0/1.5 s hook frames; busiest scenes S1 badge, S4 map labels fixed before final)",
+   "final": "pass (12-frame contact sheet)",
+   "scores": "no zeros; hook text + drawn building with moving star dome at frame 0; captions clear of key visuals; no end card; ending = closing line 5.1 s + 1.6 s hold (spoken question alone is over 4 s, as Ep 1)"
+  },
+  "first_comment_link_check": "live fetch of calgaryinsight.ca blocked for this run (permission); web/visit/explore/ confirmed in main source tree; same link published Dec 3",
+  "youtube_24h_count": "6 before / 5 after at scheduling (cap 8)",
+  "posted": [
+   {
+    "metricool_id": 462703847,
+    "uuid": "-6590471815471873321",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6590471815471873321",
+    "providers": [
+     "instagram",
+     "facebook",
+     "youtube"
+    ],
+    "publish_at": "2026-12-10T14:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
+    "videoThumbnailUrl": "accepted"
+   }
+  ],
+  "status": "done"
  }
 ]
