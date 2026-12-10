@@ -9539,10 +9539,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-10T11:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
     "youtube_deferred": true,
-    "youtube_count_note": "YouTube posts in the 24 h around today 15:00 were already 8 (Dec 8 16:00 Lost Capital Part 2, Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short), so the YouTube copy moved to the next slot under the cap: Thu Dec 10 11:00 (still before the 11:59 p.m. deadline). Dec 10 YouTube so far: 10:00 x2 + this = 3."
+    "youtube_count_note": "YouTube posts in the 24 h around today 15:00 were already 8 (Dec 8 16:00 Lost Capital Part 2, Dec 8 20:30 absent-data film, Dec 9 09:30 Origins film, 10:00 Part 1, 12:30 tower Short, 17:30 tower film, Dec 10 10:00 Part 2 and Glenbow Short), so the YouTube copy moved to the next slot under the cap: Thu Dec 10 11:00 (still before the 11:59 p.m. deadline). Dec 10 YouTube so far: 10:00 x2 + this = 3.",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/PysMYC2R45I"
+    },
+    "confirmed_by": "2026-12-10 PM run"
    }
   ]
  },
@@ -9832,7 +9836,7 @@
   },
   "link": "https://calgaryinsight.ca/communities/temple/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "200 via the studio-probe lane, Dec 10, 2026 ('Temple, Calgary: population, 311 requests and crime | Calgary Insight')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 462496027,
@@ -9843,8 +9847,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-10T11:00 America/Edmonton",
-    "status": "PENDING",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1733239351799444",
+     "instagram": "https://www.instagram.com/reel/DgxpY5eKvfP/"
+    },
+    "confirmed_by": "2026-12-10 PM run"
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. The only other post at 11:00 today is a YouTube-only deferred budget Short (no Instagram/Facebook), the same arrangement as Dec 8; Instagram/Facebook posts today: 10:00 (Origins Part 2, Instagram)."
@@ -9928,9 +9937,15 @@
      "youtube"
     ],
     "publish_at": "2026-12-10T14:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
-    "videoThumbnailUrl": "accepted"
+    "videoThumbnailUrl": "accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1148885157743002",
+     "instagram": "https://www.instagram.com/reel/Dgx-Dzcs4RE/",
+     "youtube": "https://www.youtube.com/shorts/_y3JmbrEP6I"
+    },
+    "confirmed_by": "2026-12-10 PM run"
    }
   ],
   "status": "done"
@@ -10063,5 +10078,112 @@
    }
   ],
   "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Those giant white numbers on a Calgary hill were made by soldiers",
+  "topic_used": "Battalion Park on Signal Hill: the white stone numerals 137, 113, 151 and 51 were laid by First World War soldiers from Sarcee Camp in 1915-1916, who hauled thousands of stones up the hill in sacks; today one original numeral and several recreated ones mark the hill (City of Calgary, Veterans Affairs Canada, Parks Canada).",
+  "changed_from_calendar": "Calendar 'Calgary's sunniest season: winter chinook days' repeats posted subjects (Nov 18 PM 333 days of sun, Nov 21 chinook flagship, Dec 6 chinook MOMENT) and sits beside today's 19:45 weather Right Now reel, tomorrow's temperature-swings slot and the Dec 16 chinook arch: fails 0b.7b no-repeat / fits-the-day. Replaced with a sibling of the 0d replicate list (place everyone sees + hidden origin, like Big Rock / Lougheed House).",
+  "repeat_check": "No Signal Hill / Battalion Park / Sarcee Camp in log.json, calendar.json or packages; the Nov 11 military flagship did not cover it; nothing military Dec 3-17.",
+  "facebook_topic_test": "pass (Signal Hill landmark most Calgarians know, one-sentence twist)",
+  "central_figure": null,
+  "sources": [
+   "https://calgary.ca/parks/battalion-park.html",
+   "https://www.veterans.gc.ca/en/node/158362",
+   "https://www.parks.canada.ca/culture/designation/evenement-event/sarcee-camp",
+   "https://en.wikipedia.org/wiki/Battalion_Park",
+   "https://www.avenuecalgary.com/City-Life/The-Story-of-the-Signal-Hill-Geolyphs/"
+  ],
+  "length_s": 23.73,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-PM/signal-hill-soldiers-numbers.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-PM/signal-hill-soldiers-numbers-thumb.jpg",
+  "package": "packages/2026-12-10-PM-signal-hill-soldiers-numbers.md",
+  "production": "production/2026-12-10-PM/",
+  "identity": "Data Explainer lead (kinetic hook, chips, stamps, map dive) + Storyteller drawn plates (golden-hour hillside with the four stone numerals built from glyph-sampled stones, stylised carriers with sacks, houses rising at the foot for today) + Civic-style evidence map on real City of Calgary geography (Signal Hill community outline lit, Battalion Park pin at VAC coordinates)",
+  "link": "https://calgaryinsight.ca/communities/signal-hill/?utm_campaign=signal-hill-soldiers-numbers (WebFetch of calgaryinsight.ca refused for provenance in this run, as on Dec 8-9; page checked from its source on main: web/seo_pages.py builds communities/<slug>/ for every City community, slug('SIGNAL HILL') = signal-hill)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-10-PM.md",
+   "round1": "audits/2026-12-10-PM-round1.md (C6 chip 'SARCEE CAMP 1915-1916' reworded to 'NUMBERS LAID 1915-1916'; C9 'you can still see them' reworded to Parks Canada's 'one original and several recreated'; YouTube follow line added)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "note": "heard text read for every name: Calgary, Sarcee (heard 'Sarsi', SAR-see as listed), Battalion Park, First World War all correct; pauses after 'hill' (0.30 s) and 'number' (0.23 s) closed by the lane"
+  },
+  "qc": {
+   "stills": "pass (fixed after first stills: ground now reaches the bottom edge at every zoom, carriers enlarged, houses lifted out of the caption band, N arrow moved clear of the right 120 px, hook framing re-centred on 137)",
+   "final": "pass (frames 0/0.5/1/1.5 s: push-in on the stone 137 with the full hook 'SOLDIERS MADE THESE NUMBERS' from frame 0, whip at 1.3 s to the four numerals; full frame, no boxed picture; 23.73 s; -14.5 LUFS; 4.0 MB; 1080x1920 30 fps; captions == narration; no end card, closing question + Drop your thoughts below + calgaryinsight.ca held 0.7 s after the voice)",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "first cut at 1.3 s, next at 4.05 s (pan keeps the picture moving between)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 463207894,
+    "uuid": "-4594580092505537690",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-10T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4594580092505537690",
+    "note": "Facebook-only post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 463207909,
+    "uuid": "7066683972238724824",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-10T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7066683972238724824"
+   },
+   {
+    "metricool_id": 463207943,
+    "uuid": "8961228836734323492",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-14T11:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8961228836734323492",
+    "note": "Dec 10 already has 5 YouTube uploads (10:00 x2, 11:00, 14:00, 19:45) and Dec 11-13 are full under the 4-a-day rule (section 0); first day with room is Mon Dec 14"
+   }
+  ]
  }
 ]

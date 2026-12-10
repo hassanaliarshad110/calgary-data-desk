@@ -1089,9 +1089,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's sunniest season: winter chinook days",
+  "topic": "Those giant white numbers on Signal Hill were made by First World War soldiers (Battalion Park)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Swapped Dec 10 by the PM run: 'Calgary's sunniest season: winter chinook days' repeats posted subjects (333 days of sun Nov 18, chinook flagship Nov 21, chinook moment Dec 6) and sat beside today's weather Right Now reel and the Dec 11/16 weather slots (0b.7b). Replacement is a 0d replicate-list sibling: a place people see with a hidden origin."
  },
  {
   "date": "2026-12-11",

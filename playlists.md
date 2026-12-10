@@ -52,6 +52,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-07 · Calgary Expo Started on Half a Floor · YouTube: [Short](https://www.youtube.com/shorts/OhRL8-GT_OU) · Facebook: [reel](https://facebook.com/reel/1854171012490926) · Instagram: [reel](https://www.instagram.com/reel/DgquXsVIP1Y/)
 - [ ] 2026-12-08 · This Calgary Museum Will Be Free Forever · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-08 18:30, Metricool 460094506; YouTube Short 2026-12-10 10:00, Metricool 460094517)
 - [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short 2026-12-13 11:00, Metricool 461656127)
+- [ ] 2026-12-10 · What Are the Giant Numbers on Signal Hill in Calgary? · (scheduled, not published yet: Facebook Reel 2026-12-10 18:30, Metricool 463207894; Instagram Reel 2026-12-10 18:30, Metricool 463207909; YouTube Short 2026-12-14 11:00, Metricool 463207943)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -94,7 +95,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
 - [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · YouTube: [Short](https://www.youtube.com/shorts/mo6xYDQecAs) · Facebook: [reel](https://facebook.com/reel/1183704860858655)
-- [ ] 2026-12-09 · Calgary Budget Deadline: What It Means for Your Property Tax · YouTube: [Short] (scheduled Dec 10 11:00, not published yet) · Instagram: [reel] (scheduled Dec 9 15:00, not published yet) · no Facebook (fails the 0d topic test)
+- [ ] 2026-12-09 · Calgary Budget Deadline: What It Means for Your Property Tax · YouTube: [Short](https://www.youtube.com/shorts/PysMYC2R45I) · Instagram: [reel](https://www.instagram.com/reel/DgvgIqfCCAt/) · no Facebook (fails the 0d topic test)
 
 - [ ] 2026-11-09 · Calgary's 2027 budget: what the preliminary numbers say · YouTube: [Short](https://www.youtube.com/shorts/JHlV0Ik29jU) · Facebook: [reel](https://facebook.com/reel/1777468610218016)
 - [ ] 2026-11-11 · Calgary's proposed budget: what it means for a typical home · YouTube: [Short](https://www.youtube.com/shorts/T1V7weO-uj4) · Facebook: [reel](https://facebook.com/reel/2351127165426353)
@@ -138,7 +139,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · (scheduled, not published yet: 11:00, Metricool 462496027)
+- [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · Facebook: [reel](https://facebook.com/reel/1733239351799444) · Instagram: [reel](https://www.instagram.com/reel/DgxpY5eKvfP/)
 - [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
 - [ ] 2026-12-07 · On this day in Calgary, 1900: Calgary's big fair planned a move to midsummer · Facebook: [reel](https://facebook.com/reel/1517987500278351) · Instagram: [reel](https://www.instagram.com/reel/Dgp7-JHB7f4/)
@@ -162,7 +163,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
-- [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · (scheduled, not published yet: 14:00 Calgary time; Instagram Reel, Facebook Reel, YouTube Short; Metricool 462703847)
+- [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · YouTube: [Short](https://www.youtube.com/shorts/_y3JmbrEP6I) · Facebook: [reel](https://facebook.com/reel/1148885157743002) · Instagram: [reel](https://www.instagram.com/reel/Dgx-Dzcs4RE/)
 
 
 ## Calgary Right Now
