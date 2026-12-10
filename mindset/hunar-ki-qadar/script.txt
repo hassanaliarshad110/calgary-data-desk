@@ -1,0 +1,11 @@
+h1 [N] Who's the most skilful person around you... and do they know you noticed?
+n2 [N] Machiavelli gave rulers a rule for this... in chapter 21 of The Prince.
+q1 [Q] "A prince ought also to show himself a patron of ability, and to honour the proficient in every art."
+n3 [N] A patron of ability. Notice what he didn't say... not friends, not flatterers. People who are good at what they do.
+n4 [N] Picture a small café. The new barista quietly fixes the coffee everyone complained about. The owner says nothing.
+n5 [N] Six months later... she's making that coffee across the street. For someone who noticed.
+n6 [N] Machiavelli goes further. In essence: let people build and trade without fear... and reward whoever works to honour the city.
+n7 [N] Careful. Two chapters later, he warns that courts are full of flatterers. So skip the empty "good job". Name the exact skill.
+n8 [N] Today, pick one person... a teammate, a classmate, your sister. Tell them exactly what they do well. One sentence.
+n9 [N] Who's the most underrated person you know... and what are they great at?
+n10 [N] Follow Awazzzz... and go notice someone today.

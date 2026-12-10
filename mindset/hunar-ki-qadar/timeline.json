@@ -1,0 +1,161 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.519
+},
+{
+"id": "sc2",
+"start": 3.519,
+"lines": [
+"n2"
+],
+"dur": 4.242
+},
+{
+"id": "sc3",
+"start": 7.761,
+"lines": [
+"q1"
+],
+"dur": 5.242
+},
+{
+"id": "sc4",
+"start": 13.003,
+"lines": [
+"n3"
+],
+"dur": 6.278
+},
+{
+"id": "sc5",
+"start": 19.281,
+"lines": [
+"n4"
+],
+"dur": 6.263
+},
+{
+"id": "sc6",
+"start": 25.544,
+"lines": [
+"n5"
+],
+"dur": 4.694
+},
+{
+"id": "sc7",
+"start": 30.238,
+"lines": [
+"n6"
+],
+"dur": 6.655
+},
+{
+"id": "sc8",
+"start": 36.893,
+"lines": [
+"n7"
+],
+"dur": 7.369
+},
+{
+"id": "sc9",
+"start": 44.262,
+"lines": [
+"n8"
+],
+"dur": 6.876
+},
+{
+"id": "sc10",
+"start": 51.138,
+"lines": [
+"n9"
+],
+"dur": 3.335
+},
+{
+"id": "sc11",
+"start": 54.473,
+"lines": [
+"n10"
+],
+"dur": 3.03
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.229,
+"kind": "N",
+"cap": "Who's the most skilful person around you... and do they know you noticed?"
+},
+"n2": {
+"start": 3.579,
+"dur": 3.892,
+"kind": "N",
+"cap": "Machiavelli gave rulers a rule for this... in chapter 21 of The Prince."
+},
+"q1": {
+"start": 7.821,
+"dur": 4.942,
+"kind": "Q",
+"cap": "\"A prince ought also to show himself a patron of ability, and to honour the proficient in every art.\""
+},
+"n3": {
+"start": 13.063,
+"dur": 5.928,
+"kind": "N",
+"cap": "A patron of ability. Notice what he didn't say... not friends, not flatterers. People who are good at what they do."
+},
+"n4": {
+"start": 19.341,
+"dur": 5.963,
+"kind": "N",
+"cap": "Picture a small caf\u00e9. The new barista quietly fixes the coffee everyone complained about. The owner says nothing."
+},
+"n5": {
+"start": 25.604,
+"dur": 4.294,
+"kind": "N",
+"cap": "Six months later... she's making that coffee across the street. For someone who noticed."
+},
+"n6": {
+"start": 30.298,
+"dur": 6.255,
+"kind": "N",
+"cap": "Machiavelli goes further. In essence: let people build and trade without fear... and reward whoever works to honour the city."
+},
+"n7": {
+"start": 36.953,
+"dur": 6.969,
+"kind": "N",
+"cap": "Careful. Two chapters later, he warns that courts are full of flatterers. So skip the empty \"good job\". Name the exact skill."
+},
+"n8": {
+"start": 44.322,
+"dur": 6.526,
+"kind": "N",
+"cap": "Today, pick one person... a teammate, a classmate, your sister. Tell them exactly what they do well. One sentence."
+},
+"n9": {
+"start": 51.198,
+"dur": 3.035,
+"kind": "N",
+"cap": "Who's the most underrated person you know... and what are they great at?"
+},
+"n10": {
+"start": 54.533,
+"dur": 2.47,
+"kind": "N",
+"cap": "Follow Awazzzz... and go notice someone today."
+}
+},
+"total": 57.503
+}
