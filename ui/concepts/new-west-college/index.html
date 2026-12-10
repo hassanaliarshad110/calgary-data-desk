@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>New West College · website concept</title>
+<meta name="description" content="Unofficial website concept for New West College, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="New West College · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official New West College website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2A44'/%3E%3Cpath d='M16 44V20l16 24V20M40 44l8-24' fill='none' stroke='%23F08A3C' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7F4; --s1:#FFFFFF; --s2:#EEF1EC; --s3:#E1E6DF;
+  --ink:#0F2A44; --ink-2:#0A1F33; --text:#13202B; --muted:#4B5A66; --faint:#7C8992;
+  --accent:#F08A3C; --accent-2:#D9722A; --accent-soft:rgba(240,138,60,.14);
+  --teal:#2F7D78; --teal-soft:rgba(47,125,120,.12);
+  --line:rgba(19,32,43,.10); --line-strong:rgba(19,32,43,.18);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-weight:400;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--accent);color:#fff}
+button{font-family:inherit}
+
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.03em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.02em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-4{font-size:14px;line-height:20px;font-weight:600}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--teal);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:4px;background:var(--accent);border-radius:2px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+.skip{position:absolute;left:16px;top:-64px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:56px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--ink-2);color:#fff;text-align:center;padding:8px 16px;font-size:12px;line-height:16px;font-weight:500}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0}
+.nav-bar{display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(15,42,68,.06)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.brand-name{font-size:16px;line-height:24px;font-weight:700;letter-spacing:-0.01em;white-space:nowrap}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.nav-links a:hover{background:var(--s2);color:var(--ink)}
+.nav-links a.active{color:var(--ink);background:var(--s2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#1A1008}
+.btn-primary:hover{background:var(--accent-2);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2)}
+.btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{background:var(--s1)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--s1);cursor:pointer;align-items:center;justify-content:center}
+.menu-btn .bars span{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn .bars span+span{margin-top:4px}
+.menu-btn .bars{display:flex;flex-direction:column}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:45;background:rgba(246,247,244,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 32px;display:none;flex-direction:column;gap:8px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{text-decoration:none;color:var(--ink);padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.mobile-menu.open a.in{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:80px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;margin-bottom:24px}
+.badge i{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:var(--teal-soft);color:var(--teal);font-style:normal}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted);font-size:18px;line-height:28px;font-weight:500}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:32px;color:var(--muted)}
+.proof svg{flex:none;color:var(--teal)}
+
+.route-card{background:var(--ink);color:#fff;border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.route-card .caption-3{color:rgba(255,255,255,.6)}
+.route-svg{margin:16px 0 24px;width:100%;height:auto}
+.route-svg .path{stroke-dasharray:6 8;animation:dash 6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-140}}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fact{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:12px 16px}
+.fact dt{font-size:12px;line-height:16px;color:rgba(255,255,255,.6);font-weight:500}
+.fact dd{font-size:20px;line-height:28px;font-weight:600;margin-top:4px}
+
+/* strip */
+.strip{padding:0 0 32px}
+.strip-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px}
+.strip-item{display:flex;gap:12px;align-items:flex-start}
+.ico{flex:none;width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent-2)}
+.ico.t{background:var(--teal-soft);color:var(--teal)}
+
+/* tagline */
+.tagline{padding:128px 0}
+.tagline p{max-width:880px;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em;color:var(--ink)}
+.tagline .w{opacity:.28;transition:opacity .5s var(--ease)}
+.tagline .w.on{opacity:1}
+
+/* courses */
+.courses{background:var(--s1);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.course-cols{display:grid;grid-template-columns:1fr 1.4fr;gap:24px}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:32px}
+.panel h3{margin-bottom:8px}
+.clist{list-style:none;margin-top:24px;display:grid;gap:8px}
+.clist li{display:flex;gap:12px;align-items:flex-start;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.clist .n{flex:none;width:32px;height:32px;border-radius:8px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:16px;font-weight:600}
+.clist.two{grid-template-columns:1fr 1fr}
+.capstone{background:var(--accent-soft);border-color:rgba(240,138,60,.35)}
+.capstone .n{background:var(--accent);color:#1A1008}
+
+/* careers */
+.career-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.salary{background:var(--ink);color:#fff;border-radius:24px;padding:32px}
+.salary .big{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em;margin:16px 0 8px}
+.salary .src{color:rgba(255,255,255,.6);margin-top:16px}
+.jobs{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:8px 12px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.chip:hover{transform:translateY(-2px);border-color:var(--teal)}
+.chip::before{content:"";width:8px;height:8px;border-radius:999px;background:var(--teal)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative}
+.step .num{width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;margin-bottom:24px}
+.step p{margin-top:8px}
+
+/* checker */
+.checker{background:var(--ink);color:#fff}
+.checker .eyebrow{color:#9FD3CE}
+.checker .sec-head p{color:rgba(255,255,255,.72)}
+.check-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.qs{display:grid;gap:12px}
+.q{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px}
+.q .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.opt{background:transparent;border:1px solid rgba(255,255,255,.24);color:#fff;border-radius:12px;padding:8px 12px;cursor:pointer;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .5s var(--ease)}
+.opt:hover{border-color:#fff}
+.opt:active{transform:scale(.98)}
+.opt[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#1A1008}
+.result{background:var(--s1);color:var(--text);border-radius:24px;padding:32px;position:sticky;top:144px}
+.result .state{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:4px 12px;background:var(--s2);color:var(--muted);margin-bottom:16px}
+.result .state.ok{background:var(--teal-soft);color:var(--teal)}
+.result .state.warn{background:var(--accent-soft);color:var(--accent-2)}
+.result ul{margin:16px 0 24px 20px;display:grid;gap:8px}
+.skel{display:grid;gap:8px;margin:16px 0 24px}
+.skel span{display:block;height:12px;border-radius:6px;background:var(--s2)}
+.skel span:nth-child(2){width:80%}.skel span:nth-child(3){width:60%}
+
+/* tuition */
+.tuition-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.bill{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:32px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row:last-of-type{border-bottom:0}
+.row .amt{font-family:"Manrope",sans-serif;font-variant-numeric:tabular-nums;font-weight:600}
+.row.total{border-top:2px solid var(--ink);border-bottom:0;margin-top:8px}
+.row.total .amt{font-size:24px;line-height:32px}
+.toggle{display:inline-flex;background:var(--s2);border-radius:12px;padding:4px;gap:4px;margin-top:24px}
+.toggle button{border:0;background:transparent;border-radius:8px;padding:8px 12px;cursor:pointer;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.toggle button[aria-pressed="true"]{background:var(--s1);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.per{margin-top:16px;font-size:30px;line-height:36px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.side-note{background:var(--teal-soft);border:1px solid rgba(47,125,120,.25);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px}
+
+/* faq */
+.faq-list{max-width:880px;display:grid;gap:8px}
+details{background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:16px;line-height:24px;font-weight:500;transition:background-color .3s var(--ease)}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:var(--s2)}
+summary .pm{flex:none;width:24px;height:24px;border-radius:8px;background:var(--s2);display:flex;align-items:center;justify-content:center;transition:transform .5s var(--ease)}
+details[open] summary .pm{transform:rotate(45deg)}
+details .a{padding:0 24px 24px;color:var(--muted)}
+
+/* intake placeholder */
+.intake{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--s1);border:2px dashed var(--line-strong);border-radius:24px;padding:24px 32px;margin-top:48px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.contact h2{max-width:680px}
+.contact .lead{color:rgba(255,255,255,.72);margin-top:16px;max-width:560px}
+.cards{display:grid;gap:12px}
+.ccard{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px;text-decoration:none;transition:background-color .3s var(--ease),transform .5s var(--ease)}
+a.ccard:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.ccard .ico{background:rgba(240,138,60,.18);color:var(--accent)}
+.ccard small{display:block;color:rgba(255,255,255,.6);font-size:12px;line-height:16px}
+
+footer{background:var(--ink-2);color:rgba(255,255,255,.72);padding:48px 0 96px}
+.foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start}
+footer a{color:#fff}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
+
+/* mobile sticky bar */
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:rgba(15,42,68,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:16px;padding:8px;gap:8px}
+.mbar .btn{flex:1}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .rv{transform:none;transition:opacity .3s linear}
+  .route-svg .path{animation:none}
+  .tagline .w{opacity:1;transition:none}
+  .btn:hover,.chip:hover,a.ccard:hover{transform:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:1024px){
+  .hero-grid,.career-grid,.check-grid,.tuition-grid,.contact-grid,.course-cols{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .strip-inner{grid-template-columns:1fr 1fr}
+  .result{position:static}
+}
+@media (max-width:860px){
+  .nav-links,.nav-cta{display:none}
+  .menu-btn{display:inline-flex}
+  .nav-bar{width:100%;justify-content:space-between}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 48px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  .tagline{padding:80px 0}
+  .tagline p{font-size:30px;line-height:36px}
+  .salary .big{font-size:36px;line-height:40px}
+  .steps,.strip-inner,.clist.two,.fact-grid{grid-template-columns:1fr}
+  .panel,.bill,.side-note,.salary,.result{padding:24px}
+  .hero .sub{font-size:16px;line-height:24px}
+  .mbar{display:flex}
+  .intake{padding:24px}
+  .concept{font-size:12px;line-height:16px;padding:8px 12px}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official New West College website.</div>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-bar">
+    <a class="brand" href="#top" aria-label="New West College home">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F2A44"/><path d="M16 44V20l16 24V20M40 44l8-24" fill="none" stroke="#F08A3C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-name">New West College</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#program" class="active">Program</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#careers">Careers</a></li>
+      <li><a href="#admissions">Admissions</a></li>
+      <li><a href="#tuition">Tuition</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-dark button-sm nav-cta" href="mailto:admissions@newwestcollege.com?subject=Supply%20Chain%20diploma%20enquiry">Email admissions</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span class="bars"><span></span><span></span><span></span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu heading-6" id="mmenu" aria-hidden="true">
+  <a href="#program">Program</a><a href="#courses">Courses</a><a href="#careers">Careers</a><a href="#admissions">Admissions</a><a href="#tuition">Tuition</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="badge caption-5"><i><svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.4 11.4z"/></svg></i>Licensed private career college · NE Calgary</span>
+      <h1 class="heading-1">Your supply chain career<br>in 54 weeks, online</h1>
+      <p class="sub">The Supply Chain Management &amp; Logistics Diploma from New West College. Self paced online courses you can fit around your job, from a licensed Alberta college.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg button-md" href="mailto:admissions@newwestcollege.com?subject=I%27d%20like%20to%20apply%20to%20the%20Supply%20Chain%20diploma">Email admissions to apply
+          <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.7 133.7l-72 72a8 8 0 0 1-11.4-11.4L196.7 136H40a8 8 0 0 1 0-16h156.7l-58.4-58.3a8 8 0 0 1 11.4-11.4l72 72a8 8 0 0 1 0 11.4z"/></svg></a>
+        <a class="btn btn-ghost btn-lg button-md" href="#courses">See the courses</a>
+      </div>
+      <div class="proof body-6"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.7 25.5 84.6 46.9 102.1 23 18.9 46 25.3 47 25.5a8 8 0 0 0 4.2 0c1-.2 23.9-6.6 47-25.5C198.5 196.6 224 164.7 224 112V56a16 16 0 0 0-16-16zm-34.3 69.7l-56 56a8 8 0 0 1-11.4 0l-24-24a8 8 0 0 1 11.4-11.4l18.3 18.4 50.3-50.4a8 8 0 0 1 11.4 11.4z"/></svg>Governed by Alberta's Private Vocational Training Act and listed on alis.alberta.ca</div>
+    </div>
+    <aside class="route-card rv" aria-label="Program at a glance">
+      <p class="caption-3">Program at a glance</p>
+      <svg class="route-svg" viewBox="0 0 400 120" role="img" aria-label="A supply chain route: source, store, move, deliver">
+        <path class="path" d="M30 80 C 110 80, 110 30, 190 30 S 280 90, 370 60" fill="none" stroke="#F08A3C" stroke-width="3" stroke-linecap="round"/>
+        <g font-family="Manrope, sans-serif" font-size="12" font-weight="600" fill="#fff">
+          <circle cx="30" cy="80" r="8" fill="#0F2A44" stroke="#9FD3CE" stroke-width="3"/><text x="30" y="108" text-anchor="middle">Source</text>
+          <circle cx="150" cy="44" r="8" fill="#0F2A44" stroke="#9FD3CE" stroke-width="3"/><text x="150" y="20" text-anchor="middle">Store</text>
+          <circle cx="262" cy="70" r="8" fill="#0F2A44" stroke="#9FD3CE" stroke-width="3"/><text x="262" y="100" text-anchor="middle">Move</text>
+          <circle cx="370" cy="60" r="8" fill="#F08A3C"/><text x="362" y="36" text-anchor="middle">Deliver</text>
+        </g>
+      </svg>
+      <dl class="fact-grid">
+        <div class="fact"><dt>Length</dt><dd>54 weeks</dd></div>
+        <div class="fact"><dt>Credential</dt><dd>Diploma</dd></div>
+        <div class="fact"><dt>Delivery</dt><dd>Online, self paced</dd></div>
+        <div class="fact"><dt>Tuition</dt><dd>$16,990</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<div class="strip" id="program">
+  <div class="wrap">
+    <div class="strip-inner rv">
+      <div class="strip-item"><span class="ico t"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88zm64-88a8 8 0 0 1-8 8h-56a8 8 0 0 1-8-8V72a8 8 0 0 1 16 0v48h48a8 8 0 0 1 8 8z"/></svg></span><div><p class="title-3">1,080 hours</p><p class="body-6 muted">Across 54 weeks of study</p></div></div>
+      <div class="strip-item"><span class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a24 24 0 0 0-24 24v112a24 24 0 0 0 24 24h160a24 24 0 0 0 24-24V64a24 24 0 0 0-24-24zm8 136a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8V64a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8zm-48 48a8 8 0 0 1-8 8H96a8 8 0 0 1 0-16h64a8 8 0 0 1 8 8z"/></svg></span><div><p class="title-3">Study online</p><p class="body-6 muted">Courses run in D2L Brightspace</p></div></div>
+      <div class="strip-item"><span class="ico t"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 64H176a48 48 0 0 0-96 0H40a16 16 0 0 0-16 16v120a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V80a16 16 0 0 0-16-16zM128 32a32 32 0 0 1 32 32H96a32 32 0 0 1 32-32zm88 168H40V80h176z"/></svg></span><div><p class="title-3">Keep your job</p><p class="body-6 muted">Built to balance with work</p></div></div>
+      <div class="strip-item"><span class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 64a40 40 0 1 0 40 40 40 40 0 0 0-40-40zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24zm0-112a88.1 88.1 0 0 0-88 88c0 31.4 14.5 64.7 42 96.3a254.2 254.2 0 0 0 41.5 38.4 8 8 0 0 0 9 0 254.2 254.2 0 0 0 41.5-38.4c27.5-31.6 42-64.9 42-96.3a88.1 88.1 0 0 0-88-88z"/></svg></span><div><p class="title-3">Office in NE Calgary</p><p class="body-6 muted">2635 37 Ave NE, Unit 106</p></div></div>
+    </div>
+  </div>
+</div>
+
+<section class="tagline" aria-label="Why supply chain">
+  <div class="wrap">
+    <p id="tagline">Every parcel, pallet and grocery shelf in Calgary depends on someone's plan. In 54 weeks, that someone can be you.</p>
+  </div>
+</section>
+
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">What you will study</p>
+      <h2 class="heading-2">Two kinds of skill,<br>one diploma</h2>
+      <p class="body-3 muted">First the business basics every employer expects, then the supply chain knowledge the role needs, finished with a capstone project.</p>
+    </div>
+    <div class="course-cols">
+      <div class="panel rv">
+        <p class="caption-3 muted">Part one</p>
+        <h3 class="heading-5">General business knowledge</h3>
+        <ol class="clist">
+          <li><span class="n">01</span><span class="body-3">Microsoft Office 365 for the workplace</span></li>
+          <li><span class="n">02</span><span class="body-3">Business communication</span></li>
+          <li><span class="n">03</span><span class="body-3">Customer service</span></li>
+          <li><span class="n">04</span><span class="body-3">Negotiation</span></li>
+          <li><span class="n">05</span><span class="body-3">Career planning</span></li>
+        </ol>
+      </div>
+      <div class="panel rv">
+        <p class="caption-3 muted">Part two</p>
+        <h3 class="heading-5">Specialized supply chain knowledge</h3>
+        <ol class="clist two">
+          <li><span class="n">06</span><span class="body-3">Introduction to supply chain management</span></li>
+          <li><span class="n">07</span><span class="body-3">Supply chain and operations management</span></li>
+          <li><span class="n">08</span><span class="body-3">Project management</span></li>
+          <li><span class="n">09</span><span class="body-3">Demand forecasting and inventory management</span></li>
+          <li><span class="n">10</span><span class="body-3">Logistics and transportation</span></li>
+          <li><span class="n">11</span><span class="body-3">Procurement</span></li>
+          <li><span class="n">12</span><span class="body-3">Contract management</span></li>
+          <li class="capstone"><span class="n">13</span><span class="body-3"><strong>Capstone project</strong> that pulls it all together</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="careers">
+  <div class="wrap career-grid">
+    <div class="salary rv">
+      <p class="caption-3" style="color:#9FD3CE">Where it can lead</p>
+      <p class="big">$53,643 to $87,464</p>
+      <p class="body-3">The earning range the college quotes for these roles, based on data from Job Bank (jobbank.gc.ca).</p>
+      <p class="caption-5 src">Range as stated on the college's current program page. Actual pay depends on role, employer and experience.</p>
+    </div>
+    <div class="rv">
+      <p class="eyebrow caption-3">Careers</p>
+      <h2 class="heading-3">Twelve job titles<br>this diploma points to</h2>
+      <p class="body-3 muted" style="margin:16px 0 24px">Calgary's warehouses, carriers, retailers and builders all move goods. These are the roles the program prepares you for.</p>
+      <div class="jobs body-6">
+        <span class="chip">Supply chain coordinator</span><span class="chip">Procurement specialist</span><span class="chip">Inventory analyst</span><span class="chip">Warehouse supervisor</span><span class="chip">Transportation planner</span><span class="chip">Export clerk</span><span class="chip">Logistics coordinator</span><span class="chip">Purchasing clerk</span><span class="chip">Shipper and receiver</span><span class="chip">Transportation route scheduler</span><span class="chip">Wholesale buyer</span><span class="chip">Supply chain assistant</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="admissions" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">How admission works</p>
+      <h2 class="heading-2">From first email<br>to first course</h2>
+      <p class="body-3 muted">Applications are accepted all year. You hear back within five business days of a successful interview with the registrar.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="num">1</div><p class="title-2">Check the requirements</p><p class="body-6 muted">High school diploma or equivalent, or the mature student route, plus proof of English. Try the quick check below.</p></div>
+      <div class="step rv"><div class="num">2</div><p class="title-2">Send your documents</p><p class="body-6 muted">Email the admission forms, your transcript or test result, English proof and a copy of your photo ID.</p></div>
+      <div class="step rv"><div class="num">3</div><p class="title-2">Interview with an advisor</p><p class="body-6 muted">A short conversation with the school advisor about your goals and the program.</p></div>
+      <div class="step rv"><div class="num">4</div><p class="title-2">Get your decision</p><p class="body-6 muted">Within five business days. Then you log in and start learning online.</p></div>
+    </div>
+    <div class="intake rv">
+      <div>
+        <p class="caption-3" style="color:var(--accent-2)">Next start date</p>
+        <p class="heading-6" style="margin-top:4px">{{next intake date}}</p>
+        <p class="body-6 muted" style="margin-top:4px">Placeholder in this concept. The live site would show the real upcoming intakes here, kept current.</p>
+      </div>
+      <a class="btn btn-dark button-md" href="mailto:admissions@newwestcollege.com?subject=Next%20intake%20date">Ask about the next intake</a>
+    </div>
+  </div>
+</section>
+
+<section class="checker" id="check">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Two minute check</p>
+      <h2 class="heading-2">Which admission route fits you?</h2>
+      <p class="body-3">Tap your answers. Nothing is saved or sent; it only shows which documents to prepare.</p>
+    </div>
+    <div class="check-grid">
+      <div class="qs rv">
+        <div class="q" data-q="status"><p class="title-3">Are you a Canadian citizen or permanent resident?</p><div class="opts"><button class="opt button-sm" data-v="yes" aria-pressed="false">Yes</button><button class="opt button-sm" data-v="no" aria-pressed="false">No</button></div></div>
+        <div class="q" data-q="school"><p class="title-3">Do you have an Alberta high school diploma, an equivalent, or a GED?</p><div class="opts"><button class="opt button-sm" data-v="yes" aria-pressed="false">Yes</button><button class="opt button-sm" data-v="no" aria-pressed="false">No</button></div></div>
+        <div class="q" data-q="age"><p class="title-3">Are you 21 or older?</p><div class="opts"><button class="opt button-sm" data-v="yes" aria-pressed="false">Yes</button><button class="opt button-sm" data-v="no" aria-pressed="false">No</button></div></div>
+        <div class="q" data-q="english"><p class="title-3">Can you show English proficiency (for example IELTS 6 in each band, or TOEFL iBT 70)?</p><div class="opts"><button class="opt button-sm" data-v="yes" aria-pressed="false">Yes</button><button class="opt button-sm" data-v="no" aria-pressed="false">Not yet</button></div></div>
+      </div>
+      <div class="result rv" aria-live="polite" id="result">
+        <span class="state caption-3" id="rstate">Waiting for your answers</span>
+        <p class="heading-6" id="rtitle">Answer the four questions</p>
+        <div class="skel" id="rskel" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="body-6" id="rlist" hidden></ul>
+        <a class="btn btn-primary button-md" id="rcta" href="mailto:admissions@newwestcollege.com?subject=Admission%20question">Email admissions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tuition">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Tuition</p>
+      <h2 class="heading-2">The full cost,<br>shown up front</h2>
+      <p class="body-3 muted">Figures from the program's public listing on alis.alberta.ca, based on a full course load.</p>
+    </div>
+    <div class="tuition-grid">
+      <div class="bill rv">
+        <div class="row"><span class="body-3">Tuition</span><span class="amt">$16,990</span></div>
+        <div class="row"><span class="body-3">Books, supplies and other fees</span><span class="amt">$899</span></div>
+        <div class="row total"><span class="body-1">Total program cost</span><span class="amt">$17,889</span></div>
+        <div class="toggle" role="group" aria-label="Show cost per">
+          <button class="button-sm" data-per="week" aria-pressed="true">Per week</button>
+          <button class="button-sm" data-per="month" aria-pressed="false">Per month</button>
+        </div>
+        <p class="per" id="per">$331 a week</p>
+        <p class="caption-5 muted" style="margin-top:8px">Simple division of the total over 54 weeks, shown for comparison only. Ask admissions how payments actually work.</p>
+      </div>
+      <div class="side-note rv">
+        <span class="ico t"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.7 25.5 84.6 46.9 102.1 23 18.9 46 25.3 47 25.5a8 8 0 0 0 4.2 0c1-.2 23.9-6.6 47-25.5C198.5 196.6 224 164.7 224 112V56a16 16 0 0 0-16-16z"/></svg></span>
+        <p class="heading-6">Funding and your privacy</p>
+        <p class="body-6">If you apply for government student funding, the application may ask for personal details. College staff will never ask for your credit card number during admission.</p>
+        <a class="btn btn-ghost button-sm" style="align-self:flex-start" href="mailto:admissions@newwestcollege.com?subject=Funding%20question">Ask about funding</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Questions</p>
+      <h2 class="heading-2">Frequently asked</h2>
+    </div>
+    <div class="faq-list rv">
+      <details><summary>Is New West College accredited?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">New West College is a licensed private career college governed by Alberta's Private Vocational Training Act. You can find it in Alberta's list of post secondary schools on alis.alberta.ca.</p></details>
+      <details><summary>Is the program fully online?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Yes. The Supply Chain Management &amp; Logistics Diploma is delivered online and self paced. Future programs may use other formats.</p></details>
+      <details><summary>When can I apply?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Applications are accepted on a continuous basis. Email admissions for the next start date.</p></details>
+      <details><summary>What do I need to apply?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Proof of secondary education (or the mature student route), proof of English proficiency, the admission forms and a copy of your photo ID.</p></details>
+      <details><summary>Is there a route without a high school diploma?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Yes. Mature applicants aged 21 or older can qualify by passing an academic achievement test such as TABE, Wonderlic BST or SLE.</p></details>
+      <details><summary>What if English is not my first language?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Courses are taught in English, so every applicant shows English proficiency, for example IELTS 6 in each band or TOEFL iBT 70.</p></details>
+      <details><summary>How long until I know if I'm accepted?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Within five business days of a successful interview with the registrar.</p></details>
+      <details><summary>Can I keep working while I study?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Yes. The diploma is designed to fit around work, and online delivery lets you choose when you study.</p></details>
+      <details><summary>Do you accept international students?<span class="pm" aria-hidden="true">+</span></summary><p class="a body-3">Not yet. Applicants need Canadian citizenship or permanent resident status.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3" style="color:#9FD3CE">Talk to admissions</p>
+      <h2 class="heading-2">Ready for your<br>next career step?</h2>
+      <p class="body-3 lead">Send one email and the admissions team will walk you through the forms, the interview and your start date.</p>
+      <div class="hero-ctas"><a class="btn btn-primary btn-lg button-md" href="mailto:admissions@newwestcollege.com?subject=I%27d%20like%20to%20apply%20to%20the%20Supply%20Chain%20diploma">Email admissions to apply</a></div>
+    </div>
+    <div class="cards rv">
+      <a class="ccard" href="mailto:admissions@newwestcollege.com"><span class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.6 16L128 133.1 52.6 64zM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2z"/></svg></span><span><small>Email</small><span class="title-3">admissions@newwestcollege.com</span></span></a>
+      <a class="ccard" href="https://www.google.com/maps/search/?api=1&query=2635+37+Ave+NE+%23106+Calgary+AB+T1Y+5Z6" target="_blank" rel="noopener"><span class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 64a40 40 0 1 0 40 40 40 40 0 0 0-40-40zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24zm0-112a88.1 88.1 0 0 0-88 88c0 31.4 14.5 64.7 42 96.3a254.2 254.2 0 0 0 41.5 38.4 8 8 0 0 0 9 0 254.2 254.2 0 0 0 41.5-38.4c27.5-31.6 42-64.9 42-96.3a88.1 88.1 0 0 0-88-88z"/></svg></span><span><small>Office</small><span class="title-3">2635 37 Ave NE, Unit 106<br>Calgary, AB T1Y 5Z6</span></span></a>
+      <div class="ccard"><span class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88zm64-88a8 8 0 0 1-8 8h-56a8 8 0 0 1-8-8V72a8 8 0 0 1 16 0v48h48a8 8 0 0 1 8 8z"/></svg></span><span><small>Phone and office hours</small><span class="title-3">{{phone}} · {{hours}}</span></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div style="max-width:560px">
+      <p class="title-3" style="color:#fff">New West College</p>
+      <p class="body-6" style="margin-top:8px">Unofficial design concept by Hassan Ali, <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official New West College website. Facts are taken from the college's public website and its listing on alis.alberta.ca; the mark is our own drawing. Items in double braces are placeholders.</p>
+    </div>
+    <div class="foot-links body-6">
+      <a href="#program">Program</a><a href="#admissions">Admissions</a><a href="#tuition">Tuition</a><a href="#faq">FAQ</a><a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-primary button-sm" href="mailto:admissions@newwestcollege.com?subject=I%27d%20like%20to%20apply%20to%20the%20Supply%20Chain%20diploma">Email admissions</a>
+  <a class="btn btn-ghost button-sm" style="color:#fff;border-color:rgba(255,255,255,.3)" href="#tuition">Tuition</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // reveals
+  var rv = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add('in'); }); }
+
+  // tagline words
+  var tg = document.getElementById('tagline');
+  var words = tg.textContent.trim().split(/\s+/);
+  tg.innerHTML = words.map(function(w){ return '<span class="w">'+w+'</span>'; }).join(' ');
+  var ws = tg.querySelectorAll('.w');
+  if (reduce){ ws.forEach(function(w){ w.classList.add('on'); }); }
+  else {
+    var ticking = false;
+    function upd(){
+      var line = window.innerHeight * 0.62;
+      ws.forEach(function(w){ if (w.getBoundingClientRect().top < line) w.classList.add('on'); });
+      ticking = false;
+    }
+    window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(upd); } }, {passive:true});
+    upd();
+  }
+
+  // mobile menu
+  var mb = document.querySelector('.menu-btn'), mm = document.getElementById('mmenu');
+  function setMenu(open){
+    mb.setAttribute('aria-expanded', open); mb.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    mm.setAttribute('aria-hidden', !open);
+    var links = mm.querySelectorAll('a');
+    if (open){ mm.classList.add('open'); document.body.style.overflow='hidden';
+      links.forEach(function(a,i){ setTimeout(function(){ a.classList.add('in'); }, Math.min(i*60, 400)); });
+    } else { mm.classList.remove('open'); document.body.style.overflow=''; links.forEach(function(a){ a.classList.remove('in'); }); }
+  }
+  mb.addEventListener('click', function(){ setMenu(mb.getAttribute('aria-expanded') !== 'true'); });
+  mm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  // active nav
+  var navLinks = document.querySelectorAll('.nav-links a');
+  if ('IntersectionObserver' in window){
+    var so = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#'+e.target.id); }); } }); }, {rootMargin:'-45% 0px -50% 0px'});
+    ['program','courses','careers','admissions','tuition','faq'].forEach(function(id){ var s=document.getElementById(id); if(s) so.observe(s); });
+  }
+
+  // tuition toggle
+  var total = 17889;
+  document.querySelectorAll('.toggle button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.toggle button').forEach(function(x){ x.setAttribute('aria-pressed', x===b); });
+      var per = b.dataset.per;
+      var v = per === 'week' ? total/54 : total/(54*7/30.44);
+      document.getElementById('per').textContent = '$' + Math.round(v).toLocaleString('en-CA') + (per === 'week' ? ' a week' : ' a month');
+    });
+  });
+
+  // admission check
+  var ans = {};
+  document.querySelectorAll('.q').forEach(function(q){
+    q.querySelectorAll('.opt').forEach(function(o){
+      o.addEventListener('click', function(){
+        q.querySelectorAll('.opt').forEach(function(x){ x.setAttribute('aria-pressed', x===o); });
+        ans[q.dataset.q] = o.dataset.v; render();
+      });
+    });
+  });
+  function render(){
+    var st = document.getElementById('rstate'), t = document.getElementById('rtitle'), l = document.getElementById('rlist'), sk = document.getElementById('rskel');
+    var n = Object.keys(ans).length;
+    if (n < 4){ st.className='state caption-3'; st.textContent = n + ' of 4 answered'; t.textContent = 'Keep going'; return; }
+    sk.hidden = true; l.hidden = false; var items = [];
+    if (ans.status === 'no'){
+      st.className='state caption-3 warn'; st.textContent='Not open yet';
+      t.textContent = 'International applications are not accepted yet';
+      items.push('Applicants currently need Canadian citizenship or permanent resident status.');
+      items.push('Email admissions to ask when that may change.');
+    } else if (ans.school === 'yes' || ans.age === 'yes'){
+      st.className='state caption-3 ok'; st.textContent='Likely route found';
+      t.textContent = ans.school === 'yes' ? 'Standard admission' : 'Mature student admission';
+      if (ans.school === 'yes') items.push('Your high school transcript, or GED results.');
+      else items.push('An academic achievement test such as TABE, Wonderlic BST or SLE.');
+      items.push(ans.english === 'yes' ? 'Your English proficiency result.' : 'An English proficiency result (for example IELTS 6 in each band).');
+      items.push('The admission forms and a copy of your photo ID.');
+      items.push('Then a short interview with the school advisor.');
+    } else {
+      st.className='state caption-3 warn'; st.textContent='Talk to admissions';
+      t.textContent = 'You may need another route';
+      items.push('Applicants need a high school diploma or equivalent, a GED, or the mature student route at 21 or older.');
+      items.push('Admissions can tell you what will work for you.');
+    }
+    l.innerHTML = items.map(function(i){ return '<li>'+i+'</li>'; }).join('');
+  }
+})();
+</script>
+</body>
+</html>
