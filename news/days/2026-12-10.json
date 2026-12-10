@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-10",
+ "published_at": "2026-12-10T23:42:11Z",
+ "articles": [
+  {
+   "title": "Calgary council enters final budget day with the 2027 tax increase near 13 per cent",
+   "dek": "Councillors must pass the 2027-2030 budget by 11:59 p.m. Thursday after cutting the proposed 2027 municipal tax increase from 15 per cent to just under 13 per cent.",
+   "section": "City Hall",
+   "updated_from": "2026-12-09-council-trims-proposed-2027-tax-increase-to-about-13-per-cent-as-budge",
+   "body": [
+    "Calgary city council returned Thursday afternoon for what is expected to be the last day of its debate on the 2027-2030 budget, with a deadline of 11:59 p.m. to approve it [1][3]. City chief financial officer Les Tochor has said that missing the deadline would put about $2.4 million in expected 2027 revenue at risk [1]. As of Thursday's reports, the budget had not yet been approved, and Mayor Jeromy Farkas has said council may have to vote on the budget as it stands if time runs out [1].",
+    "When council broke on Wednesday night, the proposed 2027 municipal property tax increase stood at 12.97 per cent, down from the 15 per cent first proposed [1]. Global News reported the figure as around 13 per cent and CBC News as just under 13 per cent [2][3]. CBC reported that, with the provincial portion included, the overall property tax bill is set to rise 5.5 per cent next year [3]. Farkas has said the increase cannot go much lower without more help from the provincial and federal governments, and has called 12.5 per cent the minimum needed for safety and infrastructure [1].",
+    "One of Wednesday's largest changes was an amendment from Coun. Raj Dhaliwal adding $180 million over four years to recreation projects, which passed 9-6 [1][3]. The money is set for a Westside Recreation Centre expansion ($90 million), a Rocky Ridge fieldhouse ($70 million), Southland Leisure Centre ($10 million) and New Brighton Athletic Park ($10 million) [1]. It is funded partly by deferring $70 million of LRT vehicle replacement money and $21 million in City building upgrades, along with reserves and future development levies [1][2].",
+    "A motion from Coun. Jennifer Wyness to release $109 million set aside for the Foothills Multisport Fieldhouse failed 9-6; that project still needs provincial and federal money [2][3]. Council also voted unanimously to add $91 million in grant money for road and sidewalk maintenance [3].",
+    "Several proposed cuts failed, including reductions to grants for Vibrant Communities Calgary, Contemporary Calgary and Platform Calgary, and an $18-million cut to non-market Indigenous housing [2][3]. A motion requiring a climate-related spending review of each business unit passed 9-6 [3].",
+    "Councillors were divided over the pace and direction of the debate. Wyness said council was rearranging savings accounts rather than making decisions that lower the tax increase [3], while Coun. DJ Kelly said council was achieving the goals it set out in its priorities [3]. Coun. Harrison Clark described the split as \"heavy spenders versus deep cutters.\" [2]",
+    "Council began its budget meeting on Nov. 23 and had worked through more than 80 of over 120 amendments by Wednesday's dinner break [1]."
+   ],
+   "key_facts": [
+    "Deadline to pass the 2027-2030 budget: 11:59 p.m. Thursday, Dec. 10",
+    "Proposed 2027 municipal tax increase: 12.97%, down from 15%",
+    "$180 million added for recreation by a 9-6 vote",
+    "$91 million in grants added for roads and sidewalks"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes",
+    "Parks and recreation"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "charts": [
+    {
+     "title": "Recreation money added by council, 2027-2030",
+     "kind": "hbar",
+     "labels": [
+      "Westside Recreation Centre expansion",
+      "Rocky Ridge fieldhouse",
+      "Southland Leisure Centre",
+      "New Brighton Athletic Park"
+     ],
+     "series": [
+      {
+       "name": "Added",
+       "values": [
+        90,
+        70,
+        10,
+        10
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    },
+    {
+     "title": "Proposed 2027 municipal property tax increase",
+     "kind": "bar",
+     "labels": [
+      "First proposal",
+      "As of Wednesday night"
+     ],
+     "series": [
+      {
+       "name": "Increase",
+       "values": [
+        15,
+        12.97
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary council has until midnight to pass the budget. Here's where it stands",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Calgary council cuts affordable housing program, boosts recreation funding in budget debate",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12185683/calgary-council-cuts-affordable-housing-program-boosts-recreation-funding-in-budget-debate/",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Calgary council invests in recreation, trims property tax on 12th day of marathon meeting",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-council-invests-recreation-trims-125305184.html",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-calgary-council-enters-final-budget-day-with-the-2027-tax-increase-nea",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 442
+  },
+  {
+   "title": "Alberta opens a stabilization centre where Calgary police can hold publicly intoxicated people",
+   "dek": "Premier Danielle Smith announced the first Integrated Stabilization Centre at the police Spyhill Service Centre, with a larger triage centre expected early next year.",
+   "section": "Public safety",
+   "updated_from": "2026-12-09-calgary-expected-to-get-a-centre-where-police-can-take-intoxicated-peo",
+   "body": [
+    "Calgary police will soon be able to temporarily detain people who are publicly intoxicated but are not facing criminal charges, Premier Danielle Smith announced at a news conference on Thursday [1][3]. The province calls the facility an Integrated Stabilization Centre [1][2].",
+    "The first centre is inside the Calgary Police Service's Spyhill Service Centre, an arrest processing and holding facility in northwest Calgary, and is expected to open later this month [1][2]. Reports differ on its size: LiveWire Calgary reported it will start with three beds, and The Canadian Press reported that Smith said she thought it would have three, while Mental Health and Addiction Minister Rick Wilson later told reporters it will have five [1][2]. A second Calgary facility, a triage centre, is expected to open early next year with capacity for 50 people a day [1][2].",
+    "Smith said people would have 24 hours to reach a sober state [1][3]. Wilson said people could be held up to 72 hours if they meet criteria under the Mental Health Act [1]. A government news release said detained people will receive medical care and access to treatment or community supports [1]. Residents can call 211 to report public intoxication [2].",
+    "The province is also funding about 20 Alberta sheriffs to help police in the downtown core [1][2]. LiveWire reported that disorder calls are up about six per cent from a year earlier and drug-related calls about 56 per cent [2].",
+    "Smith described the centres as a first step toward the province's involuntary treatment system, which she expects to begin in May [1]. Specialized treatment centres in Calgary and Edmonton are expected to open in 2030 [1]. Edmonton police opened a 10-bed centre of the same kind in August [1].",
+    "Police Chief Katie McLellan said the facilities should make a big difference to public safety [1]. Mayor Jeromy Farkas said he had not been briefed on the full scope beforehand and that he wants continued investment in prevention, harm reduction, housing and treatment, saying \"We need to be tough on crime and even tougher on the causes of it.\" [1]"
+   ],
+   "key_facts": [
+    "First centre is at the CPS Spyhill Service Centre in northwest Calgary",
+    "Starting bed count reported as three or five; sources differ",
+    "Second triage centre for 50 people a day expected early next year",
+    "About 20 Alberta sheriffs funded to help police downtown"
+   ],
+   "topics": [
+    "Public safety",
+    "Health",
+    "Provincial"
+   ],
+   "image_query": "Calgary Police Service vehicle",
+   "sources": [
+    {
+     "title": "Alberta opening intoxication detention spaces in Calgary to address public disorder",
+     "outlet": "The Canadian Press (via Global News)",
+     "url": "https://globalnews.ca/news/12187878/alberta-integrated-stabilization-centre-detox-calgary/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Alberta unveils new drug stabilization centre in Calgary",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/10/alberta-unveils-new-drug-stabilization-centre-in-calgary/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Alberta announces new detention plan for Calgary",
+     "outlet": "The Canadian Press (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/alberta-announces-detention-plan-calgary-203629828.html",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-alberta-opens-a-stabilization-centre-where-calgary-police-can-hold-pub",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 347
+  },
+  {
+   "title": "Calgary lifts water restrictions as the repaired Bearspaw South feeder main returns to service",
+   "dek": "Indoor and outdoor water restrictions ended Thursday morning, but the city warns they could return if the original pipe breaks before its replacement is ready.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-07-city-says-stage-4-water-restrictions-should-lift-this-week-as-sunday-u",
+   "body": [
+    "The City of Calgary lifted its water restrictions on Thursday morning after the repaired original Bearspaw South feeder main went back into service [1]. Ryan Kidd, the city's deputy director of water services, told a news conference that water is again flowing through the original pipe [1].",
+    "Crews began returning the original feeder main to service on Wednesday, a job expected to take about a day [2]. Work on the pipe had finished earlier in the week, and water samples came back safe on Tuesday [1].",
+    "The restrictions began in November when work on a new pipe started, and city-wide use stayed below the 500-million-litre target in the five weeks since [1]. Both indoor and outdoor restrictions have been lifted; hot tubs and junior pools can be filled, and WinSport can make snow when the weather allows [1].",
+    "The relief comes with a caution. Kidd described the original pipe as \"terminally ill\" for the next few weeks, and said restrictions could return if it breaks before the new pipe is ready to take over service [1]. The replacement pipe is still being installed [1]. The city has said some homes, mostly in the northwest and in Airdrie, may notice cloudy water or a chlorine smell as the original pipe returns to service [2].",
+    "Calgary has had on-and-off water restrictions for nearly two years, including two significant breaks of the feeder main within 18 months [1]. Mayor Jeromy Farkas said Calgarians have lived with uncertainty for 11 months [1]. The proposed 2027-2030 budget includes about $5.5 billion for water infrastructure reliability [1]."
+   ],
+   "key_facts": [
+    "Indoor and outdoor water restrictions lifted Thursday morning",
+    "Use stayed under 500 million litres a day for five weeks",
+    "Restrictions could return if the original pipe breaks before its replacement is ready"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "Bearspaw Water Treatment Plant Calgary",
+   "sources": [
+    {
+     "title": "Calgary lifts water restrictions following recent pipe repair efforts",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/10/calgary-lifts-water-restrictions-following-recent-pipe-repair-efforts/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Calgary Citizen newsletter, Thursday, Dec. 10, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/thursday-dec-10-2026",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-calgary-lifts-water-restrictions-as-the-repaired-bearspaw-south-feeder",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 261
+  },
+  {
+   "title": "Court orders Ecco Recycling to restore its southeast Calgary landfill by November 2027",
+   "dek": "A judge also gave the company 30 days to remove waste stored on city-owned land and ordered it to pay the city's legal costs.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-08-city-bills-ecco-4-2-million-for-southeast-landfill-fire-as-court-heari",
+   "body": [
+    "A Calgary judge has ordered Ecco Recycling to finish closing and restoring its landfill in southeast Calgary by Nov. 30, 2027, according to reports of the ruling released Thursday [1][2]. Neither report names the judge.",
+    "The court also ordered the company to remove, within 30 days, all waste it has stored on city-owned land south of its recycling operations, and to pay the city's legal costs for the application [1][2].",
+    "The ruling follows a fire at the site that burned from September to November, bringing smoke, air quality watches and shelter-in-place advisories for nearby communities [1]. The city has sent Ecco a $4.2-million bill for fighting the fire; the amount has been added to the property's tax roll and will fall into arrears if it is not paid by Jan. 1 [1][2].",
+    "The city is also pursuing separate contempt proceedings over the company's alleged failure to follow an earlier injunction that required it to remove stockpiled material from the recycling site, and is waiting for a hearing date [1][2]. The contempt allegations have not been decided by a court.",
+    "Mayor Jeromy Farkas said in a social media video Thursday that the judge made clear the company and its directors must comply or risk contempt [2]. He said the city is tracking further expenses and will keep sending invoices, and that \"Calgary taxpayers should never be left paying for the consequences of Ecco's actions.\" [1] Ward 11 Coun. Rob Ward welcomed the decision as a significant step toward resolving the issue [1].",
+    "CTV News said it asked Ecco for comment; no response from the company was reported [1]."
+   ],
+   "key_facts": [
+    "Landfill closure and restoration due by Nov. 30, 2027",
+    "Waste on city land must be removed within 30 days",
+    "$4.2-million firefighting bill added to the property's tax roll",
+    "Separate contempt proceedings await a hearing date"
+   ],
+   "topics": [
+    "Environment",
+    "Courts",
+    "City services"
+   ],
+   "image_query": "landfill",
+   "sources": [
+    {
+     "title": "Calgary Court Orders Ecco Recycling to Restore Landfill and Remove Stored Waste",
+     "outlet": "Wisevoter (citing CTV News)",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/10/calgary-court-orders-ecco-recycling-landfill-cleanup",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Calgary Court Orders Ecco Recycling to Restore Landfill by November 2027",
+     "outlet": "Head Topics (citing CTV News)",
+     "url": "https://ca.headtopics.com/news/calgary-court-orders-ecco-recycling-to-restore-landfill-by-90634382",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-court-orders-ecco-recycling-to-restore-its-southeast-calgary-landfill-",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 267
+  },
+  {
+   "title": "Council backs design work to extend the Blue Line to Country Hills Boulevard",
+   "dek": "Budget amendments also move the low-income transit pass to a parking reserve for 2027 and raise prices for reserved Park and Ride stalls.",
+   "section": "Transit and roads",
+   "body": [
+    "Calgary city council has voted to put $6.5 million in capital grant money toward designing an extension of the CTrain Blue Line north to Country Hills Boulevard, as part of its 2027-2030 budget debate [1][2]. CBC News reported the vote as 12-3 [3]. The amendment, from Coun. Raj Dhaliwal, also directs grant money to a redesign of the Saddletowne terminal [1].",
+    "Council also voted 13-2 on Wednesday to pay for the low-income transit pass in 2027 from a parking reserve, taking $25.1 million out of the operating budget [1]. Coun. Sean Chabot's amendment reduced the proposed 2027 tax increase by about one percentage point [2]. Money for more transit service and new buses, about $12 million, was kept [1].",
+    "On parking, council voted down a proposed $2 daily Park and Ride fee, while the price of reserved Park and Ride stalls will rise by $40 [1][3]. A motion to end the fare exemption for children aged six to 12, which would have saved $3.4 million, failed [1].",
+    "Some of the money for a $180-million recreation amendment passed Wednesday comes from deferring $70 million of 2030 LRT vehicle replacement money [1][2]. Council also added $91 million in grant money for road and sidewalk maintenance [3] and approved pedestrian flashing beacons for each ward [3].",
+    "The budget as a whole still needed final approval by 11:59 p.m. Thursday [1]."
+   ],
+   "key_facts": [
+    "$6.5 million for Blue Line design to Country Hills Blvd.",
+    "Low-income transit pass funded from a parking reserve in 2027",
+    "$2 Park and Ride fee rejected; reserved stalls up $40",
+    "$91 million added for roads and sidewalks"
+   ],
+   "topics": [
+    "Transit",
+    "Roads and traffic",
+    "Budget and taxes",
+    "City Council"
+   ],
+   "image_query": "Calgary CTrain",
+   "sources": [
+    {
+     "title": "Calgary council has until midnight to pass the budget. Here's where it stands",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Calgary council cuts affordable housing program, boosts recreation funding in budget debate",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12185683/calgary-council-cuts-affordable-housing-program-boosts-recreation-funding-in-budget-debate/",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Calgary council invests in recreation, trims property tax on 12th day of marathon meeting",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-council-invests-recreation-trims-125305184.html",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-council-backs-design-work-to-extend-the-blue-line-to-country-hills-bou",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 227
+  },
+  {
+   "title": "Council cuts housing land fund and defers four new growth areas in budget debate",
+   "dek": "An 8-7 vote removed the last $10 million from the city's affordable housing land-acquisition fund, while four new communities were pushed to the next budget.",
+   "section": "Housing and development",
+   "body": [
+    "Calgary city council voted 8-7 during its budget debate to cut the remaining $10 million from the housing office's land-acquisition fund, which buys land for affordable housing [1][2][3]. The amendment came from Coun. Rob Ward, and Mayor Jeromy Farkas voted in favour [1][2]. Ward said affordable housing can still be built [2].",
+    "The land fund cut was one of more than 120 amendments councillors have debated since the meeting began on Nov. 23 [1]. Ward has also said he is far from satisfied with where the proposed tax rate stands, which was just under 13 per cent for 2027 when council broke on Wednesday night [2][1].",
+    "On Monday, council deferred four planned new growth areas to the next budget: Providence, Saatoohtsi, Esker Valley and West View [1][3]. The motion, from Coun. Andrew Atkinson, removed $259.7 million from the capital budget [1]. Atkinson said the city already has \"seven to 10 years of buildable area.\" [1]",
+    "Council kept nearly $70 million for the downtown program that converts office buildings into homes [1]. A proposed $18-million cut to non-market Indigenous housing was rejected [3].",
+    "The office-to-residential program, the land fund and the growth areas were among many items councillors weighed as they worked to lower the 2027 tax increase from the 15 per cent first proposed [1].",
+    "Other development-related cuts included the $10-million Industrial Development Incentive and $20 million for cemetery development [1].",
+    "Council faced an 11:59 p.m. Thursday deadline to pass the full 2027-2030 budget [1][3]."
+   ],
+   "key_facts": [
+    "$10 million housing land fund cut by an 8-7 vote",
+    "Providence, Saatoohtsi, Esker Valley and West View deferred",
+    "$259.7 million removed from the capital budget by the deferral",
+    "Nearly $70 million kept for office-to-residential conversions"
+   ],
+   "topics": [
+    "Housing",
+    "Development",
+    "City Council",
+    "Budget and taxes",
+    "Indigenous"
+   ],
+   "image_query": "Calgary new housing construction",
+   "communities": [
+    "Providence",
+    "Saatoohtsi",
+    "Esker Valley",
+    "West View"
+   ],
+   "charts": [
+    {
+     "title": "Selected budget cuts and deferrals",
+     "kind": "hbar",
+     "labels": [
+      "Four new growth areas deferred",
+      "Cemetery development",
+      "Industrial Development Incentive",
+      "Housing land-acquisition fund"
+     ],
+     "series": [
+      {
+       "name": "Amount",
+       "values": [
+        259.7,
+        20,
+        10,
+        10
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary council has until midnight to pass the budget. Here's where it stands",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-budget-deadline-where-it-stands",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Calgary council cuts affordable housing program, boosts recreation funding in budget debate",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12185683/calgary-council-cuts-affordable-housing-program-boosts-recreation-funding-in-budget-debate/",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Calgary council invests in recreation, trims property tax on 12th day of marathon meeting",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-council-invests-recreation-trims-125305184.html",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-council-cuts-housing-land-fund-and-defers-four-new-growth-areas-in-bud",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 245
+  },
+  {
+   "title": "Man charged after three assaults downtown and in the Beltline, two of them stabbings",
+   "dek": "Police say a 34-year-old man arrested on 17 Avenue S.W. faces assault and weapons charges after attacks between Nov. 25 and Dec. 6.",
+   "section": "Public safety",
+   "body": [
+    "A 34-year-old Calgary man has been charged after three assaults in the downtown core and the Beltline, two of which involved stabbings, police announced on Tuesday [1]. None of the charges has been proven in court [1].",
+    "Police said the first incident happened at about 11 p.m. on Wednesday, Nov. 25, when a man in a group assaulted one of two outreach workers near 8 Avenue and 6 Street S.W. before running off [1].",
+    "At about 8:30 p.m. on Saturday, Dec. 5, a man flagged down officers near 5 Avenue and 4 Street S.E. and said a stranger had stabbed him; his injuries were not life-threatening [1]. The next morning, at about 10:45 a.m. on Sunday, Dec. 6, a man walking near 16 Avenue and 11 Street S.W. was stabbed by a man he did not know and was taken to hospital in stable condition [1].",
+    "Officers from the Downtown Street Engagement Team bike unit arrested the suspect on Monday, Dec. 7, in the 500 block of 17 Avenue S.W. [1]. He faces charges of assault, assault causing bodily harm, assault with a weapon and possession of a weapon dangerous to the public [1]. He remains in custody and is next due in court on Monday, Dec. 21 [1].",
+    "Staff Sgt. Mike Sushelnitsky of the police District 1 general investigations unit said incidents of this nature are \"deeply concerning.\" [1] Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Three assaults between Nov. 25 and Dec. 6, two of them stabbings",
+    "Arrest made Dec. 7 in the 500 block of 17 Avenue S.W.",
+    "Next court date: Dec. 21"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "17 Avenue SW Calgary",
+   "communities": [
+    "Beltline",
+    "Downtown"
+   ],
+   "sources": [
+    {
+     "title": "Man charged in three downtown and Beltline assaults, two of them stabbings",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-man-charged-downtown-beltline-assaults-stabbings",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-10-man-charged-after-three-assaults-downtown-and-in-the-beltline-two-of-t",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 239
+  },
+  {
+   "title": "Police helicopter tracks driver who allegedly fled at more than 200 km/h across Calgary",
+   "dek": "A 20-year-old man faces 10 counts after a pursuit that police say began on Richmond Road S.W. and ended in McKenzie Towne early Sunday.",
+   "section": "Public safety",
+   "body": [
+    "A 20-year-old man has been arrested and charged after allegedly fleeing Calgary police at speeds above 200 km/h early Sunday, Dec. 7, according to a report citing the Calgary Police Service [1].",
+    "Police said the HAWCS helicopter spotted a 2013 Audi Quattro being driven dangerously along Richmond Road S.W. at about 3 a.m. [1]. When officers tried to stop it, the driver allegedly sped away, and the helicopter tracked the vehicle across the city [1]. Officers stopped the driver in the southeast community of McKenzie Towne, about 25 kilometres from where the incident began [1].",
+    "The helicopter followed the vehicle from the air as it crossed the city from the southwest to the southeast [1]. The man was not named in the report, which included information from CityNews Calgary [1].",
+    "The man faces 10 counts: one of flight from a police officer, one of dangerous operation of a motor vehicle, five of failing to comply with a release order and three of breaching probation [1]. Eight of the 10 counts relate to alleged breaches of a release order and of probation, rather than to the driving itself [1]. None of the charges has been proven in court. He is scheduled to appear in court on Monday, Dec. 14 [1]."
+   ],
+   "key_facts": [
+    "Alleged speeds above 200 km/h",
+    "Pursuit ran about 25 km, from Richmond Road S.W. to McKenzie Towne",
+    "10 counts laid; court date Dec. 14"
+   ],
+   "topics": [
+    "Public safety",
+    "Roads and traffic",
+    "Courts"
+   ],
+   "image_query": "police helicopter",
+   "communities": [
+    "McKenzie Towne"
+   ],
+   "sources": [
+    {
+     "title": "Calgary Man Charged After Allegedly Fleeing Police at Speeds Over 200 km/h",
+     "outlet": "Wisevoter (citing CityNews Calgary)",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/10/calgary-man-charged-fleeing-police-200-kmh",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-police-helicopter-tracks-driver-who-allegedly-fled-at-more-than-200-km",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 209
+  },
+  {
+   "title": "Tourism leaders say Calgary needs thousands more hotel rooms as two downtown projects advance",
+   "dek": "Tourism Calgary and partners back a proposal to allow more density for new downtown hotels, saying 700 new rooms are not enough to compete with larger cities.",
+   "section": "Business and economy",
+   "body": [
+    "Calgary's tourism leaders say the city needs thousands more hotel rooms to make the most of its downtown culture and entertainment district, according to a report citing CityNews Calgary [1].",
+    "Two downtown projects are expected to add more than 700 rooms: an Autograph Collection hotel under construction on the Stampede grounds, and a second development a block away whose builders hope to break ground soon [1]. Calgary currently has more than 16,000 hotel rooms, according to Tourism Calgary [1].",
+    "Mary Kapusta, Tourism Calgary's vice-president of communications and external affairs, said the new rooms are a small addition when Calgary competes with Toronto and Vancouver, calling them \"a drop in the bucket.\" [1] The groups behind the proposal say Alberta needs roughly 7,000 more hotel rooms across the province [1].",
+    "The tourism groups link the shortage to the city's plans for its culture and entertainment district, saying more hotel capacity is needed for the district to reach its potential [1]. Kapusta made the case by comparing Calgary's room count with those of larger Canadian cities it competes with for visitors [1].",
+    "The Calgary Municipal Land Corporation, the Calgary Stampede, the hotel association and Travel Alberta have sent letters supporting a proposal to allow greater density for new hotel developments downtown [1]. The report did not say when the city would decide on the proposal."
+   ],
+   "key_facts": [
+    "More than 700 rooms coming in two downtown projects",
+    "Calgary has more than 16,000 hotel rooms",
+    "Groups cite a need for about 7,000 more rooms across Alberta"
+   ],
+   "topics": [
+    "Business",
+    "Economy",
+    "Development"
+   ],
+   "image_query": "Calgary Stampede Grounds",
+   "sources": [
+    {
+     "title": "Calgary Tourism Leaders Say City Needs Thousands More Hotel Rooms to Unlock Culture District",
+     "outlet": "Wisevoter (citing CityNews Calgary)",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/09/calgary-tourism-leaders-call-more-hotel-rooms",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-10-tourism-leaders-say-calgary-needs-thousands-more-hotel-rooms-as-two-do",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 223
+  },
+  {
+   "title": "Canada's world junior camp comes to Calgary as the holiday events calendar fills up",
+   "dek": "Team Canada's selection camp runs in Calgary Dec. 13 to 20, while the Flames open a six-game road trip and holiday concerts and community events fill the weekend.",
+   "section": "Community and events",
+   "body": [
+    "Canada's national junior hockey team will hold its camp in Calgary from Dec. 13 to 20 before the world junior championship opens on Boxing Day in Edmonton and Red Deer [1]. Flames prospects Carson Carels and Cole Reschny and Calgary's Landon DuPont are among the 22 players named to the roster, as reported by TSN [1].",
+    "The Calgary Flames beat Nashville 6-5 on Tuesday, a game in which Rory Kerins scored his first NHL goal and Mikael Backlund passed Joe Nieuwendyk for fourth place in franchise scoring [1]. The Flames, at 13-17-2, begin a six-game road trip Thursday against the New York Islanders at 5 p.m. Calgary time [1]. The Calgary Hitmen lost 3-1 to Spokane on Wednesday and play Tri-City on Friday and Portland on Saturday [1].",
+    "On the weekend calendar, Jann Arden performs holiday shows with an orchestra at the Jack Singer Concert Hall on Dec. 11 and 12, and Sounds of the Season plays Bella Concert Hall on Saturday, Dec. 12 [1]. Stars on Ice comes to WinSport and Choir! Choir! Choir! plays the Palace Theatre on Sunday, Dec. 13, the last day of Vertigo Theatre's Sherlock Holmes play [1]. The Calgary Roughnecks open their home season against Colorado at the Saddledome on Dec. 19 [1].",
+    "Community associations have also scheduled holiday events from Dec. 15 to 31, including Santa skates in Millican-Ogden and Oakridge, a Snow Ball in Capitol Hill, a Grinch tree workshop in McKenzie Towne and an early New Year's countdown in Willow Ridge [1].",
+    "Calgary Public Library has also released its list of the year's best books, which includes a new romantasy novel by a Calgary author [1]."
+   ],
+   "key_facts": [
+    "Canada's world junior camp: Calgary, Dec. 13-20",
+    "Flames start a six-game road trip Thursday",
+    "Roughnecks home opener Dec. 19 at the Saddledome"
+   ],
+   "topics": [
+    "Sports",
+    "Events",
+    "Community",
+    "Arts and culture"
+   ],
+   "image_query": "Scotiabank Saddledome",
+   "sources": [
+    {
+     "title": "Calgary Citizen newsletter, Thursday, Dec. 10, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/thursday-dec-10-2026",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-10-canada-s-world-junior-camp-comes-to-calgary-as-the-holiday-events-cale",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T23:42:11Z",
+   "words": 275
+  }
+ ]
+}
