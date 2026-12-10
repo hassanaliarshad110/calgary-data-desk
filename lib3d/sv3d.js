@@ -298,7 +298,8 @@ export function holyLight3D({ h = 14, color = '#fff1c9', intensity = 60, seed = 
   return g;
 }
 // featureless dark figure (robe + head + turban); pose: stand | sit | lie | bow
-export function silhouette({ pose = 'stand', h = 1.75, mat = null, veil = false } = {}) {
+// ep57: staff:true adds a walking staff in the right hand side; stoop (radians, e.g. .25) bends an old man forward.
+export function silhouette({ pose = 'stand', h = 1.75, mat = null, veil = false, staff = false, stoop = 0 } = {}) {
   const g = new THREE.Group(); const m = mat || MAT.dark();
   const robeProf = [[0, 0], [.34, 0], [.3, .35], [.24, .62], [.22, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
   const robe = new THREE.Mesh(new THREE.LatheGeometry(robeProf, 24), m); const head = new THREE.Mesh(new THREE.SphereGeometry(h * .075, 16, 12), m); head.position.y = h * .92;
@@ -309,6 +310,9 @@ export function silhouette({ pose = 'stand', h = 1.75, mat = null, veil = false 
   if (pose === 'sit') { body.scale.y = .62; body.position.y = 0; }
   if (pose === 'lie') { body.rotation.z = Math.PI / 2; body.position.set(h * .45, h * .2, 0); }
   if (pose === 'bow') { body.rotation.x = .35; }
+  if (stoop) { body.rotation.x += stoop; body.position.z += Math.sin(stoop) * h * .1; }
+  if (staff) { const st = new THREE.Mesh(new THREE.CylinderGeometry(h * .012, h * .016, h * (pose === 'sit' ? .9 : 1.08), 8), m);
+    if (pose === 'sit') { st.position.set(h * .3, h * .42, h * .12); st.rotation.z = -.35; } else { st.position.set(h * .27, h * .54, h * .2); st.rotation.x = .08; } g.add(st); }
   g.add(body); return g;
 }
 
@@ -1249,5 +1253,54 @@ export function lightArc({ color = '#ffd98a', width = .18, seg = 64, opacity = .
   g.userData.draw = u => { U = clamp(u); if (!curve) return; tube.geometry.dispose(); const n = Math.max(2, Math.round(seg * U));
     const sub = new THREE.CatmullRomCurve3(Array.from({ length: n + 1 }, (_, i) => curve.getPoint(Math.max(.001, U) * i / n)));
     tube.geometry = new THREE.TubeGeometry(sub, n, width, 6); tube.visible = U > .01; head.position.copy(curve.getPoint(U)); head.material.opacity = U > .01 && U < .995 ? 1 : (U >= .995 ? .5 : 0); };
+  return g;
+}
+
+
+// ---------- added ep57 (Wiladat Imam al-Baqir: Jabir and the Prophet's salam) ----------
+// The Prophet's mosque of early Madinah (original model): a low mud-brick enclosure w x d with door gaps, and along the north (-z) side a shaded
+// prayer area: rows of palm-trunk pillars carrying beams and a roof of palm-frond thatch with gaps that let sunlight through in shafts.
+// userData.roofY, userData.shade = {z0, z1} (z range under the roof), userData.pillars = [[x, z], ...], userData.shafts (lightShaft meshes, k(v) sets their strength).
+// Origin = ground centre of the courtyard.
+export function earlyMosque({ w = 46, d = 52, wallH = 3.2, roofD = 16, cols = 9, rows = 3, seed = 57, shafts = true } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const mud = new THREE.MeshStandardMaterial({ map: canvasTex(256, 256, (c, W, H) => { c.fillStyle = '#b48a5e'; c.fillRect(0, 0, W, H); const rr = rng(seed + 1);
+    for (let y = 0; y < H; y += 16) for (let x = (y / 16 % 2) * 14; x < W; x += 28) { c.fillStyle = `rgba(${90 + rr() * 40},${60 + rr() * 30},${30 + rr() * 20},.35)`; c.fillRect(x, y, 26, 14); }
+    for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(60,40,20,${rr() * .15})`; c.fillRect(rr() * W, rr() * H, 2, 2); } }, { repeat: [w / 6, 1] }), roughness: 1 });
+  const parts = []; const gapW = 3.2;
+  const wall = (x, z, a, b) => parts.push(new THREE.BoxGeometry(a, wallH, b).translate(x, wallH / 2, z));
+  // south wall with a central door gap, east/west walls with a door gap each, north (qibla side) wall solid
+  wall(-(w / 2 + gapW / 2) / 2, d / 2, w / 2 - gapW / 2, .7); wall((w / 2 + gapW / 2) / 2, d / 2, w / 2 - gapW / 2, .7);
+  wall(0, -d / 2, w + .7, .7);
+  [-1, 1].forEach(sx => { const zg = 4; wall(sx * w / 2, (-d / 2 + zg - gapW / 2) / 2, .7, d / 2 + zg - gapW / 2); wall(sx * w / 2, (d / 2 + zg + gapW / 2) / 2, .7, d / 2 - zg - gapW / 2); });
+  g.add(new THREE.Mesh(mergeGeometries(parts), mud));
+  // ground: packed earth with pebbles
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({ map: canvasTex(512, 512, (c, W, H) => { c.fillStyle = '#c9a77a'; c.fillRect(0, 0, W, H); const rr = rng(seed + 2);
+    for (let i = 0; i < 4000; i++) { const v = 120 + rr() * 80; c.fillStyle = `rgba(${v},${v * .8},${v * .55},.5)`; c.beginPath(); c.arc(rr() * W, rr() * H, .6 + rr() * 2.2, 0, 7); c.fill(); } }, { repeat: [3, 3] }), roughness: 1 }));
+  ground.rotation.x = -Math.PI / 2; ground.position.y = .02; g.add(ground);
+  // palm-trunk pillars (ringed bark) under the roof
+  const roofY = wallH + .6, z0 = -d / 2 + .6, z1 = z0 + roofD;
+  const bark = new THREE.MeshStandardMaterial({ map: canvasTex(64, 256, (c, W, H) => { c.fillStyle = '#6a4a2c'; c.fillRect(0, 0, W, H); for (let y = 0; y < H; y += 9) { c.fillStyle = 'rgba(30,18,8,.55)'; c.fillRect(0, y, W, 3); c.fillStyle = 'rgba(160,120,80,.25)'; c.fillRect(0, y + 4, W, 2); } }, { repeat: [1, 3] }), roughness: 1 });
+  const pil = []; const pg = [];
+  for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) { const x = (i - (cols - 1) / 2) * (w - 4) / (cols - 1), z = z0 + 2 + j * (roofD - 3) / Math.max(1, rows - 1);
+    const rad = .22 + r() * .05; pg.push(new THREE.CylinderGeometry(rad * .9, rad * 1.05, roofY, 10).translate(x, roofY / 2, z)); pil.push([x, z]); }
+  g.add(new THREE.Mesh(mergeGeometries(pg), bark));
+  // beams along x and the thatch roof (palm fronds) with alpha gaps
+  const bg = []; for (let j = 0; j < rows; j++) { const z = pil[j][1]; bg.push(new THREE.BoxGeometry(w, .25, .3).translate(0, roofY, z)); }
+  for (let i = 0; i < cols; i++) bg.push(new THREE.BoxGeometry(.22, .2, roofD).translate(pil[i * rows][0], roofY + .2, (z0 + z1) / 2));
+  g.add(new THREE.Mesh(mergeGeometries(bg), bark));
+  const thatchTex = canvasTex(1024, 512, (c, W, H) => { c.clearRect(0, 0, W, H); const rr = rng(seed + 3);
+    for (let k = 0; k < 900; k++) { const x = rr() * W, y = rr() * H, L = 40 + rr() * 90, a = (rr() - .5) * .5; c.save(); c.translate(x, y); c.rotate(a);
+      c.strokeStyle = `rgb(${110 + rr() * 50},${85 + rr() * 35},${45 + rr() * 20})`; c.lineWidth = 2 + rr() * 2; c.beginPath(); c.moveTo(-L / 2, 0); c.lineTo(L / 2, 0); c.stroke();
+      for (let q = -L / 2; q < L / 2; q += 5) { c.lineWidth = 1; c.beginPath(); c.moveTo(q, 0); c.lineTo(q + 4, -8); c.moveTo(q, 0); c.lineTo(q + 4, 8); c.stroke(); } c.restore(); }
+    c.globalCompositeOperation = 'destination-out'; for (let k = 0; k < 26; k++) { c.beginPath(); c.ellipse(rr() * W, rr() * H, 8 + rr() * 18, 5 + rr() * 10, rr() * 3, 0, 7); c.fill(); } }, { repeat: [Math.max(1, w / 24), 1] });
+  const roof = new THREE.Mesh(new THREE.PlaneGeometry(w + 1, roofD + .6), new THREE.MeshStandardMaterial({ map: thatchTex, alphaTest: .4, side: THREE.DoubleSide, roughness: 1 }));
+  roof.rotation.x = -Math.PI / 2; roof.position.set(0, roofY + .35, (z0 + z1) / 2); g.add(roof);
+  const roof2 = roof.clone(); roof2.position.y += .12; roof2.rotation.z = .02; g.add(roof2);
+  // sun shafts through the gaps (decorative volumetric light), and a few mats (date-palm mats) on the ground
+  const sh = []; if (shafts) for (let k = 0; k < 9; k++) { const s = lightShaft({ rTop: .35, rBottom: .9, len: roofY + .4, color: '#ffe2a8', opacity: .28 }); s.position.set((r() - .5) * (w - 6), roofY + .4, z0 + 1 + r() * (roofD - 2)); s.rotation.z = .18; g.add(s); sh.push(s); }
+  const matM = new THREE.MeshStandardMaterial({ map: canvasTex(128, 128, (c, W, H) => { c.fillStyle = '#a8865a'; c.fillRect(0, 0, W, H); for (let y = 0; y < H; y += 6) { c.fillStyle = y % 12 ? 'rgba(80,55,30,.35)' : 'rgba(200,170,120,.3)'; c.fillRect(0, y, W, 3); } }), roughness: 1 });
+  for (let k = 0; k < 7; k++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 3.2), matM); m.rotation.x = -Math.PI / 2; m.rotation.z = (r() - .5) * .2; m.position.set((k - 3) * 4.6 + (r() - .5), .04, z0 + 5 + r() * 6); g.add(m); }
+  g.userData = { ...g.userData, roofY, shade: { z0, z1 }, pillars: pil, shafts: sh, k: v => sh.forEach(s => s.material.uniforms.opacity.value = .28 * v) };
   return g;
 }
