@@ -1,0 +1,175 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.435
+},
+{
+"id": "sc2",
+"start": 3.435,
+"lines": [
+"n2"
+],
+"dur": 5.811
+},
+{
+"id": "sc3",
+"start": 9.246,
+"lines": [
+"n3"
+],
+"dur": 3.288
+},
+{
+"id": "sc4",
+"start": 12.534,
+"lines": [
+"n4"
+],
+"dur": 5.896
+},
+{
+"id": "sc5",
+"start": 18.43,
+"lines": [
+"n5"
+],
+"dur": 4.976
+},
+{
+"id": "sc6",
+"start": 23.406,
+"lines": [
+"n6"
+],
+"dur": 6.65
+},
+{
+"id": "sc7",
+"start": 30.056,
+"lines": [
+"q1"
+],
+"dur": 5.169
+},
+{
+"id": "sc8",
+"start": 35.225,
+"lines": [
+"n7"
+],
+"dur": 6.377
+},
+{
+"id": "sc9",
+"start": 41.602,
+"lines": [
+"n8"
+],
+"dur": 4.863
+},
+{
+"id": "sc10",
+"start": 46.465,
+"lines": [
+"n9"
+],
+"dur": 4.334
+},
+{
+"id": "sc11",
+"start": 50.799,
+"lines": [
+"n10"
+],
+"dur": 3.103
+},
+{
+"id": "sc12",
+"start": 53.902,
+"lines": [
+"n11"
+],
+"dur": 5.22
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.195,
+"kind": "N",
+"cap": "He travelled to Egypt for a treasure... buried under his own house."
+},
+"n2": {
+"start": 3.495,
+"dur": 5.611,
+"kind": "N",
+"cap": "From Rumi's Masnavi, Book Six. A poor man in Baghdad dreams of a great treasure... in Egypt."
+},
+"n3": {
+"start": 9.306,
+"dur": 3.038,
+"kind": "N",
+"cap": "In Egypt, the patrol beats him... they think he's a thief."
+},
+"n4": {
+"start": 12.594,
+"dur": 5.646,
+"kind": "N",
+"cap": "He tells them his dream. One scoffs: I've dreamed of treasure in Baghdad too... never fool enough to go."
+},
+"n5": {
+"start": 18.49,
+"dur": 4.626,
+"kind": "N",
+"cap": "The spot he names... is the poor man's own house. He goes home... and there it is."
+},
+"n6": {
+"start": 23.466,
+"dur": 6.3,
+"kind": "N",
+"cap": "In the same book, another poor man is told: shoot an arrow, dig where it falls. Every day, he pulls the bow harder."
+},
+"q1": {
+"start": 30.116,
+"dur": 4.769,
+"kind": "Q",
+"cap": "\"The further a man shoots, the further off he is, and the more removed from the treasure he seeks.\""
+},
+"n7": {
+"start": 35.285,
+"dur": 6.077,
+"kind": "N",
+"cap": "Look again. The Baghdad man's trip is how he learned the address. Leaving wasn't his mistake... never looking home would have been."
+},
+"n8": {
+"start": 41.662,
+"dur": 4.563,
+"kind": "N",
+"cap": "Maybe you keep buying courses for a side hustle... while friends keep asking you to fix their CVs."
+},
+"n9": {
+"start": 46.525,
+"dur": 4.034,
+"kind": "N",
+"cap": "Tonight, write down three things people already come to you for. Dig there first."
+},
+"n10": {
+"start": 50.859,
+"dur": 2.803,
+"kind": "N",
+"cap": "What do people always ask you to help with? Tell me below."
+},
+"n11": {
+"start": 53.962,
+"dur": 3.66,
+"kind": "N",
+"cap": "Before you buy the ticket... check under your own floor. Follow Awazzzz."
+}
+},
+"total": 59.122
+}
