@@ -1,98 +1,84 @@
 [
 {
 "id": "h1",
-"text": "One win makes you cocky? Then one loss will make you quit.",
+"text": "He travelled to Egypt for a treasure... buried under his own house.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Machiavelli traced it... in two powers.",
+"text": "From Rumi's Masnavi, Book Six. A poor man in Baghdad dreams of a great treasure... in Egypt.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "Rome, after Cannae. Hannibal had crushed them. Rome won't beg for peace... it arms even old men and slaves, and fights on.",
+"text": "In Egypt, the patrol beats him... they think he's a thief.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "Venice, fifteen-oh-nine. It thought its luck was talent. One half-defeat... and in four days, it's begging the Pope.",
+"text": "He tells them his dream. One scoffs. I've dreamed of treasure in Baghdad too... never fool enough to go.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "Rome took the harder blow... and stood. Livy has the Roman leader Camillus say:",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "My courage came not with my dictatorship... nor went with my exile.",
+"text": "The spot he names... is the poor man's own house. He goes home... and there it is.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n6",
-"text": "Machiavelli's lesson:",
+"text": "In the same book, another poor man is told... shoot an arrow, dig where it falls. Every day, he pulls the bow harder.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "q2",
-"text": "A great man is constantly the same... through all vicissitudes of Fortune.",
+"id": "q1",
+"text": "The further a man shoots, the further off he is... and the more removed from the treasure he seeks.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n7",
-"text": "The twist? The fall starts in the win... when you credit yourself with strengths you never built.",
+"text": "Look again. The Baghdad man's trip is how he learned the address. Leaving wasn't his mistake... never looking home would have been.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "A striker scores twice... and skips practice. Then misses one penalty... and wants to quit.",
+"text": "Maybe you keep buying courses for a side hustle... while friends keep asking you to fix their CVs.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "His fix: train on the calm days... so the hard day finds you ready.",
+"text": "Tonight, write down three things people already come to you for. Dig there first.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, before you check any score... marks, sales, likes... do your usual work first.",
+"text": "What do people always ask you to help with? Tell me below.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "Which score decides your mood? Tell me below.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n12",
-"text": "Follow Awaaz... same mind, every morning.",
+"text": "Before you buy the ticket... check under your own floor. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
