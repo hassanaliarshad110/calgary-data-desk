@@ -9271,8 +9271,8 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watching: Dec 9 warm night (preliminary 4th-warmest minimum for the date since 1926)",
-  "status": "watching",
+  "title": "Watched: Dec 9 (nothing confirmed rare by the last check)",
+  "status": "none",
   "checked_at": "2026-12-09 10:41 Calgary (16:41 UTC)",
   "detection": {
    "temp": "CYYC SWOB local day so far (07Z-16Z): max 5.4 C (max_air_temp_pst1hr 07Z; 5.2 C from 08Z), min -0.1 C (min_air_temp_pst1hr 09Z), latest 3.0 C at 16Z. Dec 9 history 1926-2025 (100 years): top-5 highs 15.4 (2017), 11.1 (1934), 10.4 (2002), 9.7 (2014), 9.0 (2011); warmest mins 3.4 (2005), 2.5 (2017), 1.1 (1934), -0.2 (2015), -1.6 (2014); coldest mins -35.7 (1977), -30.6 (1948), -28.9 (1927), -27.8 (1937), -27.2 (1966). High so far reached or beaten in 30 of 100 years: no rank. Min so far -0.1 C would rank 4th warmest Dec 9 minimum (ahead of -0.2 in 2015) IF it holds through the end of the day.",
@@ -9286,7 +9286,7 @@
    "traffic_incidents_today_so_far": "8 (local day, feed latest 16:17 UTC); prior 366-day max 111, p99 58: not rare",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "watching: warm minimum is a top-5 candidate but needs the day to finish; nothing else qualifies",
+  "verdict": "no moment: warm-minimum candidate (-0.1 C so far, would be 4th warmest Dec 9 min) could not be confirmed before the day ended; nothing else qualified",
   "watch_note": "Warm-min moment only if the day's min stays >= -1.6 C (top 5) through 07Z Dec 10; rank 4 needs > -0.2 C (if it ends exactly -0.2 C it ties 2015 for 4th: show as a tie). Confirm with the ECCC daily CSV (station 50430) when published, since SWOB hourly mins may differ from the official daily min. Weak hook on its own (a warm night, not a felt event); the 19:41 check decides whether it is strong enough to post (Calgary Right Now posts 19:45, so a moment would go after 20:45, before 21:30). Otherwise only a top-5 high (>= 9.0 C), ECCC warning, gust >= 80, 15 C swing, traffic spike or confirmed news.",
   "evidence": "production/2026-12-09-MOMENT-watch/check-1041/",
   "sources": [
@@ -9295,7 +9295,6 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ],
-  "next_check": "2026-12-09 19:41 Calgary",
   "checks": [
    {
     "checked_at": "2026-12-09 16:41 Calgary (22:41 UTC)",
@@ -9306,6 +9305,16 @@
     "traffic_incidents_today_so_far": "15 (local day, feed latest 22:28 UTC); prior 366-day max 111, p99 58: not rare",
     "news": "web search 16:4x: no confirmed rare Calgary event today",
     "verdict": "still watching (warm min -0.1 C holds; temperature falling at 2.3-2.8 C); nothing else qualifies"
+   },
+   {
+    "checked_at": "2026-12-09 19:41 Calgary (01:41 UTC Dec 10)",
+    "evidence": "production/2026-12-09-MOMENT-watch/check-1941/",
+    "temp": "CYYC SWOB 00Z 2.8 C, 01Z 2.6 C (max_air_temp_pst1hr 3.8/3.3, min_air_temp_pst1hr 2.3/0.2). Day min so far still -0.1 C (09Z), but about 6 h of the local day remain (to 07Z Dec 10) with the temperature near 2.6 C; the 4th-warmest-minimum rank cannot be confirmed before the 21:15 cutoff. High 6.8 C: no rank.",
+    "gust": "no gust reported in 00Z/01Z MAN files; 10-min mean wind 7.9-8.6 km/h (< 80)",
+    "alerts": "api.weather.gc.ca bbox: same 3 wind warnings outside the city (Foothills Co. x2, Rocky View Co. near Bragg Creek); none for the City of Calgary",
+    "traffic_incidents_today_so_far": "24 (local day, feed latest 00:36 UTC Dec 10); prior 366-day max 111, p99 58: not rare",
+    "news": "web search 19:4x: no confirmed rare Calgary event today",
+    "verdict": "closed, no moment: the warm-minimum candidate is unconfirmable until midnight and a weak hook; nothing else qualifies"
    }
   ]
  },
