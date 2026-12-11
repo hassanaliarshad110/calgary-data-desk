@@ -10085,7 +10085,13 @@
     "instagram_type": "REEL (normal; Thursday)",
     "publish_at": "2026-12-10T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
-    "note": "one post for Instagram + YouTube: the shared text is the Instagram caption (YouTube description = same text, line 2 answers the question in plain words); first comment utm_source=social"
+    "note": "one post for Instagram + YouTube: the shared text is the Instagram caption (YouTube description = same text, line 2 answers the question in plain words); first comment utm_source=social",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DgylF_7Th71/",
+     "youtube": "https://www.youtube.com/shorts/-AF0W6mh5qw"
+    },
+    "confirmed": "2026-12-11 (FLAGSHIP run)"
    }
   ],
   "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4"
@@ -10164,11 +10170,15 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-10T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4594580092505537690",
-    "note": "Facebook-only post because the Instagram caption has its own first line (0d)"
+    "note": "Facebook-only post because the Instagram caption has its own first line (0d)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1580771334081872"
+    },
+    "confirmed": "2026-12-11 (FLAGSHIP run)"
    },
    {
     "metricool_id": 463207909,
@@ -10177,10 +10187,14 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-10T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7066683972238724824"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7066683972238724824",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dgyci6WuEs6/"
+    },
+    "confirmed": "2026-12-11 (FLAGSHIP run)"
    },
    {
     "metricool_id": 463207943,
@@ -10326,5 +10340,45 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Calgary Sits Right Inside Hailstorm Alley (Calgary Insight Origins)",
+  "topic_used": "Hailstorm Alley (High River to Lacombe and Rocky Mountain House; Calgary 'the hailstorm capital of Canada'); June 13, 2020 storm (NE Calgary, Airdrie, Rocky View County; about $1.2B insured, costliest hailstorm at the time); Aug 5, 2024 storm in the same area of north Calgary (CatIQ final CAD 3,349M, Canada's largest hail catastrophe, 2nd-costliest insured disaster); IBC/Aon: 40 years ago the path would have been mostly farmland",
+  "changed_from_calendar": "Calendar topic kept and widened from the 2020 storm to the bigger 2024 storm and the farmland twist (0b.2b map formula).",
+  "central_figure": "CAD 3,349 million insured (CatIQ final estimate, Aug 5, 2026)",
+  "sources": [
+   "https://www.uwo.ca/nmp/nmp-networks/hailstorm.html",
+   "https://amp.cbc.ca/news/canada/calgary/storms-alberta-northern-hail-project-1.6487536",
+   "https://amp.cbc.ca/news/canada/calgary/hail-mitigation-goal-researchers-expand-efforts-reduce-impacts-1.7234250",
+   "https://www.cbc.ca/1.5642317",
+   "https://www.theweathernetwork.com/ca/news/article/this-day-in-weather-history-june-13-2020-billion-dollar-hailstorm",
+   "https://globalnews.ca/news/7155527/southern-alberta-hailstorm-damage-insurance-bureau",
+   "https://www.ibc.ca/news-insights/news/august-hailstorm-in-calgary-results-in-nearly-2-8-billion-in-insured-damage",
+   "https://www.ibc.ca/news-insights/news/cost-of-historic-calgary-hailstorm-continues-to-rise",
+   "https://www.perils.org/files/News/2026/Loss-Announcements/CANADA-3-Several-Events/2026-08-05-CatIQ-Combined-Press-Release-Calgary-Hailstorm-Montreal-Flood.pdf"
+  ],
+  "length_s": null,
+  "video_path": null,
+  "package": "packages/2026-12-11-FLAGSHIP-hailstorm-alley.md",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 21,
+   "verdict": "NOT APPROVED",
+   "report": "audits/2026-12-11-FLAGSHIP.md"
+  },
+  "status": "blocked-by-audit",
+  "blocked_reasons": [
+   "Round 3 flags (wording only, every source confirmed): L10 needed 'second-costliest insured disaster'; captions said 'a few decades earlier' for 40 years; thumbnail band lacked 'approximate' note. Max 3 rounds reached, so nothing narrated, rendered or posted.",
+   "All three fixes are applied in the package; a later run can send it to a fresh auditor and produce the videos without new research."
+  ],
+  "draft_files": [
+   "production/2026-12-11-FLAGSHIP/scene.js (draft, not rendered)",
+   "production/2026-12-11-FLAGSHIP/lines_draft.json"
+  ],
+  "posted": []
  }
 ]
