@@ -1,0 +1,317 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    2,
+    3
+   ],
+   "pauses_closed": [
+    2,
+    4,
+    5
+   ],
+   "mean_acc": 0.918
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's new budget passed by a single vote.",
+    "said": "Calgary's new budget passed by a single vote.",
+    "heard": "Calgary's new budget passed by a single vote.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.453,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Late Thursday night, council voted eight to seven for the four-year plan.",
+    "said": "Late Thursday night, council voted eight to seven for the four-year plan.",
+    "heard": "Late Thursday night, Council voted 8-7 for the 4-year plan.",
+    "acc": 0.923,
+    "mismatches": [
+     "to->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 4.032,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The city's share of property tax rises twelve point eight six per cent next year, down from the fifteen per cent first proposed.",
+    "said": "The city's share of property tax rises twelve point eight six per cent next year, down from the fifteen per cent first proposed.",
+    "heard": "The city's share of property tax rises 12.86% next year, down from the 15% first proposed.",
+    "acc": 0.739,
+    "mismatches": [
+     "point->eighty",
+     "eight->(missing)",
+     "per->(missing)",
+     "cent->(missing)",
+     "per->(missing)",
+     "cent->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.739
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.739
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.739
+     }
+    ],
+    "dur": 7.254,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "tax",
+      "before": "rises",
+      "at": 1.68,
+      "was": 0.23,
+      "words": [
+       [
+        "tax",
+        1.18,
+        1.62
+       ],
+       [
+        "rises",
+        1.62,
+        2.2
+       ],
+       [
+        "twelve",
+        2.2,
+        2.66
+       ],
+       [
+        "eighty",
+        2.66,
+        3.48
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 3,
+    "text": "With the provincial portion, the overall bill is set to rise five point five per cent.",
+    "said": "With the provincial portion, the overall bill is set to rise five point five per cent.",
+    "heard": "With the provincial portion, the overall bill is set to rise 5.5%.",
+    "acc": 0.812,
+    "mismatches": [
+     "point->(missing)",
+     "per->(missing)",
+     "cent->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.812
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.812
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.812
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "Smaller city increases follow in each of the next three years.",
+    "said": "Smaller city increases follow in each of the next three years.",
+    "heard": "Smaller city increases follow in each of the next three years.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.257,
+    "input_lufs": -21.7,
+    "flow_fixed": [
+     {
+      "after": "increases",
+      "before": "follow",
+      "at": 1.31,
+      "was": 0.28,
+      "words": [
+       [
+        "increases",
+        0.62,
+        1.18
+       ],
+       [
+        "follow",
+        1.18,
+        1.82
+       ],
+       [
+        "in",
+        1.82,
+        2.04
+       ],
+       [
+        "each",
+        2.04,
+        2.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "The mayor called it the most scrutinized budget in council's history. Councillor Mike Jamieson said Calgarians can't afford this kind of increase.",
+    "said": "The mayor called it the most scrutinized budget in council's history. Councillor Mike Jamieson said Calgarians can't afford this kind of increase.",
+    "heard": "The mayor called it the most scrutinized budget in Council's history. Counselor Mike Jamison said Calgarians can't afford this kind of increase.",
+    "acc": 0.955,
+    "mismatches": [
+     "councillor->counselor"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 8.005,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "budget",
+      "before": "in",
+      "at": 2.38,
+      "was": 0.25,
+      "words": [
+       [
+        "budget",
+        1.96,
+        2.34
+       ],
+       [
+        "in",
+        2.34,
+        2.74
+       ],
+       [
+        "councils",
+        2.74,
+        3.22
+       ],
+       [
+        "history",
+        3.22,
+        3.58
+       ]
+      ]
+     },
+     {
+      "after": "jamieson",
+      "before": "said",
+      "at": 5.53,
+      "was": 0.25,
+      "words": [
+       [
+        "jamison",
+        4.86,
+        5.4
+       ],
+       [
+        "said",
+        5.4,
+        5.9
+       ],
+       [
+        "calgarians",
+        5.9,
+        6.6
+       ],
+       [
+        "cant",
+        6.6,
+        7.04
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "This tax increase: fair, or too much? Drop your thoughts below.",
+    "said": "This tax increase: fair, or too much? Drop your thoughts below.",
+    "heard": "This tax increase, fair or too much. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.24,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

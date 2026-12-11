@@ -10306,8 +10306,13 @@
      "facebook"
     ],
     "publish_at": "2026-12-11T11:00 America/Edmonton",
-    "status": "PENDING",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1015105907824551",
+     "instagram": "https://www.instagram.com/reel/Dg0O5y4Bk4Y/"
+    },
+    "confirmed_by": "2026-12-11 CIVIC run (getScheduledPosts 13:13)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. Other posts today: 09:00 (Facebook), 10:00 (Instagram/YouTube), 16:00 (YouTube), 18:00 (Facebook/Instagram): 11:00 is 60+ minutes from each."
@@ -10380,5 +10385,96 @@
    "production/2026-12-11-FLAGSHIP/lines_draft.json"
   ],
   "posted": []
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary's budget passed by a single vote",
+  "topic_used": "News explained: late Thu Dec 10, 2026 council voted 8-7 to approve the amended 2027-2030 budget; 2027 municipal property tax +12.86% (down from 15% proposed); with the provincial portion the overall bill is set to rise 5.5%; 2028 10.4%, 2029 8.2%, 2030 6.1%; quotes from Mayor Jeromy Farkas (for) and Coun. Mike Jamieson (against).",
+  "changed_from_calendar": null,
+  "why_this_story": "Biggest Calgary story of the past 48 h: the final budget vote (CBC Dec 11, Calgary Herald Dec 11, CTV Dec 11). Materially new since the Dec 9 deadline video: the vote, the final 2027 rate and the next three years. Passed over: Friday winter storm (Right Now reel + moments watch), water restrictions lifted, Blue Line design work.",
+  "facebook_topic_test": "FAIL (budget/council story, PLAYBOOK 0d.1): Instagram + YouTube only, no Facebook.",
+  "central_figure": "8-7 vote; 12.86% municipal property tax increase for 2027 (CBC News; Calgary Herald, Dec 11, 2026)",
+  "sources": [
+   "https://ca.news.yahoo.com/calgary-city-council-approves-budget-121705131.html",
+   "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html",
+   "https://www.ctvnews.ca/calgary/article/calgary-council-passes-128-municipal-property-tax-hike-for-2027/"
+  ],
+  "length_s": 37.74,
+  "video_path": "studio-videos/2026-12-11-CIVIC/calgary-budget-passes-one-vote.mp4",
+  "thumbnail": "studio-videos/2026-12-11-CIVIC/calgary-budget-passes-one-vote-thumb.jpg",
+  "package": "packages/2026-12-11-CIVIC-calgary-budget-passes-one-vote.md",
+  "scene": "production/2026-12-11-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (real-map dive and pin on City Hall, date/VERIFIED chips, split FOR/AGAINST quote cards) + Storyteller frame-0 drone dive + Data Explainer counter slams and bars from zero (12.86% vs 15%, city share vs overall bill, 2027-2030 steps); motif: 15-seat vote board 8 gold / 7 grey",
+  "link": "https://calgaryinsight.ca/?view=citynews&utm_source=instagram&utm_medium=social&utm_campaign=calgary-budget-passes-one-vote",
+  "link_check": "Approval story not yet in news/index.json (latest day 2026-12-10), so ?view=citynews per 0b.5. WebFetch of calgaryinsight.ca refused by the unattended permission gate (PROVENANCE_REQUIRED), as in earlier runs; Website workflow on main completed successfully Dec 11 14:11 UTC.",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-11-CIVIC.md"
+  },
+  "narration": {
+   "lines": 7,
+   "durs": [
+    2.453,
+    4.032,
+    7.254,
+    4.928,
+    3.257,
+    8.005,
+    4.24
+   ],
+   "asr_mean_acc": 0.918,
+   "asr_check": [
+    2,
+    3
+   ],
+   "asr_check_note": "lines 2-3 'check' are number-format artefacts (heard '12.86%', '5.5%', '15%' for the spoken words; correct)",
+   "pauses_closed": [
+    2,
+    4,
+    5
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Calgary": "checked list",
+    "Mike Jamieson": "heard 'Mike Jamison' (JAM-i-son, 3 syllables; accepted pronunciation)",
+    "Calgarians": "heard correctly"
+   }
+  },
+  "qc": {
+   "stills": "frames 0.0/0.5/1.0/1.5 s and every scene checked; fixed: S3 title wrap under follow pill (title 96 px one line, pill moved to S4), S5 quote cards moved below the logo header, S4 bars lowered clear of the pill",
+   "final": "contact sheet of 10 frames checked; 37.74 s, 1080x1920, 30 fps, -14.4 LUFS, 5.7 MB; captions = approved narration word for word; no end card",
+   "scores": {
+    "hook": 2,
+    "text_sizes": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 1,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 464407494,
+    "uuid": "-2725059705035012441",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2725059705035012441",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-11T15:00 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "Dec 11 YouTube: 10:00 Part 3, 15:00 this, 16:00 pipe film, 19:45 Right Now = 4; 24 h window around 15:00 = 7 (<= 8)"
+   }
+  ]
  }
 ]
