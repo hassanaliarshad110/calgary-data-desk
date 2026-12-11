@@ -1,0 +1,24 @@
+HTTP/2 200 
+date: Fri, 11 Dec 2026 07:16:03 GMT
+content-type: application/pdf
+content-length: 9176596
+dispatcher-id: 6 t=1796957303620123+D=283
+cache-control: max-age=60, stale-if-error=604800, stale-while-revalidate=60
+referrer-policy: same-origin
+expect-ct: enforce, max-age=300, report-uri="https://www.calgary.ca/"
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+content-disposition: attachment
+x-content-type-options: nosniff
+age: 565985
+last-modified: Mon, 16 Nov 2026 15:13:06 GMT
+etag: "8c0614-660663700e480"
+content-security-policy: object-src *.calgary.ca:*; frame-ancestors *.calgary.ca:* *.coc.ca *.arcgis.com
+x-xss-protection: 1; mode=block
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-azure-ref: 20261211T071603Z-168465c7c7f4m5bxhC1IADrd9800000008n000000000yuu9
+x-fd-int-roxy-purgeid: 0
+x-cache-info: L1_T2
+x-cache: TCP_REVALIDATED_HIT
+accept-ranges: bytes
+
