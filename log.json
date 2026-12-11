@@ -10297,5 +10297,34 @@
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. Other posts today: 09:00 (Facebook), 10:00 (Instagram/YouTube), 16:00 (YouTube), 18:00 (Facebook/Instagram): 11:00 is 60+ minutes from each."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 11 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-11 10:41 Calgary (16:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): high about 6.1 C (max_air_temp_pst1hr 08Z), falling to -1.9 C (min_air_temp_pst1hr 16Z); latest -1.8 C at 16Z. Dec 11 history 1926-2025 (100 years): top-5 highs 12.5 (1980), 12.0 (2014), 11.1 (1962), 10.6 (1944), 10.6 (1957); 6.1 reached in 21 years: no rank. Warmest mins: 4.7 (2014), 1.7 (1939), 0.6 (1942), -1.7 (1934, 1951): min already -1.9, no rank.",
+   "chinook_ge_15": false,
+   "chinook_note": "no rise; temperature FELL 11.5 C (Dec 10 19Z) to -1.9 C (16Z) = 13.4 C drop (not a section 9 trigger)",
+   "gust": "max_wnd_gst_spd_10m_pst10mts peak 52.9 km/h (13Z); NW 325-344 deg, 30-33 km/h mean: < 80",
+   "alerts": "api.weather.gc.ca bbox: City of Calgary special weather statement ENDED 12:30Z; blowing snow advisory only for Rocky View Co. near Irricana (ended). No ECCC warning for the City of Calgary.",
+   "snow": "snow depth 2 cm at 12Z; visibility down to 2.8 km at 12:51Z (light snow): not first snow (Nov 17), no snowfall record evidence",
+   "traffic_incidents_today_so_far": "8 (local day from 07Z, latest 16:35 UTC) vs prior 365-day p99 58 / max 111: not rare",
+   "news": "web search 10:45: storm coverage (CTV, CJWE) is forecast/statement only; no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualifies at 10:41",
+  "watch_note": "At 16:41/19:41: gust >= 80, an ECCC warning for the City of Calgary, a snowfall top 10 for Dec 11, a traffic spike (>= 58) or confirmed news.",
+  "evidence": "production/2026-12-11-MOMENT-watch/check-1041/",
+  "next_check": "16:41",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261211/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
+  ]
  }
 ]
