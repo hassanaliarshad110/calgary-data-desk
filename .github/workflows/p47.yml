@@ -1,0 +1,77 @@
+name: Probe 47
+
+# Read only. After publication of ce535ef (Council's Dec 10, 2026 budget decision): waits until the live site serves the new
+# files, then checks the live site itself. Nothing is built, published or cached; no secrets. Output goes to fetched-47.
+
+on: {push: {branches: [site-check-47]}}
+permissions: {contents: write}
+env:
+  SITE: https://calgaryinsight.ca
+  T: src/docs/calgary-budget-intelligence/FINAL-VERIFICATION/evidence/tools
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/checkout@v4
+        with: {path: src, ref: ce535eff8238036ebbe107a59fb04e2e2bef0b60}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Browser
+        run: npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
+      - name: Wait for the live site to serve the new build
+        run: |
+          set +e
+          mkdir -p out
+          date -u +'started waiting %Y-%m-%dT%H:%M:%SZ' > out/summary.txt
+          for i in $(seq 1 170); do
+            if curl -fsS -m 60 "$SITE/budget-intel/council-decision.json?t=$(date +%s)" -o cd.json && curl -fsS -m 120 "$SITE/data/budget.json?t=$(date +%s)" -o b.json && grep -q '"approved"' b.json; then echo "new build seen $(date -u +%Y-%m-%dT%H:%M:%SZ) after $i checks" >> out/summary.txt; break; fi
+            sleep 60
+          done
+          grep -q '"approved"' b.json 2>/dev/null || echo "THE NEW BUILD WAS NOT SEEN within the waiting time" >> out/summary.txt
+          sleep 60
+      - name: Files served, data checks, assistants
+        if: always()
+        run: |
+          set +e
+          mkdir -p live/data live/budget-intel live-py
+          for f in index.html budget-intel/business-cases.json budget-intel/crosswalk.json budget-intel/council-decision.json data/built.json data/budget.json data/tax.json py/manifest.json; do mkdir -p "live/$(dirname $f)"; curl -fsS -m 120 "$SITE/$f?t=$(date +%s)" -o "live/$f" || echo "NOT SERVED: $f" >> out/summary.txt; done
+          for p in "budget-intel/business-cases.json src/ui/budget-intel/business-cases.json" "budget-intel/council-decision.json src/ui/budget-intel/council-decision.json"; do set -- $p; a=$(sha256sum "live/$1" | cut -d' ' -f1); b=$(sha256sum "$2" | cut -d' ' -f1); echo "$1: $([ "$a" = "$b" ] && echo IDENTICAL to the repository || echo DIFFERENT)" >> out/summary.txt; done
+          python -c "import json; b=json.load(open('live/data/built.json')); bad=[s for s in b['steps'] if not s.get('ok')]; print('live build', b.get('built_at'), len(b['steps']), 'steps,', len(bad), 'failed', [s['step'] for s in bad])" >> out/summary.txt 2>&1
+          python -c "import json; p=json.load(open('live/data/budget.json'))['plan_2027']; print('live plan_2027:', p['title'], '|', p['approved']['date'], p['approved']['tax_path']['pct'])" >> out/summary.txt 2>&1
+          python src/tools/budget_intel_check.py --data live/data --json out/checks-live.json > out/checks-live.txt 2>&1; echo "data checks on live data exit $?: $(tail -1 out/checks-live.txt)" >> out/summary.txt
+          python - <<'PY' >> out/summary.txt 2>&1
+          import json, os, urllib.request
+          m = json.load(open('live/py/manifest.json')); n = 0; bad = []
+          for f in m['files']:
+              os.makedirs(os.path.dirname(os.path.join('live-py', f)) or 'live-py', exist_ok=True)
+              try: urllib.request.urlretrieve('https://calgaryinsight.ca/py/' + f, os.path.join('live-py', f)); n += 1
+              except Exception: bad.append(f)
+          print(f"assistants' files from the live site: {n} of {len(m['files'])}; missing {bad[:5]}")
+          PY
+          (cd live-py && python "$GITHUB_WORKSPACE/$T/genie_test.py" "$GITHUB_WORKSPACE/out/genie-live.json" > "$GITHUB_WORKSPACE/out/genie-live.txt" 2>&1)
+          python -c "import json; d=json.load(open('out/genie-live.json')); print('assistants live:', d['passed'], 'passed,', d['failed'], 'failed')" >> out/summary.txt 2>&1
+      - name: Every screen of the live site, and the changed screens in detail
+        if: always()
+        run: |
+          set +e
+          export NODE_PATH=$PWD/node_modules
+          node $T/smoke.js "$SITE" smoke-out budget-intelligence,budget > out/smoke.txt 2>&1; echo "smoke exit $?: $(grep -c 'err:0 fail:0' out/smoke.txt) clean screen loads, $(grep -E 'err:[1-9]|fail:[1-9]' out/smoke.txt | wc -l) with errors" >> out/summary.txt
+          node $T/ux.js "$SITE" src/ui/budget-intel/business-cases.json ux-out > out/ux.txt 2>&1; echo "ux exit $?: $(tail -1 out/ux.txt)" >> out/summary.txt
+          node probe/audit/shots45.js "$SITE" out/shots > out/shots.txt 2>&1; echo "shots exit $?" >> out/summary.txt
+          cat out/summary.txt
+      - name: Push to fetched-47 (evidence only)
+        if: always()
+        run: |
+          set +e
+          find out -type f -size +90M -print -delete > out/too-big.txt
+          cd probe
+          git config user.name "Hassan Ali"; git config user.email hassanaliarshad110@users.noreply.github.com
+          git checkout -q --orphan fetched-47
+          git rm -rqf --cached . > /dev/null 2>&1
+          rm -rf audit .github; mv ../out out
+          git add -f out && git commit -qm "Live site checks after publishing ce535ef, Dec 11 2026 (evidence only)" && git push -qf origin fetched-47
