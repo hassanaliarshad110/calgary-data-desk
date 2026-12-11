@@ -1,0 +1,14 @@
+h1 [N] One leader promises: I'll end this war in a day. The other says... wait. Who gets your vote?
+n2 [N] Rome, 217 BC. Hannibal is loose in Italy.
+n3 [N] Fabius won't fight. He wears Hannibal down... and Rome mocks him as the Delayer.
+n4 [N] As Machiavelli tells it, Varro tells the marketplaces... he'll finish Hannibal the moment he's allowed.
+n5 [N] Next year, he's consul. Then comes Cannae... one of Rome's worst defeats.
+n6 [N] Machiavelli saw the pattern... Discourses, Book 1, chapter 53.
+q1 [Q] "…a people deceived by a false show of advantage will often labour for its own destruction…"
+n7 [N] A bold promise feels brave. Patience looks weak... even when patience saves you.
+n8 [N] Today's Varros: fluent in a week. Double your money by Friday. Loud promise... quiet cost.
+n9 [N] The twist? It often burns the promiser too. Of generals who failed, Machiavelli writes:
+q2 [Q] "…all past services are cancelled by a present loss."
+n10 [N] Today, when something sounds amazing, ask: what's the cost nobody's mentioning?
+n11 [N] Which big promise fooled you once? Tell me below.
+n12 [N] Follow Awazzzz... and look past the shine.
