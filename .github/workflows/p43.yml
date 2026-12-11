@@ -1,0 +1,29 @@
+name: Probe 43
+
+# Read only. Saves the City's and news pages on Council's Dec 10, 2026 budget decision, for the Budget Intelligence update.
+# Nothing is built, published or cached; no secrets. Output goes to the branch fetched-43.
+
+on: {push: {branches: [site-check-43]}}
+permissions: {contents: write}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - name: Fetch sources
+        run: |
+          set +e
+          python3 probe/audit/fetch.py out
+      - name: Push to fetched-43 (evidence only)
+        if: always()
+        run: |
+          set +e
+          find out -type f -size +90M -print -delete > out/too-big.txt
+          cd probe
+          git config user.name "Hassan Ali"; git config user.email hassanaliarshad110@users.noreply.github.com
+          git checkout -q --orphan fetched-43
+          git rm -rqf --cached . > /dev/null 2>&1
+          rm -rf audit .github; mv ../out out
+          git add -f out && git commit -qm "Budget decision sources, Dec 11 2026 (evidence only)" && git push -qf origin fetched-43
