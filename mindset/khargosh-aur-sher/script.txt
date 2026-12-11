@@ -1,0 +1,13 @@
+h1 [N] You're a hare. Today... you're the lion's lunch.
+n2 [N] A tale from Rumi's Masnavi, Book One. Each day, one animal must go to the lion.
+n3 [N] On his day, the hare walks slowly... on purpose.
+n4 [N] Late, he tells the raging lion: another lion took my companion... he lives in that well.
+n5 [N] The lion looks down. He sees a lion, with a plump hare at his side... and leaps in. To fight himself.
+n6 [N] The hare only pointed. Rage did the rest.
+n7 [N] Then Rumi turns to us.
+q1 [Q] "Many an iniquity that you see in others is your own nature (reflected) in them…"
+n8 [N] His image: blue glass over your eye... and the whole world looks blue.
+n9 [N] The friend you call selfish? Sometimes... that's the water, showing your own face.
+n10 [N] When someone gets on your nerves today, pause before you leap... and ask: do I do this too?
+n11 [N] Which habit bugs you most in other people? Answer in the comments... honestly.
+n12 [N] Look before you leap... especially into a well. Follow Awazzzz.

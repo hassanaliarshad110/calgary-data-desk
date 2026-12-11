@@ -1,0 +1,182 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.063
+},
+{
+"id": "sc2",
+"start": 3.063,
+"lines": [
+"n2"
+],
+"dur": 5.28
+},
+{
+"id": "sc3",
+"start": 8.343,
+"lines": [
+"n3"
+],
+"dur": 3.423
+},
+{
+"id": "sc4",
+"start": 11.766,
+"lines": [
+"n4"
+],
+"dur": 5.103
+},
+{
+"id": "sc5",
+"start": 16.869,
+"lines": [
+"n5"
+],
+"dur": 6.259
+},
+{
+"id": "sc6",
+"start": 23.128,
+"lines": [
+"n6"
+],
+"dur": 2.892
+},
+{
+"id": "sc7",
+"start": 26.02,
+"lines": [
+"n7",
+"q1"
+],
+"dur": 6.469
+},
+{
+"id": "sc8",
+"start": 32.489,
+"lines": [
+"n8"
+],
+"dur": 4.178
+},
+{
+"id": "sc9",
+"start": 36.667,
+"lines": [
+"n9"
+],
+"dur": 5.015
+},
+{
+"id": "sc10",
+"start": 41.682,
+"lines": [
+"n10"
+],
+"dur": 5.074
+},
+{
+"id": "sc11",
+"start": 46.756,
+"lines": [
+"n11"
+],
+"dur": 4.323
+},
+{
+"id": "sc12",
+"start": 51.079,
+"lines": [
+"n12"
+],
+"dur": 6.069
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.773,
+"kind": "N",
+"cap": "You're a hare. Today... you're the lion's lunch."
+},
+"n2": {
+"start": 3.123,
+"dur": 5.03,
+"kind": "N",
+"cap": "A tale from Rumi's Masnavi, Book One. Each day, one animal must go to the lion."
+},
+"n3": {
+"start": 8.403,
+"dur": 3.173,
+"kind": "N",
+"cap": "On his day, the hare walks slowly... on purpose."
+},
+"n4": {
+"start": 11.826,
+"dur": 4.853,
+"kind": "N",
+"cap": "Late, he tells the raging lion: another lion took my companion... he lives in that well."
+},
+"n5": {
+"start": 16.929,
+"dur": 5.909,
+"kind": "N",
+"cap": "The lion looks down. He sees a lion, with a plump hare at his side... and leaps in. To fight himself."
+},
+"n6": {
+"start": 23.188,
+"dur": 2.592,
+"kind": "N",
+"cap": "The hare only pointed. Rage did the rest."
+},
+"n7": {
+"start": 26.08,
+"dur": 1.617,
+"kind": "N",
+"cap": "Then Rumi turns to us."
+},
+"q1": {
+"start": 27.997,
+"dur": 4.152,
+"kind": "Q",
+"cap": "\"Many an iniquity that you see in others is your own nature (reflected) in them\u2026\""
+},
+"n8": {
+"start": 32.549,
+"dur": 3.878,
+"kind": "N",
+"cap": "His image: blue glass over your eye... and the whole world looks blue."
+},
+"n9": {
+"start": 36.727,
+"dur": 4.665,
+"kind": "N",
+"cap": "The friend you call selfish? Sometimes... that's the water, showing your own face."
+},
+"n10": {
+"start": 41.742,
+"dur": 4.774,
+"kind": "N",
+"cap": "When someone gets on your nerves today, pause before you leap... and ask: do I do this too?"
+},
+"n11": {
+"start": 46.816,
+"dur": 4.023,
+"kind": "N",
+"cap": "Which habit bugs you most in other people? Answer in the comments... honestly."
+},
+"n12": {
+"start": 51.139,
+"dur": 3.709,
+"kind": "N",
+"cap": "Look before you leap... especially into a well. Follow Awazzzz."
+}
+},
+"total": 57.148
+}
