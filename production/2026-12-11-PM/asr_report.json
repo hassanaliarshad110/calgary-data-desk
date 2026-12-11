@@ -1,0 +1,170 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [
+    1
+   ],
+   "pauses_closed": [
+    1
+   ],
+   "mean_acc": 0.967
+  }
+ },
+ "lexicon_entries": 96,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary stadium was built in just one hundred and three days.",
+    "said": "This Calgary stadium was built in just one hundred and three days.",
+    "heard": "This Calgary stadium was built in just 103 days.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.541,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A contractor even bet fifteen hundred dollars that it couldn't be done.",
+    "said": "A contractor even bet fifteen hundred dollars that it couldn't be done.",
+    "heard": "A contractor even bet $1,500 that it couldn't be done.",
+    "acc": 0.833,
+    "mismatches": [
+     "fifteen->one",
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.833
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.833
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.833
+     }
+    ],
+    "dur": 3.461,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "dollars",
+      "before": "that",
+      "at": 2.48,
+      "was": 0.29,
+      "words": [
+       [
+        "hundred",
+        1.52,
+        1.98
+       ],
+       [
+        "that",
+        1.98,
+        2.84
+       ],
+       [
+        "it",
+        2.84,
+        2.96
+       ],
+       [
+        "couldnt",
+        2.96,
+        3.16
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 2,
+    "text": "Crews built it in nineteen sixty, and still took Sundays off.",
+    "said": "Crews built it in nineteen sixty, and still took Sundays off.",
+    "heard": "Crews built it in 1960 and still took Sundays off.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.52,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "That August, the Stampeders played their first game at McMahon Stadium.",
+    "said": "That August, the Stampeeders played their first game at Mickman Stadium.",
+    "heard": "That August, the Stampeders played their first game at McMahon Stadium.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.883,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Could Calgary build a stadium that fast today? Yes or no? Drop your thoughts below.",
+    "said": "Could Calgary build a stadium that fast today? Yes or no? Drop your thoughts below.",
+    "heard": "Could Calgary build a stadium that fast today? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.792,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

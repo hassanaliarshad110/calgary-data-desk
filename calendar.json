@@ -1134,9 +1134,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Olympic Plaza: from medal ceremonies to rebuild",
+  "topic": "McMahon Stadium was built in 103 days in 1960 (and a contractor bet it couldn't be done)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Swapped Dec 11 by the PM run: 'Olympic Plaza: from medal ceremonies to rebuild' repeats a beat of the Nov 29 1988 Olympics flagship (Olympic Plaza medal ceremonies, taken down, new plaza), already on Facebook within 30 days (section 2, 0d rule 3). Replaced with a 0d replicate-list sibling (a place everyone knows + a surprise about how it came to be): McMahon Stadium was built in 103 days in 1960."
  },
  {
   "date": "2026-12-12",

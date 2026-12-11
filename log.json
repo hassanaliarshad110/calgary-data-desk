@@ -10489,9 +10489,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-11T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "youtube_count_note": "Dec 11 YouTube: 10:00 Part 3, 15:00 this, 16:00 pipe film, 19:45 Right Now = 4; 24 h window around 15:00 = 7 (<= 8)"
+    "youtube_count_note": "Dec 11 YouTube: 10:00 Part 3, 15:00 this, 16:00 pipe film, 19:45 Right Now = 4; 24 h window around 15:00 = 7 (<= 8)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg0pmvABpt1/",
+     "youtube": "https://www.youtube.com/shorts/ZS2k57Qm35I"
+    },
+    "confirmed_by": "2026-12-11 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -10567,6 +10572,112 @@
     ],
     "publish_at": "2026-12-11T19:45 America/Edmonton",
     "first_comment": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary stadium was built in just 103 days (McMahon Stadium)",
+  "topic_used": "McMahon Stadium: built in 103 days in 1960, with Sundays off; contractor Mervyn 'Red' Dutton bet George McMahon $1,500 that it couldn't be done; first game Aug. 15, 1960 (Stampeders vs Winnipeg) (University of Calgary news Nov 12, 2026; Calgary Stampeders).",
+  "changed_from_calendar": "Calendar 'Olympic Plaza: from medal ceremonies to rebuild' repeats a beat of the Nov 29 flagship 'What's Left of Calgary's 1988 Winter Olympics' (Olympic Plaza: medal ceremonies; taken down, new plaza expected), already on Facebook in the last 30 days (section 2 no-repeat, 0d rule 3). Replaced with a sibling of the 0d replicate list (a place everyone knows + a surprise about how it came to be).",
+  "repeat_check": "McMahon appears in log.json only as a venue (Grey Cup news Nov 13/16; one line in the Nov 29 Olympics flagship); its construction, the 103 days and the bet never told; nothing on McMahon or a stadium build Dec 4-18 in log.json or calendar.json.",
+  "facebook_topic_test": "pass (landmark most Calgarians know, one-sentence twist)",
+  "central_figure": "103 days (built in 1960; UCalgary, Calgary Stampeders)",
+  "sources": [
+   "https://ucalgary.ca/news/first-major-gift-mcmahon-stadiums-deep-roots-ucalgary",
+   "https://www.stampeders.com/mcmahon/"
+  ],
+  "length_s": 21.88,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-PM/mcmahon-stadium-103-days.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-PM/mcmahon-stadium-103-days-thumb.jpg",
+  "package": "packages/2026-12-11-PM-mcmahon-stadium-103-days.md",
+  "production": "production/2026-12-11-PM/",
+  "identity": "Data Explainer lead (kinetic hook at frame 0, stamp, DAY counter landing on 103, week strip with the Sunday struck, chips, fast camera) + Storyteller drawn plate (stadium aerial: empty site with a crane -> stands rising -> crowd in late-afternoon light) + Civic-style evidence map on real City of Calgary geography (dive to the McMahon Stadium point, NW)",
+  "link": "https://calgaryinsight.ca/communities/?utm_campaign=mcmahon-stadium-103-days (WebFetch of calgaryinsight.ca refused for provenance in this run, as on Dec 8-10; page checked from its source on main: web/seo_pages.py writes communities/)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-11-PM.md",
+   "round1": "audits/2026-12-11-PM-round1.md (all claims PASS; Facebook caption's bet sentence reordered so the bet comes before the build; 'just over a hundred days' in captions changed to 'just a few months')"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.967,
+   "lines_checked": 5,
+   "check": [
+    1
+   ],
+   "pauses_closed": [
+    1
+   ],
+   "note": "line 1 flagged only because the listen-back model wrote the words as digits ('$1,500' for 'fifteen hundred dollars'); heard text is correct; the 0.29 s pause after 'dollars' was closed by the lane. Names heard correctly: Calgary, Stampeders, McMahon Stadium."
+  },
+  "qc": {
+   "stills": "pass (fixed after first stills: crane moved on screen, counter ghost removed (engine slam drew a faint ghost from frame 1), NW CALGARY chip moved below the pin and timed after it)",
+   "final": "pass (frames 0/0.5/1/1.5 s: push-in on the full stadium with 'BUILT IN 103 DAYS' from frame 0, whip at 1.3 s to the map dive; full frame, no boxed picture; 21.88 s; -14.6 LUFS; 4.6 MB; 1080x1920 30 fps; captions == narration; no end card, closing question + Drop your thoughts below + calgaryinsight.ca)",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "first cut at 1.3 s, next at 4.0 s (the map dive keeps moving between)",
+    "question held 0.7 s after the voice, as the house style"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 464663329,
+    "uuid": "7739322023280330063",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-11T20:45 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7739322023280330063",
+    "note": "18:30 not allowed: Heroes of Calgary Part 1 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Facebook-only post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 464663342,
+    "uuid": "7592877721425038282",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-11T20:45 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7592877721425038282"
+   },
+   {
+    "metricool_id": 464663353,
+    "uuid": "6574823515723287354",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-12T11:00 America/Edmonton",
+    "status": "scheduled",
+    "youtube_deferred": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6574823515723287354",
+    "note": "Dec 11 already has 4 YouTube uploads (10:00, 15:00, 16:00, 19:45). Dec 12 had 10:00 Origins Part 4 scheduled plus the expected 15:00 YouTube long video and 19:45 Right Now = 3, so 11:00 is the 4th; 24 h window around Dec 12 11:00 = 5 (<= 8)"
    }
   ]
  }

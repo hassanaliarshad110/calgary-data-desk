@@ -53,6 +53,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-08 · This Calgary Museum Will Be Free Forever · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-08 18:30, Metricool 460094506; YouTube Short 2026-12-10 10:00, Metricool 460094517)
 - [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short 2026-12-13 11:00, Metricool 461656127)
 - [ ] 2026-12-10 · What Are the Giant Numbers on Signal Hill in Calgary? · (scheduled, not published yet: Facebook Reel 2026-12-10 18:30, Metricool 463207894; Instagram Reel 2026-12-10 18:30, Metricool 463207909; YouTube Short 2026-12-14 11:00, Metricool 463207943)
+- [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · (scheduled, not published yet: Facebook Reel 2026-12-11 20:45, Metricool 464663329; Instagram Reel 2026-12-11 20:45, Metricool 464663342; YouTube Short 2026-12-12 11:00, Metricool 464663353)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
