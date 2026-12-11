@@ -1346,3 +1346,25 @@ export function shieldDome({ r = 2.2, color = '#ffd98a' } = {}) {
   g.userData.update = t => { mat.uniforms.time.value = t; };
   g.userData.k(0); return g;
 }
+
+// ---------- ep59 (al-Najashi): paperDrift — loose manuscript leaves blowing through the air (pages / names / words carried on the wind) ----------
+// n parchment leaves with abstract script, drifting along +wind and fluttering; spread over box around center. userData.update(t) via tick(); userData.k(v) fades them.
+export function paperDrift({ n = 24, box = [40, 20, 80], center = [0, 10, 0], size = 2.2, wind = [1.2, .15, -2.4], seed = 59 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const tex = canvasTex(256, 340, (c, W, H) => { c.fillStyle = '#efe0bc'; c.fillRect(0, 0, W, H); const q = rng(seed + 1);
+    for (let i = 0; i < 300; i++) { c.fillStyle = `rgba(120,80,30,${q() * .07})`; c.fillRect(q() * W, q() * H, 2 + q() * 8, 2 + q() * 8); }
+    c.strokeStyle = 'rgba(150,100,40,.7)'; c.lineWidth = 3; c.strokeRect(14, 14, W - 28, H - 28); c.strokeStyle = 'rgba(40,26,12,.85)'; c.lineCap = 'round';
+    for (let row = 0; row < 8; row++) { const y = 46 + row * 36; for (let x = W - 30; x > 30;) { const k = q(); c.lineWidth = 2 + q() * 1.5;
+      if (k < .5) { c.beginPath(); c.moveTo(x, y + 8); c.lineTo(x - 1, y - 8); c.stroke(); x -= 7 + q() * 6; } else { const l = 12 + q() * 26; c.beginPath(); c.moveTo(x, y + 5); c.bezierCurveTo(x - l * .2, y + 12, x - l * .8, y + 12, x - l, y + 2); c.stroke(); x -= l * .8; } } } });
+  const geo = new THREE.PlaneGeometry(size, size * 1.33, 4, 1); const mat = new THREE.MeshStandardMaterial({ map: tex, side: THREE.DoubleSide, roughness: .85, emissive: '#5a4020', emissiveIntensity: .25, transparent: true });
+  const L = [];
+  for (let i = 0; i < n; i++) { const m = new THREE.Mesh(geo, mat); g.add(m);
+    L.push({ m, p: [(r() - .5) * box[0], (r() - .5) * box[1], (r() - .5) * box[2]], v: .6 + r() * .8, ph: r() * 6.28, rx: r() * 6, ry: r() * 6 }); }
+  g.position.set(...center);
+  g.userData.update = t => L.forEach(o => { const w = t * o.v;
+    let x = o.p[0] + wind[0] * w + Math.sin(t * .9 + o.ph) * 1.2, y = o.p[1] + wind[1] * w + Math.sin(t * 1.7 + o.ph) * .8, z = o.p[2] + wind[2] * w;
+    x = ((x + box[0] / 2) % box[0] + box[0]) % box[0] - box[0] / 2; z = ((z + box[2] / 2) % box[2] + box[2]) % box[2] - box[2] / 2;
+    o.m.position.set(x, y, z); o.m.rotation.set(o.rx + t * 1.3 * o.v, o.ry + t * .7, Math.sin(t * 2.4 + o.ph) * .6); });
+  g.userData.k = v => { mat.opacity = clamp(v); g.visible = v > .01; };
+  return g;
+}
