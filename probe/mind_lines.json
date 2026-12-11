@@ -1,77 +1,91 @@
 [
 {
 "id": "h1",
-"text": "Who's the most skilful person around you... and do they know you noticed?",
+"text": "You're a hare. Today... you're the lion's lunch.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Machiavelli gave rulers a rule for this... in chapter twenty-one of The Prince.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "A prince ought also to show himself a patron of ability... and to honour the proficient in every art.",
+"text": "A tale from Rumi's Masnavi, Book One. Each day, one animal must go to the lion.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "A patron of ability. Notice what he didn't say... not friends, not flatterers. People who are good at what they do.",
+"text": "On his day, the hare walks slowly... on purpose.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "Picture a small café. The new barista quietly fixes the coffee everyone complained about. The owner says nothing.",
+"text": "Late, he tells the raging lion: another lion took my companion... he lives in that well.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "Six months later... she's making that coffee across the street. For someone who noticed.",
+"text": "The lion looks down. He sees a lion, with a plump hare at his side... and leaps in. To fight himself.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n6",
-"text": "Machiavelli goes further. In essence: let people build and trade without fear... and reward whoever works to honour the city.",
+"text": "The hare only pointed. Rage did the rest.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n7",
-"text": "Careful. Two chapters later, he warns that courts are full of flatterers. So skip the empty good job. Name the exact skill.",
+"text": "Then Rumi turns to us.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q1",
+"text": "Many an iniquity that you see in others... is your own nature, reflected in them.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "Today, pick one person... a teammate, a classmate, your sister. Tell them exactly what they do well. One sentence.",
+"text": "His image: blue glass over your eye... and the whole world looks blue.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "Who's the most underrated person you know... and what are they great at?",
+"text": "The coworker you call lazy? Sometimes... that's the water, showing your own face.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Follow Awaaz... and go notice someone today.",
+"text": "Today, when someone gets on your nerves, ask once before you leap. Do I do this too?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n11",
+"text": "Which habit bugs you most in other people? Answer in the comments... honestly.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n12",
+"text": "Look before you leap... especially into a well. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
