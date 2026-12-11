@@ -8,28 +8,28 @@
 },
 {
 "id": "n2",
-"text": "Rome, two hundred seventeen B.C. Hannibal's army is loose in Italy.",
+"text": "Rome, two hundred seventeen B.C. Hannibal is loose in Italy.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "Fabius refuses to fight. He wears Hannibal down... it's unpopular. They nickname him the Delayer.",
+"text": "Fabius won't fight. He wears Hannibal down... and Rome mocks him as the Delayer.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "Then, as Machiavelli tells it, Varro tells the streets and marketplaces... he'll finish Hannibal the moment he's allowed.",
+"text": "As Machiavelli tells it, Varro tells the marketplaces... he'll finish Hannibal the moment he's allowed.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "The next year, Rome makes him consul. Then comes Cannae... one of the worst defeats in Roman history.",
+"text": "Next year, he's consul. Then comes Cannae... one of Rome's worst defeats.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -50,21 +50,21 @@
 },
 {
 "id": "n7",
-"text": "A bold promise feels brave. Patience looks weak... even when patience is what saves you.",
+"text": "A bold promise feels brave. Patience looks weak... even when patience saves you.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "Today's Varros say: fluent in a week. Double your money by Friday. Loud promise... quiet cost.",
+"text": "Today's Varros: fluent in a week. Double your money by Friday. Loud promise... quiet cost.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "The twist? It often burns the promiser too. Of generals whose boasts failed, Machiavelli writes:",
+"text": "The twist? It often burns the promiser too. Of generals who failed, Machiavelli writes:",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -78,7 +78,7 @@
 },
 {
 "id": "n10",
-"text": "So today, when something sounds amazing, ask one question: what's the cost nobody's mentioning?",
+"text": "Today, when something sounds amazing, ask: what's the cost nobody's mentioning?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
