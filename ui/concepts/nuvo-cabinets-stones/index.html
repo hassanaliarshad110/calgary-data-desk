@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>NUVO Cabinets and Stones · website concept</title>
+<meta name="description" content="Unofficial website concept for NUVO Cabinets and Stones Ltd, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="NUVO Cabinets and Stones · unofficial website concept">
+<meta property="og:description" content="A concept by Hassan Ali, Calgary Insight. Not the official NUVO Cabinets and Stones website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181818'/%3E%3Cpath d='M18 46V18l28 28V18' fill='none' stroke='%23C9A36A' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#131209; --s1:#181818; --s2:#1F1F1F; --s3:#272727; --s4:#313131;
+  --text:#F3EFE7; --muted:#B5ADA0; --faint:#8C857A;
+  --brass:#C9A36A; --brass-2:#E0BE88; --brass-soft:rgba(201,163,106,.14);
+  --line:rgba(243,239,231,.09); --line-strong:rgba(243,239,231,.18);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+::selection{background:var(--brass);color:#131209}
+
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.03em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.02em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-4{font-size:14px;line-height:20px;font-weight:600}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.muted{color:var(--muted)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--brass);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--brass)}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+.skip{position:absolute;left:16px;top:-64px;background:var(--brass);color:#131209;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:48px}
+:focus-visible{outline:2px solid var(--brass-2);outline-offset:4px;border-radius:8px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:#000;color:var(--text);text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+.concept strong{color:var(--brass-2);font-weight:600}
+
+/* nav */
+.nav{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0;pointer-events:none}
+.nav-bar{pointer-events:auto;display:flex;align-items:center;gap:24px;background:rgba(24,24,24,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:16px;padding:8px 8px 8px 16px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand-name{font-weight:600;font-size:16px;line-height:24px;letter-spacing:.14em}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:8px;transition:color .3s var(--ease),background-color .3s var(--ease)}
+.nav-links a:hover{color:var(--text);background:var(--s3)}
+.nav-links a.active{color:var(--text);background:var(--s3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:8px;padding:8px 12px;border:1px solid transparent;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--brass);color:#131209}
+.btn-primary:hover{background:var(--brass-2)}
+.btn-ghost{border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{background:var(--s3)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;background:var(--s3);border:1px solid var(--line);color:var(--text);align-items:center;justify-content:center;cursor:pointer}
+.menu-btn span{position:absolute;width:16px;height:2px;background:currentColor;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){transform:translateY(-4px)}
+.menu-btn span:nth-child(2){transform:translateY(4px)}
+.menu-open .menu-btn span:nth-child(1){transform:rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){transform:rotate(-45deg)}
+.menu-btn{position:relative}
+.mobile-panel{position:fixed;inset:0;z-index:45;background:rgba(19,18,9,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 32px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .mobile-panel{opacity:1;pointer-events:auto}
+.mobile-panel ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.mobile-panel li{opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .mobile-panel li{opacity:1;transform:none}
+.mobile-panel a{display:block;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.grad{background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{max-width:680px}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--s1);color:var(--muted)}
+.chip svg{color:var(--brass)}
+.drawing{background:var(--s1);border:1px solid var(--line);border-radius:24px;padding:24px;position:relative}
+.drawing-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;color:var(--faint)}
+.drawing svg{width:100%;height:auto}
+.draw-line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.4s var(--ease) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.drawing-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.drawing-foot div{background:var(--s2);border-radius:8px;padding:8px 12px}
+.drawing-foot b{display:block;color:var(--text)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong)}
+.icon{width:48px;height:48px;border-radius:12px;background:var(--brass-soft);color:var(--brass);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted)}
+
+/* tagline */
+.tagline{padding:128px 0;background:var(--s1);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tagline p{max-width:880px;margin:0 auto;text-align:center}
+.tagline .w{color:rgba(243,239,231,.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--text)}
+.tagline .w.on.b{color:var(--brass-2)}
+
+/* stones */
+.stone-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stone{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:8px;transition:transform .5s var(--ease)}
+.stone:hover{transform:translateY(-4px)}
+.slab{height:160px;border-radius:8px;overflow:hidden}
+.slab svg{width:100%;height:100%}
+.stone-body{padding:16px 8px 8px}
+.stone-body p{color:var(--muted);margin-top:4px}
+.stock{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:24px;background:var(--s2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.stock .big{font-size:48px;line-height:48px;font-weight:600;color:var(--brass-2)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s;list-style:none}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;position:relative}
+.step .n{color:var(--brass);margin-bottom:16px;display:block}
+.step p{color:var(--muted);margin-top:8px}
+.note{margin-top:24px;color:var(--muted);max-width:680px}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fact{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px}
+.fact b{display:block;color:var(--brass-2);margin-bottom:8px}
+.fact p{color:var(--muted)}
+.story p+p{margin-top:16px}
+.story .quoteline{border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:24px;background:var(--s2)}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.review{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.stars{display:flex;gap:4px;color:var(--brass)}
+.review footer{color:var(--muted);margin-top:auto}
+.rating-card{background:var(--brass-soft);border:1px solid rgba(201,163,106,.3);border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.rating-card .big{font-size:60px;line-height:60px;font-weight:600;color:var(--brass-2)}
+.src{margin-top:16px;color:var(--faint)}
+
+/* faq */
+.faq{max-width:840px}
+.faq details{border:1px solid var(--line);border-radius:16px;background:var(--s1);margin-bottom:8px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:var(--s2)}
+.faq .plus{flex:none;width:24px;height:24px;border-radius:999px;border:1px solid var(--line-strong);position:relative;transition:transform .5s var(--ease)}
+.faq .plus::before,.faq .plus::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2px;background:var(--brass);transform:translate(-50%,-50%)}
+.faq .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq details[open] .plus{transform:rotate(45deg)}
+.faq dd,.faq .ans{padding:0 24px 24px;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vcard{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:32px}
+.vrow{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.vrow:last-child{border-bottom:0}
+.vrow svg{color:var(--brass);flex:none;margin-top:2px}
+.vrow a{text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.vrow a:hover{border-color:var(--brass)}
+.mapcard{background:var(--s2);border:1px solid var(--line);border-radius:16px;padding:8px;display:flex;flex-direction:column}
+.mapcard svg{width:100%;height:auto;border-radius:8px;background:var(--s1)}
+.mapcard .btn{margin:16px}
+
+/* final */
+.final{text-align:center;padding:128px 0}
+.final h2{max-width:680px;margin:0 auto}
+.final p{max-width:560px;margin:24px auto 0;color:var(--muted)}
+.final .hero-cta{justify-content:center}
+
+footer.site{border-top:1px solid var(--line);padding:48px 0;color:var(--faint)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot p+p{margin-top:8px}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1040px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-flex}
+  .hero-grid,.why{grid-template-columns:1fr}
+  .svc-grid,.steps,.rev-grid{grid-template-columns:1fr 1fr}
+  .stone-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 64px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .svc-grid,.steps,.rev-grid,.stone-grid,.facts,.visit{grid-template-columns:1fr}
+  .nav-bar{gap:12px}
+  .nav-cta{display:none}
+  .drawing{padding:16px}
+  .drawing-foot{grid-template-columns:1fr 1fr 1fr}
+  .tagline{padding:80px 0}
+  .final{padding:80px 0}
+  .hero-cta .btn{flex:1 1 100%}
+  .vcard{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transform:none;transition:opacity .3s linear}
+  .draw-line{animation:none;stroke-dashoffset:0}
+  .tagline .w{transition:none}
+  .btn:hover,.card:hover,.stone:hover{transform:none}
+  .mobile-panel li{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept caption-5" role="note"><strong>Unofficial design concept</strong> by Hassan Ali · Calgary Insight. Not the official NUVO Cabinets and Stones website.</div>
+
+<header class="nav" id="top">
+  <nav class="nav-bar" aria-label="Main">
+    <a class="brand" href="#top" aria-label="NUVO Cabinets and Stones, back to top">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#272727"/><path d="M18 46V18l28 28V18" fill="none" stroke="#C9A36A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="brand-name">NUVO</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#stones">Stones</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm nav-cta" href="tel:+14037173880">Call (403) 717 3880</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mpanel"><span></span><span></span></button>
+  </nav>
+</header>
+<div class="mobile-panel" id="mpanel" aria-hidden="true">
+  <ul class="heading-5">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#stones">Stones</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#visit">Visit</a></li>
+    <li><a href="tel:+14037173880">Call (403) 717 3880</a></li>
+  </ul>
+</div>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="eyebrow caption-3">Custom cabinets and stone · NE Calgary</p>
+      <h1 class="heading-1 grad">Your new kitchen,<br>designed in 3D<br>before we build it.</h1>
+      <p class="sub body-3">NUVO designs and builds custom kitchen cabinets, bathroom vanities and quartz, granite, marble and sintered stone countertops for homes across Calgary and Alberta. Start with a free consultation and a written quote.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14037173880">
+          <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M222.4 158.9 175.3 138a16 16 0 0 0-15.2 1.4l-25.2 16.8a76.4 76.4 0 0 1-35.1-34.9l16.7-25.5a16 16 0 0 0 1.3-15.1L97.1 33.6A16 16 0 0 0 80.5 24 56.3 56.3 0 0 0 32 80c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 56-48.5 16 16 0 0 0-9.6-16.6Z"/></svg>
+          Book a free consultation
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:info@nuvostylehomes.com?subject=Kitchen%20consultation">Email the team</a>
+      </div>
+      <div class="proof caption-5">
+        <span class="chip"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg>Best of Houzz 2025 · Service</span>
+        <span class="chip"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M208 40H48a16 16 0 0 0-16 16v58.8c0 89.6 75.8 119.3 91 124.3a15.4 15.4 0 0 0 10 0c15.2-5 91-34.7 91-124.3V56a16 16 0 0 0-16-16Zm-34.3 69.7-56 56a8 8 0 0 1-11.3 0l-24-24a8 8 0 0 1 11.3-11.4L112 148.7l50.3-50.4a8 8 0 0 1 11.4 11.4Z"/></svg>Licensed, insured, WCB covered</span>
+      </div>
+    </div>
+
+    <figure class="drawing reveal" aria-label="Line drawing of a kitchen wall elevation with upper cabinets, a stone countertop and base cabinets">
+      <div class="drawing-top caption-3"><span>Design sheet 01</span><span>Kitchen elevation</span></div>
+      <svg viewBox="0 0 520 340" role="img" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(243,239,231,.05)"/></pattern>
+          <pattern id="vein" width="140" height="22" patternUnits="userSpaceOnUse"><rect width="140" height="22" fill="#2E2B26"/><path d="M0 14c20-6 34 4 56-2s40-10 60 0 18 2 24-2" fill="none" stroke="rgba(224,190,136,.35)" stroke-width="1"/></pattern>
+        </defs>
+        <rect width="520" height="340" fill="url(#grid)"/>
+        <g fill="none" stroke="#C9A36A" stroke-width="1.6" stroke-linejoin="round">
+          <path class="draw-line" d="M30 40H490V130H30Z"/>
+          <path class="draw-line" d="M145 40V130M260 40V130M375 40V130"/>
+          <path class="draw-line" d="M120 78V96M165 78V96M355 78V96M400 78V96"/>
+        </g>
+        <rect x="160" y="140" width="200" height="40" rx="2" fill="none" stroke="rgba(243,239,231,.25)" stroke-dasharray="4 6"/>
+        <text x="260" y="165" fill="#8C857A" font-family="Manrope, system-ui, sans-serif" font-size="11" text-anchor="middle">backsplash</text>
+        <rect x="22" y="186" width="476" height="18" rx="2" fill="url(#vein)" stroke="#E0BE88" stroke-width="1.2"/>
+        <g fill="none" stroke="#C9A36A" stroke-width="1.6" stroke-linejoin="round">
+          <path class="draw-line" d="M30 204H490V300H30Z"/>
+          <path class="draw-line" d="M130 204V300M230 204V300M330 204V300M410 204V300"/>
+          <path class="draw-line" d="M60 226H100M160 226H200M260 226H300M352 226H388M440 226H470"/>
+          <path class="draw-line" d="M30 300V310H490V300"/>
+        </g>
+        <g stroke="rgba(243,239,231,.35)" stroke-width="1">
+          <path d="M30 322H490M30 316V328M490 316V328"/>
+        </g>
+        <text x="260" y="336" fill="#8C857A" font-family="Manrope, system-ui, sans-serif" font-size="11" text-anchor="middle">custom run, built to your measurements</text>
+        <text x="500" y="88" fill="#8C857A" font-family="Manrope, system-ui, sans-serif" font-size="11" text-anchor="end" transform="rotate(-90 500 88)">uppers</text>
+      </svg>
+      <div class="drawing-foot caption-5">
+        <div><b class="body-4">Cabinets</b>made to measure</div>
+        <div><b class="body-4">Stone</b>150+ slabs</div>
+        <div><b class="body-4">Design</b>2D and 3D</div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">What we build</p>
+      <h2 class="heading-2">One team for cabinets, stone and the install</h2>
+      <p class="body-3 muted">From changing a single countertop or refacing tired cabinets, all the way to a custom kitchen and a complete remodel.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M40 40h176v176H40zM40 112h176M128 112v104M100 144v24M156 144v24M92 76h72"/></svg></div>
+        <h3 class="heading-6">Custom kitchen cabinets</h3>
+        <p class="body-6">Cabinets designed around your room and the way you cook, then installed by the same team. Pantries, home bars, shelving and storage built in.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M24 96h208v40H24zM40 136v80M216 136v80M72 96c16-24 40-36 56-12s40 12 56 12"/></svg></div>
+        <h3 class="heading-6">Stone countertops</h3>
+        <p class="body-6">Quartz, granite, marble and sintered stone, templated, cut and installed. Choose from more than 150 slabs in stock.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M40 120h176v96H40zM40 120l20-40h136l20 40M128 80V40M108 40h40M128 152v32"/></svg></div>
+        <h3 class="heading-6">Bathroom vanities</h3>
+        <p class="body-6">Vanities and stone tops that match the rest of the home, sized for the space you actually have.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M128 24 224 76v104l-96 52-96-52V76zM32 76l96 52 96-52M128 128v104"/></svg></div>
+        <h3 class="heading-6">2D and 3D design</h3>
+        <p class="body-6">See layouts, door styles and stone together in 3D before anything is cut, so changes happen on screen, not on site.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M200 48v48h-48M56 208v-48h48M196 92A80 80 0 0 0 52 96M60 164a80 80 0 0 0 144-4"/></svg></div>
+        <h3 class="heading-6">Refacing and countertop swaps</h3>
+        <p class="body-6">Not every kitchen needs a full tear out. New fronts or a new countertop can change the room for a fraction of the work.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M32 216V112l96-80 96 80v104zM96 216v-64h64v64"/></svg></div>
+        <h3 class="heading-6">Complete remodels</h3>
+        <p class="body-6">Kitchens, bathrooms and whole homes for homeowners and commercial properties across Calgary and Alberta.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-3" id="tagline">See every cabinet and every slab in 3D first. Then we build it, install it and stand behind it.</p>
+  </div>
+</section>
+
+<section id="stones">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">The stone yard</p>
+      <h2 class="heading-2">Pick your slab in person, not from a catalogue</h2>
+      <p class="body-3 muted">Quartz and granite imported from quarries around the world, plus marble and sintered stone. Here is how the four compare.</p>
+    </div>
+    <div class="stone-grid">
+      <article class="stone reveal">
+        <div class="slab"><svg viewBox="0 0 200 160" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="160" fill="#E9E4DA"/><path d="M-10 40c40 10 60-14 110 6s70 0 110 18M-10 110c50-20 80 12 120-6s60 10 100 0" fill="none" stroke="#B9AE9C" stroke-width="2"/><path d="M20 160C60 100 110 120 140 60" fill="none" stroke="#CFC6B6" stroke-width="1"/></svg></div>
+        <div class="stone-body"><h3 class="title-2">Quartz</h3><p class="body-6">Consistent colour and pattern from slab to slab. A popular pick for busy family kitchens.</p></div>
+      </article>
+      <article class="stone reveal">
+        <div class="slab"><svg viewBox="0 0 200 160" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="160" fill="#3A332C"/><g fill="#7D6A55"><circle cx="20" cy="30" r="4"/><circle cx="64" cy="18" r="3"/><circle cx="110" cy="44" r="5"/><circle cx="160" cy="24" r="3"/><circle cx="40" cy="90" r="5"/><circle cx="96" cy="110" r="3"/><circle cx="150" cy="96" r="4"/><circle cx="184" cy="140" r="5"/><circle cx="20" cy="140" r="3"/><circle cx="128" cy="150" r="4"/></g><g fill="#1E1A16"><circle cx="44" cy="52" r="3"/><circle cx="132" cy="70" r="4"/><circle cx="80" cy="140" r="4"/><circle cx="176" cy="60" r="3"/><circle cx="12" cy="110" r="2"/></g></svg></div>
+        <div class="stone-body"><h3 class="title-2">Granite</h3><p class="body-6">Natural stone, so every slab is one of a kind. That is why seeing it in person matters.</p></div>
+      </article>
+      <article class="stone reveal">
+        <div class="slab"><svg viewBox="0 0 200 160" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="160" fill="#F1EEE8"/><path d="M-10 20c30 30 50 20 80 60s60 40 140 50" fill="none" stroke="#9A9184" stroke-width="2"/><path d="M60 -10c10 40 40 60 50 100s40 50 60 80" fill="none" stroke="#B8B0A3" stroke-width="1"/><path d="M-10 130c40-10 70 10 110-10" fill="none" stroke="#C9C2B6" stroke-width="1"/></svg></div>
+        <div class="stone-body"><h3 class="title-2">Marble</h3><p class="body-6">Classic veining for statement islands and vanities.</p></div>
+      </article>
+      <article class="stone reveal">
+        <div class="slab"><svg viewBox="0 0 200 160" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="160" fill="#2A2A2A"/><path d="M-10 60c60-10 90 30 220 10" fill="none" stroke="#5A5752" stroke-width="2"/><path d="M-10 120c80-20 120 10 220-10" fill="none" stroke="#44413D" stroke-width="1"/></svg></div>
+        <div class="stone-body"><h3 class="title-2">Sintered stone</h3><p class="body-6">Large, thin, very hard wearing panels that suit modern flat front kitchens.</p></div>
+      </article>
+    </div>
+    <div class="stock reveal">
+      <div><span class="big">150+</span><p class="body-6 muted">slabs of stone in stock to choose from</p></div>
+      <a class="btn btn-primary button-md" href="tel:+14037173880">Call to see the slabs</a>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 class="heading-2">Six steps from first call to final polish</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="n caption-3">Step 01</span><h3 class="heading-6">Free consultation</h3><p class="body-6">Tell us about the room, your budget and how you use it. No charge, no pressure.</p></li>
+      <li class="step reveal"><span class="n caption-3">Step 02</span><h3 class="heading-6">2D and 3D layout</h3><p class="body-6">We draw the plan and show it in 3D so you can change doors, colours and stone before anything is made.</p></li>
+      <li class="step reveal"><span class="n caption-3">Step 03</span><h3 class="heading-6">Measure and written quote</h3><p class="body-6">Exact measurements and a written quote with the material included, so you know the number up front.</p></li>
+      <li class="step reveal"><span class="n caption-3">Step 04</span><h3 class="heading-6">Template and production</h3><p class="body-6">Countertops are templated to your cabinets, then made in house or at our affiliated factory.</p></li>
+      <li class="step reveal"><span class="n caption-3">Step 05</span><h3 class="heading-6">Installation</h3><p class="body-6">Installation on a scheduled day by a licensed, insured crew.</p></li>
+      <li class="step reveal"><span class="n caption-3">Step 06</span><h3 class="heading-6">Evaluation and warranty</h3><p class="body-6">A walk through after install, a warranty on craftsmanship, and polishing service included in that warranty.</p></li>
+    </ol>
+    <p class="note body-6 reveal">Our aim on every project: finished on time and on the budget we quoted.</p>
+  </div>
+</section>
+
+<section id="about" style="background:var(--s1);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap why">
+    <div class="story reveal">
+      <p class="eyebrow caption-3">About NUVO</p>
+      <h2 class="heading-3">A locally owned shop on 25 Avenue NE</h2>
+      <p class="body-3 muted" style="margin-top:24px">NUVO's story starts with Ming, who started his first kitchen renovation business with a partner in 2013. Today the team brings more than 15 years of experience to custom cabinets, stone and full remodels for homes and commercial properties in Calgary and across Alberta.</p>
+      <p class="body-3 muted">Design, stone selection, production and installation stay with one team, so the person who measured your kitchen is talking to the people who build it.</p>
+      <div class="quoteline body-6 muted">Visit the shop at <b style="color:var(--text)">1816A 25 Ave NE</b>, call <a href="tel:+14037173880" style="color:var(--brass-2)">(403) 717 3880</a>, or email <a href="mailto:info@nuvostylehomes.com" style="color:var(--brass-2)">info@nuvostylehomes.com</a>.</div>
+    </div>
+    <div class="facts">
+      <div class="fact reveal"><b class="heading-5">15+ years</b><p class="body-6">of experience in kitchens, cabinets and stone</p></div>
+      <div class="fact reveal"><b class="heading-5">Free</b><p class="body-6">consultations, with a written quote</p></div>
+      <div class="fact reveal"><b class="heading-5">Licensed</b><p class="body-6">and insured, with WCB coverage</p></div>
+      <div class="fact reveal"><b class="heading-5">Best of Houzz</b><p class="body-6">2025 award for service</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Reviews</p>
+      <h2 class="heading-2">What clients say about the team</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rating-card reveal">
+        <div><span class="big">5.0</span><p class="body-6 muted">average rating on Houzz</p></div>
+        <a class="btn btn-ghost button-sm" href="https://www.houzz.com/professionals/cabinets-and-cabinetry/nuvo-cabinets-and-stones-ltd-pfvwus-pf~189408734" target="_blank" rel="noopener">Read the reviews on Houzz</a>
+      </div>
+      <figure class="review reveal">
+        <div class="stars" aria-label="Five stars"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg></div>
+        <blockquote class="title-2">“Highly recommended! Yvonne and her team are exceptional from design to execution.”</blockquote>
+        <footer class="body-6">Barb Lonc</footer>
+      </figure>
+      <figure class="review reveal">
+        <div class="stars" aria-label="Five stars"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M234.5 114.9 188 155.5l14 60a16 16 0 0 1-23.8 17.3L128 202.2l-52.2 30.6a16 16 0 0 1-23.8-17.3l14-60-46.5-40.6A16 16 0 0 1 28.6 87l61.2-5.3 24-56.8a16 16 0 0 1 29.5 0l24 56.8 61.2 5.3a16 16 0 0 1 9.1 27.9Z"/></svg></div>
+        <blockquote class="title-2">“I recommend this company without hesitation!”</blockquote>
+        <footer class="body-6">Houzz user</footer>
+      </figure>
+    </div>
+    <p class="src caption-5 reveal">Quotes copied word for word from client testimonials published on nuvostylehomes.com. Rating from NUVO's Houzz profile.</p>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">FAQ</p>
+      <h2 class="heading-2">Questions before you call</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary class="title-2">Is the consultation really free?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Yes. The first consultation costs nothing, and you get a written quote that includes the material before you commit to anything.</p></details>
+      <details><summary class="title-2">Can I see the design before you build it?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Yes. We prepare 2D and 3D layouts of your plan, so you can try door styles, colours and stone on screen first.</p></details>
+      <details><summary class="title-2">Do you only do full kitchens?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">No. We take on everything from a single countertop change or cabinet refacing to custom kitchens, vanities and complete remodels.</p></details>
+      <details><summary class="title-2">Which countertop materials do you offer?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Quartz, granite, marble and sintered stone, with more than 150 slabs in stock to choose from.</p></details>
+      <details><summary class="title-2">Where are the cabinets and countertops made?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Production happens in house or at our affiliated factory, depending on the job. We template the countertops to your installed cabinets for an exact fit.</p></details>
+      <details><summary class="title-2">Are you licensed and insured?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Yes. NUVO is licensed and insured, and our crew is covered by WCB.</p></details>
+      <details><summary class="title-2">What happens after installation?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">We do a post installation evaluation with you. Your project carries a warranty on craftsmanship, and polishing service is part of that warranty.</p></details>
+      <details><summary class="title-2">Which areas do you serve?<span class="plus" aria-hidden="true"></span></summary><p class="ans body-3">Homes and commercial properties in Calgary and all around Alberta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow caption-3">Visit and contact</p>
+      <h2 class="heading-2">Come see the stone, or call us first</h2>
+    </div>
+    <div class="visit">
+      <div class="vcard reveal">
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" d="M128 232s72-56 72-128a72 72 0 0 0-144 0c0 72 72 128 72 128Z"/><circle cx="128" cy="104" r="24" fill="none" stroke="currentColor" stroke-width="16"/></svg><div><p class="title-3">Address</p><p class="body-6 muted">1816A 25 Ave NE, Calgary, AB T2E 7K1</p></div></div>
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M92.5 124.8a83.5 83.5 0 0 0 39 38.9 8 8 0 0 0 7.9-.6l25-16.7a8 8 0 0 1 7.6-.7l46.8 20.1a8 8 0 0 1 4.8 8.3A48 48 0 0 1 176 216 136 136 0 0 1 40 80a48 48 0 0 1 41.9-47.6 8 8 0 0 1 8.3 4.8l20.1 46.9a8 8 0 0 1-.6 7.5l-16.6 25.4a8 8 0 0 0-.6 7.8Z"/></svg><div><p class="title-3">Phone</p><p class="body-6"><a href="tel:+14037173880">(403) 717 3880</a></p></div></div>
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round" d="M32 56h192v136H32zM32 56l96 88 96-88"/></svg><div><p class="title-3">Email</p><p class="body-6"><a href="mailto:info@nuvostylehomes.com">info@nuvostylehomes.com</a></p></div></div>
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="96" fill="none" stroke="currentColor" stroke-width="16"/><path d="M128 72v56h56" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg><div><p class="title-3">Visits</p><p class="body-6 muted">Call ahead to book your consultation and slab viewing</p></div></div>
+      </div>
+      <div class="mapcard reveal">
+        <svg viewBox="0 0 400 240" role="img" aria-label="Simple map showing NUVO on 25 Avenue NE near 19 Street NE">
+          <rect width="400" height="240" fill="#181818"/>
+          <g stroke="#272727" stroke-width="14"><path d="M0 132H400"/><path d="M120 0V240"/><path d="M300 0V240"/></g>
+          <g stroke="#313131" stroke-width="6"><path d="M0 52H400M0 200H400M210 0V240"/></g>
+          <text x="16" y="124" fill="#8C857A" font-family="Manrope, system-ui, sans-serif" font-size="12">25 Ave NE</text>
+          <circle cx="176" cy="132" r="18" fill="rgba(201,163,106,.2)"/>
+          <circle cx="176" cy="132" r="8" fill="#C9A36A"/>
+          <text x="196" y="160" fill="#F3EFE7" font-family="Manrope, system-ui, sans-serif" font-size="13" font-weight="600">NUVO · 1816A</text>
+        </svg>
+        <a class="btn btn-ghost button-sm" href="https://www.google.com/maps/search/?api=1&amp;query=1816A+25+Ave+NE+Calgary+AB+T2E+7K1" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap reveal">
+    <h2 class="heading-2 grad">Planning a kitchen<br>for next year?</h2>
+    <p class="body-3">Book a free consultation and see your design in 3D before anything is built.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg button-md" href="tel:+14037173880">Book a free consultation</a>
+      <a class="btn btn-ghost btn-lg button-md" href="mailto:info@nuvostylehomes.com?subject=Kitchen%20consultation">Email the team</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot caption-5">
+    <div>
+      <p><b style="color:var(--text)">NUVO Cabinets and Stones Ltd</b> · 1816A 25 Ave NE, Calgary, AB T2E 7K1</p>
+      <p>(403) 717 3880 · info@nuvostylehomes.com</p>
+    </div>
+    <div>
+      <p>Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca/">Calgary Insight</a>.</p>
+      <p>Not the official NUVO Cabinets and Stones website. All business details come from NUVO's public pages.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // reveals
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ reduce ? el.classList.add('in') : io.observe(el); });
+
+  // tagline word by word
+  var t = document.getElementById('tagline');
+  var brassWords = ['3D','first.','stand','behind','it.'];
+  t.innerHTML = t.textContent.trim().split(/\s+/).map(function(w){
+    return '<span class="w'+(brassWords.indexOf(w)>-1?' b':'')+'">'+w+'</span>';
+  }).join(' ');
+  var words = t.querySelectorAll('.w');
+  if(reduce){ words.forEach(function(w){ w.classList.add('on'); }); }
+  else{
+    var ticking=false;
+    function upd(){
+      var line = window.innerHeight*0.62;
+      words.forEach(function(w){ if(w.getBoundingClientRect().top < line) w.classList.add('on'); });
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){ if(!ticking){ ticking=true; requestAnimationFrame(upd); } },{passive:true});
+    upd();
+  }
+
+  // mobile menu
+  var btn = document.querySelector('.menu-btn'), panel = document.getElementById('mpanel');
+  var items = panel.querySelectorAll('li');
+  function setMenu(open){
+    document.body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',!open);
+    items.forEach(function(li,i){ li.style.transitionDelay = open ? Math.min(i*60,400)+'ms' : '0ms'; });
+  }
+  btn.addEventListener('click',function(){ setMenu(!document.body.classList.contains('menu-open')); });
+  panel.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  // active nav item
+  var links = document.querySelectorAll('.nav-links a');
+  var sio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(l){ l.classList.toggle('active', l.getAttribute('href')==='#'+e.target.id); });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  ['services','stones','process','reviews','faq','visit'].forEach(function(id){ var s=document.getElementById(id); if(s) sio.observe(s); });
+})();
+</script>
+</body>
+</html>
