@@ -1304,3 +1304,45 @@ export function earlyMosque({ w = 46, d = 52, wallH = 3.2, roofD = 16, cols = 9,
   g.userData = { ...g.userData, roofY, shade: { z0, z1 }, pillars: pil, shafts: sh, k: v => sh.forEach(s => s.material.uniforms.opacity.value = .28 * v) };
   return g;
 }
+
+// ---------- added ep58 (Imam al-Baqir's students: Zurara and Muhammad ibn Muslim) ----------
+// a stream of many small lights flowing along a path (hadith / knowledge carried from teacher to student — a symbol, never a person).
+// userData.set([[x,y,z], ...]) sets the path (CatmullRom), userData.flow(t, {u0 = 0, u1 = 1, spread, speed}) places the motes for time t
+// (only the part of the path between u0 and u1 is filled: grow it with u1, drain it with u0), userData.k(v) strength. Additive points, bloom-friendly.
+export function hadithStream({ n = 700, size = 5, color = '#ffe0a0', seed = 58, spread = .6, speed = .12 } = {}) {
+  const r = rng(seed); const pos = new Float32Array(n * 3), ph = new Float32Array(n * 2), off = [];
+  for (let i = 0; i < n; i++) { ph[i * 2] = r(); ph[i * 2 + 1] = .5 + r(); off.push([(r() - .5) * 2, (r() - .5) * 2, (r() - .5) * 2, r() * 6.28]); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('ph', new THREE.BufferAttribute(ph, 2));
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: { size: { value: size }, color: { value: new THREE.Color(color) }, k: { value: 1 }, time: { value: 0 } },
+    vertexShader: `attribute vec2 ph; uniform float size,time; varying float vA; void main(){ vec4 mv=modelViewMatrix*vec4(position,1.); vA=(.55+.45*sin(time*4.*ph.y+ph.x*30.)); gl_PointSize=min(size*ph.y*(300./-mv.z),22.); gl_Position=projectionMatrix*mv; }`,
+    fragmentShader: 'uniform vec3 color; uniform float k; varying float vA; void main(){ float d=length(gl_PointCoord-.5); float c=smoothstep(.5,0.,d); gl_FragColor=vec4(color*vA*k*c + vec3(1.)*k*pow(c,6.)*.6,1.); }' });
+  const p = new THREE.Points(g, m); p.frustumCulled = false; let curve = null; const S = { spread, speed };
+  p.userData.set = pts => { curve = new THREE.CatmullRomCurve3(pts.map(q => new THREE.Vector3(...q))); };
+  p.userData.k = v => { m.uniforms.k.value = v; };
+  p.userData.flow = (t, { u0 = 0, u1 = 1, spread: sp = S.spread, speed: spd = S.speed } = {}) => { if (!curve) return; m.uniforms.time.value = t; const v = new THREE.Vector3();
+    for (let i = 0; i < n; i++) { const f = (ph[i * 2] + t * spd * ph[i * 2 + 1]) % 1; const o = off[i]; const inside = f >= u0 && f <= u1;
+      curve.getPoint(f, v); const w = Math.sin(t * 1.3 + o[3]) * .3; if (!inside) { pos[i * 3] = 0; pos[i * 3 + 1] = -9999; pos[i * 3 + 2] = 0; continue; }
+      const taper = Math.min(1, f * 6, (1 - f) * 6); pos[i * 3] = v.x + (o[0] + w) * sp * taper; pos[i * 3 + 1] = v.y + o[1] * sp * .6 * taper; pos[i * 3 + 2] = v.z + o[2] * sp * taper; }
+    g.attributes.position.needsUpdate = true; };
+  return p;
+}
+// a protective dome of light (fresnel shell + a ground ring + a rising ripple): "protection" shown as light.
+// userData.k(v) 0..1 grows and lights it (scale-in with overshoot), userData.update(t) animates the shimmer. Origin = ground centre.
+export function shieldDome({ r = 2.2, color = '#ffd98a' } = {}) {
+  const g = new THREE.Group(); const C = new THREE.Color(color);
+  const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    uniforms: { color: { value: C }, k: { value: 0 }, time: { value: 0 } },
+    vertexShader: 'varying vec3 vN; varying vec3 vV; varying vec3 vP; void main(){ vec4 wp=modelMatrix*vec4(position,1.); vP=position; vN=normalize(normalMatrix*normal); vV=normalize(-(viewMatrix*wp).xyz); gl_Position=projectionMatrix*viewMatrix*wp; }',
+    fragmentShader: `uniform vec3 color; uniform float k,time; varying vec3 vN; varying vec3 vV; varying vec3 vP;
+      void main(){ float fr=pow(1.-abs(dot(vN,vV)),2.2); float hex=.5+.5*sin(vP.y*9.-time*3.)*sin(atan(vP.z,vP.x)*14.); float rip=smoothstep(.15,0.,abs(fract(vP.y*.35-time*.5)-.5)-.35);
+        gl_FragColor=vec4(color*(fr*.9+.025+hex*.06*fr+rip*.12)*k,1.); }` });
+  const shell = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 24, 0, Math.PI * 2, 0, Math.PI / 2), mat); g.add(shell);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(r * .96, r * 1.08, 64), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+  ring.rotation.x = -Math.PI / 2; ring.position.y = .03; g.add(ring);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,230,170,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); glow.scale.setScalar(r * 3.2); glow.position.y = r * .45; g.add(glow);
+  const L = new THREE.PointLight(color, 0, r * 6, 1.5); L.position.y = r * .6; g.add(L); let K = 0;
+  g.userData.k = v => { K = clamp(v); const s = K <= 0 ? .001 : (1 + .12 * Math.sin(Math.min(1, K) * Math.PI)) * easeOut(Math.min(1, K * 1.4)); shell.scale.setScalar(Math.max(.001, s)); mat.uniforms.k.value = K; ring.material.opacity = .8 * K; glow.material.opacity = .14 * K; L.intensity = 5 * K; };
+  g.userData.update = t => { mat.uniforms.time.value = t; };
+  g.userData.k(0); return g;
+}
