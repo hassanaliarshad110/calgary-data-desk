@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-11",
+ "published_at": "2026-12-11T23:37:32Z",
+ "articles": [
+  {
+   "title": "Calgary council passes four-year budget with a 12.86 per cent tax increase for 2027 on an 8-7 vote",
+   "dek": "After nearly three weeks of debate and more than 120 amendments, council approved the 2027-2030 budget about an hour before a midnight deadline on Thursday.",
+   "section": "City Hall",
+   "body": [
+    "Calgary city council approved its 2027-2030 budget late Thursday night, setting a municipal property tax increase of 12.86 per cent for 2027 [1][2]. The final vote was 8-7 [1][2]. CTV News, rounding the figure, reported a 12.8 per cent increase after a budget discussion that stretched over parts of three weeks [3].",
+    "Mayor Jeromy Farkas and councillors Harrison Clark, DJ Kelly, Nathaniel Schmidt, Myke Atkinson, John Pantazopoulos, Andrew Yule and Raj Dhaliwal voted in favour, according to the Calgary Herald [2]. Councillors Landon Johnston, Rob Ward, Kim Tyers, Jennifer Wyness, Dan McLean, Mike Jamieson and Andre Chabot voted against [2]. The vote came roughly an hour before the midnight deadline; city officials had said missing it could have cost about $2.3 million in fee revenue [1][2].",
+    "For a typical single-family home, the 2027 increase works out to about $43 a month, LiveWire Calgary reported [1]. Water, wastewater and stormwater charges add a combined $14.50 a month in 2027 [1]. The Herald reported that the blended property tax increase, after a provincial education tax freeze and lower assessed values, is 5.49 per cent [2].",
+    "The budget also sets increases for later years: 10.37 per cent in 2028, 8.15 per cent in 2029 and 6.08 per cent in 2030 [1][2]. The Herald put the four-year total at 37 per cent [2]. The original proposal, tabled on Nov. 10, called for 15 per cent in 2027 [2]. Council's more than 120 amendments together cut just over two percentage points from the 2027 increase [2].",
+    "The Herald reported an operating budget of nearly $6 billion in 2027, the largest in city history, and a four-year capital plan of about $21 billion [2]. City debt is projected to rise from $3.8 billion to more than $10 billion by 2030, and water rates are set to rise about 75 per cent over four years to fund $6.5 billion in water and wastewater capital work [2]. Police and fire budgets were kept intact, and $180 million was set aside for new recreation projects [1]. Mayor Farkas said about six per cent of the increase, roughly $150 million, is due to provincial downloading [1].",
+    "Councillors were divided on the result. Kelly said the city had underfunded its infrastructure for about a generation, while Jamieson said a path to a zero per cent increase existed [2]. Johnston called the process a poor display of governance [1][2]. Alberta Views' weekly roundup listed the budget's approval among the week's main provincial news [4]."
+   ],
+   "key_facts": [
+    "2027 municipal tax increase: 12.86 per cent, about $43 a month for a typical home",
+    "Final vote 8-7, about an hour before Thursday's midnight deadline",
+    "Later years: 10.37% (2028), 8.15% (2029), 6.08% (2030)",
+    "More than 120 amendments cut just over two points from the original 15 per cent"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "location": {
+    "lat": 51.0453,
+    "lon": -114.0577,
+    "label": "Calgary Municipal Building"
+   },
+   "charts": [
+    {
+     "title": "Approved municipal property tax increase by year",
+     "kind": "bar",
+     "labels": [
+      "2027",
+      "2028",
+      "2029",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Increase",
+       "values": [
+        12.86,
+        10.37,
+        8.15,
+        6.08
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    },
+    {
+     "title": "Final budget vote",
+     "kind": "hbar",
+     "labels": [
+      "For",
+      "Against"
+     ],
+     "series": [
+      {
+       "name": "Votes",
+       "values": [
+        8,
+        7
+       ]
+      }
+     ],
+     "unit": "votes",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary city council approves 12.86 per cent property tax hike for 2027",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/10/calgary-city-council-approves-12-86-per-cent-property-tax-hike-for-2027/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "City council narrowly approves 12.86% municipal tax increase next year, cements 2027-30 budget",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Calgary council passes 12.8% municipal property tax hike for 2027",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-council-passes-128-municipal-property-tax-hike-for-2027/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "The Week in Alberta: December 7-11, 2026",
+     "outlet": "Alberta Views",
+     "url": "https://albertaviews.ca/dec7-11/",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-11-calgary-council-passes-four-year-budget-with-a-12-86-per-cent-tax-incr",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 412
+  },
+  {
+   "title": "Council divided over whether the long budget debate was worth its overtime cost",
+   "dek": "At least $500,000 in staff overtime was coded to budget work, and one councillor plans a motion on how future budget debates are run.",
+   "section": "City Hall",
+   "body": [
+    "A day after approving the 2027-2030 budget, Calgary councillors disagreed over whether the length of the debate was worth the time and money it took [1]. LiveWire Calgary counted 18 days in total, beginning with a week of public submissions, followed by questions of city administration and about five days of other meetings [1]. The outlet said that was twice as long as the 2015-2018 budget debate and three times as long as the 2018 and 2022 deliberations [1]. The Calgary Herald described the process as lasting nearly three weeks [2].",
+    "Chief financial officer Les Tochor told council that $500,000 in overtime had been coded to budget work between Oct. 1 and Nov. 29, and that the final figure could be higher [1]. A detailed review is expected in January [1].",
+    "Coun. Rob Ward said the overtime would likely total millions and that council struggles to make decisions quickly [1]. He said he would bring a motion arising on Friday dealing with future budget debates [1]. Coun. Andre Chabot said the process was worthwhile for everyone involved [1]. Mayor Jeromy Farkas said council left no stone unturned and that he was surprised the overtime figure was not larger [1][2].",
+    "Coun. Dan McLean said council spent too long on questions and debate, and he moved to close debate on the main budget motion, which ended councillors' five-minute closing speeches [1]. The budget passed 8-7 with a 12.86 per cent municipal tax increase for 2027 [2].",
+    "LiveWire's tally and the Herald's description of the length differ slightly, depending on which meetings are counted [1][2]."
+   ],
+   "key_facts": [
+    "$500,000 in overtime coded to budget work from Oct. 1 to Nov. 29; final total could be higher",
+    "LiveWire counted 18 days of budget meetings",
+    "Coun. Rob Ward plans a motion on future budget debates"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary City Hall",
+   "sources": [
+    {
+     "title": "Council split on whether Calgary budget overtime was worth it",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/11/calgary-city-council-budget-overtime/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "City council narrowly approves 12.86% municipal tax increase next year, cements 2027-30 budget",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-11-council-divided-over-whether-the-long-budget-debate-was-worth-its-over",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 262
+  },
+  {
+   "title": "Alberta speeds up construction of four Calgary schools in Saddle Ridge, Carrington and Edgemont",
+   "dek": "The four Calgary schools are among 15 provincial school projects that the government says will be finished within two years.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The Alberta government said on Friday it will speed up construction of 15 school projects across the province, four of them in Calgary [1]. Education and Childcare Minister Demetrios Nicolaides made the announcement [1][2].",
+    "The Calgary projects are a public middle school in Saddle Ridge, a Catholic elementary school in Carrington, a francophone elementary school in Edgemont and a francophone high school whose location was not stated [1]. The rest of the 15 projects, which include 11 new schools, two modernizations and two additions, are in Airdrie, Beaumont and Edmonton [1]. All are slated for completion within two years [1].",
+    "The province says faster approvals have shortened timelines by an average of four months, and that many of the schools are expected to open before 2028 [1][2]. Calgary now has 46 active new-school and addition projects, most under construction; the Calgary Board of Education has 25 and the Calgary Catholic School District has 11 [1].",
+    "Calgary Catholic board chair Lory Iovinelli said the proposed Carrington school would hold 900 students [1]. LiveWire Calgary reported that the Catholic district is at 91 per cent of its capacity and the public board at 95 per cent, compared with a provincial benchmark of 85 per cent [1].",
+    "The province's Schools Now program, launched in September 2024, has built 19 new schools [1]. This year's provincial budget funds 40 of 160 remaining projects, part of an $8.6-billion plan the government says will create about 200,000 new or renovated student spaces by 2031-32 [1]. About 90,000 more students are expected to register across Alberta over the next few years [1]."
+   ],
+   "key_facts": [
+    "Four Calgary schools among 15 fast-tracked provincial projects",
+    "Locations: Saddle Ridge, Carrington, Edgemont and one francophone high school (site not stated)",
+    "Projects slated to finish within two years",
+    "Calgary has 46 active school and addition projects"
+   ],
+   "topics": [
+    "Education",
+    "Provincial"
+   ],
+   "communities": [
+    "Saddle Ridge",
+    "Carrington",
+    "Edgemont"
+   ],
+   "image_query": "school construction Calgary",
+   "charts": [
+    {
+     "title": "Fast-tracked school projects in Alberta by type",
+     "kind": "bar",
+     "labels": [
+      "New schools",
+      "Modernizations",
+      "Additions"
+     ],
+     "series": [
+      {
+       "name": "Projects",
+       "values": [
+        11,
+        2,
+        2
+       ]
+      }
+     ],
+     "unit": "projects",
+     "source": 1
+    },
+    {
+     "title": "Space used at Calgary school boards vs provincial benchmark",
+     "kind": "hbar",
+     "labels": [
+      "Calgary Board of Education",
+      "Calgary Catholic School District",
+      "Provincial benchmark"
+     ],
+     "series": [
+      {
+       "name": "Utilization",
+       "values": [
+        95,
+        91,
+        85
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alberta fast-tracks construction at 4 more Calgary schools",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/11/alberta-fast-tracks-construction-at-4-more-calgary-schools/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "The Week in Alberta: December 7-11, 2026",
+     "outlet": "Alberta Views",
+     "url": "https://albertaviews.ca/dec7-11/",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-11-alberta-speeds-up-construction-of-four-calgary-schools-in-saddle-ridge",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 265
+  },
+  {
+   "title": "Four-month Calgary police operation ends with 625 criminal charges and more than 5,500 warrants executed",
+   "dek": "Police say the operation focused on restoring public order downtown and worked with community partners on support for vulnerable people.",
+   "section": "Public safety",
+   "body": [
+    "A four-month Calgary police operation aimed at restoring public order resulted in 625 criminal charges, the Calgary Police Service said in a media release on Friday, as reported by CTV News [1]. Officers also executed more than 5,500 outstanding warrants over the four months [1].",
+    "Police said they worked with community partners during the operation on the stability of vulnerable people in downtown Calgary [1]. CTV's report, part of its Safer Calgary coverage, did not include a full breakdown of the charges or warrants in the material available [1]. Figures on how many people were charged have been circulated by other outlets but could not be confirmed from the police release for this article.",
+    "The operation follows a series of police enforcement campaigns in the downtown core over the past two years. Global News reported in February that Operation Order brought together Calgary police, Alberta Sheriffs, Calgary Transit peace officers and Calgary Community Safety, with outreach partners including the Calgary Drop-In Centre and Alpha House [2]. An earlier Operation Order in November 2025 led to 40 charges against 25 people, 220 warrants executed, 115 referrals to social agencies and the cleanup of six encampments, Global reported [2].",
+    "Police Chief Katie McLellan said at the time that enforcement would be paired with support, describing the approach as always offering a pathway to help [2]."
+   ],
+   "key_facts": [
+    "625 criminal charges laid over four months",
+    "More than 5,500 outstanding warrants executed",
+    "Operation focused on public order and vulnerable people downtown"
+   ],
+   "topics": [
+    "Public safety"
+   ],
+   "image_query": "Stephen Avenue Calgary",
+   "sources": [
+    {
+     "title": "Safer Calgary: Police execute more than 5.5K outstanding warrants over 4 months",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/safer-calgary-police-execute-more-than-55k-outstanding-warrants-over-4-months/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Police conduct campaign against social disorder in downtown Calgary",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/11663890/calgary-police-operation-order-downtown",
+     "published": "2026-02-11"
+    }
+   ],
+   "id": "2026-12-11-four-month-calgary-police-operation-ends-with-625-criminal-charges-and",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 223
+  },
+  {
+   "title": "Two officers hurt in southeast crash as overnight fires damage a northeast home and a southwest shop",
+   "dek": "Two police officers had minor injuries in a Friday collision at 19 Avenue and 44 Street S.E., and no one was hurt in two fires reported by passers-by.",
+   "section": "Public safety",
+   "body": [
+    "Calgary firefighters responded to two fires between Wednesday evening and early Thursday, the City of Calgary said [1]. No one was injured in either fire [1].",
+    "At about 7:20 p.m. on Wednesday, crews were called to a house fire in the 2400 block of 56 Street N.E. and found heavy fire and smoke on arrival [1]. Everyone inside got out on their own [1]. Three cats were initially unaccounted for; one was rescued and the other two were later found safe [1]. A closed door kept the damage to one room, according to the city [1]. The people who lived in the home were displaced, while neighbours were able to return [1].",
+    "At about 3:10 a.m. on Thursday, crews responded to a shed fire at a commercial auto repair shop in the 5700 block of Macleod Trail S.W. [1]. The fire spread to overhead lines, and Enmax was called [1]. The shed was destroyed [1].",
+    "Both fires were first reported by passers-by who called 9-1-1, and fire investigators attended both scenes [1].",
+    "Earlier on Wednesday, firefighters responded to a fire at a three-storey apartment building in the 600 block of 2 Avenue N.E. in Bridgeland-Riverside [2]. Occupants of all 24 units were displaced, one person was taken to hospital by paramedics, and the Red Cross was supporting one family, the city said [2]. Edmonton Trail was closed during the initial response [2].",
+    "Two Calgary police officers were taken to hospital with minor injuries on Friday after their patrol car collided with another vehicle in southeast Calgary [3][4].",
+    "The crash happened at about 12:54 p.m. at 19 Avenue and 44 Street S.E., according to information from Calgary police reported by Wisevoter [4]. The driver of the other vehicle was not injured [4].",
+    "Police closed the intersection and, in a release sent at about 1:30 p.m., asked drivers to avoid the area [4]. An investigation into the collision is underway [3][4].",
+    "Neither report said what caused the crash or whether the patrol car was responding to a call at the time [3][4]. No charges had been reported as of Friday afternoon, and the officers were not named [4]."
+   ],
+   "key_facts": [
+    "Two officers taken to hospital with minor injuries after a crash at 19 Avenue and 44 Street S.E.",
+    "House fire in the 2400 block of 56 Street N.E.; no injuries",
+    "Shed destroyed at an auto repair shop on Macleod Trail S.W."
+   ],
+   "topics": [
+    "Public safety",
+    "Roads and traffic"
+   ],
+   "communities": [
+    "Bridgeland-Riverside"
+   ],
+   "image_query": "Calgary fire truck",
+   "sources": [
+    {
+     "title": "Calgary Fire responds to multiple overnight fires",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-fire-responds-to-multiple-overnight-fires/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "City of Calgary Newsroom: Fire news feed",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/tagfeed/en/tags/Fire",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "2 police officers injured in vehicle collision in southeast Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/2-police-officers-injured-in-vehicle-collision-in-southeast-calgary/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Two Calgary police officers hurt in collision with patrol vehicle at 19 Avenue and 44 Street S.E.",
+     "outlet": "Wisevoter",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/11/calgary-police-patrol-vehicle-collision-officers-injured",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-11-two-officers-hurt-in-southeast-crash-as-overnight-fires-damage-a-north",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 356
+  },
+  {
+   "title": "Cold, sunny weekend ahead for Calgary before temperatures edge above freezing",
+   "dek": "Environment Canada forecasts a high of -1 C on Saturday with gusty winds, then highs near +1 C on Sunday and Monday.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary is in for a sunny but cold start to the weekend, according to Environment and Climate Change Canada's forecast issued at 4 p.m. on Friday [1]. No weather alerts were in effect for the city [1].",
+    "At 5 p.m. Friday, the temperature at Calgary International Airport was -2 C under mostly cloudy skies [1]. Friday night was forecast to be partly cloudy and clear before morning, with a low of -6 C and north winds of 30 km/h gusting to 50 [1]. The wind chill was expected to fall to -13 overnight [1].",
+    "Saturday is forecast to be sunny with a high of -1 C and northwest winds of 20 km/h gusting to 40 [1]. Wind chill is forecast at -13 in the morning and -6 in the afternoon, with a low of -10 C on Saturday night [1].",
+    "Sunday is expected to clear and turn windy, with a high of +1 C and an overnight low of -8 C [1]. Monday is forecast to be sunny with a high of +1 C, and Monday night's low is near 0 C with cloudy periods [1].",
+    "Those temperatures sit close to the seasonal normal high of -1 C, while the forecast overnight lows are milder than the normal low of -13 C [1]. Sunrise on Friday was at 9:27 a.m. and sunset at 5:31 p.m. [1]."
+   ],
+   "key_facts": [
+    "Saturday: sunny, high -1 C, wind chill -13 in the morning",
+    "Sunday and Monday: highs near +1 C",
+    "No weather alerts in effect Friday afternoon"
+   ],
+   "topics": [
+    "Weather"
+   ],
+   "image_query": "Calgary skyline winter",
+   "charts": [
+    {
+     "title": "Forecast highs and lows",
+     "kind": "line",
+     "labels": [
+      "Sat Dec 12",
+      "Sun Dec 13",
+      "Mon Dec 14"
+     ],
+     "series": [
+      {
+       "name": "High",
+       "values": [
+        -1,
+        1,
+        1
+       ]
+      },
+      {
+       "name": "Low (night)",
+       "values": [
+        -10,
+        -8,
+        0
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary, AB - 7 day forecast",
+     "outlet": "Environment and Climate Change Canada",
+     "url": "https://weather.gc.ca/en/location/index.html?coords=51.046%2C-114.058",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-11-cold-sunny-weekend-ahead-for-calgary-before-temperatures-edge-above-fr",
+   "date": "2026-12-11",
+   "published_at": "2026-12-11T23:37:32Z",
+   "words": 226
+  }
+ ]
+}
