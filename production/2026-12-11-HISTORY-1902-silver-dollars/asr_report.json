@@ -1,0 +1,198 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [
+    5
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.974
+  }
+ },
+ "lexicon_entries": 95,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh two, Calgary was getting rid of American silver dollars.",
+    "said": "On this day in nineteen oh two, Calgary was getting rid of American silver dollars.",
+    "heard": "On this day in 1902, Calgary was getting rid of American silver dollars.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.653,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-four years ago today, a small-town weekly printed the news.",
+    "said": "A hundred and twenty-four years ago today, a small-town weekly printed the news.",
+    "heard": "124 years ago today, a small town weekly printed the news.",
+    "acc": 0.933,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 5.611,
+    "input_lufs": -23.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It said that after New Year, those coins would not be taken at par in any offices in the city.",
+    "said": "It said that after New Year, those coins would not be taken at par in any offices in the city.",
+    "heard": "It said that after New Year, those coins would not be taken at par in any offices in the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.592,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "In other words, an American silver dollar would no longer count as a full dollar.",
+    "said": "In other words, an American silver dollar would no longer count as a full dollar.",
+    "heard": "In other words, an American silver dollar would no longer count as a full dollar.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -24.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Back then, Canada didn't have a silver dollar of its own in circulation.",
+    "said": "Back then, Canada didn't have a silver dollar of its own in circulation.",
+    "heard": "Back then, Canada didn't have a silver dollar of its own in circulation.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.757,
+    "input_lufs": -24.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Its first came in nineteen thirty-five, for King George the Fifth's Silver Jubilee.",
+    "said": "Its first came in nineteen thirty-five, for King George the Fifth's Silver Jubilee.",
+    "heard": "Its first came in 1935 for King George V's Silver Jubilee.",
+    "acc": 0.857,
+    "mismatches": [
+     "the->vs",
+     "fifths->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.857
+     }
+    ],
+    "dur": 5.803,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 6,
+    "text": "Today, Canada's dollar coin is the loonie, in circulation since nineteen eighty-seven.",
+    "said": "Today, Canada's dollar coin is the loonie, in circulation since nineteen eighty-seven.",
+    "heard": "Today, Canada's dollar coin is the Looney, in circulation since 1987.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.037,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Do you still find American coins in your change? Yes or no?",
+    "said": "Do you still find American coins in your change? Yes or no?",
+    "heard": "Do you still find American coins in your change? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.88,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -10196,5 +10196,106 @@
     "note": "Dec 10 already has 5 YouTube uploads (10:00 x2, 11:00, 14:00, 19:45) and Dec 11-13 are full under the 4-a-day rule (section 0); first day with room is Mon Dec 14"
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1902: Calgary was getting rid of American silver dollars",
+  "topic_used": "The Wetaskiwin Times (weekly), Thu Dec 11, 1902, p. 1, 'Town Topics': 'Calgary has taken steps to get rid of the American silver dollars. It is stated that after New Year they will not be taken at par in any offices in the city.' Background: 'at par' = at face value (CFI, LSD.Law); Canada's first circulating silver dollar 1935 for George V's Silver Jubilee (Royal Canadian Mint, CoinWeek, Wikipedia); the loonie in circulation since June 30, 1987 (Wikipedia, Royal Canadian Mint, CBC Archives).",
+  "changed_from_calendar": null,
+  "paper": "The Wetaskiwin Times (Wetaskiwin, Alta., weekly), Vol. II No. 38",
+  "page": 1,
+  "year": 1902,
+  "issue_date": "1902-12-11",
+  "archive_id": "WKT_1902121101",
+  "scan_shown": "real page images: page-1 nameplate 'The Wetaskiwin Times.' with the date line 'WETASKIWIN, ALBERTA, THURSDAY, DECEMBER, 11, 1902.' and the page-1 item only ('Calgary has taken steps' to 'in the city.'); the column-4 Deaths notice is never on screen",
+  "sources": [
+   "https://archive.org/details/WKT_1902121101",
+   "https://archive.org/metadata/WKT_1902121101",
+   "https://archive.org/download/WKT_1902121101/page/n0.jpg",
+   "https://archive.org/download/WKT_1902121101/WKT_1902121101_djvu.txt",
+   "https://corporatefinanceinstitute.com/resources/fixed-income/at-par/",
+   "https://definitions.lsd.law/at-par",
+   "https://coinweek.com/world-coins/the-canadian-silver-dollars-of-1935-67/",
+   "https://www.mint.ca/en/shop/coins/2010/limited-edition-proof-dollar--75th-anniversary-of-the-first-canadian-silver-dollar-2010",
+   "https://en.wikipedia.org/wiki/Canadian_silver_dollar",
+   "https://en.wikipedia.org/wiki/Loonie",
+   "https://proddep.mint.ca/en/discover/canadian-circulation/1-dollar",
+   "https://amp.cbc.ca/archives/canada-s-1-coin-or-loonie-makes-its-debut-1.4728971",
+   "https://calgaryinsight.ca/city-stories/"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-11-HISTORY.md",
+   "note": "R1 (audits/2026-12-11-HISTORY-round1.md) NOT APPROVED: line 3 'an American dollar' widened the item -> 'an American silver dollar' (re-voiced); hook/thumbnail coin read 'ONE DOLLAR 1902' with no country -> 'U.S. · ONE DOLLAR', no year, every drawn coin's text listed in C10. Advisories taken: line 2 'they' -> 'those coins'; C3 cites 'Published every Thursday morning'. R2: APPROVED (12 claims pass, C13 lane-checked)."
+  },
+  "stories_dropped": [
+   "1900, 1901, 1903, 1905, 1907, 1911, 1913: years used in the last 7 days",
+   "1904 (Dec 11 a Sunday; Edmonton Bulletin Dec 12): low turnout at a Calgary citizens' meeting: thin",
+   "1906 Edmonton Bulletin Dec 11: biggest vote in the city's history (1,406) as A. L. Cameron won the mayoralty: strong, but a third election story in four days (Dec 8 mayor, Dec 10 trustee); Red Deer News Dec 11: Canadian Club forming (thin), a doctor's reputation dispute (excluded)",
+   "1908 Edmonton Bulletin Dec 11: an athlete suspended for professionalism (thin), boxing card (excluded); Claresholm Review Dec 11: survey party 'On to Calgary' from Saskatoon (backup)",
+   "1909 Edmonton Bulletin / Saturday News Dec 11: banquet for a retiring C.P.R. superintendent, a new bank, coal scarce in Carstairs: thin",
+   "1910 (Dec 11 a Sunday): Bellevue mine disaster (tragedy, excluded)",
+   "1912 Dec 11 papers: a gas explosion and a robbery (excluded); Calgary-Edmonton inter-city hockey league push (backup); cattle-price argument (thin)"
+  ],
+  "backups": [
+   "Claresholm Review 1908-12-11 p. 3: railway survey party heading 'On to Calgary' from Saskatoon (scan fetched)",
+   "Red Deer News 1912-12-11: a Calgary-Edmonton inter-city hockey league proposed",
+   "Edmonton Bulletin 1906-12-11: the biggest vote in Calgary's history, 1,406"
+  ],
+  "no_repeat_note": "1902 not used in the previous 7 days (Dec 4-10: 1905, 1901, 1907, 1900, 1903, 1911, 1913). No earlier post about coins, money, dollars, the loonie or American currency. Today's other posts: 09:00 Heroes of Calgary film (Facebook), 10:00 Origins Part 3 (airport; Instagram/YouTube), 16:00 Bearspaw film (YouTube), 18:00 Heroes Part 1 (Facebook/Instagram).",
+  "length_s": 48.67,
+  "video_path": "studio-videos/2026-12-11-HISTORY-1902-silver-dollars/calgary-on-this-day-2026-12-11.mp4",
+  "thumbnail": "studio-videos/2026-12-11-HISTORY-1902-silver-dollars/calgary-on-this-day-2026-12-11-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-HISTORY-1902-silver-dollars/calgary-on-this-day-2026-12-11.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-HISTORY-1902-silver-dollars/calgary-on-this-day-2026-12-11-thumb.jpg"
+  },
+  "package": "packages/2026-12-11-HISTORY-1902-silver-dollars.md",
+  "scene": "production/2026-12-11-HISTORY-1902-silver-dollars/scene.js",
+  "identity": "storyteller (+ civic document highlight, explainer key lines and stamp, drawn coins, balance and year counter)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.974,
+   "lines_checked": 8,
+   "pauses_closed": [],
+   "check_lines": [
+    5
+   ],
+   "check_note": "line 5 heard 'King George V's' (the ASR writes the numeral for the spoken 'George the Fifth's'); 'loonie' heard 'Looney' (same sound); line 1 'a hundred' transcribed as digits; all names heard correctly; the paper's town name is on screen only, not spoken",
+   "voice_list_added": null
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; hook coin lowered and hook text resized off the coin; masthead push reduced so the whole date line shows; LESS THAN $1 label moved off the beam)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.0,
+   "peak_dbfs": -4.7,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "link": "https://calgaryinsight.ca/city-stories/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "link_check": "200 via the studio-probe lane, Dec 11, 2026 ('YYC City Stories · Calgary Insight'), with and without the utm parameters",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 463925293,
+    "uuid": "6961919986956190172",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6961919986956190172",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-11T11:00 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "posting_note": "Scheduled at the 11:00 series slot. Other posts today: 09:00 (Facebook), 10:00 (Instagram/YouTube), 16:00 (YouTube), 18:00 (Facebook/Instagram): 11:00 is 60+ minutes from each."
  }
 ]
