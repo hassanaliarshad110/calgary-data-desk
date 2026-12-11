@@ -8,7 +8,7 @@
 },
 {
 "id": "n2",
-"text": "Rome, two hundred sixteen B.C. Hannibal's army is loose in Italy.",
+"text": "Rome, two hundred seventeen B.C. Hannibal's army is loose in Italy.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -22,14 +22,14 @@
 },
 {
 "id": "n4",
-"text": "Then, as Machiavelli tells it, Varro tours the marketplaces... promising to finish Hannibal the moment he's allowed.",
+"text": "Then, as Machiavelli tells it, Varro tells the streets and marketplaces... he'll finish Hannibal the moment he's allowed.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "Rome makes him consul. Then comes Cannae... one of the worst defeats in Roman history.",
+"text": "The next year, Rome makes him consul. Then comes Cannae... one of the worst defeats in Roman history.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,7 +64,7 @@
 },
 {
 "id": "n9",
-"text": "The twist? It burns the promiser too. When the boast fails, Machiavelli writes:",
+"text": "The twist? It often burns the promiser too. Of generals whose boasts failed, Machiavelli writes:",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
