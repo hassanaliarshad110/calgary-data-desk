@@ -1,91 +1,14 @@
 [
 {
-"id": "h1",
-"text": "You're a hare. Today... you're the lion's lunch.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n2",
-"text": "A tale from Rumi's Masnavi, Book One. Each day, one animal must go to the lion.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n3",
-"text": "On his day, the hare walks slowly... on purpose.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n4",
-"text": "Late, he tells the raging lion: another lion took my companion... he lives in that well.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n5",
-"text": "The lion looks down. He sees a lion, with a plump hare at his side... and leaps in. To fight himself.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n6",
-"text": "The hare only pointed. Rage did the rest.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n7",
-"text": "Then Rumi turns to us.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "Many an iniquity that you see in others... is your own nature, reflected in them.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n8",
-"text": "His image: blue glass over your eye... and the whole world looks blue.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
 "id": "n9",
-"text": "The coworker you call lazy? Sometimes... that's the water, showing your own face.",
+"text": "The friend you call selfish? Sometimes... that's the water, showing your own face.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, when someone gets on your nerves, ask once before you leap. Do I do this too?",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n11",
-"text": "Which habit bugs you most in other people? Answer in the comments... honestly.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n12",
-"text": "Look before you leap... especially into a well. Follow Awaaz.",
+"text": "When someone gets on your nerves today, pause before you leap... and ask: do I do this too?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
