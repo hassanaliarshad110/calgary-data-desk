@@ -1,0 +1,32 @@
+name: Probe 44
+
+# Read only. Has the City reissued the 2027-2030 budget request business cases PDF? Downloads it and records its checksum.
+# Nothing is built, published or cached; no secrets. Output goes to the branch fetched-44.
+
+on: {push: {branches: [site-check-44]}}
+permissions: {contents: write}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - name: Download and fingerprint
+        run: |
+          set +e
+          mkdir -p out
+          curl -sSL -A "Mozilla/5.0" -D out/headers.txt -o out/bc.pdf "https://www.calgary.ca/content/dam/www/ca/city-manager/documents/2027-2030-budget/2027-2030-operating-capital-budget-requests.pdf"
+          sha256sum out/bc.pdf | tee out/sha256.txt
+          sudo apt-get install -y -qq poppler-utils > /dev/null 2>&1
+          pdfinfo out/bc.pdf | tee out/pdfinfo.txt
+      - name: Push to fetched-44 (evidence only)
+        if: always()
+        run: |
+          set +e
+          cd probe
+          git config user.name "Hassan Ali"; git config user.email hassanaliarshad110@users.noreply.github.com
+          git checkout -q --orphan fetched-44
+          git rm -rqf --cached . > /dev/null 2>&1
+          rm -rf .github; mv ../out out
+          git add -f out && git commit -qm "Business case PDF fingerprint, Dec 11 2026 (evidence only)" && git push -qf origin fetched-44
