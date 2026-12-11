@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "decision",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "overview",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "case-302",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "case-171",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "case-82",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "revenue",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "simulator",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "checks",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "name": "city-budget",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "light",
+  "scriptErrors": []
+ },
+ {
+  "kind": "desktop",
+  "theme": "dark",
+  "name": "decision",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "dark",
+  "name": "case-302",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "dark",
+  "name": "city-budget",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "desktop",
+  "theme": "dark",
+  "scriptErrors": []
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "decision",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "overview",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "case-302",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "case-171",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "case-82",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "revenue",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "simulator",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "checks",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "name": "city-budget",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "light",
+  "scriptErrors": []
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "dark",
+  "name": "decision",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "dark",
+  "name": "case-302",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "dark",
+  "name": "city-budget",
+  "sidewaysScroll": false
+ },
+ {
+  "kind": "phone-emulated",
+  "theme": "dark",
+  "scriptErrors": []
+ }
+]

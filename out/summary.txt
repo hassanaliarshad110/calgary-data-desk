@@ -1,0 +1,12 @@
+started waiting 2026-12-11T08:23:46Z
+new build seen 2026-12-11T09:51:51Z after 89 checks
+budget-intel/business-cases.json: IDENTICAL to the repository
+budget-intel/council-decision.json: IDENTICAL to the repository
+live build 2026-12-11 02:49 84 steps, 0 failed []
+live plan_2027: 2027–2030 Budget | 2026-12-10 [12.86, 10.37, 8.15, 6.08]
+data checks on live data exit 0: {'pass': 17, 'note': 6, 'gap': 1, 'FAIL': 0}
+assistants' files from the live site: 125 of 125; missing []
+assistants live: 25 passed, 0 failed
+smoke exit 0: 56 clean screen loads, 0 with errors
+ux exit 0: passed 89 failed 0
+shots exit 0
