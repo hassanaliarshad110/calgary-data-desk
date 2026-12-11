@@ -10327,7 +10327,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 11 (nothing rare so far)",
+  "title": "Watched: Dec 11 (nothing rare as of 16:41)",
   "status": "none",
   "checked_at": "2026-12-11 10:41 Calgary (16:41 UTC)",
   "detection": {
@@ -10343,12 +10343,25 @@
   "verdict": "nothing qualifies at 10:41",
   "watch_note": "At 16:41/19:41: gust >= 80, an ECCC warning for the City of Calgary, a snowfall top 10 for Dec 11, a traffic spike (>= 58) or confirmed news.",
   "evidence": "production/2026-12-11-MOMENT-watch/check-1041/",
-  "next_check": "16:41",
+  "next_check": "19:41",
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261211/CYYC/",
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
+  ],
+  "later_checks": [
+   {
+    "checked_at": "2026-12-11 16:41 Calgary (23:41 UTC)",
+    "temp": "CYYC SWOB local day so far (07Z-22Z): high 7.4 C (max_air_temp_pst1hr 07Z, carried over from the evening of Dec 10), low -2.4 C (min_air_temp_pst1hr 18Z); latest -1.6 C at 22Z. No top-5/bottom-5 for Dec 11.",
+    "gust": "peak max_wnd_gst_spd_10m_pst10mts 52.9 km/h (13Z), 52.6 at 22Z: < 80",
+    "alerts": "api.weather.gc.ca bbox: only the ended blowing snow advisory for Rocky View Co. near Irricana; no ECCC warning for the City of Calgary",
+    "snow": "snow depth 3 cm at 18Z; not first snow; no snowfall record evidence",
+    "traffic_incidents_today_so_far": "19 (from 07Z, latest 22:17 UTC) vs prior 365-day p99 58: not rare",
+    "news": "web search 16:45: no confirmed rare Calgary event today",
+    "verdict": "nothing qualifies at 16:41",
+    "evidence": "production/2026-12-11-MOMENT-watch/check-1641/"
+   }
   ]
  },
  {
