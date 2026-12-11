@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    5
+   ],
+   "mean_acc": 0.974
+  }
+ },
+ "lexicon_entries": 96,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Missed the Holiday Train tonight?",
+    "said": "Missed the Holiday Train tonight?",
+    "heard": "Missed the holiday train tonight.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.643,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's not done with us yet.",
+    "said": "It's not done with us yet.",
+    "heard": "It's not done with us yet.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.408,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "On Monday, it stops in Airdrie, at Nose Creek Park.",
+    "said": "On Monday, it stops in Airdrie, at Nose Creek Park.",
+    "heard": "On Monday, it stops an airdrie at Nose Creek Park.",
+    "acc": 0.9,
+    "mismatches": [
+     "in->an"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 3.051,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "On Tuesday, it rolls west to Cochrane, Stoney Nakoda, Canmore and Banff.",
+    "said": "On Tuesday, it rolls west to Cockrun, Stoney nuhKOHduh, Canmore and Banff.",
+    "heard": "On Tuesday, it rolls west to Cochran, Stoney, Nikota, Canmore and Banff.",
+    "acc": 0.917,
+    "mismatches": [
+     "cochrane->cochran"
+    ],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.833
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.917
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.917
+     }
+    ],
+    "dur": 4.651,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The shows are free. Bring food or cash for the local food bank.",
+    "said": "The shows are free. Bring food or cash for the local food bank.",
+    "heard": "The shows are free. Bring food or cash for the local food bank.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.884,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It's the train's twenty-eighth year raising food and money for food banks.",
+    "said": "It's the train's twenty-eighth year raising food and money for food banks.",
+    "heard": "It's the train's 28th year, raising food and money for food banks.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.813,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "year",
+      "before": "raising",
+      "at": 1.58,
+      "was": 0.3,
+      "words": [
+       [
+        "eighth",
+        0.74,
+        1.36
+       ],
+       [
+        "year",
+        1.36,
+        1.54
+       ],
+       [
+        "raising",
+        1.9,
+        2.14
+       ],
+       [
+        "food",
+        2.14,
+        2.56
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Going? Yes or no?",
+    "said": "Going? Yes or no?",
+    "heard": "going yes or no",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.149,
+    "input_lufs": -20.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

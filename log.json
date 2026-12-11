@@ -10072,7 +10072,7 @@
   "link": "https://calgaryinsight.ca/?view=cameras&utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
   "link_check": "calgaryinsight.ca/?view=cameras fetched through the studio-probe lane at 22:05 UTC (HTML served); the Traffic cameras tab (data-view=cameras) is in ui/index.html on main. WebFetch of calgaryinsight.ca was not permitted for the auditor this run.",
   "youtube_24h_count": "YouTube posts within 24 h either side of 19:45: Dec 9 22:15 Backlund Short, Dec 10 10:00 Glenbow Short, 10:00 Origins Part 2, 11:00 budget Short, 14:00 Remember This, Dec 11 10:00 Origins Part 3, 16:00 Bearspaw film = 7 (Lost Capital drafts not counted); this Short is the 8th. Later runs that add YouTube posts in that window must defer.",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 463131031,
@@ -10094,7 +10094,12 @@
     "confirmed": "2026-12-11 (FLAGSHIP run)"
    }
   ],
-  "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4"
+  "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-10-RIGHTNOW-warm-today-storm-friday/warm-today-storm-friday.mp4",
+  "published": {
+   "instagram": "https://www.instagram.com/reel/DgylF_7Th71/",
+   "youtube": "https://www.youtube.com/shorts/-AF0W6mh5qw",
+   "confirmed_by": "2026-12-11 RIGHTNOW run (getScheduledPosts: PUBLISHED)"
+  }
  },
  {
   "date": "2026-12-10",
@@ -10474,6 +10479,81 @@
     "status": "scheduled",
     "videoThumbnailUrl": true,
     "youtube_count_note": "Dec 11 YouTube: 10:00 Part 3, 15:00 this, 16:00 pipe film, 19:45 Right Now = 4; 24 h window around 15:00 = 7 (<= 8)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops | Calgary Right Now",
+  "topic": "CPKC Holiday Train after its Calgary show (Fri Dec 11, 7:00-7:30 PM, Anderson CTrain Station): Airdrie Mon Dec 14 5:30 PM (Nose Creek Park); Tue Dec 15 Cochrane 3:00 PM, Stoney Nakoda 4:25 PM (Morley Trading Post Station), Canmore 6:00 PM, Banff 7:15 PM; free shows, bring food or cash for the local food bank; the train's 28th year (Calgary Transit).",
+  "hook": "Missed the Holiday Train tonight? (on screen: MISSED THE HOLIDAY TRAIN? over the Anderson Station map pin + a lit train)",
+  "why_this_story": "Kind 3 (happening this week, people will run into it): the Calgary show is tonight, and the 19:45 post reaches everyone who missed it with the next stops near Calgary. Last RIGHTNOW was kind 1 (Dec 10). No MOMENT today. Not in log.json in the last 14 days. Considered and dropped: last night's Flames 3-2 win at the Islanders (sport, Dec 9 already sport; they play Philadelphia tonight, so the result would be stale by 19:45; ESPN recap and box score disagreed on Wolf's saves, 38 vs 39); water restrictions lifted Dec 10 (too close to the Nov 30 water story).",
+  "central_figure": "Dec 14 & 15 (next stops near Calgary)",
+  "sources": [
+   "https://www.calgarytransit.com/news/CPKC-holiday-train-2026.html",
+   "https://www.visitcalgary.com/events/cpkc-holiday-train",
+   "https://www.narcity.com/cpkc-holiday-train-canada-2026-schedule-stops",
+   "https://cfweradio.ca/2026/10/15/cpkc-holiday-train-releases-schedule/",
+   "https://dailyhive.com/calgary/cpkc-holiday-train-alberta-stops-2026",
+   "https://www.banfflakelouise.com/events/cp-holiday-train",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "~15:45 Calgary time: no cancellation or delay of the Calgary show reported (web search); schedule pages unchanged since the audit.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 15,
+   "verdict": "APPROVED",
+   "reports": [
+    "audits/2026-12-11-RIGHTNOW-round1.md",
+    "audits/2026-12-11-RIGHTNOW-round2.md",
+    "audits/2026-12-11-RIGHTNOW.md"
+   ],
+   "round1": "NOT APPROVED: calgaryinsight.ca link unverified (auditor fetch blocked); source line and claims table gaps; fixed"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lines": 7,
+   "asr_mean_acc": 0.974,
+   "check": [],
+   "pauses_closed": [
+    5
+   ],
+   "lexicon_added": [
+    "Nakoda (nəkˈoʊdə): Kokoro default stressed NAK-oh-duh"
+   ],
+   "names_heard": "Airdrie ok; Cochrane heard 'Cochran' (= listed KOK-run); Stoney Nakoda heard 'Stoney Nikota' after the fix; Canmore ok; Banff ok"
+  },
+  "length_s": 23.5,
+  "video_path": "studio-videos/2026-12-11-RIGHTNOW-holiday-train-next-stops/holiday-train-next-stops.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-RIGHTNOW-holiday-train-next-stops/holiday-train-next-stops.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-11-RIGHTNOW-holiday-train-next-stops/holiday-train-next-stops-thumb.jpg",
+  "identity": "explainer lead + civic map",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s checked: map + Anderson pin + lit train + first hook word at frame 0, hook complete by 0.5 s; voice from 0.25 s",
+   "final": "contact sheet checked: 11 cuts in 23.5 s (1.3-2.3 s apart), full frame edge to edge, no boxed pictures, captions = narration lines, counter lands on 28TH, closer 'GOING? YES OR NO?' + Drop your thoughts below + calgaryinsight.ca held 1.5 s, no end card",
+   "loudness_lufs": -14.6,
+   "size_mb": 5.8,
+   "resolution": "1080x1920",
+   "thumbnail": "1080x1920, checked at 270 px",
+   "scores": "no 0s"
+  },
+  "instagram_type": "REEL (Friday)",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 464555640,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5498787633091689163",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "publish_at": "2026-12-11T19:45 America/Edmonton",
+    "first_comment": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now"
    }
   ]
  }

@@ -1,0 +1,25 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+server: GitHub.com
+content-type: text/html; charset=utf-8
+last-modified: Fri, 11 Dec 2026 14:10:47 GMT
+access-control-allow-origin: *
+etag: "6b1c0467-e1a"
+expires: Fri, 11 Dec 2026 21:35:03 GMT
+cache-control: max-age=600
+x-proxy-cache: MISS
+x-github-request-id: 0BAE:28F36:454725:4BD5A4:6B1C6A2F
+x-github-edge-region: iad
+accept-ranges: bytes
+age: 515
+date: Fri, 11 Dec 2026 21:33:39 GMT
+via: 1.1 varnish
+x-served-by: cache-iad-kcgs7200125-IAD
+x-cache: HIT
+x-cache-hits: 0
+x-timer: S1797024819.075357,VS0,VE22
+vary: Accept-Encoding
+x-fastly-request-id: 2654d23596de7583e8575556864228309066def9
+content-length: 3610
+

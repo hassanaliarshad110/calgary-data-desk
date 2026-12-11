@@ -72,6 +72,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Métis | MAY-tee | French pronunciation used in Canada |
 | Nagar Kirtan | NUG-ur KEER-tun | Calgary's Nagar Kirtan (Sikh procession); test heard 'Nagar curtain' |
 | Nakiska | nuh-KISS-kuh | Nakiska ski area (1988 Olympics); test heard 'Nachiska' |
+| Nakoda | nah-KOH-dah | Stoney Nakoda (Îyârhe Nakoda); Kokoro's default stressed NAK-oh-duh (QC Dec 11, 2026, Holiday Train reel) |
 | Nieuwendyk | NOO-en-dike | Joe Nieuwendyk, Flames great; default heard 'Neuwendik' (QC Dec 9, 2026) |
 | Nolan Hill | NOH-lun hill | Calgary community; test heard 'Nallen Hill' |
 | Nykanen | NEE-kuh-nen | same, without accents |
