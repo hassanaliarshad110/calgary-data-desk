@@ -1,0 +1,103 @@
+{
+ "newsroom_approved": {
+  "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities",
+  "status": 200,
+  "bytes": 59030,
+  "last_modified": null
+ },
+ "city_2027_budget": {
+  "url": "https://www.calgary.ca/our-finances/2027-budget.html",
+  "status": 200,
+  "bytes": 174318,
+  "last_modified": "Fri, 11 Dec 2026 07:14:06 GMT"
+ },
+ "city_budget": {
+  "url": "https://www.calgary.ca/budget",
+  "status": 200,
+  "bytes": 174077,
+  "last_modified": "Fri, 11 Dec 2026 07:14:07 GMT"
+ },
+ "ward8_voting_record": {
+  "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget/budget-voting-record.html",
+  "status": 200,
+  "bytes": 264432,
+  "last_modified": "Fri, 11 Dec 2026 07:14:07 GMT"
+ },
+ "ward8_budget": {
+  "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget.html",
+  "status": 200,
+  "bytes": 139319,
+  "last_modified": "Fri, 11 Dec 2026 07:14:08 GMT"
+ },
+ "ward6_newsletter": {
+  "url": "https://www.calgary.ca/council/ward-6/articles2/Budget_Newsletter.html",
+  "error": "HTTP Error 404: Not Found"
+ },
+ "agenda_minutes": {
+  "url": "https://www.calgary.ca/council/meetings/agenda-minutes.html",
+  "status": 200,
+  "bytes": 121992,
+  "last_modified": "Fri, 11 Dec 2026 07:14:08 GMT"
+ },
+ "livewire_approved": {
+  "url": "https://livewirecalgary.com/2026/12/10/calgary-city-council-approves-12-86-per-cent-property-tax-hike-for-2027/",
+  "status": 200,
+  "bytes": 439169,
+  "last_modified": "Fri, 11 Dec 2026 07:10:12 GMT"
+ },
+ "herald_yahoo": {
+  "url": "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html",
+  "status": 200,
+  "bytes": 366198,
+  "last_modified": null
+ },
+ "ctv_approved": {
+  "url": "https://www.ctvnews.ca/calgary/article/calgary-council-passes-128-municipal-property-tax-hike-for-2027/",
+  "status": 200,
+  "bytes": 449885,
+  "last_modified": "Fri, 11 Dec 2026 07:01:25 GMT"
+ },
+ "sprawl_votes": {
+  "url": "https://www.sprawlcalgary.com/city-council-budget-2027-2030",
+  "status": 200,
+  "bytes": 102743,
+  "last_modified": null
+ },
+ "od_nnnm_meta": {
+  "url": "https://data.calgary.ca/api/views/nnnm-9sfh.json",
+  "status": 200,
+  "bytes": 11737,
+  "last_modified": null
+ },
+ "od_m5bi_meta": {
+  "url": "https://data.calgary.ca/api/views/m5bi-n8x4.json",
+  "status": 200,
+  "bytes": 7850,
+  "last_modified": null
+ },
+ "bc_pdf_head": {
+  "Date": "Fri, 11 Dec 2026 07:14:12 GMT",
+  "Content-Type": "application/pdf",
+  "Content-Length": "9176596",
+  "Connection": "close",
+  "Dispatcher-ID": "6 t=1796973252788500+D=316",
+  "Cache-Control": "max-age=60, stale-if-error=604800, stale-while-revalidate=60",
+  "Referrer-Policy": "same-origin",
+  "Expect-CT": "enforce, max-age=300, report-uri=\"https://www.calgary.ca/\"",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Content-Disposition": "attachment",
+  "Age": "581934",
+  "Last-Modified": "Mon, 16 Nov 2026 15:13:06 GMT",
+  "ETag": "\"8c0614-660663700e480\"",
+  "Content-Security-Policy": "object-src *.calgary.ca:*; frame-ancestors *.calgary.ca:* *.coc.ca *.arcgis.com",
+  "X-XSS-Protection": "1; mode=block",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "x-azure-ref": "20261211T071412Z-15c6549dbd7wsrvghC1CO17dzc00000006ng0000000059nm",
+  "x-fd-int-roxy-purgeid": "0",
+  "X-Cache": "TCP_MISS",
+  "Accept-Ranges": "bytes"
+ },
+ "escribe": "ok",
+ "fetched_utc": "2026-12-11T07:14:13.769570Z"
+}

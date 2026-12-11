@@ -1,0 +1,1227 @@
+
+                                                                                        
+<!DOCTYPE html><!--# if expr="$HTTP_COOKIE=/fonts\-loaded\=1/" -->
+<html class="fonts-loaded" lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+<!--# else -->
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#" class="text-base">
+<!--# endif --><head><link
+rel="dns-prefetch" href="https://www.sprawlcalgary.com/"><link
+rel="preconnect" href="https://www.sprawlcalgary.com/" crossorigin><meta
+charset="utf-8"><meta
+name="viewport" content="width=device-width,minimum-scale=1"><link
+rel="apple-touch-icon" sizes="180x180" href="https://www.sprawlcalgary.com/img/site/apple-touch-icon.png?v=RyQQozzNYM"><link
+rel="icon" type="image/png" sizes="32x32" href="https://www.sprawlcalgary.com/img/site/favicon-32x32.png?v=RyQQozzNYM"><link
+rel="icon" type="image/png" sizes="16x16" href="https://www.sprawlcalgary.com/img/site/favicon-16x16.png?v=RyQQozzNYM"><link
+rel="manifest" href="https://www.sprawlcalgary.com/img/site/site.webmanifest?v=RyQQozzNYM"><link
+rel="mask-icon" href="https://www.sprawlcalgary.com/img/site/safari-pinned-tab.svg?v=RyQQozzNYM" color="#000000"><link
+rel="shortcut icon" href="https://www.sprawlcalgary.com/img/site/favicon.ico?v=RyQQozzNYM"><meta
+name="msapplication-TileColor" content="#000000"><meta
+name="msapplication-config" content="https://www.sprawlcalgary.com/img/site/browserconfig.xml?v=RyQQozzNYM"><meta
+name="theme-color" content="#ffffff"> <script>loadjs=function(){var l=function(){},c={},f={},u={};function s(e,n){if(e){var t=u[e];if(f[e]=n,t)for(;t.length;)t[0](e,n),t.splice(0,1)}}function o(e,n){e.call&&(e={success:e}),n.length?(e.error||l)(n):(e.success||l)(e)}function h(t,r,i,c){var s,o,e=document,n=i.async,f=(i.numRetries||0)+1,u=i.before||l,a=t.replace(/^(css|img)!/,"");c=c||0,/(^css!|\.css$)/.test(t)?(s=!0,(o=e.createElement("link")).rel="stylesheet",o.href=a):/(^img!|\.(png|gif|jpg|svg)$)/.test(t)?(o=e.createElement("img")).src=a:((o=e.createElement("script")).src=t,o.async=void 0===n||n),!(o.onload=o.onerror=o.onbeforeload=function(e){var n=e.type[0];if(s&&"hideFocus"in o)try{o.sheet.cssText.length||(n="e")}catch(e){n="e"}if("e"==n&&(c+=1)<f)return h(t,r,i,c);r(t,n,e.defaultPrevented)})!==u(t,o)&&e.head.appendChild(o)}function t(e,n,t){var r,i;if(n&&n.trim&&(r=n),i=(r?t:n)||{},r){if(r in c)throw"LoadJS";c[r]=!0}!function(e,r,n){var t,i,c=(e=e.push?e:[e]).length,s=c,o=[];for(t=function(e,n,t){if("e"==n&&o.push(e),"b"==n){if(!t)return;o.push(e)}--c||r(o)},i=0;i<s;i++)h(e[i],t,n)}(e,function(e){o(i,e),s(r,e)},i)}return t.ready=function(e,n){return function(e,t){e=e.push?e:[e];var n,r,i,c=[],s=e.length,o=s;for(n=function(e,n){n.length&&c.push(e),--o||t(c)};s--;)r=e[s],(i=f[r])?n(r,i):(u[r]=u[r]||[]).push(n)}(e,function(e){o(n,e)}),t},t.done=function(e){s(e,[])},t.reset=function(){c={},f={},u={}},t.isDefined=function(e){return e in c},t}();!function(e,t){"function"==typeof define&&define.amd?define(t):"object"==typeof exports?module.exports=t():e.Cookie=t()}(this,function(){"use strict";function e(t,n,o){return void 0===n?e.get(t):void(null===n?e.remove(t):e.set(t,n,o))}function t(e){return e.replace(/[.*+?^$|[\](){}\\-]/g,"\\$&")}function n(e){var t="";for(var n in e)if(e.hasOwnProperty(n)){if("expires"===n){var r=e[n];"object"!=typeof r&&(r+="number"==typeof r?"D":"",r=o(r)),e[n]=r.toUTCString()}if("secure"===n){if(!e[n])continue;t+=";"+n}t+=";"+n+"="+e[n]}return e.hasOwnProperty("path")||(t+=";path=/"),t}function o(e){var t=new Date,n=e.charAt(e.length-1),o=parseInt(e,10);switch(n){case"Y":t.setFullYear(t.getFullYear()+o);break;case"M":t.setMonth(t.getMonth()+o);break;case"D":t.setDate(t.getDate()+o);break;case"h":t.setHours(t.getHours()+o);break;case"m":t.setMinutes(t.getMinutes()+o);break;case"s":t.setSeconds(t.getSeconds()+o);break;default:t=new Date(e)}return t}return e.enabled=function(){var t,n="__test_key";return document.cookie=n+"=1",t=!!document.cookie,t&&e.remove(n),t},e.get=function(e,n){if("string"!=typeof e||!e)return null;e="(?:^|; )"+t(e)+"(?:=([^;]*?))?(?:;|$)";var o=new RegExp(e),r=o.exec(document.cookie);return null!==r?n?r[1]:decodeURIComponent(r[1]):null},e.getRaw=function(t){return e.get(t,!0)},e.set=function(e,t,o,r){o!==!0&&(r=o,o=!1),r=n(r?r:{});var u=e+"="+(o?t:encodeURIComponent(t))+r;document.cookie=u},e.setRaw=function(t,n,o){e.set(t,n,!0,o)},e.remove=function(t){e.set(t,"a",{expires:new Date})},e});</script>        <link rel="stylesheet" media="screen" href="https://www.sprawlcalgary.com/css/site.combined.min.css">
+                          <style>
+    
+  </style>
+        <link rel="preload" media="screen" href="https://www.sprawlcalgary.com/css/site.combined.min.css" as="style" onload="this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" media="screen" href="https://www.sprawlcalgary.com/css/site.combined.min.css"></noscript>
+        <style>.ed120__duotone:before{background-color:#00f586}.ed120__duotone:after{background-color:#f5006f}.ed123__duotone:before{background-color:#28f3ff}.ed123__duotone:after{background-color:#ff3428}.ed125__duotone:before{background-color:#e2fa00}.ed125__duotone:after{background-color:#1800fa}.ed127__duotone:before{background-color:#ff4500}.ed127__duotone:after{background-color:#00baff}.ed129__duotone:before{background-color:#ff317e}.ed129__duotone:after{background-color:#31ffb2}.ed1367__duotone:before{background-color:#00f586}.ed1367__duotone:after{background-color:#f5006f}.ed1713__duotone:before{background-color:#28f3ff}.ed1713__duotone:after{background-color:#ff3428}.ed1937__duotone:before{background-color:#ff317e}.ed1937__duotone:after{background-color:#31ffb2}.ed2488__duotone:before{background-color:#ff4500}.ed2488__duotone:after{background-color:#00baff}.ed3083__duotone:before{background-color:#e2fa00}.ed3083__duotone:after{background-color:#1800fa}.ed38389__duotone:before{background-color:#00f586}.ed38389__duotone:after{background-color:#f5006f}.ed55652__duotone:before{background-color:#ff317e}.ed55652__duotone:after{background-color:#31ffb2}.ed92225__duotone:before{background-color:#e2fa00}.ed92225__duotone:after{background-color:#1800fa}.ed116398__duotone:before{background-color:#ff4500}.ed116398__duotone:after{background-color:#00baff}.ed116450__duotone:before{background-color:#00f586}.ed116450__duotone:after{background-color:#f5006f}.ed184787__duotone:before{background-color:#ff317e}.ed184787__duotone:after{background-color:#31ffb2}.ed212807__duotone:before{background-color:#28f3ff}.ed212807__duotone:after{background-color:#ff3428}.ed262117__duotone:before{background-color:#e2fa00}.ed262117__duotone:after{background-color:#1800fa}.ed296185__duotone:before{background-color:#00f586}.ed296185__duotone:after{background-color:#f5006f}.ed312480__duotone:before{background-color:#ff317e}.ed312480__duotone:after{background-color:#31ffb2}.ed430741__duotone:before{background-color:#00f586}.ed430741__duotone:after{background-color:#f5006f}.ed765954__duotone:before{background-color:#00f586}.ed765954__duotone:after{background-color:#f5006f}</style><link rel="stylesheet" media="print" href="https://www.sprawlcalgary.com/css/print.css" />
+
+        <script>
+            !function(e){"use strict";var n=function(n,t,o){function i(e){return a.body?e():void setTimeout(function(){i(e)})}function r(){l.addEventListener&&l.removeEventListener("load",r),l.media=o||"all"}var d,a=e.document,l=a.createElement("link");if(t)d=t;else{var s=(a.body||a.getElementsByTagName("head")[0]).childNodes;d=s[s.length-1]}var f=a.styleSheets;l.rel="stylesheet",l.href=n,l.media="only x",i(function(){d.parentNode.insertBefore(l,t?d:d.nextSibling)});var u=function(e){for(var n=l.href,t=f.length;t--;)if(f[t].href===n)return e();setTimeout(function(){u(e)})};return l.addEventListener&&l.addEventListener("load",r),l.onloadcssdefined=u,u(r),l};"undefined"!=typeof exports?exports.loadCSS=n:e.loadCSS=n}("undefined"!=typeof global?global:this);
+            !function(t){if(t.loadCSS){var e=loadCSS.relpreload={};if(e.support=function(){try{return t.document.createElement("link").relList.supports("preload")}catch(e){return!1}},e.poly=function(){for(var e=t.document.getElementsByTagName("link"),r=0;r<e.length;r++){var n=e[r];"preload"===n.rel&&"style"===n.getAttribute("as")&&(t.loadCSS(n.href,n,n.getAttribute("media")),n.rel=null)}},!e.support()){e.poly();var r=t.setInterval(e.poly,300);t.addEventListener&&t.addEventListener("load",function(){e.poly(),t.clearInterval(r)}),t.attachEvent&&t.attachEvent("onload",function(){t.clearInterval(r)})}}}(this);
+        </script><script>var testImg=document.createElement("img");if(!("srcset"in testImg)||!("sizes"in testImg)){document.createElement("picture");var s=document.createElement("script");s.setAttribute("src","https://www.sprawlcalgary.com/js/picturefill.min.js");if("async"in s)
+s.setAttribute("async",true);document.head.appendChild(s);}</script> <style>@font-face{font-family:'gt_walsheimbold';src:url('https://www.sprawlcalgary.com/fonts/gt-walsheim-bold-webfont.woff2') format('woff2'),url('https://www.sprawlcalgary.com/fonts/gt-walsheim-bold-webfont.woff') format('woff');font-weight:400;font-style:normal}@font-face{font-family:'gt_walsheimitalic';src:url('https://www.sprawlcalgary.com/fonts/gt-walsheim-regular-oblique-webfont.woff2') format('woff2'),url('https://www.sprawlcalgary.com/fonts/gt-walsheim-regular-oblique-webfont.woff') format('woff');font-weight:400;font-style:normal}@font-face{font-family:'gt_walsheimregular';src:url('https://www.sprawlcalgary.com/fonts/gt-walsheim-regular-webfont.woff2') format('woff2'),url('https://www.sprawlcalgary.com/fonts/gt-walsheim-regular-webfont.woff') format('woff');font-weight:400;font-style:normal}@font-face{font-family:'untitled_sansmedium';src:url('https://www.sprawlcalgary.com/fonts/untitledsansweb-medium-webfont.woff2') format('woff2'),url('https://www.sprawlcalgary.com/fonts/untitledsansweb-medium-webfont.woff') format('woff');font-weight:400;font-style:normal}@font-face{font-family:'copyrnotlicensedfordesktopuse';src:url('https://www.sprawlcalgary.com/fonts/untitledsansweb-regular-webfont.woff2') format('woff2'),url('https://www.sprawlcalgary.com/fonts/untitledsansweb-regular-webfont.woff') format('woff');font-weight:400;font-style:normal}@font-face{font-family:'font-sprawl';src:url('https://www.sprawlcalgary.com/fonts/font-sprawl.eot?1');src:url('https://www.sprawlcalgary.com/fonts/font-sprawl.eot?1#iefix') format('embedded-opentype'),url('https://www.sprawlcalgary.com/fonts/font-sprawl.woff2?1') format('woff2'),url('https://www.sprawlcalgary.com/fonts/font-sprawl.woff?1') format('woff'),url('https://www.sprawlcalgary.com/fonts/font-sprawl.ttf?1') format('truetype'),url('https://www.sprawlcalgary.com/fonts/font-sprawl.svg?1#font-sprawl') format('svg');font-weight:400;font-style:normal}[class^=icon-]:before,[class*=" icon-"]:before{font-family:"font-sprawl";font-style:normal;font-weight:400;speak:none;display:inline-block;text-decoration:inherit;width:1em;text-align:center;font-variant:normal;text-transform:none;line-height:1em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}</style><!--# if expr="$HTTP_COOKIE=/fonts\-loaded\=1/" -->
+<!--# else -->
+        <script>
+            !function(){"use strict";function t(t){l.push(t),1==l.length&&f()}function e(){for(;l.length;)l[0](),l.shift()}function n(t){this.a=u,this.b=void 0,this.f=[];var e=this;try{t(function(t){r(e,t)},function(t){a(e,t)})}catch(n){a(e,n)}}function o(t){return new n(function(e,n){n(t)})}function i(t){return new n(function(e){e(t)})}function r(t,e){if(t.a==u){if(e==t)throw new TypeError;var n=!1;try{var o=e&&e.then;if(null!=e&&"object"==typeof e&&"function"==typeof o)return void o.call(e,function(e){n||r(t,e),n=!0},function(e){n||a(t,e),n=!0})}catch(i){return void(n||a(t,i))}t.a=0,t.b=e,c(t)}}function a(t,e){if(t.a==u){if(e==t)throw new TypeError;t.a=1,t.b=e,c(t)}}function c(e){t(function(){if(e.a!=u)for(;e.f.length;){var t=e.f.shift(),n=t[0],o=t[1],i=t[2],t=t[3];try{0==e.a?i("function"==typeof n?n.call(void 0,e.b):e.b):1==e.a&&("function"==typeof o?i(o.call(void 0,e.b)):t(e.b))}catch(r){t(r)}}})}function s(t){return new n(function(e,n){function o(n){return function(o){a[n]=o,r+=1,r==t.length&&e(a)}}var r=0,a=[];0==t.length&&e(a);for(var c=0;c<t.length;c+=1)i(t[c]).c(o(c),n)})}function d(t){return new n(function(e,n){for(var o=0;o<t.length;o+=1)i(t[o]).c(e,n)})}var f,l=[];f=function(){setTimeout(e)};var u=2;n.prototype.g=function(t){return this.c(void 0,t)},n.prototype.c=function(t,e){var o=this;return new n(function(n,i){o.f.push([t,e,n,i]),c(o)})},window.Promise||(window.Promise=n,window.Promise.resolve=i,window.Promise.reject=o,window.Promise.race=d,window.Promise.all=s,window.Promise.prototype.then=n.prototype.c,window.Promise.prototype["catch"]=n.prototype.g)}(),function(){function t(t,e){document.addEventListener?t.addEventListener("scroll",e,!1):t.attachEvent("scroll",e)}function e(t){document.body?t():document.addEventListener?document.addEventListener("DOMContentLoaded",function e(){document.removeEventListener("DOMContentLoaded",e),t()}):document.attachEvent("onreadystatechange",function n(){"interactive"!=document.readyState&&"complete"!=document.readyState||(document.detachEvent("onreadystatechange",n),t())})}function n(t){this.a=document.createElement("div"),this.a.setAttribute("aria-hidden","true"),this.a.appendChild(document.createTextNode(t)),this.b=document.createElement("span"),this.c=document.createElement("span"),this.h=document.createElement("span"),this.f=document.createElement("span"),this.g=-1,this.b.style.cssText="max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;",this.c.style.cssText="max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;",this.f.style.cssText="max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;",this.h.style.cssText="display:inline-block;width:200%;height:200%;font-size:16px;max-width:none;",this.b.appendChild(this.h),this.c.appendChild(this.f),this.a.appendChild(this.b),this.a.appendChild(this.c)}function o(t,e){t.a.style.cssText="max-width:none;min-width:20px;min-height:20px;display:inline-block;overflow:hidden;position:absolute;width:auto;margin:0;padding:0;top:-999px;white-space:nowrap;font-synthesis:none;font:"+e+";"}function i(t){var e=t.a.offsetWidth,n=e+100;return t.f.style.width=n+"px",t.c.scrollLeft=n,t.b.scrollLeft=t.b.scrollWidth+100,t.g!==e&&(t.g=e,!0)}function r(e,n){function o(){var t=r;i(t)&&t.a.parentNode&&n(t.g)}var r=e;t(e.b,o),t(e.c,o),i(e)}function a(t,e){var n=e||{};this.family=t,this.style=n.style||"normal",this.weight=n.weight||"normal",this.stretch=n.stretch||"normal"}function c(){if(null===u)if(s()&&/Apple/.test(window.navigator.vendor)){var t=/AppleWebKit\/([0-9]+)(?:\.([0-9]+))(?:\.([0-9]+))/.exec(window.navigator.userAgent);u=!!t&&603>parseInt(t[1],10)}else u=!1;return u}function s(){return null===p&&(p=!!document.fonts),p}function d(){if(null===h){var t=document.createElement("div");try{t.style.font="condensed 100px sans-serif"}catch(e){}h=""!==t.style.font}return h}function f(t,e){return[t.style,t.weight,d()?t.stretch:"","100px",e].join(" ")}var l=null,u=null,h=null,p=null;a.prototype.load=function(t,i){var a=this,d=t||"BESbswy",u=0,h=i||3e3,p=(new Date).getTime();return new Promise(function(t,i){if(s()&&!c()){var m=new Promise(function(t,e){function n(){(new Date).getTime()-p>=h?e():document.fonts.load(f(a,'"'+a.family+'"'),d).then(function(e){1<=e.length?t():setTimeout(n,25)},function(){e()})}n()}),w=new Promise(function(t,e){u=setTimeout(e,h)});Promise.race([w,m]).then(function(){clearTimeout(u),t(a)},function(){i(a)})}else e(function(){function e(){var e;(e=-1!=v&&-1!=y||-1!=v&&-1!=g||-1!=y&&-1!=g)&&((e=v!=y&&v!=g&&y!=g)||(null===l&&(e=/AppleWebKit\/([0-9]+)(?:\.([0-9]+))/.exec(window.navigator.userAgent),l=!!e&&(536>parseInt(e[1],10)||536===parseInt(e[1],10)&&11>=parseInt(e[2],10))),e=l&&(v==b&&y==b&&g==b||v==x&&y==x&&g==x||v==E&&y==E&&g==E)),e=!e),e&&(T.parentNode&&T.parentNode.removeChild(T),clearTimeout(u),t(a))}function c(){if((new Date).getTime()-p>=h)T.parentNode&&T.parentNode.removeChild(T),i(a);else{var t=document.hidden;!0!==t&&void 0!==t||(v=s.a.offsetWidth,y=m.a.offsetWidth,g=w.a.offsetWidth,e()),u=setTimeout(c,50)}}var s=new n(d),m=new n(d),w=new n(d),v=-1,y=-1,g=-1,b=-1,x=-1,E=-1,T=document.createElement("div");T.dir="ltr",o(s,f(a,"sans-serif")),o(m,f(a,"serif")),o(w,f(a,"monospace")),T.appendChild(s.a),T.appendChild(m.a),T.appendChild(w.a),document.body.appendChild(T),b=s.a.offsetWidth,x=m.a.offsetWidth,E=w.a.offsetWidth,c(),r(s,function(t){v=t,e()}),o(s,f(a,'"'+a.family+'",sans-serif')),r(m,function(t){y=t,e()}),o(m,f(a,'"'+a.family+'",serif')),r(w,function(t){g=t,e()}),o(w,f(a,'"'+a.family+'",monospace'))})})},"object"==typeof module?module.exports=a:(window.FontFaceObserver=a,window.FontFaceObserver.prototype.load=a.prototype.load)}();
+            if(document.documentElement.className.indexOf("fonts-loaded")<0){var fontello=new FontFaceObserver("fontello",{}),GTRegular=new FontFaceObserver("gt-walsheim-regular-webfont",{weight:400});Promise.all([GTRegular.load()]).then(function(){console.log("Fonts loaded..."),document.documentElement.className+=" fonts-loaded",Cookie.set("fonts-loaded",1,{expires:"7D",secure:!0})})["catch"](function(e){console.log("ERROR:",e)})}
+        </script>
+<!--# endif --><script type="text/javascript">var assetsBaseUrl="https://www.sprawlcalgary.com/";var retina=window.devicePixelRatio>1;</script>  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7NTVBE1E9N"></script> <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-7NTVBE1E9N');</script> <title>See how Calgary city council voted on the budget for 2027 - 2030 | The Sprawl</title><meta name="generator" content="SEOmatic">
+<meta name="description" content="Police, transit, urban sprawl—and more.">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="robots" content="all">
+<meta content="sprawlalberta" property="fb:profile_id">
+<meta content="en_US" property="og:locale">
+<meta content="The Sprawl" property="og:site_name">
+<meta content="website" property="og:type">
+<meta content="https://www.sprawlcalgary.com/city-council-budget-2027-2030" property="og:url">
+<meta content="See how Calgary city council voted on the budget for 2027 - 2030 | The Sprawl" property="og:title">
+<meta content="Police, transit, urban sprawl—and more." property="og:description">
+<meta content="https://www.sprawlcalgary.com/assets/images/CandidateTracker-Green.png" property="og:image">
+<meta content="1059" property="og:image:width">
+<meta content="630" property="og:image:height">
+<meta content="See how Calgary city council voted on the budget for 2027 - 2030" property="og:image:alt">
+<meta content="https://www.instagram.com/sprawl_alberta/" property="og:see_also">
+<meta content="https://www.youtube.com/channel/UCkmyqSA9P7uSWIvkYa28szw" property="og:see_also">
+<meta content="https://www.facebook.com/sprawlalberta" property="og:see_also">
+<meta content="https://twitter.com/sprawlalberta" property="og:see_also">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sprawlalberta">
+<meta name="twitter:creator" content="@sprawlalberta">
+<meta name="twitter:title" content="See how Calgary city council voted on the budget for 2027 - 2030 | The Sprawl">
+<meta name="twitter:description" content="Police, transit, urban sprawl—and more.">
+<meta name="twitter:image" content="https://www.sprawlcalgary.com/assets/images/CandidateTracker-Green.png">
+<meta name="twitter:image:width" content="1059">
+<meta name="twitter:image:height" content="630">
+<meta name="twitter:image:alt" content="See how Calgary city council voted on the budget for 2027 - 2030">
+<link href="https://www.sprawlcalgary.com/city-council-budget-2027-2030" rel="canonical">
+<link href="https://www.sprawlcalgary.com/" rel="home">
+<link type="text/plain" href="https://www.sprawlcalgary.com/humans.txt" rel="author"></head><body
+class="text-base font-untitled bg-grey-lightest template-storyDetail"><div
+id="search-wrapper" style="background-color: rgba(0,245,134,0.9)">
+<a
+href="javascript:void(0)" onclick="closeSearch()" class="close"><i
+class="icon-close"></i></a><div
+id="search-content"><form
+role="search" id="searchform" action="https://www.sprawlcalgary.com/search-results">
+<label
+for="query">Search The Sprawl...</label>
+<input
+type="search" name="query" id="search-input"></form></div></div><div
+id="page-container"><header
+id="header" class="header" v-bind:class="classes"><div
+class="siteHeader bg-black highlight" ref="header"><div
+class="siteHeader__inner padding-h flex justify-between items-center"><h1 class="siteHeader__logo flex items-center">
+<a
+href="https://www.sprawlcalgary.com/" class="highlight flex items-center">
+<i
+class="icon-logo-icon"></i>
+<i
+class="icon-logo-text"></i><div
+class="hidden">The Sprawl</div>
+</a></h1><div
+class="flex justify-between items-center"><h2 class="siteHeader__tagline">Slow news for curious Calgarians.</h2>
+<a
+href="https://sprawlcalgary.fundjournalism.org/donate/" class="siteHeader__btn btn highlight-btn" target="">Support our work!</a></div></div></div><div
+class="spacer"></div><div
+class="navWrapper" ref="nav"><nav
+id="nav" class="nav relative hidden sm:block"><ul
+class="nav__inner padding-h flex justify-between"><li
+class="nav__item     ">
+<a
+href="https://www.sprawlcalgary.com/stories" target="" >Stories</a></li><li
+class="nav__item     ">
+<a
+href="https://www.sprawlcalgary.com/sprawlcast" target="" >Sprawlcast</a></li><li
+class="nav__item     ">
+<a
+href="https://www.sprawlcalgary.com/comics" target="" >Comics</a></li><li
+class="nav__item     ">
+<a
+href="https://www.sprawlcalgary.com/newsletter" target="" >Newsletter</a></li><li
+class="nav__item     ">
+<a
+href="https://www.sprawlcalgary.com/pop-up-press" target="" >Pop-Up Press</a></li><li
+class="nav__item     ">
+<a
+href="https://sprawlcalgary.fundjournalism.org/donate/" target="_blank" >Donate</a></li><li
+class="nav__item relative">
+<dropdown
+v-cloak v-on:dropdownopened="scrollToStuck">
+<a
+href="#" slot="trigger">About <i
+class="icon-down-open-big"></i></a><div
+slot="content" class="padding-h flex flex-col">
+<a
+href="https://www.sprawlcalgary.com/about-us" target="" class="padding-b">About Us</a>
+<a
+href="https://www.sprawlcalgary.com/membership-faq" target="" class="padding-b">Member FAQ</a>
+<a
+href="https://www.sprawlcalgary.com/our-model" target="" class="padding-b">Our Model</a>
+<a
+href="https://www.sprawlcalgary.com/policies" target="" class="padding-b">Our Policies</a>
+<a
+href="https://www.sprawlcalgary.com/manifesto" target="" class="padding-b">Our Manifesto</a>
+<a
+href="https://www.sprawlcalgary.com/contact" target="">Contact</a></div>
+</dropdown></li><li
+class="nav__item nav__item--search">
+<a
+href="javascript:void(0)" onclick="openSearch()"><i
+class="icon-search"></i></a></li></ul></nav><nav
+id="mobileNav" class="nav nav--mobile relative sm:hidden padding-h"><ul
+class="nav__inner contain flex justify-between items-center"><li
+class="nav__item nav__item--menu">
+<dropdown
+v-cloak v-on:dropdownopened="scrollToStuck">
+<a
+href="#" slot="trigger" slot-scope="props">${props.active ? 'Close' : 'Menu'}</a><div
+slot="content" class="contain flex justify-between items-end padding-h"><ul
+class="flex flex-col contain w-full padding-h"><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/stories" target="" >Stories</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/sprawlcast" target="" >Sprawlcast</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/comics" target="" >Comics</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/newsletter" target="" >Newsletter</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/pop-up-press" target="" >Pop-Up Press</a></li><li
+class="nav__item">
+<a
+href="https://sprawlcalgary.fundjournalism.org/donate/" target="_blank" >Donate</a></li><li
+class="nav__item">
+<accordion
+v-cloak><div
+slot="header">About</div><ul
+class="flex flex-col w-full"><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/about-us" target="">About Us</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/membership-faq" target="">Member FAQ</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/our-model" target="">Our Model</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/policies" target="">Our Policies</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/manifesto" target="">Our Manifesto</a></li><li
+class="nav__item">
+<a
+href="https://www.sprawlcalgary.com/contact" target="">Contact</a></li></ul>
+</accordion></li></ul></div>
+</dropdown></li><li
+class="nav__item nav__item--search">
+<a
+href="javascript:void(0)" onclick="openSearch()"><i
+class="icon-search"></i></a></li></ul></nav></div></header><div
+id="content-container" class="bg-grey-lightest relative"><div
+class="backgroundStripes contain"></div><main
+class="relative"><div
+class="mainContent"><article
+class="storyDetail"><div
+class="storyDetailHero"><div
+class="storyDetailHero__img relative"><figure><div
+data-responsive-background-image style="padding-bottom: 59.5%">
+<img
+src="/imager/images/687286/CandidateTracker-Green_44a44672a6dcc63232cb51d6bbca7cb6_fbf21108a28b9dc81ac5453960a870e1.png" srcset="/imager/images/687286/CandidateTracker-Green_44a44672a6dcc63232cb51d6bbca7cb6_fbf21108a28b9dc81ac5453960a870e1.png 2500w, /imager/images/687286/CandidateTracker-Green_44a44672a6dcc63232cb51d6bbca7cb6_cd060b59e453017f86c4f7b86567cb5e.png 1200w, /imager/images/687286/CandidateTracker-Green_44a44672a6dcc63232cb51d6bbca7cb6_780b8bd79eae065ecc14349118d112c1.png 800w, /imager/images/687286/CandidateTracker-Green_44a44672a6dcc63232cb51d6bbca7cb6_17c282723aab35be58bc3c25818a683b.png 400w" sizes="100vw"></div></figure></div><div
+class="storyDetailHero__contentWrapper contain lanes"><div
+class="lanes__gutter"></div><div
+class="lanes__content"><div
+class="storyDetailHero__content padding"><h1 class="storyDetailHero__heading"  id="storyHeader">See how Calgary city council voted on the budget for 2027 — 2030</h1><h2 class="storyDetailHero__subheading">Police, transit, urban sprawl — and&nbsp;more.</h2><div
+class="storyDetailHero__border"></div><div
+class="storyDetail__info"><div
+class="storyDetail__meta"><div
+class="storyDetail__author">
+<a
+href="https://www.sprawlcalgary.com/about-us/jeremy-klaszus_135">Jeremy Klaszus</a></div>
+<time
+class="storyDetail__date" datetime="2026-12-10">
+• December 10 2026
+</time></div></div></div></div></div></div><div
+class="storyDetail__share storyDetail__share--vertical" id="storyShare">
+<a
+href="https://bsky.app/intent/compose?text=See how Calgary city council voted on the budget for 2027 - 2030%20(https://www.sprawlcalgary.com/city-council-budget-2027-2030)" target="_blank" class="highlight-hover">
+<img
+src="https://www.sprawlcalgary.com//assets/images/bluesky.svg" alt="BlueSky" width="24" height="24">
+</a>
+<a
+href="mailto:?Subject=&quot;See how Calgary city council voted on the budget for 2027 - 2030&quot; | The Sprawl&amp;Body=&quot;See how Calgary city council voted on the budget for 2027 - 2030&quot; by The Sprawl: https://www.sprawlcalgary.com/city-council-budget-2027-2030" class="highlight-hover">
+<i
+class="icon-mail"></i>
+</a></div><div
+class="storyDetail__content pageContent"><div
+class="mixedContent"><div
+class="mixedContent__block mixedContent__block--richText gutters-b"><div
+class="richText contain padding-h"><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Calgary city council has approved the budget for the next four years, and&nbsp;<i>The Sprawl</i> has been tracking key amendments so you can see who voted how.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Deliberations started November 23 and stretched nearly three weeks (see our previous story:&nbsp;</span><a
+href="https://www.sprawlcalgary.com/budget-marathon-calgary-city-council" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><u>Welcome to Calgary city council’s permameeting</u></span></a><span
+style="background-color:transparent;color:#000000;">).The budget narrowly passed 8-7 late on December 10. Here's how council voted on the final amended budget.<br><br>FOR: Jeromy Farkas, Andrew Yule, DJ Kelly, Raj Dhaliwal, John Pantazopoulos, Myke Atkinson, Nathaniel Schmidt, Harrison Clark<br><br>AGAINST: Kim Tyers, Jennifer Wyness, Andre Chabot, Rob Ward, Mike Jamieson, Dan McLean, Landon Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The original budget, which city hall described as a much-needed “generational investment” in infrastructure, proposed a municipal tax increase of 15% for 2027. Council got that down to 12.86% after making 120+ amendments, but the tax rates for 2028 - 2030 all went up. (See the tax tracker at the bottom of this page.)</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><i>The Sprawl’s</i> budget tracker contains three features:</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--ul order-1 lanes__content"><ul><li
+class="ck-list-marker-color" style="--ck-content-list-marker-color:#000000;" data-list-item-id="e0e1c03dcaa4a9dc61a792cf8300bcdb7" dir="ltr" aria-level="1"><span
+style="background-color:transparent;color:#000000;"><strong>Amendment summaries.</strong> This shows key council amendments, who made them, what they’re about and who voted how.</span></li><li
+class="ck-list-marker-color" style="--ck-content-list-marker-color:#000000;" data-list-item-id="ef747843db3a20777b86b704e51a90545" dir="ltr" aria-level="1"><span
+style="background-color:transparent;color:#000000;"><strong>Video of debates.&nbsp;</strong>For each listed amendment, we include a YouTube link that will take you directly to the council debate for that item.</span></li><li
+class="ck-list-marker-color" style="--ck-content-list-marker-color:#000000;" data-list-item-id="ef2ba9ce8395cdf760bb13adc8b3acff8" dir="ltr" aria-level="1"><span
+style="background-color:transparent;color:#000000;"><strong>Tax tracker</strong>. This shows how much the proposed municipal property tax increase changed after each day of amendments. You can find this at the bottom of this page.</span></li></ul></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">What follows is a select list of amendments. We are still updating this list—there were a lot of amendments!—so check back for more. And if you value <i>The Sprawl’s</i> coverage of the budget and other municipal issues in Calgary, </span><a
+href="https://sprawlcalgary.fundjournalism.org/donate/"><span
+style="background-color:transparent;color:#000000;">please support our independent journalism</span></a>!</p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2>HOUSING</h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Atkinson: Defer 4 new suburban communities into the next budget cycle</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Monday, December 7, 2:57 p.m. (</strong></span><a
+href="https://www.youtube.com/live/1J_vj6eDP-Q?si=1WB-G_BK0R0Majqg&amp;t=6417" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)<br>APPROVED 8 - 7</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">In a blow to the suburban development industry—and, some councillors argued, housing affordability—council narrowly decided to hit the brakes on urban sprawl. “What we don't want to be doing to future generations is what is being done to us now,” said Councillor Myke Atkinson, noting that Calgary already has 39 communities in the works on the outskirts, along with seven to nine years of serviced land supply.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The four communities, now deferred until at least 2031, are expected to add 18,000+ homes to the city’s housing supply, eventually contributing $43M in annual property tax revenue at full buildout. But admin estimated this buildout would take between 15 and 20 years. While 91% of the initial infrastructure required in this budget cycle would have been funded by developer offsite levies, with only 9% tax-supported ($25M), Atkinson emphasized the future costs: “The big bill comes due in the next four-year cycle.” Admin has said these communities will cost hundreds of millions in future budget cycles.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“If you start putting roadblocks in the way of this, it will affect affordability,” warned Councillor Mike Jamieson. Councillor Jennifer Wyness agreed: “If you create policy limitations in the marketplace, you turn into Toronto and Vancouver housing prices. That's great for everyone who owns a house right now, but bad for affordability of the next generation.” Councillor Kim Tyers added: “I think this whole debate has really just become ideological, and it's getting quite short-sighted.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“This is not ideology,” said Councillor Nathaniel Schmidt. “It’s practicality... The real ideological part, surprisingly, is saying we always have to say yes to this every time, while we say no almost every time to other forms of growth that we know happen immediately and have immediate benefit.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Tyers, Wyness, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Ward: Cut remaining $10M from affordable housing land fund&nbsp;</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>ORIGINALLY APPROVED 8 - 7<br>Wednesday, December 9, 2:47 p.m. (</strong></span><a
+href="https://www.youtube.com/live/gQy6WIBzBJ8?si=zjDDBI_ZEcWrcj_W&amp;t=5747"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR THE CUT: Farkas, Tyers, Wyness, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST THE CUT: Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Mayor Farkas originally supported this cut but asked for a reconsideration vote the next day. Council re-did the vote and this time Farkas voted against the cut, sparing the fund.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>DEFEATED 8 - 7<br>Thursday, December 10, 3:49 p.m. (video to come)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR THE CUT: Tyers, Wyness, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST THE CUT: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This is a Gondek-era fund for purchasing land for non-market and mixed-market affordable housing projects. The proposed budget originally cut this $20M-a-year fund in half to $10M. Council, with Mayor Farkas’s support, cut the remaining $10M. “I'm a strong believer that we, as a municipal government, need to focus on permitting and basically allowing land to be purchased and moved,” said Councillor Rob Ward.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">City hall created the fund in 2024. Since then, city hall has used it to buy 10 sites, “enabling just over 1,150 homes for Calgarians,” chief housing officer Reid Hendry told council. (Five more sites are pending, he said.) The housing office spent $350K from the fund in 2024, $8.8M in 2025 and is on track for $31M in 2026, Hendry said. “And so we have been ramping up.”&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The fund has also been used to prepare city land for selling to non-market housing providers. “If this fund didn't exist, we would not have those dollars available to unlock the land,” said Hendry.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This amendment means unspent dollars from the fund, except for “binding obligations,” will be returned to their original city sources.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">City real estate director Campbell Berry told council that city hall has been combing its own land inventory in recent years for appropriate locations for non-market housing, but is running out of options. “We have shaken the tree to find sites,” said Berry. “That's starting to dry up. We just don't have the shovel-ready sites because the sites are being used for other purposes.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Councillor Andrew Yule argued against the cut. “We are targeting non-market housing,” he said. “That’s what we need in this city and this is the fund that helps us get there.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Councillor Nathaniel Schmidt noted that hours earlier, Mayor Farkas spoke to the Chamber of Commerce of the importance of affordable housing. “What you said at the Chamber lunch… was quite powerful around the role that affordable housing plays in making Calgary a safer, better city for everybody,” said Schmidt. “We've already held the CHO [chief housing office] accountable with some significant reductions, and I think reducing it further means we won't achieve those goals.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The chief housing office’s operating budget jumped from $36M in 2025 to $48M in 2026, but is set to decrease to $43M in 2027 before going down to $34M from 2028 onward in the proposed budget.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“I'm very dubious about spending municipal taxpayer money on purchasing land when we already own so much land as it exists,” Farkas told reporters after the original vote. “We've had huge boosts to our chief housing office, and I want to make sure that it's actually delivering housing for Calgarians and not just empire-building within the City of Calgary administration.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Johnston: Cut $18M for Indigenous housing projects</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>DEFEATED 11 - 4<br>Wednesday, December 9, 1:58 p.m. (</strong></span><a
+href="https://www.youtube.com/live/gQy6WIBzBJ8?si=WAB49kXk9H4FD0Mb&amp;t=2773"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">In August 2025, the city launched Maa’too’maa’taapii Aoko’iyii’piaya, a program specifically for Indigenous-led housing projects. Elders gave the program its Blackfoot name, which means “Indigenous housing.”&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">During the budget public hearing, Elder Jackie Bromley called on council to keep its commitment. “The Indigenous housing program… was built on ceremony,” said Bromley. “We came together in a pipe ceremony to honor the commitment we were making to one another.” In March, the city announced $33M for 24 Indigenous-led projects that are expected to provide up to 379 units. “We are finally seeing housing built for Indigenous people by Indigenous people,” said Bromley.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“It's not a core service of the city,” Johnston said. “Outside of that, we should allow the province to take over our housing. They have the resources and the expertise of an already-established ministry. Whereas we're trying to build it from the ground up... I think we should let them do it, and we should focus on roads and safety.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Mayor Farkas argued against the cut. “This one's a bit deeper than contract or boardrooms or city council,” he said. “We made this sacred commitment as part of the smudge, and I believe as a council, it’s incredibly critical for us to follow up on the commitment that was made.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR THE CUT: Chabot, Ward, Jamieson, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST THE CUT: Farkas, Tyers, Wyness, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark, McLean</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Ward: Cut downtown office conversion program to save $113.8M</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Friday, December 4, 4:43 p.m. (</strong></span><a
+href="https://www.youtube.com/live/8xBHmooZQA4?si=4vNadwEl-qtiu94V&amp;t=4435" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)<br>DEFEATED 6 - 9</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Launched in 2021, this program subsidizes building owners and developers to convert office space into housing. This amendment would have cut the program’s $67.8M budget for 2028, along with $38.8M in other unspent budget plus $7.5M for the Barron Building conversion. This money would have gone back into city reserves. “I feel the program has run its course... It almost worked too well because now we’re oversupplied downtown,” said Ward, adding that Calgarians paying higher taxes shouldn’t be “asked to subsidize the next private project.” Councillor Mike Jamieson called it “corporate welfare.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">So far eight projects have been completed under the program, which Jyoti Gondek championed as mayor. All are purpose-built rentals. “Mayors across the country call me and ask how we are doing this because we have finally hit cruising altitude on this program,” said Mayor Farkas. “It’s working. We've achieved momentum.”&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Councillor Andre Chabot echoed this. “Go up to Edmonton and see how much social disorder there is up there because of how empty the downtown core is,” he said. “Other places across the country, including Quebec City and Montreal—same thing. They are very envious of what we’ve done here. While I'm not supportive of doing this in perpetuity, I think it warrants supporting it for at least one more injection.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Tyers, Wyness, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark, Chabot</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">PUBLIC SAFETY</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Yule: Cut $28M from police budget and boost fire budget by $25.1M&nbsp;</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Friday, December 4, 7:47 p.m. (</strong></span><a
+href="https://www.youtube.com/live/8xBHmooZQA4?si=mf5l2iZNHJxpcGVF&amp;t=15519" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This would have cut the police operating budget, which is set to increase by $123M, by $28M.&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The provincial government’s 2025 photo radar ban left a $28M revenue hole in the police budget. So far city hall has been making up the difference. Councillor Andrew Yule proposed putting most of that sum into fire services instead, with the difference being used to offset the property tax increase.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“This is yet another burden the province has shifted to our city,” said Yule, adding that the fire department is stretched thin. “We have too many temporary stations and we are far behind on catching up in some of these growth areas that we're building out.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The police warned that the amendment would have a “monumental” impact. “What will happen with the $28M cut?” said Amtul Siddiqui, chair of the Calgary Police Commission. “Fewer frontline officers. Response times will increase.” Police said the cut would affect 151 jobs (cops and civilians).</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The budget includes an increase of $43M for the fire department, down from an initial department request of $68 million. “We can make do with the $43M, but it's going to leave us with a problem in terms of probably declining response times,” fire chief Steve Dongworth told council. But he added: “In 50 years of being in the professional fire service, I've never felt so uncomfortable to be pitted against another public safety agency that I have the greatest admiration and respect for.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Council debate got heated. “This is extremely disrespectful to our emergency services,” said Councillor Rob Ward. “This is sick. We're pitting them against each other. I almost want to walk out of here. This is gross.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“I will admit that's not my reading of it,” said Councillor DJ Kelly. “I read each of these three things as three separate things that happen to be part of the same amendment... If the province would like to continue to fund this, I am absolutely happy for them to fund it, but how long do we carry that bag for? That's a question that I think needs to be put to the provincial government.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">As debate went late into Friday night, council struggled to make heads or tails of an amendment to Yule’s amendment by Councillor John Pantazopoulos. Eventually Farkas suggested delaying the entire item until after the weekend, in part to allow police chief Katie McLellan and Dongworth to be present in chambers. “We'll come back to this fresh on Monday,” said Farkas.&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Council opposed this. “Now that we're all the way down the road... and it looks like everything's going to fail, I’d like to finish,” said Councillor Dan McLean. “We're all going to kill this ridiculous idea. Let’s go.” CPS finance executive director Jyot Bhatia told council that “on behalf of the chief, she has mentioned to us... to get this done tonight.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Pantazopoulos: Postpone Yule amendment to Monday<br>DEFEATED 9 - 6</strong><br>FOR: Farkas, Wyness, Yule, Pantazopoulos, Atkinson, Schmidt<br>AGAINST: Tyers, Kelly, Dhaliwal, Clark, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Ward then moved to close any further debate on Yule’s amendment. “We’re lost, I’m sorry... I'll do a motion to just call the question,” said Ward. This meant no more council members could speak, including Yule, who normally would be allowed to address other councillors’ arguments in his close.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Ward: Close debate on Yule’s amendment<br>APPROVED 8 - 7</strong><br>FOR: Tyers, Wyness, Clark, Chabot, Jamieson, Ward, McLean, Johnston<br>AGAINST: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Council then voted separately on each part of Yule’s amendment.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Yule: Reduce police operating budget by $28M<br>DEFEATED 11 - 4</strong><br>FOR: Yule, Kelly, Atkinson, Schmidt<br>AGAINST: Farkas, Tyers, Wyness, Dhaliwal, Pantazopoulos, Clark, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Yule: Increase fire budget by $25.1M<br>DEFEATED 9 - 6</strong><br>FOR: Farkas, Wyness, Yule, Dhaliwal, Pantazopoulos, Johnston<br>AGAINST: Tyers, Kelly, Atkinson, Schmidt, Clark, Chabot, Ward, Jamieson, McLean</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">TRANSPORTATION &amp; TRANSIT</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Chabot: Fund $25.1 for low-income transit pass from reserves instead of taxes</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>APPROVED 13 - 2&nbsp;<br>Wednesday, December 9, 9:33 a.m. (</strong></span><a
+href="https://www.youtube.com/live/XRfDbyMiWiA?si=hovugGHwO-9Ue5Ww&amp;t=452"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">City hall has been funding its low-income transit pass with tax-supported dollars. This amendment takes the 2027 sum from a parking reserve instead, bringing the municipal tax increase down by about 1%. It also funds the pass from the operating base budget in 2028 onward.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Council originally voted this down 8 - 7 on December 4. It was one council’s first budget amendments. But on December 9, Councillor Harrison Clark, who originally voted no, asked to reconsider his vote. “Starting our budget process, I didn't think that raiding our reserves to do this was fundamentally the first step that we should take,” said Clark. “I thought we should perhaps look to find other opportunities to fund these really important things. But here we are, these many days later… I think it's important that we find the savings where we can.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Councillor Andre Chabot said he didn’t disagree with council members who originally voted no. “I don't think using reserves is the right way to move forward on this,” said Chabot. “Unfortunately, we're in a situation where we've got a big tax increase that we're trying to find ways of reducing…&nbsp; So this is sort of a way forward.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Farkas, Tyers, Wyness, Yule, Kelly, Dhaliwal, Pantazopoulos, Schmidt, Clark, Chabot, Ward, Jamieson, McLean</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Atkinson, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Chabot: Eliminate free transit for children ages 6 - 12</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Monday, December 7, 2026, 1:56 p.m. (</strong></span><a
+href="https://www.youtube.com/live/1J_vj6eDP-Q?si=mQ6EfD6kBCHdsxJU&amp;t=2739" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)<br>DEFEATED 6 - 9</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Free transit for this age group came into effect in 2023, but drivers have been dealing with riders of all ages claiming to be under 12 and not paying bus fares. For safety reasons, Calgary Transit tells its drivers not to press the issue. “I think there's a better process of dealing with this but we don't have that process in place right now,” said Chabot, who also attempted this amendment in 2025 (it got voted down 8 - 7).&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Numerous council members argued against the amendment because a fare strategy review is already underway, with Calgary Transit due to report back in mid-2027. “Then council can decide what we want to do,” said Councillor John Pantazopoulos.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Dhaliwal, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Farkas, Tyers, Wyness, Yule, Kelly, Pantazopoulos, Atkinson, Schmidt, Clark</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Chabot: Cut Calgary Transit RouteAhead funding by $12M (operating) and $70M (capital)</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Monday, December 7, 2026, 2:26 p.m. (</strong></span><a
+href="https://www.youtube.com/live/1J_vj6eDP-Q?si=tBCmhzcVyhAQFNlZ&amp;t=4549" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)&nbsp;<br>DEFEATED 6 - 9</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">RouteAhead is Calgary Transit’s long-term investment plan to boost service. “I'm not actually looking at canceling this, I'm looking at pushing it out,” said Chabot, arguing council should wait and see if recently-added peace officers help boost operating revenue. “I think if we can reduce the amount of fare evasion, we're actually going to generate additional revenue that can help to make up this amount of money and then some.”&nbsp;</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The $12M operating cut, for 2027, would have reduced the tax rate, while the capital cut (in 2030) would go back to city reserves.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Calgary Transit director Sharon Fleming said the operating cut would “basically stop our growth in its tracks,” putting planned route improvements on hold in 2027: “We would have to wind down our training program because that training program is designed for higher uptake in service.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The budget includes a 15-cent fare increase in each of the next four years, pushing adult fares to $4.15 in 2027. ”To do anything that impacts ridership at the same time as we’re doing things to impact ridership in a negative [way] by increasing fares is the wrong way to go,” said Councillor Myke Atkinson.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Tyers, Chabot, Ward, Jamieson, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Farkas, Wyness, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2>PARKS AND RECREATION</h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Dhaliwal: Put $180M into recreation facilities across the city</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>APPROVED 9 - 6<br>Wednesday, December 9, 10:03 a.m. (</strong></span><a
+href="https://www.youtube.com/live/XRfDbyMiWiA?si=fXZ7n1RlL6sUC6ot&amp;t=2295"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This isn’t from taxes but other funding sources, and follows the previous council’s 2025 approval of a 25-year recreation strategy called GamePLAN. In 2026 budget deliberations a year ago, the current council unanimously approved $96.7M from reserves for new recreation facilities. “We need to continue the momentum,” said Councillor Raj Dhaliwal. “The time is now.” It means every quadrant of the city will have a fieldhouse, Dhaliwal added.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This boosts funding for four projects: renovation and expansion of Westside Recreation Centre ($90M), construction of a Rocky Ridge fieldhouse ($70M), construction of the New Brighton Athletic Park ($10M) and redeveloping Southland Leisure Centre ($10M).</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">The funding comes from multiple sources, including $70M redirected from CTrain vehicle replacement in 2030, $21M from municipal complex upgrades, $47.25M from offsite levies (from signed development agreements), and $35.4M from city reserves.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Calgary Transit director Sharon Fleming told council replacing the CTrain Siemens SD-160 cars is “a significant project,” but it could still proceed with the cut. “There's still enough remaining in the capital plan to allow us to start the initiation of the procurement and go to market,” she said. “What will eventually end up happening is prior to us awarding, we would probably have to come back to council to have the funding restored so that we could place the order.” There should be enough in the budget for 22 out of 33 cars needing replaced, Fleming said. The last 10 will need the future funding.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“I think it's been made clear that most of the places from which this money has been pulled, the deferrals required are not of emergency status,” said Councillor Harrison Clark. “We're not going to have a water main burst because we funded GamePLAN. But I think there's a really valuable lesson learned here for this council. When we approve a concept without funding it, this is what that looks like for the next councils: responsibility and obligation.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark, McLean</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Tyers, Wyness, Ward, Chabot, Jamieson, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Atkinson: Cut $20M from capital budget for cemetery development</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>APPROVED 8 - 7<br>Monday, December 7, 2026, 3:49 p.m. (</strong></span><a
+href="https://www.youtube.com/live/1J_vj6eDP-Q?si=WUBKhnts5fXhE7VT&amp;t=9519" target="_blank"><span
+style="background-color:transparent;color:#1155cc;"><strong><u>watch video</u></strong></span></a><span
+style="background-color:transparent;color:#000000;"><strong>)</strong></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">This $20M would have repaid $10M to the city’s cemetery fund for the 2018 purchase of land for a new cemetery and park on the city’s north edge. It also would have paid for planning work for that park, which remains undeveloped, along with $8 million for paving of Prairie Sky Cemetery in the southeast, which has unpaved roads and paths currently.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“We have 20 years of cemetery capacity in our southern cemeteries,” said Councillor Myke Atkinson. “I think that this is something that could be put off until the next four-year budget cycle.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“We only have one location remaining—the one that needs to be paved,” said city parks director Ian Fleming. “We generally like to have at least two locations at once, just so there’s some choice from a location perspective. If you’re trying to get to a loved one's area and you have to drive an hour, it’s obviously not ideal.” Council heard that delaying this funding will limit the city’s ability to purchase new cemetery land.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">FOR: Tyers, Wyness, Kelly, Dhaliwal, Atkinson, Schmidt, Clark, Jamieson</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">AGAINST: Farkas, Yule, Pantazopoulos, Chabot, Ward, McLean, Johnston</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">CIVIC PARTNERS</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2><span
+style="background-color:transparent;color:#000000;">Johnston: Cut funding to civic partner organizations</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Councillor Landon Johnston introduced amendments to cut funding to some civic partners, which are organizations that receive municipal money. “We have too many civic partners,” said Johnston. “We have too many mouths to feed, not enough dollars.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">“We’ve got to cut something to pay for our office conversions,” said Johnston on cutting funding to Platform Calgary, an “innovation centre” for tech startups. “This, to me, is the easiest thing. We don't need it. It can be self-funded. It brags all the time about being able to create successful businesses. All those businesses can start funding the program itself. I don't think taxpayers need to be funding this any longer.”</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Johnston: Cut all operating funding to Platform Calgary and end its grant agreement<br>DEFEATED 9 - 6</strong><br>FOR: Tyers, Wyness, Ward, McLean, Jamieson, Johnston<br>AGAINST: Farkas, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark, Chabot</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Johnston: Cut all operating funding to to Vibrant Communities Calgary and Contemporary Calgary<br>DEFEATED 12 - 3</strong><br>FOR: Chabot, Jamieson, Johnston<br>AGAINST: Farkas, Tyers, Wyness, Yule, Kelly, Dhaliwal, Pantazopoulos, Atkinson, Schmidt, Clark, Ward, McLean</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Another Johnston amendment, to freeze operating funding to the TELUS Spark science centre at 2026 levels, got no seconder, which means it didn’t proceed.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--h2 order-1 lanes__content"><h2 dir="ltr"><span
+style="background-color:transparent;color:#000000;">TAX TRACKER</span></h2></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">Here is where the municipal property tax increase stood at the end of each day of amendments. These numbers are from city chief financial officer Les Tochor.</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Original budget:</strong><br>15% in 2027<br>10% in 2028<br>7.7% in 2029<br>6% in 2030</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Friday, December 4 (1st day of amendments)</strong><br>14.96% in 2027<br>9.84% in 2028<br>7.71% in 2029<br>6% in 2030</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Monday, December 7 (2nd day of amendments)</strong><br>14.93% in 2027<br>9.98% in 2028<br>7.68% in 2029<br>5.97% in 2030</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Wednesday, December 9 (3nd day of amendments)</strong><br>12.97% in 2027</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;"><strong>Thursday, December 10 (final day of amendments)</strong><br><i>These are the final numbers:</i></span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p
+dir="ltr"><span
+style="background-color:transparent;color:#000000;">12.86% in 2027&nbsp;<br>10.37% in 2028&nbsp;<br>8.15% in 2029<br>6.08% in 2030</span></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div><div
+class="lanes"><div
+class="lanes__content--p order-1 lanes__content"><p><i>Jeremy Klaszus is founder and editor of The Sprawl.</i></p></div><div
+class="lanes__gutter order-0"></div><div
+class="lanes__gutter order-2"></div></div></div></div><div
+class="mixedContent__block mixedContent__block--supportCallout gutters-b"><div
+class="supportCallout supportCallout--normal supportCallout--white"><div
+class="contain padding-h"><div
+class="supportCallout__content"><h3>Support independent journalism—and get a Sprawl tote!</h3><a
+href="https://sprawlcalgary.fundjournalism.org/donate/" target="_blank" class="btn md:hover:bg-white" style="border-color: #000000; background: #ff3889;">
+Sign Me Up!
+</a><div
+class="supportCallout__body"><p>
+We need your support to keep our local journalism strong going into 2027! Pitch in so we can keep digging into municipal issues in Calgary. And if you sign up in December, you can get one of our new tote bags!</p></div></div></div></div></div><div
+class="mixedContent__block mixedContent__block--storyTiles gutters-b"><div
+class="contain padding-h"><ul
+class="storyGrid storyGrid--3up"><li
+class="storyGrid__item"><article
+class="storyTile relative"><div
+class="storyTile__img relative"><figure
+class="imageBlock__wrapper"><div
+class="ratioBox" style="padding-bottom: 56%">
+<img
+class="imageBlock__img lazyload blur fill"
+src="/imager/images/783007/main_tote_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg"
+data-srcset="/imager/images/783007/main_tote_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg 1000w, /imager/images/783007/main_tote_1500_b437814c772d7ea92994f6307bb627f8_17c282723aab35be58bc3c25818a683b.jpg 400w"
+data-sizes="auto"></div></figure>
+<a
+class="fill" href="https://www.sprawlcalgary.com/help-the-sprawl-carry-on"></a></div><div
+class="storyTile__content relative"><header
+class="storyTile__header"><div
+class="storyTile__stripe" style="background: #000"></div><div
+class="storyTile__edition"></div></header><h1 class="storyTile__heading"><a
+href="https://www.sprawlcalgary.com/help-the-sprawl-carry-on">Help The Sprawl carry on — and keep Calgary city hall accountable!</a></h1><h2 class="storyTile__subheading"><a
+href="https://www.sprawlcalgary.com/help-the-sprawl-carry-on">Support local journalism, get a&nbsp;sweet tote.</a></h2><footer
+class="storyTile__footer"><div
+class="storyTile__footerInner"><div
+class="storyTile__footerInfo">
+<time
+class="storyTile__date" pubdate>Dec 5 2026</time></div>
+<span
+class="storyTile__arrow"><i
+class="icon-arrow-right"></i></span></div></footer>
+<a
+class="fill" href="https://www.sprawlcalgary.com/help-the-sprawl-carry-on"></a></div></article></li><li
+class="storyGrid__item"><article
+class="storyTile relative"><div
+class="storyTile__img relative"><figure
+class="imageBlock__wrapper"><div
+class="ratioBox" style="padding-bottom: 56%">
+<img
+class="imageBlock__img lazyload blur fill"
+src="/imager/images/782817/permameeting_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg"
+data-srcset="/imager/images/782817/permameeting_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg 1000w, /imager/images/782817/permameeting_1500_b437814c772d7ea92994f6307bb627f8_17c282723aab35be58bc3c25818a683b.jpg 400w"
+data-sizes="auto"></div></figure>
+<a
+class="fill" href="https://www.sprawlcalgary.com/budget-marathon-calgary-city-council"></a></div><div
+class="storyTile__content relative"><header
+class="storyTile__header"><div
+class="storyTile__stripe" style="background: #000"></div><div
+class="storyTile__edition"></div></header><h1 class="storyTile__heading"><a
+href="https://www.sprawlcalgary.com/budget-marathon-calgary-city-council">Welcome to the Calgary city council permameeting</a></h1><h2 class="storyTile__subheading"><a
+href="https://www.sprawlcalgary.com/budget-marathon-calgary-city-council">It goes on and on. But is this sustainable?</a></h2><footer
+class="storyTile__footer"><div
+class="storyTile__footerInner"><div
+class="storyTile__footerInfo">
+<time
+class="storyTile__date" pubdate>Dec 3 2026</time></div>
+<span
+class="storyTile__arrow"><i
+class="icon-arrow-right"></i></span></div></footer>
+<a
+class="fill" href="https://www.sprawlcalgary.com/budget-marathon-calgary-city-council"></a></div></article></li><li
+class="storyGrid__item"><article
+class="storyTile relative"><div
+class="storyTile__img relative"><figure
+class="imageBlock__wrapper"><div
+class="ratioBox" style="padding-bottom: 56%">
+<img
+class="imageBlock__img lazyload blur fill"
+src="/imager/images/782616/david_goa_table_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg"
+data-srcset="/imager/images/782616/david_goa_table_1500_b437814c772d7ea92994f6307bb627f8_60248f8f3ae992b965f4c423bbe7113d.jpg 1000w, /imager/images/782616/david_goa_table_1500_b437814c772d7ea92994f6307bb627f8_17c282723aab35be58bc3c25818a683b.jpg 400w"
+data-sizes="auto"></div></figure>
+<a
+class="fill" href="https://www.sprawlcalgary.com/in-conversation-with-david-goa"></a></div><div
+class="storyTile__content relative"><header
+class="storyTile__header"><div
+class="storyTile__stripe" style="background: #000"></div><div
+class="storyTile__edition"></div></header><h1 class="storyTile__heading"><a
+href="https://www.sprawlcalgary.com/in-conversation-with-david-goa">The gifts of story: A&nbsp;conversation with David&nbsp;Goa</a></h1><h2 class="storyTile__subheading"><a
+href="https://www.sprawlcalgary.com/in-conversation-with-david-goa"><span
+class="pull-single">‘</span>Stories provide the way toward conviviality.’</a></h2><footer
+class="storyTile__footer"><div
+class="storyTile__footerInner"><div
+class="storyTile__footerInfo">
+<time
+class="storyTile__date" pubdate>Nov 21 2026</time>
+<span
+class="storyTile__dot">&bull;</span>
+<span
+class="storyTile__tags">Newsletter</span></div>
+<span
+class="storyTile__arrow"><i
+class="icon-arrow-right"></i></span></div></footer>
+<a
+class="fill" href="https://www.sprawlcalgary.com/in-conversation-with-david-goa"></a></div></article></li></ul></div></div></div><div
+class="storyDetail__mobileInfo contain padding-h"><div
+class="storyDetail__mobileBorder"></div><div
+class="storyDetail__mobileInfoWrapper"><div
+class="storyDetail__share storyDetail__share--horizontal">
+<a
+href="https://twitter.com/share?url=https://www.sprawlcalgary.com/city-council-budget-2027-2030&amp;text=See how Calgary city council voted on the budget for 2027 - 2030&amp;hashtags=sprawlcalgary,yyc" target="_blank" class="highlight-hover">
+<i
+class="icon-twitter"></i>
+</a>
+<a
+href="https://www.facebook.com/sharer.php?u=https://www.sprawlcalgary.com/city-council-budget-2027-2030" target="_blank" class="highlight-hover">
+<i
+class="icon-facebook"></i>
+</a>
+<a
+href="mailto:?Subject=&quot;See how Calgary city council voted on the budget for 2027 - 2030&quot; | The Sprawl&amp;Body=&quot;See how Calgary city council voted on the budget for 2027 - 2030&quot; by The Sprawl: https://www.sprawlcalgary.com/city-council-budget-2027-2030" class="highlight-hover">
+<i
+class="icon-mail"></i>
+</a></div></div></div></div></article></div></main></div><footer
+id="footer" class="siteFooter bg-black text-white font-gt"><div
+class="siteFooter__inner padding-h"><div
+class="siteFooter__logo">
+<i
+class="icon-logo-icon text-black-light"></i></div><div
+class="siteFooter__subscribe"><h2 class="siteFooter__subscribeHeading font-gt-bold uppercase text-base">Sign up for our newsletter!</h2><p
+class="siteFooter__subscribeContent">Get The Sprawl in your inbox.</p><form
+action="https://sprawlcalgary.us18.list-manage.com/subscribe/post?u=94a9bd0f5aad4851e9c32878c&amp;id=08c9f1648e&amp;f_id=006829e1f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate><div
+id="mc_embed_signup_scroll"><div
+class="inputGroup">
+<input
+type="email" value="" name="EMAIL" class="required email" placeholder="Your email" id="mce-EMAIL">
+<input
+type="submit" value="Sign Me Up!" name="subscribe" id="mc-embedded-subscribe" class="button" style="background-color: transparent;"></div><div
+id="mce-responses" class="clear"><div
+class="response" id="mce-error-response" style="display:none"></div><div
+class="response" id="mce-success-response" style="display:none"></div></div><div
+style="position: absolute; left: -5000px;" aria-hidden="true">
+<input
+type="text" name="b_94a9bd0f5aad4851e9c32878c_08c9f1648e" tabindex="-1" value="">
+<input
+type="hidden" name="tags" value="513395"></div></div></form></div><div
+class="siteFooter__info"><nav
+class="siteFooter__nav flex justify-between flex-wrap text-md">
+<a
+href="https://www.sprawlcalgary.com/contact">Contact</a>
+<a
+href="https://www.sprawlcalgary.com/about-us">About</a>
+<a
+href="https://www.sprawlcalgary.com/privacy">Privacy Policy</a>
+<a
+href="https://sprawlcalgary.fundjournalism.org/donate/">Support</a></nav></div></div><div
+class="siteFooter__copyright">
+<small>&copy; 2026 The Sprawl</small></div></footer><!--[if lt IE 9]> <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script> <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script> <![endif]--></div><div
+class="popup popup--newsletter" id="popup-2"><div
+class="popup__wrapper popup__wrapper--newsletter"><div
+class="popup__newsletter__img">
+<img
+src="https://www.sprawlcalgary.com/assets/images/_800xAUTO_crop_center-center_70_none/TS-SprawlCity-WebPopUp-01.png" alt="TS Sprawl City Web Pop Up 01" loading="lazy"></div><div
+class="popup__copy popup__copy--newsletter"><h2>Deepen your understanding of Calgary!</h2><p><em><br
+/>The Sprawl</em> is for curious Calgarians who want a deeper understanding of the city they call home. Stay in the know by subscribing to our newsletter!</p></div><div
+class="popup__newsletter"><form
+action="https://sprawlcalgary.us18.list-manage.com/subscribe/post?u=94a9bd0f5aad4851e9c32878c&amp;id=08c9f1648e&amp;f_id=006829e1f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate><div
+id="mc_embed_signup_scroll"><div
+class="inputGroup">
+<input
+type="email" value="" name="EMAIL" class="required email" placeholder="Your email" id="mce-EMAIL">
+<input
+type="submit" value="Sign Me Up!" name="subscribe" id="mc-embedded-subscribe" class="button" style="background-color: transparent;"></div><div
+id="mce-responses" class="clear"><div
+class="response" id="mce-error-response" style="display:none"></div><div
+class="response" id="mce-success-response" style="display:none"></div></div><div
+style="position: absolute; left: -5000px;" aria-hidden="true">
+<input
+type="text" name="b_94a9bd0f5aad4851e9c32878c_08c9f1648e" tabindex="-1" value="">
+<input
+type="hidden" name="tags" value="513395"></div></div></form>
+<button
+class="popup-close popup__newsletter__close">I've already signed up</button></div></div>
+<button
+class="popup__close popup-close">
+<svg
+width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg"> <path
+d="M2.06065 1.93933L18.0606 17.9393M1.93933 17.9393L17.9393 1.93933" stroke="black" stroke-width="3"/> </svg>
+</button></div> <script>window.csrfTokenName="CRAFT_CSRF_TOKEN";window.csrfTokenValue="dQitm_i9qec2NBrPUOCTNCGPv\u002D1_yWxib9qoP5wh8Q9jpYKuQGT5UwdKleqIxOCtG2ErqQqM8XUVovKHJY4AUz\u002Dy\u002D0rMbsJLCfLLx3kmsSs\u003D";loadjs(['https://www.sprawlcalgary.com/js/vue.min.js','https://www.sprawlcalgary.com/js/vue-clickaway.min.js'],'vue',{async:false});loadjs(['https://www.sprawlcalgary.com/js/glide.min.js','https://www.sprawlcalgary.com/js/qs.min.js','https://www.sprawlcalgary.com/js/axios.min.js','https://www.sprawlcalgary.com/js/ls.bgset.min.js','https://www.sprawlcalgary.com/js/ls.attrchange.min.js','https://www.sprawlcalgary.com/js/lazysizes.min.js','https://www.sprawlcalgary.com/js/youtube.min.js','https://www.sprawlcalgary.com/js/smooth-scroll.polyfills.min.js'],'dependencies');loadjs(['https://www.sprawlcalgary.com/js/app.min.js'],'app');loadjs.ready(['vue','dependencies','app'],{success:function(){lazySizesConfig.init=false;Vue.prototype.$http=axios;app.init();}});</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","author":{"@id":"#identity"},"copyrightHolder":{"@id":"#identity"},"copyrightYear":"2026","creator":{"@id":"https://www.mackenziepatterson.work#creator"},"dateCreated":"2026-12-01T14:24:30-06:00","dateModified":"2026-12-10T23:47:28-06:00","datePublished":"2026-12-10T10:00:00-06:00","description":"Police, transit, urban sprawl—and more.","headline":"See how Calgary city council voted on the budget for 2027 - 2030","image":{"@type":"ImageObject","url":"https://www.sprawlcalgary.com/assets/images/CandidateTracker-Green.png"},"inLanguage":"en-us","mainEntityOfPage":"https://www.sprawlcalgary.com/city-council-budget-2027-2030","name":"See how Calgary city council voted on the budget for 2027 - 2030","publisher":{"@id":"https://www.mackenziepatterson.work#creator"},"url":"https://www.sprawlcalgary.com/city-council-budget-2027-2030"},{"@id":"#identity","@type":"Organization","description":"The Sprawl is Calgary pop-up journalism. It’s a crowdfunded, ad-free, made-in-Calgary model—a reinvention of local journalism in tough times.","email":"sprawlcalgary@gmail.com","founder":"Jeremy Klaszus","foundingLocation":"Calgary","image":{"@type":"ImageObject","height":"685","url":"https://the-sprawl.frb.io/assets/images/expanding-beyond-facebook.png","width":"1242"},"logo":{"@type":"ImageObject","height":"331","url":"https://www.sprawlcalgary.com/assets/images/_600x600_fit_center-center_82_none/expanding-beyond-facebook.png?mtime=1532983979","width":"600"},"name":"The Sprawl","sameAs":["https://twitter.com/sprawlalberta","https://www.facebook.com/sprawlalberta","https://www.youtube.com/channel/UCkmyqSA9P7uSWIvkYa28szw","https://www.instagram.com/sprawl_alberta/"]},{"@id":"https://www.mackenziepatterson.work#creator","@type":"Person","description":"Mackenzie Patterson is a freelance web developer based in Calgary, AB.","email":"hello@mackenziepatterson.work","gender":"Female","name":"Mackenzie Patterson","url":"https://www.mackenziepatterson.work"},{"@type":"BreadcrumbList","description":"Breadcrumbs list","itemListElement":[{"@type":"ListItem","item":"https://www.sprawlcalgary.com/","name":"Slow news for curious Calgarians.","position":1},{"@type":"ListItem","item":"https://www.sprawlcalgary.com/city-council-budget-2027-2030","name":"See how Calgary city council voted on the budget for 2027 - 2030","position":2}],"name":"Breadcrumbs"}]}</script><script>// Show share icons when scrollTop hits the h1
+  var h1 = document.querySelector('#storyHeader');
+  var share = document.querySelector('#storyShare');
+  var footer = document.querySelector('#editionFooter');
+
+  window.onscroll = function() {
+    if (footer != null) { // If there is an edition footer...
+      if ((h1.getBoundingClientRect().top <= 0) && !(footer.getBoundingClientRect().top < 300)) {
+        share.classList.add('show');
+      } else {
+        share.classList.remove('show');
+      }
+    } else { // else no edition footer...
+      if (h1.getBoundingClientRect().top <= 0) {
+        share.classList.add('show');
+      } else {
+        share.classList.remove('show');
+      }
+    }
+  };
+var searchWrapper = document.getElementById('search-wrapper');
+  var searchInput = document.getElementById('search-input');
+  
+  function openSearch() {
+    searchWrapper.classList.add('open');
+    searchInput.focus();
+  }
+
+  function closeSearch() {
+    searchWrapper.classList.remove('open');
+  };
+function cookieValue(name) {
+        let cookieVal = document.cookie
+        .split("; ")
+        .find((row) => row.startsWith(`${name}=`))
+        ?.split("=")[1];
+
+        return cookieVal;
+      }
+
+      let expiry = 604800;
+
+      if (cookieValue('sprawlnewsletter') != 'dismissed') {
+        setTimeout(function() {
+          document.getElementById('popup-2').classList.add('active');
+        }, 0.5 * 60000);
+
+        document.querySelectorAll('#popup-2 .popup-close').forEach(function(btn) {
+          btn.addEventListener('click', function(e) {
+            document.getElementById('popup-2').classList.remove('active');
+            document.cookie = `sprawlnewsletter=dismissed; max-age=${expiry}`;
+          });
+        });
+
+        if (document.getElementById('popup-cta-2')) {
+          document.getElementById('popup-cta-2').addEventListener('click', function(e) {
+            document.getElementById('popup-2').classList.remove('active');
+            document.cookie = `sprawlnewsletter=dismissed; max-age=${expiry}`;
+          });
+        }
+
+        document.querySelectorAll('#popup-2 #mc-embedded-subscribe').forEach(function(btn) {
+          btn.addEventListener('click', function(e) {
+            document.getElementById('popup-2').classList.remove('active');
+            document.cookie = `sprawlnewsletter=dismissed; max-age=${expiry}`;
+          });
+        });
+      };</script></body>
+</html>
