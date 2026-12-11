@@ -1,0 +1,69 @@
+name: Probe 45
+
+# Read only. Builds the interface of the development branch budget-approved-2026-12 (Council's Dec 10, 2026 budget
+# decision) and tests it in a local preview whose other files are read from the live site. Nothing is published,
+# nothing is cached, no secrets are used. Output goes to the branch fetched-45.
+
+on: {push: {branches: [site-check-45]}}
+permissions: {contents: write}
+env:
+  T: src/docs/calgary-budget-intelligence/FINAL-VERIFICATION/evidence/tools
+  B: http://localhost:8802
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/checkout@v4
+        with: {path: src, ref: 000e4abffec8bb1a24f9a5d93b400eb1c3d78795}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - name: Browser
+        run: |
+          npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
+          node -e "console.log('playwright', require('playwright/package.json').version)"
+      - name: Build the interface and the assistants' files; read the live data the checks need
+        run: |
+          set +e
+          mkdir -p out site
+          (cd src && python -c "import sys; sys.path[:0]=['web','.']; import build_site; build_site.page('../site')") > out/build.txt 2>&1; echo "page build exit $?" >> out/summary.txt
+          mkdir -p site/data
+          for f in budget.json tax.json compare.json accountability.json infra.json registry.json methods.json; do curl -fsS -m 120 "https://calgaryinsight.ca/data/$f" -o "site/data/$f" || echo "not read: data/$f" >> out/summary.txt; done
+          (cd src && python -c "import sys; sys.path[:0]=['web','.']; import build_site; build_site.python_files('../site', '../cache')") >> out/build.txt 2>&1; echo "python files exit $?" >> out/summary.txt
+          git -C src diff --stat origin/main...HEAD -- .github/ > out/workflows-diff.txt 2>&1 || git -C src log -1 --format=%H >> out/workflows-diff.txt
+          ls site | head -50 > out/site-files.txt
+      - name: Data checks and the assistants' test
+        run: |
+          set +e
+          python src/tools/budget_intel_check.py --data site/data --json out/checks.json > out/checks.txt 2>&1; echo "budget_intel_check exit $?: $(tail -1 out/checks.txt)" >> out/summary.txt
+          (cd site/py && python "$GITHUB_WORKSPACE/$T/genie_test.py" "$GITHUB_WORKSPACE/out/genie.json" > "$GITHUB_WORKSPACE/out/genie.txt" 2>&1; echo "genie_test exit $?" >> "$GITHUB_WORKSPACE/out/summary.txt")
+          python -c "import json; d=json.load(open('out/genie.json')); print('assistants:', d['passed'], 'passed,', d['failed'], 'failed')" >> out/summary.txt 2>&1
+      - name: Preview tests
+        run: |
+          set +e
+          python probe/audit/serve.py site 8802 live-cache > out/serve.txt 2>&1 &
+          sleep 3
+          export NODE_PATH=$PWD/node_modules
+          node $T/smoke.js $B smoke-out budget-intelligence,budget > out/smoke.txt 2>&1; echo "smoke exit $?: $(tail -2 out/smoke.txt | tr '\n' ' ')" >> out/summary.txt
+          node $T/ux.js $B src/ui/budget-intel/business-cases.json ux-out > out/ux.txt 2>&1; echo "ux exit $?: $(tail -2 out/ux.txt | tr '\n' ' ')" >> out/summary.txt
+          node $T/interact.js > out/interact.txt 2>&1; echo "interact exit $?: $(grep -c '^PASS' out/interact.txt) PASS, $(grep -c '^FAIL' out/interact.txt) FAIL" >> out/summary.txt
+          node $T/sec.js $B out/sec.json > out/sec.txt 2>&1; echo "sec exit $?: $(grep -c '^PASS' out/sec.txt) PASS, $(grep -c '^FAIL' out/sec.txt) FAIL" >> out/summary.txt
+          node $T/fail.js > out/fail.txt 2>&1; echo "fail exit $?" >> out/summary.txt
+          node probe/audit/shots45.js $B out/shots > out/shots.txt 2>&1; echo "shots exit $?" >> out/summary.txt
+          cp smoke-out/results.json out/smoke-results.json 2>/dev/null; cp ux-out/*.json out/ 2>/dev/null
+          cat out/summary.txt
+      - name: Push to fetched-45 (evidence only)
+        if: always()
+        run: |
+          set +e
+          find out -type f -size +90M -print -delete > out/too-big.txt
+          cd probe
+          git config user.name "Hassan Ali"; git config user.email hassanaliarshad110@users.noreply.github.com
+          git checkout -q --orphan fetched-45
+          git rm -rqf --cached . > /dev/null 2>&1
+          rm -rf audit .github; mv ../out out
+          git add -f out && git commit -qm "Preview tests of the Council decision update, Dec 11 2026 (evidence only)" && git push -qf origin fetched-45
