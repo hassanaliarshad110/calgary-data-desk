@@ -33,7 +33,7 @@ PARTS = {
     'school_tax': ['municipalities', 'residents', 'boards', 'spending', 'grants', 'approvals', 'projects', 'factors'],
     'pay_study': ['sections', 'sources', 'limitations'],
     'police_study': ['sections', 'sources', 'limitations'],
-    'budget_intelligence': ['cases', 'departments', 'priorities', 'service_areas', 'wards', 'checks', 'sources', 'actual'],
+    'budget_intelligence': ['decision', 'cases', 'departments', 'priorities', 'service_areas', 'wards', 'checks', 'sources', 'actual'],
     'growth_forecast': ['sectors', 'communities', 'infrastructure', 'planned', 'fields'],
     'visiting': ['weather_months', 'weather_years', 'records', 'today', 'whats_on', 'sights', 'stay', 'getting_around', 'facts', 'stats'],
 }

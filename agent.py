@@ -723,12 +723,14 @@ TOOLS = [
                     'published), with share of income, method, limits and sources; part="summary", "sections", "sources" or "limitations". '
                     'Asked for this study or a report on it, issue it unchanged with make_report published="what-calgarians-pay"; '
                     'for one household\'s bill point to the calculator. '
-                    'section="city_budget_2027" gives the City\'s proposed 2027-2030 budget (Nov 10, 2026, not yet approved): '
+                    'section="city_budget_2027" gives the City\'s proposed 2027-2030 budget as presented on Nov 10, 2026 (Council approved the budget '
+                    'with amendments on Dec 10, 2026; budget_intelligence part="decision" has the approved figures and the amendments found): '
                     'the monthly cost for a typical home in 2026 and 2027, the property tax increase each year, 2027 water rates, '
                     'investments, revenue shares, schedule and documents; spending by department is in open data nnnm-9sfh. '
                     'section="budget_intelligence" gives every one of the 384 business cases behind that proposed budget (the City\'s '
-                    '"2027-2030 budget request business cases", 792 pages; all PROPOSED, not approved), as on the Budget Intelligence '
-                    'screen: part="summary" (default: totals by year, capital by purpose, by Council priority, the largest requests), '
+                    '"2027-2030 budget request business cases", 792 pages; amounts as PROPOSED: the City has not yet published each approved '
+                    'amount), as on the Budget Intelligence screen: part="decision" (Council\'s approval on Dec 10, 2026, the approved headline '
+                    'figures and tax path, and the amendments found, each with its source), part="summary" (default: totals by year, capital by purpose, by Council priority, the largest requests), '
                     '"cases" (find = words in a title, department, business unit, service area or Budget ID; kind = operating or '
                     'capital; ward = requests that name that ward), "case" (find = the case number, 1 to 384: every figure, category '
                     'and the page of the City\'s document), "departments", "priorities", "service_areas", "wards", "checks" (the '
@@ -793,7 +795,7 @@ TOOLS = [
          'days': {'type': 'integer', 'description': 'section city_news: only the last N days'},
          'topic': {'type': 'string', 'description': 'section city_news: one topic, e.g. City Council, Transit, Water'},
          'date': {'type': 'string', 'description': 'section city_news: one day\'s edition, YYYY-MM-DD'},
-         'part': {'type': 'string', 'enum': ['summary', 'arrivals', 'countries', 'airports', 'research', 'municipalities', 'residents', 'boards', 'spending', 'grants', 'approvals', 'factors', 'projects', 'province', 'find', 'chapter', 'tables', 'tax', 'revenue_by_province', 'sectors', 'communities', 'infrastructure', 'planned', 'fields', 'weather_months', 'weather_years', 'records', 'today', 'whats_on', 'sights', 'stay', 'getting_around', 'facts', 'stats', 'sections', 'sources', 'limitations', 'cases', 'case', 'departments', 'priorities', 'service_areas', 'wards', 'checks', 'old', 'commission', 'adopted'],
+         'part': {'type': 'string', 'enum': ['summary', 'arrivals', 'countries', 'airports', 'research', 'municipalities', 'residents', 'boards', 'spending', 'grants', 'approvals', 'factors', 'projects', 'province', 'find', 'chapter', 'tables', 'tax', 'revenue_by_province', 'sectors', 'communities', 'infrastructure', 'planned', 'fields', 'weather_months', 'weather_years', 'records', 'today', 'whats_on', 'sights', 'stay', 'getting_around', 'facts', 'stats', 'sections', 'sources', 'limitations', 'cases', 'case', 'departments', 'priorities', 'service_areas', 'wards', 'checks', 'old', 'commission', 'adopted', 'decision'],
                   'description': 'section federal_budget: summary (default), revenue_by_province (federal revenue collected '
                                  'and spending in every province, Statistics Canada, with a 2026-27 estimate), province, find (search the measures and their '
                                  'text with find), chapter (every line item of one chapter), tables (Annex 1), tax'},

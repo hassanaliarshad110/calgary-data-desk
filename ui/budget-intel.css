@@ -247,3 +247,11 @@ details.bi-acc .bi-sub { padding: 2px 0 10px 14px; border-left: 2px solid var(--
 @media (prefers-reduced-motion: no-preference) {
   .bi-bar .b-t i { transition: width 240ms cubic-bezier(.2, .8, .2, 1); }
 }
+
+/* Council's decision on the 2027-2030 budget (Dec 10, 2026) */
+.bi-council { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--muted); }
+.bi-council h3 { margin: 0 0 4px; }
+.bi-council .bi-src { margin-top: 6px; }
+.bi-list-plain { margin: 8px 0 0 18px; padding: 0; font-size: 13.5px; line-height: 1.5; }
+.bi-list-plain li { margin: 4px 0; }
+.bi-main td small.bi-na, .bi-main td .bi-na { font-size: 12px; }

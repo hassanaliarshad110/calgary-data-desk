@@ -61,7 +61,9 @@ def plan_summary(data_dir=None):
     for x in p['tax_path']['pct']:
         cum *= 1 + x / 100
     return dict(p, tax_revenue_2030_vs_2026_pct=round((cum - 1) * 100, 1),
-                how=('Proposed, not approved: describe it, never rate it or a councillor. The household figures are the City\'s own '
+                how=(('Council approved the budget with amendments on December 10, 2026: give the figures under approved (the City\'s, '
+                      'with 2028-2030 tax figures as reported in the news) and call the rest of this file the proposed budget as presented on '
+                      'November 10. ' if p.get('approved') else 'Proposed, not approved: ') + 'Describe it, never rate it or a councillor. The household figures are the City\'s own '
                      '(a typical home at the median assessment). 2028-2030 tax increases are as reported in the news; say so. '
                      'For spending by department and service, year by year, query open data ' + PROPOSED + ' (fields '
                      'budget_department, department, bu, year, budget_status Proposed/Approved, fund, budget_millions) and give '

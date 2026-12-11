@@ -1,0 +1,657 @@
+{
+ "note": "Council's decision on the 2027-2030 budget, recorded by hand from the sources listed. Each figure carries its source and what kind of figure it is. Nothing here changes a figure in the City's business cases; the request amounts on the screen stay as the City proposed them until the City publishes the approved amounts.",
+ "checked": "2026-12-11",
+ "decision": {
+  "date": "2026-12-10",
+  "what": "Council approved The City's 2027–2030 Budget: Investing for the future",
+  "source": "city_release",
+  "vote": {
+   "for": 8,
+   "against": 7,
+   "source": "herald",
+   "status": "reported"
+  },
+  "next": "The City says the 2028, 2029 and 2030 budgets will be reviewed each year and can be adjusted, and that the approved 2027–2030 Budget document will be available in early 2027."
+ },
+ "sources": {
+  "city_release": {
+   "label": "Council approves 2027–2030 Budget focused on Calgarians’ priorities (City of Calgary news release, Dec 10, 2026)",
+   "kind": "city",
+   "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities"
+  },
+  "city_budget_page": {
+   "label": "City of Calgary 2027 Budget page",
+   "kind": "city",
+   "url": "https://www.calgary.ca/our-finances/2027-budget.html"
+  },
+  "ward8_record": {
+   "label": "Councillor Schmidt (Ward 8), Budget Voting Record, on calgary.ca, updated Dec 10, 2026, 9:08 a.m.",
+   "kind": "councillor",
+   "url": "https://www.calgary.ca/council/ward-8/articles/2027-2030-budget/budget-voting-record.html"
+  },
+  "sprawl": {
+   "label": "The Sprawl, See how Calgary city council is voting on the budget for 2027–2030",
+   "kind": "news",
+   "url": "https://www.sprawlcalgary.com/city-council-budget-2027-2030"
+  },
+  "livewire": {
+   "label": "LiveWire Calgary, Dec 10, 2026",
+   "kind": "news",
+   "url": "https://livewirecalgary.com/2026/12/10/calgary-city-council-approves-12-86-per-cent-property-tax-hike-for-2027/"
+  },
+  "herald": {
+   "label": "Calgary Herald, Dec 11, 2026 (on Yahoo News Canada)",
+   "kind": "news",
+   "url": "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html"
+  },
+  "escribe": {
+   "label": "City Council meeting records (eScribe)",
+   "kind": "city",
+   "url": "https://www.calgary.ca/council/meetings/agenda-minutes.html"
+  },
+  "open_data": {
+   "label": "2027–2030 Budget open data (nnnm-9sfh)",
+   "kind": "city",
+   "url": "https://data.calgary.ca/Government/2027-2030-Budget/nnnm-9sfh"
+  }
+ },
+ "headline": [
+  {
+   "key": "tax_2027",
+   "label": "Municipal property tax revenue, 2027",
+   "approved": "+12.9%",
+   "proposed": "+15%",
+   "status": "approved",
+   "source": "city_release",
+   "note": "Change in City property tax revenue from existing properties, as the City states it. News reports give 12.86% to two decimals."
+  },
+  {
+   "key": "total_tax_2027",
+   "label": "Total property tax, 2027",
+   "approved": "+6.1%",
+   "status": "city estimate",
+   "source": "city_release",
+   "note": "City and provincial portions together, as the City states it. The Calgary Herald reports 5.49% for the blended increase; the sources do not explain the difference."
+  },
+  {
+   "key": "operating_2027",
+   "label": "Operating expenditures, 2027",
+   "approved": "$6 billion",
+   "status": "approved",
+   "source": "city_release",
+   "note": "Rounded as the City states it."
+  },
+  {
+   "key": "capital_4yr",
+   "label": "Capital investment, 2027–2030",
+   "approved": "$20 billion",
+   "status": "approved",
+   "source": "city_release",
+   "note": "Including $13 billion in new capital infrastructure, as the City states it. The Calgary Herald reports $21 billion; the sources do not explain the difference."
+  },
+  {
+   "key": "household",
+   "label": "Typical home, 2027",
+   "approved": "+$37 a month",
+   "status": "city estimate",
+   "source": "city_release",
+   "note": "$21 total property tax and $16 water, waste and recycling, for a single-residential property assessed at the median of $688,000 in 2027. LiveWire Calgary reports about $43 a month for municipal tax and $14.50 for water on a typical single-family home; the bases differ."
+  }
+ ],
+ "tax_path": {
+  "years": [
+   "2027",
+   "2028",
+   "2029",
+   "2030"
+  ],
+  "proposed": [
+   15,
+   10,
+   7.7,
+   6
+  ],
+  "approved": [
+   12.86,
+   10.37,
+   8.15,
+   6.08
+  ],
+  "status": [
+   "approved",
+   "reported",
+   "reported",
+   "reported"
+  ],
+  "how": "2027: the City states 12.9%; news reports give 12.86%. 2028 to 2030: reported by the Calgary Herald, LiveWire Calgary and The Sprawl (which attributes them to the City's chief financial officer); not yet on a City page. The City says these three years will be reviewed each year.",
+  "sources": [
+   "city_release",
+   "herald",
+   "livewire",
+   "sprawl"
+  ]
+ },
+ "city_highlights": [
+  {
+   "amount_m": 1700,
+   "what": "Upgrade the Pine Creek and Fish Creek wastewater treatment plants",
+   "requests": [],
+   "proposed_m": 1700
+  },
+  {
+   "amount_m": 616,
+   "what": "Water infrastructure, North and South Water Feedermains",
+   "requests": [],
+   "proposed_m": 616
+  },
+  {
+   "amount_m": 540,
+   "what": "Upgrade more than 2,300 lane kilometres of roads in poor condition",
+   "requests": [
+    55
+   ],
+   "proposed_m": 420,
+   "match": "proposed line",
+   "match_note": "The proposed budget's highlights gave $420 million to rehabilitate pavement, the amount of request 55 ($420.2 million). The approval release gives $540 million for roads in poor condition and does not say what changed or whether the two lines cover the same work."
+  },
+  {
+   "amount_m": 464,
+   "what": "GamePLAN recreation facilities",
+   "requests": [
+    82
+   ],
+   "match": "inferred",
+   "match_note": "The proposed budget's highlights gave $284 million for GamePLAN, the amount of request 82 (GamePLAN, Wave 1 Projects, $283.8 million). With the $180 million recreation amendment reported on December 9 the two add to $463.8 million. A match by name and arithmetic, not stated by the City.",
+   "proposed_m": 284
+  },
+  {
+   "amount_m": 66,
+   "what": "Maintain arenas, aquatic centres and the Calgary Soccer Centre",
+   "requests": [],
+   "proposed_m": 66
+  },
+  {
+   "amount_m": 192,
+   "what": "Calgary Police Service facilities, vehicles, equipment and tools",
+   "requests": [],
+   "proposed_m": 192
+  },
+  {
+   "amount_m": 102,
+   "what": "New fire and emergency response stations",
+   "requests": [
+    128
+   ],
+   "match": "name and amount",
+   "match_note": "Request 128, New Fire and Emergency Response Station Program, $102.4 million proposed.",
+   "proposed_m": 102
+  },
+  {
+   "amount_m": 94,
+   "what": "Mobility Safety and Speed Management Program",
+   "requests": [
+    154
+   ],
+   "match": "name and amount",
+   "match_note": "Request 154, $93.6 million proposed.",
+   "proposed_m": 94
+  },
+  {
+   "amount_m": 300,
+   "what": "Buses for RouteAhead",
+   "requests": [
+    178
+   ],
+   "match": "name and amount",
+   "match_note": "Request 178, RouteAhead bus fleet (Primary Transit Network), $300.0 million proposed.",
+   "proposed_m": 300
+  },
+  {
+   "amount_m": 142,
+   "what": "194th Avenue and Macleod Trail interchange",
+   "requests": [
+    209
+   ],
+   "match": "name and amount",
+   "match_note": "Request 209, $141.9 million proposed.",
+   "proposed_m": 142
+  },
+  {
+   "amount_m": 78,
+   "what": "Blue Line LRT extension to 88th Avenue N.E. and design to Country Hills Boulevard",
+   "requests": [],
+   "match_note": "The proposed budget's highlights gave $71 million for the Blue Line to 88 Avenue NE (request 180, $71.4 million). The approval release gives $78 million and adds design of the next extension; it does not say what changed.",
+   "proposed_m": 71
+  },
+  {
+   "amount_m": 59,
+   "what": "Renew Village Square Leisure Centre",
+   "requests": [],
+   "proposed_m": 59
+  },
+  {
+   "amount_m": 47,
+   "what": "Redevelop the Forest Lawn Civic Centre",
+   "requests": [],
+   "proposed_m": 47
+  }
+ ],
+ "amendments": [
+  {
+   "id": "1",
+   "date": "2026-12-04",
+   "title": "Reducing new funding for City operations space",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [
+    302
+   ],
+   "match": "named",
+   "effect": "Ongoing funding for request 302 cut from $2.4 million to $2.0 million a year from 2028.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "2",
+   "date": "2026-12-04",
+   "title": "Removing the rest of the new City operations space funding",
+   "result": "carried",
+   "vote": "8-7",
+   "requests": [
+    302
+   ],
+   "match": "named",
+   "effect": "A further $2.0 million cut in 2028; with amendment 1, no new ongoing funding for request 302 in 2028.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "3",
+   "date": "2026-12-04",
+   "title": "Pausing Fleet Fuel Diversification spending until vehicles are ordered",
+   "result": "carried",
+   "vote": "14-1",
+   "requests": [
+    74
+   ],
+   "match": "name and amount",
+   "effect": "$3.9 million in 2028–2030 capital removed; Administration to return at the 2029 mid-cycle adjustments.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "6",
+   "date": "2026-12-04",
+   "title": "Removing future funding for Explore Downtown YYC marketing",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [
+    308
+   ],
+   "match": "named",
+   "effect": "$1.0 million a year in new ongoing funding from 2029 removed.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "7",
+   "date": "2026-12-04",
+   "title": "Cutting the Industrial Development Incentive in half",
+   "result": "carried",
+   "vote": "14-1",
+   "requests": [
+    255
+   ],
+   "match": "named",
+   "effect": "One-time funding cut from $20 million to $10 million: $5 million in each of 2027 and 2028, from the Fiscal Stability Reserve.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "8",
+   "date": "2026-12-04",
+   "title": "Removing the Industrial Development Incentive",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [
+    255
+   ],
+   "match": "named",
+   "effect": "The program keeps the $10 million left after amendment 7.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "9",
+   "date": "2026-12-04",
+   "title": "Cancelling the 2027 tax share shift from businesses to homes",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [],
+   "effect": "The 0.25% shift in tax share from non-residential to residential property goes ahead in 2027.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "10",
+   "date": "2026-12-04",
+   "title": "Ending permanent funding for the Planning Liaison Program",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [
+    299
+   ],
+   "match": "named",
+   "effect": "The proposed ongoing funding ($0.7 million a year in 2027 and 2028) removed.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "13",
+   "date": "2026-12-04",
+   "title": "Removing Downtown Office Conversion funding",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [
+    253
+   ],
+   "match": "named",
+   "effect": "The program keeps its funding, including $67.5 million in 2028.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "15",
+   "date": "2026-12-04",
+   "title": "Reducing new procurement staffing",
+   "result": "carried",
+   "vote": "12-3",
+   "requests": [
+    10
+   ],
+   "match": "named",
+   "effect": "New ongoing funding cut by about $0.4 million in 2027 and $1.3 million in 2028.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "16",
+   "date": "2026-12-04",
+   "title": "Rebalancing 2027 ice rental fees",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [],
+   "effect": "Smaller 2027 increases for youth ice users, larger for adults.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "17",
+   "date": "2026-12-04",
+   "title": "Holding youth field and turf fees at 2026 rates",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [],
+   "effect": "Youth field and turf fees held at 2026 rates; adult fees up 5%.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "19",
+   "date": "2026-12-04",
+   "title": "Removing the Regional Transit Strategy",
+   "result": "defeated",
+   "vote": "4-11",
+   "requests": [
+    174
+   ],
+   "match": "named",
+   "effect": "The $0.8 million in one-time funding for 2027 and 2028 stays.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "20",
+   "date": "2026-12-04",
+   "title": "Funding the Shaganappi clubhouse design from the Golf Course Reserve",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [
+    265
+   ],
+   "match": "named",
+   "effect": "The $5.0 million design in 2028 is funded from the Golf Course Reserve instead of tax-supported debt. The amount does not change.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "21",
+   "date": "2026-12-04",
+   "title": "Covering lost photo radar revenue for police from the Parking Reserve",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [],
+   "effect": "The Parking Reserve is not used for the $28 million revenue loss in 2027.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "22",
+   "date": "2026-12-04",
+   "title": "Funding the 2027 Low-Income Transit Pass from the Parking Reserve",
+   "result": "defeated",
+   "vote": "7-8",
+   "requests": [
+    171
+   ],
+   "match": "named",
+   "effect": "Defeated on Dec 4. See the reconsideration reported on Dec 9.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "22R",
+   "date": "2026-12-09",
+   "title": "Low-Income Transit Pass: the 2027 amount from a parking reserve (reconsidered)",
+   "result": "carried",
+   "vote": "13-2",
+   "requests": [
+    171
+   ],
+   "match": "subject",
+   "effect": "Reported as reconsidered and approved: the 2027 amount ($25.1 million) comes from a parking reserve and the pass is funded from the operating base from 2028. Reported by news; not yet in a City record.",
+   "source": "sprawl"
+  },
+  {
+   "id": "23",
+   "date": "2026-12-04",
+   "title": "Capping the Low-Income Transit Pass at $25 million a year",
+   "result": "defeated",
+   "vote": "5-10",
+   "requests": [
+    171
+   ],
+   "match": "named",
+   "effect": "The pass keeps the funding proposed.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "103A",
+   "date": "2026-12-04",
+   "title": "Reducing the Calgary Police Service budget by $28 million",
+   "result": "defeated",
+   "vote": "4-11",
+   "requests": [],
+   "effect": "The police operating budget is not reduced.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "103B",
+   "date": "2026-12-04",
+   "title": "Adding $25.1 million to the Calgary Fire Department by 2030",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [],
+   "effect": "These fire additions are not funded through this amendment.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "24",
+   "date": "2026-12-07",
+   "title": "Cutting RouteAhead transit funding",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [
+    166,
+    177,
+    178
+   ],
+   "match": "name and amount",
+   "effect": "The $12 million in 2027 ongoing funding and the $70 million in 2030 bus purchases stay.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "25",
+   "date": "2026-12-07",
+   "title": "Adding $28.8 million for established communities",
+   "result": "carried",
+   "vote": "8-7",
+   "requests": [
+    263,
+    233
+   ],
+   "match": "name",
+   "effect": "Adds $4.5 million to the Local Area Investment Fund and $24.3 million to Established Area Public Realm Enhancements, 2027–2030, by tax-supported debt.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "26",
+   "date": "2026-12-07",
+   "title": "Removing three growth applications from the budget",
+   "result": "carried",
+   "vote": "8-7",
+   "requests": [
+    212
+   ],
+   "match": "name",
+   "effect": "About $224 million in capital, mostly self-supported debt, and related operating funding removed for Providence, Saatoohtsi and West View, including the Highway 1 and 133 Street N.W. half interchange; to be considered for 2031–2034. The Sprawl describes the same vote as deferring four new communities, with $25 million tax-supported; the sources differ.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "27",
+   "date": "2026-12-07",
+   "title": "Cutting $20.1 million in Cemetery Development capital",
+   "result": "carried",
+   "vote": "8-7",
+   "requests": [
+    250
+   ],
+   "match": "named",
+   "effect": "$20.1 million in 2027–2030 capital removed (Budget ID P504_631).",
+   "source": "ward8_record"
+  },
+  {
+   "id": "28",
+   "date": "2026-12-07",
+   "title": "Adding a Park and Ride fee and raising reserved transit parking rates",
+   "result": "defeated",
+   "vote": "7-8",
+   "requests": [],
+   "effect": "The Councillor's page records the amendment as defeated 7-8 and also says the reserved parking increase passed while the daily fee was defeated. Shown as the page states it.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "29",
+   "date": "2026-12-07",
+   "title": "Redirecting 15 Street N.E. bridge funding to the 128 Avenue N.E. connection",
+   "result": "carried",
+   "vote": "14-1",
+   "requests": [],
+   "effect": "$25 million in 2028–2030 moved from replacing the bridge for vehicles to designing the 128 Avenue N.E. connection; no change to the total.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "30",
+   "date": "2026-12-07",
+   "title": "Ending free transit for children aged 6 to 12",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [],
+   "effect": "Children 12 and under continue to ride at no charge.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "32",
+   "date": "2026-12-07",
+   "title": "Adding $8 million for flashing-beacon crosswalks in every ward",
+   "result": "carried",
+   "vote": "15-0",
+   "requests": [],
+   "effect": "$2 million a year, 2027–2030, from reserves, for two crosswalks in each ward. New spending, not a request in the City's document.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "92",
+   "date": "2026-12-07",
+   "title": "Waiving patio and outdoor cafe fees",
+   "result": "carried",
+   "vote": "12-3",
+   "requests": [],
+   "effect": "City patio fees set to $0 for 2027–2030, about $190,000 less revenue in 2027.",
+   "source": "ward8_record"
+  },
+  {
+   "id": "N1",
+   "date": "2026-12-09",
+   "title": "$180 million for recreation facilities",
+   "result": "carried",
+   "vote": "9-6",
+   "requests": [
+    18
+   ],
+   "match": "name",
+   "effect": "Westside Recreation Centre $90 million, Rocky Ridge fieldhouse $70 million, New Brighton Athletic Park $10 million, Southland Leisure Centre $10 million. Funded by $70 million moved from CTrain vehicle replacement in 2030, $21 million from Municipal Complex Upgrades (request 18), $47.25 million from offsite levies and $35.4 million from reserves, as reported; these add to $173.65 million and the source does not explain the gap. Reported by news; not yet in a City record.",
+   "source": "sprawl"
+  },
+  {
+   "id": "N2",
+   "date": "2026-12-09",
+   "title": "Cutting $18 million for Indigenous housing",
+   "result": "defeated",
+   "vote": "4-11",
+   "requests": [
+    269
+   ],
+   "match": "name and amount",
+   "effect": "The Indigenous housing funding stays. Reported by news; not yet in a City record.",
+   "source": "sprawl"
+  },
+  {
+   "id": "N3",
+   "date": "2026-12-10",
+   "title": "Cutting the remaining $10 million from the affordable housing land fund",
+   "result": "defeated",
+   "vote": "7-8",
+   "requests": [],
+   "effect": "Carried 8-7 on Dec 9, then reconsidered and defeated on Dec 10, so the fund stays. Reported by news; not yet in a City record.",
+   "source": "sprawl"
+  },
+  {
+   "id": "N4",
+   "date": null,
+   "title": "Cutting operating funding to Platform Calgary",
+   "result": "defeated",
+   "vote": "6-9",
+   "requests": [],
+   "effect": "Reported by news; date not given.",
+   "source": "sprawl"
+  },
+  {
+   "id": "N5",
+   "date": null,
+   "title": "Cutting operating funding to Vibrant Communities Calgary and Contemporary Calgary",
+   "result": "defeated",
+   "vote": "3-12",
+   "requests": [],
+   "effect": "Reported by news; date not given.",
+   "source": "sprawl"
+  }
+ ],
+ "not_yet_published": {
+  "searched": "2026-12-11",
+  "what": "The approved amount for each request, and Council's full list of amendments.",
+  "where": [
+   "The City's news release of Dec 10 gives the totals and the 2027 tax figure, and says the approved 2027–2030 Budget document will be available in early 2027.",
+   "The City's 2027 Budget page still described the budget as proposed when read on Dec 11, 2026.",
+   "Council's meeting records: summaries of proceedings were posted for the budget meeting's days up to Dec 3; none yet for Dec 4, 7, 9 and 10, when the amendments were voted, and no minutes.",
+   "The 2027–2030 Budget open data (nnnm-9sfh) rows were last updated on Nov 10, 2026, and still hold the proposed budget.",
+   "The business-case document was reissued by the City on Nov 16, 2026; every amount, position and category read from it is unchanged.",
+   "Councillor Schmidt's voting record lists amendments up to Dec 7. Council voted on more than 120 amendments in all (Calgary Herald); the rest here come from news reports."
+  ]
+ },
+ "city_highlights_note": "Each line of the City's approval release beside the same line in the proposed budget's highlights (Nov 10, 2026). Where the two differ, both are shown and the City has not said why."
+}

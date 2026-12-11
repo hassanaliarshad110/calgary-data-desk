@@ -291,11 +291,11 @@ def main():
     out = {
         'note': 'Every business case in the City of Calgary\'s "2027-2030 budget request business cases": number, title, department, '
                 'business unit, the amounts and staff proposed, the City\'s own categories, and the page of the City\'s document. '
-                'Proposed to Council on November 10, 2026; not approved. Read by tools/budget_intel_extract.py; names are as the City prints them.',
+                'Proposed to Council on November 10, 2026. Council approved the budget with amendments on December 10, 2026; the amounts here are as proposed (ui/budget-intel/council-decision.json records the decision). Read by tools/budget_intel_extract.py; names are as the City prints them.',
         'source': {'title': '2027–2030 budget request business cases', 'publisher': 'The City of Calgary', 'url': URL,
                    'pages': len(pages), 'sha256': sha, 'modified': clean(mod.group(1))[:10] if mod else None,
                    'read': datetime.date.today().isoformat()},
-        'status': 'Proposed by Administration; before Council. Nothing here is approved until Council votes on the 2027–2030 budget.',
+        'status': 'Amounts as proposed by Administration on November 10, 2026. Council approved the 2027–2030 budget with amendments on December 10, 2026; the City has not yet published the approved amount of each request.',
         'units': {'cap_k': 'thousands of dollars: total, 2027, 2028, 2029, 2030, 2031 and later (the City\'s "4-Year Capital Budget Consideration")',
                   'needs_k': 'thousands of dollars: 2027, 2028, 2029, 2030, 2031 and later (the City\'s "10-Year Capital Infrastructure Needs")',
                   'one_time_m': 'millions of dollars, one-time: 2027, 2028, 2029, 2030', 'ongoing_m': 'millions of dollars, ongoing: 2027, 2028, 2029, 2030',

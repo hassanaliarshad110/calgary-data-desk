@@ -113,7 +113,9 @@ function renderPlan() {
   $('#bud-plan-card').hidden = !P;
   if (!P) return;
   const d = s => new Date(s.length === 7 ? s + '-15T12:00:00' : s + 'T12:00:00').toLocaleDateString('en-CA', s.length === 7 ? { month: 'long', year: 'numeric' } : { month: 'long', day: 'numeric', year: 'numeric' });
-  $('#bud-plan-sub').textContent = `${P.status} Council deliberations begin the week of November 23, 2026; approval is expected in December.`;
+  const AP = P.approved;
+  $('#bud-plan-title').textContent = AP ? '2027–2030 budget, approved by Council on December 10, 2026' : 'Proposed 2027–2030 budget';
+  $('#bud-plan-sub').textContent = AP ? `${P.status} ${AP.note}` : `${P.status} Council deliberations begin the week of November 23, 2026; approval is expected in December.`;
   const H = P.household, W = P.water_2027, T = P.tax_path;
   const cum = (T.pct.reduce((a, p) => a * (1 + p / 100), 1) - 1) * 100;
   const link = (u, t) => `<button class="link-btn small" data-open="${esc(u)}">${esc(t)}</button>`;
@@ -121,14 +123,29 @@ function renderPlan() {
   const yrs = O ? O.years : [];
   const depNames = dep ? [...new Set(yrs.flatMap(y => ((dep[y] || {}).operating || []).map(x => x.name)))] : [];
   const opv = (y, n) => (((dep[y] || {}).operating || []).find(x => x.name === n) || {}).value;
-  $('#bud-plan').innerHTML = `
+  const AT = AP && AP.tax_path;
+  const approvedHtml = AP ? `
+    <h3>What Council approved</h3>
+    <div class="bud-path">
+      <div class="istat"><b>+${fmt(AP.tax_revenue_increase_2027_pct, 1)}%</b><span>City property tax revenue from existing properties, 2027 (proposed +${fmt(P.headline.tax_revenue_increase_2027_pct, 0)}%)</span></div>
+      <div class="istat"><b>+${fmt(AP.total_property_tax_2027_pct, 1)}%</b><span>Total property tax, 2027, with the provincial portion (City estimate)</span></div>
+      <div class="istat"><b>+$${fmt(AP.household.total_month_more)}</b><span>A month for a typical home in 2027: $${fmt(AP.household.total_property_tax_month_more)} property tax, $${fmt(AP.household.water_waste_recycling_month_more)} water, waste and recycling (City estimate)</span></div>
+      <div class="istat"><b>$${fmt(AP.operating_2027_billion)} billion</b><span>Operating expenditures, 2027</span></div>
+      <div class="istat"><b>$${fmt(AP.capital_2027_2030_billion)} billion</b><span>Capital, 2027 to 2030, including $${fmt(AP.new_capital_billion)} billion new</span></div>
+    </div>
+    <div class="table-wrap"><table class="data"><thead><tr><th scope="col">Municipal property tax revenue</th>${AT.years.map(y => `<th scope="col" class="num">${y}</th>`).join('')}</tr></thead><tbody>
+      <tr><td>Proposed, November 10</td>${T.pct.map(v => `<td class="num">+${fmt(v, 1)}%</td>`).join('')}</tr>
+      <tr class="cmp-city-row"><td><b>Approved, December 10</b></td>${AT.pct.map((v, i) => `<td class="num"><b>+${fmt(v, 2)}%</b>${AT.status[i] === 'reported' ? ' <small>(reported)</small>' : ''}</td>`).join('')}</tr></tbody></table></div>
+    <p class="card-sub">${esc(AP.what)} ${esc(AT.source)} ${esc(AP.household.basis)} Source: ${link(AP.url, AP.source)}; ${AP.news.map(([t, u]) => link(u, t)).join(', ')}. <a href="${esc(AP.more)}">Council’s decision and the amendments, request by request</a>.</p>
+    <h3>As proposed on November 10, 2026</h3>` : '';
+  $('#bud-plan').innerHTML = `${approvedHtml}
     <div class="bud-plan-grid">
-      <div><h3>What it would cost a typical home in 2027</h3>
+      <div><h3>${AP ? 'What the proposed budget estimated for a typical home in 2027' : 'What it would cost a typical home in 2027'}</h3>
         <div class="table-wrap"><table class="data"><thead><tr><th scope="col">Each month</th><th scope="col" class="num">2026</th><th scope="col" class="num">2027 proposed</th><th scope="col" class="num">Change</th></tr></thead>
         <tbody>${H.lines.map(l => `<tr${l.item === 'Total' ? ' class="cmp-city-row"' : ''}><td>${l.item === 'Total' ? '<b>Total</b>' : esc(l.item)}</td><td class="num">$${fmt(l.m2026)}</td><td class="num">$${fmt(l.m2027)}</td><td class="num"><b>+$${fmt(l.change)}</b></td></tr>`).join('')}</tbody></table></div>
         <p class="card-sub">That is about $${fmt(H.lines[2].change * 12)} more a year. ${esc(H.basis)} Source: ${link(H.url, H.source)}.</p>
         <p><a class="btn small" href="studies/what-calgarians-pay/calculator.html">Work out your own bill, 2026 to 2030</a> <a class="btn small" href="studies/what-calgarians-pay/">How Calgary compares</a></p></div>
-      <div><h3>Property tax, year by year</h3>
+      <div><h3>${AP ? 'Property tax, year by year, as proposed' : 'Property tax, year by year'}</h3>
         <div class="bud-path">${T.years.map((y, i) => `<div class="istat"><b>+${fmt(T.pct[i], 1)}%</b><span>${y}${i ? ' (reported)' : ''}</span></div>`).join('')}</div>
         <p class="card-sub">If every year passes as proposed, the City would collect about ${fmt(cum, 0)}% more property tax from existing properties in 2030 than in 2026 (each year's increase compounds on the last). ${esc(T.source)} ${esc(T.context)}</p></div>
     </div>
@@ -144,10 +161,10 @@ function renderPlan() {
       <tr><td>Capital, new (proposed)</td>${yrs.map(y => `<td class="num">${fmt(((O.totals[y] || {}).capital || {}).proposed, 0)}</td>`).join('')}</tr>
       <tr><td>Capital, approved in earlier budgets</td>${yrs.map(y => `<td class="num">${fmt(((O.totals[y] || {}).capital || {}).approved, 0)}</td>`).join('')}</tr></tbody></table></div>
     <p class="card-sub">${esc(O.note)} ${esc(P.comparability)} Source: City of Calgary, ${link(O.page, 'open data: 2027–2030 Budget (' + O.dataset + ')')}${O.fetched ? ', read ' + esc(O.fetched) : ''}.</p>` : ''}
-    <h3>What the money would buy (the City's highlights)</h3>
+    <h3>${AP ? 'What the money would buy (the City’s highlights of the proposed budget)' : 'What the money would buy (the City\'s highlights)'}</h3>
     <ul class="bud-inv">${P.investments.map(([g, a, w]) => `<li><b>${esc(a)}</b> ${esc(w)} <span class="card-sub">${esc(g)}</span></li>`).join('')}</ul>
     <p class="card-sub">Where 2027 revenue would come from: ${P.revenue_2027_pct.map(([n, p]) => `${esc(n)} ${p}%`).join(', ')}.</p>
-    <p class="card-sub">Documents: ${P.documents.map(([t, u]) => link(u, t)).join(' · ')}. Have your say: written comments and registration to speak are open on the City's budget page. Figures as published by the City on ${esc(d(P.presented))}; they will change if Council amends the budget.</p>`;
+    <p class="card-sub">Documents: ${P.documents.map(([t, u]) => link(u, t)).join(' · ')}. ${AP ? `Figures in this part as published by the City on ${esc(d(P.presented))}, before Council’s amendments; the approved figures are at the top.` : `Have your say: written comments and registration to speak are open on the City's budget page. Figures as published by the City on ${esc(d(P.presented))}; they will change if Council amends the budget.`}</p>`;
 }
 
 // where the money comes from: operating revenue by source (the City's budget book)
