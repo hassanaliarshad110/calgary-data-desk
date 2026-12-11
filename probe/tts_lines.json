@@ -1,9 +1,13 @@
 {
  "v": [
-  "Those giant white numbers on this Calgary hill were made by soldiers.",
-  "During the First World War, they trained nearby, at Sarcee Camp.",
-  "They hauled thousands of stones up the hill in sacks, and spelled out their battalion numbers.",
-  "Today, one original number and several recreated ones mark the hill, in Battalion Park.",
-  "Did you know what they were? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh two, Calgary was getting rid of American silver dollars.",
+  "A hundred and twenty-four years ago today, a small-town weekly printed the news.",
+  "It said that after New Year, they would not be taken at par in any offices in the city.",
+  "In other words, an American dollar would no longer count as a full dollar.",
+  "Back then, Canada didn't have a silver dollar of its own in circulation.",
+  "Its first came in nineteen thirty-five, for King George the Fifth's Silver Jubilee.",
+  "Today, Canada's dollar coin is the loonie, in circulation since nineteen eighty-seven.",
+  "Do you still find American coins in your change? Yes or no?"
+ ],
+ "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
 }
