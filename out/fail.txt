@@ -1,0 +1,8 @@
+none                               js errors: 0  | banner: false | empty-state boxes: none | NaN/undefined text: none
+budget.json                        js errors: 0  | banner: true | empty-state boxes: operating:1 capital:1 revenue:1 | NaN/undefined text: none
+tax.json                           js errors: 0  | banner: false | empty-state boxes: revenue:1 simulator:1 | NaN/undefined text: none
+business-cases.json                js errors: 0  | banner: true | empty-state boxes: overview:2 operating:1 capital:1 cases:1 projects:1 performance:1 | NaN/undefined text: none
+crosswalk.json                     js errors: 0  | banner: true | empty-state boxes: none | NaN/undefined text: none
+council-decision.json              js errors: 0  | banner: false | empty-state boxes: decision:1 | NaN/undefined text: none
+infra.json + accountability.json   js errors: 0  | banner: false | empty-state boxes: performance:1 | NaN/undefined text: none
+ward file (map)                    js errors: 0  | banner: false | empty-state boxes: overview:1 | NaN/undefined text: none
