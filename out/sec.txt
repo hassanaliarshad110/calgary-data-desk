@@ -1,0 +1,17 @@
+PASS the test can see every call the screen makes to the site (the bridge object is one shared object)  [{"n":51,"same":true}]
+PASS browsing all twelve sections, filtering, opening a request, paging, the simulator and the map: the screen makes exactly the five read calls it is written to use, and no other  [calls: compare_wards, get_accountability, get_budget, get_infra, get_property_tax; browser storage writes: none]
+PASS pressing the site's own theme button adds only the site's existing theme call (set_theme, which saves the light or dark choice in this browser)  [calls: set_theme]
+PASS "Save this list" makes exactly one more call, save_csv, which hands a file to the browser's downloads  [save_csv -> Calgary 2027-2030 budget requests.csv]
+PASS nothing is stored in the browser by the screen (the only storage writes are the site's own theme setting, made by the theme button)  [set cdd-web-theme]
+PASS no cookie is set, no browser database is opened, no beacon is sent, no window is opened by script  [{"cookie":[],"idb":[],"beacon":[],"open":[]}]
+PASS the address bar is only rewritten in place to remember the section (no new history entries, same page)  [replace /?view=budget-intelligence | replace /?view=budget-intelligence&bi=actual | replace /?view=budget-intelligence&bi=capital | replace /?view=budget-intelligence&bi=cases | replace /?view=budget-intelligence&bi=checks | replace /?view=budget-intelligence&]
+PASS every network request while the screen is open is a GET to the site itself: nothing is sent anywhere  [8 requests; other hosts: none; not GET: 0]
+PASS the files it reads are the site's existing data files and its own two  [budget-intel/budget-vs-actual.json, budget-intel/business-cases.json, budget-intel/council-decision.json, budget-intel/crosswalk.json, data/accountability.json, data/budget.json, data/infra.json, data/tax.json]
+PASS no script errors  [[]]
+PASS the test data reached the screen (both data files were replaced with copies carrying markup in every text field)  [files replaced 26 times; markup visible as plain text on: overview, decision, operating, capital, cases, projects, performance, links, checks]
+PASS no injected markup ran as code on any of the twelve sections (no element, script or handler was created from the data)  [[] dialogs 0]
+PASS a javascript: address planted as the document's address is not used as a link, and clicking a document link runs nothing  [links with a javascript: address: 0; code ran: 0; first link: https://www.calgary.ca/content/dam/www/ca/city-manager/documents/2027-]
+PASS every section still draws with the tampered data (no crash)  [[]]
+PASS unknown or hostile values in the address (?bi=..., ?case=...) run nothing and fall back to a normal section  [bi=%3Cimg%20src%3Dx%20→overview | bi=cases&case=%3Cscrip→cases | bi=__proto__→overview | bi=constructor→overview | case=99999→cases | case=-1→cases | case=1e9→cases | bi=cases&case=82%22%3E→cases []]
+
+passed 15 failed 0

@@ -1,0 +1,84 @@
+Checks on the figures in this centre
+
+Run in your browser on today’s data: 10 passed, 7 to know about, 0 to check, 0 missing
+
+How it’s counted
+
+Every check says what was compared and how, so anyone can repeat it. Nothing in a source is ever corrected to make a check pass: where two City sources disagree, both figures are shown.
+
+PASSED
+Every business case was read
+384 cases, numbered 1 to 384 with none missing.
+The City’s contents list 384 requests; all were read (124 operating, 260 capital). When the file was made, each title was matched to the contents, each printed page number to the PDF’s own page, and every figure row was read a second time with a different PDF reader (1,152 rows, no differences).
+Formula
+case numbers = 1, 2, 3 … N; count = the count stored when the file was made
+Inputs
+ui/budget-intel/business-cases.json
+Source
+https://www.calgary.ca/content/dam/www/ca/city-manager/documents/2027-2030-budget/2027-2030-operating-capital-budget-requests.pdf
+Period
+The City’s document as last changed 16 Nov 2026
+PASSED
+Each capital request’s total equals its years
+All 260 totals equal the sum of 2027 to 2030 and later (within $3,000 of rounding).
+Formula
+|total − (2027 + 2028 + 2029 + 2030 + 2031 and later)| ≤ 3 ($000s)
+Inputs
+cap_k of each capital case
+Limits
+The City rounds each year to $1,000.
+PASSED
+Each capital request’s four purposes add to 100%
+All 260 do.
+Formula
+maintenance + growth + service enhancement + transformative = 100% (±1)
+PASSED
+No negative amounts
+No request carries a negative amount or position count.
+Formula
+every figure ≥ 0
+PASSED
+The capital requests add up to the City’s open data
+Within 0.07% in every year from 2027 to 2030.
+Proposed capital ($ millions)	2027	2028	2029	2030	2027–2030
+Sum of the 260 capital business cases	1,554.1	3,016.3	4,027.5	4,426.9	13,024.7
+City open data, “Proposed” capital	1,555.2	3,017.6	4,028.8	4,427.8	13,029.4
+Difference	-1.2	-1.4	-1.3	-0.9	-4.7
+
+Two City sources published separately agree to within a few million dollars of $13 billion. The small difference is not explained by either source; the open data rounds each line to $0.1 million.
+
+Formula
+Σ cases’ amount for the year ÷ 1,000 compared with Σ open-data rows where fund = Capital and status = Proposed
+Inputs
+business-cases.json; nnnm-9sfh (read 2026-12-10 08:34)
+Period
+2027 to 2030
+Limits
+Passes when every year is within 0.5%.
+TO KNOW
+The same check, business unit by business unit
+27 of 33 business units match within $1 million; 6 differ, and their differences net to $1.8 million.
+
+The 6 that differ almost cancel out, which suggests the two sources file some of the same projects under different business units (for example the unit that asks for a project and the unit that builds it). That is an inference from the numbers; the City has not published a mapping.
+
+For 3 of them, a single request equals the difference in every year from 2027 to 2030 (within $0.2 million), which is what would be seen if the open data files that request under another unit: Downtown Strategy: 219. Downtown Streetscape and Public Realm Program ($31.4 million); Mobility: 57. Major Road Reconstruction ($44.3 million); Recreation & Social Programs: 82. GamePLAN - Wave 1 Projects ($283.8 million).
+
+Business unit ($ millions, 2027–2030)	Business cases	Open data, proposed	Difference
+Public Spaces Delivery	1,235.2	1,628.7	-393.5
+Recreation & Social Programs	336.3	52.4	283.9
+Mobility	958.9	914.9	44.0
+Downtown Strategy	43.9	12.4	31.5
+Project Development	614.6	583.5	31.1
+City & Regional Planning	24.2	23.0	1.2
+Calgary Transit	1,105.8	1,106.5	-0.7
+Information Technology	142.7	143.2	-0.5
+Human Resources	14.4	14.7	-0.3
+Capital Planning & Business Services	51.7	52.0	-0.3
+Real Estate & Development Services	178.6	178.9	-0.3
+Facilities	518.9	519.1	-0.2
+Emergency Management & Community Safety	119.2	119.4	-0.2
+Calgary Fire	229.2	229.1	0.1
+Fleet & Inventory	610.1	610.2	-0.1
+Chief Housing Office	217.9	218.0	-0.1
+Assessment & Tax	3.0	3.1	-0.1
+Civic Partners	179.9	17

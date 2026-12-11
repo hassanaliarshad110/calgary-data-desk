@@ -1,0 +1,31 @@
+What a tax increase would mean for one home Hypothetical
+
+Municipal property tax only, residential property
+
+This is a what-if, not a tax bill and not a forecast. It applies one percentage evenly to this year’s tax. Real bills depend on how each home’s 2027 assessment changes against the rest of the city.
+Your home’s 2026 assessed value
+Increase in municipal property tax for 2027: 12.86%
+
+Approved Council approved 12.86% more property tax revenue from existing properties in 2027 (the City states 12.9%); 15% was proposed. The slider starts at the approved figure. Approved, 12.86% Proposed, 15%
+
+$2,747
+2026 municipal tax, a year ($229 a month)
+$3,100
+2027 at +12.86%, a year ($258 a month)
++$353
+more a year (+$29.44 a month)
+$324.2 million
+raised citywide by 12.86% on the 2026 levy
+How it is worked out
+2026 tax
+Assessed value × the 2026 municipal residential rate, 0.0038906 (Bylaw 9M2026, the 2026 Property Tax Bylaw (passed March 31, 2026)) Approved
+2027 what-if
+2026 tax × (1 + the percentage chosen) Hypothetical
+Citywide
+The percentage chosen × the 2026 municipal levy on all property, $2,520.9 million Calculated
+Left out
+Provincial education property tax, water, wastewater, stormwater and waste charges; business and other non-residential property.
+Why the City’s figure differs
+For its typical home the City estimates $229 a month in 2026 and $266 in 2027, about 16% more, because 2027 assessments shift the share each property type pays. An even percentage cannot show that shift.
+
+For the whole household bill from 2026 to 2030 (tax, water and waste, on the City’s own figures) use the bill calculator from the study What Calgarians pay.

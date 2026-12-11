@@ -1,0 +1,13 @@
+page build exit 0
+not read: data/compare.json
+python files exit 0
+preview: plan_2027 in data/budget.json replaced with the branch's data/budget_2027.json
+budget_intel_check exit 0: {'pass': 17, 'note': 6, 'gap': 1, 'FAIL': 0}
+genie_test exit 0
+assistants: 25 passed, 0 failed
+smoke exit 0: mobile   budget-intelligence  shown   6088 err:0 fail:0   mobile   budget               shown  21192 err:0 fail:0   
+ux exit 0:  passed 89 failed 0 
+interact exit 0: 40 PASS, 0 FAIL
+sec exit 0: 15 PASS, 0 FAIL
+fail exit 0
+shots exit 0
