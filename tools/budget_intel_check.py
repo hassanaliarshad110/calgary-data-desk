@@ -173,6 +173,37 @@ def main():
     else:
         add('note', 'Checks against the built data were not run', 'No --data folder was given.')
 
+    # ---- Council's decision (ui/budget-intel/council-decision.json, kept by hand)
+    cdp = os.path.join(ROOT, 'ui', 'budget-intel', 'council-decision.json')
+    if os.path.exists(cdp):
+        cd = load(cdp)
+        ns_set = {c['n'] for c in C}
+        srcs = cd.get('sources') or {}
+        bad_n = [n for x in (cd.get('amendments') or []) + (cd.get('city_highlights') or []) for n in x.get('requests') or [] if n not in ns_set]
+        used = [cd['decision']['source'], cd['decision']['vote']['source']] + [x['source'] for x in cd.get('amendments') or []] + \
+               [h['source'] for h in cd.get('headline') or []] + list(cd['tax_path']['sources'])
+        bad_s = sorted({k for k in used if k not in srcs})
+        bad_u = sorted(k for k, v in srcs.items() if not str(v.get('url', '')).startswith('https://') or v.get('kind') not in ('city', 'councillor', 'news'))
+        bad_v = [x['id'] for x in cd.get('amendments') or [] if x['result'] not in ('carried', 'defeated')
+                 or (x['result'] == 'carried') != (int(x['vote'].split('-')[0]) > int(x['vote'].split('-')[1]))]
+        ids = [x['id'] for x in cd.get('amendments') or []]
+        tp = cd['tax_path']
+        tp_ok = len(tp['years']) == len(tp['proposed']) == len(tp['approved']) == len(tp['status']) == 4
+        res = 'FAIL' if bad_n or bad_s or bad_u or bad_v or len(ids) != len(set(ids)) or not tp_ok else 'pass'
+        add(res, 'Council\'s decision: every line names a known source and request',
+            f"{len(ids)} amendments, {len(cd.get('city_highlights') or [])} release lines; unknown requests {bad_n or 'none'}, unknown sources {bad_s or 'none'}, "
+            f"bad source entries {bad_u or 'none'}, votes not matching results {bad_v or 'none'}, repeated ids {len(ids) - len(set(ids))}, tax path complete {tp_ok}.")
+        plan = os.path.join(ROOT, 'data', 'budget_2027.json')
+        if os.path.exists(plan):
+            ap = (load(plan).get('approved') or {})
+            same = ap.get('date') == cd['decision']['date'] and (ap.get('tax_path') or {}).get('pct') == tp['approved']
+            add('pass' if same else 'FAIL', 'Council\'s decision: the City budget screen and this centre give the same approved figures',
+                f"data/budget_2027.json approved {ap.get('date')} {(ap.get('tax_path') or {}).get('pct')}; council-decision.json {cd['decision']['date']} {tp['approved']}.")
+        add('note', 'Council\'s decision: approved amounts per request', 'Not yet published by the City (searched ' + str(cd['not_yet_published']['searched']) +
+            '); request amounts stay as proposed.')
+    else:
+        add('note', 'Council\'s decision is not recorded', 'ui/budget-intel/council-decision.json is missing.')
+
     fails = [c for c in out if c['result'] == 'FAIL']
     counts = {k: sum(1 for c in out if c['result'] == k) for k in ('pass', 'note', 'gap', 'FAIL')}
     for c in out:

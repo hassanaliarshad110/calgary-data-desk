@@ -124,7 +124,9 @@ TOPICS = [
      'it is placed after the study\'s chapters. Do not rewrite, shorten or re-compute the study\'s figures, and take no side on the budget.'),
     ('budget_requests', 'The 2027 to 2030 budget requests: where the money would go',
      'All 384 requests behind the proposed budget: by Council priority, department and purpose, the largest, and the positions they would add.', 'Budget',
-     'The business cases behind the City\'s proposed 2027 to 2030 budget (get_dashboard section budget_intelligence: part summary, '
+     'The business cases behind the City\'s 2027 to 2030 budget, which Council approved with amendments on December 10, 2026 (get_dashboard '
+     'section budget_intelligence: part decision first, for the approved headline figures, the tax path and the amendments found, each with '
+     'its source; request amounts are as proposed because the City has not yet published each approved amount; then part summary, '
      'then priorities, departments, service_areas, wards and checks; part cases with find, kind or ward for lists; part case with '
      'find = a case number for one request). Set out: how many requests there are and what they add up to, year by year (capital; '
      'operating one-time; operating ongoing additions; positions); new capital by the City\'s own purpose split (maintenance or '

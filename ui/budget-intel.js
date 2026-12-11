@@ -14,12 +14,12 @@
   const DOC = 'https://www.calgary.ca/content/dam/www/ca/city-manager/documents/2027-2030-budget/2027-2030-operating-capital-budget-requests.pdf';
   const Y4 = ['2027', '2028', '2029', '2030'];
   const SECTIONS = [
-    ['overview', 'Overview', 'dashboard'], ['operating', 'Operating', 'coins'], ['capital', 'Capital', 'crane'], ['revenue', 'Revenue and tax', 'budget'],
+    ['overview', 'Overview', 'dashboard'], ['decision', 'Council decision', 'ballot'], ['operating', 'Operating', 'coins'], ['capital', 'Capital', 'crane'], ['revenue', 'Revenue and tax', 'budget'],
     ['actual', 'Budget vs actual', 'compare'], ['cases', 'Business cases', 'file'], ['projects', 'Capital projects', 'cone'],
     ['performance', 'Performance', 'activity'], ['simulator', 'Tax simulator', 'sliders'], ['links', 'Connected data', 'layers'], ['checks', 'Data checks', 'check'],
   ];
   const S = {
-    sec: 'overview', loading: null, BUD: null, TAX: null, CMP: null, ACC: null, INF: null, BC: null, XW: null, err: {},
+    sec: 'overview', loading: null, BUD: null, TAX: null, CMP: null, ACC: null, INF: null, BC: null, XW: null, CD: null, err: {}, amF: '',
     layer: 'tax', charts: {}, map: null, opYear: '2026', capYear: '2027', revYear: '2026', bvaYear: '2025', BVA: null,
     f: { q: '', type: '', theme: '', dept: '', ward: '', rationale: '', risk: '', stage: '', fund: '', flag: '', sort: 'n' }, open: null, page: 0, checks: null,
   };
@@ -61,6 +61,18 @@
   const fteOf = c => c.type === 'operating' ? sum(c.ftes) : 0;
   const cases = () => (S.BC && S.BC.cases) || [];
 
+  // Council's decision (ui/budget-intel/council-decision.json, kept by hand): every figure names its source and what kind of source it is
+  const cdSrc = k => { const x = S.CD && S.CD.sources[k]; return x ? src(x.label, x.url) : esc(k); };
+  const cdKind = k => { const x = S.CD && S.CD.sources[k]; return !x ? '' : x.kind === 'city' ? st('approved', 'City') : x.kind === 'councillor' ? st('reported', 'Councillor’s record') : st('reported', 'Reported · news'); };
+  const amendsOf = n => S.CD ? S.CD.amendments.filter(a => (a.requests || []).includes(n)) : [];
+  const hlOf = n => S.CD ? S.CD.city_highlights.filter(h => (h.requests || []).includes(n)) : [];
+  const outcome = n => { const A = amendsOf(n); return A.some(a => a.result === 'carried') ? 'amended' : A.length ? 'kept' : hlOf(n).length ? 'listed' : ''; };
+  const OUT = { amended: ['actual', 'Changed by an amendment'], kept: ['reported', 'An amendment to change it was defeated'], listed: ['approved', 'Named in the City’s approval release'], '': ['none', 'Request outcome not yet published'] };
+  const outSt = n => S.CD ? st(...OUT[outcome(n)]) : st('proposed', 'Proposed · not approved');
+  const amWord = a => a.result === 'carried' ? st('approved', 'Carried ' + a.vote) : st('none', 'Defeated ' + a.vote);
+  const amLabel = a => /^N/.test(a.id) ? 'Reported amendment' : /R$/.test(a.id) ? `Amendment ${esc(a.id.slice(0, -1))}, reconsidered` : `Amendment ${esc(a.id)}`;
+  const decided = () => !!S.CD;
+
   // ---------------------------------------------------------------- data
   async function getStatic(path) {
     const r = await fetch(path, { cache: 'no-cache' });
@@ -78,6 +90,7 @@
         BC: () => getStatic('budget-intel/business-cases.json'),
         XW: () => getStatic('budget-intel/crosswalk.json'),
         BVA: () => getStatic('budget-intel/budget-vs-actual.json'),
+        CD: () => getStatic('budget-intel/council-decision.json'),
       };
       await Promise.all(Object.entries(want).map(([k, fn]) => fn().then(v => { S[k] = v; }).catch(e => { S.err[k] = String((e && e.message) || e); })));
     })();
@@ -109,7 +122,7 @@
     const main = $('#bi-main');
     main.innerHTML = '';
     const fail = e => { main.innerHTML = `<section class="card">${empty('This section could not be drawn', String((e && e.message) || e))}</section>`; };
-    try { const r = ({ overview, operating, capital, revenue, actual, cases: casesView, projects, performance, simulator, links, checks })[sec](main); if (r && r.catch) r.catch(fail); } catch (e) { fail(e); }
+    try { const r = ({ overview, decision, operating, capital, revenue, actual, cases: casesView, projects, performance, simulator, links, checks })[sec](main); if (r && r.catch) r.catch(fail); } catch (e) { fail(e); }
     if (!keep) { const v = $('#view-budget-intelligence'); if (v && v.scrollTo) v.scrollTo({ top: 0 }); }
     const cur = $('#bi-rail [aria-checked="true"]'); if (cur && cur.scrollIntoView && window.innerWidth <= 980) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
@@ -117,6 +130,7 @@
     const b = S.BUD, bits = [];
     if (b && b.fetched) bits.push(`City open budget read ${stampText(b.fetched)}`);
     if (S.BC) bits.push(`business cases read ${longDate(S.BC.source.read)}`);
+    if (S.CD) bits.push(`Council’s decision recorded ${longDate(S.CD.checked)}`);
     $('#bi-fresh').textContent = bits.join(' · ') || 'Loading';
     const errs = Object.entries(S.err).filter(([k]) => ['BUD', 'BC', 'XW'].includes(k));
     $('#bi-error').hidden = !errs.length;
@@ -156,20 +170,28 @@
     const kpis = [];
     if (F.op26) kpis.push(k('Operating budget, 2026', usdS(F.op26.value), 'Day-to-day services, net of recoveries. City open budget.', st(ST[F.op26.status] || 'estimate', F.op26.status), series(0)));
     if (F.cap26) kpis.push(k('Capital budget, 2026', usdS(F.cap26.value), 'Building and replacing things that last. City open budget.', st(ST[F.cap26.status] || 'estimate', F.cap26.status), series(0)));
-    if (isNum(F.op27)) kpis.push(k('Operating, 2027', usdS(F.op27), 'Counted differently from 2026 by the City, so the two are not compared here.', st('proposed', 'Proposed'), series(1)));
-    if (isNum(F.capProp)) kpis.push(k('New capital, 2027–2030', usdS(F.capProp), `Plus ${usdS(F.capAppr)} that Council approved in earlier budgets for the same years.`, st('proposed', 'Proposed'), series(1)));
-    if (plan) kpis.push(k('Property tax revenue, 2027', `+${fmt(plan.headline.tax_revenue_increase_2027_pct)}%`, 'Increase required from existing properties, as the City states it.', st('proposed', 'Proposed'), series(7)));
-    if (hh) kpis.push(k('Typical home, a month', `$${fmt(hh.m2026)} <small>→</small> $${fmt(hh.m2027)}`, 'Property tax, water and waste, 2026 to 2027. The City’s estimate.', st('estimate', 'City estimate'), series(7)));
-    if (S.BC) kpis.push(k('Business cases', fmt(cases().length), `${fmt(F.nOp)} operating and ${fmt(F.nCap)} capital requests, each with its page in the City’s document.`, st('proposed', 'Proposed'), series(2)));
+    const D = S.CD, H = key => D && D.headline.find(h => h.key === key);
+    if (H('tax_2027')) kpis.push(k('Property tax revenue, 2027', H('tax_2027').approved, `Approved by Council on ${longDate(D.decision.date)}; ${H('tax_2027').proposed} was proposed. City news release.`, st('approved', 'Approved'), series(7)));
+    if (H('operating_2027')) kpis.push(k('Operating, 2027', esc(H('operating_2027').approved), 'Operating expenditures in the approved budget, rounded as the City states it.', st('approved', 'Approved'), series(1)));
+    if (H('capital_4yr')) kpis.push(k('Capital, 2027–2030', esc(H('capital_4yr').approved), 'Including $13 billion in new capital infrastructure, as the City states it.', st('approved', 'Approved'), series(1)));
+    if (H('household')) kpis.push(k('Typical home, 2027', esc(H('household').approved), '$21 property tax and $16 water, waste and recycling, on a home assessed at $688,000. The City’s estimate.', st('estimate', 'City estimate'), series(7)));
+    if (!D && isNum(F.op27)) kpis.push(k('Operating, 2027', usdS(F.op27), 'Counted differently from 2026 by the City, so the two are not compared here.', st('proposed', 'Proposed'), series(1)));
+    if (!D && isNum(F.capProp)) kpis.push(k('New capital, 2027–2030', usdS(F.capProp), `Plus ${usdS(F.capAppr)} that Council approved in earlier budgets for the same years.`, st('proposed', 'Proposed'), series(1)));
+    if (!D && plan) kpis.push(k('Property tax revenue, 2027', `+${fmt(plan.headline.tax_revenue_increase_2027_pct)}%`, 'Increase required from existing properties, as the City states it.', st('proposed', 'Proposed'), series(7)));
+    if (!D && hh) kpis.push(k('Typical home, a month', `$${fmt(hh.m2026)} <small>→</small> $${fmt(hh.m2027)}`, 'Property tax, water and waste, 2026 to 2027. The City’s estimate.', st('estimate', 'City estimate'), series(7)));
+    if (S.BC) kpis.push(k('Business cases', fmt(cases().length), `${fmt(F.nOp)} operating and ${fmt(F.nCap)} capital requests, each with its page in the City’s document.${D ? ` ${fmt(new Set(D.amendments.flatMap(a => a.requests || [])).size)} are named in an amendment found so far.` : ''}`, st('proposed', D ? 'Proposed amounts' : 'Proposed'), series(2)));
     if (S.BC) kpis.push(k('New positions, 2027', fmt(F.bcFte[0]), `Full-time equivalents in the operating requests; ${fmt(sum(F.bcFte))} when the four years’ figures are added.`, st('proposed', 'Proposed'), series(2)));
 
     const top = cases().filter(c => c.type === 'capital').sort((a, c) => capOf(c) - capOf(a)).slice(0, 8);
     const themes = (S.BC ? S.BC.themes : []).map(t => [t, sum(cases().filter(c => c.theme === t).map(capOf)), cases().filter(c => c.theme === t).length, cases().filter(c => c.theme === t && c.type === 'capital').length]);
     main.innerHTML = `
-      <section class="card"><div class="card-head"><div><h2>Where the City’s money is going, and what is still to be decided</h2>
+      ${S.CD ? `<section class="card"><div class="card-head"><div><h2>Council approved the 2027–2030 budget on ${longDate(S.CD.decision.date)} ${st('approved', 'Approved')}</h2>
+        <p class="card-sub">${esc(S.CD.decision.next)}</p></div><div class="card-tools"><button type="button" class="link-btn small" data-sec="decision">Council’s decision</button></div></div>
+        <p class="bi-lead">This centre shows <b>what Council approved</b>, <b>what was actually spent</b> where the City publishes it, and the ${S.BC ? fmt(cases().length) : ''} requests the budget was built from. <b>The City has not yet published the approved amount for each request</b>, so the request amounts here are still the amounts proposed, each with any amendment found so far (checked ${longDate(S.CD.checked)}).</p>
+        ${stage}</section>` : `<section class="card"><div class="card-head"><div><h2>Where the City’s money is going, and what is still to be decided</h2>
         <p class="card-sub">${plan ? esc(plan.status) : 'The proposed 2027–2030 budget'}</p></div></div>
         <p class="bi-lead">Calgary’s Council is deciding a four-year budget. This centre shows <b>what is approved</b>, <b>what was actually spent</b> where the City publishes it, and <b>what is only proposed</b>, each marked as such, with every one of the ${S.BC ? fmt(cases().length) : ''} requests behind the proposal and the page of the City’s document it comes from.</p>
-        ${stage}</section>
+        ${stage}</section>`}
       <div class="bi-kpis">${kpis.join('') || empty('The figures could not be loaded', S.err.BUD)}</div>
       <div class="bi-cmd">
         <section class="card"><div class="card-head"><div><h2>Map layers</h2><p class="card-sub">By ward. Citywide spending is never divided among wards.</p></div></div>
@@ -187,14 +209,14 @@
         </div>
       </div>
       <div class="bi-three">
-        <section class="card"><div class="card-head"><div><h2>Largest capital requests</h2><p class="card-sub">Four-year amount proposed. Select one to open it.</p></div></div>
+        <section class="card"><div class="card-head"><div><h2>Largest capital requests</h2><p class="card-sub">Four-year amount proposed${S.CD ? '; the approved amounts are not yet published' : ''}. Select one to open it.</p></div></div>
           ${top.length ? bars(top.map(c => [c.title, capOf(c), esc(c.bu) + (c.wards === 'all' ? ' · all wards' : ' · ward ' + c.wards.join(', ')), c.n])) : empty('Business cases not loaded', S.err.BC)}</section>
         <section class="card"><div class="card-head"><div><h2>New capital by Council priority</h2><p class="card-sub">The six priorities the City files every request under</p></div></div>
           ${themes.length ? bars(themes.sort((a, c) => c[1] - a[1]).map(t => [t[0], t[1], `${fmt(t[3])} capital requests (and ${fmt(t[2] - t[3])} operating, not in the bar)`]), { color: series(0) }) : ''}</section>
         <section class="card"><div class="card-head"><div><h2>Checks on the data</h2><p class="card-sub">Run on today’s figures in your browser</p></div><div class="card-tools"><button type="button" class="link-btn small" data-sec="checks">All checks</button></div></div>
           <div class="bi-alerts" id="bi-alerts"></div></section>
       </div>
-      <p class="notes">Sources: ${b ? src('City of Calgary open budget, 2023–2026 (' + b.dataset + ')', b.page) + ' · ' + src('2027–2030 Budget open data (' + b.proposed.dataset + ')', b.proposed.page) + ' · ' : ''}${src('2027–2030 budget request business cases (PDF, 792 pages)', DOC)}. Calgary Insight is independent and not affiliated with The City of Calgary.</p>`;
+      <p class="notes">Sources: ${b ? src('City of Calgary open budget, 2023–2026 (' + b.dataset + ')', b.page) + ' · ' + src('2027–2030 Budget open data (' + b.proposed.dataset + ')', b.proposed.page) + ' · ' : ''}${src('2027–2030 budget request business cases (PDF, 792 pages)', DOC)}${S.CD ? ' · ' + cdSrc('city_release') : ''}. Calgary Insight is independent and not affiliated with The City of Calgary.</p>`;
     if (S.BC) chart('split', $('#bi-split'), { type: 'doughnut', data: { labels: ['Maintenance or replacement', 'Growth', 'Service enhancement', 'Transformative'], datasets: [{ data: F.split.map(v => Math.round(v * 10) / 10), backgroundColor: [0, 1, 2, 3].map(series), borderColor: cssv('--card'), borderWidth: 2 }] },
       options: { maintainAspectRatio: false, cutout: '68%', plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.label}: ${usd(c.parsed)}` } } } } });
     const A = runChecks().filter(c => c.res !== 'pass').slice(0, 4);
@@ -260,6 +282,39 @@
     });
     m.fitBounds(group.getBounds(), { padding: [8, 8] });
     setTimeout(() => { if (S.map === m) { m.invalidateSize(); m.fitBounds(group.getBounds(), { padding: [8, 8] }); } }, 120);
+  }
+
+  // ================================================================ COUNCIL DECISION
+  function decision(main) {
+    const D = S.CD;
+    if (!D) { main.innerHTML = `<section class="card">${empty('Council’s decision could not be loaded', S.err.CD || 'The file with Council’s decision is missing.')}</section>`; return; }
+    const tp = D.tax_path, byN = {}; cases().forEach(c => { byN[c.n] = c; });
+    const reqs = (a, how) => (a.requests || []).length ? (a.requests || []).map(n => byN[n] ? `<button type="button" class="link-btn small" data-case="${n}">${n}. ${esc(byN[n].title)}</button>` : `request ${n}`).join('<br>') + (how && how !== 'named' ? `<br><small class="bi-na">${how === 'subject' ? 'Matched by subject' : 'Matched by ' + esc(how)}, not by a number in the source</small>` : '') : '<span class="bi-na">No request named</span>';
+    const F = S.amF, A = D.amendments.filter(a => !F || (F === 'requests' ? (a.requests || []).length : a.result === F));
+    const nC = D.amendments.filter(a => a.result === 'carried').length;
+    const hd = D.headline.map(h => `<div class="bi-kpi" style="--kc:${series(h.key.includes('tax') || h.key === 'household' ? 7 : 1)}"><div class="k-l"><span>${esc(h.label)}</span>${st(h.status === 'approved' ? 'approved' : 'estimate', h.status === 'approved' ? 'Approved' : 'City estimate')}</div><div class="k-v">${esc(h.approved)}</div><div class="k-n">${h.proposed ? `Proposed: ${esc(h.proposed)}. ` : ''}${esc(h.note)}</div></div>`).join('');
+    main.innerHTML = `
+      <section class="card"><div class="card-head"><div><h2>Council approved the 2027–2030 budget on ${longDate(D.decision.date)} ${st('approved', 'Approved')}</h2>
+        <p class="card-sub">${esc(D.decision.what)}. ${cdSrc(D.decision.source)}. The vote was ${D.decision.vote.for} to ${D.decision.vote.against} ${st('reported', 'Reported · news')}</p></div></div>
+        <p class="bi-lead">${esc(D.decision.next)} Until then, each request on this screen shows <b>the amount proposed</b> and every amendment found that names it. Nothing here is worked out from the amendments: an approved amount is shown only when the City publishes it.</p></section>
+      <div class="bi-kpis">${hd}</div>
+      <section class="card"><div class="card-head"><div><h2>The property tax path: proposed and approved</h2><p class="card-sub">Change in municipal property tax revenue from existing properties</p></div></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col">Year</th><th scope="col" class="num">Proposed (Nov 10)</th><th scope="col" class="num">Approved (Dec 10)</th><th scope="col">Source of the approved figure</th></tr></thead><tbody>
+          ${tp.years.map((y, i) => `<tr><td>${y}</td><td class="num">+${fmt(tp.proposed[i], 1)}%</td><td class="num"><b>+${fmt(tp.approved[i], 2)}%</b></td><td>${tp.status[i] === 'approved' ? st('approved', 'City') + ' The City rounds it to 12.9%' : st('reported', 'Reported · news')}</td></tr>`).join('')}</tbody></table></div>
+        <p class="card-note">${esc(tp.how)} Sources: ${tp.sources.map(cdSrc).join(' · ')}.</p></section>
+      <section class="card"><div class="card-head"><div><h2>What the City’s release names as approved</h2><p class="card-sub">Four-year amounts in the City’s news release, matched to the requests where the name and amount agree</p></div></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col" class="num">Approved (Dec 10)</th><th scope="col" class="num">Proposed (Nov 10)</th><th scope="col">What the City names</th><th scope="col">Request (Calgary Insight’s match)</th></tr></thead><tbody>
+          ${D.city_highlights.map(h => `<tr><td class="num">${usd(h.amount_m)}</td><td class="num">${isNum(h.proposed_m) ? (h.proposed_m === h.amount_m ? 'Same' : usd(h.proposed_m)) : '–'}</td><td>${esc(h.what)}</td><td>${(h.requests || []).length ? h.requests.map(n => byN[n] ? `<button type="button" class="link-btn small" data-case="${n}">${n}. ${esc(byN[n].title)}</button>` : '').join('<br>') + ` <small class="bi-na">${esc(h.match_note || '')}</small>` : `<span class="bi-na">${esc(h.match_note || 'Not matched to one request')}</span>`}</td></tr>`).join('')}</tbody></table></div>
+        <p class="card-note">${st('approved', 'City')} amounts from ${cdSrc('city_release')}; the proposed amounts are the City’s own highlights of the proposed budget (Nov 10). ${st('calc', 'Calculated')} A match is made only where a request’s title and proposed amount agree with the City’s line; the City does not give request numbers.</p></section>
+      <section class="card"><div class="card-head"><div><h2>Amendments found so far</h2><p class="card-sub">${fmt(D.amendments.length)} of the more than 120 Council voted on; ${fmt(nC)} carried</p></div>
+        <div class="card-tools">${seg('bi-am-f', [['', 'All'], ['carried', 'Carried'], ['defeated', 'Defeated'], ['requests', 'Naming a request']], F)}</div></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col">Amendment</th><th scope="col">Result</th><th scope="col">What it does</th><th scope="col">Request</th><th scope="col">Source</th></tr></thead><tbody>
+          ${A.map(a => `<tr><td><b>${amLabel(a)}</b><br>${esc(a.title)}<br><small>${a.date ? longDate(a.date) : 'date not given'}</small></td><td>${amWord(a)}</td><td>${esc(a.effect)}</td><td>${reqs(a, a.match)}</td><td>${cdKind(a.source)}</td></tr>`).join('') || `<tr><td colspan="5">${empty('No amendment matches this choice', '')}</td></tr>`}</tbody></table></div>
+        <p class="card-note">Votes are for and against. Amendments numbered as in ${cdSrc('ward8_record')}, which lists those voted on up to December 7; those marked “Reported amendment” or “reconsidered” come from ${cdSrc('sprawl')} and are not yet in a City record. Where the two sources describe one vote differently, both descriptions are kept.</p></section>
+      <section class="card"><div class="card-head"><div><h2>Not yet published by the City</h2><p class="card-sub">Searched again on ${longDate(D.not_yet_published.searched)}</p></div></div>
+        <p class="bi-lead"><b>${esc(D.not_yet_published.what)}</b></p>
+        <ul class="bi-list-plain">${D.not_yet_published.where.map(w => `<li>${esc(w)}</li>`).join('')}</ul>
+        <p class="card-note">Where to look: ${cdSrc('city_budget_page')} · ${cdSrc('escribe')} · ${cdSrc('open_data')}. Calgary Insight is independent and not affiliated with The City of Calgary.</p></section>`;
   }
 
   // ================================================================ OPERATING
@@ -364,6 +419,9 @@
           <tr class="tot"><td>Total</td>${R.total.map(v => `<td class="num">${fmt(v)}</td>`).join('')}</tr>
           <tr><td>Drawn from reserves (not in the total)</td>${R.reserve_withdrawal.map(v => `<td class="num">${fmt(v)}</td>`).join('')}</tr></tbody></table></div></div>
         <p class="card-note">Source: ${esc(R.source)}. The City publishes revenue by source in its budget book, not as open data, so these figures are kept by hand and updated with each budget. ${src('The City’s budget pages', R.page)}</p></section>` : ''}
+      ${S.CD ? `<section class="card"><div class="card-head"><div><h2>The property tax path Council approved</h2><p class="card-sub">Increase in municipal property tax revenue from existing properties, approved ${longDate(S.CD.decision.date)}</p></div><div class="card-tools"><button type="button" class="link-btn small" data-sec="decision">Council’s decision</button></div></div>
+        <div class="bi-kpis">${S.CD.tax_path.years.map((yy, k) => `<div class="bi-kpi" style="--kc:${series(7)}"><div class="k-l"><span>${yy}</span>${S.CD.tax_path.status[k] === 'approved' ? st('approved', 'Approved · City') : st('reported', 'Reported · news')}</div><div class="k-v">+${fmt(S.CD.tax_path.approved[k], 2)}%</div><div class="k-n">Proposed: +${fmt(S.CD.tax_path.proposed[k], 1)}%.${k === 0 ? ' The City states 12.9%.' : ' Approved figure as reported; not yet on a City page.'}</div></div>`).join('')}</div>
+        <p class="card-note">${esc(S.CD.tax_path.how)} ${S.CD.tax_path.sources.map(cdSrc).join(' · ')}</p></section>` : ''}
       ${plan ? `<section class="card"><div class="card-head"><div><h2>The property tax path in the proposed budget</h2><p class="card-sub">Increase in municipal property tax revenue from existing properties</p></div></div>
         <div class="bi-kpis">${tp.years.map((yy, k) => `<div class="bi-kpi" style="--kc:${series(7)}"><div class="k-l"><span>${yy}</span>${k === 0 ? st('proposed', 'Proposed · City') : st('reported', 'Reported · news')}</div><div class="k-v">+${fmt(tp.pct[k], Number.isInteger(tp.pct[k]) ? 0 : 1)}%</div><div class="k-n">${k === 0 ? 'Stated on the City’s budget page.' : 'From news reports of the presentation to Council; not on the City’s page.'}</div></div>`).join('')}</div>
         <p class="card-note">${esc(tp.source)} ${tp.urls.map((u, k) => src(['City budget page', 'LiveWire Calgary', 'Yahoo News Canada'][k] || 'source', u)).join(' · ')}</p>
@@ -447,7 +505,7 @@
       && (!f.ward || (f.ward === 'all' ? c.wards === 'all' : Array.isArray(c.wards) && c.wards.includes(+f.ward)))
       && (!f.rationale || ratKey(c.rationale) === f.rationale) && (!f.risk || c.risk === f.risk) && (!f.stage || c.stage === f.stage)
       && (!f.fund || (c.funding || '').split(',').map(x => x.trim()).includes(f.fund))
-      && (!f.flag || (f.flag === 'required' ? c.required : f.flag === 'new' ? c.new : f.flag === 'notes' ? c.footnotes : true)));
+      && (!f.flag || (f.flag === 'required' ? c.required : f.flag === 'new' ? c.new : f.flag === 'notes' ? c.footnotes : f.flag === 'amended' ? outcome(c.n) === 'amended' : f.flag === 'amendment' ? amendsOf(c.n).length > 0 : true)));
     if (f.sort === 'amount') L.sort((a, c) => amount(c) - amount(a));
     else if (f.sort === 'fte') L.sort((a, c) => fteOf(c) - fteOf(a));
     else L.sort((a, c) => a.n - c.n);
@@ -475,8 +533,9 @@
     const fact = (k, v) => v === null || v === undefined || v === '' ? '' : `<dt>${k}</dt><dd>${v}</dd>`;
     const tableX = table.replace('<table>', '<div class="bi-x"><table>').replace('</table>', '</table></div>');
     return `<div class="bi-case"><div class="bi-case-grid"><div>
-        <h3>${c.n}. ${esc(c.title)}</h3><p>${st('proposed', 'Proposed · not approved')} ${c.type === 'capital' && c.required ? st('estimate', 'Marked “Required” by the City') : ''}</p>
+        <h3>${c.n}. ${esc(c.title)}</h3><p>${S.CD ? st('proposed', 'Amounts as proposed') + ' ' : ''}${outSt(c.n)} ${c.type === 'capital' && c.required ? st('estimate', 'Marked “Required” by the City') : ''}</p>
         ${tableX}
+        ${councilBlock(c)}
         ${pageLink(c.page, `Read the City’s description, benefits and risks: page ${c.page} of its document`)}</div>
       <div><dl class="bi-facts">
         ${fact('Council priority', esc(c.theme))}
@@ -489,12 +548,22 @@
         ${areas.length ? `<h3>Data on the same subject</h3><p class="bi-src" style="margin-top:0">${areas.map(a => a[0].includes('/') && safeUrl(a[0]) ? `<a href="${esc(safeUrl(a[0]))}">${esc(a[1])}</a>: ${esc(a[2])}` : `<button type="button" class="link-btn small" data-goto="${esc(a[0])}">${esc(a[1])}</button> ${esc(a[2])}`).join('<br>')}</p>` : ''}
       </div></div></div>`;
   }
+  function councilBlock(c) {
+    if (!S.CD) return '';
+    const A = amendsOf(c.n), Hl = hlOf(c.n);
+    return `<div class="bi-council"><h3>Council’s decision</h3>
+      <p class="bi-src">Council approved the 2027–2030 budget on ${longDate(S.CD.decision.date)}. The City has not yet published this request’s approved amount (searched ${longDate(S.CD.not_yet_published.searched)}); the table above is the amount proposed.</p>
+      ${A.map(a => `<p class="bi-src"><b>${amLabel(a)}</b>, ${a.date ? longDate(a.date) : 'date not given'}: ${amWord(a)} ${cdKind(a.source)}<br>${esc(a.title)}. ${esc(a.effect)}${a.match && a.match !== 'named' ? ` <span class="bi-na">(Matched to this request by ${a.match === 'subject' ? 'subject' : esc(a.match)}; the source does not give its number.)</span>` : ''}</p>`).join('')}
+      ${Hl.map(h => `<p class="bi-src">${st('approved', 'City')} The City’s release names ${usd(h.amount_m)} for “${esc(h.what)}”. ${esc(h.match_note || '')}</p>`).join('')}
+      ${!A.length && !Hl.length ? '<p class="bi-src">No amendment naming this request was found in the records published so far.</p>' : ''}
+      <p class="bi-src">Sources: ${[...new Set([S.CD.decision.source, ...A.map(a => a.source)])].map(cdSrc).join(' · ')}</p></div>`;
+  }
   function casesView(main) {
     if (!S.BC) { main.innerHTML = `<section class="card">${empty('The business cases could not be loaded', S.err.BC)}</section>`; return; }
     const f = S.f, src0 = S.BC.source;
     main.innerHTML = `
-      <section class="card"><div class="card-head"><div><h2>Every budget request, searchable ${st('proposed', 'Proposed')}</h2>
-        <p class="card-sub">${fmt(cases().length)} business cases from the City’s ${fmt(src0.pages)}-page document. ${esc(S.BC.status)}</p></div>
+      <section class="card"><div class="card-head"><div><h2>Every budget request, searchable ${st('proposed', S.CD ? 'Amounts as proposed' : 'Proposed')}</h2>
+        <p class="card-sub">${fmt(cases().length)} business cases from the City’s ${fmt(src0.pages)}-page document. ${S.CD ? `Council approved the budget on ${longDate(S.CD.decision.date)}; the approved amount for each request is not yet published, so each shows the amount proposed and any amendment found. <button type="button" class="link-btn small" id="bi-to-decision" data-sec="decision">Council’s decision</button>` : esc(S.BC.status)}</p></div>
         <div class="card-tools"><button type="button" class="btn" id="bi-export">${icon('download')}<span>Save this list</span></button></div></div>
         <div class="bi-filters">
           <label>Search<input type="search" id="bi-q" placeholder="Words in the title, a department, a Budget ID or a number" value="${esc(f.q)}" autocomplete="off"></label>
@@ -509,7 +578,7 @@
           <label>City’s risk rating (operating)<select data-f="risk">${opts(['Low', 'Slight', 'Medium', 'High', 'Extensive'], f.risk, 'Any')}</select></label>
           <label>Stage (capital)<select data-f="stage">${opts(uniq(c => c.stage), f.stage, 'Any')}</select></label>
           <label>Funding source (capital)<select data-f="fund">${opts(uniq(c => (c.funding || '').split(',').map(x => x.trim())), f.fund, 'Any')}</select></label>
-          <label>Only<select data-f="flag">${opts([['required', 'Marked “Required” by the City'], ['new', 'New opportunities'], ['notes', 'With a City note on the figures']], f.flag, 'Everything')}</select></label>
+          <label>Only<select data-f="flag">${opts([['required', 'Marked “Required” by the City'], ['new', 'New opportunities'], ['notes', 'With a City note on the figures'], ...(S.CD ? [['amendment', 'Named in an amendment'], ['amended', 'Changed by an amendment']] : [])], f.flag, 'Everything')}</select></label>
           <label>Order<select data-f="sort">${[['n', 'The City’s numbering'], ['amount', 'Largest amount first'], ['fte', 'Most positions first']].map(([v, l]) => `<option value="${v}" ${f.sort === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
         </div></details>
         <div id="bi-case-list"></div>
@@ -529,7 +598,7 @@
         <div class="bi-row bi-row-h" aria-hidden="true"><span>No.</span><span>Request</span><span>Kind</span><span class="c-a">Proposed</span><span>Ward(s) or positions</span><span class="c-p">Page</span></div>
         ${slice.map(c => `<div class="bi-item${S.open === c.n ? ' open' : ''}" role="listitem" id="bi-c${c.n}"><div class="bi-row">
           <span class="c-n">${c.n}</span>
-          <span class="c-t"><button type="button" data-case="${c.n}" aria-expanded="${S.open === c.n}">${esc(c.title)}</button><small>${esc(c.dept)} · ${esc(c.bu)}</small></span>
+          <span class="c-t"><button type="button" data-case="${c.n}" aria-expanded="${S.open === c.n}">${esc(c.title)}</button><small>${esc(c.dept)} · ${esc(c.bu)}${S.CD && outcome(c.n) && outcome(c.n) !== 'listed' ? ' · ' + st(...OUT[outcome(c.n)]) : ''}</small></span>
           <span class="c-k">${c.type === 'capital' ? 'Capital' : 'Operating'}</span>
           <span class="c-a">${c.type === 'capital' ? usdS(capOf(c)) : `${oneOf(c) ? usdS(oneOf(c)) + ' one-time' : ''}${oneOf(c) && ongOf(c) ? '<br>' : ''}${ongOf(c) ? usdS(ongOf(c)) + ' ongoing' : ''}${!oneOf(c) && !ongOf(c) ? '–' : ''}`}</span>
           <span class="c-w">${c.type === 'capital' ? (c.wards === 'all' ? 'All wards' : 'Ward ' + c.wards.join(', ')) : (fteOf(c) ? fmt(fteOf(c)) + (fteOf(c) === 1 ? ' position' : ' positions') : 'No positions')}</span>
@@ -593,16 +662,16 @@
   function simulator(main) {
     const T = S.TAX, plan = S.BUD && S.BUD.plan_2027;
     if (!T) { main.innerHTML = `<section class="card">${empty('The 2026 tax rates could not be loaded, so the simulator is off', S.err.TAX)}</section>`; return; }
-    const rate = T.rates.municipal.residential, levy = T.city.municipal.total, prop = plan ? plan.headline.tax_revenue_increase_2027_pct : 15;
+    const rate = T.rates.municipal.residential, levy = T.city.municipal.total, proposed = plan ? plan.headline.tax_revenue_increase_2027_pct : 15, appr = S.CD ? S.CD.tax_path.approved[0] : null, prop = isNum(appr) ? appr : proposed;
     const typical = 706000;
     main.innerHTML = `
       <section class="card"><div class="card-head"><div><h2>What a tax increase would mean for one home ${st('hypo', 'Hypothetical')}</h2><p class="card-sub">Municipal property tax only, residential property</p></div></div>
-        <div class="bi-hypo"><b>This is a what-if, not a tax bill and not a forecast.</b> It applies one percentage evenly to this year’s tax. Real bills depend on how each home’s 2027 assessment changes against the rest of the city, and on what Council finally approves.</div>
+        <div class="bi-hypo"><b>This is a what-if, not a tax bill and not a forecast.</b> It applies one percentage evenly to this year’s tax. Real bills depend on how each home’s 2027 assessment changes against the rest of the city${S.CD ? '' : ', and on what Council finally approves'}.</div>
         <div class="bi-sim"><div>
           <label>Your home’s 2026 assessed value<input type="number" id="bi-sim-v" min="50000" max="20000000" step="1000" value="${typical}" inputmode="numeric"></label>
           <label for="bi-sim-p">Increase in municipal property tax for 2027: <output id="bi-sim-p-out">${fmt(prop, 1)}%</output>
-            <input type="range" id="bi-sim-p" min="0" max="20" step="0.5" value="${prop}" aria-describedby="bi-sim-hint"></label>
-          <p class="bi-src" id="bi-sim-hint">${st('proposed', 'Proposed')} The proposed budget asks for ${fmt(prop)}% more property tax revenue from existing properties in 2027. Move the slider to see other outcomes Council could choose.</p>
+            <input type="range" id="bi-sim-p" min="0" max="20" step="${isNum(appr) ? '0.01' : '0.5'}" value="${prop}" aria-describedby="bi-sim-hint"></label>
+          <p class="bi-src" id="bi-sim-hint">${isNum(appr) ? `${st('approved', 'Approved')} Council approved ${fmt(appr, 2)}% more property tax revenue from existing properties in 2027 (the City states 12.9%); ${fmt(proposed)}% was proposed. The slider starts at the approved figure. <button type="button" class="link-btn small" data-simp="${appr}">Approved, ${fmt(appr, 2)}%</button> <button type="button" class="link-btn small" data-simp="${proposed}">Proposed, ${fmt(proposed)}%</button>` : `${st('proposed', 'Proposed')} The proposed budget asks for ${fmt(prop)}% more property tax revenue from existing properties in 2027. Move the slider to see other outcomes Council could choose.`}</p>
         </div><div><div class="bi-sim-out" id="bi-sim-out" aria-live="polite"></div></div></div>
         <h3>How it is worked out</h3>
         <dl class="bi-facts">
@@ -613,18 +682,20 @@
           <dt>Why the City’s figure differs</dt><dd>${plan && plan.household ? `For its typical home the City estimates $${fmt(plan.household.lines[0].m2026)} a month in 2026 and $${fmt(plan.household.lines[0].m2027)} in 2027, about ${fmt((plan.household.lines[0].m2027 / plan.household.lines[0].m2026 - 1) * 100, 0)}% more, because 2027 assessments shift the share each property type pays. ` : ''}An even percentage cannot show that shift.</dd>
         </dl>
         <p class="card-note">For the whole household bill from 2026 to 2030 (tax, water and waste, on the City’s own figures) use the <a href="studies/what-calgarians-pay/calculator.html">bill calculator</a> from the study What Calgarians pay.</p></section>`;
+    const pd = v => Math.abs(v * 10 - Math.round(v * 10)) < 1e-9 ? 1 : 2;     // 12.5% stays 12.5%, 12.86% keeps both decimals
     const run = () => {
       const val = Math.max(0, +$('#bi-sim-v').value || 0), p = +$('#bi-sim-p').value;
       const t26 = val * rate, t27 = t26 * (1 + p / 100);
-      $('#bi-sim-p-out').textContent = fmt(p, 1) + '%';
+      $('#bi-sim-p-out').textContent = fmt(p, pd(p)) + '%';
       $('#bi-sim-out').innerHTML = [
         ['$' + fmt(t26), `2026 municipal tax, a year ($${fmt(t26 / 12)} a month)`],
-        ['$' + fmt(t27), `2027 at +${fmt(p, 1)}%, a year ($${fmt(t27 / 12)} a month)`],
+        ['$' + fmt(t27), `2027 at +${fmt(p, pd(p))}%, a year ($${fmt(t27 / 12)} a month)`],
         ['+$' + fmt(t27 - t26), `more a year (+$${fmt((t27 - t26) / 12, 2)} a month)`],
-        [usd(levy * p / 100 / 1e6), `raised citywide by ${fmt(p, 1)}% on the 2026 levy`],
+        [usd(levy * p / 100 / 1e6), `raised citywide by ${fmt(p, pd(p))}% on the 2026 levy`],
       ].map(([a, c]) => `<div><b>${a}</b><span>${c}</span></div>`).join('');
     };
     $('#bi-sim-v').addEventListener('input', run); $('#bi-sim-p').addEventListener('input', run); run();
+    $$('#bi-main [data-simp]').forEach(b => b.addEventListener('click', () => { $('#bi-sim-p').value = b.dataset.simp; run(); }));
   }
 
   // ================================================================ CONNECTED DATA
@@ -779,6 +850,18 @@
       + '<p style="margin-top:8px">Both columns are the City’s figures as printed. Where a note’s own wording of the included amount differs from the table by $0.1 million, that is the City’s rounding; nothing is adjusted.</p>',
       { Formula: 'Σ one-time amounts in the table, against the total stated in the note', Inputs: 'one_time_m and full_one_time_m of each operating case' });
     add('note', 'Operating requests cannot be reconciled to a published total', 'The City publishes no total that the 124 operating requests should add to.', 'The open data gives each business unit’s whole operating budget, not the part that comes from new requests, so there is nothing to check the sum against. The requests’ own figures were still read twice and agree.', {});
+    if (S.CD) {
+      const D = S.CD, ns = new Set(C.map(c => c.n)), keys = Object.keys(D.sources);
+      const badN = [...D.amendments, ...D.city_highlights].flatMap(x => x.requests || []).filter(n => !ns.has(n));
+      const badS = [D.decision.source, ...D.amendments.map(x => x.source), ...D.tax_path.sources, ...D.headline.map(h => h.source)].filter(k => !keys.includes(k));
+      const badV = D.amendments.filter(x => !/^\d+-\d+$/.test(x.vote) || (x.result === 'carried') !== (+x.vote.split('-')[0] > +x.vote.split('-')[1]));
+      add(badN.length || badS.length || badV.length ? 'warn' : 'pass', 'Council’s decision is recorded with a source for every line',
+        badN.length || badS.length || badV.length ? `${fmt(badN.length)} unknown request numbers, ${fmt(badS.length)} unknown sources, ${fmt(badV.length)} votes that do not match their result.` : `${fmt(D.amendments.length)} amendments and ${fmt(D.city_highlights.length)} lines of the City’s release: every request number is one of the ${fmt(C.length)} cases, every line names a source, and every vote count agrees with its result.`,
+        '<p>The approved amount for each request is not yet published by the City, so no request amount is changed: each request shows the amount proposed and the amendments that name it. Amendments come from a Councillor’s voting record on calgary.ca and from news reports, each marked as such.</p>',
+        { Formula: 'request numbers ⊂ case numbers; source keys ⊂ sources; carried ⇔ votes for > votes against', Inputs: 'ui/budget-intel/council-decision.json, business-cases.json', Period: 'Recorded ' + longDate(D.checked) });
+      add('note', 'The approved amount for each request is not yet published', `Searched ${longDate(D.not_yet_published.searched)}: ${D.not_yet_published.what}`,
+        '<ul>' + D.not_yet_published.where.map(w => `<li>${esc(w)}</li>`).join('') + '</ul>', { Source: (D.sources.city_release || {}).url || '' });
+    }
     return (S.checks = out);
   }
   function checks(main) {
@@ -795,6 +878,7 @@
           <tr><td>Revenue by source; the proposed budget’s headline, tax path and household figures</td><td>By hand, from the City’s budget documents</td><td>${esc((S.BUD.plan_2027 || {}).checked || '')}</td></tr>` : ''}
           ${S.TAX ? `<tr><td>Property assessments and the 2026 tax rates (${esc(S.TAX.dataset)})</td><td>The morning refresh</td><td>${esc(S.TAX.fetched)}</td></tr>` : ''}
           ${S.BC ? `<tr><td>${src('2027–2030 budget request business cases (PDF)', S.BC.source.url)}</td><td>By hand, when the City publishes a new version</td><td>${esc(S.BC.source.read)} (the City’s file last changed ${esc(longDate(S.BC.source.modified))})</td></tr>` : ''}
+          ${S.CD ? `<tr><td>${cdSrc('city_release')}; amendments from ${cdSrc('ward8_record')} and news reports</td><td>By hand, until the City publishes the approved budget</td><td>${esc(S.CD.checked)}</td></tr>` : ''}
           <tr><td>The City’s performance measures; infrastructure condition</td><td>The morning refresh</td><td>Shown on their own sections</td></tr></tbody></table></div>
         <p class="card-note">The business cases are a snapshot of a document, not a live feed. If the City changes its open data after Council’s decisions, the first two reconciliation checks above will stop passing, which is the signal to read the new document.</p></section>`;
   }
@@ -827,12 +911,12 @@
     const pg = e.target.closest('[data-page]');
     if (pg) { const dir = pg.dataset.page; S.page += +dir; S.open = null; listCases(); const t = $('#bi-case-list'); if (t) t.scrollIntoView({ block: 'start' }); refocus(`.bi-pager [data-page="${dir}"]:not([disabled])`); if (!document.activeElement || !document.activeElement.closest('.bi-pager')) refocus('.bi-pager [data-page]:not([disabled])'); return; }
     const v = e.target.closest('.bi-seg [data-v]');
-    if (v) { const id = v.parentElement.id; if (id === 'bi-op-years') S.opYear = v.dataset.v; if (id === 'bi-cap-years') S.capYear = v.dataset.v; if (id === 'bi-rev-years') S.revYear = v.dataset.v; if (id === 'bi-bva-years') S.bvaYear = v.dataset.v; go(S.sec, true); refocus(`#${id} [data-v="${v.dataset.v}"]`); return; }
+    if (v) { const id = v.parentElement.id; if (id === 'bi-op-years') S.opYear = v.dataset.v; if (id === 'bi-cap-years') S.capYear = v.dataset.v; if (id === 'bi-rev-years') S.revYear = v.dataset.v; if (id === 'bi-bva-years') S.bvaYear = v.dataset.v; if (id === 'bi-am-f') S.amF = v.dataset.v; go(S.sec, true); refocus(`#${id} [data-v="${v.dataset.v}"]`); return; }
     if (e.target.closest('#bi-export')) {
       const L = filtered();
-      saveList(e.target.closest('#bi-export'), 'Calgary 2027-2030 budget requests', ['No.', 'Title', 'Kind', 'Council priority', 'Department', 'Business unit', 'Reason given', 'Capital total ($000s)', 'Capital 2027', 'Capital 2028', 'Capital 2029', 'Capital 2030', 'Capital 2031 and later', 'One-time 2027 ($M)', 'One-time 2028', 'One-time 2029', 'One-time 2030', 'Ongoing 2027 ($M)', 'Ongoing 2028', 'Ongoing 2029', 'Ongoing 2030', 'FTEs 2027', 'FTEs 2028', 'FTEs 2029', 'FTEs 2030', 'Full one-time amount in the City note ($M)', 'Ward(s)', 'Stage', 'Funding source', 'Service area', 'Budget ID', 'Status', 'Page in the City document'],
+      saveList(e.target.closest('#bi-export'), 'Calgary 2027-2030 budget requests', ['No.', 'Title', 'Kind', 'Council priority', 'Department', 'Business unit', 'Reason given', 'Capital total ($000s)', 'Capital 2027', 'Capital 2028', 'Capital 2029', 'Capital 2030', 'Capital 2031 and later', 'One-time 2027 ($M)', 'One-time 2028', 'One-time 2029', 'One-time 2030', 'Ongoing 2027 ($M)', 'Ongoing 2028', 'Ongoing 2029', 'Ongoing 2030', 'FTEs 2027', 'FTEs 2028', 'FTEs 2029', 'FTEs 2030', 'Full one-time amount in the City note ($M)', 'Ward(s)', 'Stage', 'Funding source', 'Service area', 'Budget ID', 'Status', 'Page in the City document', ...(S.CD ? ['Amendments found (number: result)'] : [])],
         L.map(c => [c.n, c.title, c.type, c.theme, c.dept, c.bu, c.rationale, ...(c.cap_k || Array(6).fill('')), ...(c.one_time_m || Array(4).fill('')), ...(c.ongoing_m || Array(4).fill('')), ...(c.ftes || Array(4).fill('')), isNum(c.full_one_time_m) ? c.full_one_time_m : '',
-          c.type === 'capital' ? (c.wards === 'all' ? 'All wards' : c.wards.join('; ')) : '', c.stage || '', c.funding || '', c.service_area || '', c.budget_id || '', 'Proposed, not approved', c.page]));
+          c.type === 'capital' ? (c.wards === 'all' ? 'All wards' : c.wards.join('; ')) : '', c.stage || '', c.funding || '', c.service_area || '', c.budget_id || '', S.CD ? `Proposed amount; budget approved ${S.CD.decision.date}; approved amount not yet published` : 'Proposed, not approved', c.page, ...(S.CD ? [amendsOf(c.n).map(a => `${a.id}: ${a.result} ${a.vote}`).join('; ')] : [])]));
     }
   });
   document.addEventListener('change', e => {

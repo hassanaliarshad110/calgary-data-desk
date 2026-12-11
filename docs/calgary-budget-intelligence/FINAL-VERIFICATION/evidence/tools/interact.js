@@ -65,7 +65,7 @@ const R = []; const ok = (name, cond, detail) => { R.push({ name, pass: !!cond, 
   ok('site search result "Tax simulator" opens the centre on that section', await p.locator('#view-budget-intelligence.is-on').count() === 1 && (await p.locator('#bi-rail [aria-checked="true"]').innerText()).includes('Tax simulator'));
   // phone: no sideways scroll in any section
   const m = await (await b.newContext({ ...devices['iPhone 13'] })).newPage(); let wide = [];
-  for (const s of ['overview', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks']) {
+  for (const s of ['overview', 'decision', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks']) {
     await m.goto(base + '/?view=budget-intelligence&bi=' + s, { waitUntil: 'domcontentloaded' }); await m.waitForTimeout(3000);
     const o = await m.evaluate(() => { const v = document.querySelector('#view-budget-intelligence'); return [document.documentElement.scrollWidth, document.documentElement.clientWidth, v.scrollWidth, v.clientWidth]; });
     if (o[0] > o[1] + 1 || o[2] > o[3] + 1) wide.push(s + ' ' + o.join('/'));

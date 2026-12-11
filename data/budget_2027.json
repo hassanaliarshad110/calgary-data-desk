@@ -1,6 +1,6 @@
 {
- "title": "Proposed 2027–2030 Budget",
- "status": "Proposed. Presented to Council on November 10, 2026; not yet approved.",
+ "title": "2027–2030 Budget",
+ "status": "Approved by Council on December 10, 2026, with amendments. Presented to Council on November 10, 2026.",
  "presented": "2026-11-10",
  "schedule": [
   {
@@ -12,8 +12,12 @@
    "what": "Public Submissions to Council begin; Council deliberations start the week of November 23"
   },
   {
-   "when": "2026-12",
-   "what": "Council approves the 2027–2030 Budget (after debate and any amendments)"
+   "when": "2026-12-04",
+   "what": "Council debates and votes on amendments (December 4, 7, 9 and 10)"
+  },
+  {
+   "when": "2026-12-10",
+   "what": "Council approves the 2027–2030 Budget, with amendments"
   }
  ],
  "headline": {
@@ -264,5 +268,59 @@
  ],
  "dataset": "nnnm-9sfh",
  "comparability": "The City's 2027–2030 open data counts operating spending differently from the 2023–2026 open budget (2027 shows $6.4 billion net of recoveries against $4.6 billion for 2026, with large new lines under Operational Services and Corporate Program). The City has not published a line-by-line match, so the two are not compared here.",
- "checked": "2026-11-10"
+ "checked": "2026-12-11",
+ "approved": {
+  "date": "2026-12-10",
+  "what": "Council approved The City's 2027–2030 Budget: Investing for the future. The vote was 8 to 7 (Calgary Herald).",
+  "tax_revenue_increase_2027_pct": 12.9,
+  "tax_path": {
+   "years": [
+    2027,
+    2028,
+    2029,
+    2030
+   ],
+   "pct": [
+    12.86,
+    10.37,
+    8.15,
+    6.08
+   ],
+   "status": [
+    "approved",
+    "reported",
+    "reported",
+    "reported"
+   ],
+   "source": "2027: the City states 12.9% (down from the proposed 15%); news reports give 12.86%. 2028 to 2030: reported by the Calgary Herald, LiveWire Calgary and The Sprawl, not yet on a City page; the City says these years will be reviewed each year and can be adjusted."
+  },
+  "total_property_tax_2027_pct": 6.1,
+  "household": {
+   "total_property_tax_month_more": 21,
+   "water_waste_recycling_month_more": 16,
+   "total_month_more": 37,
+   "basis": "A single-residential property assessed at the median of $688,000 in 2027; water for a typical metered customer using 19 cubic metres. The City's estimate. Total property tax includes the provincial portion, which the City says is going down, so this is not the same basis as the proposed table below (municipal tax only)."
+  },
+  "operating_2027_billion": 6,
+  "capital_2027_2030_billion": 20,
+  "new_capital_billion": 13,
+  "note": "The City has not yet published the approved amounts by department or by request; it says the approved budget document will be available in early 2027. The open data by department (nnnm-9sfh) still holds the proposed budget.",
+  "source": "The City of Calgary, Council approves 2027–2030 Budget focused on Calgarians’ priorities (news release, December 10, 2026)",
+  "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities",
+  "news": [
+   [
+    "Calgary Herald (Yahoo News Canada)",
+    "https://ca.news.yahoo.com/city-council-narrowly-approves-12-061608020.html"
+   ],
+   [
+    "LiveWire Calgary",
+    "https://livewirecalgary.com/2026/12/10/calgary-city-council-approves-12-86-per-cent-property-tax-hike-for-2027/"
+   ],
+   [
+    "The Sprawl",
+    "https://www.sprawlcalgary.com/city-council-budget-2027-2030"
+   ]
+  ],
+  "more": "?view=budget-intelligence&bi=decision"
+ }
 }

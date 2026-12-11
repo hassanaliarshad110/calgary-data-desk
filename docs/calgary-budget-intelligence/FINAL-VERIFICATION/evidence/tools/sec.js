@@ -8,7 +8,7 @@ const fs = require('fs');
 const BASE = process.argv[2], OUT = process.argv[3];
 const R = [];
 const ok = (name, cond, detail) => { R.push({ name, result: cond ? 'PASS' : 'FAIL', detail: String(detail === undefined ? '' : detail).slice(0, 500) }); console.log((cond ? 'PASS ' : 'FAIL ') + name + (detail !== undefined ? '  [' + String(detail).slice(0, 260) + ']' : '')); };
-const SECTIONS = ['overview', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks'];
+const SECTIONS = ['overview', 'decision', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks'];
 const known = t => /at score \(/.test(t) && /startsWith/.test(t);
 
 (async () => {
@@ -56,7 +56,7 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);
     const uniq = a => [...new Set(a)].sort();
     const reads = uniq(noTheme.calls), allow = ['get_budget', 'get_property_tax', 'compare_wards', 'get_accountability', 'get_infra'];
     const themeCalls = uniq(before.calls.slice(noTheme.calls.length));
-    ok('browsing all eleven sections, filtering, opening a request, paging, the simulator and the map: the screen makes exactly the five read calls it is written to use, and no other', reads.join(',') === allow.slice().sort().join(',') && !noTheme.storage.length, 'calls: ' + reads.join(', ') + '; browser storage writes: ' + (noTheme.storage.length || 'none'));
+    ok('browsing all twelve sections, filtering, opening a request, paging, the simulator and the map: the screen makes exactly the five read calls it is written to use, and no other', reads.join(',') === allow.slice().sort().join(',') && !noTheme.storage.length, 'calls: ' + reads.join(', ') + '; browser storage writes: ' + (noTheme.storage.length || 'none'));
     ok('pressing the site\'s own theme button adds only the site\'s existing theme call (set_theme, which saves the light or dark choice in this browser)', themeCalls.join(',') === 'set_theme', 'calls: ' + (themeCalls.join(', ') || 'none'));
     const exportCalls = after.calls.slice(before.calls.length);
     ok('"Save this list" makes exactly one more call, save_csv, which hands a file to the browser\'s downloads', exportCalls.length === 1 && exportCalls[0] === 'save_csv' && /\.csv$/.test(dl.suggestedFilename()), exportCalls.join(', ') + ' -> ' + dl.suggestedFilename());
@@ -103,7 +103,7 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);
     const pg0 = ctx.pages().length; const a1 = p.locator('#view-budget-intelligence .c-p a').first(); if (await a1.count()) { await a1.click({ timeout: 3000 }).catch(() => {}); await p.waitForTimeout(600); }
     const ran = await p.evaluate(() => window.__xss || 0);
     ok('the test data reached the screen (both data files were replaced with copies carrying markup in every text field)', touched >= 2 && state.some(x => x.shownAsText), `files replaced ${touched} times; markup visible as plain text on: ${state.filter(x => x.shownAsText).map(x => x.s).join(', ')}`);
-    ok('no injected markup ran as code on any of the eleven sections (no element, script or handler was created from the data)', state.every(x => !x.xss && !x.imgs && !x.scripts && !x.svgOnload && !x.handlers) && !dialogs.length, JSON.stringify(state.filter(x => x.xss || x.imgs || x.scripts || x.svgOnload || x.handlers).slice(0, 3)) + ' dialogs ' + dialogs.length);
+    ok('no injected markup ran as code on any of the twelve sections (no element, script or handler was created from the data)', state.every(x => !x.xss && !x.imgs && !x.scripts && !x.svgOnload && !x.handlers) && !dialogs.length, JSON.stringify(state.filter(x => x.xss || x.imgs || x.scripts || x.svgOnload || x.handlers).slice(0, 3)) + ' dialogs ' + dialogs.length);
     const jl = state.reduce((n, x) => n + x.jsLinks, 0);
     ok('a javascript: address planted as the document\'s address is not used as a link, and clicking a document link runs nothing', jl === 0 && ran === 0, `links with a javascript: address: ${jl}; code ran: ${ran}; first link: ${(hrefs.find(h => /page=/.test(h)) || hrefs[0] || 'none').slice(0, 70)}`);
     ok('every section still draws with the tampered data (no crash)', state.every(x => x.len > 200) && !errs.length, JSON.stringify(errs).slice(0, 200) || state.map(x => x.len).join(' '));

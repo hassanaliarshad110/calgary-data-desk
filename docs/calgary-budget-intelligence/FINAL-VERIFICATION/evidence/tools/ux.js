@@ -4,10 +4,11 @@
 const { chromium, devices } = require('playwright');
 const fs = require('fs'), path = require('path');
 const BASE = process.argv[2], BC = JSON.parse(fs.readFileSync(process.argv[3], 'utf8')), OUT = process.argv[4];
+const CD = (() => { try { return JSON.parse(fs.readFileSync(require('path').join(require('path').dirname(process.argv[3]), 'council-decision.json'), 'utf8')); } catch (e) { return {}; } })();
 fs.mkdirSync(OUT, { recursive: true });
 const R = [];
 const ok = (group, name, cond, detail, kind) => { R.push({ group, name, result: cond ? 'PASS' : 'FAIL', detail: String(detail === undefined ? '' : detail).slice(0, 300), tested_on: kind || 'desktop Chromium (headless)' }); console.log((cond ? 'PASS ' : 'FAIL ') + group + ' | ' + name + (detail !== undefined ? '  [' + String(detail).slice(0, 160) + ']' : '')); };
-const SECTIONS = ['overview', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks'];
+const SECTIONS = ['overview', 'decision', 'operating', 'capital', 'revenue', 'actual', 'cases', 'projects', 'performance', 'simulator', 'links', 'checks'];
 const C = BC.cases, DOC = BC.source.url;
 const sum = a => a.reduce((x, y) => x + (y || 0), 0);
 const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // the site-search defect that is already on the live site
@@ -45,7 +46,7 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
       }
       const short = res.filter(([s, i]) => !i.on || i.len < 300 || i.cur !== s || i.failed).map(([s, i]) => `${s}:${i.len}`);
       const over = res.filter(([s, i]) => i.pageScroll > 1 || i.viewScroll > 1 || i.wide).map(([s, i]) => `${s}:${i.pageScroll}/${i.viewScroll}/${i.wide}`);
-      ok('1 sections', `${label}, ${theme}: all eleven sections draw with content`, !short.length, short.join(' ') || res.map(([s, i]) => i.len).join(' '), kind);
+      ok('1 sections', `${label}, ${theme}: all twelve sections draw with content`, !short.length, short.join(' ') || res.map(([s, i]) => i.len).join(' '), kind);
       ok('1 sections', `${label}, ${theme}: no sideways scrolling of the page, nothing wider than the screen`, !over.length, over.join(' ') || 'none', kind);
       ok('1 sections', `${label}, ${theme}: no script errors, no failed requests`, !errs.length && !bad.length, JSON.stringify([...errs, ...bad]).slice(0, 250), kind);
       await ctx.close();
@@ -70,7 +71,7 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
       const st = await p.evaluate(() => { const c = document.querySelector('#bi-rail [aria-checked="true"]'), r = c.getBoundingClientRect(); return { sec: c.dataset.sec, inView: r.left >= -1 && r.right <= innerWidth + 1, len: document.getElementById('bi-main').innerText.length, url: location.search }; });
       visited.push(st.sec === s && st.inView && st.len > 300 && (s === 'overview' ? !/bi=/.test(st.url) : st.url.includes('bi=' + s)) ? null : `${s}:${JSON.stringify(st)}`);
     }
-    ok('2 mobile navigation', 'each of the eleven sections opens from the section strip, the chosen one stays in view, and the address keeps it', visited.every(v => !v), visited.filter(Boolean).join(' ') || 'all eleven', kind);
+    ok('2 mobile navigation', 'each of the twelve sections opens from the section strip, the chosen one stays in view, and the address keeps it', visited.every(v => !v), visited.filter(Boolean).join(' ') || 'all twelve', kind);
     const tap = await p.evaluate(() => [...document.querySelectorAll('#bi-rail [role="radio"]')].map(b => b.getBoundingClientRect()).filter(r => r.height < 40 || r.width < 40).length);
     ok('2 mobile navigation', 'section buttons are at least 40 px in each direction for a finger', tap === 0, tap + ' smaller', kind);
     await p.goto(BASE + '/?view=budget-intelligence&case=82', { waitUntil: 'domcontentloaded' }); await p.waitForSelector('.bi-case', { timeout: 20000 });
@@ -95,7 +96,8 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
       ward: v => C.filter(c => v === 'all' ? c.wards === 'all' : Array.isArray(c.wards) && c.wards.includes(+v)).length,
       risk: v => C.filter(c => c.risk === v).length, stage: v => C.filter(c => c.stage === v).length,
       fund: v => C.filter(c => (c.funding || '').split(',').map(x => x.trim()).includes(v)).length,
-      flag: v => C.filter(c => v === 'required' ? c.required : v === 'new' ? c.new : c.footnotes).length };
+      flag: v => C.filter(c => v === 'required' ? c.required : v === 'new' ? c.new : v === 'amendment' ? (CD.amendments || []).some(a => (a.requests || []).includes(c.n))
+        : v === 'amended' ? (CD.amendments || []).some(a => a.result === 'carried' && (a.requests || []).includes(c.n)) : c.footnotes).length };
     for (const f of Object.keys(expect)) for (const v of await opts(f)) { await set(f, v); const got = await shown(), want = expect[f](v); n++; if (got !== want) wrong.push(`${f}=${v}: ${got} vs ${want}`); await set(f, ''); }
     ok('3 filtering', `every value of seven filters, one at a time (${n} values), shows the number of requests counted from the data file`, !wrong.length, wrong.join('; ') || `${n} of ${n}`);
     // department and reason: the screen groups the document's spellings; totals over all values must cover every case exactly once
@@ -157,9 +159,9 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
         'Capital total ($000s)': c.cap_k ? num(c.cap_k[0]) : '', 'Capital 2027': c.cap_k ? num(c.cap_k[1]) : '', 'Capital 2030': c.cap_k ? num(c.cap_k[4]) : '', 'Capital 2031 and later': c.cap_k ? num(c.cap_k[5]) : '',
         'One-time 2027 ($M)': c.one_time_m ? num(c.one_time_m[0]) : '', 'One-time 2028': c.one_time_m ? num(c.one_time_m[1]) : '', 'Ongoing 2027 ($M)': c.ongoing_m ? num(c.ongoing_m[0]) : '', 'Ongoing 2030': c.ongoing_m ? num(c.ongoing_m[3]) : '',
         'FTEs 2027': c.ftes ? num(c.ftes[0]) : '', 'FTEs 2030': c.ftes ? num(c.ftes[3]) : '', 'Full one-time amount in the City note ($M)': c.full_one_time_m === undefined ? '' : num(c.full_one_time_m),
-        'Ward(s)': c.type === 'capital' ? (c.wards === 'all' ? 'All wards' : c.wards.join('; ')) : '', 'Stage': c.stage || '', 'Funding source': c.funding || '', 'Service area': c.service_area || '', 'Budget ID': c.budget_id || '', 'Status': 'Proposed, not approved', 'Page in the City document': String(c.page) };
+        'Ward(s)': c.type === 'capital' ? (c.wards === 'all' ? 'All wards' : c.wards.join('; ')) : '', 'Stage': c.stage || '', 'Funding source': c.funding || '', 'Service area': c.service_area || '', 'Budget ID': c.budget_id || '', 'Status': 'Proposed amount; budget approved 2026-12-10; approved amount not yet published', 'Page in the City document': String(c.page) };
       for (const k of Object.keys(want)) { if (col(k) < 0) diff.push('missing column ' + k); else if (r[col(k)] !== want[k]) diff.push(`${c.n} ${k}: ${r[col(k)]} | ${want[k]}`); } });
-    ok('5 export', 'every exported cell checked (25 columns x 384 rows) equals the data file, including dashes kept as blanks and the status "Proposed, not approved"', !diff.length, [...new Set(diff)].slice(0, 4).join('; ') || '9,600 cells');
+    ok('5 export', 'every exported cell checked (25 columns x 384 rows) equals the data file, including dashes kept as blanks and the status "Proposed amount; budget approved 2026-12-10; approved amount not yet published"', !diff.length, [...new Set(diff)].slice(0, 4).join('; ') || '9,600 cells');
     const capSum = sum(rows.slice(1).map(r => +r[col('Capital total ($000s)')] || 0));
     ok('5 export', 'the exported capital totals add to the same $13,051,480 thousand as the screen', capSum === 13051480, capSum);
     await p.selectOption('[data-f="type"]', 'capital'); await p.selectOption('[data-f="ward"]', '7'); await p.waitForTimeout(300);
@@ -187,7 +189,7 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
     let bad = [];
     for (const s of SECTIONS) { await p.click(`#bi-rail [data-sec="${s}"]`); await p.waitForTimeout(s === 'performance' || s === 'links' ? 1300 : 350); await p.click('#theme-btn'); await p.waitForTimeout(350);
       const st = await p.evaluate(() => ({ len: document.getElementById('bi-main').innerText.length, failed: /could not be drawn/i.test(document.getElementById('bi-main').innerText) })); if (st.len < 300 || st.failed) bad.push(s); }
-    ok('6 theme', 'switching the theme while on each of the eleven sections keeps the section drawn', !bad.length, bad.join(' ') || 'all eleven');
+    ok('6 theme', 'switching the theme while on each of the twelve sections keeps the section drawn', !bad.length, bad.join(' ') || 'all twelve');
     ok('6 theme', 'no script errors while switching', !errs.length, JSON.stringify(errs).slice(0, 200));
     await ctx.close();
   }
@@ -202,15 +204,15 @@ const known = t => /at score \(/.test(t) && /startsWith/.test(t);          // th
     await p.focus('#bi-rail [aria-checked="true"]');
     const seq = [];
     for (const key of ['ArrowDown', 'ArrowDown', 'ArrowRight', 'ArrowUp', 'End', 'Home', 'ArrowUp', 'ArrowDown']) { await p.keyboard.press(key); await p.waitForTimeout(350); const a = await act(); const cur = await p.evaluate(() => document.querySelector('#bi-rail [aria-checked="true"]').dataset.sec); seq.push(`${key}:${cur}${a.inRail && a.sec === cur ? '' : '(focus lost)'}`); }
-    ok('7 keyboard', 'arrow keys, Home and End move between sections, wrap at the ends, and keep the focus on the chosen section', seq.join(' ') === 'ArrowDown:operating ArrowDown:capital ArrowRight:revenue ArrowUp:capital End:checks Home:overview ArrowUp:checks ArrowDown:overview', seq.join(' '));
+    ok('7 keyboard', 'arrow keys, Home and End move between sections, wrap at the ends, and keep the focus on the chosen section', seq.join(' ') === 'ArrowDown:decision ArrowDown:operating ArrowRight:capital ArrowUp:operating End:checks Home:overview ArrowUp:checks ArrowDown:overview', seq.join(' '));
     const fo = await act();
     ok('7 keyboard', 'the focused section button shows a visible focus mark', !/^none/.test(fo.outline) && !/ 0px$/.test(fo.outline) || (fo.shadow && fo.shadow !== 'none'), fo.outline + ' | ' + fo.shadow);
     // reach the explorer with the keyboard only and open a request with Enter
-    await p.focus('#bi-rail [aria-checked="true"]'); for (let i = 0; i < 5; i++) { await p.keyboard.press('ArrowDown'); await p.waitForTimeout(250); }
-    ok('7 keyboard', 'five presses of the down arrow from the overview reach "Business cases"', await p.evaluate(() => document.querySelector('#bi-rail [aria-checked="true"]').dataset.sec) === 'cases');
+    await p.focus('#bi-rail [aria-checked="true"]'); for (let i = 0; i < 6; i++) { await p.keyboard.press('ArrowDown'); await p.waitForTimeout(250); }
+    ok('7 keyboard', 'six presses of the down arrow from the overview reach "Business cases"', await p.evaluate(() => document.querySelector('#bi-rail [aria-checked="true"]').dataset.sec) === 'cases');
     const order = [];
     for (let i = 0; i < 12; i++) { await p.keyboard.press('Tab'); const a = await p.evaluate(() => { const e = document.activeElement; return e.id || (e.dataset && (e.dataset.f || (e.dataset.case ? 'case' + e.dataset.case : ''))) || e.tagName.toLowerCase() + (e.getAttribute('href') ? ':link' : ''); }); order.push(a); }
-    ok('7 keyboard', 'Tab from the section list goes through the export button, the search box and the filters, then the list, in reading order', order.slice(0, 6).join(' ') === 'bi-export bi-q type theme dept ward' && order.includes('case1'), order.join(' '));
+    ok('7 keyboard', 'Tab from the section list goes through the link to Council\'s decision, the export button, the search box and the filters, then the list, in reading order', order.slice(0, 7).join(' ') === 'bi-to-decision bi-export bi-q type theme dept ward' && order.includes('case1'), order.join(' '));
     await p.focus('[data-case="1"]'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
     const opened = await p.evaluate(() => ({ open: !!document.querySelector('#bi-c1 .bi-case'), exp: document.querySelector('[data-case="1"]').getAttribute('aria-expanded'), focusOn: document.activeElement.dataset && document.activeElement.dataset.case }));
     ok('7 keyboard', 'Enter on a request opens it, says so to assistive technology (aria-expanded) and keeps the focus on it', opened.open && opened.exp === 'true' && opened.focusOn === '1', JSON.stringify(opened));

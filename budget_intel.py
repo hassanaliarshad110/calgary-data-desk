@@ -4,7 +4,9 @@
 The data is ui/budget-intel/business-cases.json: all 384 cases of the City's "2027-2030 budget request business cases"
 (792 pages), read from the City's PDF by tools/budget_intel_extract.py, with each case's amounts by year, positions,
 department, business unit, Council priority, ward, stage, funding source and the page of the City's document.
-Everything in it is PROPOSED (presented to Council on November 10, 2026) and nothing is approved until Council votes.
+The amounts are as PROPOSED (presented to Council on November 10, 2026). Council approved the 2027-2030 budget on December 10,
+2026 with amendments; ui/budget-intel/council-decision.json records the decision, the approved headline figures and the
+amendments found so far, each with its source (part="decision"). The City has not yet published each request's approved amount.
 
 Amounts: capital in thousands of dollars in the file, given here in millions; operating in millions. "Ongoing" figures
 are additions to the base budget in that year (the City adds a request's yearly figures to state its ongoing amount);
@@ -18,8 +20,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE = 'https://calgaryinsight.ca/?view=budget-intelligence'
 Y4 = ['2027', '2028', '2029', '2030']
 PURPOSES = ['Maintenance or replacement', 'Growth', 'Service enhancement', 'Transformative']
-HOW = ('Every figure here is PROPOSED, not approved: Council debates the budget from November 23, 2026 and decides in December. '
-       'Say so whenever you give one. Describe; never rate the budget, a request, a department or a councillor, and take no side on '
+HOW = ('Request amounts here are the amounts PROPOSED on November 10, 2026. Council approved the 2027-2030 budget on December 10, 2026 '
+       '(2027 municipal property tax revenue +12.9% as the City states it, 12.86% in news reports, against 15% proposed), but the City has not '
+       'yet published the approved amount of each request: call a request\'s amount proposed, and give the amendments that name it '
+       '(council_decision in part="case"; all of them in part="decision") with their source and whether it is a City page, a Councillor\'s '
+       'record or a news report. Never work out an approved amount from the amendments. Describe; never rate the budget, a request, a department or a councillor, and take no side on '
        'what Council should approve. Capital amounts are each request\'s "4-Year Capital Budget Consideration" (2027 to 2030, with '
        'any amount for 2031 and later). Operating "ongoing" amounts are additions to the base budget in that year; do not multiply '
        'them into a four-year cost. Positions are full-time equivalents added in that year. Most capital (about 92% of the dollars) '
@@ -176,10 +181,33 @@ def _row(c, src):
     return o
 
 
-def _full(c, src, xw):
+def council(data_dir=None):
+    return _read('council-decision.json', data_dir)
+
+
+def _council_for(n, cd):
+    """What the record of Council's decision says about one request."""
+    if not cd:
+        return None
+    srcs = cd.get('sources') or {}
+    am = [{'amendment': a['id'], 'date': a.get('date'), 'title': a['title'], 'result': a['result'], 'vote_for_against': a['vote'],
+           'effect': a['effect'], 'matched_by': a.get('match') or 'named', 'source': (srcs.get(a['source']) or {}).get('label'),
+           'source_kind': (srcs.get(a['source']) or {}).get('kind'), 'source_url': (srcs.get(a['source']) or {}).get('url')}
+          for a in cd.get('amendments') or [] if n in (a.get('requests') or [])]
+    hl = [{'city_amount_m': h['amount_m'], 'what_the_city_names': h['what'], 'match': h.get('match'), 'note': h.get('match_note')}
+          for h in cd.get('city_highlights') or [] if n in (h.get('requests') or [])]
+    return {'budget_approved_on': (cd.get('decision') or {}).get('date'),
+            'approved_amount': 'Not yet published by the City (searched ' + str((cd.get('not_yet_published') or {}).get('searched')) + ').',
+            'amendments_found': am, 'in_the_city_release': hl,
+            'note': 'Amendments found so far; Council voted on more than 120. matched_by other than "named" means Calgary Insight matched the '
+                    'amendment to this request by name, amount or subject; the source does not give the number.'}
+
+
+def _full(c, src, xw, cd=None):
     """One request with every figure and category the City states, and where to read the rest."""
     o = _row(c, src)
-    o.update({'status': 'Proposed, not approved', 'reason_given': c.get('rationale'),
+    o.update({'status': 'Amount as proposed; the budget was approved on December 10, 2026; the approved amount is not yet published' if cd else 'Proposed, not approved',
+              'council_decision': _council_for(c['n'], cd), 'reason_given': c.get('rationale'),
               'page_url': f"{src['url']}#page={c['page']}", 'pages': c['pages'],
               'read_there': 'The City\'s description, benefits and risk statements for this request are on that page of its document.'})
     if c['type'] == 'capital':
@@ -322,7 +350,10 @@ def summary(d, part=None, find=None, kind=None, ward=None, data_dir=None):
     C, src, xw = d['cases'], d['source'], crosswalk(data_dir)
     cap = [c for c in C if c['type'] == 'capital']
     op = [c for c in C if c['type'] == 'operating']
-    head = {'what': 'The business cases behind the City of Calgary\'s proposed 2027-2030 budget', 'status': d.get('status'), 'screen': PAGE,
+    cd = council(data_dir)
+    head = {'what': 'The business cases behind the City of Calgary\'s 2027-2030 budget', 'status': d.get('status'), 'screen': PAGE,
+            'council': ({'approved_on': cd['decision']['date'], 'what': cd['decision']['what'], 'next': cd['decision']['next'],
+                         'source': (cd['sources'].get(cd['decision']['source']) or {}).get('url'), 'more': 'part="decision"'} if cd else None),
             'document': {'title': src['title'], 'publisher': src['publisher'], 'url': src['url'], 'pages': src['pages'],
                          'last_changed_by_the_city': src.get('modified'), 'read': src.get('read')}}
     part = (part or 'summary').lower()
@@ -341,7 +372,7 @@ def summary(d, part=None, find=None, kind=None, ward=None, data_dir=None):
                 'largest_capital_requests': [_row(c, src) for c in sorted(cap, key=lambda c: -_cap(c))[:12]],
                 'largest_operating_requests': [_row(c, src) for c in sorted(op, key=lambda c: -(_s(c['one_time_m']) + _s(c['ongoing_m'])))[:12]],
                 'all_wards_capital_m': _r(_s(_cap(c) for c in cap if c['wards'] == 'all')), 'how': HOW,
-                'parts': 'cases (find, kind, ward), case (find = number), departments, priorities, service_areas, wards, checks, sources; '
+                'parts': 'decision (Council\'s decision, approved headline figures, tax path, amendments), cases (find, kind, ward), case (find = number), departments, priorities, service_areas, wards, checks, sources; '
                          'actual: budget against actual for 2023 to 2025 (year-end surplus and where it goes)'}
     if part in ('cases', 'case'):
         L = C
@@ -359,7 +390,7 @@ def summary(d, part=None, find=None, kind=None, ward=None, data_dir=None):
             hit = [c for c in C if m and c['n'] == int(m.group(1))] or ([c for c in L if f.lower() in c['title'].lower()] if f else [])
             if not hit:
                 return {**head, 'error': 'No request matches. Give the case number (1 to 384) in find, or words from its title; part="cases" lists them.'}
-            return {**head, 'case': _full(hit[0], src, xw), 'other_matches': [{'n': c['n'], 'title': c['title']} for c in hit[1:8]], 'how': HOW}
+            return {**head, 'case': _full(hit[0], src, xw, cd), 'other_matches': [{'n': c['n'], 'title': c['title']} for c in hit[1:8]], 'how': HOW}
         if f:
             words = [x for x in re.split(r'\s+', f.lower()) if x]
             hay = lambda c: ' '.join(str(c.get(k) or '') for k in ('title', 'dept', 'bu', 'theme', 'service_area', 'budget_id', 'rationale', 'stage', 'funding', 'metric')).lower() + ' ' + _dept(c, xw).lower()
@@ -393,10 +424,23 @@ def summary(d, part=None, find=None, kind=None, ward=None, data_dir=None):
                 'wards': rows, 'note': 'A request naming several wards is counted in each; its dollars are not divided. Operating requests name no ward.', 'how': HOW}
     if part == 'checks':
         return {**head, 'checks': checks(d, data_dir), 'how': HOW}
+    if part == 'decision':
+        if not cd:
+            return {**head, 'error': 'Council\'s decision is not recorded here.'}
+        srcs = cd['sources']
+        f = str(find or '').strip().lower()
+        am = [a for a in cd['amendments'] if not f or f in (a['title'] + ' ' + a['effect']).lower() or f == a['id'].lower()]
+        return {**head, 'decision': cd['decision'], 'headline': cd['headline'], 'tax_path': cd['tax_path'], 'city_release_lines': cd['city_highlights'],
+                'amendments': [{**a, 'source': srcs.get(a['source'], {}).get('label'), 'source_kind': srcs.get(a['source'], {}).get('kind'),
+                                'source_url': srcs.get(a['source'], {}).get('url'),
+                                'requests': [{'n': n, 'title': next((c['title'] for c in C if c['n'] == n), None)} for n in a.get('requests') or []]} for a in am],
+                'not_yet_published': cd['not_yet_published'], 'sources': srcs, 'recorded': cd.get('checked'),
+                'how': 'Votes are for-against. City figures are labelled approved or City estimate; 2028-2030 tax figures and amendments marked news are '
+                       'reported, not yet in a City record. find narrows the amendments by words or number. ' + HOW}
     if part == 'actual':
         return actual(data_dir, find)
     if part == 'sources':
         return {**head, 'units': d.get('units'), 'read_by': 'tools/budget_intel_extract.py (pdftotext); every figure row read a second time with pypdf',
                 'open_data': 'City of Calgary 2027-2030 Budget, https://data.calgary.ca/d/nnnm-9sfh (by business unit and year); open budget 2023-2026, https://data.calgary.ca/d/fqax-i3nz',
                 'method': 'get_method topic budget_intelligence'}
-    return {**head, 'error': 'part must be summary, cases, case, departments, priorities, service_areas, wards, checks, sources or actual'}
+    return {**head, 'error': 'part must be summary, decision, cases, case, departments, priorities, service_areas, wards, checks, sources or actual'}
