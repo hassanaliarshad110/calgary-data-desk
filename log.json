@@ -10821,5 +10821,35 @@
   },
   "status": "blocked-by-audit",
   "posted": []
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 12 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-12 10:41 Calgary (17:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-16Z): high -3.6 C (max_air_temp_pst1hr 07Z), low -7.3 C (min_air_temp_pst1hr 16Z); latest -7.1 C at 16Z. Dec 12 history 1926-2025 (98 years): warmest highs 13.9 (1962) ... coldest highs -20.6 (1933), -20.0 (1971), -18.9 (1926, 1968), -17.5 (1995); coldest lows -31.7 (1975), -30.1 (2009), -28.3 (1929, 1963), -26.7 (1968): no rank.",
+   "chinook_ge_15": false,
+   "chinook_note": "temperature falling steadily since Dec 11 20Z (-0.1 C) to -7.3 C",
+   "gust": "peak max_wnd_gst_spd_10m_pst10mts 46.1 km/h (05Z): < 80",
+   "alerts": "api.weather.gc.ca bbox: no alerts",
+   "snow": "snow depth 1 cm at 12Z; not first snow (Nov 17)",
+   "traffic_incidents_today_so_far": "6 (from 07Z, latest 16:35 UTC) vs prior 365-day p99 58 / max 111: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualifies at 10:41",
+  "watch_note": "At 16:41/19:41: gust >= 80, an ECCC warning for the City of Calgary, a low in the Dec 12 bottom 5 (<= -26.7) or high in the bottom 5 (<= -17.5), a traffic spike (>= 58) or confirmed news.",
+  "evidence": "production/2026-12-12-MOMENT-watch/check-1041/",
+  "next_check": "16:41",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261212/CYYC/",
+   "https://dd.weather.gc.ca/20261211/WXO-DD/observations/swob-ml/20261211/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
+  ]
  }
 ]
