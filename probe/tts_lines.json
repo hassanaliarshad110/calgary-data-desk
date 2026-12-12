@@ -1,20 +1,12 @@
 {
  "v": [
-  "On this day in nineteen twelve, Calgary's land office was in the news for an oil gamble.",
-  "A hundred and fourteen years ago today, an Alberta paper called it a lively gamble.",
-  "For as little as five dollars, about fifty people signed up.",
-  "They applied for oil and gas rights near Okotoks, where drilling would start once machinery arrived.",
-  "Over a hundred sections of land were filed on, and most people filed blindly.",
-  "That's more than two hundred and fifty square kilometres.",
-  "Today, most of Canada's oil and gas producers are headquartered in Calgary.",
-  "Would you have paid five dollars for a shot at oil? Yes or no?"
+  "On this day in nineteen fourteen, Calgary's Eye Opener said a developer offered to pay for a streetcar line.",
+  "A hundred and twelve years ago today, the paper said it would have reached Shaganappi Park.",
+  "He offered to build it out of his own pocket, and cover any losses for four years.",
+  "The paper believed the bylaw would have passed, if people had been properly told the terms.",
+  "The next year, Shaganappi Point opened as Calgary's first public golf course.",
+  "Today, a C-Train station sits across from it.",
+  "Would you have voted yes on his streetcar deal? Yes or no?"
  ],
- "_cfg": {
-  "voice": {
-   "v": "am_michael"
-  },
-  "speed": {
-   "v": 0.9
-  }
- }
+ "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
 }
