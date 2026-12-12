@@ -1,0 +1,203 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.225
+},
+{
+"id": "sc2",
+"start": 3.225,
+"lines": [
+"n2"
+],
+"dur": 5.295
+},
+{
+"id": "sc3",
+"start": 8.52,
+"lines": [
+"n3"
+],
+"dur": 4.007
+},
+{
+"id": "sc4",
+"start": 12.527,
+"lines": [
+"n4"
+],
+"dur": 2.57
+},
+{
+"id": "sc5",
+"start": 15.097,
+"lines": [
+"n5"
+],
+"dur": 2.291
+},
+{
+"id": "sc6",
+"start": 17.388,
+"lines": [
+"q1"
+],
+"dur": 6.104
+},
+{
+"id": "sc7",
+"start": 23.492,
+"lines": [
+"n6"
+],
+"dur": 3.391
+},
+{
+"id": "sc8",
+"start": 26.883,
+"lines": [
+"n7"
+],
+"dur": 5.222
+},
+{
+"id": "sc9",
+"start": 32.105,
+"lines": [
+"n8"
+],
+"dur": 4.509
+},
+{
+"id": "sc10",
+"start": 36.614,
+"lines": [
+"n9"
+],
+"dur": 3.082
+},
+{
+"id": "sc11",
+"start": 39.696,
+"lines": [
+"n10"
+],
+"dur": 5.748
+},
+{
+"id": "sc12",
+"start": 45.444,
+"lines": [
+"n11"
+],
+"dur": 5.215
+},
+{
+"id": "sc13",
+"start": 50.659,
+"lines": [
+"n12"
+],
+"dur": 2.326
+},
+{
+"id": "sc14",
+"start": 52.985,
+"lines": [
+"n13"
+],
+"dur": 2.66
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.035,
+"kind": "N",
+"cap": "Aim straight at a far-off goal... and you'll probably fall short."
+},
+"n2": {
+"start": 3.285,
+"dur": 5.145,
+"kind": "N",
+"cap": "Everyone says: be realistic. Machiavelli, the great realist, says... aim higher."
+},
+"n3": {
+"start": 8.58,
+"dur": 3.857,
+"kind": "N",
+"cap": "In The Prince, he pictures an archer. The target is almost beyond his bow."
+},
+"n4": {
+"start": 12.587,
+"dur": 2.42,
+"kind": "N",
+"cap": "Aim right at it... and the arrow would drop short."
+},
+"n5": {
+"start": 15.157,
+"dur": 1.991,
+"kind": "N",
+"cap": "So the clever archers, he writes..."
+},
+"q1": {
+"start": 17.448,
+"dur": 5.854,
+"kind": "Q",
+"cap": "\"\u2026take aim much higher than the mark\u2026 to be able with the aid of so high an aim to hit the mark they wish to reach.\""
+},
+"n6": {
+"start": 23.552,
+"dur": 3.241,
+"kind": "N",
+"cap": "The high aim isn't fantasy. It's how you hit the real target."
+},
+"n7": {
+"start": 26.943,
+"dur": 5.072,
+"kind": "N",
+"cap": "In essence, he says: follow the greats... even if you never equal them, your work carries their trace."
+},
+"n8": {
+"start": 32.165,
+"dur": 4.359,
+"kind": "N",
+"cap": "New at work? Study someone two levels up... how they prepare, how they decide."
+},
+"n9": {
+"start": 36.674,
+"dur": 2.932,
+"kind": "N",
+"cap": "Their title can wait. Your work starts to look like theirs."
+},
+"n10": {
+"start": 39.756,
+"dur": 5.598,
+"kind": "N",
+"cap": "The detail people skip: his archer knows his bow's limits. That tells him how high to aim... not the clouds."
+},
+"n11": {
+"start": 45.504,
+"dur": 5.065,
+"kind": "N",
+"cap": "This morning, pick one task. Decide what excellent looks like, not just done... and aim there."
+},
+"n12": {
+"start": 50.719,
+"dur": 2.176,
+"kind": "N",
+"cap": "Whose work do you aim at? Comment below."
+},
+"n13": {
+"start": 53.045,
+"dur": 2.043,
+"kind": "N",
+"cap": "Follow Awazzzz... and aim higher."
+}
+},
+"total": 55.645
+}

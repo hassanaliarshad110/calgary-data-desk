@@ -1,0 +1,14 @@
+h1 [N] Aim straight at a far-off goal... and you'll probably fall short.
+n2 [N] Everyone says: be realistic. Machiavelli, the great realist, says... aim higher.
+n3 [N] In The Prince, he pictures an archer. The target is almost beyond his bow.
+n4 [N] Aim right at it... and the arrow would drop short.
+n5 [N] So the clever archers, he writes...
+q1 [Q] "…take aim much higher than the mark… to be able with the aid of so high an aim to hit the mark they wish to reach."
+n6 [N] The high aim isn't fantasy. It's how you hit the real target.
+n7 [N] In essence, he says: follow the greats... even if you never equal them, your work carries their trace.
+n8 [N] New at work? Study someone two levels up... how they prepare, how they decide.
+n9 [N] Their title can wait. Your work starts to look like theirs.
+n10 [N] The detail people skip: his archer knows his bow's limits. That tells him how high to aim... not the clouds.
+n11 [N] This morning, pick one task. Decide what excellent looks like, not just done... and aim there.
+n12 [N] Whose work do you aim at? Comment below.
+n13 [N] Follow Awazzzz... and aim higher.
