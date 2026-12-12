@@ -10662,11 +10662,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-11T20:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7739322023280330063",
-    "note": "18:30 not allowed: Heroes of Calgary Part 1 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Facebook-only post because the Instagram caption has its own first line (0d)"
+    "note": "18:30 not allowed: Heroes of Calgary Part 1 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Facebook-only post because the Instagram caption has its own first line (0d)",
+    "publicUrl": "https://facebook.com/reel/1410501750950752"
    },
    {
     "metricool_id": 464663342,
@@ -10675,10 +10676,11 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-11T20:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7592877721425038282"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7592877721425038282",
+    "publicUrl": "https://www.instagram.com/reel/Dg1QwGKI_Jf/"
    },
    {
     "metricool_id": 464663353,
@@ -10687,11 +10689,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-12T11:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6574823515723287354",
-    "note": "Dec 11 already has 4 YouTube uploads (10:00, 15:00, 16:00, 19:45). Dec 12 had 10:00 Origins Part 4 scheduled plus the expected 15:00 YouTube long video and 19:45 Right Now = 3, so 11:00 is the 4th; 24 h window around Dec 12 11:00 = 5 (<= 8)"
+    "note": "Dec 11 already has 4 YouTube uploads (10:00, 15:00, 16:00, 19:45). Dec 12 had 10:00 Origins Part 4 scheduled plus the expected 15:00 YouTube long video and 19:45 Right Now = 3, so 11:00 is the 4th; 24 h window around Dec 12 11:00 = 5 (<= 8)",
+    "publicUrl": "https://www.youtube.com/shorts/izYa4hMlt0w"
    }
   ]
  },
@@ -10779,7 +10782,7 @@
    "loudness_lufs": -14.1,
    "scores": "all 2 except sound 1 (no human listen)"
   },
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 465215690,
@@ -10791,7 +10794,12 @@
     "publish_at": "2026-12-12T11:00",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "note": "11:00 slot kept as the series time; the only other 11:00 post is a YouTube-only Short (no shared platform); 10:00 Origins Part 4 is 60 min earlier"
+    "note": "11:00 slot kept as the series time; the only other 11:00 post is a YouTube-only Short (no shared platform); 10:00 Origins Part 4 is 60 min earlier",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1472197664412048",
+     "instagram": "https://www.instagram.com/reel/Dg2zSZEhnO7/"
+    }
    }
   ],
   "publish_at": "2026-12-12T11:00"
@@ -10959,5 +10967,95 @@
   "package": "packages/2026-12-12-RIGHTNOW-same-score-opposite-nights.md",
   "production": "production/2026-12-12-RIGHTNOW-same-score-opposite-nights/",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Calgary's CTrain runs on the wind",
+  "topic_used": "Calgary Transit's Ride the Wind (2001): 12 new wind turbines in southern Alberta; the CTrain is not wired to the turbines, enough wind power is bought to match its use; Calgary Transit says it is the only LRT in North America powered by wind",
+  "changed_from_calendar": null,
+  "repeat_check": "No wind-power/Ride the Wind story in log.json; last CTrain-related fun fact Nov 14 (library over the CTrain line). Pincher Creek dropped after round 1 audit (only source naming it was future tense).",
+  "facebook_topic_test": "PASS: the CTrain is a city fixture nearly every Calgarian knows; one-sentence twist",
+  "central_figure": "Twelve new turbines (Metro Magazine, July 2001; Green Energy Futures 2015); 'only LRT system in North America that uses wind-generated electricity' (Calgary Transit)",
+  "sources": [
+   "https://www.calgarytransit.com/about-calgary-transit/commitment-to-the-environment.html",
+   "https://www.calgary.ca/green-line/trains/signals-tracks-and-power.html",
+   "https://www.thecanadianencyclopedia.ca/en/article/ctrain",
+   "https://www.pembina.org/media-release/ride-wind",
+   "https://www.metro-magazine.com/10009332/wind-powered-rail-helps-calgary-meet-its-clean-air-goals",
+   "https://greenenergyfutures.ca/?p=284"
+  ],
+  "length_s": 24.65,
+  "video_path": "studio-videos/2026-12-12-PM/ctrain-runs-on-wind.mp4",
+  "thumbnail": "studio-videos/2026-12-12-PM/ctrain-runs-on-wind-thumb.jpg",
+  "package": "packages/2026-12-12-PM-ctrain-runs-on-wind.md",
+  "production": "production/2026-12-12-PM/",
+  "identity": "Data Explainer lead + Civic real map + Storyteller drawn plate",
+  "link": "https://calgaryinsight.ca/visit/downtown/?utm_campaign=ctrain-runs-on-wind (HTTP 200 by curl; WebFetch of calgaryinsight.ca refused for provenance)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-12-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "mean_acc": 0.987,
+   "lines_checked": 6,
+   "check": [],
+   "pauses_closed": [
+    2,
+    4
+   ],
+   "note": "lines_used.json matched; atempo 1.03 applied locally to keep under 25 s"
+  },
+  "qc": {
+   "stills": "pass after fixes (counter decimals, map moved below hook, S1 chip/stamp overlap, SAME AMOUNT chip shown earlier)",
+   "final": "pass: hook moving at 0/0.5/1/1.5 s with hook text from frame 0, full-frame every scene, no end card, -14.5 LUFS, 4.4 MB",
+   "scores": "all items 2, no 0"
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 465725869,
+    "uuid": "4335560460349555442",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-12T20:45 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4335560460349555442",
+    "note": "18:30 not allowed: Heroes of Calgary Part 2 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Separate posts because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 465725879,
+    "uuid": "1663363536407904295",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-12T20:45 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1663363536407904295"
+   },
+   {
+    "metricool_id": 465725892,
+    "uuid": "-4152788291117301689",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-12T20:45 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4152788291117301689",
+    "note": "24 h YouTube window around Dec 12 20:45 = 5 (<= 8)"
+   }
+  ]
  }
 ]

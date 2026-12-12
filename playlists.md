@@ -53,7 +53,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-08 · This Calgary Museum Will Be Free Forever · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-08 18:30, Metricool 460094506; YouTube Short 2026-12-10 10:00, Metricool 460094517)
 - [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short 2026-12-13 11:00, Metricool 461656127)
 - [ ] 2026-12-10 · What Are the Giant Numbers on Signal Hill in Calgary? · (scheduled, not published yet: Facebook Reel 2026-12-10 18:30, Metricool 463207894; Instagram Reel 2026-12-10 18:30, Metricool 463207909; YouTube Short 2026-12-14 11:00, Metricool 463207943)
-- [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · (scheduled, not published yet: Facebook Reel 2026-12-11 20:45, Metricool 464663329; Instagram Reel 2026-12-11 20:45, Metricool 464663342; YouTube Short 2026-12-12 11:00, Metricool 464663353)
+- [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · YouTube: [Short](https://www.youtube.com/shorts/izYa4hMlt0w) · Facebook: [reel](https://facebook.com/reel/1410501750950752)
+- [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · (scheduled, not published yet: Facebook Reel, Instagram Reel and YouTube Short 2026-12-12 20:45, Metricool 465725869 / 465725879 / 465725892)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -141,8 +142,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · (scheduled, not published yet: 11:00, Metricool 463925293)
-- [ ] 2026-12-12 · On this day in Calgary, 1916: Calgary voted down daylight saving time · (scheduled, not published yet: 11:00, Metricool 465215690)
+- [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · Facebook: [reel](https://facebook.com/reel/1015105907824551)
+- [ ] 2026-12-12 · On this day in Calgary, 1916: Calgary voted down daylight saving time · Facebook: [reel](https://facebook.com/reel/1472197664412048)
 - [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · Facebook: [reel](https://facebook.com/reel/1733239351799444) · Instagram: [reel](https://www.instagram.com/reel/DgxpY5eKvfP/)
 - [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
