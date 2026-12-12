@@ -1,0 +1,18 @@
+{
+ "v": [
+  "On this day in nineteen sixteen, Calgary was in the news for voting down daylight saving time.",
+  "A hundred and ten years ago today, an Edmonton paper reported it: the daylight saving was defeated.",
+  "More than three thousand voted against it, and fewer than thirteen hundred for it.",
+  "In nineteen seventy-one, Albertans voted yes to daylight saving in a province-wide vote.",
+  "And this fall, Alberta stopped changing its clocks, and now stays on daylight time all year.",
+  "Do you like the clocks staying put? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}
