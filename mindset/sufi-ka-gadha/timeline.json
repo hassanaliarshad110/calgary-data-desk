@@ -1,0 +1,231 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.965
+},
+{
+"id": "sc2",
+"start": 2.965,
+"lines": [
+"n2"
+],
+"dur": 4.354
+},
+{
+"id": "sc3",
+"start": 7.319,
+"lines": [
+"n3",
+"n4"
+],
+"dur": 5.67
+},
+{
+"id": "sc4",
+"start": 12.989,
+"lines": [
+"q1"
+],
+"dur": 4.843
+},
+{
+"id": "sc5",
+"start": 17.832,
+"lines": [
+"n5"
+],
+"dur": 3.124
+},
+{
+"id": "sc6",
+"start": 20.956,
+"lines": [
+"n6"
+],
+"dur": 2.405
+},
+{
+"id": "sc7",
+"start": 23.361,
+"lines": [
+"n7"
+],
+"dur": 3.774
+},
+{
+"id": "sc8",
+"start": 27.135,
+"lines": [
+"n8"
+],
+"dur": 3.42
+},
+{
+"id": "sc9",
+"start": 30.555,
+"lines": [
+"n9"
+],
+"dur": 3.793
+},
+{
+"id": "sc10",
+"start": 34.348,
+"lines": [
+"n10",
+"q2"
+],
+"dur": 4.322
+},
+{
+"id": "sc11",
+"start": 38.67,
+"lines": [
+"n11"
+],
+"dur": 4.097
+},
+{
+"id": "sc12",
+"start": 42.767,
+"lines": [
+"n12"
+],
+"dur": 4.631
+},
+{
+"id": "sc13",
+"start": 47.398,
+"lines": [
+"n13"
+],
+"dur": 4.608
+},
+{
+"id": "sc14",
+"start": 52.006,
+"lines": [
+"n14"
+],
+"dur": 3.448
+},
+{
+"id": "sc15",
+"start": 55.454,
+"lines": [
+"n15"
+],
+"dur": 4.373
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.775,
+"kind": "N",
+"cap": "\"I've got it.\" Maybe the most expensive words you'll hear."
+},
+"n2": {
+"start": 3.025,
+"dur": 4.204,
+"kind": "N",
+"cap": "In Rumi's Masnavi, a wandering Sufi asks a servant to feed his old donkey."
+},
+"n3": {
+"start": 7.379,
+"dur": 3.172,
+"kind": "N",
+"cap": "Wet his barley... his teeth are shaky. Comb his back."
+},
+"n4": {
+"start": 10.671,
+"dur": 2.228,
+"kind": "N",
+"cap": "Every time, the servant cuts him off."
+},
+"q1": {
+"start": 13.049,
+"dur": 4.663,
+"kind": "Q",
+"cap": "\"Good gracious! Why this saying overmuch? These things have been my care since long ago.\""
+},
+"n5": {
+"start": 17.892,
+"dur": 2.974,
+"kind": "N",
+"cap": "Then he walks off... and never gives the stable a thought."
+},
+"n6": {
+"start": 21.016,
+"dur": 2.255,
+"kind": "N",
+"cap": "All night, the old donkey goes hungry."
+},
+"n7": {
+"start": 23.421,
+"dur": 3.624,
+"kind": "N",
+"cap": "At dawn, saddled... he falls on his face, again and again."
+},
+"n8": {
+"start": 27.195,
+"dur": 3.24,
+"kind": "N",
+"cap": "Everyone thinks he's ill. His dinner was... \"I've got it.\""
+},
+"n9": {
+"start": 30.615,
+"dur": 3.593,
+"kind": "N",
+"cap": "The owner dreamed of a wolf at his donkey. Worry never fed a donkey."
+},
+"n10": {
+"start": 34.408,
+"dur": 1.877,
+"kind": "N",
+"cap": "Rumi's advice, right after:"
+},
+"q2": {
+"start": 36.405,
+"dur": 2.105,
+"kind": "Q",
+"cap": "\"Like a lion, hunt your prey yourself.\""
+},
+"n11": {
+"start": 38.73,
+"dur": 3.917,
+"kind": "N",
+"cap": "My take? Not \"trust nobody\". Hand it off... just keep checking."
+},
+"n12": {
+"start": 42.827,
+"dur": 4.451,
+"kind": "N",
+"cap": "Group project. \"Chill, I'll do the slides.\" Midnight... no slides."
+},
+"n13": {
+"start": 47.458,
+"dur": 4.428,
+"kind": "N",
+"cap": "Today, pick one thing you've handed off. Don't ask if it's done... ask to see it."
+},
+"n14": {
+"start": 52.066,
+"dur": 3.268,
+"kind": "N",
+"cap": "What's the costliest \"I've got it\" you've heard? Drop it in the comments."
+},
+"n15": {
+"start": 55.514,
+"dur": 2.263,
+"kind": "N",
+"cap": "Check on your donkey. Follow Awazzzz."
+}
+},
+"total": 59.827
+}
