@@ -1,18 +1,16 @@
 {
  "v": [
-  "On this day in nineteen sixteen, Calgary was in the news for voting down daylight saving time.",
-  "A hundred and ten years ago today, an Edmonton paper reported it: the daylight saving was defeated.",
-  "More than three thousand voted against it, and fewer than thirteen hundred for it.",
-  "In nineteen seventy-one, Albertans voted yes to daylight saving in a province-wide vote.",
-  "And this fall, Alberta stopped changing its clocks, and now stays on daylight time all year.",
-  "Do you like the clocks staying put? Yes or no?"
+  "Same score, two Calgary teams, last night.",
+  "In Philadelphia, the Flames were shut out, four to nothing.",
+  "The Flyers' goalie stopped all thirty-three Calgary shots.",
+  "In Kennewick, Washington, the Calgary Hitmen won four to nothing.",
+  "Goalie Aidan Hesse stopped all eighteen shots, his first career shutout in the Western Hockey League.",
+  "The Flames play in Buffalo on Tuesday.",
+  "Will they bounce back? Yes or no?"
  ],
  "_cfg": {
   "voice": {
-   "v": "am_michael"
-  },
-  "speed": {
-   "v": 0.9
+   "v": "af_heart"
   }
  }
 }
