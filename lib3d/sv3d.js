@@ -1368,3 +1368,89 @@ export function paperDrift({ n = 24, box = [40, 20, 80], center = [0, 10, 0], si
   g.userData.k = v => { mat.opacity = clamp(v); g.visible = v > .01; };
   return g;
 }
+
+// ---------- ep60 (the Askari shrine, Samarra: Imam al-Hadi's house became his grave) ----------
+// grilleWindow: a wooden-framed window with an iron grille and a warm light behind it (the visitors' window over a grave).
+// userData.glow(u) 0..1; origin at the window's centre, facing +z.
+export function grilleWindow({ w = 1.2, h = 1.5, frame = null, seed = 60 } = {}) {
+  const g = new THREE.Group(); const fm = frame || MAT.wood(); const bars = new THREE.MeshStandardMaterial({ color: '#1a140e', roughness: .5, metalness: .6 });
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ color: '#1a0e04', emissive: '#ffc070', emissiveIntensity: 0 })); g.add(back);
+  [[0, h / 2 + .06, w + .3, .14], [0, -h / 2 - .06, w + .3, .14], [w / 2 + .08, 0, .14, h + .26], [-w / 2 - .08, 0, .14, h + .26]].forEach(([x, y, sx, sy]) => {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, .22), fm); b.position.set(x, y, .06); g.add(b); });
+  const sill = new THREE.Mesh(new THREE.BoxGeometry(w + .5, .12, .45), fm); sill.position.set(0, -h / 2 - .16, .16); g.add(sill);
+  const nb = 6; for (let i = 1; i < nb; i++) { const v = new THREE.Mesh(new THREE.CylinderGeometry(.022, .022, h, 6), bars); v.position.set(-w / 2 + i * w / nb, 0, .1); g.add(v); }
+  for (let j = 1; j < 4; j++) { const hz = new THREE.Mesh(new THREE.CylinderGeometry(.018, .018, w, 6), bars); hz.rotation.z = Math.PI / 2; hz.position.set(0, -h / 2 + j * h / 4, .1); g.add(hz); }
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,220,150,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(w * 3.2, h * 2.6, 1); halo.position.z = .3; g.add(halo);
+  const pl = new THREE.PointLight('#ffcf80', 0, 9, 1.6); pl.position.z = 1.2; g.add(pl);
+  g.userData.glow = u => { const k = clamp(u); back.material.emissiveIntensity = 2.2 * k; halo.material.opacity = .45 * k; pl.intensity = 6 * k; };
+  g.userData.glow(0); return g;
+}
+// courtyardHouse: an original model of a modest Abbasid-era Samarra house — mud-brick walls around an open court, an arched street door
+// (+z), a roofed room block at the back (-z) with a dark doorway onto the court, roof parapets and beam ends, a lamp niche, and a
+// grilleWindow on the back room's street side (+x). userData: anchors {door, room, window, court}, window (the grilleWindow), door leaves.
+// Origin ground centre.
+export function courtyardHouse({ w = 16, d = 14, h = 4.4, col = '#b8956a', seed = 60, windowSide = 1 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const wm = new THREE.MeshStandardMaterial({ map: brickTex({ base: col, mortar: '#8a6a48', repeat: [3, 1] }), color: '#ffffff', roughness: .96 });
+  const plain = new THREE.MeshStandardMaterial({ color: col, roughness: 1 }); const wood = MAT.wood(); const t = .55;
+  const box = (sx, sy, sz, x, y, z, m = wm) => { const b = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), m); b.position.set(x, y, z); g.add(b); return b; };
+  const dw = 1.9, dh = 2.8;   // street door
+  box((w - dw) / 2, h, t, -(w + dw) / 4, h / 2, d / 2); box((w - dw) / 2, h, t, (w + dw) / 4, h / 2, d / 2); box(dw, h - dh, t, 0, dh + (h - dh) / 2, d / 2);
+  const arch = new THREE.Mesh(new THREE.TorusGeometry(dw / 2, .12, 6, 20, Math.PI), plain); arch.position.set(0, dh - .1, d / 2 + t / 2 + .02); g.add(arch);
+  const leaves = [-1, 1].map(s => { const p = new THREE.Group(); const lf = new THREE.Mesh(new THREE.BoxGeometry(dw / 2 - .04, dh - .1, .1), wood); lf.position.x = -s * (dw / 4); p.add(lf);
+    for (let k = 0; k < 3; k++) { const st = new THREE.Mesh(new THREE.BoxGeometry(dw / 2 - .1, .06, .14), MAT.dark()); st.position.set(-s * dw / 4, .5 + k * .8, 0); p.add(st); }
+    p.position.set(s * dw / 2, (dh - .1) / 2, d / 2 - .05); g.add(p); return p; });
+  box(t, h, d, -w / 2, h / 2, 0); box(t, h, d, w / 2, h / 2, 0); box(w, h, t, 0, h / 2, -d / 2);
+  // back room block (roofed) with a doorway onto the court
+  const rd = d * .42, rz = -d / 2 + rd / 2; const rh = h + .6;
+  box(w - t, rh - .4, .4, 0, (rh - .4) / 2, rz + rd / 2);   // its court-facing wall
+  const dark = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.5), new THREE.MeshStandardMaterial({ color: '#0d0804', emissive: '#ffb050', emissiveIntensity: 0 })); dark.position.set(0, 1.25, rz + rd / 2 + .21); g.add(dark);
+  const roof = box(w + .2, .35, rd + .2, 0, rh - .2, rz, plain);
+  box(w + .2, .5, .3, 0, rh + .25, rz + rd / 2, plain); box(w + .2, .5, .3, 0, h + .25, d / 2, plain);
+  [-1, 1].forEach(s => box(.3, .5, d, s * w / 2, h + .25, 0, plain));
+  for (let k = 0; k < 7; k++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, .6, 5), wood); b.rotation.x = Math.PI / 2; b.position.set(-w / 2 + 1 + k * (w - 2) / 6, rh - .45, rz + rd / 2 + .3); g.add(b); }
+  const court = tiledFloor({ w: w - 1, d: d - rd - .6, base: '#cdb48c', line: '#8a6b45', accent: '#7a4a2a', rep: 5 }); court.position.set(0, .03, d / 2 - (d - rd) / 2); g.add(court);
+  const win = grilleWindow({ w: 1.1, h: 1.4, seed }); win.position.set(windowSide * (w / 2 + t / 2 + .02), 1.9, rz); win.rotation.y = windowSide * Math.PI / 2; g.add(win);
+  const A = n => { const o = new THREE.Object3D(); g.add(o); return o; };
+  const anchors = { door: A(), room: A(), window: A(), court: A() };
+  anchors.door.position.set(0, dh + .6, d / 2 + .4); anchors.room.position.set(0, 1.4, rz); anchors.window.position.set(windowSide * (w / 2 + .6), 2.7, rz); anchors.court.position.set(0, 1.2, d / 2 - (d - rd) / 2);
+  g.userData = { anchors, window: win, leaves, roomDoor: dark, roomZ: rz, roomD: rd, w, d, h, open: u => leaves.forEach((p, i) => { p.rotation.y = (i ? -1 : 1) * 1.6 * clamp(u); }) };
+  return g;
+}
+// plainGrave: a plain raised grave (rounded top) on a low plinth, optional cloth cover; userData.light(u) gives it a soft glow + a
+// thin beam (a symbol, never a person); userData.anchor for chips. Origin ground centre, long axis along z.
+export function plainGrave({ l = 2.1, w = .85, h = .5, cloth = null, seed = 60 } = {}) {
+  const g = new THREE.Group();
+  const pm = new THREE.MeshStandardMaterial({ color: '#d8ccb4', roughness: .9 });
+  const plinth = new THREE.Mesh(new THREE.BoxGeometry(w + .3, .14, l + .3), pm); plinth.position.y = .07; g.add(plinth);
+  const em = new THREE.MeshStandardMaterial({ color: cloth || '#b9a888', roughness: .9, emissive: '#ffcf70', emissiveIntensity: 0 });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(w, h * .7, l), em); body.position.y = .14 + h * .35; g.add(body);
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(w / 2, w / 2, l, 20).rotateX(Math.PI / 2), em); top.scale.set(1, .5, 1); top.position.y = .14 + h * .7; g.add(top);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,232,170,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(2.4, 2.4, 1); halo.position.y = .8; g.add(halo);
+  const beam = lightShaft({ rTop: .2, rBottom: .6, len: 7, color: '#ffe2a0', opacity: 0 }); beam.position.y = 7; g.add(beam);
+  const pl = new THREE.PointLight('#ffd890', 0, 6, 1.6); pl.position.y = 1.1; g.add(pl);
+  const a = new THREE.Object3D(); a.position.y = 1.6; g.add(a);
+  g.userData.light = u => { const k = clamp(u); em.emissiveIntensity = .1 * k; halo.material.opacity = .26 * k; beam.material.uniforms.opacity.value = .18 * k; pl.intensity = 2.5 * k; };
+  g.userData.update = t => beam.userData.update(t); g.userData.anchor = a; g.userData.light(0); return g;
+}
+// askariShrine: an original model in the manner of the shrine of the two 'Askari Imams in Samarra — a square tiled hall with a gold-framed
+// iwan front, one very large gold dome on a tall tiled drum, two tall gold-clad minarets flanking the front, an arcaded court in front.
+// userData: dome, domeTop (y), hall, minarets, court. Origin ground centre of the hall; the court opens towards +z.
+export function askariShrine({ domeR = 12, minH = 62, court = 90, seed = 60 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold(); const S = domeR * 2.7, Hh = domeR * 1.25;
+  const hallTile = MAT.tile({ base: '#1d5f7a', line: '#f2ead6', accent: '#e0b040', repeat: [5, 2] });
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(S, Hh, S), hallTile); hall.position.y = Hh / 2; g.add(hall);
+  const corn = new THREE.Mesh(new THREE.BoxGeometry(S + .8, 1.2, S + .8), gold); corn.position.y = Hh + .3; g.add(corn);
+  const iw = archWall({ w: S * .62, h: Hh * 1.32, aw: S * .32, ah: Hh * 1.0, depth: 2.2, mat: MAT.tile({ base: '#145c6e', line: '#f2ead6', accent: '#d9a640', repeat: [3, 3] }), trim: gold });
+  iw.position.set(0, 0, S / 2 + 1.1); g.add(iw);
+  const ivBack = new THREE.Mesh(new THREE.PlaneGeometry(S * .32, Hh), mirrorMat({ repeat: [3, 3], tint: 1 })); ivBack.position.set(0, Hh * .5, S / 2 + .05); g.add(ivBack);
+  const dm = dome({ r: domeR, h: domeR * 1.5, drumH: domeR * .95, onion: 1.06, mat: gold, drumMat: MAT.tile({ base: '#1d5f7a', line: '#f2ead6', accent: '#e0b040', repeat: [10, 1] }), ribs: 0, windows: 16 });
+  dm.position.y = Hh + .9; g.add(dm);
+  const mins = [-1, 1].map(s => { const m = minaret({ h: minH, r: 2.2, tile: gold, gold, balconies: 2 }); m.position.set(s * (S * .31 + 4.2), 0, S / 2 + 3); g.add(m); return m; });
+  const C = court; const cg = new THREE.Group(); const fl = tiledFloor({ w: C * 1.3, d: C, base: '#efe8da', line: '#b8aa90', accent: '#1d5f7a', rep: 10 }); fl.position.set(0, .04, S / 2 + C / 2); cg.add(fl);
+  [[-C * .65, S / 2 + C / 2, Math.PI / 2, C], [C * .65, S / 2 + C / 2, -Math.PI / 2, C], [0, S / 2 + C, Math.PI, C * 1.3]].forEach(([x, z, ry, span]) => {
+    const a = arcade({ n: Math.round(span / 6), w: 6, h: 9, aw: 4, ah: 7, mat: MAT.tile({ base: '#e8dcc0', line: '#1d5f7a', accent: '#d9a640', repeat: [8, 1] }), trim: gold }); a.position.set(x, 0, z); a.rotation.y = ry; cg.add(a); });
+  g.add(cg);
+  g.userData = { dome: dm, domeTop: Hh + .9 + dm.userData.height, hall, minarets: mins, court: cg, S };
+  return g;
+}
