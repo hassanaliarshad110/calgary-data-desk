@@ -1,0 +1,867 @@
+# Cricket Kahani — 2011 World Cup final: Wankhede ki woh raat | poori kahani
+
+English title: The 2011 World Cup final, told in full
+
+Series: Aakhri Gend · Long-form film · voice hi-IN-MadhurNeural +10% (edge-tts) · widescreen 1920x1080 · target 8–12 min · calendar date 2026-12-13
+
+Each numbered shot is one narration line. Line 1 = spoken Hindi/Urdu (Devanagari, numbers as words), line 2 = Roman caption, EN = English caption.
+
+## s00
+
+दो अप्रैल दो हज़ार ग्यारह। वर्ल्ड कप फ़ाइनल।
+
+*2 April 2011. World Cup final.*
+
+EN: 2 April 2011. The World Cup final.
+
+सचिन तेंदुलकर आउट। स्कोर इकतीस पर दो। और वानखेड़े में सन्नाटा।
+
+*Sachin Tendulkar out. Score 31 par 2. Aur Wankhede mein sannata.*
+
+EN: Sachin Tendulkar is out. 31 for 2. And the Wankhede falls silent.
+
+सामने वो लक्ष्य, जो वर्ल्ड कप फ़ाइनल में पहले कभी हासिल नहीं हुआ था।
+
+*Saamne woh lakshya, jo World Cup final mein pehle kabhi haasil nahi hua tha.*
+
+EN: Ahead lay a target no team had ever chased in a World Cup final.
+
+## s01
+
+यह कहानी है उस रात की, जब अट्ठाईस साल का इंतज़ार ख़त्म हुआ।
+
+*Yeh kahani hai us raat ki, jab 28 saal ka intezaar khatm hua.*
+
+EN: This is the story of the night a 28-year wait ended.
+
+दो हज़ार ग्यारह का वर्ल्ड कप फ़ाइनल: वानखेड़े की वो रात।
+
+*2011 ka World Cup final: Wankhede ki woh raat.*
+
+EN: The 2011 World Cup final: that night at the Wankhede.
+
+आप देख रहे हैं क्रिकेट कहानी।
+
+*Aap dekh rahe hain Cricket Kahani.*
+
+EN: You are watching Cricket Kahani.
+
+---
+
+### Chapter 1: 28 SAAL KA INTEZAAR (A 28-year wait)
+
+## s02
+
+उन्नीस सौ तिरासी में भारत पहली बार वर्ल्ड चैंपियन बना था।
+
+*1983 mein Bharat pehli baar world champion bana tha.*
+
+EN: In 1983 India became world champions for the first time.
+
+फिर अट्ठाईस साल बीत गए। वर्ल्ड कप दोबारा नहीं आया।
+
+*Phir 28 saal beet gaye. World Cup dobara nahi aaya.*
+
+EN: Then 28 years went by without another World Cup.
+
+## s03
+
+दो हज़ार ग्यारह में वर्ल्ड कप की मेज़बानी भारत, श्रीलंका और बांग्लादेश ने मिलकर की।
+
+*2011 mein World Cup ki mezbaani Bharat, Sri Lanka aur Bangladesh ne milkar ki.*
+
+EN: In 2011 the World Cup was hosted jointly by India, Sri Lanka and Bangladesh.
+
+और तब तक कोई भी टीम अपने ही देश में वर्ल्ड कप फ़ाइनल नहीं जीत पाई थी।
+
+*Aur tab tak koi bhi team apne hi desh mein World Cup final nahi jeet paayi thi.*
+
+EN: And no team had yet won a World Cup final on home soil.
+
+## s04
+
+यह सचिन तेंदुलकर का छठा वर्ल्ड कप था।
+
+*Yeh Sachin Tendulkar ka chhatha World Cup tha.*
+
+EN: It was Sachin Tendulkar's sixth World Cup.
+
+उम्र सैंतीस साल। और फ़ाइनल उनके अपने शहर मुंबई में।
+
+*Umr 37 saal. Aur final unke apne shehar Mumbai mein.*
+
+EN: He was 37. And the final was in his home city, Mumbai.
+
+पाँच कोशिशों में यह ट्रॉफ़ी उनके हाथ नहीं आई थी।
+
+*5 koshishon mein yeh trophy unke haath nahi aayi thi.*
+
+EN: In five attempts the trophy had eluded him.
+
+सचिन ने बाद में बताया: उन्हें यक़ीन था कि यह उनका आख़िरी वर्ल्ड कप है।
+
+*Sachin ne baad mein bataya: unhein yaqeen tha ki yeh unka aakhri World Cup hai.*
+
+EN: Sachin said later that he was sure this would be his last World Cup.
+
+## s05
+
+भारत ग्रुप में सिर्फ़ एक मैच हारा था: साउथ अफ़्रीका से।
+
+*Bharat group mein sirf ek match haara tha: South Africa se.*
+
+EN: India had lost just one group match, to South Africa.
+
+क्वार्टर-फ़ाइनल में ऑस्ट्रेलिया पर पाँच विकेट से जीत।
+
+*Quarter-final mein Australia par 5 wicket se jeet.*
+
+EN: Then a five-wicket win over Australia in the quarter-final.
+
+और सेमी-फ़ाइनल में पाकिस्तान पर उनतीस रन से जीत।
+
+*Aur semi-final mein Pakistan par 29 run se jeet.*
+
+EN: And a 29-run win over Pakistan in the semi-final.
+
+## s06
+
+दूसरी तरफ़ थी श्रीलंका: उन्नीस सौ छियानवे की चैंपियन।
+
+*Doosri taraf thi Sri Lanka: 1996 ki champion.*
+
+EN: On the other side were Sri Lanka, the 1996 champions.
+
+क्वार्टर-फ़ाइनल में इंग्लैंड को दस विकेट से हराया।
+
+*Quarter-final mein England ko 10 wicket se haraya.*
+
+EN: They beat England by ten wickets in the quarter-final.
+
+और सेमी-फ़ाइनल में न्यूज़ीलैंड को पाँच विकेट से।
+
+*Aur semi-final mein New Zealand ko 5 wicket se.*
+
+EN: And New Zealand by five wickets in the semi-final.
+
+## s07
+
+कप्तान कुमार संगकारा। महेला जयवर्धने। लसिथ मलिंगा।
+
+*Captain Kumar Sangakkara. Mahela Jayawardene. Lasith Malinga.*
+
+EN: Captain Kumar Sangakkara. Mahela Jayawardene. Lasith Malinga.
+
+और मुथैया मुरलीधरन, जिनका यह आख़िरी इंटरनेशनल मैच था।
+
+*Aur Muttiah Muralitharan, jinka yeh aakhri international match tha.*
+
+EN: And Muttiah Muralitharan, playing his last international match.
+
+---
+
+### Chapter 2: TOSS, DO BAAR (The toss, twice)
+
+## s08
+
+ड्रामा टॉस से ही शुरू हो गया।
+
+*Drama toss se hi shuru ho gaya.*
+
+EN: The drama began at the toss.
+
+धोनी ने सिक्का उछाला। संगकारा ने कॉल दी। लेकिन शोर में मैच रेफ़री जेफ़ क्रो वो कॉल सुन ही नहीं पाए।
+
+*Dhoni ne sikka uchhaala. Sangakkara ne call di. Lekin shor mein match referee Jeff Crowe woh call sun hi nahi paaye.*
+
+EN: Dhoni spun the coin. Sangakkara called. But in the noise, match referee Jeff Crowe did not hear the call.
+
+टॉस दोबारा हुआ। इस बार संगकारा जीते, और पहले बल्लेबाज़ी चुनी।
+
+*Toss dobara hua. Is baar Sangakkara jeete, aur pehle ballebaazi chuni.*
+
+EN: The toss was taken again. Sangakkara won it and chose to bat.
+
+## s09
+
+दोपहर ढाई बजे, दिन-रात का यह मुक़ाबला शुरू हुआ।
+
+*Dopahar 2:30 baje, din-raat ka yeh muqabla shuru hua.*
+
+EN: At 2.30 in the afternoon, the day-night final began.
+
+अंपायर थे पाकिस्तान के अलीम डार और ऑस्ट्रेलिया के साइमन टॉफ़ेल।
+
+*Umpire the Pakistan ke Aleem Dar aur Australia ke Simon Taufel.*
+
+EN: The umpires were Pakistan's Aleem Dar and Australia's Simon Taufel.
+
+---
+
+### Chapter 3: MAHELA KA SHATAK (Mahela's hundred)
+
+## s10
+
+ज़हीर ख़ान की शुरुआत लाजवाब थी।
+
+*Zaheer Khan ki shuruaat laajawaab thi.*
+
+EN: Zaheer Khan began superbly.
+
+पहले तीन ओवर: तीनों मेडन।
+
+*Pehle 3 over: teenon maiden.*
+
+EN: His first three overs: all maidens.
+
+चौथे ओवर की पहली गेंद पर उपुल थरंगा आउट। स्लिप में सहवाग का कैच।
+
+*Chauthe over ki pehli gend par Upul Tharanga out. Slip mein Sehwag ka catch.*
+
+EN: First ball of his fourth over: Upul Tharanga out, caught by Sehwag at slip.
+
+## s11
+
+दस ओवर के बाद श्रीलंका सिर्फ़ इकतीस रन पर एक।
+
+*10 over ke baad Sri Lanka sirf 31 run par 1.*
+
+EN: After ten overs Sri Lanka were only 31 for 1.
+
+फिर हरभजन सिंह ने दिलशान को तैंतीस पर बोल्ड किया। स्कोर: साठ पर दो।
+
+*Phir Harbhajan Singh ne Dilshan ko 33 par bowled kiya. Score: 60 par 2.*
+
+EN: Then Harbhajan Singh bowled Dilshan for 33. 60 for 2.
+
+## s12
+
+अब क्रीज़ पर आए महेला जयवर्धने।
+
+*Ab crease par aaye Mahela Jayawardene.*
+
+EN: In walked Mahela Jayawardene.
+
+कप्तान संगकारा के साथ उन्होंने बासठ रन जोड़े।
+
+*Captain Sangakkara ke saath unhone 62 run jode.*
+
+EN: With his captain Sangakkara he added 62.
+
+संगकारा अड़तालीस पर थे, जब युवराज सिंह की गेंद पर धोनी ने कैच लपक लिया। एक सौ बाईस पर तीन।
+
+*Sangakkara 48 par the, jab Yuvraj Singh ki gend par Dhoni ne catch lapak liya. 122 par 3.*
+
+EN: Sangakkara was on 48 when he edged Yuvraj Singh to Dhoni. 122 for 3.
+
+## s13
+
+फिर युवराज की गेंद समरवीरा के पैड पर लगी। अंपायर ने नॉट आउट दिया।
+
+*Phir Yuvraj ki gend Samaraweera ke pad par lagi. Umpire ne not out diya.*
+
+EN: Then Yuvraj struck Samaraweera on the pad. The umpire said not out.
+
+भारत ने रिव्यू लिया, और फ़ैसला पलट गया।
+
+*Bharat ne review liya, aur faisla palat gaya.*
+
+EN: India reviewed, and the decision was overturned.
+
+ज़हीर ने कपुगेदरा को भी चलता किया। चालीस ओवर से पहले: एक सौ बयासी पर पाँच।
+
+*Zaheer ne Kapugedera ko bhi chalta kiya. 40 over se pehle: 182 par 5.*
+
+EN: Zaheer removed Kapugedera too. Before the 40th over was done: 182 for 5.
+
+## s14
+
+लेकिन महेला डटे रहे। जोखिम कम, टाइमिंग लाजवाब।
+
+*Lekin Mahela date rahe. Jokhim kam, timing laajawaab.*
+
+EN: But Mahela stood firm. Few risks, perfect timing.
+
+पहले पचास रन, उनचास गेंदों पर।
+
+*Pehle 50 run, 49 gendon par.*
+
+EN: His first fifty took 49 balls.
+
+अगले पचास, सिर्फ़ पैंतीस गेंदों पर।
+
+*Agle 50, sirf 35 gendon par.*
+
+EN: The next fifty, just 35.
+
+शतक चौरासी गेंदों पर, ज़हीर को लगातार दो चौके लगाकर।
+
+*Shatak 84 gendon par, Zaheer ko lagataar 2 chauke lagakar.*
+
+EN: A hundred off 84 balls, sealed with consecutive fours off Zaheer.
+
+## s15
+
+वर्ल्ड कप फ़ाइनल में शतक।
+
+*World Cup final mein shatak.*
+
+EN: A hundred in a World Cup final.
+
+नाबाद एक सौ तीन। अट्ठासी गेंद। तेरह चौके।
+
+*Naabaad 103. 88 gend. 13 chauke.*
+
+EN: 103 not out. 88 balls. 13 fours.
+
+## s16
+
+आख़िरी दस ओवर में श्रीलंका ने इक्यानवे रन बनाए।
+
+*Aakhri 10 over mein Sri Lanka ne 91 run banaye.*
+
+EN: Sri Lanka made 91 in the last ten overs.
+
+इनमें से तिरसठ रन आख़िरी पाँच ओवर के पावरप्ले में आए।
+
+*Inmein se 63 run aakhri 5 over ke powerplay mein aaye.*
+
+EN: 63 of them came in the batting powerplay, the last five overs.
+
+नुवान कुलसेकरा के बत्तीस। और थिसारा परेरा के नौ गेंदों पर नाबाद बाईस।
+
+*Nuwan Kulasekara ke 32. Aur Thisara Perera ke 9 gendon par naabaad 22.*
+
+EN: Nuwan Kulasekara made 32. Thisara Perera, 22 not out off nine balls.
+
+पारी की आख़िरी गेंद: परेरा का छक्का।
+
+*Pari ki aakhri gend: Perera ka chhakka.*
+
+EN: Last ball of the innings: Perera hits a six.
+
+## s17
+
+जिस ज़हीर ने तीन मेडन से शुरुआत की थी, उनके आख़िरी दो ओवर में पैंतीस रन गए।
+
+*Jis Zaheer ne 3 maiden se shuruaat ki thi, unke aakhri 2 over mein 35 run gaye.*
+
+EN: Zaheer, who began with three maidens, went for 35 in his last two overs.
+
+श्रीलंका: पचास ओवर में दो सौ चौहत्तर पर छह।
+
+*Sri Lanka: 50 over mein 274 par 6.*
+
+EN: Sri Lanka: 274 for 6 in 50 overs.
+
+## s18
+
+भारत के सामने लक्ष्य: दो सौ पचहत्तर।
+
+*Bharat ke saamne lakshya: 275.*
+
+EN: India's target: 275.
+
+वर्ल्ड कप फ़ाइनल में इतना बड़ा लक्ष्य पहले कभी हासिल नहीं हुआ था।
+
+*World Cup final mein itna bada lakshya pehle kabhi haasil nahi hua tha.*
+
+EN: No target this big had ever been chased in a World Cup final.
+
+पिछले नौ फ़ाइनल में बाद में बल्लेबाज़ी करने वाली टीम सिर्फ़ दो बार जीती थी।
+
+*Pichhle 9 final mein baad mein ballebaazi karne wali team sirf 2 baar jeeti thi.*
+
+EN: In nine previous finals, the side batting second had won only twice.
+
+और फ़ाइनल में शतक बनाने वाला बल्लेबाज़ कभी हारा नहीं था।
+
+*Aur final mein shatak banane wala ballebaaz kabhi haara nahi tha.*
+
+EN: And no one who scored a hundred in a final had ever lost.
+
+---
+
+### Chapter 4: 31 PAR 2 (31 for 2)
+
+## s19
+
+लसिथ मलिंगा। पारी की दूसरी ही गेंद।
+
+*Lasith Malinga. Pari ki doosri hi gend.*
+
+EN: Lasith Malinga. Second ball of the innings.
+
+वीरेंद्र सहवाग एल बी डब्ल्यू। रिव्यू लिया, पर फ़ैसला नहीं बदला।
+
+*Virender Sehwag LBW. Review liya, par faisla nahi badla.*
+
+EN: Virender Sehwag lbw. He reviewed; the decision stood.
+
+वही सहवाग, जो दो हज़ार तीन के फ़ाइनल में भारत के टॉप स्कोरर थे। स्कोर: शून्य पर एक।
+
+*Wahi Sehwag, jo 2003 ke final mein Bharat ke top scorer the. Score: 0 par 1.*
+
+EN: The same Sehwag who top-scored for India in the 2003 final. 0 for 1.
+
+## s20
+
+सचिन तेंदुलकर ने दो चौके लगाए। चौदह गेंदों पर अठारह रन।
+
+*Sachin Tendulkar ne 2 chauke lagaye. 14 gendon par 18 run.*
+
+EN: Sachin Tendulkar hit two fours: 18 off 14 balls.
+
+फिर सातवें ओवर की पहली गेंद। मलिंगा, ऑफ़ स्टंप के बाहर।
+
+*Phir 7ve over ki pehli gend. Malinga, off stump ke baahar.*
+
+EN: Then the first ball of the seventh over. Malinga, outside off stump.
+
+## s21
+
+बल्ले का किनारा… और संगकारा ने दाईं तरफ़ डाइव लगाकर कैच पकड़ लिया।
+
+*Balle ka kinara… aur Sangakkara ne daayin taraf dive lagakar catch pakad liya.*
+
+EN: An edge… and Sangakkara dived to his right to take the catch.
+
+सचिन आउट। इकतीस पर दो।
+
+*Sachin out. 31 par 2.*
+
+EN: Sachin out. 31 for 2.
+
+## s22
+
+वानखेड़े का ज़्यादातर हिस्सा ख़ामोश हो गया।
+
+*Wankhede ka zyadatar hissa khaamosh ho gaya.*
+
+EN: Most of the Wankhede went silent.
+
+सचिन लौट रहे थे, अपने आख़िरी वर्ल्ड कप की आख़िरी पारी खेलकर।
+
+*Sachin laut rahe the, apne aakhri World Cup ki aakhri pari khelkar.*
+
+EN: Sachin walked back, his last innings at his last World Cup over.
+
+इस टूर्नामेंट में उनके चार सौ बयासी रन रहे।
+
+*Is tournament mein unke 482 run rahe.*
+
+EN: He finished the tournament with 482 runs.
+
+## s23
+
+अब ज़िम्मेदारी गौतम गंभीर और विराट कोहली पर थी।
+
+*Ab zimmedari Gautam Gambhir aur Virat Kohli par thi.*
+
+EN: Now it was up to Gautam Gambhir and Virat Kohli.
+
+चौके कम, दौड़कर रन ज़्यादा।
+
+*Chauke kam, daudkar run zyada.*
+
+EN: Few boundaries, plenty of running.
+
+तिरानवे गेंदों पर तिरासी रन की साझेदारी।
+
+*93 gendon par 83 run ki saajhedari.*
+
+EN: A stand of 83 off 93 balls.
+
+## s24
+
+फिर दिलशान ने अपनी ही गेंद पर एक हाथ से ग़ज़ब का कैच पकड़ा।
+
+*Phir Dilshan ne apni hi gend par ek haath se ghazab ka catch pakda.*
+
+EN: Then Dilshan took a stunning one-handed catch off his own bowling.
+
+कोहली पैंतीस पर आउट। एक सौ चौदह पर तीन।
+
+*Kohli 35 par out. 114 par 3.*
+
+EN: Kohli out for 35. 114 for 3.
+
+जीत अब भी एक सौ इकसठ रन दूर थी।
+
+*Jeet ab bhi 161 run door thi.*
+
+EN: India still needed 161.
+
+---
+
+### Chapter 5: KAPTAAN KA FAISLA (The captain's call)
+
+## s25
+
+अगला नंबर युवराज सिंह का माना जा रहा था, जो टूर्नामेंट में ज़बरदस्त फ़ॉर्म में थे।
+
+*Agla number Yuvraj Singh ka maana ja raha tha, jo tournament mein zabardast form mein the.*
+
+EN: Yuvraj Singh, in superb form all tournament, was expected next.
+
+लेकिन मैदान पर उतरे कप्तान महेंद्र सिंह धोनी।
+
+*Lekin maidaan par utre captain Mahendra Singh Dhoni.*
+
+EN: But out walked the captain, Mahendra Singh Dhoni.
+
+## s26
+
+दाँव बड़ा था।
+
+*Daanv bada tha.*
+
+EN: It was a gamble.
+
+इस वर्ल्ड कप में फ़ाइनल से पहले धोनी का सबसे बड़ा स्कोर सिर्फ़ चौंतीस था।
+
+*Is World Cup mein final se pehle Dhoni ka sabse bada score sirf 34 tha.*
+
+EN: Before the final, Dhoni's highest score at this World Cup was just 34.
+
+## s27
+
+वजह धोनी ने बाद में ख़ुद बताई।
+
+*Wajah Dhoni ne baad mein khud bataayi.*
+
+EN: Dhoni explained it himself later.
+
+धोनी के मुताबिक़, उस वक़्त मुरलीधरन गेंदबाज़ी कर रहे थे।
+
+*Dhoni ke mutabiq, us waqt Muralitharan gendbaazi kar rahe the.*
+
+EN: By Dhoni's account, Muralitharan was bowling at the time.
+
+और चेन्नई सुपर किंग्स के नेट्स में धोनी उन्हें बहुत खेल चुके थे।
+
+*Aur Chennai Super Kings ke nets mein Dhoni unhein bahut khel chuke the.*
+
+EN: And Dhoni had faced him a lot in the Chennai Super Kings nets.
+
+## s28
+
+मैच के बाद धोनी ने कहा: यह एक बड़ा फ़ैसला था।
+
+*Match ke baad Dhoni ne kaha: yeh ek bada faisla tha.*
+
+EN: After the match Dhoni said: "It was a big decision…"
+
+अगर मैं ख़ुद ऊपर आता और रन नहीं बनाता, तो मुझसे पूछा जाता कि मैं पीछे क्यों नहीं रुका।
+
+*Agar main khud upar aata aur run nahi banata, to mujhse poochha jaata ki main peechhe kyun nahi ruka.*
+
+EN: "…if I promoted myself and didn't score runs I would be asked why I couldn't stay back?"
+
+## s29
+
+रात में ओस भी थी, और गेंद गीली हो रही थी।
+
+*Raat mein os bhi thi, aur gend geeli ho rahi thi.*
+
+EN: There was dew that night, and the ball was getting wet.
+
+धोनी ने बावन गेंदों पर पचास पूरे किए।
+
+*Dhoni ne 52 gendon par 50 poore kiye.*
+
+EN: Dhoni reached fifty off 52 balls.
+
+गंभीर के साथ एक सौ अठारह गेंदों पर एक सौ नौ रन की साझेदारी।
+
+*Gambhir ke saath 118 gendon par 109 run ki saajhedari.*
+
+EN: With Gambhir he added 109 off 118 balls.
+
+## s30
+
+गंभीर सत्तानवे पर पहुँच चुके थे। फ़ाइनल का शतक बस तीन रन दूर।
+
+*Gambhir 97 par pahunch chuke the. Final ka shatak bas 3 run door.*
+
+EN: Gambhir had reached 97. A hundred in the final was three runs away.
+
+थिसारा परेरा की गेंद पर वो क्रीज़ से बाहर निकले, बड़ा शॉट चूके, और बोल्ड हो गए।
+
+*Thisara Perera ki gend par woh crease se baahar nikle, bada shot chooke, aur bowled ho gaye.*
+
+EN: He came down the pitch to Thisara Perera, missed the big shot, and was bowled.
+
+एक सौ बाईस गेंद, नौ चौके। स्कोर: दो सौ तेईस पर चार।
+
+*122 gend, 9 chauke. Score: 223 par 4.*
+
+EN: 122 balls, nine fours. 223 for 4.
+
+## s31
+
+धोनी ने बाद में कहा: काश गौतम वो बड़ा शतक पूरा कर पाते।
+
+*Dhoni ne baad mein kaha: kaash Gautam woh bada shatak poora kar paate.*
+
+EN: Dhoni said afterwards: "I would have liked Gautam to go on and get that big hundred."
+
+अब भारत को बावन गेंदों पर बावन रन चाहिए थे।
+
+*Ab Bharat ko 52 gendon par 52 run chahiye the.*
+
+EN: India now needed 52 from 52 balls.
+
+---
+
+### Chapter 6: AAKHRI CHHAKKA (The last six)
+
+## s32
+
+अब धोनी के साथ थे युवराज सिंह।
+
+*Ab Dhoni ke saath the Yuvraj Singh.*
+
+EN: Now Yuvraj Singh joined Dhoni.
+
+दोनों ने कोई विकेट नहीं गिरने दिया, और रन आते रहे।
+
+*Donon ne koi wicket nahi girne diya, aur run aate rahe.*
+
+EN: They did not lose another wicket, and the runs kept coming.
+
+## s33
+
+अड़तालीस ओवर ख़त्म। बारह गेंदों पर सिर्फ़ पाँच रन चाहिए।
+
+*48 over khatm. 12 gendon par sirf 5 run chahiye.*
+
+EN: After 48 overs: five needed from 12 balls.
+
+अगली गेंद पर युवराज ने एक रन लिया। अब चाहिए चार।
+
+*Agli gend par Yuvraj ne ek run liya. Ab chahiye 4.*
+
+EN: Yuvraj took a single off the next ball. Four to win.
+
+## s34
+
+गेंदबाज़: नुवान कुलसेकरा। सामने: धोनी।
+
+*Gendbaaz: Nuwan Kulasekara. Saamne: Dhoni.*
+
+EN: The bowler: Nuwan Kulasekara. On strike: Dhoni.
+
+उनचासवें ओवर की दूसरी गेंद।
+
+*49ve over ki doosri gend.*
+
+EN: Second ball of the 49th over.
+
+## s35
+
+धोनी का बल्ला घूमा… गेंद लॉन्ग-ऑन के ऊपर से… छक्का!
+
+*Dhoni ka balla ghooma… gend long-on ke upar se… chhakka!*
+
+EN: Dhoni swings… over long-on… six!
+
+भारत छह विकेट से जीता, दस गेंदें बाक़ी रहते।
+
+*Bharat 6 wicket se jeeta, 10 gendein baaqi rehte.*
+
+EN: India win by six wickets with ten balls to spare.
+
+अट्ठाईस साल बाद, भारत फिर वर्ल्ड चैंपियन!
+
+*28 saal baad, Bharat phir world champion!*
+
+EN: After 28 years, India are world champions again!
+
+## s36
+
+धोनी: नाबाद इक्यानवे, सिर्फ़ उनासी गेंदों पर।
+
+*Dhoni: naabaad 91, sirf 79 gendon par.*
+
+EN: Dhoni: 91 not out off just 79 balls.
+
+आठ चौके, दो छक्के। और प्लेयर ऑफ़ द मैच।
+
+*8 chauke, 2 chhakke. Aur Player of the Match.*
+
+EN: Eight fours, two sixes. And Player of the Match.
+
+युवराज के साथ नाबाद चौवन रन की साझेदारी, सिर्फ़ बयालीस गेंदों पर।
+
+*Yuvraj ke saath naabaad 54 run ki saajhedari, sirf 42 gendon par.*
+
+EN: With Yuvraj, an unbroken stand of 54 off just 42 balls.
+
+## s37
+
+यह वर्ल्ड कप फ़ाइनल का सबसे बड़ा सफल रन चेज़ था।
+
+*Yeh World Cup final ka sabse bada safal run chase tha.*
+
+EN: It was the highest successful run chase in a World Cup final.
+
+और पहली बार किसी टीम ने अपने ही देश में वर्ल्ड कप फ़ाइनल जीता।
+
+*Aur pehli baar kisi team ne apne hi desh mein World Cup final jeeta.*
+
+EN: And for the first time, a team had won a World Cup final on home soil.
+
+## s38
+
+प्लेयर ऑफ़ द टूर्नामेंट बने युवराज सिंह: तीन सौ बासठ रन, पंद्रह विकेट, और चार बार मैन ऑफ़ द मैच।
+
+*Player of the Tournament bane Yuvraj Singh: 362 run, 15 wicket, aur 4 baar Man of the Match.*
+
+EN: Yuvraj Singh was Player of the Tournament: 362 runs, 15 wickets and four Man of the Match awards.
+
+सबसे ज़्यादा रन: श्रीलंका के दिलशान, पूरे पाँच सौ।
+
+*Sabse zyada run: Sri Lanka ke Dilshan, poore 500.*
+
+EN: Most runs: Sri Lanka's Dilshan, with 500.
+
+सबसे ज़्यादा विकेट: ज़हीर ख़ान और पाकिस्तान के शाहिद अफ़रीदी, इक्कीस-इक्कीस।
+
+*Sabse zyada wicket: Zaheer Khan aur Pakistan ke Shahid Afridi, 21-21.*
+
+EN: Most wickets: Zaheer Khan and Pakistan's Shahid Afridi, 21 each.
+
+---
+
+### Chapter 7: SACHIN KE LIYE (For Sachin)
+
+## s39
+
+जश्न शुरू हुआ। और साथियों ने सचिन तेंदुलकर को कंधों पर उठा लिया।
+
+*Jashn shuru hua. Aur saathiyon ne Sachin Tendulkar ko kandhon par utha liya.*
+
+EN: The celebrations began. And his team-mates lifted Sachin Tendulkar onto their shoulders.
+
+वानखेड़े का पूरा चक्कर।
+
+*Wankhede ka poora chakkar.*
+
+EN: A lap of honour around the Wankhede.
+
+## s40
+
+विराट कोहली ने कहा: इन्होंने इक्कीस साल तक देश का बोझ उठाया है।
+
+*Virat Kohli ne kaha: inhone 21 saal tak desh ka bojh uthaya hai.*
+
+EN: Virat Kohli said: "He's carried the burden of the nation for 21 years."
+
+अब वक़्त है कि हम इन्हें अपने कंधों पर उठाएँ।
+
+*Ab waqt hai ki hum inhein apne kandhon par uthayein.*
+
+EN: "So it's time we carried him on our shoulders."
+
+## s41
+
+सचिन बोले: वर्ल्ड कप जीतना मेरी ज़िंदगी का सबसे गर्व भरा पल है।
+
+*Sachin bole: World Cup jeetna meri zindagi ka sabse garv bhara pal hai.*
+
+EN: Sachin said: "Winning the World Cup is the proudest moment of my life."
+
+मैं ख़ुशी के आँसू रोक नहीं पाया।
+
+*Main khushi ke aansoo rok nahi paaya.*
+
+EN: "I couldn't control my tears of joy."
+
+छठी कोशिश में, अपने ही शहर में, ट्रॉफ़ी उनके हाथ में थी।
+
+*Chhathi koshish mein, apne hi shehar mein, trophy unke haath mein thi.*
+
+EN: At the sixth attempt, in his own city, the trophy was his.
+
+## s42
+
+गौतम गंभीर ने कहा: सारा श्रेय सचिन तेंदुलकर को। हम उन्हीं के लिए खेले।
+
+*Gautam Gambhir ne kaha: saara shrey Sachin Tendulkar ko. Hum unhi ke liye khele.*
+
+EN: Gautam Gambhir said: "All credit goes to Sachin Tendulkar. We played for him."
+
+युवराज सिंह बोले: बाद में बल्लेबाज़ी करने का दबाव बहुत होता है, लेकिन गौती और एम एस ने कमाल खेला।
+
+*Yuvraj Singh bole: baad mein ballebaazi karne ka dabaav bahut hota hai, lekin Gauti aur MS ne kamaal khela.*
+
+EN: Yuvraj Singh said: "Batting second is lot of pressure but Gauti and MS played outstandingly."
+
+## s43
+
+और श्रीलंका? हार में भी शान।
+
+*Aur Sri Lanka? Haar mein bhi shaan.*
+
+EN: And Sri Lanka? Gracious in defeat.
+
+कप्तान संगकारा ने कहा: मुझे सब पर गर्व है, ख़ासकर महेला पर, जिन्होंने इतने बड़े मौक़े पर शानदार शतक बनाया।
+
+*Captain Sangakkara ne kaha: mujhe sab par garv hai, khaaskar Mahela par, jinhone itne bade mauqe par shaandaar shatak banaya.*
+
+EN: Captain Sangakkara said: "Very proud of everyone, especially Mahela who rose up to the occasion and put up a great hundred."
+
+## s44
+
+महेला वर्ल्ड कप फ़ाइनल में शतक बनाकर हारने वाले पहले बल्लेबाज़ बने।
+
+*Mahela World Cup final mein shatak banakar haarne wale pehle ballebaaz bane.*
+
+EN: Mahela became the first man to score a hundred in a World Cup final and lose.
+
+और मुरलीधरन ने आठ ओवर में उनतालीस रन देकर, बिना विकेट के, इंटरनेशनल क्रिकेट को अलविदा कहा।
+
+*Aur Muralitharan ne 8 over mein 39 run dekar, bina wicket ke, international cricket ko alvida kaha.*
+
+EN: And Muralitharan, wicketless for 39 from eight overs, said goodbye to international cricket.
+
+उन्होंने कहा: थोड़ी मायूसी है, क्योंकि मेरा मक़सद वर्ल्ड कप जीतना था।
+
+*Unhone kaha: thodi mayoosi hai, kyunki mera maqsad World Cup jeetna tha.*
+
+EN: He said: "It was a little bit disappointing because my main aim was to win the World Cup."
+
+## s45
+
+महेला का शतक। गंभीर के सत्तानवे। धोनी का फ़ैसला। और वो आख़िरी छक्का।
+
+*Mahela ka shatak. Gambhir ke 97. Dhoni ka faisla. Aur woh aakhri chhakka.*
+
+EN: Mahela's hundred. Gambhir's 97. Dhoni's call. And that final six.
+
+वानखेड़े की वो रात, जब अट्ठाईस साल का इंतज़ार एक छक्के पर ख़त्म हुआ।
+
+*Wankhede ki woh raat, jab 28 saal ka intezaar ek chhakke par khatm hua.*
+
+EN: That night at the Wankhede, when a 28-year wait ended with a six.
+
+## s46
+
+आपके लिए उस फ़ाइनल का सबसे बड़ा पल कौन सा था? कमेंट में ज़रूर बताइए।
+
+*Aapke liye us final ka sabse bada pal kaun sa tha? Comment mein zaroor bataiye.*
+
+EN: What was the biggest moment of that final for you? Tell us in the comments.
+
+अगला एपिसोड: कोहली, लास्ट डांस। वो रात जब अठारह साल का लड़का बड़ा हो गया।
+
+*Agla episode: Kohli, Last Dance. Woh raat jab 18 saal ka ladka bada ho gaya.*
+
+EN: Next episode: Kohli, Last Dance. The night an 18-year-old grew up.
+
+क्रिकेट कहानी को सब्सक्राइब कीजिए, और अगली कहानी में मिलते हैं।
+
+*Cricket Kahani ko subscribe kijiye, aur agli kahani mein milte hain.*
+
+EN: Subscribe to Cricket Kahani, and see you in the next story.

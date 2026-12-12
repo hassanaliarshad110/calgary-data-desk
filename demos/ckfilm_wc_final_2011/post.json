@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-13",
+ "post_at": "2026-12-13T11:00:00 Asia/Kolkata",
+ "post_at_regina": "2026-12-12T23:30:00 America/Regina",
+ "format": "Long-form film, 1920x1080, 9 min 31 s",
+ "title": "2011 World Cup final: Wankhede ki woh raat | poori kahani 🏏",
+ "facebook_title": "The 2011 World Cup final, told in full",
+ "chapters": ["0:00 31 par 2: woh raat", "0:26 28 saal ka intezaar", "1:37 Toss, do baar", "2:04 Mahela ka shatak", "4:01 31 par 2", "5:10 Kaptaan ka faisla", "6:27 Aakhri chhakka", "7:45 Sachin ke liye", "9:11 Aapka jawaab aur agla episode"],
+ "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-13-wc-final-2011/CricketKahani_Film_WC_Final_2011.mp4",
+ "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-13-wc-final-2011/thumbnail.jpg",
+ "audio": "narration hi-IN-MadhurNeural +10% (edge-tts on the budget-probe lane); mix -14.0 LUFS integrated, true peak -2.7 dBTP; chapter cards (music and effects only) measure about -25 LUFS against about -14 LUFS for narrated scenes",
+ "metricool": {
+  "blogId": 8137061,
+  "id": 465235366,
+  "uuid": "3292388414946037316",
+  "networks": ["youtube (video, public, SPORTS)", "facebook (video post)"],
+  "planner": "https://app.metricool.com/planner/calendar?blogId=8137061&openWithPostUuid=3292388414946037316"
+ }
+}
