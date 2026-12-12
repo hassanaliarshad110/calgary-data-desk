@@ -1,98 +1,119 @@
 [
 {
 "id": "h1",
-"text": "One leader promises: I'll end this war in a day. The other says... wait. Who gets your vote?",
+"text": "I've got it. Maybe the most expensive words you'll hear.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Rome, two hundred seventeen B.C. Hannibal is loose in Italy.",
+"text": "Rumi's Masnavi, Book Two. A wandering Sufi asks a servant to feed his old donkey.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "Fabius won't fight. He wears Hannibal down... and Rome mocks him as the Delayer.",
+"text": "Wet his barley... his teeth are shaky. Lukewarm water. Comb his back.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "As Machiavelli tells it, Varro tells the marketplaces... he'll finish Hannibal the moment he's allowed.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n5",
-"text": "Next year, he's consul. Then comes Cannae... one of Rome's worst defeats.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n6",
-"text": "Machiavelli saw the pattern... Discourses, Book One, chapter fifty-three.",
+"text": "Every time, the servant cuts him off.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q1",
-"text": "A people deceived by a false show of advantage... will often labour for its own destruction.",
+"text": "Good gracious! Why this saying overmuch? These things have been my care since long ago.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n5",
+"text": "Then he walks off... and never thinks of the stable at all.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n6",
+"text": "All night, the old donkey goes hungry.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n7",
-"text": "A bold promise feels brave. Patience looks weak... even when patience saves you.",
+"text": "At dawn, he's saddled... and falls on his face, again and again.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "Today's Varros: fluent in a week. Double your money by Friday. Loud promise... quiet cost.",
+"text": "Everyone thinks he's ill. He isn't. His dinner was... I've got it.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "The twist? It often burns the promiser too. Of generals who failed, Machiavelli writes:",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q2",
-"text": "All past services are cancelled by a present loss.",
+"text": "The owner lay awake, dreaming of wolves. Worry never fed a donkey.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n10",
-"text": "Today, when something sounds amazing, ask: what's the cost nobody's mentioning?",
+"text": "Rumi's advice, right after:",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q2",
+"text": "Like a lion, hunt your prey yourself.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "Which big promise fooled you once? Tell me below.",
+"text": "Not trust nobody. Just... don't hand off what matters, then stop looking.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n12",
-"text": "Follow Awaaz... and look past the shine.",
+"text": "Group project. Chill, I'll do the slides. Midnight... no slides.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n13",
+"text": "Today, pick one thing you've handed off. Don't ask if it's done... ask to see it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n14",
+"text": "What's the costliest I've got it you've heard? Tell me below.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n15",
+"text": "Feed your own donkey. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
