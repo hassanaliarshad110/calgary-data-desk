@@ -1454,3 +1454,98 @@ export function askariShrine({ domeR = 12, minH = 62, court = 90, seed = 60 } = 
   g.userData = { dome: dm, domeTop: Hh + .9 + dm.userData.height, hall, minarets: mins, court: cg, S };
   return g;
 }
+
+// ---------- ep61 (Shahadat Imam al-Hadi: the night search and the poem at al-Mutawakkil's gathering) ----------
+// pebbleFloor: a bare floor of sand scattered with small pebbles (instanced) — "no carpet, only sand and pebbles". Origin centre, in XZ.
+export function pebbleFloor({ w = 6, d = 5, n = 900, seed = 61, sand = '#c8ab7e', stone = '#8a7a66' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const tx = canvasTex(512, 512, (c, W, H) => { c.fillStyle = sand; c.fillRect(0, 0, W, H); const r0 = rng(seed + 1);
+    for (let i = 0; i < 5000; i++) { const v = r0(); c.fillStyle = v < .5 ? `rgba(90,70,40,${r0() * .12})` : `rgba(255,240,210,${r0() * .12})`; c.fillRect(r0() * W, r0() * H, 1 + r0() * 3, 1 + r0() * 3); }
+    for (let i = 0; i < 40; i++) { c.strokeStyle = `rgba(120,95,60,${.08 + r0() * .08})`; c.lineWidth = 2; c.beginPath(); const y = r0() * H; c.moveTo(0, y); c.bezierCurveTo(W * .3, y + 10, W * .6, y - 10, W, y + 4); c.stroke(); } }, { repeat: [w / 3, d / 3] });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({ map: tx, roughness: 1 })); fl.rotation.x = -Math.PI / 2; g.add(fl);
+  const im = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), new THREE.MeshStandardMaterial({ color: stone, roughness: .8 }), n);
+  const M = new THREE.Matrix4(), C = new THREE.Color();
+  for (let i = 0; i < n; i++) { const s = .012 + Math.pow(r(), 3) * .05; M.compose(new THREE.Vector3((r() - .5) * w * .97, s * .45, (r() - .5) * d * .97), new THREE.Quaternion().setFromEuler(new THREE.Euler(r() * 3, r() * 3, r() * 3)), new THREE.Vector3(s * (1 + r() * .6), s * .7, s));
+    im.setMatrixAt(i, M); C.set(stone).offsetHSL(0, (r() - .5) * .1, (r() - .5) * .18); im.setColorAt(i, C); }
+  g.add(im); return g;
+}
+// goblet: a metal drinking cup on a stem (gold by default). Origin at the foot. userData.tip(u) tips it over onto its side (u 0→1) with a
+// short bounce; userData.spill(u) grows a dark pool where it lands. Symbolic prop only.
+export function goblet({ s = 1, mat = null } = {}) {
+  const g = new THREE.Group(); const m = mat || MAT.gold();
+  const prof = [[0, 0], [.09, 0], [.1, .012], [.02, .03], [.016, .1], [.03, .13], [.075, .16], [.085, .24], [.08, .25], [0, .2]].map(([x, y]) => new THREE.Vector2(x, y));
+  const body = new THREE.Group(); body.add(new THREE.Mesh(new THREE.LatheGeometry(prof, 24), m));
+  const wine = new THREE.Mesh(new THREE.CircleGeometry(.075, 20), new THREE.MeshStandardMaterial({ color: '#3a0610', roughness: .2 })); wine.rotation.x = -Math.PI / 2; wine.position.y = .225; body.add(wine);
+  g.add(body);
+  const pool = new THREE.Mesh(new THREE.CircleGeometry(1, 28), new THREE.MeshStandardMaterial({ color: '#2a0408', roughness: .15, metalness: .1, transparent: true, opacity: .9 })); pool.rotation.x = -Math.PI / 2; pool.position.set(.28, .003, 0); pool.scale.setScalar(.001); g.add(pool);
+  g.userData.tip = u => { const k = clamp(u); const b = k < .7 ? easeIn(k / .7) : 1 - Math.sin((k - .7) / .3 * Math.PI) * .08; body.rotation.z = -b * Math.PI / 2 * 1.02; body.position.set(b * .02, b * .085, 0); wine.visible = k < .35; };
+  g.userData.spill = u => { const k = easeOut(u); pool.scale.set(.02 + .3 * k, .02 + .18 * k, 1); pool.visible = u > .01; };
+  g.userData.tip(0); g.userData.spill(0); g.scale.setScalar(s); return g;
+}
+// palaceHall: an original Abbasid-style audience hall — long marble-tiled floor, a colonnade of pointed arches on both sides,
+// a high stucco band, a raised dais at the back under a gold-trimmed arch with hanging cloth, hanging lamps on chains.
+// Open towards +z. userData: dais {y, z}, lamps (lantern groups, call .userData.update), w, d, h.
+export function palaceHall({ w = 18, d = 34, h = 11, seed = 61 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const gold = MAT.gold();
+  const stucco = new THREE.MeshStandardMaterial({ color: '#d9c7a4', roughness: .85 });
+  const fl = tiledFloor({ w, d, base: '#e6dccb', line: '#9a8a70', accent: '#24506a', rep: 8 }); fl.position.y = .01; g.add(fl);
+  const runner = rug({ w: 3.2, d: d * .8, seed: seed + 1, base: '#5a1418', field: '#7a2020', border: '#1a2440', gold: '#c99a3a' }); runner.position.set(0, .03, d * .05); g.add(runner);
+  const sideMat = new THREE.MeshStandardMaterial({ color: '#cbb894', roughness: .8 });
+  [-1, 1].forEach(s => { const a = arcade({ n: Math.round(d / 4.2), w: 4.2, h: h * .72, aw: 3.1, ah: h * .56, depth: .7, mat: sideMat, trim: MAT.tile({ base: '#1d4f6a', line: '#efe2c0', accent: '#d9a640', repeat: [16, 1] }) });
+    a.rotation.y = Math.PI / 2; a.position.set(s * w / 2, 0, 0); g.add(a);
+    const wall = new THREE.Mesh(new THREE.BoxGeometry(.5, h, d), stucco); wall.position.set(s * (w / 2 + 2.4), h / 2, 0); g.add(wall);
+    const upper = new THREE.Mesh(new THREE.BoxGeometry(.6, h * .28, d), stucco); upper.position.set(s * w / 2, h * .86, 0); g.add(upper); });
+  const band = calligraphyBand({ w: d, h: 1.1, seed: seed + 2, base: '#1a3f5a' }); 
+  [-1, 1].forEach(s => { const b = band.clone(); b.rotation.y = -s * Math.PI / 2; b.position.set(s * (w / 2 - .32), h * .8, 0); g.add(b); });
+  const back = new THREE.Mesh(new THREE.BoxGeometry(w + 5, h, .6), stucco); back.position.set(0, h / 2, -d / 2); g.add(back);
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(w + 5.4, .5, d + .4), new THREE.MeshStandardMaterial({ color: '#3a2a1a', roughness: .9 })); roof.position.y = h + .25; g.add(roof);
+  for (let k = 0; k < 9; k++) { const bm = new THREE.Mesh(new THREE.BoxGeometry(w + 5, .35, .35), MAT.wood()); bm.position.set(0, h - .1, -d / 2 + 2 + k * (d - 4) / 8); g.add(bm); }
+  // dais
+  const dz = -d / 2 + 3.2, dy = 1.1;
+  const dais = new THREE.Mesh(new THREE.BoxGeometry(8, dy, 5), new THREE.MeshStandardMaterial({ color: '#4a2a18', roughness: .6 })); dais.position.set(0, dy / 2, dz); g.add(dais);
+  [0, 1].forEach(i => { const st = new THREE.Mesh(new THREE.BoxGeometry(4, dy / 3, .7), new THREE.MeshStandardMaterial({ color: '#4a2a18', roughness: .6 })); st.position.set(0, dy / 6 + i * dy / 3, dz + 2.85 - i * .35); g.add(st); });
+  const trimD = new THREE.Mesh(new THREE.BoxGeometry(8.1, .08, 5.1), gold); trimD.position.set(0, dy, dz); g.add(trimD);
+  const cushion = new THREE.Mesh(new THREE.BoxGeometry(3.6, .35, 1.6), new THREE.MeshStandardMaterial({ color: '#6a1a22', roughness: .7 })); cushion.position.set(0, dy + .18, dz - .9); g.add(cushion);
+  const bol = new THREE.Mesh(new THREE.CylinderGeometry(.3, .3, 3.4, 14).rotateZ(Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#7a2a2a', roughness: .7 })); bol.position.set(0, dy + .5, dz - 1.6); g.add(bol);
+  const arch = archWall({ w: 10, h: h * .9, aw: 7, ah: h * .72, depth: .8, mat: MAT.tile({ base: '#16485e', line: '#efe2c0', accent: '#d9a640', repeat: [3, 3] }), trim: gold }); arch.position.set(0, 0, -d / 2 + .7); g.add(arch);
+  const cloth = new THREE.Mesh(new THREE.PlaneGeometry(6.6, h * .68), new THREE.MeshStandardMaterial({ color: '#3a0e14', roughness: .9, side: THREE.DoubleSide })); cloth.position.set(0, h * .36, -d / 2 + .45); g.add(cloth);
+  // hanging lamps
+  const lamps = [];
+  for (let k = 0; k < 5; k++) for (const s of [-1, 1]) { const l = lantern({ intensity: 9, dist: 14, size: .32, seed: seed + 10 + k * 2 + (s > 0) }); const z = -d / 2 + 6 + k * (d - 9) / 4; l.position.set(s * w * .28, h * .62, z); g.add(l); lamps.push(l);
+    const ch = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, h * .36, 4), MAT.dark()); ch.position.set(s * w * .28, h * .62 + h * .19, z); g.add(ch); }
+  g.userData = { dais: { y: dy, z: dz }, lamps, w, d, h };
+  return g;
+}
+// mountainFort: a steep rocky peak with an original stone fortress on its summit (curtain walls, round towers, crenellations, a keep),
+// torches on the towers. userData.top (y of the summit), torches (fire groups), crumble(u): the fortress breaks into falling blocks and sinks
+// into dust (a symbol from the poem — "they spent the night on the mountain tops… the peaks did not help them"). Origin at the foot of the peak.
+export function mountainFort({ peakH = 60, peakR = 46, seed = 61, rock = '#5a5048' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const pg = new THREE.ConeGeometry(peakR, peakH, 48, 18, false); pg.translate(0, peakH / 2, 0); const p = pg.attributes.position;
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i); const a = Math.atan2(z, x); const k = 1 + (fbm(a * 3 + seed, y * .06, 4) - .5) * .7 + (r() - .5) * .05;
+    const top = y > peakH * .86; const kk = top ? 1 : k; p.setX(i, x * kk); p.setZ(i, z * kk); }
+  pg.computeVertexNormals();
+  const peak = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ color: rock, roughness: 1, flatShading: true })); g.add(peak);
+  const capR = peakR * (1 - .86) + .5; const plateau = new THREE.Mesh(new THREE.CylinderGeometry(capR * 1.6, capR * 1.9, 2.5, 20), new THREE.MeshStandardMaterial({ color: rock, roughness: 1, flatShading: true })); plateau.position.y = peakH * .86 + 1; g.add(plateau);
+  const fort = new THREE.Group(); const top = peakH * .86 + 2.2; fort.position.y = top; g.add(fort);
+  const sm = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#8a7a64', mortar: '#5a4c3c', repeat: [2, 1] }), roughness: .95 });
+  const blocks = []; const R0 = capR * 1.35;
+  const addB = (geo, x, y, z, ry = 0) => { const m = new THREE.Mesh(geo, sm); m.position.set(x, y, z); m.rotation.y = ry; fort.add(m); blocks.push({ m, p0: m.position.clone(), r0: m.rotation.clone(), v: new THREE.Vector3((r() - .5) * 8, 4 + r() * 6, (r() - .5) * 8), w: new THREE.Vector3(r() * 4, r() * 4, r() * 4), del: r() * .35 }); return m; };
+  const nT = 6;
+  for (let i = 0; i < nT; i++) { const a = i / nT * Math.PI * 2, a2 = (i + 1) / nT * Math.PI * 2; const x = Math.cos(a) * R0, z = Math.sin(a) * R0;
+    addB(new THREE.CylinderGeometry(1.5, 1.7, 7.5, 10), x, 3.75, z);
+    for (let k = 0; k < 6; k++) { const b = k / 6 * Math.PI * 2; addB(new THREE.BoxGeometry(.5, .6, .5), x + Math.cos(b) * 1.4, 7.8, z + Math.sin(b) * 1.4); }
+    const mx = (Math.cos(a) + Math.cos(a2)) / 2 * R0, mz = (Math.sin(a) + Math.sin(a2)) / 2 * R0; const len = Math.hypot(Math.cos(a2) - Math.cos(a), Math.sin(a2) - Math.sin(a)) * R0;
+    const ry = -Math.atan2(Math.sin(a2) - Math.sin(a), Math.cos(a2) - Math.cos(a));
+    for (let k = 0; k < 3; k++) addB(new THREE.BoxGeometry(len / 3 - .05, 5, .9), mx + (k - 1) * (Math.cos(a2) - Math.cos(a)) * R0 / 3, 2.5, mz + (k - 1) * (Math.sin(a2) - Math.sin(a)) * R0 / 3, ry);
+    for (let k = 0; k < 5; k++) { const u = (k + .5) / 5; addB(new THREE.BoxGeometry(.6, .7, .9), lerp(Math.cos(a), Math.cos(a2), u) * R0, 5.35, lerp(Math.sin(a), Math.sin(a2), u) * R0, ry); } }
+  const keep = addB(new THREE.BoxGeometry(4.6, 10, 4.6), 0, 5, 0); for (let k = 0; k < 8; k++) addB(new THREE.BoxGeometry(.7, .8, .7), Math.cos(k / 8 * 6.283) * 2.2, 10.4, Math.sin(k / 8 * 6.283) * 2.2);
+  const torches = []; for (let i = 0; i < nT; i += 2) { const a = i / nT * Math.PI * 2; const f = fire({ w: .3, d: .3, h: 1.1, n: 140, size: 7, seed: seed + 20 + i, light: 14, dist: 22 }); f.position.set(Math.cos(a) * R0, 8.2, Math.sin(a) * R0); fort.add(f); torches.push(f); }
+  const dust = smoke({ n: 120, w: R0 * 2.2, h: 22, size: 160, seed: seed + 30, color: '#4a4038', opacity: .5 }); dust.position.y = top - 1; g.add(dust); dust.userData.k(0);
+  const guards = []; for (let i = 0; i < 5; i++) { const s = silhouette({ pose: 'stand', h: 1.8, staff: true }); const a = (i + .5) / 5 * Math.PI * 2; s.position.set(Math.cos(a) * (R0 - .2), 5.0, Math.sin(a) * (R0 - .2)); s.rotation.y = -a + Math.PI / 2; fort.add(s); guards.push(s); }
+  g.userData = { top, torches, guards, fort, dust,
+    crumble: u => { const k = clamp(u); blocks.forEach(b => { const t = clamp((k - b.del) / (1 - b.del)) * 1.4;
+        b.m.position.set(b.p0.x + b.v.x * t, b.p0.y + b.v.y * t - 9.8 * t * t * 1.4, b.p0.z + b.v.z * t); b.m.rotation.set(b.r0.x + b.w.x * t, b.r0.y + b.w.y * t, b.r0.z + b.w.z * t); b.m.visible = b.m.position.y > -30; });
+      guards.forEach((s, i) => { s.visible = k < .15 + i * .03; }); torches.forEach(f => f.userData.k(1 - clamp(k * 3))); dust.userData.k(Math.sin(clamp(k * 1.2) * Math.PI) * 1.1); } };
+  return g;
+}

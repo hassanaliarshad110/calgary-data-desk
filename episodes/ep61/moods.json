@@ -1,0 +1,3 @@
+{"moods": ["tension", "lament", "evidence", "tender", "grave", "end"],
+ "impacts": {"0": 0.72}, "thud": [[0, 0.72]], "crackle": [[0, 0.35]],
+ "cues": {"4": "twist4"}, "score_gain": 0.55, "bed_gain": 0.6, "impact_gain": 0.55, "riser_gain": 0.5, "riser_len": 2.0}
