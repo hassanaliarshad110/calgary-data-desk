@@ -10569,7 +10569,7 @@
    "scores": "no 0s"
   },
   "instagram_type": "REEL (Friday)",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 464555640,
@@ -10579,7 +10579,13 @@
      "youtube"
     ],
     "publish_at": "2026-12-11T19:45 America/Edmonton",
-    "first_comment": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now"
+    "first_comment": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg1J4mFh850/",
+     "youtube": "https://www.youtube.com/shorts/5bO28tHdfEc"
+    },
+    "confirmed_by": "2026-12-12 RIGHTNOW run"
    }
   ]
  },
@@ -10851,5 +10857,94 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=1&timeframe=2&submit=Download+Data"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "Flames Shut Out 4-0 in Philadelphia, Hitmen Win 4-0 | Calgary Right Now",
+  "topic": "Same score, opposite nights: Fri Dec 11, 2026 the Flames lost 4-0 to the Flyers in Philadelphia (Flyers goalie Joseph Woll stopped all 33 Calgary shots) while the WHL Calgary Hitmen won 4-0 at the Tri-City Americans in Kennewick, Washington (Aidan Hesse 18 saves, his first career WHL shutout); Flames next play at Buffalo on Tue Dec 15.",
+  "hook": "Same score, two Calgary teams, last night. (on screen: SAME SCORE. OPPOSITE NIGHTS. + big 4–0 + FLAMES: LOST 4–0 / HITMEN: WON 4–0)",
+  "why_this_story": "Kind 2 (last night's Calgary sport result); last RIGHTNOW was kind 3 (Dec 11). No MOMENT today (watch: nothing rare so far). Not in log.json in the last 14 days (Dec 9 Backlund milestone was a different game; Dec 7 CIVIC Hitmen Teddy Bear Toss a different story). Dropped: weekend weather (bright, wind chill near minus 13, not unusual), Wranglers 6-2 win (Wednesday, two days old).",
+  "central_figure": "4-0 twice (Flames lost, Hitmen won); Hesse 18 saves, first career WHL shutout",
+  "sources": [
+   "https://www.nhl.com/news/calgary-flames-philadelphia-flyers-game-recap-december-11-2026",
+   "https://www.espn.com/nhl/recap?gameId=401892906",
+   "https://www.nhl.com/flames/news/flames-fall-to-flyers-11-12-26",
+   "https://chl.ca/whl-hitmen/article/recap-aidan-hesse-earns-first-career-shutout-with-4-0-win-over-americans",
+   "https://chl.ca/whl-americans/article/recap-strong-start-doesnt-hold-as-americans-shutout-by-calgary",
+   "https://area51sportsnet.com/tri-city-shut-out-by-calgary-in-final-home-game-before-christmas/",
+   "https://chl.ca/whl-hitmen/article/game-preview-calgary-at-tri-city-12-11-26",
+   "https://www.sportbusy.com/games/nhl/14173873-calgary-flames-at-buffalo-sabres-2026-12-15/",
+   "https://www.tickpick.com/buy-buffalo-sabres-vs-calgary-flames-tickets-keybank-center-12-15-26-7pm/8138524/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day readings: both results final (NHL.com/AP, Hitmen/Americans recaps); nothing to re-check before scheduling.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "reports": [
+    "audits/2026-12-12-RIGHTNOW-round1.md",
+    "audits/2026-12-12-RIGHTNOW-round2.md",
+    "audits/2026-12-12-RIGHTNOW.md"
+   ],
+   "round1": "NOT APPROVED: YouTube title 106 characters, figures in the YouTube description, C7 cited theScore (shows Dec 16 UTC); all narration/on-screen facts passed. Fixed; line 2 also made 'thirty-three Calgary shots' and S3 labelled FLYERS GOALIE.",
+   "after_audit": "Visual-only change after round 2 (auditor flag A2): the schematic Calgary-to-city route lines were replaced by plain pin drops so no travel route is implied; no wording or figures changed."
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lines": 7,
+   "asr_mean_acc": 0.963,
+   "check": [
+    3
+   ],
+   "check_note": "line 3 'won four to nothing' transcribed by the listen-back model as '4-0' (score normalisation, same on all three takes at 0.94/1.0/1.06 speed); line 1 'four to nothing' heard word for word; accepted",
+   "pauses_closed": [
+    2
+   ],
+   "names_heard": "Philadelphia ok; Kennewick ok; Aidan heard 'Aiden' (same sound); Hesse heard 'Hess' (one syllable, as intended); Buffalo ok",
+   "lexicon_added": []
+  },
+  "length_s": 25.96,
+  "identity": "Data Explainer lead (counter slams, kinetic hook, flip score cards, stamp) + schematic pin drops; red = Flames' night, gold = Hitmen's night; no logos, footage or photos",
+  "video_path": "studio-videos/2026-12-12-RIGHTNOW-same-score-opposite-nights/same-score-opposite-nights.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-12-RIGHTNOW-same-score-opposite-nights/same-score-opposite-nights.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-12-RIGHTNOW-same-score-opposite-nights/same-score-opposite-nights-thumb.jpg",
+  "link": "https://calgaryinsight.ca/visit/after-dark/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+  "link_check": "WebFetch of calgaryinsight.ca refused on unattended runs (both auditors); page confirmed in site source on main: web/visit_content.py slug 'after-dark' (card 'Flames at the Saddledome'), built by web/visit_pages.py",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: '4–0' mid-slam and first hook word 'SAME' at frame 0, hook complete by 0.5 s, result chips by 1.0 s, voice from 0.25 s; hook chips moved up after the first check (LAST NIGHT chip touched the caption, 4–0 overlapped NIGHTS)",
+   "final": "contact sheet: 10 scenes, cuts every 1.5-3 s, full frame edge to edge, no boxed pictures, captions = narration lines, counters roll to 33 and 18 as whole numbers (decimals fixed after the first sheet showed '2.0'), closer 'WILL THEY BOUNCE BACK? YES OR NO?' + Drop your thoughts below + calgaryinsight.ca, 3.9 s from closing line to last frame, no end card",
+   "loudness_lufs": -14.5,
+   "size_mb": 5.8,
+   "resolution": "1080x1920",
+   "fps": 30,
+   "thumbnail": "1080x1920 frame-0 design, checked at 270 px",
+   "scores": "no 0s"
+  },
+  "instagram_type": "TRIAL_REEL (Saturday)",
+  "youtube_count_note": "YouTube posts within 24 h either side of 19:45: Dec 11 19:45 RIGHTNOW Short, Dec 12 10:00 Origins Part 4, Dec 12 11:00 McMahon Short, Dec 13 11:00 tap-water Short; with this one 5, under 8",
+  "posted": [
+   {
+    "metricool_id": 465628613,
+    "uuid": "-5706165726987923624",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5706165726987923624",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "TRIAL_REEL",
+    "publish_at": "2026-12-12T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "first_comment": "https://calgaryinsight.ca/visit/after-dark/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+    "status": "scheduled"
+   }
+  ],
+  "package": "packages/2026-12-12-RIGHTNOW-same-score-opposite-nights.md",
+  "production": "production/2026-12-12-RIGHTNOW-same-score-opposite-nights/",
+  "status": "scheduled"
  }
 ]
