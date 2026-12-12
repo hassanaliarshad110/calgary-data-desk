@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-12",
+ "published_at": "2026-12-12T23:38:01Z",
+ "articles": [
+  {
+   "title": "Council asks Calgary police for regular progress reports as the police budget grows about 20 per cent by 2030",
+   "dek": "A day after passing the 2027-2030 budget, council backed a request for specific results reporting from the Calgary Police Service, whose net operating budget rises from $615 million to $739 million.",
+   "section": "City Hall",
+   "body": [
+    "Calgary city council is asking the Calgary Police Service for ongoing reports on what its larger budget delivers, after approving a four-year spending plan that raises police funding substantially [1].",
+    "Under the 2027-2030 budget, the police service's net operating budget, after fines and fees, rises from $615 million to $739 million by 2030, an increase of $124 million or about 20 per cent [1]. Its capital budget grows 73 per cent, from $110.58 million to $191 million [1]. The City's own summary of the budget lists $192 million over four years for police facilities, vehicles and equipment [2].",
+    "Ward 9 Coun. Harrison Clark brought a post-budget motion asking the service for specific results reporting, noting that policing makes up about a quarter of the city's annual budget [1]. Ward 10 Coun. Andre Chabot said he would support it cautiously, raising concern about council appearing to direct police, which Alberta's Police Act does not allow councils to do [1]. Calgary Police Commission chair Amtul Siddiqui had said on Dec. 1 that the commission was open to more regular reporting [1].",
+    "During budget deliberations, Chief Katie McLellan told councillors the new money would mean more neighbourhood presence, traffic enforcement, offender management and investigations, but she did not commit that crime rates would fall [1]. The long-term aim is continued downward pressure on the Crime Severity Index [1]. Police response time is about 12 minutes, against a service policy of seven minutes; McLellan said the goal is to hold at 12 minutes and bring it down [1].",
+    "At a post-budget news conference, Mayor Jeromy Farkas said the first 7.5 percentage points of the 12.86 per cent property tax increase for 2027 come from increases for police, fire and emergency services [1]. He told reporters, \"We can't just throw money at the cops\" [1]. In an emailed statement, the police service welcomed the decision and acknowledged that the investment brings higher costs for taxpayers [1].",
+    "Council approved the budget late on Dec. 10 [2]. The City says the 2027 increase in property tax revenue from existing properties is 12.9 per cent, down from a proposed 15 per cent, and that a typical single-residential household with a median assessment of $688,000 will pay about $37 more a month in 2027 for property tax and water, waste and recycling combined [2]. Property assessment notices are to be mailed on Jan. 13, 2027 [2]."
+   ],
+   "key_facts": [
+    "Police net operating budget: $615M now, $739M by 2030 (+$124M, about 20%)",
+    "Police capital budget up 73%, to $191M",
+    "Ward 9 Coun. Harrison Clark moved for specific results reporting",
+    "Average police response time is about 12 minutes; policy target is 7"
+   ],
+   "topics": [
+    "City Council",
+    "Public safety",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "wards": [
+    9,
+    10
+   ],
+   "location": {
+    "lat": 51.0453,
+    "lon": -114.0581,
+    "label": "Calgary Municipal Building, 800 Macleod Trail S.E."
+   },
+   "charts": [
+    {
+     "title": "Calgary Police Service net operating budget",
+     "kind": "bar",
+     "labels": [
+      "Before new budget",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Net operating budget",
+       "values": [
+        615,
+        739
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    },
+    {
+     "title": "Calgary Police Service capital budget",
+     "kind": "bar",
+     "labels": [
+      "Before new budget",
+      "After new budget"
+     ],
+     "series": [
+      {
+       "name": "Capital budget",
+       "values": [
+        110.58,
+        191
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary police budget: City council requests ongoing progress reports",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/12/calgary-police-budget-city-council-requests-ongoing-progress-reports/",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "Council approves 2027–2030 Budget focused on Calgarians' priorities",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-12-council-asks-calgary-police-for-regular-progress-reports-as-the-police",
+   "date": "2026-12-12",
+   "published_at": "2026-12-12T23:38:01Z",
+   "words": 397
+  },
+  {
+   "title": "Two pedestrians seriously hurt in separate Calgary Transit collisions on Friday evening",
+   "dek": "A man was struck by a CTrain on Banff Trail N.W. and a woman was hit by a bus in Shawnessy within about 40 minutes of each other; police are investigating both.",
+   "section": "Transit and roads",
+   "body": [
+    "Calgary police are investigating two separate collisions on Friday evening, Dec. 11, in which pedestrians were struck by Calgary Transit vehicles [1][2].",
+    "The first happened around 6 p.m. in the 2300 block of Banff Trail N.W., where a man was struck by a CTrain [1][2]. He was taken to hospital with life-threatening injuries [1][2]. CTV News reported that an investigation was under way after the man was hit on Friday night [3].",
+    "Red Line service was disrupted between Brentwood and Lion's Park stations after the collision [1][2]. Shuttle buses served Brentwood, University, Banff Trail and Lion's Park stations while the line was closed, and service had resumed by 10 p.m. [1][2].",
+    "About 40 minutes later, at roughly 6:40 p.m., a woman was hit by a Calgary Transit bus at the intersection of Shawnessy Boulevard and Shawnessy Drive S.W. [1][2]. She was taken to hospital, and police said her injuries were expected to be life-altering but not life-threatening [1][2][4].",
+    "As of Saturday morning, there was no update on either person's condition, and police had not released further details [1]. No charges had been announced, and the causes of the two collisions have not been made public [2]. The incidents happened in different parts of the city and involved different vehicles, and there is no indication they are connected [2]. Neither person has been publicly identified [2]."
+   ],
+   "key_facts": [
+    "About 6 p.m. Friday: man struck by CTrain, 2300 block Banff Trail N.W., life-threatening injuries",
+    "Red Line closed between Brentwood and Lion's Park, resumed by 10 p.m.",
+    "About 6:40 p.m.: woman hit by bus at Shawnessy Blvd. and Shawnessy Dr. S.W., life-altering injuries",
+    "Police investigating both; no charges announced"
+   ],
+   "topics": [
+    "Transit",
+    "Roads and traffic",
+    "Public safety"
+   ],
+   "image_query": "Calgary CTrain",
+   "communities": [
+    "Banff Trail",
+    "Shawnessy"
+   ],
+   "location": {
+    "lat": 51.0735,
+    "lon": -114.1155,
+    "label": "2300 block Banff Trail N.W."
+   },
+   "sources": [
+    {
+     "title": "Two pedestrians hit in separate transit incidents Friday night",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/two-pedestrians-hit-separate-transit-193126796.html",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "Two Calgary transit collisions in one evening leave woman with life-altering injuries, man critical",
+     "outlet": "N Globe",
+     "url": "https://nglobenews.com/en/article/calgary-transit-bus-ctrain-pedestrians-struck-shawnessy-banff-trail-2026-12-11",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Red line closed after pedestrian struck by CTrain",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/red-line-closed-after-pedestrian-struck-by-ctrain/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Woman facing life-altering injuries after hit by Calgary Transit bus",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/woman-facing-life-altering-injuries-after-hit-by-calgary-transit-bus/",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-12-two-pedestrians-seriously-hurt-in-separate-calgary-transit-collisions-",
+   "date": "2026-12-12",
+   "published_at": "2026-12-12T23:38:01Z",
+   "words": 225
+  },
+  {
+   "title": "Calgary Chamber says the 2027 tax increase is too high for many businesses, but backs key budget investments",
+   "dek": "The business group wants council to set up a municipal revenue expert panel and shift more of the tax load toward residential property.",
+   "section": "Business and economy",
+   "body": [
+    "The Calgary Chamber of Commerce says the city's newly approved 2027-2030 budget contains useful investments but that its property tax increase is too steep for many businesses [1].",
+    "In a statement issued Dec. 11, the Chamber said a 12.86 per cent property tax increase in 2027, on top of water utility rate increases of 19.9 per cent, is too high [1]. It noted that provincial cuts to the education property tax offset part of the municipal increase [1]. Including the provincial portion, the City says total property tax rises 6.1 per cent in 2027 [2].",
+    "The Chamber pointed to investments it supports: the transit strategy and the Blue Line extension, an additional $180 million for sport and recreation facilities through the GamePLAN program, including a new fieldhouse in Rocky Ridge and the Westside Recreation Centre expansion, and more support for police and fire, affordable housing and civic partners [1]. The City's budget summary lists $78 million for the Blue Line extension from Saddletowne to 88 Avenue N.E., with design work for a further extension to Country Hills Boulevard, and $464 million over four years for GamePLAN projects [2].",
+    "The Chamber, led by president and CEO Deborah Yedlin, called on council to immediately set up a municipal revenue expert panel drawing on financial services, business, academia and government, and to have it report before the City's mid-cycle budget adjustments next year [1]. It also urged council to prioritize spending with long-term economic returns, adopt a municipal productivity strategy, keep investing in downtown safety and move toward a 60-40 split between residential and non-residential property taxes [1].",
+    "Council approved the budget 8-7 late on Dec. 10 [3]. The approved municipal property tax increases are 12.86 per cent for 2027, 10.37 per cent for 2028, 8.15 per cent for 2029 and 6.08 per cent for 2030, according to a summary by a Calgary public affairs firm [3]. The City says rates after 2027 will be reviewed each year and can be adjusted [2]. For 2027, a typical household will also pay a combined $16 a month more for water, wastewater, stormwater and waste and recycling [2][4].",
+    "Deliberations took about three weeks, and the City's chief financial officer, Les Tochor, told council that $500,000 in overtime had been coded to budget work between Oct. 1 and Nov. 29 [4]."
+   ],
+   "key_facts": [
+    "Chamber says 12.86% tax rise plus 19.9% water rate increases is too high",
+    "Supports transit, Blue Line extension and $180M more for recreation",
+    "Wants a municipal revenue expert panel before mid-cycle adjustments",
+    "Seeks a 60-40 residential to non-residential tax split"
+   ],
+   "topics": [
+    "Business",
+    "Economy",
+    "Budget and taxes",
+    "City Council"
+   ],
+   "image_query": "Calgary downtown skyline",
+   "charts": [
+    {
+     "title": "Approved municipal property tax increase by year",
+     "kind": "bar",
+     "labels": [
+      "2027",
+      "2028",
+      "2029",
+      "2030"
+     ],
+     "series": [
+      {
+       "name": "Tax increase",
+       "values": [
+        12.86,
+        10.37,
+        8.15,
+        6.08
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "title": "Statement: Calgary Chamber alarmed by tax increase, supports key investments in City budget",
+     "outlet": "The Calgary Chamber",
+     "url": "https://calgarychamber.com/whats-new/statement-calgary-chamber-alarmed-by-tax-increase-supports-key-investments-in-city-budget/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Council approves 2027–2030 Budget focused on Calgarians' priorities",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Weekly Roundup - December 11, 2026",
+     "outlet": "New West Public Affairs",
+     "url": "https://www.newwestpublicaffairs.ca/news-insights/december-11-2026",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Council split on whether Calgary budget overtime was worth it",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/11/calgary-city-council-budget-overtime/",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-12-calgary-chamber-says-the-2027-tax-increase-is-too-high-for-many-busine",
+   "date": "2026-12-12",
+   "published_at": "2026-12-12T23:38:01Z",
+   "words": 385
+  },
+  {
+   "title": "Stampede Christmas, the Nutcracker and Wranglers hockey headline a busy holiday Sunday in Calgary",
+   "dek": "Holiday markets, light displays and stage shows run across the city on Dec. 13, with many continuing through Christmas.",
+   "section": "Community and events",
+   "body": [
+    "Calgary's holiday calendar is full on Sunday, Dec. 13, with events at Stampede Park, Spruce Meadows, Heritage Park and the Saddledome [1].",
+    "Stampede Christmas runs from noon to 7 p.m. Sunday at the Sam Centre and the BMO Centre outdoor plaza on Stampede Park, with no admission charge [1]. Organizers list Santa photos from 12:30 p.m., live reindeer from noon to 3 p.m., performances by the Young Canadians at 2 and 3 p.m., hot chocolate and a pop-up curling rink [1].",
+    "Also at the BMO Centre, the Market Collective holiday series has about 160 artists and makers in Hall D from 10 a.m. to 5 p.m., with a $10 weekend pass and no charge for children 12 and under [1]. Holiday Wonder is open in Halls A1 and A2 from 10 a.m. to 6 p.m. Sunday [1].",
+    "Alberta Ballet's The Nutcracker has 1 p.m. and 6 p.m. performances Sunday at the Southern Alberta Jubilee Auditorium [1][2]. Theatre Calgary's A Christmas Carol plays at 11 a.m. and 4 p.m. at the Max Bell Theatre in the Werklund Centre [1]. The Stars on Ice holiday tour stops at the WinSport Event Centre at 4 p.m. [1].",
+    "The Calgary Wranglers host the Coachella Valley Firebirds at the Scotiabank Saddledome at 3 p.m. Sunday, after a 6 p.m. meeting Saturday [1].",
+    "Once Upon a Christmas at Heritage Park runs 10 a.m. to 4 p.m., with adult admission at $24.95 and children 3 to 15 at $14.95; it returns Dec. 19 and 20 [1]. The Enchanted festival at Spruce Meadows is open 5 to 9 p.m. nightly until Dec. 23, at $20 for adults and $12 for children and seniors, and collects toys for the Women in Need Society [1].",
+    "Several light displays run nightly: ZOOLIGHTS at the Wilder Institute/Calgary Zoo from 5:30 to 9:30 p.m. until Jan. 3, 2027, and the Lions Festival of Lights at Confederation Park Golf Course from 5:30 p.m. to midnight until Jan. 8, with no admission charge [1]. Calgary Farmers' Market has Christmas vendors at its south and west locations until Dec. 23 [1]. Times and prices can change, so organizers' websites have the latest details [1]."
+   ],
+   "key_facts": [
+    "Stampede Christmas: Sunday noon-7 p.m., Stampede Park, no admission charge",
+    "Wranglers vs. Coachella Valley: Sunday 3 p.m., Saddledome",
+    "Enchanted at Spruce Meadows nightly to Dec. 23",
+    "ZOOLIGHTS to Jan. 3; Lions Festival of Lights to Jan. 8"
+   ],
+   "topics": [
+    "Events",
+    "Community",
+    "Arts and culture",
+    "Sports"
+   ],
+   "image_query": "BMO Centre Calgary Stampede Park",
+   "location": {
+    "lat": 51.0375,
+    "lon": -114.0519,
+    "label": "Stampede Park"
+   },
+   "sources": [
+    {
+     "title": "14 Things to Do in Calgary This Weekend: December 11–13, 2026 (Stampede Christmas, Enchanted at Spruce Meadows & More)",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/14-things-to-do-in-calgary-this-weekend-december-1113-2026-stampede-christmas-enchanted-at-spruce-me",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "10 things to do in Calgary this weekend (Dec. 11 to 13)",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/10-things-to-do-in-calgary-this-weekend-dec-11-to-13/",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-12-stampede-christmas-the-nutcracker-and-wranglers-hockey-headline-a-busy",
+   "date": "2026-12-12",
+   "published_at": "2026-12-12T23:38:01Z",
+   "words": 358
+  }
+ ]
+}
