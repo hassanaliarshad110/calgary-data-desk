@@ -92,7 +92,18 @@
    "id": "2026-12-12-council-asks-calgary-police-for-regular-progress-reports-as-the-police",
    "date": "2026-12-12",
    "published_at": "2026-12-12T23:38:01Z",
-   "words": 397
+   "words": 397,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg/1280px-%22Balancing_Act%22_by_Roy_Leadbeater%2C_Calgary_Municipal_Building%2C_Calgary%2C_Alberta%2C_2025-07-14_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Balancing_Act%22_by_Roy_Leadbeater,_Calgary_Municipal_Building,_Calgary,_Alberta,_2025-07-14_01.jpg",
+    "credit": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "\"Balancing Act\" by Roy Leadbeater, Calgary Municipal Building, Calgary, Alberta, 2025-07-14 01",
+    "query": "Calgary Municipal Building",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Municipal Building"
   },
   {
    "title": "Two pedestrians seriously hurt in separate Calgary Transit collisions on Friday evening",
@@ -155,7 +166,18 @@
    "id": "2026-12-12-two-pedestrians-seriously-hurt-in-separate-calgary-transit-collisions-",
    "date": "2026-12-12",
    "published_at": "2026-12-12T23:38:01Z",
-   "words": 225
+   "words": 225,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Calgary_CTrain_Mural_in_Sunalta.jpg/1280px-Calgary_CTrain_Mural_in_Sunalta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_CTrain_Mural_in_Sunalta.jpg",
+    "credit": "CnekYT",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Calgary CTrain Mural in Sunalta",
+    "query": "Calgary CTrain",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary CTrain"
   },
   {
    "title": "Calgary Chamber says the 2027 tax increase is too high for many businesses, but backs key budget investments",
@@ -236,7 +258,18 @@
    "id": "2026-12-12-calgary-chamber-says-the-2027-tax-increase-is-too-high-for-many-busine",
    "date": "2026-12-12",
    "published_at": "2026-12-12T23:38:01Z",
-   "words": 385
+   "words": 385,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Downtown_Calgary_skyline.jpg/1280px-Downtown_Calgary_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Calgary_skyline.jpg",
+    "credit": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Downtown Calgary skyline",
+    "query": "Calgary downtown skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary downtown skyline"
   },
   {
    "title": "Stampede Christmas, the Nutcracker and Wranglers hockey headline a busy holiday Sunday in Calgary",
@@ -286,7 +319,18 @@
    "id": "2026-12-12-stampede-christmas-the-nutcracker-and-wranglers-hockey-headline-a-busy",
    "date": "2026-12-12",
    "published_at": "2026-12-12T23:38:01Z",
-   "words": 358
+   "words": 358,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/BMO_Centre_Corral_Stampede_Park%2C_Calgary%2C_Alberta.jpg/1280px-BMO_Centre_Corral_Stampede_Park%2C_Calgary%2C_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:BMO_Centre_Corral_Stampede_Park,_Calgary,_Alberta.jpg",
+    "credit": "Sergei S. Scurfield",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "BMO Centre Corral Stampede Park, Calgary, Alberta",
+    "query": "BMO Centre Calgary Stampede Park",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "BMO Centre Calgary Stampede Park"
   }
  ]
 }
