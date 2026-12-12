@@ -15,7 +15,7 @@
 },
 {
 "id": "n3",
-"text": "Wet his barley... his teeth are shaky. Lukewarm water. Comb his back.",
+"text": "Wet his barley... his teeth are shaky. Comb his back.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -36,7 +36,7 @@
 },
 {
 "id": "n5",
-"text": "Then he walks off... and never thinks of the stable at all.",
+"text": "Then he walks off... and never gives the stable a thought.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,7 +64,7 @@
 },
 {
 "id": "n9",
-"text": "The owner lay awake, dreaming of wolves. Worry never fed a donkey.",
+"text": "The owner slept, dreaming a wolf was tearing at his donkey. Worry never fed a donkey.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -85,7 +85,7 @@
 },
 {
 "id": "n11",
-"text": "Not trust nobody. Just... don't hand off what matters, then stop looking.",
+"text": "My take? Not trust nobody. Hand it off if you must... just keep looking.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -106,14 +106,14 @@
 },
 {
 "id": "n14",
-"text": "What's the costliest I've got it you've heard? Tell me below.",
+"text": "What's the costliest I've got it you've heard? Drop it in the comments.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n15",
-"text": "Feed your own donkey. Follow Awaaz.",
+"text": "Check on your donkey. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
