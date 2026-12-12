@@ -1,0 +1,69 @@
+# Cricket Kahani — 2011 final: Gambhir ke 97 jo sab bhool gaye
+
+English title: 2011 final: the 97 everyone forgets
+
+Series: Aakhri Gend · Short · voice hi-IN-MadhurNeural +20% (edge-tts) · vertical 1080x1920 · target 30–60 s · calendar date 2026-12-12
+
+## s0
+
+दो हज़ार ग्यारह फ़ाइनल: धोनी का छक्का सबको याद है… पर उससे पहले के सत्तानवे रन?
+
+*2011 final: Dhoni ka chhakka sabko yaad hai… par usse pehle ke 97 run?*
+
+EN: The 2011 final: everyone remembers Dhoni's six… but the 97 runs before it?
+
+## s1
+
+दो अप्रैल दो हज़ार ग्यारह, वानखेड़े। श्रीलंका: दो सौ चौहत्तर, जयवर्धने नाबाद एक सौ तीन। भारत को चाहिए दो सौ पचहत्तर।
+
+*2 April 2011, Wankhede. Sri Lanka: 274, Jayawardene naabaad 103. Bharat ko chahiye 275.*
+
+EN: 2 April 2011, Wankhede, Mumbai. Sri Lanka 274 for 6, Mahela Jayawardene 103 not out. India need 275.
+
+## s2
+
+पारी की दूसरी ही गेंद: सहवाग आउट। फिर सचिन तेंदुलकर भी अठारह पर आउट। स्कोर: इकतीस पर दो।
+
+*Pari ki doosri hi gend: Sehwag out. Phir Sachin Tendulkar bhi 18 par out. Score: 31 par 2.*
+
+EN: Second ball of the innings: Sehwag out, lbw to Malinga. Then Sachin Tendulkar goes too, for 18. India 31 for 2.
+
+## s3
+
+क्रीज़ पर गौतम गंभीर। पहले विराट कोहली के साथ तिरासी रन जोड़े।
+
+*Crease par Gautam Gambhir. Pehle Virat Kohli ke saath 83 run jode.*
+
+EN: At the crease: Gautam Gambhir. First, he adds 83 with Virat Kohli.
+
+## s4
+
+फिर कप्तान धोनी, युवराज से पहले ख़ुद उतरे। गंभीर के साथ एक सौ नौ रन जोड़े।
+
+*Phir captain Dhoni, Yuvraj se pehle khud utre. Gambhir ke saath 109 run jode.*
+
+EN: Then captain MS Dhoni walked in himself, ahead of Yuvraj Singh. With Gambhir, he added 109.
+
+## s5
+
+शतक सिर्फ़ तीन रन दूर… गंभीर आगे बढ़कर मारने गए, और थिसारा परेरा ने बोल्ड कर दिया! सत्तानवे रन, एक सौ बाईस गेंद।
+
+*Shatak sirf 3 run door… Gambhir aage badhkar maarne gaye, aur Thisara Perera ne bowled kar diya! 97 run, 122 gend.*
+
+EN: Three short of a hundred… Gambhir charged down the pitch, and Thisara Perera bowled him! 97 off 122 balls.
+
+## s6
+
+तब जीत सिर्फ़ बावन रन दूर थी। धोनी ने छक्के से मैच ख़त्म किया: नाबाद इक्यानवे। अट्ठाईस साल बाद वर्ल्ड कप भारत का!
+
+*Tab jeet sirf 52 run door thi. Dhoni ne chhakke se match khatm kiya: naabaad 91. 28 saal baad World Cup Bharat ka!*
+
+EN: By then India needed only 52. Dhoni finished it with a six: 91 not out. After 28 years, the World Cup was India's!
+
+## s7
+
+दो हज़ार सात के टी-ट्वेंटी वर्ल्ड कप फ़ाइनल में भी भारत के टॉप स्कोरर गंभीर ही थे। आपके लिए दो हज़ार ग्यारह का हीरो कौन? कमेंट में बताइए। अगली कहानी: रोहित शर्मा के दो सौ चौंसठ। फ़ॉलो कीजिए!
+
+*2007 ke T20 World Cup final mein bhi Bharat ke top scorer Gambhir hi the. Aapke liye 2011 ka hero kaun? Comment mein bataiye. Agli kahani: Rohit Sharma ke 264. Follow kijiye!*
+
+EN: In the 2007 T20 World Cup final too, India's top scorer was Gambhir, with 75. Who is your hero of the 2011 final? Tell us in the comments. Next: Rohit Sharma's 264. Follow for more.
