@@ -8,7 +8,7 @@
 },
 {
 "id": "n2",
-"text": "Rumi's Masnavi, Book Two. A wandering Sufi asks a servant to feed his old donkey.",
+"text": "In Rumi's Masnavi, a wandering Sufi asks a servant to feed his old donkey.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -50,21 +50,21 @@
 },
 {
 "id": "n7",
-"text": "At dawn, he's saddled... and falls on his face, again and again.",
+"text": "At dawn, saddled... he falls on his face, again and again.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "Everyone thinks he's ill. He isn't. His dinner was... I've got it.",
+"text": "Everyone thinks he's ill. His dinner was... I've got it.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "The owner slept, dreaming a wolf was tearing at his donkey. Worry never fed a donkey.",
+"text": "The owner dreamed of a wolf at his donkey. Worry never fed a donkey.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -85,7 +85,7 @@
 },
 {
 "id": "n11",
-"text": "My take? Not trust nobody. Hand it off if you must... just keep looking.",
+"text": "My take? Not trust nobody. Hand it off... just keep checking.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
