@@ -10688,5 +10688,106 @@
     "note": "Dec 11 already has 4 YouTube uploads (10:00, 15:00, 16:00, 19:45). Dec 12 had 10:00 Origins Part 4 scheduled plus the expected 15:00 YouTube long video and 19:45 Right Now = 3, so 11:00 is the 4th; 24 h window around Dec 12 11:00 = 5 (<= 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1916: Calgary voted down daylight saving time",
+  "topic_used": "The Morning Bulletin (Edmonton), Tue Dec 12, 1916, p. 1, 'THE RESULTS IN ALBERTA' / 'CALGARY.': 'CALGARY, Dec. 11.—Returns indicate that Mayor Costello is re-elected mayor by 500 majority. Samis elected commissioner by 700 majority. The Daylight Saving was defeated and proportional representation carried by a large majority.' Counts from the City of Calgary Municipal Manual (1954), p. 69: For 1,257, Against 3,162, Lost. Today beat: Alberta's 1971 province-wide yes vote (Global News, Daily Hive) and Alberta stopping clock changes from Nov 1, 2026 (alberta.ca, Daily Hive, Culture Alberta, CTV, Wikipedia).",
+  "changed_from_calendar": null,
+  "paper": "The Morning Bulletin (Edmonton, Alta., daily), Vol. VII No. 194",
+  "page": 1,
+  "year": 1916,
+  "issue_date": "1916-12-12",
+  "archive_id": "EDI_1916121201",
+  "scan_shown": "real page image: nameplate 'The Morning Bulletin' with the date line 'EDMONTON, ALBERTA, TUESDAY, DECEMBER 12, 1916.' and the heading 'THE RESULTS IN ALBERTA' with the Calgary item only; neighbouring columns (war, robbery, casualties) never on screen",
+  "sources": [
+   "https://archive.org/details/EDI_1916121201",
+   "https://archive.org/metadata/EDI_1916121201",
+   "https://archive.org/download/EDI_1916121201/page/n0.jpg",
+   "https://archive.org/download/EDI_1916121201/EDI_1916121201_djvu.txt",
+   "https://archive.org/details/N018116",
+   "https://en.wikipedia.org/wiki/1916_Calgary_municipal_election",
+   "https://globalnews.ca/news/11808860/alberta-switch-to-daylight-saving-time-permanent/",
+   "https://dailyhive.com/calgary/alberta-daylight-saving-time-history",
+   "https://www.alberta.ca/albertas-new-time-system",
+   "https://www.culturealberta.com/articles/alberta-time-is-official-bill-31-ends-clock-changes-for-good-in-alberta",
+   "https://www.ctvnews.ca/edmonton/article/time-after-time-have-we-learned-from-our-history-of-permanent-dst-experiments/",
+   "https://en.wikipedia.org/wiki/Daylight_saving_time_in_Canada",
+   "https://calgaryinsight.ca/?view=elections"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-12-HISTORY.md",
+   "note": "R1 (audits/2026-12-12-HISTORY-round1.md) NOT APPROVED: Wikipedia's uncited counts (1,207/3,141) replaced by the City's Municipal Manual (1,257/3,162), line 2 'fewer than thirteen hundred'; 'finally' removed from line 3 (Calgarians had voted yes in 1915 and 1946-47); caption no longer credits the margin to the paper; line 4 'now stays'. R2: APPROVED (11 claims pass). Earlier candidates audited today and dropped: 1912 oil gamble (2 rounds, every claim passed in R2 but blocked by PLAYBOOK 0d rule 3) and 1914 Shaganappi streetcar (1 round, blocked by rule 0d rule 3); their reports are in audits/2026-12-12-HISTORY-oil-1912-*.md and -shaganappi-1914-*.md."
+  },
+  "stories_dropped": [
+   "1900, 1901, 1902, 1903, 1907, 1911, 1913: years used in the last 7 days",
+   "1904 Edmonton Bulletin Dec 12: low turnout at a Calgary citizens' meeting (thin)",
+   "1905 Edmonton Bulletin Dec 12: Calgary election results (candidates only; third election-results story this week)",
+   "1906 Edmonton Bulletin Dec 12: Liberal rally (partisan), oat grades (thin), Normal School tender (notice; Dec 2 Origins subject)",
+   "1908 Edmonton Bulletin/Saturday News Dec 12: boxing (excluded), Wallabies game (speculative)",
+   "1909 weeklies Dec 15-18: Marshall Field option on Calgary property (5 days later, avenue illegible); Ontario fair refused a Calgary display (backup)",
+   "1910 Edmonton Capital Dec 12: Calgary university bill passed as 'Calgary College' (repeats the Dec 1 episode)",
+   "1912 Wetaskiwin Times Dec 12 p. 7 'A Flier In Oil' (oil-rights filing gamble at the Calgary land office near Okotoks): audited, dropped under PLAYBOOK 0d rule 3 (Nov 25 Turner Valley oil-boom flagship on Facebook within 30 days; the Dec 10 run dropped the same story)",
+   "1914 Calgary Eye Opener Dec 12 p. 4 (developer offered to pay for a Shaganappi streetcar extension): audited, dropped under 0d rule 3 (Nov 19 'Calgary's Forgotten Streetcars' flagship told a developer-for-streetcars beat)",
+   "1915 (Dec 12 a Sunday) Edmonton Bulletin Dec 13: war recruiting and casualties (excluded)"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin 1914-12-12: Calgary curlers held the provincial bonspiel on a rink on the river",
+   "Gleichen Call 1909-12-16: Ontario's winter fair turned away Calgary's display",
+   "Claresholm Review 1908-12-18: CPR sold 60,000 acres near Calgary"
+  ],
+  "no_repeat_note": "1916 not used in the previous 7 days (Dec 5-11: 1901, 1907, 1900, 1903, 1911, 1913, 1902). No post in log.json about daylight saving, clocks, time zones or proportional representation (searched daylight, clock, time zone, proportional, plebiscite, referendum, DST, fall back, Alberta Time). Third civic-vote HISTORY story in five days (Dec 8, Dec 10), different topic. Today's other posts: 10:00 Origins Part 4 (airport; Instagram/YouTube and Facebook), 11:00 McMahon Stadium fun fact (YouTube only, a deferred Short; no shared platform with this post), 18:00 Heroes of Calgary Part 2 (Facebook/Instagram).",
+  "length_s": 39.06,
+  "video_path": "studio-videos/2026-12-12-HISTORY-1916-daylight-saving/calgary-on-this-day-2026-12-12.mp4",
+  "thumbnail": "studio-videos/2026-12-12-HISTORY-1916-daylight-saving/calgary-on-this-day-2026-12-12-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-12-HISTORY-1916-daylight-saving/calgary-on-this-day-2026-12-12.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-12-HISTORY-1916-daylight-saving/calgary-on-this-day-2026-12-12-thumb.jpg"
+  },
+  "package": "packages/2026-12-12-HISTORY-1916-daylight-saving.md",
+  "scene": "production/2026-12-12-HISTORY-1916-daylight-saving/scene.js",
+  "identity": "storyteller (+ civic document highlight, explainer key lines and stamps, drawn clock motif, tally bars, year counter)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.976,
+   "lines_checked": 6,
+   "pauses_closed": [],
+   "check_lines": [
+    2
+   ],
+   "check_note": "line 2 heard '3,000' and '1,300' (the ASR writes digits for the spoken numbers); all names heard correctly",
+   "voice_list_added": null
+  },
+  "qc": {
+   "stills": "pass (0/0.5/1/1.5 s and every scene checked; hook clock and two labels moved off the caption band; clipping push reduced so 'Daylight' is not cut)",
+   "final": "pass (contact sheet checked)",
+   "loudness_lufs": -14.1,
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 465215690,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4692351148027526780",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-12T11:00",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "note": "11:00 slot kept as the series time; the only other 11:00 post is a YouTube-only Short (no shared platform); 10:00 Origins Part 4 is 60 min earlier"
+   }
+  ],
+  "publish_at": "2026-12-12T11:00"
  }
 ]

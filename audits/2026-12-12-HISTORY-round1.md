@@ -1,0 +1,57 @@
+# Fact audit, round 1: Calgary, On This Day, Dec 12, 1916 (daylight saving)
+
+- Package: `packages/2026-12-12-HISTORY-1916-daylight-saving.md`
+- Auditor: independent subagent (did not write the package), 2026-12-12
+- Sources opened today: the local scans (item.jpg, masthead.jpg, page1_small.jpg, metadata json), the archive.org originals (details, metadata, page n0.jpg and djvu OCR: all HTTP 200), Wikipedia "1916 Calgary municipal election" (rendered page and raw wikitext), the source that page cites for the plebiscites (City of Calgary, *Calgary Municipal Manual* 1954, archive.org `N018116`, printed pages 68-72 = leaves n75-n79, read from the page images), Global News, Daily Hive, Culture Alberta, CTV Edmonton, Wikipedia "Daylight saving time in Canada", plus alberta.ca "Alberta's new time system (ABT)" and BNN Bloomberg (Nov 2, 2026) as extra checks on C6, and calgaryinsight.ca/?view=elections.
+
+## Claims
+
+| # | Verdict | Checked against | Finding / correct wording |
+|---|---|---|---|
+| C1 | PASS | masthead.jpg, page1_small.jpg, IA metadata, archive.org page n0 | Nameplate "The Morning Bulletin", date line "EDMONTON, ALBERTA, TUESDAY, DECEMBER 12, 1916.", "VOL. VII. NO. 194." all visible; metadata `date: 1916-12-12`, `coverage: Canada;Alberta;Edmonton`, collections peel / university_of_alberta_libraries. Dec 12, 1916 was a Tuesday (computed). |
+| C2 | PASS | item.jpg; IA OCR; Wikipedia 1916 election lead | Paper of Dec 12 prints "CALGARY, Dec. 11.—Returns indicate … The Daylight Saving was defeated". Wikipedia: election held Dec 11, 1916, daylight-saving plebiscite on the ballot. "Calgary was in the news for voting down daylight saving time" is accurate; it does not claim the vote was on Dec 12. Hook is a concrete claim. |
+| C3 | PASS | item.jpg; page1_small.jpg; metadata | 2026 − 1916 = 110. Edmonton paper. Item is on page 1 (visible on the front page, column 5, under "THE RESULTS IN ALBERTA"). Quoted words match the print. |
+| C4 | **FAIL** | Wikipedia raw wikitext; City of Calgary *Municipal Manual* 1954, p. 69 | (a) Wikipedia's plebiscite figures (For 1,207, Against 3,141) carry **no citation**; the Calgary Herald Dec 12, 1916 refs (p. 6, p. 9) are attached to the election/aldermen sentences, not the plebiscite table, so the on-screen source line "Calgary Herald, Dec 12, 1916, via Wikipedia" is unsupported. (b) The source Wikipedia does cite for the plebiscites, the City's own *Municipal Manual* (1954) p. 69, gives **Dec. 1916 "Daylight Saving": For 1,257, Against 3,162, Lost** (and PR 2,840 / 1,374, also different from Wikipedia's 3,223 / 1,383, so Wikipedia appears to use early returns). "About twelve hundred" does not fit 1,257. **Correct wording (true for both sets of figures):** line 2 "More than three thousand voted against it, and fewer than thirteen hundred for it." Tally bars **AGAINST 3,162 · FOR 1,257**, source line **"City of Calgary Municipal Manual (1954), p. 69"**; claims-table source https://archive.org/details/N018116 (printed p. 69, image leaf n76). |
+| C5 | **FAIL** | Global News (Apr 20, 2026); Daily Hive (Oct 28, 2026); Wikipedia DST in Canada; *Municipal Manual* pp. 69, 72 | 1971 province-wide vote in favour (61.5%) PASSES. But "**finally**" is false in this story's frame: the City's record shows Calgarians voted **yes** to daylight saving in Dec 1915 (1,334 to 1,007, Carried, i.e. the year before the 1916 "no"), and again in Nov 1946 (12,613 to 7,100, Carried) and Nov 1947 (14,942 to 11,018, Carried). The package's justification ("the first yes vote after Calgary's 1916 no") is wrong. **Correct wording:** line 3 "In nineteen seventy-one, Albertans voted yes to daylight saving in a province-wide vote." Chip "1971 · ALBERTANS VOTE YES" can stay. |
+| C6 | PASS (wording tweak recommended) | Culture Alberta; alberta.ca ABT page; BNN Bloomberg Nov 2, 2026; CTV Edmonton Nov 8, 2026; Daily Hive; Wikipedia DST in Canada | **Took effect, not just proposed:** Culture Alberta "Bill 31 passed and the province now stays on Alberta Time (ABT, UTC-6, the old Mountain Daylight Time) all year", sections "proclaimed in force on June 18, 2026", "Alberta's clocks do not fall back on November 1, 2026"; alberta.ca: Alberta "officially moves to Alberta Time on November 1, 2026", "clocks will no longer reset to Mountain Standard Time"; BNN Bloomberg (published Nov 2, after the date): Alberta "opted to stay on daylight time year-round" instead of setting clocks back on Sun Nov 1; CTV (Nov 8): "Alberta's move to permanent Daylight Saving Time last weekend". Wikipedia lead confirms 2026 abolition. Chip "SINCE NOV 1, 2026" PASS. Note: Global News (Apr 2026) is only the proposal stage; not needed for C6. Recommended (non-blocking): "stayed on daylight time all year" reads as if a full year has passed; better "and now stays on daylight time all year." Consider adding https://www.alberta.ca/albertas-new-time-system to the C6 sources. |
+| C7 | PASS | — | "Do you like the clocks staying put? Yes or no?" is two-sided, one-word answerable, no side favoured; policy stated neutrally elsewhere (no praise/criticism of government or opposition). |
+| C8 | **FAIL** (follows C4) | — | Tally bars are "drawn to the C4 counts": redraw to 3,162 / 1,257 with the Municipal Manual source line. Clocks, DEFEATED stamp (supported by the paper's "defeated"), crossed-out FALL BACK? arrow (supported by C6) are fine. |
+| C9 | PASS | item.jpg | "On this day in Calgary, 1916: the news was that Calgary had voted down daylight saving time" matches C2. |
+| C10 | **FAIL** | item.jpg; *Municipal Manual* p. 69 | "An Edmonton paper reported …: the daylight saving was defeated, by a wide margin." attributes the margin to the paper. The paper only says "The Daylight Saving was defeated"; its "by a large majority" grammatically belongs to "proportional representation carried". The margin itself is true (3,162 to 1,257) but is not what the paper said. "Albertans voted yes decades later" is literally true but, as with C5, invites the "first yes" reading. **Correct wording:** "An Edmonton paper reported the result of Calgary's civic vote: the daylight saving was defeated. The no side won by a wide margin. Decades later, Albertans voted yes in a province-wide vote, and this fall the province stopped changing its clocks altogether." (still no figures other than the year) |
+| C11 | PASS | curl of the full link today (HTTP 200); site HTML | The home page carries `data-view="elections"` and the nav link "?view=elections" = "Election Data Centre", so the view exists; it is the playbook's 0b.5 page for elections/votes and the most specific fit for a civic plebiscite. utm parameters match the series convention used Dec 8-11. Note: evidence/linkcheck_2026-12-12.txt only lists the home page, /city-stories/ and /visit/explore/, not ?view=elections; re-check it before posting as the package says. |
+
+## Other checks
+
+- **Date and year range:** article dated Dec 12, 1916 (Tuesday), in 1900-1969. PASS.
+- **Line 0:** starts "On this day in nineteen sixteen, Calgary…" and says what happened. PASS.
+- **Frame 0:** "ON THIS DAY IN CALGARY" + "DEC 12, 1916" + "IN THE NEWS:" + hook "Calgary voted down daylight saving time" at frame 0; date chip from frame 0 on every scene; concrete claim, not a riddle. PASS.
+- **Year repeat (HISTORY, Dec 5-11 in log.json):** 1901, 1907, 1900, 1903, 1911, 1913, 1902. 1916 not used. PASS.
+- **Subject / 30-day Facebook topic repeat:** log.json searched for daylight, clock, time zone, proportional, plebiscite, referendum (plus dst, fall back, alberta time). Hits are unrelated: "clock" in production notes and a CFL clock-rule URL; "Alberta time" in a scheduling note (Nov 17); "plebiscite" = the 1960 ward-system plebiscite inside the Nov 26 ward-map film; "referendum" = the 1963 U of C autonomy vote inside the Dec 2 Origins film. No daylight-saving / clock-change topic on Facebook in the last 30 days (log starts Nov 9, covering the whole window). No earlier HISTORY subject on this. PASS.
+- **Crime/death/tragedy:** item.jpg is the heading and the Calgary item only (the robbery story, casualty list and war story are outside the crop); masthead.jpg is nameplate + date line + "TWELVE PAGES" (no price, no ads). PASS.
+- **Partisan:** none. Mayor Costello and Commissioner Samis appear on the clipping only as results, not narrated. PASS.
+- **Caption figures:** only "1916". PASS (keep it that way in the C10 fix).
+- **Hassan:** not mentioned anywhere in the package. PASS.
+- **Every factual sentence in the claims table:** yes (narration, chips, captions all mapped to C1-C10).
+- **Overstatement of the paper:** C10 (see above). Narration lines 0-1 stay within what the paper printed.
+
+## Flags
+
+1. (Blocking) C4 figures and source line: Wikipedia's counts are uncited and differ from the City's official record; the "Calgary Herald via Wikipedia" credit is unsupported.
+2. (Blocking) C5 "finally": Calgarians had voted yes in 1915 (the year before this "no"), 1946 and 1947.
+3. (Blocking) C10 attributes "by a wide margin" to the paper.
+4. (Non-blocking) Line 4 tense: "stayed on daylight time all year" → "now stays on daylight time all year".
+5. (Non-blocking) Line 0 is about 17 words (roughly 5-6 s at speed 0.9); section 10 asks for a first spoken line under 3 s. The Dec 10 and Dec 11 episodes used similar lengths, so this matches series practice; if the run trims it, keep "in the news" (or similar): the vote itself was on Dec 11, so "On this day in 1916, Calgary voted down…" would be wrong.
+6. (Non-blocking, consistency) Dec 8 (1903 acclamation) and Dec 10 (1913 election result) were Calgary civic-election stories; this is a third civic-vote story in five days, the same reason section 8 gives for dropping 1905. Not a PLAYBOOK 0d rule 3 breach (the topic is daylight saving, not the election), but worth knowing.
+7. (Non-blocking) The no-repeat note at the top lists only "daylight", "clock", "proportional"; add "time zone", "plebiscite", "referendum" (all clear) so the record matches this audit.
+8. (Optional, not required) The *Municipal Manual* shows the 1916 "no" reversed a 1915 "yes" (1,334 to 1,007). It is a sourced, stronger twist if the writer wants it; any use needs its own claim row and re-audit.
+
+## Exact fixes
+
+- Line 2: "More than three thousand voted against it, and fewer than thirteen hundred for it."
+- Scene 2 tally bars: AGAINST 3,162 · FOR 1,257; source line "City of Calgary Municipal Manual (1954), p. 69". C4 row: source https://archive.org/details/N018116 (printed p. 69, leaf n76), note that Wikipedia's uncited 3,141 / 1,207 also satisfy the spoken wording. C8 row: bars drawn to the corrected counts.
+- Line 3: "In nineteen seventy-one, Albertans voted yes to daylight saving in a province-wide vote." C5 row: delete the "finally" justification.
+- Caption line 2 (C10): "An Edmonton paper reported the result of Calgary's civic vote: the daylight saving was defeated. The no side won by a wide margin. Decades later, Albertans voted yes in a province-wide vote, and this fall the province stopped changing its clocks altogether."
+- Recommended: line 4 "And this fall, Alberta stopped changing its clocks, and now stays on daylight time all year." and add the alberta.ca ABT page to C6.
+- Burned-in captions follow the narration word for word, so update them with lines 2-4.
+
+VERDICT: NOT APPROVED (C4, C5, C8, C10 fail; apply the fixes above and send to a new auditor for round 2)

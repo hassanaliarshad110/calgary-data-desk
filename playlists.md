@@ -142,6 +142,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · (scheduled, not published yet: 11:00, Metricool 463925293)
+- [ ] 2026-12-12 · On this day in Calgary, 1916: Calgary voted down daylight saving time · (scheduled, not published yet: 11:00, Metricool 465215690)
 - [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · Facebook: [reel](https://facebook.com/reel/1733239351799444) · Instagram: [reel](https://www.instagram.com/reel/DgxpY5eKvfP/)
 - [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)
