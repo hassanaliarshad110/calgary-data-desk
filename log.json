@@ -10789,5 +10789,37 @@
    }
   ],
   "publish_at": "2026-12-12T11:00"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "YTLONG",
+  "type": "youtube-long",
+  "series": "Calgary Insight Long Videos",
+  "volume": 1,
+  "title": "Calgary Facts Most Locals Don't Know: 8 Surprising Stories (Vol. 1) | Calgary Insight",
+  "stories_used": [
+   "2026-12-05 PM bow-ends-in-hudson-bay",
+   "2026-11-28 PM chinook-drive-in",
+   "2026-12-04 PM big-rock-from-jasper",
+   "2026-12-03 PM lake-bonavista-man-made",
+   "2026-12-10 PM signal-hill-soldiers-numbers",
+   "2026-12-06 PM red-mile",
+   "2026-12-05 FLAGSHIP zoo-on-an-island",
+   "2026-12-01 FLAGSHIP nose-hill-almost-a-suburb"
+  ],
+  "stories_note": "Not yet used: this volume was blocked, so these stories stay available for the next YTLONG run.",
+  "selection": "Metricool FBRE10 views Nov 28-Dec 12 (IG reels returned one row): Bow 144411, Big Rock 49266, Zoo 41375, Nose Hill 34069, Chinook 30356, Bonavista 17558, Red Mile 11962, Signal Hill 10383",
+  "package": "packages/2026-12-12-YTLONG-calgary-facts-vol-1.md",
+  "narration_lines": "production/2026-12-12-YTLONG-calgary-facts-vol-1/lines.json",
+  "sources": "see package claims table",
+  "audit": {
+   "rounds": 0,
+   "claims_checked": 0,
+   "verdict": "NOT RUN",
+   "report": "audits/2026-12-12-YTLONG.md",
+   "note": "All source fetches refused (PROVENANCE_REQUIRED: permission prompt unanswered in unattended run); sources could not be re-opened today, so the audit gate could not pass."
+  },
+  "status": "blocked-by-audit",
+  "posted": []
  }
 ]
