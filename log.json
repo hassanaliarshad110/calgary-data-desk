@@ -10327,7 +10327,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 11 (nothing rare as of 16:41)",
+  "title": "Watched: Dec 11 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-11 10:41 Calgary (16:41 UTC)",
   "detection": {
@@ -10340,10 +10340,10 @@
    "traffic_incidents_today_so_far": "8 (local day from 07Z, latest 16:35 UTC) vs prior 365-day p99 58 / max 111: not rare",
    "news": "web search 10:45: storm coverage (CTV, CJWE) is forecast/statement only; no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualifies at 10:41",
+  "verdict": "nothing qualified at 10:41, 16:41 or 19:41",
   "watch_note": "At 16:41/19:41: gust >= 80, an ECCC warning for the City of Calgary, a snowfall top 10 for Dec 11, a traffic spike (>= 58) or confirmed news.",
   "evidence": "production/2026-12-11-MOMENT-watch/check-1041/",
-  "next_check": "19:41",
+  "next_check": null,
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261211/CYYC/",
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
@@ -10361,6 +10361,14 @@
     "news": "web search 16:45: no confirmed rare Calgary event today",
     "verdict": "nothing qualifies at 16:41",
     "evidence": "production/2026-12-11-MOMENT-watch/check-1641/"
+   },
+   {
+    "checked_at": "2026-12-11 19:41 Calgary (01:41 UTC Dec 12)",
+    "temp": "ECCC city page (ab-52) current conditions 01Z: -3.2 C, gust 36 km/h; SWOB 'today' folder for 20261211 no longer served (404 after UTC rollover). Day high 7.4 C / low -2.4 C as of 22Z: no top-5/bottom-5 for Dec 11.",
+    "alerts": "api.weather.gc.ca bbox: no alerts; city page warnings empty",
+    "traffic_incidents_today_so_far": "26 (from 07Z, latest 01:38 UTC) vs prior 365-day p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "evidence": "production/2026-12-11-MOMENT-watch/check-1941/"
    }
   ]
  },
