@@ -40,6 +40,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
+- [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · (scheduled, not published yet: Facebook Reel, Instagram Reel and YouTube Short 2026-12-13 12:30, Metricool 466463374 / 466463395 / 466463420; YouTube film 17:30, Metricool 466463655)
 
 ## Calgary Fun Facts
 
@@ -54,7 +55,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short 2026-12-13 11:00, Metricool 461656127)
 - [ ] 2026-12-10 · What Are the Giant Numbers on Signal Hill in Calgary? · (scheduled, not published yet: Facebook Reel 2026-12-10 18:30, Metricool 463207894; Instagram Reel 2026-12-10 18:30, Metricool 463207909; YouTube Short 2026-12-14 11:00, Metricool 463207943)
 - [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · YouTube: [Short](https://www.youtube.com/shorts/izYa4hMlt0w) · Facebook: [reel](https://facebook.com/reel/1410501750950752)
-- [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · (scheduled, not published yet: Facebook Reel, Instagram Reel and YouTube Short 2026-12-12 20:45, Metricool 465725869 / 465725879 / 465725892)
+- [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · YouTube: [Short](https://www.youtube.com/shorts/wKkFhZmZdTE) · Facebook: [reel](https://facebook.com/reel/1225084060083769) · Instagram: [reel](https://www.instagram.com/reel/Dg31kfszGZS/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -184,4 +185,4 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
-- [ ] 2026-12-12 · Flames Shut Out 4-0 in Philadelphia, Hitmen Win 4-0 · YouTube: Short (scheduled 19:45, not published yet) · Instagram: trial reel (scheduled 19:45, not published yet)
+- [ ] 2026-12-12 · Flames Shut Out 4-0 in Philadelphia, Hitmen Win 4-0 · YouTube: [Short](https://www.youtube.com/shorts/XRNYTztZ1r4) · Instagram: [trial reel](https://www.instagram.com/reel/Dg3urjzMBoD/)

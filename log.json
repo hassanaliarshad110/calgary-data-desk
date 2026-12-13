@@ -10971,12 +10971,16 @@
     "publish_at": "2026-12-12T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "first_comment": "https://calgaryinsight.ca/visit/after-dark/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg3urjzMBoD/",
+     "youtube": "https://www.youtube.com/shorts/XRNYTztZ1r4"
+    }
    }
   ],
   "package": "packages/2026-12-12-RIGHTNOW-same-score-opposite-nights.md",
   "production": "production/2026-12-12-RIGHTNOW-same-score-opposite-nights/",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-12",
@@ -11036,11 +11040,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-12T20:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4335560460349555442",
-    "note": "18:30 not allowed: Heroes of Calgary Part 2 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Separate posts because the Instagram caption has its own first line (0d)"
+    "note": "18:30 not allowed: Heroes of Calgary Part 2 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Separate posts because the Instagram caption has its own first line (0d)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1225084060083769"
+    }
    },
    {
     "metricool_id": 465725879,
@@ -11049,10 +11056,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-12T20:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1663363536407904295"
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1663363536407904295",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg31kfszGZS/"
+    }
    },
    {
     "metricool_id": 465725892,
@@ -11061,10 +11071,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-12T20:45 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4152788291117301689",
-    "note": "24 h YouTube window around Dec 12 20:45 = 5 (<= 8)"
+    "note": "24 h YouTube window around Dec 12 20:45 = 5 (<= 8)",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/wKkFhZmZdTE"
+    }
    }
   ]
  },
@@ -11200,6 +11213,103 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=13&timeframe=2&submit=Download+Data"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Road Around Calgary Took a Lifetime to Close (Stoney Trail and Tsuut'ina Trail) (Calgary Insight Origins)",
+  "topic_used": "How Calgary's ring road closed: 1952 bypass idea west of the Glenmore Reservoir, stretches opened 1997-2023, the 2009 and 2013 Tsuut'ina Nation votes and the land agreement, Tsuut'ina Trail, final west piece Dec 19, 2023 (101 km)",
+  "changed_from_calendar": "Kept the calendar topic; the research shows about seventy years (1952 to 2023), not fifty, so the story follows the sources.",
+  "central_figure": "1952 bypass idea → Dec 19, 2023 loop closed; 101 km (Government of Alberta)",
+  "sources": [
+   "https://www.alberta.ca/calgary-ring-road",
+   "https://en.wikipedia.org/wiki/Stoney_Trail",
+   "https://globalnews.ca/news/10177482/calgary-ring-road-opens-months-ahead-of-schedule",
+   "https://globalnews.ca/news/924750/its-a-yes-for-the-ring-road-in-southwest-calgary/",
+   "https://calgary.ctvnews.ca/tsuu-t-ina-members-approve-ring-road-plan-1.1512844",
+   "https://www.cbc.ca/1.848388",
+   "https://www.canada.ca/en/news/archive/2013/10/harper-government-congratulates-tsuu-t-ina-first-nation.html"
+  ],
+  "length_s": {
+   "short": 58.9,
+   "youtube": 71.1
+  },
+  "video_path": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-FLAGSHIP/stoney-trail-ring-road-short.mp4",
+   "youtube": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-FLAGSHIP/stoney-trail-ring-road-youtube.mp4",
+   "thumb": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-FLAGSHIP/stoney-trail-ring-road-thumb.jpg",
+   "thumb_yt": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-FLAGSHIP/stoney-trail-ring-road-thumb-yt.jpg"
+  },
+  "identity": "storyteller (lead) + explainer counter + civic document card/vote stamps",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 21,
+   "verdict": "APPROVED"
+  },
+  "asr": {
+   "mean_acc": 0.968,
+   "lines": 14
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "wide: map label partly behind the 2013 card for ~3 s"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 466463374,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5968015104518278404",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-13T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 466463395,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3153539012508929133",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-13T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 466463420,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6186262409849978516",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-13T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 466463655,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3833884676181111459",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-13T17:30 America/Edmonton",
+    "status": "scheduled"
+   }
   ]
  }
 ]
