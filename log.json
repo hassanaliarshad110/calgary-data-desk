@@ -11067,5 +11067,109 @@
     "note": "24 h YouTube window around Dec 12 20:45 = 5 (<= 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1904: for its size, Calgary \"leads the entire North-West\" in building",
+  "topic_used": "Daily Edmonton Bulletin, Tue Dec 13, 1904, p. 5, 'Calgary's Building Record' (credited 'Herald:'): 'One million and a quarter, is the record of building operations in Calgary for the present year … That next year will even exceed these figures, is said to be probable … Proportionately, it compares favorably with Winnipeg, and leads the entire North-West.' Background: Alberta became a province Sept 1, 1905 (alberta.ca, Provincial Archives of Alberta; District of Alberta, NWT, Wikipedia). Today beat: Calgary building permits $7.4 billion in 2025 (Alberta Regional Dashboard).",
+  "changed_from_calendar": null,
+  "paper": "Daily Edmonton Bulletin (Edmonton, Alta., daily), Vol. 2 No. 289",
+  "page": 5,
+  "year": 1904,
+  "issue_date": "1904-12-13",
+  "archive_id": "EDE_1904121301",
+  "scan_shown": "real page images: page-1 nameplate 'Daily Edmonton Bulletin' with the date line 'EDMONTON, ALBERTA, TUESDAY, DECEMBER 13th, 1904.' and the page-5 item only (heading to 'leads the entire North-West.'); neighbouring columns and the next item never on screen",
+  "central_figure": "'One million and a quarter' (the paper's figure for Calgary building in 1904); $7.4 billion building permits 2025",
+  "sources": [
+   "https://archive.org/details/EDE_1904121301",
+   "https://archive.org/metadata/EDE_1904121301",
+   "https://archive.org/download/EDE_1904121301/page/n4.jpg",
+   "https://archive.org/download/EDE_1904121301/page/n0.jpg",
+   "https://archive.org/download/EDE_1904121301/EDE_1904121301_djvu.txt",
+   "https://www.alberta.ca/albertaday",
+   "https://www.provincialarchives.alberta.ca/node/36",
+   "https://en.wikipedia.org/wiki/District_of_Alberta",
+   "https://regionaldashboard.alberta.ca/region/calgary/value-of-building-permits/",
+   "https://calgaryinsight.ca/?view=growth"
+  ],
+  "package": "packages/2026-12-13-HISTORY-1904-building-record.md",
+  "production": "production/2026-12-13-HISTORY-1904-building-record/",
+  "identity": "storyteller (sepia film, torn clippings, highlighted scan)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-13-HISTORY.md",
+   "note": "R1 (audits/2026-12-13-HISTORY-round1.md) NOT APPROVED: hook dropped 'Proportionately' and credited the Herald item to the Bulletin -> 'For its size, Calgary \"leads the entire North-West\"' + 'in building · a Herald item reprinted in Edmonton'; line 2 now attributed ('By the paper's count…', counter labelled THE PAPER'S FIGURE); line 3 'The item said'; caption 'every year' cut. R2 APPROVED (13 claims pass, no flags)."
+  },
+  "stories_dropped": [
+   "1900, 1902, 1903 (and 1907, 1911, 1913, 1916): years used in the last 7 days",
+   "1901 Edmonton Bulletin Dec 13: Calgary 'best and most central market for purebred cattle in the west' (cattle/ranching on Facebook within 30 days: Nov 18 Origins Ep 2 Ranch Era; PLAYBOOK 0d rule 3); Fernie depot of Calgary stone (thin); coroner item (excluded)",
+   "1905 Daily Edmonton Bulletin Dec 13: a touring concert's Calgary review (thin)",
+   "1906 Edmonton Daily Bulletin Dec 13: Albertan editorial on a publicity commissioner (thin); stock-judging champions to Calgary's spring show (backup 3)",
+   "1908 Edmonton Daily Bulletin Dec 14 (Dec 13 a Sunday): settlers rush for new townships in the Calgary district (backup 1; poor OCR); boxing (excluded)",
+   "1909 Edmonton Daily Bulletin Dec 13: a planned Christmas Day Edmonton-Calgary hockey match (thin)",
+   "1910 Edmonton Capital/Daily Bulletin Dec 13: Calgary mayoralty result (another election story); registry-office land value (thin); legislature arguments (partisan)",
+   "1912 Edmonton Daily Bulletin and weeklies Dec 13: boxing benefit (excluded), scores, ads"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin Dec 14, 1908: settlers rush for townships in the Calgary district",
+   "Edmonton Bulletin Dec 13, 1901: Calgary the West's best market for purebred cattle",
+   "Edmonton Daily Bulletin Dec 13, 1906: stock-judging champions invited to Calgary"
+  ],
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.979,
+   "lines_checked": 8,
+   "pauses_closed": [
+    6
+   ],
+   "note": "line 6 pause closed between 'Calgary' and 'topped' (0.34 s -> 0.06); checked: no silence >=0.12 s at -38 dB in v_6.wav; Edmonton heard as 'Edmonton', Winnipeg as 'Winnipeg'; line 1/6 ASR misses are digit formatting ('122', '$7 billion')"
+  },
+  "length_s": 44.7,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-HISTORY-1904-building-record/calgary-on-this-day-2026-12-13.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-HISTORY-1904-building-record/calgary-on-this-day-2026-12-13-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-13-HISTORY-1904-building-record/hook_frames.jpg (0/0.5/1/1.5/2.5 s)",
+   "final": "production/2026-12-13-HISTORY-1904-building-record/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -4.6 dBFS",
+   "size_mb": 6.6,
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 466227443,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4188514501492754289",
+    "providers": [
+     "instagram-reel",
+     "facebook-reel"
+    ],
+    "publish_at": "2026-12-13T11:00",
+    "status": "scheduled",
+    "first_comment": "🔗 How Calgary is growing today: https://calgaryinsight.ca/?view=growth&utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+    "note": "11:00 slot kept; a YouTube-only Short (Metricool 461656127, made Dec 9) is also at 11:00 on a different network; other posts today 09:00 and 18:00 (Facebook+Instagram)"
+   }
+  ],
+  "publish_at": "2026-12-13T11:00",
+  "status": "scheduled"
  }
 ]

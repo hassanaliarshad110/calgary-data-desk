@@ -1,0 +1,218 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    6
+   ],
+   "mean_acc": 0.979
+  }
+ },
+ "lexicon_entries": 96,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh four, Calgary's building boom made the news.",
+    "said": "On this day in nineteen oh four, Calgary's building boom made the news.",
+    "heard": "On this day in 1904, Calgary's building boom made the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.672,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-two years ago today, an Edmonton paper printed Calgary's building record.",
+    "said": "A hundred and twenty-two years ago today, an Edmuntn paper printed Calgary's building record.",
+    "heard": "122 years ago today, an Edmonton paper printed Calgary's building record.",
+    "acc": 0.933,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 6.464,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "By the paper's count, one and a quarter million dollars of building that year.",
+    "said": "By the paper's count, one and a quarter million dollars of building that year.",
+    "heard": "By the paper's count, one and a quarter million dollars of building that year.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.971,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The item said that, for its size, Calgary compared well with Winnipeg, and led the entire North-West.",
+    "said": "The item said that, for its size, Calgary compared well with Winnipeg, and led the entire North-West.",
+    "heard": "The item said that, for its size, Calgary compared well with Winnipeg and led the entire northwest.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.061,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "And it said next year would probably be even bigger.",
+    "said": "And it said next year would probably be even bigger.",
+    "heard": "and it said next year would probably be even bigger.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.328,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Alberta wasn't even a province yet. That came the next September.",
+    "said": "Alberta wasn't even a province yet. That came the next September.",
+    "heard": "Alberta wasn't even a province yet. That came the next September.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.823,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Last year, building permits in Calgary topped seven billion dollars.",
+    "said": "Last year, building permits in Calgary topped seven billion dollars.",
+    "heard": "Last year, building permits in Calgary topped $7 billion.",
+    "acc": 0.9,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.9
+     }
+    ],
+    "dur": 4.413,
+    "input_lufs": -23.1,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "topped",
+      "at": 2.41,
+      "was": 0.34,
+      "words": [
+       [
+        "calgary",
+        1.8,
+        2.3
+       ],
+       [
+        "topped",
+        2.3,
+        2.96
+       ],
+       [
+        "seven",
+        2.96,
+        3.46
+       ],
+       [
+        "billion",
+        3.46,
+        3.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Does Calgary still feel like one big building site? Yes or no?",
+    "said": "Does Calgary still feel like one big building site? Yes or no?",
+    "heard": "Does Calgary still feel like one big building site, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.157,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
