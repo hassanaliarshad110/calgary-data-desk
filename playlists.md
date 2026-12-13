@@ -40,7 +40,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
-- [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · (scheduled, not published yet: Facebook Reel, Instagram Reel and YouTube Short 2026-12-13 12:30, Metricool 466463374 / 466463395 / 466463420; YouTube film 17:30, Metricool 466463655)
+- [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: (scheduled 17:30, Metricool 466463655)
 
 ## Calgary Fun Facts
 
@@ -52,10 +52,11 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 - [ ] 2026-12-07 · Calgary Expo Started on Half a Floor · YouTube: [Short](https://www.youtube.com/shorts/OhRL8-GT_OU) · Facebook: [reel](https://facebook.com/reel/1854171012490926) · Instagram: [reel](https://www.instagram.com/reel/DgquXsVIP1Y/)
 - [ ] 2026-12-08 · This Calgary Museum Will Be Free Forever · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-08 18:30, Metricool 460094506; YouTube Short 2026-12-10 10:00, Metricool 460094517)
-- [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short 2026-12-13 11:00, Metricool 461656127)
+- [ ] 2026-12-09 · Your Tap Water Starts in the Rocky Mountains · (scheduled, not published yet: Facebook Reel 2026-12-09 18:30, Metricool 461656080; Instagram Reel 2026-12-09 18:30, Metricool 461656102; YouTube Short published 2026-12-13: [Short](https://www.youtube.com/shorts/42_4OAb3Fgs))
 - [ ] 2026-12-10 · What Are the Giant Numbers on Signal Hill in Calgary? · (scheduled, not published yet: Facebook Reel 2026-12-10 18:30, Metricool 463207894; Instagram Reel 2026-12-10 18:30, Metricool 463207909; YouTube Short 2026-12-14 11:00, Metricool 463207943)
-- [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · YouTube: [Short](https://www.youtube.com/shorts/izYa4hMlt0w) · Facebook: [reel](https://facebook.com/reel/1410501750950752)
+- [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · YouTube: [Short](https://www.youtube.com/shorts/izYa4hMlt0w) · Facebook: [reel](https://facebook.com/reel/1410501750950752) · Instagram: [reel](https://www.instagram.com/reel/Dg1QwGKI_Jf/)
 - [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · YouTube: [Short](https://www.youtube.com/shorts/wKkFhZmZdTE) · Facebook: [reel](https://facebook.com/reel/1225084060083769) · Instagram: [reel](https://www.instagram.com/reel/Dg31kfszGZS/)
+- [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -145,7 +146,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 - [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · Facebook: [reel](https://facebook.com/reel/1015105907824551)
 - [ ] 2026-12-12 · On this day in Calgary, 1916: Calgary voted down daylight saving time · Facebook: [reel](https://facebook.com/reel/1472197664412048)
-- [ ] 2026-12-13 · On this day in Calgary, 1904: for its size, Calgary "leads the entire North-West" in building · (scheduled, not published yet: Facebook Reel + Instagram Reel 2026-12-13 11:00, Metricool 466227443)
+- [ ] 2026-12-13 · On this day in Calgary, 1904: for its size, Calgary "leads the entire North-West" in building · Facebook: [reel](https://facebook.com/reel/2794694564280485) · Instagram: [reel](https://www.instagram.com/reel/Dg5Yc5nML6P/)
 - [ ] 2026-12-10 · On this day in Calgary, 1913: a woman beat the school board's own chairman by 1,000 votes · Facebook: [reel](https://facebook.com/reel/1733239351799444) · Instagram: [reel](https://www.instagram.com/reel/DgxpY5eKvfP/)
 - [ ] 2026-12-09 · On this day in Calgary, 1911: a Calgary neighbourhood team took on Liverpool's reserves in England · Facebook: [reel](https://facebook.com/reel/977431198559453) · Instagram: [reel](https://www.instagram.com/reel/DgvFV5EI1Mg/)
 - [ ] 2026-12-08 · On this day in Calgary, 1903: the paper reported the city's next mayor had won without a single vote · (scheduled, not published yet: moved to 17:30, Metricool 459600380)

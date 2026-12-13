@@ -9853,7 +9853,8 @@
      "facebook": "https://facebook.com/reel/1733239351799444",
      "instagram": "https://www.instagram.com/reel/DgxpY5eKvfP/"
     },
-    "confirmed_by": "2026-12-10 PM run"
+    "confirmed_by": "2026-12-10 PM run",
+    "confirmed": "2026-12-13 (PM run)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. The only other post at 11:00 today is a YouTube-only deferred budget Short (no Instagram/Facebook), the same arrangement as Dec 8; Instagram/Facebook posts today: 10:00 (Origins Part 2, Instagram)."
@@ -10317,7 +10318,8 @@
      "facebook": "https://facebook.com/reel/1015105907824551",
      "instagram": "https://www.instagram.com/reel/Dg0O5y4Bk4Y/"
     },
-    "confirmed_by": "2026-12-11 CIVIC run (getScheduledPosts 13:13)"
+    "confirmed_by": "2026-12-11 CIVIC run (getScheduledPosts 13:13)",
+    "confirmed": "2026-12-13 (PM run)"
    }
   ],
   "posting_note": "Scheduled at the 11:00 series slot. Other posts today: 09:00 (Facebook), 10:00 (Instagram/YouTube), 16:00 (YouTube), 18:00 (Facebook/Instagram): 11:00 is 60+ minutes from each."
@@ -10504,7 +10506,8 @@
      "instagram": "https://www.instagram.com/reel/Dg0pmvABpt1/",
      "youtube": "https://www.youtube.com/shorts/ZS2k57Qm35I"
     },
-    "confirmed_by": "2026-12-11 PM run (getScheduledPosts)"
+    "confirmed_by": "2026-12-11 PM run (getScheduledPosts)",
+    "confirmed": "2026-12-13 (PM run)"
    }
   ]
  },
@@ -10585,7 +10588,8 @@
      "instagram": "https://www.instagram.com/reel/Dg1J4mFh850/",
      "youtube": "https://www.youtube.com/shorts/5bO28tHdfEc"
     },
-    "confirmed_by": "2026-12-12 RIGHTNOW run"
+    "confirmed_by": "2026-12-12 RIGHTNOW run",
+    "confirmed": "2026-12-13 (PM run)"
    }
   ]
  },
@@ -10667,7 +10671,11 @@
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7739322023280330063",
     "note": "18:30 not allowed: Heroes of Calgary Part 1 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Facebook-only post because the Instagram caption has its own first line (0d)",
-    "publicUrl": "https://facebook.com/reel/1410501750950752"
+    "publicUrl": "https://facebook.com/reel/1410501750950752",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1410501750950752"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 464663342,
@@ -10680,7 +10688,11 @@
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7592877721425038282",
-    "publicUrl": "https://www.instagram.com/reel/Dg1QwGKI_Jf/"
+    "publicUrl": "https://www.instagram.com/reel/Dg1QwGKI_Jf/",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg1QwGKI_Jf/"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 464663353,
@@ -10694,7 +10706,11 @@
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6574823515723287354",
     "note": "Dec 11 already has 4 YouTube uploads (10:00, 15:00, 16:00, 19:45). Dec 12 had 10:00 Origins Part 4 scheduled plus the expected 15:00 YouTube long video and 19:45 Right Now = 3, so 11:00 is the 4th; 24 h window around Dec 12 11:00 = 5 (<= 8)",
-    "publicUrl": "https://www.youtube.com/shorts/izYa4hMlt0w"
+    "publicUrl": "https://www.youtube.com/shorts/izYa4hMlt0w",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/izYa4hMlt0w"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    }
   ]
  },
@@ -10799,7 +10815,8 @@
     "publicUrls": {
      "facebook": "https://facebook.com/reel/1472197664412048",
      "instagram": "https://www.instagram.com/reel/Dg2zSZEhnO7/"
-    }
+    },
+    "confirmed": "2026-12-13 (PM run)"
    }
   ],
   "publish_at": "2026-12-12T11:00"
@@ -10975,7 +10992,8 @@
     "publicUrls": {
      "instagram": "https://www.instagram.com/reel/Dg3urjzMBoD/",
      "youtube": "https://www.youtube.com/shorts/XRNYTztZ1r4"
-    }
+    },
+    "confirmed": "2026-12-13 (PM run)"
    }
   ],
   "package": "packages/2026-12-12-RIGHTNOW-same-score-opposite-nights.md",
@@ -11047,7 +11065,8 @@
     "note": "18:30 not allowed: Heroes of Calgary Part 2 at 18:00 and Right Now at 19:45 (60-min rule); earliest allowed 20:45. Separate posts because the Instagram caption has its own first line (0d)",
     "publicUrls": {
      "facebook": "https://facebook.com/reel/1225084060083769"
-    }
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 465725879,
@@ -11062,7 +11081,8 @@
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1663363536407904295",
     "publicUrls": {
      "instagram": "https://www.instagram.com/reel/Dg31kfszGZS/"
-    }
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 465725892,
@@ -11077,7 +11097,8 @@
     "note": "24 h YouTube window around Dec 12 20:45 = 5 (<= 8)",
     "publicUrls": {
      "youtube": "https://www.youtube.com/shorts/wKkFhZmZdTE"
-    }
+    },
+    "confirmed": "2026-12-13 (PM run)"
    }
   ]
  },
@@ -11177,9 +11198,14 @@
      "facebook-reel"
     ],
     "publish_at": "2026-12-13T11:00",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "first_comment": "🔗 How Calgary is growing today: https://calgaryinsight.ca/?view=growth&utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
-    "note": "11:00 slot kept; a YouTube-only Short (Metricool 461656127, made Dec 9) is also at 11:00 on a different network; other posts today 09:00 and 18:00 (Facebook+Instagram)"
+    "note": "11:00 slot kept; a YouTube-only Short (Metricool 461656127, made Dec 9) is also at 11:00 on a different network; other posts today 09:00 and 18:00 (Facebook+Instagram)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2794694564280485",
+     "instagram": "https://www.instagram.com/reel/Dg5Yc5nML6P/"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    }
   ],
   "publish_at": "2026-12-13T11:00",
@@ -11293,7 +11319,11 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-13T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1718773856584206"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 466463395,
@@ -11302,7 +11332,11 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-13T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg5h71YTVcG/"
+    },
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 466463420,
@@ -11311,7 +11345,9 @@
      "youtube short"
     ],
     "publish_at": "2026-12-13T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "ERROR",
+    "detailedStatus": "The request metadata specifies an invalid or empty video title.",
+    "confirmed": "2026-12-13 (PM run)"
    },
    {
     "metricool_id": 466463655,
@@ -11413,5 +11449,77 @@
   ],
   "publish_at": "2026-12-13T19:45",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary neighbourhood was once called American Hill (Mount Royal)",
+  "topic_used": "Upper Mount Royal was informally called 'American Hill' (most first settlers were Americans); Canadian residents objected; the CPR (J. Lonsdale Doupe) named it Mount Royal in the 1910 plan, after the Montreal community/district where former CPR president William Van Horne lived; Van Horne was born in Chelsea, Illinois (1843)",
+  "changed_from_calendar": "Calendar row 'Stampede pancake breakfasts' fails 0b.7b (no twist); its note's Lake Bonavista swap was already posted Dec 3. Replacement from 0d rule 2 replicate list ('what it used to be': Chinook Centre drive-in, Lake Bonavista prairie, Lougheed House): a neighbourhood everyone knows with a hidden former name and an ironic twist.",
+  "repeat_check": "No Mount Royal story in log.json; neighbourhood-name stories Mission (Dec 1) and Bridgeland (Nov 30) are outside the 7-day window; today's other posts: ring-road flagship, 1904 On This Day, bird count; tomorrow PM Weaselhead (nature).",
+  "facebook_topic_test": "PASS: Mount Royal is a neighbourhood most Calgarians know; one-sentence twist",
+  "central_figure": "Name given in the 1910 plan (City of Calgary heritage report); Van Horne CPR president 1888-1899 (DCB), born in Illinois (The Canadian Encyclopedia)",
+  "sources": [
+   "https://mrca.ca/?p=63",
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-resources/calgary-mount-royal-garden-part1.pdf",
+   "https://www.creb.com/News/CREBNow/2020/June/my_neighbourhood_mount_royal/",
+   "https://www.biographi.ca/en/bio/van_horne_william_cornelius_14E.html",
+   "https://www.mhs.mb.ca/docs/people/vanhorne_wc.shtml",
+   "https://thecanadianencyclopedia.ca/en/article/sir-william-cornelius-van-horne"
+  ],
+  "length_s": 23.58,
+  "video_path": "studio-videos/2026-12-13-PM/mount-royal-american-hill.mp4",
+  "thumbnail": "studio-videos/2026-12-13-PM/mount-royal-american-hill-thumb.jpg",
+  "package": "packages/2026-12-13-PM-mount-royal-american-hill.md",
+  "production": "production/2026-12-13-PM/",
+  "identity": "Data Explainer lead + Civic real map (Upper Mount Royal lit) + Storyteller drawn hillside plate with street-sign flip",
+  "link": "https://calgaryinsight.ca/communities/upper-mount-royal/?utm_campaign=mount-royal-american-hill (HTTP 200 by curl)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-13-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "mean_acc": 0.974,
+   "lines_checked": 6,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "note": "lines_used.json matched; first take heard 'Royal' as 'Rile' (one syllable) -> added Royal (ɹˈɔɪjəl) to probe/lexicon.json and PRONUNCIATION.md, re-voiced; Horne heard as 'Horn' (correct, homophone)"
+  },
+  "qc": {
+   "stills": "pass after fixes (hook gold highlight, map label moved above caption band, Van Horne name split to 110/120 px and moved clear of the header, sign kept in frame on the S3 pan)",
+   "final": "pass: map moving with hook text from frame 0 (0/0.5/1/1.5 s), full frame every scene, no end card, -14.5 LUFS, 3.3 MB, 23.6 s",
+   "scores": "items 1-11 all 2 except 4 (transitions) 1: header briefly overlaps the zoom transition into the question; no 0"
+  },
+  "posting_time_note": "18:30 slot not used: a Facebook+Instagram post was already scheduled at 18:00 (Part 3 of 4) and the flagship film at 17:30, so the section 7 fallback gave 20:45 (60+ min from 17:30, 18:00, 19:45).",
+  "posted": [
+   {
+    "metricool_id": 466864430,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6239767431659277900",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-13T20:45 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 466864448,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5632777943603789010",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-13T20:45 America/Edmonton",
+    "status": "scheduled"
+   }
+  ],
+  "status": "done"
  }
 ]

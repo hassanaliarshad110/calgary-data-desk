@@ -15,6 +15,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Written | Say it like | Note |
 | --- | --- | --- |
 | Acheson | ATCH-uh-sun | Assistant Commissioner Acheson Irvine; Kokoro said 'Aixson' (QC Nov 17, 2026) |
+| Royal (Mount Royal) | ROY-ul (two syllables) | Upper/Lower Mount Royal; listen-back heard 'Rile' on Dec 13, 2026; fixed in the voice list |
 | Altadore | AL-tuh-dor | Calgary community, said AL-tuh-dor |
 | Alyth | AY-lith | Alyth Yard, said AY-lith; default said AL-ith |
 | Atletico | at-LET-ih-koh | Atletico Ottawa (CPL club); Kokoro said 'atelrico', heard as 'Adel to Co' (QC Nov 23, 2026) |

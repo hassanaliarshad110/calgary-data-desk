@@ -1,0 +1,180 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.974
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary neighbourhood was once called American Hill.",
+    "said": "This Calgary neighbourhood was once called American Hill.",
+    "heard": "This Calgary neighborhood was once called American Hill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.841,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "neighbourhood",
+      "before": "was",
+      "at": 1.23,
+      "was": 0.27,
+      "words": [
+       [
+        "neighborhood",
+        0.58,
+        1.12
+       ],
+       [
+        "was",
+        1.12,
+        1.58
+       ],
+       [
+        "once",
+        1.58,
+        1.82
+       ],
+       [
+        "called",
+        1.82,
+        2.14
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Most of its first settlers were Americans.",
+    "said": "Most of its first settlers were Americans.",
+    "heard": "Most of its first settlers were Americans.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.219,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Canadian residents pushed back.",
+    "said": "Canadian residents pushed back.",
+    "heard": "Canadian residents pushed back.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.813,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "So the railway renamed it Mount Royal, after the Montreal community of its former president, William Van Horne.",
+    "said": "So the railway renamed it Mount Roiyal, after the Montreal community of its former president, William Van Horne.",
+    "heard": "So the railway renamed it Mount Royal, after the Montreal community of its former president, William Van Horn.",
+    "acc": 0.944,
+    "mismatches": [
+     "horne->horn"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.805,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The twist? Van Horne was born in the United States.",
+    "said": "The twist? Van Horne was born in the United States.",
+    "heard": "The Twist Van Horn was born in the United States",
+    "acc": 0.9,
+    "mismatches": [
+     "horne->horn"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 3.621,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Did you know this? Yes or no? Drop your thoughts below.",
+    "said": "Did you know this? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know this? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.341,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
