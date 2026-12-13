@@ -14,13 +14,5 @@
   "And the southwest piece, first pictured in nineteen fifty-two, took almost seventy years to open.",
   "Has the ring road changed how you get around?",
   "Yes or no? Drop your thoughts below."
- ],
- "_cfg": {
-  "voice": {
-   "v": "am_michael"
-  },
-  "speed": {
-   "v": 0.9
-  }
- }
+ ]
 }
