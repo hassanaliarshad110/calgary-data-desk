@@ -1,98 +1,539 @@
 [
 {
 "id": "h1",
-"text": "Aim straight at a far-off goal... and you'll probably fall short.",
+"text": "After a big defeat, everyone gives the same advice. Move on. Start fresh... somewhere new.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n1",
+"text": "Two men who knew defeat very well... would push back on that.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Everyone says: be realistic. Machiavelli, the great realist, says... aim higher.",
+"text": "One is Machiavelli. He lost his job, his republic... and spent weeks in a prison cell. And he wrote about the day Rome itself fell.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "In The Prince, he pictures an archer. The target is almost beyond his bow.",
+"text": "The other is Rumi. He told the story of a royal falcon that lost its way... and landed in a ruin full of owls.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "Aim right at it... and the arrow would drop short.",
+"text": "So after you fall... where do you go? Today... Mind versus Heart.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n5",
-"text": "So the clever archers, he writes...",
+"id": "c1a",
+"text": "Rome. Around three hundred and ninety B.C., by the traditional date. An army of Gauls is marching on the city.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1b",
+"text": "Machiavelli tells it in his Discourses on Livy, Book Two, chapter twenty-nine. And in his telling... Rome did everything wrong.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1c",
+"text": "No dictator was named, though Rome had often named one in a crisis. The army was weak. It barely reached the river Allia... about ten miles out.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1d",
+"text": "They pitched camp without a trench, without a fence. They spread their lines thin.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1e",
+"text": "And then... the Romans ran. As Livy and Machiavelli tell it, they fled before the enemy even attacked.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1f",
+"text": "Most escaped to the nearby town of Veii. The rest ran back to Rome... straight up the Capitol hill. No one even shut the city gates.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c1g",
+"text": "Machiavelli quotes Livy's verdict on the whole disaster.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q1",
-"text": "take aim much higher than the mark... to be able with the aid of so high an aim... to hit the mark they wish to reach.",
+"text": "So far does Fortune darken men's minds... when she would not have her ascendency gainsaid.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n6",
-"text": "The high aim isn't fantasy. It's how you hit the real target.",
+"id": "c1h",
+"text": "In a defeat like that, people don't just lose. They stop thinking clearly.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n7",
-"text": "In essence, he says: follow the greats... even if you never equal them, your work carries their trace.",
+"id": "c1i",
+"text": "You've seen it. Fail one exam... and suddenly you're not a studies person. Lose one big client... and the whole business is finished.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n8",
-"text": "New at work? Study someone two levels up... how they prepare, how they decide.",
+"id": "c1j",
+"text": "The defeat is real. The story you tell yourself right after it... is often fog.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n9",
-"text": "Their title can wait. Your work starts to look like theirs.",
+"id": "c2a",
+"text": "The Gauls took Rome. In Livy's account, they looted it and burned much of it. But one place held... the Capitol, the fortress on the hill.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n10",
-"text": "The detail people skip: his archer knows his bow's limits. That tells him how high to aim... not the clouds.",
+"id": "c2b",
+"text": "Machiavelli sees a pattern in this. Fortune, he says, wanted to humble Rome... but not to destroy it.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n11",
-"text": "This morning, pick one task. Decide what excellent looks like, not just done... and aim there.",
+"id": "q2",
+"text": "causing Camillus to be banished, but not put to death... suffering Rome to be taken, but not the Capitol.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n12",
-"text": "Whose work do you aim at? Comment below.",
+"id": "c2c",
+"text": "Camillus, the one man who could fix this, was in exile, in a town called Ardea. Out of the city... but alive.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
-"id": "n13",
-"text": "Follow Awaaz... and aim higher.",
+"id": "c2d",
+"text": "And the soldiers who fled to Veii became an army in waiting... for a commander the defeat never touched.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2e",
+"text": "In Livy's telling, Camillus gathers them and drives the Gauls out. Historians today think that ending was polished... but Rome did survive.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2f",
+"text": "Then, Livy says, came the real test. With the city in ruins, many Romans wanted to leave... and move everyone to Veii. Fresh walls. A clean start.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2g",
+"text": "Camillus said no. Rebuild here, on our own ground. He won the argument... and Rome remembered him as its second founder.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2h",
+"text": "That's the first lesson. After a defeat, find your Capitol... the thing that didn't fall. Then gather what scattered.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2j",
+"text": "And because nobody knows how their story ends... Machiavelli closes the chapter with a command.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q4",
+"text": "they must never lose heart... they have always room for hope, and ought never to abandon it, whatsoever befalls.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c2k",
+"text": "That isn't wishful thinking. It's strategy. You can't plan the ending... so you keep moving, even on untravelled paths, until the road opens.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3a",
+"text": "Machiavelli didn't just write about falling. He lived it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3b",
+"text": "In fifteen twelve, the Florentine republic he served collapsed. The Medici family took the city back... and he was thrown out of office.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3c",
+"text": "Months later, his name turned up on a list linked to a plot. He was falsely implicated, arrested and tortured. He denied everything... and after about three weeks, an amnesty freed him.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3d",
+"text": "He went to a small farm outside Florence. No office. No influence. Just time.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3e",
+"text": "And there, he wrote The Prince. He addressed it to a Medici... the family that had just beaten him.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3f",
+"text": "In the dedication, he doesn't hide his fall. He asks the young ruler to look down, and see...",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q5a",
+"text": "how unmeritedly I suffer a great and continued malignity of fortune.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3g",
+"text": "Earlier in the same letter, he turns his low position into an advantage, with an image from painting.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q5",
+"text": "just as those who draw landscapes place themselves below in the plain... to contemplate the nature of the mountains.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3h",
+"text": "From down on the plain, you see the mountain's whole shape. From the top, you can't.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3i",
+"text": "Defeat put Machiavelli on the plain... and he used the view. He wrote a book still read five centuries later.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3j",
+"text": "It was no clean comeback. Only in fifteen twenty did the Medici give him real work, writing Florence's history. Small... but he was back.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c3k",
+"text": "Picture a café that closes after two years. The owner can call it failure... or sit on the plain and see the whole shape. Rent. Location. Cash.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4a",
+"text": "Now go back about two and a half centuries, to Konya... and to Rumi's Masnavi.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4b",
+"text": "In Book Two, a king's falcon, whose place is on the king's arm... loses the way.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4c",
+"text": "Rumi says Fate threw dust in its eyes. It falls into a wilderness... and lands in a ruin full of owls.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4d",
+"text": "The owls panic. They attack it and tear at its feathers. Their cry, in Rumi's words... the falcon has come to seize our dwelling place!",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4f",
+"text": "The falcon answers...",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q6",
+"text": "I am not settling here. I am going home.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4g",
+"text": "And then comes the line that, for me, holds the whole story.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q7",
+"text": "This ruin is a thriving abode in your eyes... for me, however, the King's fore-arm is the place whither one returns.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4h",
+"text": "A falconer's arm is where a falcon belongs. For Rumi, the king stands for the source the soul came from... and the falcon is us.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4i",
+"text": "After a defeat, you meet owls. People at peace with the ruin... and a few voices in your own head.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4j",
+"text": "They say... this is who you are now. You're no king's bird. Don't get ideas.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4k",
+"text": "Rumi's falcon doesn't fight them for the ruin. It doesn't need to win there. It remembers where it belongs... and tells them, I am going home.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4l",
+"text": "In Book One, Rumi puts the same idea as plain advice.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q8",
+"text": "Go not to the neighbourhood of despair: there are hopes. Go not in the direction of darkness: there are suns.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c4m",
+"text": "Despair, for Rumi, is a neighbourhood. You can move in. Or you can walk out.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5a",
+"text": "Side by side, notice... both stories begin with blindness. Fortune darkens minds. Fate throws dust in the eyes.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5b",
+"text": "Machiavelli's chapter says: after a fall, expect fog. Find what still stands. Gather what scattered. Never lose heart. And Rome's own story adds... rebuild on your own ground.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5c",
+"text": "Rumi says: after a fall, remember who you are. Don't let the owls, or the ruin, tell you where you belong.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5d",
+"text": "And here is what surprised me. Both stories refuse the same thing... the easy shelter.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5e",
+"text": "For Camillus, it was Veii. Fresh walls, no memories. For the falcon, it was the ruin... a home that only fits owls.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5f",
+"text": "My take? The heart has to go first. It's the part that says, I'm not settling here. Without it... the mind won't even bother to plan.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c5g",
+"text": "But a heart alone just flies off. The mind decides where the first brick goes.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6a",
+"text": "So here's one move... for tonight.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6b",
+"text": "Take your most recent defeat. On paper, write two lines.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6c",
+"text": "Line one... what still stands. One thing this defeat did not take. A skill. A person. What you learned. That's your Capitol.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6d",
+"text": "Line two... one brick. One small step on the same ground, in the next twenty-four hours. Send the email. Book the retake.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6e",
+"text": "Then close the notebook. You're not settling in the ruin.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6f",
+"text": "Tell me in one word, below. After your last defeat... what was still standing?",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "c6g",
+"text": "If this helped... follow Awaaz.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sH",
+"text": "A royal falcon fell into a ruin full of owls... and they attacked it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sA",
+"text": "In Rumi's Masnavi, Book Two, a king's falcon loses its way.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sC",
+"text": "The owls attack it. They're sure it came to steal their home.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sB",
+"text": "Then it gives its reason.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sT",
+"text": "After a fall, the ruin starts to feel normal. Even the owls in your own head say... you were never meant for more.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sD",
+"text": "So today, write one line. Where do I actually belong? Then take one step toward it.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "sF",
+"text": "What ruin are you leaving? Tell me below... and follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
