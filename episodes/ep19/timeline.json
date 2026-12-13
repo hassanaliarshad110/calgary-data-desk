@@ -1,0 +1,356 @@
+{
+ "scenes": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "dur": 5.096
+  },
+  {
+   "id": "why",
+   "start": 5.096,
+   "dur": 14.075
+  },
+  {
+   "id": "gag",
+   "start": 19.171,
+   "dur": 15.407
+  },
+  {
+   "id": "power",
+   "start": 34.578,
+   "dur": 7.827
+  },
+  {
+   "id": "rescue",
+   "start": 42.406,
+   "dur": 45.081
+  },
+  {
+   "id": "secret",
+   "start": 87.487,
+   "dur": 10.32
+  },
+  {
+   "id": "school",
+   "start": 97.806,
+   "dur": 10.917
+  },
+  {
+   "id": "cliff",
+   "start": 108.723,
+   "dur": 3.973
+  },
+  {
+   "id": "endcard",
+   "start": 112.696,
+   "dur": 14.924
+  }
+ ],
+ "lines": {
+  "q0": {
+   "scene": "cold",
+   "s": 0.25,
+   "d": 1.519,
+   "abs": 0.25,
+   "sp": "QASIM",
+   "txt": "Meri copy!|Bakri le gayi!"
+  },
+  "k0": {
+   "scene": "cold",
+   "s": 1.969,
+   "d": 1.995,
+   "abs": 1.969,
+   "sp": "SAKINA",
+   "txt": "Arre! Usmein to|tera homework hai!"
+  },
+  "g1": {
+   "scene": "cold",
+   "s": 4.114,
+   "d": 0.683,
+   "abs": 4.114,
+   "sp": "",
+   "txt": "MEHHH!"
+  },
+  "q1": {
+   "scene": "why",
+   "s": 0.1,
+   "d": 2.187,
+   "abs": 5.196,
+   "sp": "QASIM",
+   "txt": "Kal Zahra Miss ko|homework dikhana hai!"
+  },
+  "d1": {
+   "scene": "why",
+   "s": 2.637,
+   "d": 2.719,
+   "abs": 7.733,
+   "sp": "DHARMENDER",
+   "txt": "Arre! Bakri matkon ke|thele par chadh gayi!"
+  },
+  "a1": {
+   "scene": "why",
+   "s": 5.705,
+   "d": 2.688,
+   "abs": 10.802,
+   "sp": "MAMA",
+   "txt": "Haaye! Thela neeche|bachchon ki taraf ludhak raha hai!"
+  },
+  "b1": {
+   "scene": "why",
+   "s": 8.694,
+   "d": 2.078,
+   "abs": 13.79,
+   "sp": "BASIM",
+   "txt": "Thela neeche aa raha hai!|Bhaago!"
+  },
+  "bb1": {
+   "scene": "why",
+   "s": 11.072,
+   "d": 1.403,
+   "abs": 16.168,
+   "sp": "BABA",
+   "txt": "Main thela|pakadta hoon!"
+  },
+  "qs": {
+   "scene": "gag",
+   "s": 0.2,
+   "d": 1.276,
+   "abs": 19.371,
+   "sp": "QASIM",
+   "txt": "Mama! Suusuu aayi hai!"
+  },
+  "pf": {
+   "scene": "gag",
+   "s": 1.676,
+   "d": 1.736,
+   "abs": 20.847,
+   "sp": "MAMA",
+   "txt": "Phir se?! Abhi to gaye the!"
+  },
+  "a2": {
+   "scene": "gag",
+   "s": 3.611,
+   "d": 2.526,
+   "abs": 22.783,
+   "sp": "MAMA",
+   "txt": "Abhi?! Haath pakdo,|bahar bilkul nahi jaana!"
+  },
+  "k1": {
+   "scene": "gag",
+   "s": 6.538,
+   "d": 3.759,
+   "abs": 25.709,
+   "sp": "SAKINA",
+   "txt": "Mamaaa... mujhe bakri se|dar lag raha haiii... godi mein uthaooo..."
+  },
+  "a4": {
+   "scene": "gag",
+   "s": 10.697,
+   "d": 2.238,
+   "abs": 29.869,
+   "sp": "MAMA",
+   "txt": "Achha achha, ro mat!|Aao, godi mein aao!"
+  },
+  "jj": {
+   "scene": "gag",
+   "s": 13.335,
+   "d": 0.972,
+   "abs": 32.506,
+   "sp": "SAKINA",
+   "txt": "Jaa jaldi!"
+  },
+  "n2": {
+   "scene": "power",
+   "s": 0.6,
+   "d": 3.628,
+   "abs": 35.178,
+   "sp": "NARR",
+   "txt": "Sirf Sakina jaanti hai...|har flush ke saath Qasim ban jata hai..."
+  },
+  "qp": {
+   "scene": "power",
+   "s": 5.028,
+   "d": 1.599,
+   "abs": 39.606,
+   "sp": "QASIM",
+   "txt": "SUUU-SUUU-MAN!"
+  },
+  "b2": {
+   "scene": "rescue",
+   "s": 1.0,
+   "d": 1.896,
+   "abs": 43.406,
+   "sp": "BASIM",
+   "txt": "Thela ruk nahi raha!|Bachaooo!"
+  },
+  "q2": {
+   "scene": "rescue",
+   "s": 7.0,
+   "d": 1.223,
+   "abs": 49.406,
+   "sp": "QASIM",
+   "txt": "Ruk ja, thele!|Bas!"
+  },
+  "g2": {
+   "scene": "rescue",
+   "s": 10.6,
+   "d": 0.671,
+   "abs": 53.006,
+   "sp": "",
+   "txt": "MEHHH!"
+  },
+  "d2": {
+   "scene": "rescue",
+   "s": 14.6,
+   "d": 2.515,
+   "abs": 57.006,
+   "sp": "DHARMENDER",
+   "txt": "Matke gir rahe hain!|Bachchon ke upar!"
+  },
+  "q4": {
+   "scene": "rescue",
+   "s": 19.4,
+   "d": 0.744,
+   "abs": 61.806,
+   "sp": "QASIM",
+   "txt": "Pakad liya!"
+  },
+  "q5": {
+   "scene": "rescue",
+   "s": 21.6,
+   "d": 1.997,
+   "abs": 64.006,
+   "sp": "QASIM",
+   "txt": "Ek, do, teen...|saare matke pakad liye!"
+  },
+  "q8": {
+   "scene": "rescue",
+   "s": 28.6,
+   "d": 2.421,
+   "abs": 71.006,
+   "sp": "QASIM",
+   "txt": "Lo bakri rani, ghaas khao...|copy nahi!"
+  },
+  "g3": {
+   "scene": "rescue",
+   "s": 32.4,
+   "d": 0.665,
+   "abs": 74.806,
+   "sp": "",
+   "txt": "MEHHH!"
+  },
+  "og": {
+   "scene": "rescue",
+   "s": 33.8,
+   "d": 4.622,
+   "abs": 76.206,
+   "sp": "OFFICER GILL",
+   "txt": "Bakri ko rassi se baandho,|aur thele ke pahiye ke neeche patthar lagao!"
+  },
+  "q3": {
+   "scene": "rescue",
+   "s": 39.0,
+   "d": 2.051,
+   "abs": 81.406,
+   "sp": "QASIM",
+   "txt": "Janwaron ko pyaar se|sambhalo, dost!"
+  },
+  "b4": {
+   "scene": "rescue",
+   "s": 41.6,
+   "d": 1.281,
+   "abs": 84.006,
+   "sp": "BASIM",
+   "txt": "Shukriya, superhero!"
+  },
+  "a5": {
+   "scene": "secret",
+   "s": 0.4,
+   "d": 1.615,
+   "abs": 87.887,
+   "sp": "MAMA",
+   "txt": "Qasim!|Kahan the tum?"
+  },
+  "kn": {
+   "scene": "secret",
+   "s": 2.415,
+   "d": 1.102,
+   "abs": 89.902,
+   "sp": "QASIM",
+   "txt": "Kuch nahi Mama!"
+  },
+  "bb2": {
+   "scene": "secret",
+   "s": 3.917,
+   "d": 3.896,
+   "abs": 91.404,
+   "sp": "BABA",
+   "txt": "Maine dekha... ek superhero|hawa mein matke pakad raha tha!"
+  },
+  "q6": {
+   "scene": "secret",
+   "s": 8.113,
+   "d": 1.707,
+   "abs": 95.6,
+   "sp": "QASIM",
+   "txt": "Achha?|Mujhe to suusuu aayi thi!"
+  },
+  "z1": {
+   "scene": "school",
+   "s": 0.3,
+   "d": 1.94,
+   "abs": 98.106,
+   "sp": "ZAHRA MISS",
+   "txt": "Qasim,|homework kahan hai?"
+  },
+  "q7": {
+   "scene": "school",
+   "s": 2.54,
+   "d": 1.204,
+   "abs": 100.347,
+   "sp": "QASIM",
+   "txt": "Miss...|bakri kha gayi!"
+  },
+  "z2": {
+   "scene": "school",
+   "s": 4.044,
+   "d": 2.079,
+   "abs": 101.851,
+   "sp": "ZAHRA MISS",
+   "txt": "Bahane mat banao,|Qasim!"
+  },
+  "g4": {
+   "scene": "school",
+   "s": 6.723,
+   "d": 0.682,
+   "abs": 104.53,
+   "sp": "",
+   "txt": "MEHHH!"
+  },
+  "z3": {
+   "scene": "school",
+   "s": 7.706,
+   "d": 1.911,
+   "abs": 105.512,
+   "sp": "ZAHRA MISS",
+   "txt": "Achha...|sach mein bakri!"
+  },
+  "x2": {
+   "scene": "cliff",
+   "s": 0.4,
+   "d": 1.973,
+   "abs": 109.123,
+   "sp": "DHARMENDER",
+   "txt": "Dada Abu!|Aage gaddha!"
+  },
+  "n3": {
+   "scene": "endcard",
+   "s": 0.8,
+   "d": 6.524,
+   "abs": 113.496,
+   "sp": "NARR",
+   "txt": "Bachcho, janwaron ko|pyaar se sambhalo,|aur apni cheezein sambhal ke rakho!~Video achhi lagi to|LIKE aur SUBSCRIBE karo!"
+  }
+ },
+ "total": 127.62
+}

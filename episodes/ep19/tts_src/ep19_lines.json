@@ -1,0 +1,175 @@
+{
+ "kokoro": [
+  {
+   "id": "q0",
+   "text": "मेरी कॉपी! बकरी ले गई!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k0",
+   "text": "अरे! उसमें तो तेरा होमवर्क है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "g1",
+   "text": "मेंऽऽऽ!",
+   "voice": "hf_alpha",
+   "speed": 0.9
+  },
+  {
+   "id": "q1",
+   "text": "कल ज़हरा मिस को होमवर्क दिखाना है!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b1",
+   "text": "ठेला नीचे आ रहा है! भागो!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "मामाऽऽ... मुझे बकरी से डर लग रहा हैऽऽ... गोदी में उठाओऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "b2",
+   "text": "ठेला रुक नहीं रहा! बचाओऽऽ!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "रुक जा, ठेले! बस!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q5",
+   "text": "एक, दो, तीन... सारे मटके पकड़ लिए!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q8",
+   "text": "लो बकरी रानी, घास खाओ... कॉपी नहीं!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "जानवरों को प्यार से संभालो, दोस्त!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q7",
+   "text": "मिस... बकरी खा गई!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "d1",
+   "text": "अरे! बकरी मटकों के ठेले पर चढ़ गई!",
+   "asr": 0,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "a1",
+   "text": "ہائے! تھیلا نیچے بچوں کی طرف لڑھک رہا ہے!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "bb1",
+   "text": "میں تھیلا پکڑتا ہوں!",
+   "asr": 0,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "a2",
+   "text": "ابھی؟! ہاتھ پکڑو، باہر بالکل نہیں جانا!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a4",
+   "text": "اچھا اچھا، رو مت! آؤ، گود میں آؤ!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "d2",
+   "text": "मटके गिर रहे हैं! बच्चों के ऊपर!",
+   "asr": 0,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "og",
+   "text": "बकरी को रस्सी से बांधो, और ठेले के पहिये के नीचे पत्थर लगाओ!",
+   "asr": 0,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb2",
+   "text": "میں نے دیکھا... ایک سپر ہیرو ہوا میں مٹکے پکڑ رہا تھا!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "z1",
+   "text": "क़ासिम, होमवर्क कहाँ है?",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "z2",
+   "text": "बहाने मत बनाओ, क़ासिम!",
+   "asr": 0,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "z3",
+   "text": "अच्छा... सच में बकरी!",
+   "asr": 0,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "x2",
+   "text": "दादा अबू! आगे गड्ढा!",
+   "asr": 0,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، جانوروں کو پیار سے سنبھالو، اور اپنی چیزیں سنبھال کے رکھو! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
