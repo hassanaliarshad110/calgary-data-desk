@@ -1589,3 +1589,97 @@ export function armyCamp({ rows = 5, cols = 8, dx = 9, dz = 10, seed = 62, clear
   g.userData = { tents, banners, fires: pits, update: t => banners.forEach(b => b.userData.update(t)), glow: u => tents.forEach((t, i) => t.userData.glow(u * (.6 + .4 * ((i * 7) % 5) / 4))) };
   return g;
 }
+
+// ---------- ep63 (Ibn Shahrashub: the caliph's robe of honour) ----------
+// khila: a robe of honour (khil'a) hung flat on a wooden T-stand: an original kaftan outline (sleeves, flared hem, open front) with a damask
+// field and gold-embroidered borders (collar, front opening, cuffs, hem). userData.glow(u) lights the gold embroidery; userData.robe is the
+// garment (so it can be lowered onto the stand on its own); userData.top = y of the crossbar. Origin floor centre, robe faces +z.
+export function khila({ s = 1, base = '#6a1420', gold = '#f2c14e', stand = true, seed = 63 } = {}) {
+  const g = new THREE.Group(); const H = 2.0;
+  const sh = new THREE.Shape(); const P = [[.16, 2.0], [.44, 1.94], [.98, 1.76], [1.04, 1.34], [.8, 1.3], [.46, 1.5], [.6, .02], [.04, 0], [-.04, 0], [-.6, .02], [-.46, 1.5], [-.8, 1.3], [-1.04, 1.34], [-.98, 1.76], [-.44, 1.94], [-.16, 2.0], [0, 1.82]];
+  sh.moveTo(0, 1.82); P.slice(0, -1).forEach(([x, y]) => sh.lineTo(x, y)); sh.lineTo(0, 1.82);
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: .06, bevelEnabled: true, bevelSize: .015, bevelThickness: .015, bevelSegments: 1, curveSegments: 4 });
+  const p = geo.attributes.position, uv = geo.attributes.uv; for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getX(i) + 1.06) / 2.12, p.getY(i) / 2.02);
+  // gentle drape: the hem bows out, sleeves droop forward a little
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, p.getZ(i) + Math.sin(Math.abs(x) * 2.6) * .05 * (1 - y / H) + (Math.abs(x) > .7 ? (Math.abs(x) - .7) * .25 : 0)); }
+  geo.computeVertexNormals(); geo.translate(0, 0, -.03);
+  const X = x => (x + 1.06) / 2.12 * 512, Y = y => (1 - y / 2.02) * 512;
+  const border = (c, col, w) => { c.strokeStyle = col; c.lineWidth = w; c.lineJoin = 'round';
+    [-1, 1].forEach(k => { c.beginPath(); c.moveTo(X(k * .2), Y(1.98)); c.quadraticCurveTo(X(k * .3), Y(1.5), X(k * .13), Y(1.15)); c.lineTo(X(k * .1), Y(.08)); c.stroke(); }); // lapels down the open front (two bands, never one centre line)
+    c.beginPath(); c.moveTo(X(-.44), Y(1.94)); c.lineTo(X(-.16), Y(2.0)); c.lineTo(X(0), Y(1.82)); c.lineTo(X(.16), Y(2.0)); c.lineTo(X(.44), Y(1.94)); c.stroke(); // collar
+    c.beginPath(); c.moveTo(X(-.6), Y(.03)); c.lineTo(X(-.12), Y(.03)); c.moveTo(X(.12), Y(.03)); c.lineTo(X(.6), Y(.03)); c.stroke(); // hem edge (broken at the opening)
+    [-1, 1].forEach(k => { c.beginPath(); c.moveTo(X(k * .98), Y(1.76)); c.lineTo(X(k * 1.04), Y(1.34)); c.stroke(); // cuffs
+      c.beginPath(); c.moveTo(X(k * .9), Y(1.78)); c.lineTo(X(k * .94), Y(1.33)); c.stroke(); }); };
+  const motif = (c, col, r0) => { c.fillStyle = col; for (let y = 20; y < 512; y += 46) for (let x = (y / 46 % 2) * 23; x < 512; x += 46) { c.save(); c.translate(x, y); c.rotate(Math.PI / 4); c.fillRect(-5, -5, 10, 10); c.restore();
+      c.beginPath(); c.arc(x, y, 14, 0, 7); c.lineWidth = 2; c.strokeStyle = col; c.stroke(); } };
+  const map = canvasTex(512, 512, (c, w, h) => { c.fillStyle = base; c.fillRect(0, 0, w, h); motif(c, 'rgba(0,0,0,.22)'); motif(c, 'rgba(242,193,78,.16)');
+    border(c, '#2a1404', 30); border(c, gold, 22); border(c, '#fff0b0', 4); });
+  const emi = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#000'; c.fillRect(0, 0, w, h); motif(c, 'rgba(255,200,90,.25)'); border(c, '#ffcf6a', 22); });
+  const m = new THREE.MeshStandardMaterial({ map, roughness: .55, metalness: .25, emissive: '#ffffff', emissiveMap: emi, emissiveIntensity: .08 });
+  const robe = new THREE.Mesh(geo, m); const rg = new THREE.Group(); rg.add(robe); rg.position.y = .42; g.add(rg);
+  let top = 2.55;
+  if (stand) { const wm = new THREE.MeshStandardMaterial({ color: '#4a2c16', roughness: .5 }); const gm = MAT.gold();
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(.035, .045, 2.6, 10), wm); pole.position.set(0, 1.3, -.12); g.add(pole);
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, 1.3, 8).rotateZ(Math.PI / 2), wm); bar.position.set(0, top - .05, -.1); g.add(bar);
+    [-1, 1].forEach(k => { const kn = new THREE.Mesh(new THREE.SphereGeometry(.05, 10, 8), gm); kn.position.set(k * .66, top - .05, -.1); g.add(kn); });
+    const ft = new THREE.Mesh(new THREE.CylinderGeometry(.35, .42, .08, 16), wm); ft.position.set(0, .04, -.12); g.add(ft); }
+  g.userData = { robe: rg, top, glow: u => { m.emissiveIntensity = .08 + 1.6 * clamp(u); } };
+  g.scale.setScalar(s); return g;
+}
+// minbar: an original stepped wooden pulpit — a straight stair of n steps rising along -z between two triangular lattice side panels, a small
+// arched gate at the foot (+z), a seat platform at the top under a little domed canopy on four posts. userData.top = [x, y, z] of the
+// speaker's standing spot (put a silhouette there). Origin floor centre of the foot of the stair.
+export function minbar({ n = 7, step = .42, rise = .34, w = 1.2, seed = 63 } = {}) {
+  const g = new THREE.Group(); const wm = new THREE.MeshStandardMaterial({ color: '#5a341a', roughness: .5 }); const gm = MAT.gold();
+  const lat = canvasTex(256, 256, (c, W, H) => { c.fillStyle = '#4a2a14'; c.fillRect(0, 0, W, H); c.strokeStyle = '#c99a3a'; c.lineWidth = 5;
+    for (let i = -W; i < W * 2; i += 32) { c.beginPath(); c.moveTo(i, 0); c.lineTo(i + H, H); c.stroke(); c.beginPath(); c.moveTo(i, H); c.lineTo(i + H, 0); c.stroke(); }
+    c.fillStyle = '#e8c060'; for (let x = 16; x < W; x += 32) for (let y = 16; y < H; y += 32) { c.beginPath(); c.arc(x, y, 4, 0, 7); c.fill(); } }, { repeat: [3, 3] });
+  const pm = new THREE.MeshStandardMaterial({ map: lat, roughness: .5, side: THREE.DoubleSide });
+  for (let i = 0; i < n; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(w, rise * (i + 1), step), wm); b.position.set(0, rise * (i + 1) / 2, -i * step - step / 2); g.add(b);
+    const tr = new THREE.Mesh(new THREE.BoxGeometry(w + .02, .03, .04), gm); tr.position.set(0, rise * (i + 1), -i * step - .02); g.add(tr); }
+  const L = n * step, Ht = n * rise;
+  const seat = new THREE.Mesh(new THREE.BoxGeometry(w, Ht, .9), wm); seat.position.set(0, Ht / 2, -L - .45); g.add(seat);
+  [-1, 1].forEach(k => { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-(L + .9), 0); sh.lineTo(-(L + .9), Ht + 1.0); sh.lineTo(-L + .1, Ht + 1.0); sh.lineTo(.0, 1.1); sh.lineTo(0, 0);
+    const pg = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: .06, bevelEnabled: false }), pm); pg.rotation.y = -Math.PI / 2; pg.position.set(k * (w / 2 + .04) - .03, 0, 0); g.add(pg);
+    const rail = new THREE.Mesh(new THREE.BoxGeometry(.08, .08, Math.hypot(L - .1, Ht - .1)), gm); rail.position.set(k * (w / 2 + .05), (Ht + 2.1) / 2, -(L - .1) / 2); rail.rotation.x = Math.atan2(Ht - .1, L - .1); g.add(rail); });
+  // gate at the foot
+  [-1, 1].forEach(k => { const po = new THREE.Mesh(new THREE.BoxGeometry(.14, 2.3, .14), wm); po.position.set(k * (w / 2 + .06), 1.15, .05); g.add(po); });
+  const ga = new THREE.Mesh(new THREE.TorusGeometry(w / 2 + .06, .07, 6, 20, Math.PI), gm); ga.position.set(0, 2.3, .05); g.add(ga);
+  // canopy
+  const cy = Ht + 2.1, cz = -L - .45;
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => { const po = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, 2.1, 8), wm); po.position.set(a * (w / 2 - .05), Ht + 1.05, cz + b * .38); g.add(po); });
+  const cap = new THREE.Mesh(new THREE.BoxGeometry(w + .1, .12, 1.0), wm); cap.position.set(0, cy, cz); g.add(cap);
+  const dm = new THREE.Mesh(new THREE.SphereGeometry(.5, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), gm); dm.scale.set(1, 1.25, 1); dm.position.set(0, cy + .06, cz); g.add(dm);
+  const fin = new THREE.Mesh(new THREE.ConeGeometry(.05, .35, 8), gm); fin.position.set(0, cy + .8, cz); g.add(fin);
+  g.userData = { top: [0, Ht, cz], height: Ht };
+  return g;
+}
+// forestTrees: green broadleaf forest (Caspian / Mazandaran hills) as two InstancedMeshes (trunks + clustered round crowns), with per-tree
+// colour variation; sits on the terrain function y(x, z) if given. clear: [[x, z, r]] kept free.
+export function forestTrees({ n = 900, w = 600, d = 600, seed = 63, clear = [], y = null, hMin = 7, hMax = 16, cols = ['#2f5a2a', '#3d6e30', '#24481f', '#4a7a36', '#36602a'] } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const pos = [];
+  while (pos.length < n) { const x = (r() - .5) * w, z = (r() - .5) * d; if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) { if (r() < .02) pos.push(null); continue; } pos.push([x, z]); }
+  const P = pos.filter(Boolean);
+  const trunk = new THREE.InstancedMesh(new THREE.CylinderGeometry(.18, .32, 1, 6).translate(0, .5, 0), new THREE.MeshStandardMaterial({ color: '#3a2a1c', roughness: 1 }), P.length);
+  const crownGeo = mergeGeometries([0, 1, 2].map(k => new THREE.IcosahedronGeometry(1, 1).translate(Math.cos(k * 2.1) * .55, k * .35, Math.sin(k * 2.1) * .55)));
+  const crown = new THREE.InstancedMesh(crownGeo, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .9, flatShading: true }), P.length);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3(), C = new THREE.Color();
+  P.forEach(([x, z], i) => { const h = lerp(hMin, hMax, r()), y0 = y ? y(x, z) : 0; Q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), r() * 6.3);
+    M.compose(V.set(x, y0, z), Q, S.set(1, h * .55, 1)); trunk.setMatrixAt(i, M);
+    const cw = h * (.28 + r() * .1); M.compose(V.set(x, y0 + h * .55 + cw * .4, z), Q, S.set(cw, cw * (1.05 + r() * .3), cw)); crown.setMatrixAt(i, M);
+    C.set(cols[Math.floor(r() * cols.length)]).multiplyScalar(.85 + r() * .3); crown.setColorAt(i, C); });
+  g.add(trunk, crown); g.userData.count = P.length; return g;
+}
+// hill: a rounded rocky hill (lathe profile + noise) for a hilltop shrine, e.g. Jabal al-Jawshan above Aleppo. userData.top = summit y.
+export function hill({ r = 90, h = 32, seed = 63, color = '#8a7458', flat = .22 } = {}) {
+  const geo = new THREE.CircleGeometry(r * 1.25, 96, 0, Math.PI * 2); geo.rotateX(-Math.PI / 2); const p = geo.attributes.position;
+  // re-mesh as a dense grid instead (CircleGeometry has no inner rings): use a plane grid clipped by radius
+  const gg = new THREE.PlaneGeometry(r * 2.6, r * 2.6, 120, 120); gg.rotateX(-Math.PI / 2); const q = gg.attributes.position;
+  for (let i = 0; i < q.count; i++) { const x = q.getX(i), z = q.getZ(i); const d = Math.hypot(x, z) / r;
+    let y = d < flat ? 1 : d < 1.15 ? Math.pow(Math.cos(clamp((d - flat) / (1.15 - flat)) * Math.PI / 2), 1.6) : 0; y *= h;
+    y += (fbm(x * .03 + seed, z * .03) - .5) * h * .18 * clamp(1.2 - d) + (d < flat ? 0 : (fbm(x * .12, z * .12 + seed) - .5) * 1.6 * clamp(1.15 - d));
+    q.setY(i, Math.max(0, y)); }
+  gg.computeVertexNormals(); geo.dispose();
+  const m = new THREE.Mesh(gg, new THREE.MeshStandardMaterial({ color, roughness: .97, flatShading: true }));
+  const g = new THREE.Group(); g.add(m); g.userData.top = h; return g;
+}
