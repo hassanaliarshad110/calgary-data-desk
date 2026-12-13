@@ -1,0 +1,1 @@
+Library plan reviewed: route, pin and map graphics and the City/OSM geodata matched what the motion engine already draws (gold route lines, real boundary and roads from motion/geo); characters, props and the downtown 3D set were not used (the story is a city-wide map; no people shown).
