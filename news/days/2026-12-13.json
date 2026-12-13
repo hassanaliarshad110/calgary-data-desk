@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-13",
+ "published_at": "2026-12-13T23:37:07Z",
+ "articles": [
+  {
+   "title": "Calgary students rally at City Hall against Alberta's new school flag rules, which start January 4",
+   "dek": "A few dozen students gathered outside Calgary City Hall on Friday to protest provincial rules that will limit which flags schools may fly starting next month.",
+   "section": "Alberta and Canada",
+   "body": [
+    "A few dozen protesters, many of them students, gathered outside Calgary City Hall on Friday, December 11, to push back against the Alberta government's new rules on flags at schools [1][2].",
+    "The rules take effect on January 4, 2027, and require schools to fly the Canadian and Alberta flags during the school year [2][3]. They apply to public, separate, francophone, charter and accredited independent schools, and they also cover school websites and social media accounts, but not individuals or their personal items [3].",
+    "Under the rules the province announced in October, a short list of other flags is allowed, including the Franco-Albertan flag, municipal flags, sports team flags and the flag of Vatican City [3]. First Nations and Métis Settlement flags, foreign national flags and the Royal Union Flag may be shown only on specified days or official occasions, and for no more than 14 days in a row [3]. Any other flag needs provincial permission, and school boards may only seek exemptions for flags that do not amount to a political, social or ideological statement and that reflect the school's identity [3].",
+    "The province has said the change is meant to keep education programming impartial and without personal bias [2]. Premier Danielle Smith promoted the policy on social media in October, and Education Minister Demetrios Nicolaides said at the time that requests from school boards would be handled case by case [3].",
+    "Students at Friday's rally said the policy goes too far, and one called the removal of other flags \"really, really unnecessary\" [2]. A report on the rally linked the protest to the removal of a Pride flag at one school, though it did not name the school [2].",
+    "When the rules were announced, the Alberta Teachers' Association criticized the added bureaucracy and the limits on First Nations flags, and the Opposition NDP's education critic also issued a statement against them [3]. The Calgary Board of Education said in October that it was reviewing the rules [3].",
+    "The protest took place on the same day council's budget debate wrapped up, and no city official was reported to have spoken at the rally [1][2]. Flag policy at schools is set by the province, not by the City of Calgary [3]."
+   ],
+   "key_facts": [
+    "Rally held Friday, December 11, outside Calgary City Hall",
+    "New provincial school flag rules take effect January 4, 2027",
+    "Canada and Alberta flags required; most others need provincial permission",
+    "Some flags limited to set days, for no more than 14 days in a row"
+   ],
+   "topics": [
+    "Provincial",
+    "Education",
+    "Community"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "communities": [
+    "Downtown Commercial Core"
+   ],
+   "location": {
+    "lat": 51.0453,
+    "lon": -114.0577,
+    "label": "Calgary City Hall"
+   },
+   "sources": [
+    {
+     "title": "Calgary students protest province's flag policy at rally outside City Hall",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-students-protest-provinces-flag-policy-at-rally-outside-city-hall/",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "Students Protest Alberta School Flag Policy Outside Calgary City Hall Under Bill 25",
+     "outlet": "Wisevoter",
+     "url": "https://wisevoter.com/world/ca/ab/calgary/2026/12/13/calgary-students-protest-alberta-school-flag-policy",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "Alberta introduces new rules for flags flown outside all schools starting 2027",
+     "outlet": "Calgary Journal (The Canadian Press)",
+     "url": "https://calgaryjournal.ca/2026/10/23/alberta-introduces-new-rules-for-flags-flown-outside-all-schools-starting-2027/",
+     "published": "2026-10-23"
+    }
+   ],
+   "id": "2026-12-13-calgary-students-rally-at-city-hall-against-alberta-s-new-school-flag-",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T23:37:07Z",
+   "words": 371
+  },
+  {
+   "title": "Council approves land-use change for 18 homes for Indigenous women and children fleeing violence in Crescent Heights",
+   "dek": "The Aboriginal Friendship Centre of Calgary's safe-housing project on 15 Avenue NE cleared a unanimous council vote on December 8.",
+   "section": "Housing and development",
+   "body": [
+    "Calgary city council voted unanimously on December 8 to approve a land-use change for a housing project planned by the Aboriginal Friendship Centre of Calgary in Crescent Heights [1].",
+    "The development, on 15 Avenue NE, will have 18 affordable homes for Indigenous women and children who are fleeing violence [1]. The centre says the project is guided by Indigenous Elders, Knowledge Keepers and the Seven Sacred Teachings, with a focus on healing, stability and cultural connection [1]. After the vote, the centre thanked community members, city officials and its project partners [1].",
+    "The Crescent Heights Indigenous Women's Safe Housing Project is one of two Indigenous-led developments the Friendship Centre announced in March [2]. The other is Friendship House in Forest Lawn, and together the two projects are planned to create 38 homes [2].",
+    "Both are funded through the City of Calgary's Maa'too'maa'taapii Aoko'iyii'piaya program, a Blackfoot name the centre translates as Indigenous First Nation housing [2]. The centre has described the program as the city's largest investment in Indigenous housing to date, and says it received money from all of the program's streams, covering engagement and planning, capital for the two buildings, and land purchases for future projects [2].",
+    "In its March announcement, the centre said Indigenous people make up about 3 per cent of Calgary's population but 41 per cent of the city's homeless population [2]. Board president Dr. Gabrielle Weasel Head said at the time that housing is foundational to strong families and healthy communities [2].",
+    "The sources do not give a construction start date or an opening date for the Crescent Heights building [1][2]. The land-use approval is the zoning step that allows the project to go ahead on the site [1]."
+   ],
+   "key_facts": [
+    "Council vote on December 8 was unanimous",
+    "18 affordable homes planned on 15 Avenue NE in Crescent Heights",
+    "Part of two Aboriginal Friendship Centre projects totalling 38 homes",
+    "Funded through the city's Indigenous housing program"
+   ],
+   "topics": [
+    "Housing",
+    "Indigenous",
+    "City Council",
+    "Development"
+   ],
+   "image_query": "Crescent Heights Calgary",
+   "communities": [
+    "Crescent Heights",
+    "Forest Lawn"
+   ],
+   "charts": [
+    {
+     "title": "Indigenous share of Calgary's population vs. homeless population",
+     "kind": "hbar",
+     "labels": [
+      "Share of Calgary population",
+      "Share of homeless population"
+     ],
+     "series": [
+      {
+       "name": "Indigenous people",
+       "values": [
+        3,
+        41
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary approves housing development for Indigenous women and children fleeing violence",
+     "outlet": "CJWE Southern Alberta",
+     "url": "https://cjwe.ca/2026/12/13/33553/",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "AFCC Advances Two Indigenous-Led Housing Developments in Calgary",
+     "outlet": "Aboriginal Friendship Centre of Calgary",
+     "url": "https://www.afccalgary.org/2026/03/17/indigenous-housing-calgary-afcc-developments/",
+     "published": "2026-03-17"
+    }
+   ],
+   "id": "2026-12-13-council-approves-land-use-change-for-18-homes-for-indigenous-women-and",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T23:37:07Z",
+   "words": 285
+  },
+  {
+   "title": "Mild week ahead for Calgary, with a high of 11 C forecast for Friday",
+   "dek": "Environment Canada expects sunshine and above-normal temperatures through most of the week, with no weather alerts in effect.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary is in for a mostly sunny and mild week, with daytime highs well above the seasonal normal on most days, according to Environment and Climate Change Canada's forecast issued at 4 p.m. on Sunday, December 13 [1].",
+    "Sunday evening was expected to clear, with a low of minus 8 and a wind chill near minus 14 overnight and into Monday morning [1]. Monday's forecast calls for a high of 7 with a mix of sun and cloud and west winds of 30 km/h near noon, and the temperature is expected to stay above freezing Monday night, at about plus 2 [1].",
+    "Tuesday is forecast to be windy with a high of 2, followed by a colder, sunny Wednesday with a high of minus 1 [1]. Temperatures are then expected to climb again, to 5 on Thursday and 11 on Friday, before easing to 3 on Saturday [1].",
+    "For comparison, the normal high for mid-December in Calgary is minus 1 and the normal low is minus 13, so most of the week's forecast highs are several degrees above normal [1].",
+    "As of Sunday afternoon, no weather warnings, watches or special weather statements were in effect for Calgary [1]. The forecast does not call for snow on any day this week, though conditions can change and residents are advised to check the latest forecast before travelling [1].",
+    "The days are now at their shortest of the year: sunrise on Sunday was at 9:29 a.m. and sunset at 5:31 p.m. [1]."
+   ],
+   "key_facts": [
+    "Highs of 7 Monday and 11 Friday",
+    "Wednesday the coolest day, with a high of minus 1",
+    "Normal mid-December high is minus 1",
+    "No weather alerts in effect Sunday"
+   ],
+   "topics": [
+    "Weather",
+    "Environment"
+   ],
+   "image_query": "Calgary skyline winter",
+   "charts": [
+    {
+     "title": "Forecast daytime highs, December 14 to 19",
+     "kind": "line",
+     "labels": [
+      "Mon 14",
+      "Tue 15",
+      "Wed 16",
+      "Thu 17",
+      "Fri 18",
+      "Sat 19"
+     ],
+     "series": [
+      {
+       "name": "Forecast high",
+       "values": [
+        7,
+        2,
+        -1,
+        5,
+        11,
+        3
+       ]
+      },
+      {
+       "name": "Normal high",
+       "values": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary, AB - 7 Day Forecast",
+     "outlet": "Environment and Climate Change Canada",
+     "url": "https://weather.gc.ca/en/location/index.html?coords=51.046%2C-114.057",
+     "published": "2026-12-13"
+    }
+   ],
+   "id": "2026-12-13-mild-week-ahead-for-calgary-with-a-high-of-11-c-forecast-for-friday",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T23:37:07Z",
+   "words": 249
+  }
+ ]
+}
