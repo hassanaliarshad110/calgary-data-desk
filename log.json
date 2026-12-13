@@ -11311,5 +11311,95 @@
     "status": "scheduled"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Calgary Christmas Bird Count: Most Magpies in North America | Calgary Right Now",
+  "topic": "Calgary Christmas Bird Count: the Dec 14, 2025 count (74th) found 3,716 Black-billed Magpies, a Calgary count record (prior 3,129) and the highest North American magpie total of the 126th CBC (Audubon / Birds Canada); first Northern Mockingbird for the count (Rotary Park, NE Calgary); the 75th Calgary count is Sun Dec 20, 2026, open to field counters and yard/feeder watchers who register with Birds Calgary.",
+  "hook": "Calgary's bird count topped North America in magpies. (on screen: TOP MAGPIE COUNT IN NORTH AMERICA + big 3,716)",
+  "why_this_story": "Kind 3 (happening this week, with a wildlife twist); last RIGHTNOW was kind 2 (Dec 12). No MOMENT today (watch: nothing rare so far). No bird/magpie/CBC topic in log.json. Sunday: normal REEL.",
+  "dropped": [
+   {
+    "topic": "Calgary's earliest sunsets are this week (kind 1)",
+    "reason": "sources disagree by one hour (UTC-6 Alberta Time vs a national article's 'local standard time') and by a day on the earliest-sunset date; adjacent to the Dec 12 HISTORY reel's clock-change beat"
+   }
+  ],
+  "central_figure": "3,716 Black-billed Magpies (Calgary CBC, Dec 14, 2025): Calgary record and top North American total; next count Sun Dec 20, 2026",
+  "sources": [
+   "https://www.audubon.org/news/126th-christmas-bird-count-canada",
+   "https://birdscalgary.com/wp-content/uploads/2026/01/CBC_YYC-2025-Results.pdf",
+   "https://birdscalgary.com/calgary-christmas-bird-count-results-3/",
+   "https://birdscalgary.com/calgary-christmas-bird-count-2026/",
+   "https://birdscalgary.com/calgary-christmas-bird-count-registration/",
+   "https://birdscalgary.com/first-winter-birds-update-2026-27/",
+   "https://naturecounts.ca/apps/cbc/compilers.jsp?lang=EN&prov=AB"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day readings: figures are from the Dec 14, 2025 count and the published Dec 20, 2026 date.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-13-RIGHTNOW.md",
+   "round1": "audits/2026-12-13-RIGHTNOW-round1.md (NOT APPROVED: hook must name the count, not the city; frame-0 and thumbnail superlative tied to the count; second independent source for Dec 14, 2025; city-limits map implied the count covered the city) -> line 0 reworded, hook TOP MAGPIE COUNT IN NORTH AMERICA, exact 2025 date taken off screen (Nature Calgary page could not be read from this run), map replaced by drawn skyline",
+   "round2": "audits/2026-12-13-RIGHTNOW-round2.md (APPROVED, no required fixes)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 7,
+   "asr_mean_acc": 0.965,
+   "check_lines": [
+    4
+   ],
+   "check_note": "line 4 'December twentieth' written by the listen-back model as 'December 20' (all three takes; number normalisation); line 1 written as '3,716'; accepted as on Dec 12",
+   "pauses_closed": [
+    0
+   ],
+   "durs": [
+    3.051,
+    3.797,
+    4.16,
+    3.541,
+    2.475,
+    2.475,
+    2.341
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 24.68,
+  "identity": "Data Explainer lead (counter slam, kinetic hook, bars to scale, stamps, calendar flip) + drawn cutaways (magpie flock, mockingbird on a branch, backyard feeder with tally); winter dusk palette; full frame edge to edge; no map, logos or photos",
+  "package": "packages/2026-12-13-RIGHTNOW-christmas-bird-count.md",
+  "production": "production/2026-12-13-RIGHTNOW-christmas-bird-count/",
+  "video_path": "studio-videos/2026-12-13-RIGHTNOW-christmas-bird-count/christmas-bird-count.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-RIGHTNOW-christmas-bird-count/christmas-bird-count.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-13-RIGHTNOW-christmas-bird-count/christmas-bird-count-thumb.jpg",
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "curl HTTP 200 on Dec 13, 2026, title 'River & pathways: a visitor's guide · Calgary Insight' (evidence/calgaryinsight_visit_river.html); no bird-specific page exists",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: '3,716' mid-slam and first hook word 'TOP' at frame 0, hook complete by 0.5 s, chip by 0.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "12-frame contact sheet: 9 scenes, captions = narration lines, counters land on 3,716 and 3,129, bars to scale, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.6 LUFS; 6.5 MB",
+   "scores": "no 0s; fixes before final render: frame-0 number overflow (scale 1.3 -> 1.12), stamp and chips moved clear of captions, yard chips resized to fit the width"
+  },
+  "instagram": "REEL (Sunday, not a trial reel)",
+  "posted": [
+   {
+    "metricool_id": 466761377,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5019204068243033905",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-13T19:45 America/Edmonton",
+    "status": "scheduled",
+    "first_comment": "🔗 Where to see Calgary's wild side, from Fish Creek to Nose Hill: https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now"
+   }
+  ],
+  "publish_at": "2026-12-13T19:45",
+  "status": "scheduled"
  }
 ]

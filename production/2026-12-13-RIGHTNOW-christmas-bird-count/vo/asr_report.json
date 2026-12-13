@@ -1,0 +1,209 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    4
+   ],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.965
+  }
+ },
+ "lexicon_entries": 96,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's bird count topped North America in magpies.",
+    "said": "Calgary's bird count topped North America in magpies.",
+    "heard": "Calgary's bird count topped North America in magpies.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.051,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "count",
+      "before": "topped",
+      "at": 1.12,
+      "was": 0.23,
+      "words": [
+       [
+        "count",
+        0.7,
+        1.06
+       ],
+       [
+        "topped",
+        1.06,
+        1.56
+       ],
+       [
+        "north",
+        1.56,
+        1.82
+       ],
+       [
+        "america",
+        1.82,
+        2.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Last December, it found three thousand, seven hundred and sixteen.",
+    "said": "Last December, it found three thousand, seven hundred and sixteen.",
+    "heard": "Last December, it found 3,716.",
+    "acc": 0.9,
+    "mismatches": [
+     "thousand->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 3.797,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A record for the Calgary count, and the most of any count in North America.",
+    "said": "A record for the Calgary count, and the most of any count in North America.",
+    "heard": "A record for the Calgary Count, and the most of any count in North America.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.16,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Plus a first for the count: a mockingbird, in Rotary Park.",
+    "said": "Plus a first for the count: a mockingbird, in Rotary Park.",
+    "heard": "Plus a first for the count, a mockingbird in Rotary Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.541,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The next count is Sunday, December twentieth.",
+    "said": "The next count is Sunday, December twentieth.",
+    "heard": "The next count is Sunday, December 20.",
+    "acc": 0.857,
+    "mismatches": [
+     "twentieth->twenty"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.857
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.857
+     }
+    ],
+    "dur": 2.475,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 5,
+    "text": "Register, and you can count from your own yard.",
+    "said": "Register, and you can count from your own yard.",
+    "heard": "Register and you can count from your own yard.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.475,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Would you count? Yes or no?",
+    "said": "Would you count? Yes or no?",
+    "heard": "Would you count? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.341,
+    "input_lufs": -21.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1202 @@
+
+
+
+<!DOCTYPE html>
+<html lang="ca_EN">
+<head>
+	<title>Birds Canada</title>
+	<meta charset="UTF-8"/>
+	<link rel="stylesheet" href="/monitoring/css/bootstrap.min.4.2.1.css">
+	<link rel="stylesheet" href="/monitoring/css/fontawesome.all.5.6.3.css">
+	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+	<link rel="stylesheet" href="/monitoring/css/monitoring.css" />
+	
+	<script 
+		src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" 
+		integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" 
+		crossorigin="anonymous" 
+		referrerpolicy="no-referrer">
+	</script>
+	<script type="text/javascript" src="/monitoring/scripts/jquery.json-2.2.min.js"></script>
+	<script src="/monitoring/scripts/popper.min.1.14.6.js"></script>
+	<script src="/monitoring/scripts/bootstrap.min.4.2.1.js"></script>
+	
+	<meta http-equiv="expires" content="0">
+	
+	<style>
+		body {
+			background-color: #ffffff;
+		}
+		#header {
+			background-image: linear-gradient(180deg, #ffffff, #ededed80) !important;
+		}
+		@media screen and (min-width: 1201px) {
+			.nav {
+				font-size: 15px;
+				line-height: 18px;
+			}
+		}
+		@media screen and (max-width: 1200px) {
+			.nav {
+				font-size: 12px;
+				line-height: 15px;
+			}
+		}		
+		.nav {
+			font-family: "Roboto", Helvetica, Arial, Lucida, sans-serif;
+			font-weight: 400;
+			font-size: 17px;
+		}
+		.nav a {
+			text-decoration: none;
+			color: #000000;
+		}
+		.nav ul {
+			list-style-type: none;
+			margin: 0;
+			padding: 0;			
+			overflow: hidden;
+		}
+		.nav li a {
+			display: inline-block;
+			height: 40px;
+			margin: 4px;
+		}
+		.nav li {
+			float: left;
+		}
+		.nav-text {
+			white-space: nowrap;
+		}
+
+		#main-footer {
+			font-size: 16px;
+			color: #14614D;
+			line-height: 22px;
+		}
+		#main-footer a {
+			color: #14614D;
+			text-decoration: underline;
+		}
+		#logo {
+			width: 100px;
+		}
+		#donate-button {
+			background-color: #14614D;
+			color: #FFFFFF;
+		}
+		#donate-button-icon {
+			background-color: #FFFFFF;
+			color: #14614D;
+			aspect-ratio: 1 / 1;
+		}
+		#lang-button {
+			color: #14614D;
+			text-decoration: underline;
+		}
+	</style>
+	
+</head>
+<body>
+<div id="container">
+
+
+	<div id="header" class="d-flex justify-content-between px-4">
+		<div class="my-3 ml-5">
+			<a href="https://www.birdscanada.org/">
+				<img 
+					src="https://naturecounts.b-cdn.net/monitoring/images/brand_icons/bird-canada-logo-new.png"
+					alt="Birds Canada"
+					id="logo"
+				/>
+			</a>
+		</div>
+		<div class="d-flex">
+			<div class="nav my-auto" id="navtop">
+				
+					<ul>
+						<li>
+							<a id="donate-button" class="d-flex rounded-pill px-3 py-2" href="https://www.birdscanada.org/">
+								<div class="nav-text m-auto">Birds Canada Home</div>
+							</a>
+						</li>
+						<li>
+							<a id="donate-button" class="d-flex rounded-pill px-3 py-2" href="https://www.birdscanada.org/give/">
+								<div id="donate-button-icon" class="rounded-circle p-1">
+									<i class="fas fa-heart"></i>
+								</div>
+								<div class="nav-text my-auto ml-2">Donate</div>
+							</a>
+						</li>
+						<li>
+							<div class="mt-3 ml-4">
+								<a id="lang-button" class="my-auto" href="?lang=FR">FR</a>
+							</div>
+						</li>
+					</ul>
+				
+			</div>
+		</div>
+	</div>
+
+    <div id="main-section" class="row p-4">
+		<div class="col-md-2 text-left"></div>
+		<div class="col-md-8 text-left">
+
+
+
+
+
+<form name="cbcform" id="cbcform" action="compilers.jsp" method="get">
+<input type="hidden" name="lang" value="EN">
+
+<center><H1>Find a Christmas Bird Count Circle Near You</H1></center>
+
+<div class="row">
+<div class="col-md-4"></div>
+<div class="col-md-4">
+
+Please select a region:
+<div class="row">
+<div class="col-md-10">
+<select name="prov" class="form-control" onchange="$('#cbcform').submit()">
+<option value="" >Select a province/terr.</option>
+<option value="NT" >Northwest Territories</option>
+<option value="NU" >Nunavut</option>
+<option value="YT" >Yukon</option>
+<option value="BC" >British Columbia</option>
+<option value="AB" selected>Alberta</option>
+<option value="SK" >Saskatchewan</option>
+<option value="MB" >Manitoba</option>
+<option value="ON" >Ontario</option>
+<option value="QC" >Québec</option>
+<option value="NB" >New Brunswick</option>
+<option value="NS" >Nova Scotia</option>
+<option value="PE" >Prince Edward Island</option>
+<option value="NL" >Newfoundland- Labrador</option>
+<option value="FR" >St. Pierre &amp; Miquelon</option>
+</SELECT> 
+</div><div class="col-md-2">
+<input type="submit" value="Go" class="btn btn-primary">
+</div>
+</div>
+
+</form>
+
+</div>
+</div>
+<br>
+<a href="mapviewer.jsp?lang=EN"><center><H3>Explore the Christmas Bird Count Circle Maps</H3></a>
+<h3> <a href="https://www.birdscanada.org/bird-science/christmas-bird-count">CBC homepage </a></h3></center>
+
+</p>
+<p>&nbsp;</p>
+</P><P>
+
+<table class="table table-striped">
+  <thead>
+  <tr>
+    <th>Count Name</th>
+    <th>Compiler</th>
+    
+    <th>Email</th>
+    <th>Count Date</th>
+  </tr>
+  </thead>
+  <tbody>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABAT.pdf">Athabasca</a></td>
+
+    <td>Danna Schock</td>
+
+    
+    <td><script language=javascript> var e1 = "danna.schock"; var e2 = "palustrisenvironmental.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>30-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBC.pdf">Banff-Canmore</a></td>
+
+    <td>Heather  Dempsey</td>
+
+    
+    <td><script language=javascript> var e1 = "heather"; var e2 = "bowvalleynaturalists.org"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBV.pdf">Beaverlodge</a></td>
+
+    <td>Joan Kerr (ABBV)</td>
+
+    
+    <td><script language=javascript> var e1 = "kerrje"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBE.pdf">Bergthal</a></td>
+
+    <td>Val & Neil Carleton</td>
+
+    
+    <td><script language=javascript> var e1 = "valcarleton5"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBD.pdf">Blindline</a></td>
+
+    <td>Val & Neil Carleton</td>
+
+    
+    <td><script language=javascript> var e1 = "valcarleton5"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>14-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBS.pdf">Bow Summit</a></td>
+
+    <td>Mike McIvor (ABBS)</td>
+
+    
+    <td><script language=javascript> var e1 = "mdmcivor"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>Not Entered</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBK.pdf">BowKan</a></td>
+
+    <td>Briana Van Den Bussche</td>
+
+    
+    <td><script language=javascript> var e1 = "briana.vandenbussche"; var e2 = "ucalgary.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>02-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBR.pdf">Brule</a></td>
+
+    <td>Beth MacCallum</td>
+
+    
+    <td><script language=javascript> var e1 = "ovis"; var e2 = "bighornwildlife.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>27-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABBU.pdf">Buffalo Lake</a></td>
+
+    <td>Karin Lindquist</td>
+
+    
+    <td><script language=javascript> var e1 = "kselindquist"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>27-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCA.pdf">Calgary</a></td>
+
+    <td>Matt Wallace</td>
+
+    
+    <td><script language=javascript> var e1 = "citynatureyyc"; var e2 = "gmail.com (Matt Wallace)"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCM.pdf">Camrose</a></td>
+
+    <td>Glen Hvenegaard</td>
+
+    
+    <td><script language=javascript> var e1 = "glen.hvenegaard"; var e2 = "ualberta.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCP.pdf">Castle Provincial Park</a></td>
+
+    <td>Heidi Eijgel </td>
+
+    
+    <td>&nbsp;</td>
+    <td>29-Dec-2018</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCH.pdf">Chestermere</a></td>
+
+    <td>Neil Denton</td>
+
+    
+    <td><script language=javascript> var e1 = "nrdenton"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>23-Dec-2023</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCS.pdf">Chickakoo-Spruce Grove</a></td>
+
+    <td>Suzanne Kyle</td>
+
+    
+    <td><script language=javascript> var e1 = "suzmark"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>03-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCO.pdf">Cochrane</a></td>
+
+    <td>Kirsten Pearson</td>
+
+    
+    <td><script language=javascript> var e1 = "kirstenepearson"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABWR.pdf">Cochrane Wildlife Reserve</a></td>
+
+    <td>Jamey Podlubny</td>
+
+    
+    <td><script language=javascript> var e1 = "svisser"; var e2 = "ucalgary.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>29-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCK.pdf">Cold Lake</a></td>
+
+    <td>Ted James Hindmarch</td>
+
+    
+    <td><script language=javascript> var e1 = "Tedhindmarch"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>14-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCL.pdf">Coyote Lake</a></td>
+
+    <td>Javan Green</td>
+
+    
+    <td><script language=javascript> var e1 = "green.javan"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>02-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABCR.pdf">Crowsnest</a></td>
+
+    <td>Drew Rendall</td>
+
+    
+    <td><script language=javascript> var e1 = "dr.drewrendall"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>17-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABDC.pdf">Devon-Calmar</a></td>
+
+    <td>Doug Macaulay</td>
+
+    
+    <td><script language=javascript> var e1 = "mothman"; var e2 = "telus.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABDI.pdf">Dinosaur Provincial Park</a></td>
+
+    <td>Jody Allair</td>
+
+    
+    <td><script language=javascript> var e1 = "jody.allair"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABDU.pdf">Dunstable</a></td>
+
+    <td>Susan Jaeger</td>
+
+    
+    <td><script language=javascript> var e1 = "jaegergeorge"; var e2 = "gmail.com "; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2016</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABED.pdf">Edmonton</a></td>
+
+    <td>Ann Carter</td>
+
+    
+    <td><script language=javascript> var e1 = "anncarter005"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABEI.pdf">Elk Island N.P.</a></td>
+
+    <td>Norman  Cameron</td>
+
+    
+    <td><script language=javascript> var e1 = "norm.cameron"; var e2 = "elkisland.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>26-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABEL.pdf">Elkwater-Cypress Hills</a></td>
+
+    <td>Brook Skagen</td>
+
+    
+    <td><script language=javascript> var e1 = "brook.skagen"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>27-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABEA.pdf">Elnora</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABFM.pdf">Fort McMurray</a></td>
+
+    <td>Christine Godwin</td>
+
+    
+    <td><script language=javascript> var e1 = "cgodwin"; var e2 = "wbwri.org"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABFS.pdf">Fort Saskatchewan</a></td>
+
+    <td>Art Hughes</td>
+
+    
+    <td><script language=javascript> var e1 = "ahughes49"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABGR.pdf">Garden River</a></td>
+
+    <td>Kevin Kuipers</td>
+
+    
+    <td><script language=javascript> var e1 = "kpkuipers"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>14-Dec-2014</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABGC.pdf">Grande Cache</a></td>
+
+    <td>Karen Stroebel</td>
+
+    
+    <td><script language=javascript> var e1 = "stroebel"; var e2 = "telusplanet.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2024</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABGP.pdf">Grande Prairie</a></td>
+
+    <td>Joan E Kerr</td>
+
+    
+    <td><script language=javascript> var e1 = "kerrje"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABGS.pdf">Greenshields</a></td>
+
+    <td>Sheldon Frissell</td>
+
+    
+    <td><script language=javascript> var e1 = "frissell4"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>14-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABGU.pdf">Gull Lake</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHH.pdf">Handhills</a></td>
+
+    <td>Ted Nanninga</td>
+
+    
+    <td><script language=javascript> var e1 = "ted.nanninga"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>03-Jan-2015</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHA.pdf">Hanna</a></td>
+
+    <td>Thomas Bennett</td>
+
+    
+    <td><script language=javascript> var e1 = "rccsairborne"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>15-Dec-2018</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHL.pdf">High Level</a></td>
+
+    <td>John Thurston</td>
+
+    
+    <td><script language=javascript> var e1 = "thurston"; var e2 = "incentre.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>Not Entered</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHR.pdf">High River</a></td>
+
+    <td>Robin Alexander</td>
+
+    
+    <td><script language=javascript> var e1 = "ra5673"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>22-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHI.pdf">Hinton</a></td>
+
+    <td>Beth MacCallum (ABHI)</td>
+
+    
+    <td><script language=javascript> var e1 = "ovis"; var e2 = "bighornwildlife.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>26-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABHC.pdf">Horseshoe Canyon</a></td>
+
+    <td>Jody Allair</td>
+
+    
+    <td><script language=javascript> var e1 = "jody.allair"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABIN.pdf">Innisfail</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABJR.pdf">Jarvie</a></td>
+
+    <td>Linda Foster</td>
+
+    
+    <td><script language=javascript> var e1 = "lindafoster66"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>26-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABJA.pdf">Jasper</a></td>
+
+    <td>Trish Tremblay</td>
+
+    
+    <td><script language=javascript> var e1 = "trish_tremblay"; var e2 = "hotmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>14-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABKM.pdf">Kimiwan-McLennan</a></td>
+
+    <td>Mélodie Valiquette</td>
+
+    
+    <td><script language=javascript> var e1 = "cmelodievaliquette"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>26-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLB.pdf">Lac La Biche</a></td>
+
+    <td>Jennifer Okrainec</td>
+
+    
+    <td><script language=javascript> var e1 = "laclabichebirdingsociety"; var e2 = "yahoo.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLA.pdf">Lacombe</a></td>
+
+    <td>Sandy Van Dijk</td>
+
+    
+    <td><script language=javascript> var e1 = "svandijk"; var e2 = "ellisbirdfarm.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>03-Jan-2021</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLL.pdf">Lake Louise</a></td>
+
+    <td>&nbsp;</td>
+
+    
+    <td>&nbsp;</td>
+    <td>Not Entered</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLD.pdf">Leduc</a></td>
+
+    <td>Andrew Tait</td>
+
+    
+    <td><script language=javascript> var e1 = "andytait"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLE.pdf">Lethbridge</a></td>
+
+    <td>Ken Orich</td>
+
+    
+    <td><script language=javascript> var e1 = "korich"; var e2 = "telusplanet.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABLR.pdf">Lloydminster</a></td>
+
+    <td>&nbsp;</td>
+
+    
+    <td>&nbsp;</td>
+    <td>Not Entered</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABMA.pdf">Manyberries</a></td>
+
+    <td>Rob Gardner</td>
+
+    
+    <td><script language=javascript> var e1 = "gardner"; var e2 = "telusplanet.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABMH.pdf">Medicine Hat</a></td>
+
+    <td>Genevieve Mathieu</td>
+
+    
+    <td><script language=javascript> var e1 = "info"; var e2 = "mhip.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABMR.pdf">Milk River</a></td>
+
+    <td>Ken Orich</td>
+
+    
+    <td><script language=javascript> var e1 = "korich"; var e2 = "telusplanet.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>01-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABMW.pdf">Millet-Wetaskiwin</a></td>
+
+    <td>Andrew Tait</td>
+
+    
+    <td><script language=javascript> var e1 = "andytait"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABNA.pdf">Nanton</a></td>
+
+    <td>&nbsp;</td>
+
+    
+    <td>&nbsp;</td>
+    <td>30-Dec-2016</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABOB.pdf">Olds-Bowden</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABOP.pdf">Opal</a></td>
+
+    <td>David Grinevitch</td>
+
+    
+    <td><script language=javascript> var e1 = "david.grinevitch"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>03-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABPR.pdf">Peace River</a></td>
+
+    <td>&nbsp;</td>
+
+    
+    <td>&nbsp;</td>
+    <td>14-Dec-2024</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABPB.pdf">Pigeon Lake-Battle Lake</a></td>
+
+    <td>Andy Tait</td>
+
+    
+    <td><script language=javascript> var e1 = "andytait"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABPC.pdf">Pincher Creek</a></td>
+
+    <td>Asher Warkentin</td>
+
+    
+    <td><script language=javascript> var e1 = "ashwark2004"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>16-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABPD.pdf">Priddis</a></td>
+
+    <td>Gavin McKinnon</td>
+
+    
+    <td><script language=javascript> var e1 = "gmckinnonbird"; var e2 = "gmail.com ( Gavin McKinnon)"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>22-Dec-2024</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABRD.pdf">Red Deer</a></td>
+
+    <td>Shelly-anne Goulet</td>
+
+    
+    <td><script language=javascript> var e1 = "shelleyannegoulet"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABRR.pdf">Red Deer River</a></td>
+
+    <td>Karin Lindquist</td>
+
+    
+    <td><script language=javascript> var e1 = "kselindquist"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>03-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABRS.pdf">Ribstone</a></td>
+
+    <td>Sheldon Frissell</td>
+
+    
+    <td><script language=javascript> var e1 = "frissell4"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>17-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABRM.pdf">Rocky Mountain House</a></td>
+
+    <td>Pam  Tyas</td>
+
+    
+    <td><script language=javascript> var e1 = "pam.tyas"; var e2 = "gov.ab.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>26-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSA.pdf">Saint Albert</a></td>
+
+    <td>James Fox</td>
+
+    
+    <td><script language=javascript> var e1 = "St.Albert.CBC"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSH.pdf">Sheep River</a></td>
+
+    <td>Bruno Canadien</td>
+
+    
+    <td><script language=javascript> var e1 = "bcanadien"; var e2 = "outlook.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>27-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSL.pdf">Slave Lake</a></td>
+
+    <td>Patti Campsall</td>
+
+    
+    <td><script language=javascript> var e1 = "executive.director"; var e2 = "borealbirdcentre.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABTS.pdf">Snake's Head</a></td>
+
+    <td>Doug Collister (ABTS)</td>
+
+    
+    <td><script language=javascript> var e1 = "collistr"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>04-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSI.pdf">Spirit River</a></td>
+
+    <td>&nbsp;</td>
+
+    
+    <td>&nbsp;</td>
+    <td>15-Dec-2019</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSV.pdf">Spruce View</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSP.pdf">St. Paul</a></td>
+
+    <td>Paul Boisvert</td>
+
+    
+    <td><script language=javascript> var e1 = "hawkowl4"; var e2 = "telus.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>29-Dec-2017</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABST.pdf">Stettler</a></td>
+
+    <td>Karin Lindquist</td>
+
+    
+    <td><script language=javascript> var e1 = "kselindquist"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSR.pdf">Strathcona</a></td>
+
+    <td>Roseanna Gullekson</td>
+
+    
+    <td><script language=javascript> var e1 = "roseanna_gulleskon"; var e2 = "outlook.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>27-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABSY.pdf">Sylvan Lake</a></td>
+
+    <td>Judy Boyd</td>
+
+    
+    <td><script language=javascript> var e1 = "judy.boyd"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>18-Dec-2022</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABTV.pdf">Tawatinaw Valley</a></td>
+
+    <td>Caity Zimmermann</td>
+
+    
+    <td><script language=javascript> var e1 = "kczimmermann24"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>28-Dec-2025</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABTO.pdf">Tofield</a></td>
+
+    <td>Irene Crosland</td>
+
+    
+    <td><script language=javascript> var e1 = "crosland"; var e2 = "telusplanet.net"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABVE.pdf">Vermilion</a></td>
+
+    <td>Iris Davies</td>
+
+    
+    <td><script language=javascript> var e1 = "irisandralphdavies"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABVI.pdf">Viking</a></td>
+
+    <td>Andrew Tait</td>
+
+    
+    <td><script language=javascript> var e1 = "andytait"; var e2 = "shaw.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>20-Dec-2026</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABWL.pdf">Wabamun Lake</a></td>
+
+    <td>Angela Specht</td>
+
+    
+    <td><script language=javascript> var e1 = "spechtal"; var e2 = "gmail.com"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>02-Jan-2027</td>
+
+  </tr>
+
+
+  <tr>
+    <td><a target=blank href="https://naturecounts.b-cdn.net/downloads/cbc/maps/ABWP.pdf">Waterton Lakes National Park</a></td>
+
+    <td>Max Olsen</td>
+
+    
+    <td><script language=javascript> var e1 = "wlnp-volunteer"; var e2 = "pc.gc.ca"; var3 = 64; document.write(e1 + '&#' +var3 +";" + e2); </script></td>
+    <td>19-Dec-2026</td>
+
+  </tr>
+
+</tbody>
+</table>
+
+</form>
+
+
+
+			</div>
+		</div>
+	</div>
+
+	<footer id="main-footer" class="row p-1 nav justify-content-center">
+		<div class="pt-5 pb-3">
+			<div>
+				&copy; <script>document.write(new Date().getFullYear())</script>  
+				Birds Canada   |   
+				
+					<a href="https://www.birdscanada.org/our-policies/">Our Policies</a>  |   
+					Charitable Registration # 11902-4313-RR0001
+				
+			</div>
+		</div>
+	</footer>
+
+</div>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-12387576-2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'UA-12387576-2');
+</script>
+	</body>
+</html>

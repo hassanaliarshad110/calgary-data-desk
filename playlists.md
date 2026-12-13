@@ -186,3 +186,4 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
 - [ ] 2026-12-12 · Flames Shut Out 4-0 in Philadelphia, Hitmen Win 4-0 · YouTube: [Short](https://www.youtube.com/shorts/XRNYTztZ1r4) · Instagram: [trial reel](https://www.instagram.com/reel/Dg3urjzMBoD/)
+- [ ] 2026-12-13 · Calgary Christmas Bird Count: Most Magpies in North America · (scheduled for 19:45, not published yet)
