@@ -1549,3 +1549,43 @@ export function mountainFort({ peakH = 60, peakR = 46, seed = 61, rock = '#5a504
       guards.forEach((s, i) => { s.visible = k < .15 + i * .03; }); torches.forEach(f => f.userData.k(1 - clamp(k * 3))); dust.userData.k(Math.sin(clamp(k * 1.2) * Math.PI) * 1.1); } };
   return g;
 }
+
+// ---------- ep62 (Imam al-Hadi's and Imam al-Askari's houses: Samarra, the garrison town "al-'Askar") ----------
+// ranks: soldiers in formation as ONE InstancedMesh (featureless dark robe + head + turban + upright spear); rows along x, columns along -z.
+// userData.update(t, v) marches them along -z at speed v (with a step bob); userData.k(a) fades nothing (kept for API symmetry). Origin = front-centre.
+export function ranks({ rows = 6, cols = 10, gap = 1.6, h = 1.78, seed = 62, spear = true, mat = null } = {}) {
+  const prof = [[0, 0], [.32, 0], [.28, .35], [.23, .62], [.21, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
+  const parts = [new THREE.LatheGeometry(prof, 10).toNonIndexed(), new THREE.SphereGeometry(h * .08, 8, 6).translate(0, h * .93, 0).toNonIndexed(),
+    new THREE.SphereGeometry(h * .09, 8, 5, 0, Math.PI * 2, 0, Math.PI * .55).scale(1, .9, 1).translate(0, h * .955, 0).toNonIndexed()];
+  if (spear) { parts.push(new THREE.CylinderGeometry(h * .012, h * .012, h * 1.45, 5).translate(h * .3, h * .72, h * .05).toNonIndexed());
+    parts.push(new THREE.ConeGeometry(h * .03, h * .14, 5).translate(h * .3, h * 1.5, h * .05).toNonIndexed()); }
+  const geo = mergeGeometries(parts); const n = rows * cols; const im = new THREE.InstancedMesh(geo, mat || MAT.dark(), n); const r = rng(seed); const P = [];
+  for (let i = 0; i < rows; i++) for (let j = 0; j < cols; j++) P.push({ x: (j - (cols - 1) / 2) * gap + (r() - .5) * .08, z: -i * gap, s: .95 + r() * .1, ph: (i % 2) * Math.PI });
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.PI), S = new THREE.Vector3(), V = new THREE.Vector3();
+  im.userData.update = (t, v = 0) => { P.forEach((p, i) => { V.set(p.x, v ? Math.abs(Math.sin(t * 6 + p.ph)) * .05 : 0, p.z - v * t); S.setScalar(p.s); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  im.userData.update(0); im.frustumCulled = false; return im;
+}
+// banner: a pole with a waving cloth flag (vertex-animated plane). userData.update(t).
+export function banner({ h = 6, w = 1.6, fh = 1.0, col = '#1a1a1a', seed = 62 } = {}) {
+  const g = new THREE.Group(); const pole = new THREE.Mesh(new THREE.CylinderGeometry(.05, .06, h, 6), MAT.wood()); pole.position.y = h / 2; g.add(pole);
+  const tip = new THREE.Mesh(new THREE.ConeGeometry(.09, .3, 6), MAT.gold()); tip.position.y = h + .15; g.add(tip);
+  const geo = new THREE.PlaneGeometry(w, fh, 16, 4).translate(w / 2, 0, 0); const base = geo.attributes.position.array.slice();
+  const fl = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: col, roughness: .9, side: THREE.DoubleSide })); fl.position.y = h - fh / 2 - .1; g.add(fl); const ph = rng(seed)() * 6;
+  g.userData.update = t => { const a = geo.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const x = base[i]; a[i + 2] = Math.sin(x * 2.4 - t * 5 + ph) * .18 * (x / w); } geo.attributes.position.needsUpdate = true; geo.computeVertexNormals(); };
+  return g;
+}
+// armyCamp: a garrison camp — rows of dark tents along streets, banners at the street heads, a few fire pits (warm glow);
+// clear zones [[x, z, r]] keep a house or road free. userData.tents, banners, fires (Fire groups need userData.update by the page via K.tick), glow(u).
+export function armyCamp({ rows = 5, cols = 8, dx = 9, dz = 10, seed = 62, clear = [], fires = 4, tentCol = '#2a2018' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const tents = [], banners = [], pits = [];
+  for (let i = 0; i < rows; i++) for (let j = 0; j < cols; j++) { const x = (j - (cols - 1) / 2) * dx + (r() - .5) * 1.2, z = -i * dz + (r() - .5) * 1.2;
+    if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) continue;
+    const t = tent({ w: 5 + r() * 1.4, d: 3.6 + r() * .8, h: 2.3 + r() * .5, col: r() < .3 ? '#3a2c1e' : tentCol, seed: seed + i * 31 + j }); t.position.set(x, 0, z); t.rotation.y = (r() < .5 ? 0 : Math.PI) + (r() - .5) * .1; g.add(t); tents.push(t); }
+  for (let i = 0; i < rows; i++) { const b = banner({ h: 5.5 + r() * 1.5, col: r() < .5 ? '#141414' : '#3a1414', seed: seed + 100 + i }); b.position.set(-((cols - 1) / 2) * dx - dx * .7, 0, -i * dz - dz / 2); g.add(b); banners.push(b); }
+  const fm = new THREE.MeshStandardMaterial({ color: '#2a2420', roughness: 1 });
+  for (let k = 0; k < fires; k++) { const x = (r() - .5) * cols * dx * .8, z = -r() * rows * dz; if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) continue;
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.6, .15, 6, 12), fm); ring.rotation.x = Math.PI / 2; ring.position.set(x, .1, z); g.add(ring);
+    const f = fire({ w: .6, d: .6, h: 1.1, n: 140, size: 7, seed: seed + 200 + k, light: 14, dist: 16 }); f.position.set(x, .1, z); g.add(f); pits.push(f); }
+  g.userData = { tents, banners, fires: pits, update: t => banners.forEach(b => b.userData.update(t)), glow: u => tents.forEach((t, i) => t.userData.glow(u * (.6 + .4 * ((i * 7) % 5) / 4))) };
+  return g;
+}
