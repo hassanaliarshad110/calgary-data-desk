@@ -1,0 +1,15 @@
+{
+ "gfx": "/home/claude/work/gfx",
+ "cold": {"src": "/home/claude/susu/episodes/ep5/susuman_ep5_16x9.mp4", "start": 57.4, "end": 66.4},
+ "eps": [
+  {"ep": 5, "src": "/home/claude/susu/episodes/ep5/susuman_ep5_16x9.mp4", "start": 16.43, "end": 107.09, "chapter": "Bandar ne Dadi ka chashma churaya!"},
+  {"ep": 6, "src": "/home/claude/susu/episodes/ep6/susuman_ep6_16x9.mp4", "start": 36.3, "end": 110.41, "vend": 110.28, "chapter": "Mele mein nanhi Pari kho gayi!"},
+  {"ep": 10, "src": "/home/claude/media/ep10/susuman_ep10_16x9.mp4", "start": 0.0, "end": 105.6, "vend": 105.3, "chapter": "School van apne aap chal padi!"},
+  {"ep": 11, "src": "/home/claude/media/ep11/susuman_ep11_16x9.mp4", "start": 0.0, "end": 94.75, "vend": 94.7, "chapter": "Golu pilla platform par akela!"},
+  {"ep": 16, "src": "/home/claude/media/ep16/susuman_ep16_16x9.mp4", "start": 0.0, "end": 101.35, "chapter": "Kashti beh gayi, Basim akela!"},
+  {"ep": 14, "src": "/home/claude/media/ep14/susuman_ep14_16x9.mp4", "start": 14.7, "end": 113.95, "vend": 113.7, "chapter": "Madhumakhi ka chhatta toota, Dada Abu phans gaye!"},
+  {"ep": 9, "src": "/home/claude/media/ep9/susuman_ep9_16x9.mp4", "start": 0.0, "end": 94.14, "chapter": "Garmi mein chidiya chhat se giri!"},
+  {"ep": 17, "src": "/home/claude/media/ep17/susuman_ep17_16x9.mp4", "start": 0.0, "end": 94.8, "chapter": "Munni gubbaron ke saath udd gayi!"},
+  {"ep": 18, "src": "/home/claude/media/ep18/susuman_ep18_16x9.mp4", "start": 0.0, "end": null, "chapter": "Baba selfie lete-lete chhat ke kinaare par!"}
+ ]
+}

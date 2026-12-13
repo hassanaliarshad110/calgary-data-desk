@@ -16,11 +16,15 @@ EP = {1: ('Mano Billi Ko Bachao', '-70Gg8PqdOM', 'Ped par khud mat chadhna, bado
       12: ('Cricket Final', 'zgPMgByOrkk', 'Galti ho jaaye to sach bolo, aur pipe ya deewar par kabhi mat chadho'),
       13: ('Dadi Ki Kahani', 'ID3gM7SCj7A', 'Badon ki izzat karo, unki baat suno aur unki madad karo'),
       14: ('Mama Ko Shaq!', 'BDV9MmA0yeA', 'Shahad ki makkhiyon ke chhatte ko kabhi na chhedo, door raho aur badon ko batao'),
-      15: ('Rona Mana Hai!', 'pxmnCyIyMDc', 'Bijli ke taar mein phansi patang kabhi khud mat utaaro, seedha badon ko batao')}
+      15: ('Rona Mana Hai!', 'pxmnCyIyMDc', 'Bijli ke taar mein phansi patang kabhi khud mat utaaro, seedha badon ko batao'),
+      16: ('Kinaare Ki Kashti', 'j4qCPWHf-Ys', 'Paani ke paas hamesha badon ke saath raho'),
+      17: ('Gubbare Wali Udaan', '2QK34wK3qfY', 'Gubbare ki dori kabhi haath par mat lapeto'),
+      18: ('Baba Ki Selfie', '1Y3jcJTF0ew', 'Selfie ke liye kabhi kinaare par mat jao')}
 # one short danger phrase per episode for the description's 2nd line (episodes in chapter order)
 HOOK = {1: 'Mano billi ped par', 2: 'Moti pilla naale ki taraf', 3: 'kabootar manjhe mein', 4: 'kulfi ka thela dhalaan par', 5: 'Bandar Mama bijli ke khambe par',
         6: 'nanhi Pari mele mein gum', 7: 'injection ka dar', 8: 'gaay ne poora shehar rok diya', 9: 'chidiya garmi mein giri', 10: 'school van apne aap chal padi',
-        11: 'Golu pilla patri par', 12: 'Basim toot-te pipe par', 13: 'Dadi toote jangle par', 14: 'madhumakhiyon ne Dada Abu ko ghera', 15: 'Basim bijli ke khambe par'}
+        11: 'Golu pilla patri par', 12: 'Basim toot-te pipe par', 13: 'Dadi toote jangle par', 14: 'madhumakhiyon ne Dada Abu ko ghera', 15: 'Basim bijli ke khambe par',
+        16: 'Basim ki kashti jharne ki taraf', 17: 'Munni gubbaron ke saath hawa mein', 18: 'Baba chhat ke kinaare par'}
 def ts(s): s = int(s); return f'{s // 60}:{s % 60:02d}'
 n = len(ch['chapters'])
 d = ["Mama ko nahi pata… Qasim hi hai SUUU-SUUU-MAN! 🤫🦸‍♂️",
@@ -30,7 +34,7 @@ d += [f"{ts(c['start'])} {c['chapter']} (Ep {c['ep']})" for c in ch['chapters']]
 d += ["", "▶️ Har episode alag se dekhein:"]
 d += [f"Ep {e} – {EP[e][0]}: https://www.youtube.com/watch?v={EP[e][1]}" for e in sorted(c['ep'] for c in ch['chapters'])]
 d += ["", "📚 Seekh: " + " • ".join(EP[c['ep']][2] for c in ch['chapters']) + " 🙏", "",
-      "👪 Characters: Qasim (Susuman), Mama, Baba, Sakina Baaji, Dadi, Dada Abu, Basim, Zahra Miss, Latifa Baaji, Officer Gill, Dharmender, Ammar, Kulfi Chacha, Bunty, Guddu, Pari, Noor, Driver Chacha, Bandar Mama, Lali gaay + Chhotu, Mano billi, Moti pilla, Golu pilla, Kabootar, Chidiya",
+      "👪 Characters: Qasim (Susuman), Mama, Baba, Sakina Baaji, Dadi, Dada Abu, Basim, Zahra Miss, Latifa Baaji, Officer Gill, Dharmender, Ammar, Kulfi Chacha, Bunty, Guddu, Pari, Noor, Driver Chacha, Bandar Mama, Lali gaay + Chhotu, Mano billi, Moti pilla, Golu pilla, Munni, Kabootar, Chidiya",
       "🔔 LIKE aur SUBSCRIBE karo: https://www.youtube.com/channel/UCcRe0XnHPTeqmZeCMGOW0VQ?sub_confirmation=1", "",
       "Susuman | सुसुमैन | سوسومین — Hindi Urdu cartoon for kids", "",
       "#susuman #hindicartoon #urducartoon"]
@@ -38,6 +42,7 @@ title = sys.argv[3] if len(sys.argv) > 3 else "बंदर, गाय, बि�
 tags = ["susuman", "susuman all episodes", "susuman saare episodes", "susuman cartoon", "suusuu man", "susuman compilation", "सुसुमैन",
         "hindi cartoon", "urdu cartoon", "اردو کارٹون", "kids cartoon", "cartoon compilation", "desi cartoon", "superhero cartoon",
         "bandar wala cartoon", "school wala cartoon", "train wala cartoon", "moral story for kids"]
+if len(sys.argv) > 4: tags = json.loads(sys.argv[4])  # optional per-week tag list (JSON)
 out = {'title': title, 'description': '\n'.join(d), 'tags': tags}
 assert len(title) <= 100 and len(out['description']) < 5000
 json.dump(out, open(sys.argv[2], 'w'), indent=1, ensure_ascii=False); print(len(title), len(out['description'])); print(out['description'])
