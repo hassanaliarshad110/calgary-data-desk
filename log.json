@@ -11792,5 +11792,18 @@
     "youtube_count_note": "24 h window around 15:00: Dec 13 17:30 film, 19:45, 20:45; Dec 14 11:00, this; later Dec 14 slots (18:30 fun fact, 19:45 Right Now) at most 2 more = <= 8"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 1,
+  "category": "Calgary Right Now",
+  "title": "Calgary Weather Swing: −7.3°C to +6.6°C in One Day | Calgary Right Now",
+  "topic": "Same-day swing at YYC: low −7.3 °C this morning (07:00-08:00 ABT) to +6.6 °C at 3:00 PM ABT (13.9 °C rise; normal high −1); ECCC forecast Tuesday: north gusts to 70 km/h, 60% chance of flurries, Tuesday night low −9.",
+  "status": "in-progress",
+  "note": "Weather story taken by today's RIGHTNOW (19:45 IG+YT); a same-day MOMENT on this swing would duplicate it.",
+  "package": "packages/2026-12-14-RIGHTNOW-fourteen-degree-swing.md",
+  "production": "production/2026-12-14-RIGHTNOW-fourteen-degree-swing/"
  }
 ]
