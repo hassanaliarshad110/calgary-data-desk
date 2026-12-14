@@ -1,0 +1,247 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    1
+   ],
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "mean_acc": 0.97
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's airport warmed up more than fifteen degrees today.",
+    "said": "Calgary's airport warmed up more than fifteen degrees today.",
+    "heard": "Calgary's airport warmed up more than 15 degrees today.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.107,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "airport",
+      "before": "warmed",
+      "at": 0.97,
+      "was": 0.26,
+      "words": [
+       [
+        "airport",
+        0.54,
+        0.9
+       ],
+       [
+        "warmed",
+        0.9,
+        1.5
+       ],
+       [
+        "up",
+        1.5,
+        1.7
+       ],
+       [
+        "more",
+        1.7,
+        1.88
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Its low was minus seven point three this morning.",
+    "said": "Its low was minus seven point three this morning.",
+    "heard": "Its low was minus 7.3 this morning.",
+    "acc": 0.889,
+    "mismatches": [
+     "point->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.889
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 2.624,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 2,
+    "text": "By four this afternoon, it was plus seven point nine.",
+    "said": "By four this afternoon, it was plus seven point nine.",
+    "heard": "By 4 this afternoon, it was plus 7.9.",
+    "acc": 0.9,
+    "mismatches": [
+     "point->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.9
+     }
+    ],
+    "dur": 3.093,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The normal high for today is minus one.",
+    "said": "The normal high for today is minus one.",
+    "heard": "The normal high for today is minus 1.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.252,
+    "input_lufs": -21.4,
+    "flow_fixed": [
+     {
+      "after": "today",
+      "before": "is",
+      "at": 1.28,
+      "was": 0.24,
+      "words": [
+       [
+        "today",
+        0.86,
+        1.18
+       ],
+       [
+        "is",
+        1.18,
+        1.6
+       ],
+       [
+        "minus",
+        1.6,
+        1.88
+       ],
+       [
+        "one",
+        1.88,
+        2.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Tuesday's forecast turns it around: north winds gusting to seventy kilometres an hour, and a chance of flurries.",
+    "said": "Tuesday's forecast turns it around: north winds gusting to seventy kilometres an hour, and a chance of flurries.",
+    "heard": "Tuesday's forecast turns it around, north winds gusting to 70 kilometers an hour and a chance of flurries.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.592,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Then a forecast low of minus ten Tuesday night.",
+    "said": "Then a forecast low of minus ten Tuesday night.",
+    "heard": "then a forecast low of minus 10 Tuesday night.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 2.773,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Mild days or real winter? Which one?",
+    "said": "Mild days or real winter? Which one?",
+    "heard": "Mild days or real winter? Which one?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.088,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

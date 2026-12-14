@@ -11800,10 +11800,89 @@
   "kind": 1,
   "category": "Calgary Right Now",
   "title": "Calgary Weather Swing: −7.3°C to +7.9°C by 4 PM | Calgary Right Now",
-  "topic": "Same-day swing at YYC: low −7.3 °C this morning (07:00-08:00 ABT) to +7.9 °C at 4:00 PM ABT (15.2 °C rise; normal high −1); ECCC 4 PM forecast Tuesday: north gusts to 70 km/h, 60% chance of flurries, Tuesday night low −10.",
-  "status": "in-progress",
-  "note": "Weather story taken by today's RIGHTNOW (19:45 IG+YT): YYC −7.3 °C this morning to +7.9 °C at 4:00 PM ABT (rise 15.2 °C). A same-day MOMENT on this swing would duplicate it.",
-  "package": "packages/2026-12-14-RIGHTNOW-fourteen-degree-swing.md",
-  "production": "production/2026-12-14-RIGHTNOW-fourteen-degree-swing/"
+  "topic": "Same-day swing at the Calgary airport (CYYC): low −7.3 °C this morning (07:00-08:00 ABT) to +7.9 °C at 4:00 PM ABT, a rise of 15.2 °C; normal high −1. ECCC 4:00 PM ABT forecast for Tuesday Dec 15: north 40 km/h gusting to 70, 60% chance of flurries, Tuesday night low −10.",
+  "hook": "Calgary's airport warmed up more than fifteen degrees today. (on screen: YOU FELT THIS TODAY + big ↑15.2°C, WARMER BY 4 PM · YYC AIRPORT)",
+  "why_this_story": "Kind 1 (weather people feel today); last RIGHTNOW was kind 3 (Dec 13). No MOMENT posted today (watch: nothing rare at 10:41; Metricool shows no moment post). Different event, day and angle from the Dec 10 warm-today/storm-Friday reel and the Dec 6 overnight chinook MOMENT. Monday: normal REEL.",
+  "candidates_considered": [
+   "Flames: no game since Dec 11 (already covered Dec 12)",
+   "City NYE CTrain until 4 a.m. / 2027 fare changes (kind 3, same kind as Dec 13; NYE not this week)"
+  ],
+  "dropped": [],
+  "central_figure": "↑15.2 °C at YYC: −7.3 °C (7-8 AM) to +7.9 °C (4 PM), Mon Dec 14, 2026 (NAV CANADA via ECCC SWOB)",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261214/CYYC/",
+   "https://weather.gc.ca/en/location/index.html?coords=51.046%2C-114.057",
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/21/20261214T214554.377Z_MSC_CitypageWeather_s0000047_en.xml",
+   "https://weather.gc.ca/past_conditions/index_e.html?station=yyc",
+   "https://www.ctvnews.ca/calgary/article/warm-and-windy-start-to-the-week-with-snow-possible-tuesday/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "22:16 UTC (4:16 PM ABT): newest ECCC Calgary file (AB/22 220138Z) still the 4:00 PM forecast (Tuesday north gusting to 70, 60% flurries, Tuesday night low minus 10), no warnings; CYYC 23Z record not yet published, observed figures are tied to 7-8 AM and 4 PM so a later reading cannot falsify them.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-14-RIGHTNOW-round3.md",
+   "round1": "audits/2026-12-14-RIGHTNOW-round1.md (NOT APPROVED: hook 'just' and unnamed station, forecast low not framed as forecast, bar label, C1 citation; tomorrow->Tuesday)",
+   "round2": "audits/2026-12-14-RIGHTNOW-round2.md (NOT APPROVED: the 22Z record showed 7.9 at 4 PM, so 'almost fourteen degrees today' understated the day; reworked to 15.2 by 4 PM; unlisted chart chip)",
+   "round3": "audits/2026-12-14-RIGHTNOW-round3.md (APPROVED, no required fixes)",
+   "forecast_change": "ECCC 4:00 PM ABT issue changed Tuesday night low from minus 9 to minus 10 before round 2; updated"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 7,
+   "asr_mean_acc": 0.97,
+   "check_lines": [
+    1
+   ],
+   "check_note": "line 1 'minus seven point three' written by the listen-back model as 'minus 7.3' (number normalisation; all three takes); accepted as on Dec 12-13",
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "durs": [
+    3.107,
+    2.624,
+    3.093,
+    2.252,
+    6.592,
+    2.773,
+    3.088
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 26.46,
+  "identity": "Data Explainer lead (counter slams, kinetic hook, hourly line chart, comparison bars to scale) + Civic map (real city limits, airport pin); cold-to-warm-to-cold palette; full frame edge to edge; no logos or photos",
+  "package": "packages/2026-12-14-RIGHTNOW-temperature-swing.md",
+  "production": "production/2026-12-14-RIGHTNOW-temperature-swing/",
+  "video_path": "studio-videos/2026-12-14-RIGHTNOW-temperature-swing/temperature-swing.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-RIGHTNOW-temperature-swing/temperature-swing.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-RIGHTNOW-temperature-swing/temperature-swing-thumb.jpg",
+  "link": "https://calgaryinsight.ca/?view=cameras&utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "curl HTTP 200 on Dec 14, 2026 (evidence/calgaryinsight_cameras.html; data-view cameras 'Traffic cameras'); no weather-specific page on the site",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: ↑15.2°C and first hook word 'YOU' at frame 0, hook complete and chip by 0.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "12-frame contact sheet: 9 scenes, captions = approved narration, counters land on audited values, chart values = SWOB air_temp, bars to scale, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.4 LUFS; 26.5 s; 6.0 MB",
+   "scores": "no 0s; fixes before final: hook number overflow (230->210 px, slam 1.25->1.12), chart and bars moved clear of captions, low counter overflow (280->230 px), frame-0 empty source bar removed"
+  },
+  "youtube_24h_count": "5 incl. this one (Dec 13 19:45 bird count, Dec 13 20:45 Mount Royal, Dec 14 11:00 Signal Hill, Dec 14 15:00 school flags): under 8",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 468532817,
+    "uuid": "1901229016545839452",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1901229016545839452",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal; Monday)",
+    "publish_at": "2026-12-14T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING (scheduled; confirmed by the next run)"
+   }
+  ]
  }
 ]

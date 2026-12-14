@@ -1,19 +1,19 @@
-/* 2026-12-14 Calgary Right Now (kind 1, weather people feel): "Calgary's airport warmed up almost fourteen degrees today."
- * CYYC (NAV CANADA observation via ECCC SWOB-ML): low -7.3 C (min past hour, 07:00-08:00 ABT), +6.6 C at 3:00 PM ABT -> 13.9 C rise.
- * ECCC Calgary normal high -1 C. ECCC Calgary forecast for Tuesday Dec 15: north 40 km/h gusting to 70, 60% chance of flurries, Tuesday night low -9.
+/* 2026-12-14 Calgary Right Now (kind 1, weather people feel): "Calgary's airport warmed up more than fifteen degrees today."
+ * CYYC (NAV CANADA observation via ECCC SWOB-ML): low -7.3 C (min past hour, 07:00-08:00 ABT), +7.9 C at 4:00 PM ABT -> 15.2 C rise.
+ * ECCC Calgary normal high -1 C. ECCC Calgary forecast for Tuesday Dec 15: north 40 km/h gusting to 70, 60% chance of flurries, Tuesday night low -10 (4:00 PM ABT forecast).
  * Lead identity Data Explainer (counter slams, kinetic hook, line chart, comparison bars) + Civic map (real city limits, airport pin).
  * Continuity: the rise is gold; cold readings and Tuesday are ice blue. Full frame edge to edge, no boxed pictures (0d rule 7).
- * Every on-screen figure maps to the audited claims table (packages/2026-12-14-RIGHTNOW-fourteen-degree-swing.md, C1-C11).
+ * Every on-screen figure maps to the audited claims table (packages/2026-12-14-RIGHTNOW-temperature-swing.md, C1-C11).
  * Render: python3 ../../motion/engine/render.py scene.js out.mp4 --geo ../../motion/geo/calgary_base.json --workers 3 --param durs=a,b,c,d,e,f,g */
 const W = 1080, H = 1920, CX = (W - 120) / 2 + 30, THUMB = !!(window.PARAMS && window.PARAMS.thumb);
 const DURS = (window.PARAMS && window.PARAMS.durs) ? window.PARAMS.durs.split(',').map(Number) : [2.6, 2.6, 2.9, 2.4, 5.2, 2.9, 2.4];
 const S = M.script([
-  { text: "Calgary's airport warmed up almost fourteen degrees today.", dur: DURS[0] },
+  { text: "Calgary's airport warmed up more than fifteen degrees today.", dur: DURS[0] },
   { text: 'Its low was minus seven point three this morning.', dur: DURS[1] },
-  { text: 'By three this afternoon, it was plus six point six.', dur: DURS[2] },
+  { text: 'By four this afternoon, it was plus seven point nine.', dur: DURS[2] },
   { text: 'The normal high for today is minus one.', dur: DURS[3] },
-  { text: "Tuesday's forecast flips it: north winds gusting to seventy kilometres an hour, and a chance of flurries.", dur: DURS[4] },
-  { text: 'Then a forecast low of minus nine Tuesday night.', dur: DURS[5] },
+  { text: "Tuesday's forecast turns it around: north winds gusting to seventy kilometres an hour, and a chance of flurries.", dur: DURS[4] },
+  { text: 'Then a forecast low of minus ten Tuesday night.', dur: DURS[5] },
   { text: 'Mild days or real winter? Which one?', dur: DURS[6] },
 ], { lead: .25, gap: .2, tail: 1.5 });
 const sc = S.scenes;
@@ -22,8 +22,8 @@ const OBS = "Observation: NAV CANADA via Environment Canada · Calgary Int'l Air
 const FC = 'Environment Canada forecast for Calgary · issued Dec 14, 2026';
 const MAPSRC = 'Map data © OpenStreetMap contributors · City of Calgary Open Data';
 const chipIn = (c, s, t, t0, y, o = {}) => { const k = THUMB ? 1 : M.seg(t, t0, t0 + .3, 'outBack'); if (k > 0) M.chip(c, s, o.x ?? CX, y, Object.assign({ align: 'center', size: 54, alpha: Math.min(1, k) }, o)); };
-// hourly air_temp at CYYC, 00:00-15:00 ABT (06Z-21Z records), exactly as in evidence/cyyc_today_so_far.txt (C9)
-const HOURLY = [-4.0, -5.5, -4.2, -4.6, -5.2, -5.1, -4.8, -5.9, -5.2, -4.5, -3.8, -2.6, -1.0, 0.8, 4.6, 6.6];
+// hourly air_temp at CYYC, 00:00-16:00 ABT (06Z-22Z records), exactly as in evidence/cyyc_today_so_far.txt (C9)
+const HOURLY = [-4.0, -5.5, -4.2, -4.6, -5.2, -5.1, -4.8, -5.9, -5.2, -4.5, -3.8, -2.6, -1.0, 0.8, 4.6, 6.6, 7.9];
 
 // ---------- skies (full frame) ----------
 function swingSky(c, t, warm) { // warm 0 = frosty dawn, 1 = gold afternoon
@@ -76,34 +76,34 @@ function airportPin(c, t, k) {
 
 // ---------- S3 chart: today's hourly readings, drawn left to right ----------
 function hourly(c, t, p) {
-  const x0 = 110, x1 = 950, y0 = 520, y1 = 1120, lo = -9, hi = 9, X = i => x0 + i / 15 * (x1 - x0), Y = v => y1 - (v - lo) / (hi - lo) * (y1 - y0);
+  const x0 = 110, x1 = 950, y0 = 520, y1 = 1120, lo = -9, hi = 9, N = HOURLY.length - 1, X = i => x0 + i / N * (x1 - x0), Y = v => y1 - (v - lo) / (hi - lo) * (y1 - y0);
   c.save();
   c.strokeStyle = 'rgba(255,255,255,.14)'; c.lineWidth = 2; [-8, -4, 4, 8].forEach(v => { c.beginPath(); c.moveTo(x0, Y(v)); c.lineTo(x1, Y(v)); c.stroke(); });
   c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 4; c.setLineDash([16, 12]); c.beginPath(); c.moveTo(x0 - 20, Y(0)); c.lineTo(x1 + 30, Y(0)); c.stroke(); c.setLineDash([]);
   M.text(c, '0°', x0 - 30, Y(0) - 50, { size: 40, weight: 800, color: '#fff' });
-  [[0, 'MIDNIGHT'], [12, 'NOON'], [15, '3 PM']].forEach(([i, l]) => M.text(c, l, X(i), y1 + 70, { size: 36, weight: 800, align: i === 15 ? 'right' : i ? 'center' : 'left', color: '#c9d6e8' }));
+  [[0, 'MIDNIGHT'], [12, 'NOON'], [N, '4 PM']].forEach(([i, l]) => M.text(c, l, X(i), y1 + 70, { size: 36, weight: 800, align: i === N ? 'right' : i ? 'center' : 'left', color: '#c9d6e8' }));
   // the -7.3 low (07:00-08:00, minute unknown): its own ice-blue marker between 7 and 8, not on the hourly line (C1)
   const ka = M.seg(p, .35, .55, 'outBack');
   if (ka > 0) { const mx = (X(7) + X(8)) / 2, my = Y(-7.3); c.globalAlpha = Math.min(1, ka); c.fillStyle = ICE; c.beginPath(); c.moveTo(mx, my + 26); c.lineTo(mx - 22, my - 10); c.lineTo(mx + 22, my - 10); c.closePath(); c.fill();
     M.text(c, 'LOW −7.3°C (7–8 AM)', mx, my + 44, { size: 42, weight: 900, align: 'center', color: ICE }); c.globalAlpha = 1; }
   // hourly line, gold where above zero
-  const q = M.clamp ? M.clamp(p) : Math.max(0, Math.min(1, p)), f = q * 15; let lx = X(0), ly = Y(HOURLY[0]);
+  const q = M.clamp ? M.clamp(p) : Math.max(0, Math.min(1, p)), f = q * N; let lx = X(0), ly = Y(HOURLY[0]);
   c.lineWidth = 10; c.lineJoin = c.lineCap = 'round';
-  for (let i = 1; i <= Math.ceil(f) && i < 16; i++) { const u = Math.min(1, f - (i - 1)), nx = M.lerp(X(i - 1), X(i), u), ny = M.lerp(Y(HOURLY[i - 1]), Y(HOURLY[i]), u);
+  for (let i = 1; i <= Math.ceil(f) && i <= N; i++) { const u = Math.min(1, f - (i - 1)), nx = M.lerp(X(i - 1), X(i), u), ny = M.lerp(Y(HOURLY[i - 1]), Y(HOURLY[i]), u);
     c.strokeStyle = HOURLY[i] > 0 ? GOLD : '#e6f2ff'; c.beginPath(); c.moveTo(lx, ly); c.lineTo(nx, ny); c.stroke(); lx = nx; ly = ny; }
   c.fillStyle = q >= 1 ? GOLD : '#fff'; c.beginPath(); c.arc(lx, ly, 18, 0, 7); c.fill();
-  if (q >= 1) { const k = M.seg(t, sc[2].sceneDur * .62, sc[2].sceneDur * .62 + .3, 'outBack'); if (k > 0) M.text(c, '+6.6°C', X(15) - 10, Y(6.6) - 150, { size: 120 * Math.min(1.1, k), weight: 900, align: 'right', color: GOLD, stroke: 8, strokeColor: '#06101f' }); }
+  if (q >= 1) { const k = M.seg(t, sc[2].sceneDur * .62, sc[2].sceneDur * .62 + .3, 'outBack'); if (k > 0) M.text(c, '+7.9°C', X(N) - 10, Y(7.9) - 150, { size: 120 * Math.min(1.1, k), weight: 900, align: 'right', color: GOLD, stroke: 8, strokeColor: '#06101f' }); }
   c.restore();
 }
 
 window.FILM = M.film({ W, H, identity: 'explainer', scenes: [
-  // S0 HOOK (frame 0): cold-to-warm sky, rising arrow, ↑13.9°C already slamming in, hook words punching, chip (C3, C11)
+  // S0 HOOK (frame 0): cold-to-warm sky, rising arrow, ↑15.2°C already slamming in, hook words punching, chip (C3, C11)
   { dur: sc[0].sceneDur, trans: { kind: 'whip', dur: .3 }, draw: (c, t) => {
       const w = THUMB ? .85 : M.lerp(.35, 1, M.seg(t, 0, sc[0].sceneDur, 'inOutSine')); swingSky(c, t, w); rise(c, t, THUMB ? 1 : M.seg(t, 0, .6, 'outCubic'));
       const k = THUMB ? 1 : M.seg(t, 0, .35, 'outBack'), s = M.lerp(1.12, 1, k);
-      c.save(); c.translate(CX, THUMB ? 860 : 860); c.scale(s, s); M.text(c, '↑13.9°C', 0, 0, { size: THUMB ? 230 : 210, weight: 900, align: 'center', base: 'middle', color: '#fff', stroke: 10, strokeColor: '#7a3b00' }); c.restore();
+      c.save(); c.translate(CX, THUMB ? 860 : 860); c.scale(s, s); M.text(c, '↑15.2°C', 0, 0, { size: THUMB ? 230 : 210, weight: 900, align: 'center', base: 'middle', color: '#fff', stroke: 10, strokeColor: '#7a3b00' }); c.restore();
       M.kinetic(c, 'You felt this today', THUMB ? 9 : t, CX, 300, { t0: -.12, size: 128, maxW: 900, every: .09, highlight: ['today'], accent: GOLD });
-      chipIn(c, 'WARMER BY 3 PM · YYC AIRPORT', t, .45, 1060, { size: 52, bg: NAVY, color: '#fff' });
+      chipIn(c, 'WARMER BY 4 PM · YYC AIRPORT', t, .45, 1060, { size: 52, bg: NAVY, color: '#fff' });
       if (THUMB) chipIn(c, 'MON DEC 14', t, 0, 1190, { size: 50, bg: GOLD, color: '#0b1f3a' });
       else if (t > .6) M.source(c, OBS, 40, 1500, { size: 20, maxW: 1000 });
   } },
@@ -118,32 +118,32 @@ window.FILM = M.film({ W, H, identity: 'explainer', scenes: [
   // S2 THE LOW: frosty dawn, counter to −7.3°C (C1)
   { dur: sc[1].sceneDur * .55, trans: { kind: 'whip', dur: .3 }, draw: (c, t) => {
       const d = sc[1].sceneDur * .55; swingSky(c, t, 0); frost(c, .4 + .5 * M.seg(t, 0, d)); M.weather(c, 'snow', t, W, H, { count: 120, speed: .5, wind: 10, seed: 6 });
-      M.counter(c, 7.3, M.seg(t, .05, d * .6), CX, 640, { size: 280, weight: 900, color: ICE, decimals: 1, prefix: '−', suffix: '°C', slam: true, accent: '#fff', stroke: 8, strokeColor: '#06101f' });
+      M.counter(c, 7.3, M.seg(t, .05, d * .6), CX, 640, { size: 230, weight: 900, color: ICE, decimals: 1, prefix: '−', suffix: '°C', slam: true, accent: '#fff', stroke: 8, strokeColor: '#06101f' });
       chipIn(c, "THIS MORNING'S LOW · 7–8 AM", t, .2, 1010, { size: 54, bg: '#fff', color: '#06101f' });
       chipIn(c, 'OBSERVATION', t, .35, 300, { size: 40, bg: GOLD, color: '#06101f' });
       M.source(c, OBS, 40, 1500, { size: 20, maxW: 1000 });
   } },
-  // S3 THE CLIMB: today's hourly readings draw left to right, through zero, to +6.6 at 3 PM (C2, C9)
+  // S3 THE CLIMB: today's hourly readings draw left to right, through zero, to +7.9 at 4 PM (C2, C9)
   { dur: sc[2].sceneDur, trans: { kind: 'push', dur: .3 }, draw: (c, t) => {
       swingSky(c, t, M.seg(t, 0, sc[2].sceneDur, 'inOutSine') * .8); c.fillStyle = 'rgba(8,16,30,.62)'; c.fillRect(0, 0, W, H);
       hourly(c, t, M.seg(t, .1, sc[2].sceneDur * .6, 'inOutSine'));
       chipIn(c, "TODAY · HOURLY · YYC", t, .05, 300, { size: 52, bg: GOLD, color: '#0b1f3a' });
       M.source(c, OBS, 40, 1500, { size: 20, maxW: 1000 });
   } },
-  // S4 VS NORMAL: two bars, normal high −1 vs today at 3 PM +6.6 (C4, C2)
+  // S4 VS NORMAL: two bars, normal high −1 vs today at 4 PM +7.9 (C4, C2)
   { dur: sc[3].sceneDur, trans: { kind: 'whip', dur: .3 }, draw: (c, t) => {
       swingSky(c, t, .9); c.fillStyle = 'rgba(8,16,30,.55)'; c.fillRect(0, 0, W, H);
-      const p = M.seg(t, .05, sc[3].sceneDur * .55, 'outCubic'), base = 880, u = 55; // 55 px per degree from the zero line
+      const p = M.seg(t, .05, sc[3].sceneDur * .55, 'outCubic'), base = 880, u = 50; // 50 px per degree from the zero line
       c.save(); c.strokeStyle = 'rgba(255,255,255,.75)'; c.lineWidth = 4; c.setLineDash([16, 12]); c.beginPath(); c.moveTo(0, base); c.lineTo(W, base); c.stroke(); c.setLineDash([]);
       M.text(c, '0°', 40, base - 50, { size: 40, weight: 800, color: '#fff' });
       c.fillStyle = '#c9d6e8'; c.fillRect(220, base, 240, 1 * u * p); // normal high −1 (below zero)
-      c.fillStyle = GOLD; c.fillRect(620, base - 6.6 * u * p, 240, 6.6 * u * p); c.restore();
+      c.fillStyle = GOLD; c.fillRect(620, base - 7.9 * u * p, 240, 7.9 * u * p); c.restore();
       const a = M.seg(t, .3, .6);
       M.text(c, '−1°C', 340, base + 1 * u + 30, { size: 110, weight: 900, align: 'center', color: '#fff', alpha: a });
       M.text(c, 'NORMAL HIGH', 340, base + 1 * u + 160, { size: 48, weight: 900, align: 'center', color: '#c9d6e8', alpha: a });
-      M.text(c, '+6.6°C', 740, base - 6.6 * u - 150, { size: 110, weight: 900, align: 'center', color: GOLD, alpha: a, stroke: 6, strokeColor: '#06101f' });
-      M.text(c, 'TODAY 3 PM', 740, base + 30, { size: 48, weight: 900, align: 'center', color: '#fff', alpha: a });
-      chipIn(c, 'DEC 14', t, .05, 300, { size: 54, bg: '#fff', color: '#0b1f3a' });
+      M.text(c, '+7.9°C', 740, base - 7.9 * u - 150, { size: 110, weight: 900, align: 'center', color: GOLD, alpha: a, stroke: 6, strokeColor: '#06101f' });
+      M.text(c, 'TODAY 4 PM', 740, base + 30, { size: 48, weight: 900, align: 'center', color: '#fff', alpha: a });
+      chipIn(c, 'DEC 14', t, .05, 300, { size: 54, bg: '#fff', color: '#0b1f3a', x: 340 });
       M.source(c, OBS + ' · Normal: Environment Canada', 40, 1500, { size: 20, maxW: 1000 });
   } },
   // S5 TUESDAY WIND: streaks rush down from the north, counter rolls to 70 km/h gusts (C5)
@@ -166,10 +166,10 @@ window.FILM = M.film({ W, H, identity: 'explainer', scenes: [
       chipIn(c, 'FORECAST', t, .25, 420, { size: 40, bg: PURP, color: '#06101f' });
       M.source(c, FC, 40, 1500, { size: 20, maxW: 1000 });
   } },
-  // S7 TUESDAY NIGHT: −9°C drops in, frost creeps from the edges (C7)
+  // S7 TUESDAY NIGHT: −10°C drops in, frost creeps from the edges (C7)
   { dur: sc[5].sceneDur, trans: { kind: 'push', dur: .3 }, draw: (c, t) => {
       stormSky(c, t, 1); M.weather(c, 'snow', t, W, H, { count: 160, speed: .8, wind: 40, seed: 12 }); frost(c, M.seg(t, 0, sc[5].sceneDur));
-      const k = M.seg(t, 0, .4, 'outBack'); M.text(c, '−9°C', CX, M.lerp(420, 620, Math.min(1, k)), { size: 320, weight: 900, align: 'center', color: ICE, alpha: Math.min(1, k * 2), stroke: 8, strokeColor: '#06101f' });
+      const k = M.seg(t, 0, .4, 'outBack'); M.text(c, '−10°C', CX, M.lerp(420, 620, Math.min(1, k)), { size: 320, weight: 900, align: 'center', color: ICE, alpha: Math.min(1, k * 2), stroke: 8, strokeColor: '#06101f' });
       chipIn(c, 'TUESDAY NIGHT · LOW', t, .3, 1010, { size: 56, bg: '#fff', color: '#06101f' });
       chipIn(c, 'FORECAST', t, .45, 300, { size: 40, bg: PURP, color: '#06101f' });
       M.source(c, FC, 40, 1500, { size: 20, maxW: 1000 });
@@ -178,7 +178,8 @@ window.FILM = M.film({ W, H, identity: 'explainer', scenes: [
   { dur: sc[6].sceneDur, trans: { kind: 'dissolve', dur: .25 }, draw: (c, t) => {
       CAM = { x: -1000, y: -1500, z: .046 }; baseMap(c, t, { cold: true }); M.weather(c, 'snow', t, W, H, { count: 220, wind: 60, seed: 3 });
       c.fillStyle = 'rgba(8,16,30,.55)'; c.fillRect(0, 0, W, H);
-      M.closer(c, 'Mild days or real winter? Which one?', M.seg(t, 0, sc[6].sceneDur, 'linear'), W, H, { highlight: ['mild', 'winter?'], accent: GOLD });
+      M.closer(c, 'Mild days or real winter? Which one?', M.seg(t, 0, sc[6].sceneDur, 'linear'), W, H, { highlight: ['mild', 'winter'], accent: GOLD });
+      M.source(c, MAPSRC, 40, 1500, { size: 20, maxW: 1000 });
   } },
 ], overlay: (c, t, info) => {
   if (THUMB) { M.header(c, window.LOGO, W, H); return; }
