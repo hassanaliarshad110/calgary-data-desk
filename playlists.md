@@ -97,6 +97,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Monday/Wednesday/Friday news explained.
 
 ### To add
+- [ ] 2026-12-14 · Alberta School Flag Rules Explained: What Changes January 4 · YouTube: (scheduled, not published yet)
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
 - [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · YouTube: [Short](https://www.youtube.com/shorts/mo6xYDQecAs) · Facebook: [reel](https://facebook.com/reel/1183704860858655)
 - [ ] 2026-12-09 · Calgary Budget Deadline: What It Means for Your Property Tax · YouTube: [Short](https://www.youtube.com/shorts/PysMYC2R45I) · Instagram: [reel](https://www.instagram.com/reel/DgvgIqfCCAt/) · no Facebook (fails the 0d topic test)

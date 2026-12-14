@@ -9745,11 +9745,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-13T11:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3279076323623743894",
-    "youtube_count_note": "Dec 9 already has 5 YouTube uploads (09:30 film, 10:00 part, 12:30 short, 17:30 film, 22:15 Right Now) and the 24 h around 18:30 is over 8; Dec 10 is full (10:00 x2, 11:00, Thursday 14:00 Remember This), Dec 11 has 10:00 Part 3, 16:00 pipe film plus flagship and news, Dec 12 has 10:00 Part 4 and the 15:00 long video; Dec 13 11:00 is the first 10/11/14 slot under both caps. Fun-fact Shorts are lowest priority."
+    "youtube_count_note": "Dec 9 already has 5 YouTube uploads (09:30 film, 10:00 part, 12:30 short, 17:30 film, 22:15 Right Now) and the 24 h around 18:30 is over 8; Dec 10 is full (10:00 x2, 11:00, Thursday 14:00 Remember This), Dec 11 has 10:00 Part 3, 16:00 pipe film plus flagship and news, Dec 12 has 10:00 Part 4 and the 15:00 long video; Dec 13 11:00 is the first 10/11/14 slot under both caps. Fun-fact Shorts are lowest priority.",
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/42_4OAb3Fgs"
+    }
    }
   ]
  },
@@ -10209,11 +10213,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-14T11:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "youtube_deferred": true,
     "videoThumbnailUrl": true,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8961228836734323492",
-    "note": "Dec 10 already has 5 YouTube uploads (10:00 x2, 11:00, 14:00, 19:45) and Dec 11-13 are full under the 4-a-day rule (section 0); first day with room is Mon Dec 14"
+    "note": "Dec 10 already has 5 YouTube uploads (10:00 x2, 11:00, 14:00, 19:45) and Dec 11-13 are full under the 4-a-day rule (section 0); first day with room is Mon Dec 14",
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/k-OWt1uPyh0"
+    }
    }
   ]
  },
@@ -11357,7 +11365,8 @@
     "publish_at": "2026-12-13T12:30 America/Edmonton",
     "status": "ERROR",
     "detailedStatus": "The request metadata specifies an invalid or empty video title.",
-    "confirmed": "2026-12-13 (PM run)"
+    "confirmed": "2026-12-13 (PM run)",
+    "error_note": "re-checked by 2026-12-14 CIVIC run (getScheduledPosts): still ERROR (title was 112 characters, over YouTube 100 limit)"
    },
    {
     "metricool_id": 466463655,
@@ -11453,12 +11462,17 @@
      "youtube short"
     ],
     "publish_at": "2026-12-13T19:45 America/Edmonton",
-    "status": "scheduled",
-    "first_comment": "🔗 Where to see Calgary's wild side, from Fish Creek to Nose Hill: https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now"
+    "status": "PUBLISHED",
+    "first_comment": "🔗 Where to see Calgary's wild side, from Fish Creek to Nose Hill: https://calgaryinsight.ca/visit/river/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg6TjlUoyAu/",
+     "youtube": "https://www.youtube.com/shorts/c1bWZkQ-xo4"
+    },
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-13T19:45",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-13",
@@ -11517,7 +11531,11 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-13T20:45 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1487584069477930"
+    },
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)"
    },
    {
     "metricool_id": 466864448,
@@ -11527,7 +11545,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-13T20:45 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg6aYCsstsh/",
+     "youtube": "https://www.youtube.com/shorts/rNX48iMKnqE"
+    },
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -11625,7 +11648,13 @@
     "publish_at": "2026-12-14T11:00",
     "first_comment": "🔗 Explore downtown Calgary today: https://calgaryinsight.ca/visit/downtown/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
     "note": "11:00 slot kept; a YouTube-only Short (Metricool 463207943, Signal Hill) is also at 11:00 on a different network, as on Dec 13; other post today 18:00 (Facebook+Instagram)",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "thumbnail": "videoThumbnailUrl accepted",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1402712718451319",
+     "instagram": "https://www.instagram.com/reel/Dg782H4NXy6/"
+    },
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-14T11:00",
@@ -11658,6 +11687,110 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2025&Month=12&Day=14&timeframe=2&submit=Download+Data",
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Alberta's new school flag rules: not just any flag",
+  "topic_used": "News explained: students and others (a few dozen protesters) rallied outside Calgary City Hall on Fri Dec 11 against Alberta's school flag rules, which take effect Jan 4, 2027: Canadian and Alberta flags required at every school; municipal, sports team and Franco-Albertan flags allowed; First Nations, Métis Settlement and foreign national flags only on set days or official occasions; other flags need approval and can't be a political, social or ideological statement; late-Nov change: existing schools need no extra flagpoles. Province vs ATA quotes (Oct 23).",
+  "changed_from_calendar": null,
+  "why_this_story": "Most-reported new Calgary civic story of the past 48 h not already in log.json (CTV News Calgary Dec 13; our Calgary News Dec 13; rules from Government of Alberta release and The Canadian Press). Passed over: budget follow-ups (covered Dec 9 and 11), Crescent Heights safe-housing land-use vote (Dec 8, older than 48 h), Coalhurst school-bus deaths and Okotoks/transit collisions (tragedy/victims rule), mild-week forecast (Right Now territory).",
+  "facebook_topic_test": "FAIL (provincial policy/process story, PLAYBOOK 0d.1): Instagram + YouTube only, no Facebook.",
+  "central_figure": "Rules take effect January 4, 2027 (Government of Alberta release Nov 2026; The Canadian Press Oct 23, 2026); rally of 'a few dozen protesters' at Calgary City Hall (CTV News Calgary, Dec 13, 2026)",
+  "sources": [
+   "https://www.ctvnews.ca/calgary/article/calgary-students-protest-provinces-flag-policy-at-rally-outside-city-hall/",
+   "https://ca.news.yahoo.com/alberta-introduces-flag-rules-restrictions-184809305.html",
+   "https://cochranenow.com/articles/new-rules-for-school-flag-displays-take-effect-in-january",
+   "https://educationnewscanada.com/article/education/level/k12/3/1230555/changes-to-school-flagpole-policy.html",
+   "https://www.westernstandard.news/news/alberta-drops-requirement-for-existing-schools-to-install-extra-flagpoles/79014"
+  ],
+  "length_s": 44.73,
+  "video_path": "studio-videos/2026-12-14-CIVIC/alberta-school-flag-rules.mp4",
+  "thumbnail": "studio-videos/2026-12-14-CIVIC/alberta-school-flag-rules-thumb.jpg",
+  "package": "packages/2026-12-14-CIVIC-alberta-school-flag-rules.md",
+  "scene": "production/2026-12-14-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (real-map dive and pin on City Hall, place chip + VERIFIED, document card with APPROVAL NEEDED stamp, split quote cards PROVINCE / TEACHERS' ASSOCIATION, two-stop timeline + school outline) + Storyteller frame-0 drone dive + Data Explainer icon reveal and two-column sort; motif: the flagpole (empty '?' flag at frame 0)",
+  "link": "https://calgaryinsight.ca/news/2026-12-13-calgary-students-rally-at-city-hall-against-alberta-s-new-school-flag-/?utm_source=instagram&utm_medium=social&utm_campaign=alberta-school-flag-rules",
+  "link_check": "200 with the article's title (curl from the workspace, 13:38); WebFetch was refused by the unattended permission gate (PROVENANCE_REQUIRED) as in earlier runs.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-14-CIVIC.md",
+   "round1": "audits/2026-12-14-CIVIC-round1.md (NOT APPROVED: 'Nov 25' timeline date, 'Other flags need approval' too broad, set-days column omitted foreign flags, caption 'your child's school'; all fixed)"
+  },
+  "narration": {
+   "lines": 8,
+   "durs_kokoro": [
+    3.883,
+    5.545,
+    3.243,
+    8.691,
+    6.699,
+    6.747,
+    3.925,
+    5.285
+   ],
+   "tempo": "atempo 1.08 on lines 1,3,4,5 and 1.05 on lines 2,6 to fit 45 s (pitch kept)",
+   "durs": [
+    3.883,
+    5.143,
+    3.093,
+    8.054,
+    6.214,
+    6.259,
+    3.755,
+    5.285
+   ],
+   "asr_mean_acc": 1.0,
+   "asr_check": [],
+   "pauses_closed": [
+    1,
+    3,
+    5
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Calgary City Hall": "heard correctly",
+    "Alberta": "heard correctly",
+    "Métis": "listed; heard 'Métis'",
+    "First Nations": "heard correctly"
+   }
+  },
+  "qc": {
+   "stills": "frames 0.0/0.5/1.0/1.5 s and every scene checked; fixed: S3/S4/S5/S6 content moved below the logo header, S6 timeline made vertical (labels overlapped), S3 row text fitted to columns, S5 attribution inside card",
+   "final": "contact sheet of 8 frames checked; 44.73 s, 1080x1920, 30 fps, -14.5 LUFS, 6.2 MB; captions = approved narration word for word (programmatic check); no end card",
+   "scores": {
+    "hook": 2,
+    "text_sizes": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 1,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 468315138,
+    "uuid": "1123077684362887270",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1123077684362887270",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-14T15:00 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true,
+    "youtube_count_note": "24 h window around 15:00: Dec 13 17:30 film, 19:45, 20:45; Dec 14 11:00, this; later Dec 14 slots (18:30 fun fact, 19:45 Right Now) at most 2 more = <= 8"
+   }
   ]
  }
 ]
