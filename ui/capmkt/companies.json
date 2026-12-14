@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-14",
  "coverage": "Companies listed on the Toronto Stock Exchange and the TSX Venture Exchange that TMX lists with an Alberta head office (September 2026), excluding funds, exchange-traded products and capital pool companies. Canadian Securities Exchange companies are being added.",
  "groups": {
   "calgary": "Headquartered in Calgary",
@@ -186,18 +186,6 @@
    "group": "calgary",
    "hq_source": "https://en.wikipedia.org/wiki/ATCO",
    "hq_how": "Wikipedia (the company website blocks automated reading); to be checked against the annual report"
-  },
-  {
-   "ticker": "ATH",
-   "exchange": "TSX",
-   "name": "Athabasca Oil Corporation",
-   "website": "https://www.atha.com",
-   "industry": "Energy: oil and gas",
-   "sub": "Oil and gas producer",
-   "city": "Calgary",
-   "group": "calgary",
-   "hq_source": "https://www.atha.com",
-   "hq_how": "Company website"
   },
   {
    "ticker": "ATLE",
@@ -607,7 +595,8 @@
    "city": "Calgary",
    "group": "calgary",
    "hq_source": "https://en.wikipedia.org/wiki/Cenovus_Energy",
-   "hq_how": "Wikipedia (the company website blocks automated reading); to be checked against the annual report"
+   "hq_how": "Wikipedia (the company website blocks automated reading); to be checked against the annual report",
+   "note": "Acquired Athabasca Oil Corporation (arrangement completed December 3, 2026)"
   },
   {
    "ticker": "CTA",
@@ -1105,19 +1094,6 @@
    "hq_how": "Not yet confirmed: TMX lists an Alberta head office"
   },
   {
-   "ticker": "HWX",
-   "exchange": "TSX",
-   "name": "Headwater Exploration Inc.",
-   "website": "https://www.headwaterexp.com",
-   "industry": "Energy: oil and gas",
-   "sub": "Oil and gas producer",
-   "city": "Calgary",
-   "group": "calgary",
-   "hq_source": "https://headwaterexp.com/",
-   "hq_how": "Company website",
-   "note": "Acquired by Tamarack Valley Energy (arrangement completed November 19, 2026); its shares were to be delisted from the TSX"
-  },
-  {
    "ticker": "HEVI",
    "exchange": "TSXV",
    "name": "Helium Evolution Incorporated",
@@ -1153,7 +1129,8 @@
    "city": "Calgary",
    "group": "calgary",
    "hq_source": "https://haes.ca/",
-   "hq_how": "Company website"
+   "hq_how": "Company website",
+   "note": "Agreed to be taken private by Newport Capital under a plan of arrangement (shareholder meeting December 16, 2026); still listed until the deal closes"
   },
   {
    "ticker": "HOH",
@@ -1460,7 +1437,8 @@
    "city": null,
    "group": "unconfirmed",
    "hq_source": null,
-   "hq_how": "Not yet confirmed: TMX lists an Alberta head office"
+   "hq_how": "Not yet confirmed: TMX lists an Alberta head office",
+   "note": "Agreed on October 26, 2026 to be acquired by Ovintiv, with Logan Oil Corp. spun out; still listed until the deal closes"
   },
   {
    "ticker": "LTC",
@@ -2413,7 +2391,8 @@
    "city": "Calgary",
    "group": "calgary",
    "hq_source": "https://www.tamarackvalley.ca",
-   "hq_how": "Company website"
+   "hq_how": "Company website",
+   "note": "Acquired Headwater Exploration (arrangement completed November 19, 2026)"
   },
   {
    "ticker": "TRP",
@@ -2561,6 +2540,19 @@
    "group": "calgary",
    "hq_source": "https://transalta.com/contact",
    "hq_how": "Company website"
+  },
+  {
+   "ticker": "TBX",
+   "exchange": "TSX",
+   "name": "Tributary Exploration Inc.",
+   "industry": "Energy: oil and gas",
+   "sub": "Oil and gas producer",
+   "website": "https://tributaryexp.ca",
+   "city": "Calgary",
+   "group": "calgary",
+   "hq_source": "https://tributaryexp.ca/investor-centre/",
+   "hq_how": "Company website",
+   "note": "Listed on the TSX on November 23, 2026, spun out of Headwater Exploration's arrangement with Tamarack Valley Energy"
   },
   {
    "ticker": "TCW",

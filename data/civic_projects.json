@@ -1,6 +1,6 @@
 {
  "note": "City facilities and pathways being built or planned that the Government of Alberta's Major Projects inventory does not list (it covers $5 million and up, and misses some City projects), checked by hand against the City's or the library's own page. Each one is placed by its community (comm) and shown in that community's ward. 'measured' says which Growth vs amenities amenity it adds when it opens; 'opens' (YYYY) and 'funded' decide whether the Forecast to 2030 counts it. The weekly check reviews every entry.",
- "checked": "2026-11-30",
+ "checked": "2026-12-14",
  "projects": [
   {
    "title": "Skyview Library",
@@ -56,10 +56,10 @@
    "kind": "Fire station",
    "owner": "Calgary Fire Department",
    "amenity": true,
-   "status": "Design; contractor selected",
+   "status": "Construction expected to begin the week of December 1, 2026 (City update, November 2026)",
    "budget": "$6.75 million (estimate)",
    "cost": 6750000,
-   "completion": "Construction from Q1 2027, in service about 2028",
+   "completion": "Construction through the end of 2027; targeted to be operational in 2028",
    "opens": 2028,
    "funded": true,
    "expected_by": "2028-12",
@@ -106,19 +106,21 @@
    "owner": "City of Calgary",
    "amenity": true,
    "measured": "rec_centre",
-   "status": "Design (funded through 2028); construction not yet funded",
-   "budget": "$7.5 million for design; construction to be considered in the 2027-2030 budget",
-   "cost": 7500000,
+   "status": "Construction funded in the 2027-2030 budget (approved December 10, 2026); opening date not yet published",
+   "budget": "$7.5 million for design; $70 million for construction in the 2027-2030 budget (Council amendment of December 9, 2026)",
+   "cost": 77500000,
    "completion": "Not yet scheduled",
    "opens": null,
-   "funded": false,
+   "funded": true,
    "address": "Beside the Shane Homes YMCA at Rocky Ridge (the Rocky Ridge Athletic Park's two turf fields opened for booking in September 2026)",
    "comm": "ROC",
    "lat": 51.1486,
    "lon": -114.2402,
    "url": "https://www.calgary.ca/planning/parks-rec/rocky-ridge-athletic-complex.html",
    "sources": [
-    "https://www.calgary.ca/planning/parks-rec/rocky-ridge-athletic-complex.html"
+    "https://www.calgary.ca/planning/parks-rec/rocky-ridge-athletic-complex.html",
+    "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/",
+    "https://livewirecalgary.com/2026/12/09/calgary-council-nearly-doubles-recreation-infrastructure-funding-for-2027-30-budget/"
    ],
    "match": [
     "Rocky Ridge Fieldhouse"
@@ -130,7 +132,7 @@
    "owner": "City of Calgary",
    "amenity": true,
    "measured": "rec_centre",
-   "status": "Concept (master plan 2025-2026); detailed design from 2027; construction pending funding",
+   "status": "Concept (master plan 2025-2026); detailed design from 2027; the 2027-2030 budget (approved December 10, 2026) keeps the City's portion of funding; construction pending funding",
    "budget": "$109 million allocated for the master plan and initial design",
    "cost": 109000000,
    "completion": "About five years after full funding",
@@ -142,7 +144,8 @@
    "lon": -114.1235,
    "url": "https://www.calgary.ca/major-projects/foothills-fieldhouse.html",
    "sources": [
-    "https://www.calgary.ca/major-projects/foothills-fieldhouse.html"
+    "https://www.calgary.ca/major-projects/foothills-fieldhouse.html",
+    "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/"
    ],
    "match": [
     "Foothills Fieldhouse",

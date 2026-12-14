@@ -61,7 +61,7 @@ AREAS = [
 TOP = [
     {'id': 'tower', 'name': 'Calgary Tower', 'kind': 'Viewpoint', 'area': 'Downtown', 'lat': 51.0444, 'lon': -114.0631, 'indoor': True,
      'what': 'The 191 m tower from 1968, with an observation deck, a glass floor and a view to the Rockies on a clear day.', 'url': 'https://www.calgarytower.com/', 'fit': ['warm', 'cool', 'cold', 'wet']},
-    {'id': 'glenbow', 'match': ['Glenbow Museum', 'Glenbow'], 'name': 'Glenbow at the JR Shaw Centre for Arts & Culture', 'kind': 'Museum', 'area': 'Downtown', 'lat': 51.0447, 'lon': -114.0609, 'indoor': True,
+    {'id': 'glenbow', 'match': ['Glenbow Museum', 'Glenbow'], 'name': 'Glenbow at JR Shaw Place', 'kind': 'Museum', 'area': 'Downtown', 'lat': 51.0447, 'lon': -114.0609, 'indoor': True,
      'what': 'Western Canada\'s largest museum, closed for its rebuild and reopening in fall 2027 with general admission paid for by an endowment, so visitors pay nothing to walk in.', 'url': 'https://www.glenbow.org/', 'fit': ['cold', 'wet', 'cool'], 'closed_until': '2027'},
     {'id': 'studiobell', 'match': ['Studio Bell', 'National Music Centre'], 'name': 'Studio Bell, home of the National Music Centre', 'kind': 'Museum', 'area': 'Downtown', 'lat': 51.0426, 'lon': -114.0511, 'indoor': True,
      'what': "Canada's national music museum in East Village: instruments, recording studios and the Canadian Music Hall of Fame.", 'url': 'https://www.studiobell.ca/', 'fit': ['cold', 'wet', 'cool']},
@@ -76,7 +76,7 @@ TOP = [
     {'id': 'peace', 'name': 'Peace Bridge', 'kind': 'Landmark', 'area': 'Downtown', 'lat': 51.05391, 'lon': -114.07891, 'indoor': False,
      'what': 'The red footbridge over the Bow, opened in 2012, on the pathway between downtown and Kensington.', 'url': 'https://www.calgary.ca/bike-walk-roll/pathways.html', 'fit': ['warm', 'cool', 'cold']},
     {'id': 'confluence', 'match': ['The Confluence Historic Site & Parkland', 'Fort Calgary'], 'name': 'The Confluence Historic Site & Parkland', 'kind': 'Historic site', 'area': 'Downtown', 'lat': 51.0450, 'lon': -114.0440, 'indoor': True,
-     'what': 'Where the Bow and Elbow rivers meet and the North-West Mounted Police built Fort Calgary in 1875: the museum of how the city began, formerly called Fort Calgary.', 'url': 'https://www.theconfluence.ca/', 'fit': ['warm', 'cool', 'cold', 'wet']},
+     'what': 'Where the Bow and Elbow rivers meet and the North-West Mounted Police built Fort Calgary in 1875: the museum of how the city began, formerly called Fort Calgary. The cultural centre is closed for construction from December 14, 2026 until February 2027, with public programs and events continuing.', 'url': 'https://www.theconfluence.ca/', 'fit': ['warm', 'cool', 'cold', 'wet'], 'closed_until': 'February 2027'},
     {'id': 'chinatown', 'name': 'Chinatown and the Chinese Cultural Centre', 'kind': 'Neighbourhood', 'area': 'Downtown', 'lat': 51.0510, 'lon': -114.0640, 'indoor': False,
      'what': 'One of Canada\'s larger Chinatowns, beside the river: restaurants, shops and the cultural centre with its dome modelled on the Temple of Heaven.', 'url': 'https://www.culturalcentre.ca/', 'fit': ['warm', 'cool', 'cold']},
     {'id': 'contemporary', 'name': 'Contemporary Calgary', 'kind': 'Gallery', 'area': 'Downtown', 'lat': 51.0505, 'lon': -114.0836, 'indoor': True,
@@ -86,7 +86,7 @@ TOP = [
     {'id': 'zoo', 'match': ['Calgary Zoo'], 'name': 'Wilder Institute / Calgary Zoo', 'kind': 'Zoo', 'area': 'Inglewood, Ramsay and Bridgeland', 'lat': 51.0457, 'lon': -114.0287, 'indoor': False,
      'what': 'On St George\'s Island on the Bow, with the Canadian Wilds, the pandas\' former home and the winter Zoolights; its own CTrain station.', 'url': 'https://www.calgaryzoo.com/', 'fit': ['warm', 'cool', 'cold']},
     {'id': 'spark', 'name': 'TELUS Spark Science Centre', 'kind': 'Science centre', 'area': 'Inglewood, Ramsay and Bridgeland', 'lat': 51.0528, 'lon': -114.0304, 'indoor': True,
-     'what': 'The science centre beside the zoo, with a dome theatre and an outdoor park; Adults Only nights once a month.', 'url': 'https://www.sparkscience.ca/', 'fit': ['cold', 'wet', 'cool']},
+     'what': 'The science centre beside the zoo, with a dome theatre and an outdoor park, and Spark After Dark evenings for adults (18+).', 'url': 'https://www.sparkscience.ca/', 'fit': ['cold', 'wet', 'cool']},
     {'id': 'inglewood', 'name': 'Inglewood', 'kind': 'Neighbourhood', 'area': 'Inglewood, Ramsay and Bridgeland', 'lat': 51.0405, 'lon': -114.0330, 'indoor': False,
      'what': 'Calgary\'s first main street (9 Avenue SE, 1875): vintage shops, music venues, breweries and the Inglewood Bird Sanctuary on the river.', 'url': 'https://www.inglewoodyyc.ca/', 'fit': ['warm', 'cool', 'cold']},
     {'id': 'kensington', 'name': 'Kensington', 'kind': 'Neighbourhood', 'area': 'Kensington and Hillhurst', 'lat': 51.0523, 'lon': -114.0875, 'indoor': False,
@@ -116,7 +116,7 @@ TOP = [
     {'id': 'calaway', 'name': 'Calaway Park', 'kind': 'Theme park', 'area': 'West and northwest', 'lat': 51.08606, 'lon': -114.35856, 'indoor': False,
      'what': 'Western Canada\'s largest outdoor family amusement park, just west of the city on the Trans-Canada Highway, open from May to October.', 'url': 'https://www.calawaypark.com/', 'fit': ['warm']},
     {'id': 'lougheed', 'name': 'Lougheed House', 'kind': 'Historic site', 'area': 'Beltline and Stampede Park', 'lat': 51.0406, 'lon': -114.07717, 'indoor': True,
-     'what': 'The 1891 sandstone mansion of Senator James Lougheed in the Beltline, a National Historic Site with gardens; the house is closed in January.', 'url': 'https://www.lougheedhouse.com/', 'fit': ['cold', 'wet', 'cool', 'warm']},
+     'what': 'The 1891 sandstone mansion of Senator James Lougheed in the Beltline, a National Historic Site with gardens; from September to May the house opens Friday to Sunday.', 'url': 'https://www.lougheedhouse.com/', 'fit': ['cold', 'wet', 'cool', 'warm']},
     {'id': 'farmers', 'name': "Calgary Farmers' Market", 'kind': 'Market', 'area': 'South', 'lat': 50.98512, 'lon': -114.05156, 'indoor': True,
      'what': 'Indoor markets open all year: the South market on 77 Avenue SE, Thursday to Sunday, and the West market at Greenbriar, Wednesday to Sunday.', 'url': 'https://calgaryfarmersmarket.ca/', 'fit': ['cold', 'wet', 'cool']},
     {'id': 'pathways', 'name': 'The Bow River pathway', 'kind': 'Pathway', 'area': 'Downtown', 'lat': 51.0500, 'lon': -114.0600, 'indoor': False,
@@ -138,8 +138,9 @@ MONTHS = [
      [('Flames, Wranglers and Hitmen hockey', 'NHL, AHL and WHL games at the Saddledome', 'https://www.nhl.com/flames'), ('Zoolights', 'The zoo\'s light festival runs into early January', 'https://www.calgaryzoo.com/'),
       ('Skating', 'Bowness Park lagoon, the Olympic Oval and outdoor rinks across the city', 'https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html'), ('Chinook Blast', 'The winter festival downtown opens at the end of the month', 'https://www.chinookblast.ca/')]),
     (2, 'February', 'Still cold, with the most sunshine of the winter months and the Chinook Blast festival downtown.',
-     [('Chinook Blast', 'Light art, music and winter sport downtown through mid-February (January 30 to February 16 in 2026)', 'https://www.chinookblast.ca/'), ('Family Day weekend', 'The Alberta long weekend in the middle of the month', 'https://www.alberta.ca/alberta-general-holidays'),
-      ('Skiing and tubing', 'WinSport in the city; Banff, Lake Louise and Nakiska within two hours', 'https://www.winsport.ca/')]),
+     [('Chinook Blast', 'Light art, music and winter sport downtown through mid-February (January 29 to February 15 in 2027)', 'https://www.chinookblast.ca/'), ('Family Day weekend', 'The Alberta long weekend in the middle of the month', 'https://www.alberta.ca/alberta-general-holidays'),
+      ('Skiing and tubing', 'WinSport in the city; Banff, Lake Louise and Nakiska within two hours', 'https://www.winsport.ca/'),
+      ('East End Cold Spell', 'The Confluence\'s month-long winter festival in February, with the Folk Festival\'s Block Heater concerts', 'https://www.theconfluence.ca/coldspell')]),
     (3, 'March', 'Melting and freezing by turns, and the end of the hockey regular season.',
      [('Calgary Roughnecks lacrosse', 'National Lacrosse League games at the Saddledome, December to May', 'https://calgaryroughnecks.com/')]),
     (4, 'April', 'Spring arrives, with snow still possible; the comic expo and the start of the outdoor season.',
@@ -158,7 +159,7 @@ MONTHS = [
       ('Calgary International Blues Festival', 'Late July or early August', 'https://www.calgarybluesfest.com/')]),
     (8, 'August', 'Warm days and cool nights, GlobalFest\'s fireworks and the Fringe.',
      [('GlobalFest', 'The international fireworks competition and cultural pavilions, held at Spruce Meadows from 2027 after 24 years at Elliston Park', 'https://www.globalfest.ca/'), ('Calgary Fringe Festival', 'Theatre in Inglewood, early August', 'https://www.calgaryfringe.ca/'),
-      ('Taste of Calgary', 'The food festival downtown', 'https://tasteofcalgary.com/'), ('Calgary Pride', 'The parade and festival at the end of August into September', 'https://calgarypride.ca/')]),
+      ('Taste of Calgary', 'The food festival at Cowboys Park (formerly Shaw Millennium Park), from late July into August', 'https://tasteofcalgary.com/'), ('Calgary Pride', 'The parade and festival at the end of August into September', 'https://calgarypride.ca/')]),
     (9, 'September', 'Often the finest weather of the year: warm, dry days; the Masters and the film festival.',
      [('Spruce Meadows Masters', 'The show jumping tournament in the first half of September', 'https://www.sprucemeadows.com/'), ('Calgary International Film Festival', 'Eleven days of films at the end of September', 'https://www.ciffcalgary.ca/'), ('Larch season', 'The larches turn gold in the mountains in the last two weeks', 'https://parks.canada.ca/pn-np/ab/banff')]),
     (10, 'October', 'Crisp days, the first snow, hockey returns and Wordfest.',
@@ -169,13 +170,13 @@ MONTHS = [
       ('Grey Cup', 'If the Stampeders reach it, the CFL final in late November', 'https://stampeders.com/')]),
     (12, 'December', 'Short, bright days; lights, skating and the markets.',
      [('Zoolights', 'Every evening at the zoo', 'https://www.calgaryzoo.com/'), ('Skating opens', 'Bowness Park lagoon and the outdoor rinks when the ice is ready', 'https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html'),
-      ('Once Upon a Christmas', 'Heritage Park\'s Christmas weekends in December', 'https://heritagepark.ca/'), ('New Year\'s Eve', 'The City publishes the downtown plan each December', 'https://www.calgary.ca/events.html')]),
+      ('Once Upon a Christmas', 'Heritage Park\'s Christmas weekends in December', 'https://heritagepark.ca/'), ('New Year\'s Eve', 'The City\'s celebration at Eau Claire Plaza and Prince\'s Island Park on December 31, with fireworks at midnight', 'https://www.calgary.ca/events/new-years-eve.html')]),
 ]
 
 GETTING_AROUND = [
     ('From the airport', 'Calgary International Airport (YYC) is 17 km northeast of downtown. Calgary Transit\'s Route 500 Airport Express bus (Route 300 until August 2026) runs between the airport and downtown along Centre Street for the regular adult fare, about 45 to 55 minutes; Route 100 links the airport to the Blue Line CTrain. A taxi to downtown is about $40 to $50 and 25 to 35 minutes; rideshares pick up at the terminal.',
      'https://yyc.com/Transportation'),
-    ('Calgary Transit', 'In 2026 an adult single fare is $4.00 (valid 90 minutes), a day pass $12.65, youth $2.65 and children 12 and under ride at no charge; buy fares with Calgary Transit\'s My Fare on a phone or at CTrain stations. The Red and Blue CTrain lines cross downtown along 7 Avenue, where a trip between the downtown stations costs nothing.',
+    ('Calgary Transit', 'An adult single fare is $4.00 in 2026 and $4.15 from January 1, 2027, when the time it is valid grows from 90 to 120 minutes; a day pass is $12.65 ($13.50 from January 1, 2027), youth $2.65 ($2.75), and children 12 and under ride at no charge; buy fares with Calgary Transit\'s My Fare on a phone or at CTrain stations. The Red and Blue CTrain lines cross downtown along 7 Avenue, where a trip between the downtown stations costs nothing.',
      'https://www.calgarytransit.com/fares---passes.html'),
     ('Finding your way', 'Calgary is a grid in four quadrants (NW, NE, SW, SE) split by Centre Street and the Bow River; every address carries its quadrant, and the same street number can exist in all four. Downtown avenues run east-west and streets north-south.',
      'https://www.calgary.ca/home.html'),
@@ -473,5 +474,5 @@ def build(cache_dir, today=None, force=False):
     out['stats'] = [{'n': a, 'what': b, 'source': c} for a, b, c in STATS]
     out['areas_about'] = [{'area': a, 'about': b} for a, b, _ in AREAS]
     out['sources'] = SOURCES
-    out['checked'] = '2026-11-30'
+    out['checked'] = '2026-12-14'
     return out

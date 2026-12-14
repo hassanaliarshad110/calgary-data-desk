@@ -1,21 +1,21 @@
 {
  "note": "Major projects being built or planned in Ward 5 that the City's open data lists of facilities do not have yet. Each entry is checked against the owner's page or a news report (sources). When a project opens, the app marks it completed by itself once the City lists it: 'match' gives words of its name to look for in the City's recreation facilities and school lists, and a listed facility or school within 400 m of lat/lon also counts. 'expected_by' (YYYY-MM) flags a project that should have opened but is not listed yet. To mark one by hand, set \"state\": \"completed\" and \"opened\": \"YYYY-MM\".",
- "checked": "2026-11-30",
+ "checked": "2026-12-14",
  "projects": [
   {
    "title": "Northeast Athletic Complex",
    "kind": "City recreation facility",
    "owner": "City of Calgary",
    "amenity": true,
-   "status": "Under construction (started September 2026)",
+   "status": "Under construction (started September 2026; fieldhouse foundations under way, December 2026)",
    "budget": "$170.4 million, fully funded (2026 budget, approved December 2025)",
    "cost": 170400000,
    "completion": "Expected to open in early 2029 (groundbreaking October 29, 2026)",
-   "address": "Northwest corner of 80 Avenue NE and Metis Trail NE (34.6-acre site)",
+   "address": "8500 40 Street NE, at the northwest corner of 80 Avenue NE and Metis Trail NE (34.6-acre site)",
    "comm": "SAD",
    "lat": 51.1271,
    "lon": -113.9733,
-   "what": "Calgary's first competition-capable cricket field, four outdoor multi-use artificial turf fields, an indoor fieldhouse with an artificial turf field and indoor cricket batting nets, 16 team rooms, spectator seating, pathways, picnic areas and a playground, on a 35-acre site. More than 500 parking spaces. General contractor: Ledcor. Development permit approved by Calgary Planning Commission on April 30, 2026.",
+   "what": "Calgary's first competition-capable cricket field, four outdoor multi-use artificial turf fields, an indoor fieldhouse with an artificial turf field and indoor cricket batting nets, 16 team rooms, spectator seating, pathways, picnic areas and a playground, on a 35-acre site. Parking for more than 550 vehicles. General contractor: Ledcor. Development permit approved by Calgary Planning Commission on April 30, 2026.",
    "url": "https://www.calgary.ca/planning/parks-rec/northeast-athletic-complex.html",
    "sources": [
     "https://www.calgary.ca/planning/parks-rec/northeast-athletic-complex.html",
@@ -38,7 +38,7 @@
    "owner": "City of Calgary",
    "amenity": true,
    "status": "Design (30% design due about end of 2026)",
-   "budget": "About $160 million (estimate). Design funded by the City and Alberta; Alberta announced $43.3M toward construction in 2024; the rest is not yet secured. The City's proposed 2027-2030 budget (released November 10, 2026, for Council's decision in December 2026) includes $71 million to advance the extension",
+   "budget": "About $160 million (estimate). Design funded by the City and Alberta; Alberta announced $43.3M toward construction in 2024. The 2027-2030 budget approved by Council on December 10, 2026 includes $78 million to construct the extension to 88 Avenue NE and advance design for the next extension to Country Hills Boulevard",
    "cost": 160000000,
    "completion": "Construction tentatively 2028 (2027 if other governments fund it sooner)",
    "address": "Saddletowne Station to a new station at 88 Avenue NE and 60 Street NE (about 1 km)",
@@ -48,7 +48,8 @@
    "sources": [
     "https://www.calgary.ca/major-projects/transit-blue-line-lrt-extension.html",
     "https://livewirecalgary.com/2026/08/19/blue-line-extension-saddletowne-country-hills/",
-    "https://newsroom.calgary.ca/the-city-releases-proposed-20272030-budget-focused-on-calgarians-priorities/"
+    "https://newsroom.calgary.ca/the-city-releases-proposed-20272030-budget-focused-on-calgarians-priorities/",
+    "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/"
    ],
    "match": []
   },
@@ -57,9 +58,9 @@
    "kind": "Provincial school project",
    "owner": "Alberta Infrastructure for the Calgary School Division",
    "amenity": true,
-   "status": "Under construction (Alberta active school projects, checked 9 November 2026)",
-   "budget": "$151.7 million (estimate)",
-   "cost": 151700000,
+   "status": "Under construction (Alberta active school projects, checked 14 December 2026)",
+   "budget": "$151.1 million (estimate)",
+   "cost": 151100000,
    "completion": "Not yet scheduled",
    "address": "Cornerstone",
    "comm": "CNS",
@@ -78,11 +79,29 @@
    "known_nearby": []
   },
   {
+   "title": "New schools in Cornerstone (public K-5; public 6-9; Catholic K-9)",
+   "kind": "Provincial school project",
+   "owner": "Calgary School Division and Calgary Catholic School District",
+   "amenity": true,
+   "status": "Public K-5 and public 6-9 under construction; Catholic K-9 in design (Alberta active school projects, checked 14 December 2026)",
+   "budget": "Not published",
+   "cost": null,
+   "completion": "Not yet scheduled",
+   "address": "Cornerstone",
+   "comm": "CNS",
+   "what": "Three schools listed for Cornerstone on Alberta's active school projects page: a Calgary Board of Education K-5 school and 6-9 school (both moved to construction in May 2026) and a Calgary Catholic School District K-9 school (design).",
+   "url": "https://www.alberta.ca/active-school-projects",
+   "sources": [
+    "https://www.alberta.ca/active-school-projects"
+   ],
+   "match": []
+  },
+  {
    "title": "New grades 5 to 9 school in Saddle Ridge (Calgary Board of Education)",
    "kind": "Provincial school project",
    "owner": "Alberta Infrastructure for the Calgary School Division",
    "amenity": true,
-   "status": "Proposed, in design",
+   "status": "Under construction (Alberta active school projects, checked 14 December 2026); among 15 school projects Alberta accelerated and approved for construction funding on December 11, 2026",
    "budget": "$6.8 million listed so far (design stage)",
    "cost": 6800000,
    "completion": "Not yet scheduled",
@@ -94,7 +113,9 @@
    "url": "https://majorprojects.alberta.ca/details/New-5-9-School-in-Saddle-Ridge/11437",
    "sources": [
     "https://majorprojects.alberta.ca/details/New-5-9-School-in-Saddle-Ridge/11437",
-    "https://www.cbe.ab.ca/saddle-ridge-middle-school"
+    "https://www.cbe.ab.ca/saddle-ridge-middle-school",
+    "https://www.alberta.ca/release.cfm?xID=98277FF1107BA-AD05-7445-421DEFE4CA5091EA",
+    "https://www.alberta.ca/active-school-projects"
    ],
    "cost_partial": true,
    "match": [],
@@ -107,7 +128,7 @@
    "kind": "Provincial school project",
    "owner": "Alberta Infrastructure for the Calgary School Division",
    "amenity": true,
-   "status": "Under construction (Alberta active school projects, checked 9 November 2026)",
+   "status": "Under construction (Alberta active school projects, checked 14 December 2026)",
    "budget": "Not published",
    "cost": null,
    "completion": "Not yet scheduled",
@@ -126,7 +147,7 @@
    "kind": "Provincial school project",
    "owner": "Alberta Infrastructure for the Calgary Catholic School District",
    "amenity": true,
-   "status": "Under construction (Alberta active school projects, checked 9 November 2026)",
+   "status": "Under construction (Alberta active school projects, checked 14 December 2026)",
    "budget": "Not published",
    "cost": null,
    "completion": "Expected to open about 2028",
@@ -146,7 +167,7 @@
    "kind": "Provincial school project",
    "owner": "Calgary School Division and Calgary Catholic School District",
    "amenity": true,
-   "status": "Public 6-9 under construction; Catholic elementary/junior high in design; public elementary in planning (Alberta active school projects, checked 9 November 2026)",
+   "status": "Public 6-9 under construction; Catholic elementary/junior high in design; public elementary in planning (Alberta active school projects, checked 14 December 2026)",
    "budget": "Not published",
    "cost": null,
    "completion": "Not yet scheduled",

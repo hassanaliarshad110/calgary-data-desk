@@ -29,7 +29,7 @@ sys.path.insert(0, HERE)
 import visit                    # noqa: E402
 import visit_content as VC      # noqa: E402
 
-CHECKED = 'November 2026'
+CHECKED = 'December 2026'
 CATEGORIES = [('attractions', 'Major attractions'), ('parks', 'Parks and green spaces'), ('views', 'Scenic viewpoints'),
               ('walks', 'Walking and cycling'), ('museums', 'Museums and galleries'), ('food', 'Food and markets'),
               ('shopping', 'Shopping'), ('night', 'Entertainment and nightlife'), ('family', 'Family'),
@@ -171,7 +171,7 @@ COLLECTIONS = [
      'tip': 'Elbow River Camp at the Stampede is open during Stampede; Glenbow\'s Blackfoot Gallery opens with the museum.'},
     {'id': 'budget', 'title': 'Calgary on a budget', 'blurb': 'Places that cost nothing to enter, CTrain rides downtown at no charge, and markets for an inexpensive lunch.',
      'places': ['library', 'stephen', 'princes', 'peace', 'nosehill', 'fishcreek', 'bowness', 'farmers', 'kensington', 'chinatown'],
-     'tip': 'A Calgary Transit day pass is $12.65 in 2026; CTrain rides on the 7 Avenue stretch downtown cost nothing.'},
+     'tip': 'A Calgary Transit day pass is $12.65 in 2026 and $13.50 from January 1, 2027; CTrain rides on the 7 Avenue stretch downtown cost nothing.'},
 ]
 
 BEYOND_SEASON = {  # what is plainly so about the season, from Parks Canada and the operators' own pages
