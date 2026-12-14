@@ -1,0 +1,33 @@
+{
+ "https://dd.weather.gc.ca/today/observations/swob-ml/20261213/CYYC/": "ERR <HTTPError 404: 'Not Found'>",
+ "https://dd.weather.gc.ca/20261213/WXO-DD/observations/swob-ml/20261213/CYYC/": [
+  "2026-12-13-0000-CYYC-MAN-swob.xml",
+  "2026-12-13-0100-CYYC-MAN-swob.xml",
+  "2026-12-13-0200-CYYC-MAN-swob.xml",
+  "2026-12-13-0300-CYYC-MAN-swob.xml",
+  "2026-12-13-0400-CYYC-MAN-swob.xml",
+  "2026-12-13-0500-CYYC-MAN-swob.xml",
+  "2026-12-13-0600-CYYC-MAN-swob.xml",
+  "2026-12-13-0700-CYYC-MAN-swob.xml",
+  "2026-12-13-0800-CYYC-MAN-swob.xml",
+  "2026-12-13-0900-CYYC-MAN-swob.xml",
+  "2026-12-13-1000-CYYC-MAN-swob.xml",
+  "2026-12-13-1100-CYYC-MAN-swob.xml",
+  "2026-12-13-1200-CYYC-MAN-swob.xml",
+  "2026-12-13-1300-CYYC-MAN-swob.xml",
+  "2026-12-13-1400-CYYC-MAN-swob.xml",
+  "2026-12-13-1500-CYYC-MAN-swob.xml",
+  "2026-12-13-1600-CYYC-MAN-swob.xml",
+  "2026-12-13-1700-CYYC-MAN-swob.xml",
+  "2026-12-13-1800-CYYC-MAN-swob.xml",
+  "2026-12-13-1900-CYYC-MAN-swob.xml",
+  "2026-12-13-2000-CYYC-MAN-swob.xml",
+  "2026-12-13-2100-CYYC-MAN-swob.xml",
+  "2026-12-13-2200-CYYC-MAN-swob.xml",
+  "2026-12-13-2300-CYYC-MAN-swob.xml"
+ ],
+ "https://dd.weather.gc.ca/today/observations/swob-ml/20261214/CYYC/": [
+  "2026-12-14-0000-CYYC-MAN-swob.xml",
+  "2026-12-14-0100-CYYC-MAN-swob.xml"
+ ]
+}

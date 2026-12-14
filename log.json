@@ -11216,7 +11216,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 13 (nothing rare so far)",
+  "title": "Watched: Dec 13 (nothing rare all day)",
   "status": "none",
   "checked_at": "2026-12-13 16:41 Calgary (22:41 UTC)",
   "detection": {
@@ -11229,10 +11229,10 @@
    "traffic_incidents_today_so_far": "2 (from 07Z, latest 13:10 UTC) vs prior 365-day p99 58 / max 111 (Dec 12 log): not rare (daily group-by query returned 400 this run)",
    "news": "web search 10:45: no confirmed rare Calgary event today"
   },
-  "verdict": "nothing qualified at 10:41 or 16:41",
+  "verdict": "nothing qualified at 10:41, 16:41 or 19:41",
   "watch_note": "At 16:41/19:41: gust >= 80, an ECCC warning for Calgary, a high in the Dec 13 top 5 (>= 12.8) or bottom 5 (<= -19.4), a low in the bottom 5 (<= -30.0), a 24 h rise >= 15 C, a traffic spike (>= 58) or confirmed news.",
   "evidence": "production/2026-12-13-MOMENT-watch/check-1041/",
-  "next_check": "19:41",
+  "next_check": null,
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261213/CYYC/",
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
@@ -11250,6 +11250,16 @@
     "traffic_incidents_today_so_far": "7 vs p99 58: not rare",
     "news": "web search 16:45: no confirmed rare Calgary event today",
     "evidence": "production/2026-12-13-MOMENT-watch/check-1641/"
+   },
+   {
+    "at": "19:41",
+    "temp": "CYYC SWOB local day so far (07Z-01Z): high 2.6 C (max_air_temp_pst1hr 20Z/21Z), low -9.5 C (07Z); latest -0.7 C at 01Z. Dec 13 top-5 high cutoff 12.8, bottom-5 high cutoff -19.4, bottom-5 low cutoff -30.0: no rank.",
+    "chinook": "rise -9.5 C (07Z) to 2.6 C (20Z) = 12.1 C < 15; westerly (276-292 deg) gusts",
+    "gust": "peak max_wnd_gst_spd_10m_pst10mts 54.0 km/h (22Z) < 80",
+    "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings empty",
+    "traffic_incidents_today_so_far": "11 (from 07Z, latest 01:17 UTC) vs p99 58: not rare",
+    "news": "web search 19:45: no confirmed rare Calgary event today",
+    "evidence": "production/2026-12-13-MOMENT-watch/check-1941/"
    }
   ]
  },
