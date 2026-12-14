@@ -11531,5 +11531,104 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1909: one train station for three railways?",
+  "topic_used": "Edmonton Daily Bulletin (5 P.M. Edition), Tue Dec 14, 1909, p. 5, 'UNION DEPOT IN CALGARY. G.T.P. Willing to Join With C.P.R. and C.N.R.' (dateline Calgary, Dec. 14): the Grand Trunk Pacific is willing to consider joining the Canadian Pacific and Canadian Northern in building a union depot in Calgary, providing the plan is shown feasible; word given to A. E. Cross, president of the Calgary Board of Trade. Background: A. E. Cross one of the Big Four behind the first Calgary Stampede, 1912 (Canadian Encyclopedia, Wikipedia). Today beat: the CPR station of the day (1908-1965) stood where the Calgary Tower is now (Wikipedia: Calgary station; Calgary Tower).",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily), 5 P.M. Edition, Vol. VII Number 257",
+  "page": 5,
+  "year": 1909,
+  "issue_date": "1909-12-14",
+  "archive_id": "EDH_1909121401",
+  "scan_shown": "real page images: page-1 nameplate 'Edmonton Daily Bulletin' with the date line 'EDMONTON, ALBERTA, TUESDAY, DECEMBER 14, 1909' (price, fire report and election photos outside the crop) and the page-5 item only; neighbouring columns (court notes, an inquest) and the next item never on screen",
+  "central_figure": "one shared station for three railways (G.T.P., C.P.R., C.N.R.)",
+  "sources": [
+   "https://archive.org/details/EDH_1909121401",
+   "https://archive.org/metadata/EDH_1909121401",
+   "https://archive.org/download/EDH_1909121401/page/n4.jpg",
+   "https://archive.org/download/EDH_1909121401/page/n0.jpg",
+   "https://archive.org/download/EDH_1909121401/EDH_1909121401_djvu.txt",
+   "https://en.wikipedia.org/wiki/Alfred_Ernest_Cross",
+   "https://thecanadianencyclopedia.ca/en/article/alfred-ernest-cross",
+   "https://en.wikipedia.org/wiki/The_Big_Four_(Calgary)",
+   "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=906",
+   "https://en.wikipedia.org/wiki/Calgary_station",
+   "https://en.wikipedia.org/wiki/Calgary_Tower",
+   "https://calgaryinsight.ca/visit/downtown/"
+  ],
+  "package": "packages/2026-12-14-HISTORY-1909-union-depot.md",
+  "production": "production/2026-12-14-HISTORY-1909-union-depot/",
+  "identity": "storyteller (sepia film, torn clippings, highlighted scan)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-14-HISTORY.md",
+   "note": "R1 (audits/2026-12-14-HISTORY-round1.md) NOT APPROVED: caption sentence 'The station of that day stood where the Calgary Tower is now' could be read as the union depot -> 'Canadian Pacific's station of that day…'; advisory: line 2 'here' -> 'in Calgary'. R2 APPROVED (13 claims pass, no blocking flags; advisory: Big Four line also used Dec 7 -> drawn hats dropped, bunting and a year flip instead)."
+  },
+  "stories_dropped": [
+   "1900, 1902, 1903, 1904, 1911, 1913, 1916: years used in the last 7 days",
+   "1901: no exact-date issue with Calgary news (Edmonton Bulletin Dec 14, 1901 not in the archive; Weekly Herald issues Dec 12 and 19)",
+   "1905 Daily Edmonton Bulletin and The Outcrop Dec 14: only ads naming Calgary",
+   "1906 Edmonton Daily Bulletin Dec 14: trustees choose a west-end school site on Twelfth Avenue (could not be matched to a school standing today: backup 3); hockey merger; boxing and a death (excluded)",
+   "1907 Saturday News Dec 14: Calgary school attendance doubled 1904-1907 (school and growth topics ran Dec 10 and Dec 13: backup 1); mayoralty and a Calgary-bigger-than-Edmonton claim (election and city-rivalry topics); 1908 Dominion fair race programme (fair ran Dec 7)",
+   "1908 Edmonton Daily Bulletin Dec 14: settlers rush for Calgary-district townships (poor OCR: backup 2); boxing (excluded)",
+   "1910 Dec 14: Mount Royal College named (covered Dec 1-2); Elbow River water-flow motion (tap water ran Dec 9)",
+   "1912, 1914: personal notes, sports, ads",
+   "1917: winter fair ad; bank clearings ranking (abstract); mayoralty",
+   "1919 Morning Bulletin Dec 15 (next issue): pacer Calgary Earl sold (next-issue only; horse story ran Dec 2)",
+   "1926-1939 Edmonton Bulletin Dec 14: hockey scores, convention bid, politics; items about deaths excluded"
+  ],
+  "backups": [
+   "Saturday News, Dec 14, 1907: Calgary school attendance doubled in three years (900 to 1,822)",
+   "Edmonton Daily Bulletin, Dec 14, 1908: settlers rush for new townships in the Calgary district",
+   "Edmonton Daily Bulletin, Dec 14, 1906: Calgary trustees pick a west-end school site"
+  ],
+  "length_s": 46.6,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-HISTORY-1909-union-depot/calgary-on-this-day-2026-12-14.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-HISTORY-1909-union-depot/calgary-on-this-day-2026-12-14-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-14-HISTORY-1909-union-depot/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-14-HISTORY-1909-union-depot/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -4.3 dBFS",
+   "size_mb": 6.5,
+   "asr": "mean 0.99, 8 lines, no check lines; pauses_closed [2, 6] (silences re-measured)",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 467701022,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2472878609537518470",
+    "providers": [
+     "instagram-reel",
+     "facebook-reel"
+    ],
+    "publish_at": "2026-12-14T11:00",
+    "first_comment": "🔗 Explore downtown Calgary today: https://calgaryinsight.ca/visit/downtown/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+    "note": "11:00 slot kept; a YouTube-only Short (Metricool 463207943, Signal Hill) is also at 11:00 on a different network, as on Dec 13; other post today 18:00 (Facebook+Instagram)",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "publish_at": "2026-12-14T11:00",
+  "status": "scheduled"
  }
 ]

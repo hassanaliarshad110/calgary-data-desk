@@ -1,0 +1,274 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh nine, Calgary talked of one station for three railways.",
+    "said": "On this day in nineteen oh nine, Calgary talked of one station for three railways.",
+    "heard": "On this day in 1909, Calgary talked of one station for three railways.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and seventeen years ago today, an Edmonton paper printed the news.",
+    "said": "A hundred and seventeen years ago today, an Edmuntn paper printed the news.",
+    "heard": "117 years ago today, an Edmonton paper printed the news.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.923
+     }
+    ],
+    "dur": 5.483,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The Grand Trunk Pacific was willing to consider a union depot in Calgary, with Canadian Pacific and Canadian Northern.",
+    "said": "The Grand Trunk Pacific was willing to consider a union depot in Calgary, with Canadian Pacific and Canadian Northern.",
+    "heard": "The Grand Trunk Pacific was willing to consider a Union depot in Calgary, with Canadian Pacific and Canadian Northern.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.314,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "pacific",
+      "before": "was",
+      "at": 1.5,
+      "was": 0.25,
+      "words": [
+       [
+        "pacific",
+        0.84,
+        1.26
+       ],
+       [
+        "was",
+        1.26,
+        1.86
+       ],
+       [
+        "willing",
+        1.86,
+        2.26
+       ],
+       [
+        "to",
+        2.26,
+        2.52
+       ]
+      ]
+     },
+     {
+      "after": "pacific",
+      "before": "and",
+      "at": 6.97,
+      "was": 0.26,
+      "words": [
+       [
+        "pacific",
+        6.16,
+        6.72
+       ],
+       [
+        "and",
+        6.72,
+        7.36
+       ],
+       [
+        "canadian",
+        7.36,
+        7.94
+       ],
+       [
+        "northern",
+        7.94,
+        8.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "But only if the plan could be shown to be feasible.",
+    "said": "But only if the plan could be shown to be feasible.",
+    "heard": "but only if the plan could be shown to be feasible.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.115,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The word came to Alfred Cross, president of the Calgary Board of Trade.",
+    "said": "The word came to Alfred Cross, president of the Calgary Board of Trade.",
+    "heard": "The word came to Alfred Cross, President of the Calgary Board of Trade.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Three years later, he was one of the Big Four behind the first Calgary Stampede.",
+    "said": "Three years later, he was one of the Big Four behind the first Calgary Stampede.",
+    "heard": "Three years later, he was one of the big four behind the first Calgary Stampede.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.269,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Canadian Pacific's station of that day stood where the Calgary Tower is now.",
+    "said": "Canadian Pacific's station of that day stood where the Calgary Tower is now.",
+    "heard": "Canadian Pacific Station of that day stood where the Calgary Tower is now.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.761,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "day",
+      "before": "stood",
+      "at": 2.36,
+      "was": 0.27,
+      "words": [
+       [
+        "day",
+        1.94,
+        2.34
+       ],
+       [
+        "stood",
+        2.34,
+        2.9
+       ],
+       [
+        "where",
+        2.9,
+        3.26
+       ],
+       [
+        "the",
+        3.26,
+        3.4
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Did you know the Calgary Tower stands where that station was? Yes or no?",
+    "said": "Did you know the Calgary Tower stands where that station was? Yes or no?",
+    "heard": "Did you know the Calgary Tower stands where that station was? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.413,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
