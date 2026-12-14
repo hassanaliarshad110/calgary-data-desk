@@ -4,6 +4,146 @@ Newest week at the top. Written by the Monday weekly review (PLAYBOOK section 0b
 
 ---
 
+## Week of Dec 7-13, 2026 (review run Dec 14, 2026)
+
+**Total: 133,378 views on this week's posts** (Facebook 102,892 on 26 reels · Instagram 30,025 on 34 reels · YouTube 461 on 25 uploads with data). Week before (Nov 30-Dec 6): 370,382, so **-237,004 (-64.0%)**: Facebook -68%, Instagram -32%, YouTube -14%. Without each week's biggest video: 116,930 vs 266,612 (-56%), so the drop is broad, not only the missing 100k fun fact. Median reel video (all platforms): **2,344** (last week 3,709). Median Instagram 3-second skip: **59.8%** (last week 50.4%; target under 45%). Instagram shares: 231 (last week, Instagram + YouTube: 264), **7.7 per 1,000 views** (target 5+, met); Instagram saves 88 (last week 143). YouTube: 789 views on all videos in the period, subscribers **17, unchanged** (0 gained; target 100 by end of January).
+
+How this was measured: per post from Metricool on Dec 14 ~11:15 (Facebook Reels FBRE02/05/10/11/13/07/08, Instagram Reels IGRE02/03/23/11/24/27/28/30/21/12/07, YouTube all videos YTVV02/17/06/07/08/09/11/12, traffic sources YTTS01/02, subscribers YTEV01/05), matched to log.json by caption and post time, worked out in Python (`performance/2026-12-14-weekly/`: data.py, analyze.py, analysis.txt, tables.py). Counts are lifetime on Dec 14 for posts published Mon Dec 7 00:00 – Sun Dec 13 23:59 Calgary (Metricool timestamps run 6 h ahead), the same way as last week, so Sunday posts have had under a day. Facebook gives no reach, shares or saves per reel; "Actions" is Metricool's FBRE07. *Instagram comments minus our own first-comment link. YouTube has no data yet for uploads after Thu Dec 11 19:46 (Dec 12-13 Shorts, the Stoney Trail film): their YouTube views are missing. † = not in the studio log (Heroes of Calgary film and parts, The Lost Capital parts 1-2, the Bearspaw pipe film, the Absent Data video).
+
+**Check on Facebook's own numbers:** Metricool under-reported Facebook before (0b.2b note: about 5,200 shown vs 100,000+ in Facebook). A -68% week with no reel above 15,000 is worth checking in Facebook's Insights for the top 3 (Signal Hill, Stoney Trail, CTrain wind) before reading too much into the drop.
+
+### Per platform
+
+#### Facebook Reels (26; sorted by views)
+
+| Post | Slot | Topic | Hook | Length | Posted (Calgary) | Views | Avg watch | Actions | Likes |
+|---|---|---|---|---|---|---|---|---|---|
+| Giant white numbers on a hill made by soldiers | PM | places | place with a twist | 24 s | Thu 18:30 | **14,634** | 10 s | 25 | 204 |
+| Ring road took a lifetime to close (flagship) | FLAGSHIP | growth | place with a twist | 59 s | Sun 12:31 | **13,963** | 21 s | 45 | 127 |
+| CTrain runs on the wind | PM | places | place with a twist | 25 s | Sat 20:45 | **11,351** | 9 s | 28 | 128 |
+| Glenbow will be free. Forever. | PM | places | headline | 22 s | Tue 18:30 | **8,148** | 8 s | 55 | 233 |
+| Airport Pt 4: longest runway in Canada | ORIGINS | history | surprising number | ? | Sat 10:06 | **7,848** | 18 s | 17 | 105 |
+| Inglewood was planned for industry and a highway (flagship) | FLAGSHIP | growth | hidden past | 64 s | Mon 13:08 | **4,934** | 19 s | 10 | 46 |
+| Lost Capital Pt 1: bigger town, still lost the capital † | ORIGINS-EXTRA | history | contrast headline | ? | Mon 16:30 | **4,516** | 11 s | 11 | 44 |
+| McMahon Stadium built in a few months | PM | places | place with a twist | 22 s | Fri 20:45 | **4,341** | 9 s | 12 | 28 |
+| Nothing in Calgary used to be taller than this (flagship) | FLAGSHIP | places | place was different | 49 s | Wed 12:31 | **4,216** | 13 s | 16 | 72 |
+| Your tap water starts in the Rockies | PM | places | where it comes from | 21 s | Wed 18:30 | **3,847** | 7 s | 7 | 38 |
+| Heroes of Calgary Ep 1 film (Bazalgette) † | EXTRA | history | story | ? | Fri 09:07 | **2,806** | 27 s | 14 | 60 |
+| Remember This: art gallery was the science centre | NOSTALGIA | history | nostalgia / was once | 33 s | Thu 14:03 | **2,705** | 7 s | 9 | 34 |
+| On This Day 1911: neighbourhood team vs Liverpool | HISTORY | history | date-led | 49 s | Wed 11:09 | **2,312** | 11 s | 1 | 16 |
+| On This Day 1916: Calgary voted down DST | HISTORY | history | date-led | 39 s | Sat 11:04 | **2,301** | 9 s | 20 | 22 |
+| Calgary Expo started on half a floor | PM | places | hidden past | 25 s | Mon 18:30 | **2,123** | 7 s | 3 | 13 |
+| On This Day 1900: the fair moves to midsummer | HISTORY | history | date-led | 42 s | Mon 11:11 | **2,010** | 8 s | 2 | 15 |
+| Heroes Pt 1: Lancaster burning, he stays † | EXTRA | history | story | ? | Fri 18:03 | **1,952** | 17 s | 5 | 23 |
+| Last Teddy Bear Toss at the Saddledome | CIVIC | news | headline | 44 s | Mon 15:03 | **1,668** | 6 s | 3 | 26 |
+| Lost Capital Pt 2: riding map a gerrymander † | ORIGINS-EXTRA | history | headline | ? | Tue 16:02 | **1,526** | 9 s | 2 | 9 |
+| On This Day 1904: Calgary leads the North-West in building | HISTORY | history | date-led | 45 s | Sun 11:08 | **1,476** | 7 s | 1 | 10 |
+| On This Day 1902: getting rid of US silver dollars | HISTORY | history | date-led | 49 s | Fri 11:09 | **1,382** | 10 s | 2 | 13 |
+| On This Day 1903: mayor won without a vote | HISTORY | history | date-led | 44 s | Tue 17:30 | **730** | 7 s | 1 | 3 |
+| On This Day 1913: woman beat the board chairman | HISTORY | history | date-led | 44 s | Thu 11:02 | **725** | 5 s | 1 | 6 |
+| Mount Royal was once called American Hill | PM | places | hidden past | 24 s | Sun 20:45 | **633** | 8 s | 1 | 6 |
+| Heroes Pt 3: 4 August 1944 † | EXTRA | history | story | ? | Sun 18:01 | **384** | 8 s | 1 | 2 |
+| Heroes Pt 2: the Pathfinder † | EXTRA | history | story | ? | Sat 18:04 | **361** | 5 s | 1 | 1 |
+
+#### Instagram Reels (34; sorted by views)
+
+| Post | Slot | Topic | Hook | Posted | Views | Avg watch | 3-s skip | Shares | per 1k views | Saves | Comments* |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Right Now: missed the Holiday Train? | RIGHTNOW | right-now: event | you / today | Fri 19:45 | **4,800** | 9.5 s | 51.8% | 84 | 17.5 | 28 | 0 |
+| Right Now: warm today, storm tomorrow | RIGHTNOW | right-now: weather | you / today | Thu 19:45 | **1,920** | 9.2 s | 59.6% | 20 | 10.4 | 2 | 0 |
+| Giant white numbers on a hill made by soldiers | PM | places | place with a twist | Thu 18:31 | **1,814** | 10.0 s | 43.4% | 28 | 15.4 | 4 | 0 |
+| CTrain runs on the wind | PM | places | place with a twist | Sat 20:46 | **1,767** | 8.8 s | 46.9% | 12 | 6.8 | 4 | 1 |
+| Your property tax decided by a single vote | CIVIC | money and bills | you / number | Fri 15:03 | **1,666** | 12.9 s | 48.5% | 5 | 3.0 | 2 | 2 |
+| Ring road took a lifetime to close (flagship) | FLAGSHIP | growth | place with a twist | Sun 12:33 | **1,639** | 21.0 s | 39.3% | 1 | 0.6 | 5 | 3 |
+| Inglewood was planned for industry and a highway (flagship) | FLAGSHIP | growth | hidden past | Mon 13:09 | **1,568** | 17.1 s | 38.0% | 2 | 1.3 | 5 | 0 |
+| McMahon Stadium built in a few months | PM | places | place with a twist | Fri 20:45 | **1,410** | 8.4 s | 48.0% | 2 | 1.4 | 3 | 0 |
+| Glenbow will be free. Forever. | PM | places | headline | Tue 18:32 | **1,365** | 9.5 s | 49.7% | 10 | 7.3 | 6 | 0 |
+| Airport Pt 4: longest runway in Canada | ORIGINS | history | surprising number | Sat 10:08 | **1,358** | 15.7 s | 45.5% | 6 | 4.4 | 5 | 0 |
+| Your tap water starts in the Rockies | PM | places | where it comes from | Wed 18:32 | **1,287** | 6.5 s | 63.5% | 23 | 17.9 | 1 | 0 |
+| Mount Royal was once called American Hill | PM | places | hidden past | Sun 20:46 | **1,281** | 8.7 s | 38.2% | 7 | 5.5 | 7 | 0 |
+| Nothing in Calgary used to be taller than this (flagship) | FLAGSHIP | places | place was different | Wed 12:32 | **1,270** | 15.3 s | 45.4% | 2 | 1.6 | 2 | 1 |
+| TRIAL · Right Now: same score, opposite nights (trial) | RIGHTNOW | right-now: sport | contrast headline | Sat 19:45 | **1,170** | 9.8 s | 47.1% | 1 | 0.9 | 0 | 0 |
+| Last Teddy Bear Toss at the Saddledome | CIVIC | news | headline | Mon 15:05 | **1,097** | 10.2 s | 55.4% | 6 | 5.5 | 2 | 1 |
+| Heroes Pt 1: Lancaster burning, he stays † | EXTRA | history | story | Fri 18:05 | **886** | 19.9 s | 48.5% | 2 | 2.3 | 4 | 0 |
+| Airport Pt 1: first airmail forced down on a farm | ORIGINS | history | story | Wed 10:09 | **537** | 10.9 s | 54.8% | 3 | 5.6 | 3 | 1 |
+| Calgary Expo started on half a floor | PM | places | hidden past | Mon 18:33 | **417** | 24.4 s | 52.8% | 0 | 0.0 | 1 | 0 |
+| On This Day 1911: neighbourhood team vs Liverpool | HISTORY | history | date-led | Wed 11:11 | **237** | 5.8 s | 62.0% | 0 | 0.0 | 1 | 0 |
+| On This Day 1900: the fair moves to midsummer | HISTORY | history | date-led | Mon 11:36 | **216** | 4.8 s | 73.4% | 0 | 0.0 | 1 | 0 |
+| On This Day 1913: woman beat the board chairman | HISTORY | history | date-led | Thu 11:04 | **216** | 5.5 s | 75.6% | 17 | 78.7 | 0 | 0 |
+| Lost Capital Pt 2: riding map a gerrymander † | ORIGINS-EXTRA | history | headline | Tue 16:04 | **214** | 5.6 s | 73.6% | 0 | 0.0 | 0 | 0 |
+| Budget has a Thursday-night deadline | CIVIC | money and bills | headline | Wed 15:05 | **189** | 5.4 s | 60.4% | 0 | 0.0 | 0 | 0 |
+| Airport Pt 2: pilot landed on a merry-go-round | ORIGINS | history | story | Thu 10:04 | **179** | 10.2 s | 59.9% | 0 | 0.0 | 0 | 1 |
+| Remember This: art gallery was the science centre | NOSTALGIA | history | nostalgia / was once | Thu 14:04 | **168** | 5.7 s | 68.0% | 0 | 0.0 | 0 | 0 |
+| Airport Pt 3: named for the merry-go-round pilot | ORIGINS | history | hidden past | Fri 10:07 | **163** | 8.4 s | 60.0% | 0 | 0.0 | 0 | 0 |
+| On This Day 1916: Calgary voted down DST | HISTORY | history | date-led | Sat 11:07 | **160** | 4.4 s | 77.2% | 0 | 0.0 | 1 | 0 |
+| Right Now: Backlund passes Nieuwendyk | RIGHTNOW | right-now: sport | you / today | Wed 19:45 | **156** | 4.8 s | 73.5% | 0 | 0.0 | 0 | 0 |
+| On This Day 1902: getting rid of US silver dollars | HISTORY | history | date-led | Fri 11:10 | **155** | 4.5 s | 76.1% | 0 | 0.0 | 0 | 0 |
+| Right Now: help count Calgary's birds | RIGHTNOW | right-now: wildlife | you / today | Sun 19:46 | **152** | 4.2 s | 69.9% | 0 | 0.0 | 0 | 0 |
+| Heroes Pt 2: the Pathfinder † | EXTRA | history | story | Sat 18:05 | **148** | 4.1 s | 80.1% | 0 | 0.0 | 0 | 0 |
+| On This Day 1904: Calgary leads the North-West in building | HISTORY | history | date-led | Sun 11:10 | **147** | 5.1 s | 70.4% | 0 | 0.0 | 0 | 0 |
+| On This Day 1903: mayor won without a vote | HISTORY | history | date-led | Tue 17:32 | **145** | 5.5 s | 72.5% | 0 | 0.0 | 1 | 0 |
+| Heroes Pt 3: 4 August 1944 † | EXTRA | history | story | Sun 18:04 | **128** | 3.5 s | 84.9% | 0 | 0.0 | 0 | 0 |
+
+#### YouTube uploads published Dec 7-11 with data (25; sorted by views)
+
+| Upload | Kind | Posted | Views | Avg view duration | Watch min | Likes | Comments |
+|---|---|---|---|---|---|---|---|
+| Airport Origins film (YouTube) | long | Wed 09:32 | 71 | 78 s | 93.2 | 0 | 1 |
+| heroes (film) | long | Fri 09:00 | 46 | 46 s | 35.5 | 0 | 0 |
+| Right Now: warm today, storm tomorrow | short | Thu 19:46 | 41 | 9 s | 6.7 | 2 | 1 |
+| bow-hudson (deferred Short of Dec 5 fun fact) | short | Tue 10:06 | 39 | 6 s | 4.5 | 1 | 0 |
+| Nothing in Calgary used to be taller than this (flagship) | short | Wed 12:32 | 39 | 18 s | 12.2 | 3 | 0 |
+| Lost Capital Pt 1: bigger town, still lost the capital | short | Mon 16:31 | 28 | 17 s | 8.0 | 0 | 2 |
+| Remember This: art gallery was the science centre | short | Thu 14:05 | 25 | 7 s | 3.1 | 1 | 1 |
+| Right Now: missed the Holiday Train? | short | Fri 19:46 | 22 | 9 s | 3.4 | 0 | 1 |
+| Inglewood was planned for industry and a highway (flagship) | short | Tue 14:04 | 21 | 21 s | 7.6 | 1 | 0 |
+| Bearspaw water pipe film (YouTube) | long | Fri 16:02 | 17 | 125 s | 35.6 | 1 | 0 |
+| Calgary Expo started on half a floor | short | Tue 11:06 | 16 | 7 s | 1.9 | 0 | 0 |
+| Right Now: Backlund passes Nieuwendyk | short | Wed 22:15 | 16 | 5 s | 1.5 | 0 | 1 |
+| Airport Pt 1: first airmail forced down on a farm | short | Wed 10:10 | 13 | 17 s | 3.7 | 0 | 1 |
+| Lost Capital Pt 2: riding map a gerrymander | short | Tue 16:05 | 12 | 6 s | 1.4 | 0 | 3 |
+| Airport Pt 2: pilot landed on a merry-go-round | short | Thu 10:05 | 9 | 10 s | 1.6 | 0 | 1 |
+| Last Teddy Bear Toss at the Saddledome | short | Mon 15:05 | 8 | 17 s | 2.4 | 0 | 1 |
+| tower (film) | long | Wed 17:31 | 7 | 19 s | 2.3 | 1 | 0 |
+| Airport Pt 3: named for the merry-go-round pilot | short | Fri 10:08 | 7 | 1 s | 0.2 | 0 | 1 |
+| inglewood (film) | long | Mon 17:31 | 4 | 3 s | 0.2 | 0 | 0 |
+| heroes (Ep 1 'Did I Get Jimmy Out?') | long | Tue 15:55 | 4 | 160 s | 10.7 | 0 | 0 |
+| Glenbow will be free. Forever. | short | Thu 10:04 | 4 | 8 s | 0.6 | 0 | 0 |
+| Your property tax decided by a single vote | short | Fri 15:04 | 4 | 28 s | 1.9 | 0 | 1 |
+| zoo (deferred Short of Dec 5 flagship) | short | Mon 10:18 | 3 | 9 s | 0.5 | 0 | 0 |
+| Budget has a Thursday-night deadline | short | Thu 11:11 | 3 | 2 s | 0.1 | 1 | 0 |
+| Absent Data (UCalgary idea) | long | Tue 20:31 | 2 | 6 s | 0.2 | 0 | 0 |
+
+### Medians (worked out in analyze.py)
+- **Facebook by hook:** place with a twist 12,657 (n=4) · surprising number 7,848 (1) · place was different 4,216 (1) · where it comes from 3,847 (1) · hidden past 2,123 (3, includes Mount Royal at <1 day) · headline 1,668 (3) · date-led 1,476 (7) · story 1,168 (4).
+- **Facebook by slot:** Origins part 7,848 (1) · flagship 4,934 (3) · fun fact 4,341 (7; 6,245 without the day-old Mount Royal) · Remember This 2,705 · news 1,668 · On This Day 1,476 (7) · Heroes/other 1,168 (4).
+- **Facebook by topic:** growth 9,448 (2) · places 4,278 (8) · history 1,952 (15) · news 1,668 (1). **By length:** <=25 s 4,341 · 46-75 s 4,216 · 26-45 s 1,668. **By time:** 9-11 5,327 (2) · 12-14 4,934 (3) · 20+ 4,341 (3) · 17-20 2,038 (8) · 11-12 1,743 (6: On This Day).
+- **Instagram by slot (views / skip):** flagship 1,568 / 39.3% · fun fact 1,365 / 48.0% · Right Now 1,170 / 59.6% · news 1,097 / 55.4% · Origins parts 358 / 57.3% · On This Day 160 / 73.4% · Heroes 148 / 80.1%. Without On This Day, Heroes and Lost Capital: median skip 51.8% (n=23).
+- **Instagram by hook (skip):** place with a twist 45.1% · place was different 45.4% · hidden past 45.5% · surprising number 45.5% · headline 57.9% · story 59.9% · you/today 64.8% · date-led 73.4%. **By length:** 46-75 s 45.4% · <=25 s 50.8% · 26-45 s 68.0%. **By time (views):** 12-14 1,568 · 20+ 1,410 · 17-20 886 · 11-12 188.
+- **Instagram targets (0d):** skip under 45% on 4 of 34 (Inglewood 38.0%, Mount Royal 38.2%, Stoney Trail 39.3%, Signal Hill 43.4%); 5+ shares per 1,000 views on 10 of 34 (Holiday Train 17.5, tap water 17.9, Signal Hill 15.4, warm-today weather 10.4, Glenbow 7.3, CTrain 6.8). **Trial reel vs normal (Right Now):** one trial so far (Sat: same score, opposite nights) 1,170 views, 47.1% skip, 0.9 shares/1k; normal Right Now reels median 1,038 views, 64.8% skip, 5.2 shares/1k. One trial is not enough to judge.
+- **YouTube:** Shorts feed 59% and search 20% of traffic (subscribers 12%, channel pages 4%; Metricool's traffic window). Long videos: 7 uploads, 151 views, 178 watch minutes, view-weighted average view duration **1:11** (target 2:00+); only the Bearspaw pipe film (2:05, 17 views) and Heroes Ep 1 "Did I Get Jimmy Out?" (2:40, 4 views) reached 2:00. Airport Origins film: 71 views, 1:18. Shorts: 18 uploads, 310 views, median 14.5. Subscribers flat at 17: about 12 a week needed to reach 100 by Jan 31.
+
+### Top and bottom 3
+- **Facebook top:** Signal Hill's giant numbers made by soldiers 14,634 · Stoney Trail "took a lifetime to close" 13,963 · CTrain runs on the wind 11,351. In common: a thing every Calgarian has seen (a hill, the ring road, the train) and one plain surprise about who made it, how long it took or what powers it; the place on screen at frame 0. All three are new Facebook winners (10,000+) and go on the 0d replicate list.
+- **Facebook bottom:** Heroes Part 2 361 · Heroes Part 3 384 · Mount Royal "American Hill" 633 (under a day old, posted 20:45 Sunday; Instagram already 1,281 with 38% skip, so it is not a miss yet). In common: the split Heroes parts are a story with no Calgary place on screen and a "Part 2 of 4" opening, the 0d rule 4 lesson again (split parts 220-2,600 on Facebook).
+- **Instagram top:** Holiday Train "missed it tonight?" 4,800 (84 shares, 28 saves) · "warm today, storm tomorrow" 1,920 (20 shares) · Signal Hill 1,814 (28 shares). In common: something useful or felt right now ("you still have a few chances", "storm tomorrow") or a place with a twist; shares come from things to send a friend.
+- **Instagram bottom:** On This Day 1904 147 · On This Day 1903 145 · Heroes Part 3 128. In common: a year or "Part 3" in the first line, a newspaper or a story with nothing to see; 70-85% gone in 3 s.
+- **YouTube top:** Airport Origins film 71 (1:18 avg) · Heroes film 46 · warm-today Right Now Short 41. **Bottom:** deferred zoo Short 3 · budget-deadline Short 3 · Absent Data 2.
+
+### Findings in plain words
+1. **The Facebook formula still wins, just smaller this week.** The three posts over 10,000 were all a known place + one surprise (median 12,657). Everything else on Facebook (On This Day, Heroes parts, news, Lost Capital) stayed at 361-4,934. No post had the "where it goes" or "this was all of it" map hook that made last week's 100k+, and the fun facts at 20:45 (moved for the 60-minute rule behind Heroes parts at 18:00) did fine (11,351 Sat) but not the 42k-101k the 18:30 Friday/Saturday slot gave.
+2. **Instagram is carried by "right now" when it is useful, not when it is a score.** The Holiday Train reel (where to still catch it) was the week's best Instagram post by 2.5x with 84 shares; weather was second. Sports milestones and the bird count (156 and 152 views, 70-74% skip) and the budget-deadline headline (189) fell flat. The median skip got worse (59.8%) because the week had many On This Day and Heroes reels on Instagram (73-85% skip); the place fun facts and flagships sit at 38-48%.
+3. **On This Day keeps losing:** 7 posts, Facebook median 1,476, Instagram 160 views and 73% skip, 0 shares on 6 of 7 (one had 17).
+4. **YouTube is not growing:** no new subscribers, long videos average 1:11. The weekly long compilation (Vol. 1, Dec 12) was blocked by the audit, so the growth engine has not run yet. Search brings a fifth of views: searchable titles are doing their job; the missing piece is long videos people stay with.
+
+### What to change
+- Keep picking fun facts and flagships from the 0d replicate list; three new Facebook winners added (who made it / how long it took / what powers it). 11 upcoming fun facts swapped to siblings (events, people, sports and 7b repeats out).
+- Instagram Right Now: lead with "what you can still do / what's coming tomorrow" (Holiday Train, storm tomorrow); avoid score recaps and milestones unless the picture is the place.
+- Protect the 18:30 fun-fact slot on Fri/Sat when another series wants 18:00 (the Heroes parts pushed three fun facts to 20:45). Suggest to Hassan.
+- YouTube: get Vol. 1 of the long video through the audit (it is the 2:00+ watch-time play); Shorts that did best were today's weather and the tower.
+
+---
+
 ## Week of Nov 30-Dec 6, 2026 (review run Dec 7, 2026)
 
 **Total: 370,382 views on 37 videos** (Facebook 325,499 · Instagram 44,349 · YouTube 534). Week before (Nov 23-29): 306,753 views on 16 videos, so **+63,629 (+20.7%)**. Without each week's biggest video: 266,612 vs 159,253 (+67%), so the lift is broad, not one viral post. Median video: **3,709 views** (last week 6,498): many more posts went out (seven On This Day episodes, four Origins parts, a six-part electoral map series), and most of the extra posts were small. Median Instagram 3-second skip: **50.4%** (last week 46.8%). Instagram + YouTube shares: 264 (last week 412, when the boundary film alone had 237); Instagram saves: 143 (last week 205). Facebook +23%, Instagram +6%; Facebook is 88% of all views.

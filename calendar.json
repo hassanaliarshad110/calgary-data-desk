@@ -1259,10 +1259,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary Tower's flame: lit for special occasions",
+  "topic": "Forest Lawn was its own town until Calgary took it in (map: the town's limits lit inside today's city; verify the annexation year and town status with City of Calgary / Glenbow sources)",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Dec 9 flagship run: the Dec 9 flagship (Calgary Tower / Husky Tower) already shows the tower's Olympic cauldron and flame, 6 days earlier; this row repeats the subject (7b no-repeat), so the PM run should swap it for a sibling of a top Facebook post that passes 7b."
+  "note": "Weekly review Dec 14: replaces 'Calgary Tower's flame' (repeats the Dec 9 Calgary Tower flagship, 7b no-repeat). Replicates 'Bowness was a town' (48,856 FB) and the boundary map (141,281): a place that was its own town. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-16",
@@ -1338,9 +1338,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's Lilac Festival on 4th Street",
+  "topic": "Marda Loop's name: a movie theatre and a streetcar turnaround (verify the Marda Theatre and the streetcar loop with City / heritage sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's Lilac Festival' (an event, like the week's weak Expo and Teddy Bear Toss reels: 2,123 and 1,668 FB; fails the 0d Facebook topic test). Replicates 'Chinook Centre was a drive-in' (29,707): a place everyone knows that was something else. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-18",
@@ -1371,9 +1372,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's ski hill inside city limits",
+  "topic": "Pearce Estate Park in Inglewood hides a fish hatchery (verify the Sam Livingston Fish Hatchery with Alberta / City sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's ski hill inside city limits' (Canada Olympic Park is on the Paskapoo Slopes, the Dec 16 fun fact: 7b no-repeat). Replicates this week's best fun fact, Signal Hill's soldier-made numbers (14,634): something on a landscape people know with a surprising maker. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-19",
@@ -1404,9 +1406,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's urban beekeepers and bees",
+  "topic": "Lincoln Park: Mount Royal University's campus was once an air force airfield (verify RCAF / Lincoln Park history with MRU and City sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's urban beekeepers' (no place, no twist: fails 7b and the 0d Facebook topic test). Replicates 'Chinook Centre was a drive-in' (29,707) and 'Lake Bonavista was prairie' (16,084): what it used to be. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-20",
@@ -1426,9 +1429,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's mule deer and moose sightings",
+  "topic": "Edworthy Park was a brick-making village (Brickburn): verify the brickyard and the village with City / heritage sources",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's mule deer and moose sightings' (no one-sentence twist, 7b). Replicates 'What it used to be' (Chinook drive-in 29,707, Lougheed House blood clinic 6,970); new angle on Edworthy (the mountain-forest fact, 29,814, was Nov 26). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-21",
@@ -1548,9 +1552,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "The Langevin Bridge's new name",
+  "topic": "Calgary has bobcats living in its neighbourhoods (verify with City / Alberta Fish and Wildlife sources; no attack or injury stories)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'The Langevin Bridge's new name' (a renaming process story, and back-to-back bridges with Dec 22's oldest bridge: 7b fits-the-day). Replicates 'Nature that doesn't belong here' (Edworthy's mountain forest 29,814); Instagram's coyote reel did 2.9x Facebook. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-24",
@@ -1614,9 +1619,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's annual snowfall: less than you think",
+  "topic": "Where the Elbow River starts: from a mountain lake in Kananaskis to Calgary (map trace; verify the source with Alberta Parks / Government of Alberta)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's annual snowfall: less than you think' (back-to-back snow with Dec 24's white-Christmas fact: 7b fits-the-day). Replicates 'Where it goes / where it came from': Bow to Hudson Bay (126,958) and this week's CTrain runs on the wind (11,351). Weaselhead (Elbow) was Dec 14, 11 days earlier. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-26",
@@ -1636,10 +1642,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's tallest building",
+  "topic": "Everything you see here was farmland: a deep-south Calgary suburb lit over today's map, with the year it became Calgary (map reveal; verify annexation and first-homes years)",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Swapped Dec 2 by the 3-day check: 'Calgary's tallest building' is a record (fails rule 7b); the Red Mile is a place everyone knows with a twist. Daily run still applies the 7b topic test and fact audit."
+  "note": "Weekly review Dec 14: replaces 'Calgary's tallest building' (a record, fails 7b, flagged Dec 2). Replicates the 0b.2b map formula: boundary map (141,281), downtown time-lapse (51,030) and this week's ring-road flagship (13,963). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-27",
@@ -1670,9 +1676,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's movie and TV shoots",
+  "topic": "Riley Park was a family's hay field before it was a park (verify the Riley family gift and date with City of Calgary sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's movie and TV shoots' (no place, no twist: fails the 0d Facebook topic test). Replicates 'Lake Bonavista was prairie' (16,084): a park everyone knows that was something else. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-28",
@@ -1703,9 +1710,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's famous people born in the city",
+  "topic": "Pelicans spend every summer on the Bow River in the middle of Calgary (verify with City / Alberta wildlife sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'Calgary's famous people born in the city' (no place, no twist: fails 7b). Replicates 'Nature that doesn't belong here' (Edworthy's mountain forest 29,814). Dec 21 flagship is the Bow's journey (7 days earlier, different subject: the birds). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-29",
@@ -1736,9 +1744,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "The Calgary Stampeders' first Grey Cup",
+  "topic": "After the 1886 fire, Calgary rebuilt downtown in stone: the 'Sandstone City' (show today's surviving sandstone buildings; verify with City heritage sources)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: replaces 'The Calgary Stampeders' first Grey Cup' (a sports result: fails the 0d Facebook topic test). Replicates 'What it used to be' and the downtown time-lapse (51,030): a place everyone walks past with a hidden past. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2026-12-30",
@@ -1816,5 +1825,161 @@
   "topic": "Calgary's coldest and warmest New Year's Eves on record",
   "length": "15-35 s",
   "format": "1080x1920 vertical"
+ },
+ {
+  "date": "2027-01-01",
+  "day": "Fri",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "Watch the Beltline change: from rail yards and warehouses to Calgary's busiest neighbourhood (then-and-now / time-lapse, today's map north up)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube + teaser",
+  "note": "Weekly review Dec 14: Replicates 'Watch it change' (downtown time-lapse 51,030) with a 0b.2b then-and-now picture at frame 0. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-01",
+  "day": "Fri",
+  "slot": "CIVIC",
+  "type": "civic",
+  "skill": "calgary-storyteller",
+  "category": "Calgary news",
+  "topic": "Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",
+  "length": "30-60 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: News slot (Mon/Wed/Fri). Facebook only if the story passes the 0d Facebook topic test; otherwise Instagram and YouTube. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-01",
+  "day": "Fri",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Open pick from the 0d replicate list, 'What it used to be' (a mall, arena, park or campus that was something else), not used before and not a place used Dec 31-Jan 13",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates 'What it used to be' (Chinook drive-in 29,707, Lake Bonavista prairie 16,084). Picked at run time so it can follow New Year's news. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-02",
+  "day": "Sat",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Inglewood Bird Sanctuary was a colonel's estate (verify Col. James Walker and the sanctuary's founding with City sources)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates 'What it used to be' (Lougheed House was a blood clinic 6,970, Chinook drive-in 29,707). Never posted (Nov 16 AM row was not made). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-03",
+  "day": "Sun",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "Calgary's lost Ice Age lake: a giant glacial lake once covered where the city stands (map over today's Calgary; verify with Alberta Geological Survey sources)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube + teaser",
+  "note": "Weekly review Dec 14: Replicates 'Where it came from' (Big Rock from Jasper 47,640, Bow to Hudson Bay 126,958) with a 0b.2b map at frame 0. Elbow-source fun fact is Dec 25, 9 days earlier. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-03",
+  "day": "Sun",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Open pick from the 0d replicate list, 'Nature that doesn't belong here' (an unusual tree, plant or animal in a Calgary park), not used before",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates Edworthy's mountain forest (29,814) and the chinook (104,071). Not the Jan 3 flagship's subject. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-04",
+  "day": "Mon",
+  "slot": "CIVIC",
+  "type": "civic",
+  "skill": "calgary-storyteller",
+  "category": "Calgary news",
+  "topic": "Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",
+  "length": "30-60 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: News slot (Mon/Wed/Fri). Facebook only if the story passes the 0d Facebook topic test. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-04",
+  "day": "Mon",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Open pick from the 0d replicate list, 'Where it goes / where it came from' (a landmark rock, hill, valley or street with a surprising origin), not used before",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates Bow to Hudson Bay (126,958), Big Rock (47,640) and this week's CTrain runs on the wind (11,351). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-05",
+  "day": "Tue",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "Montgomery was its own town: the Bow-side town Calgary took in (map: the town lit inside today's city; verify the annexation year and town history with City sources)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube + teaser",
+  "note": "Weekly review Dec 14: Replicates 'Bowness was a town' (48,856) and the boundary map (141,281). Forest Lawn's fun fact was Dec 15 (21 days earlier); Bowness was Nov 23 (43 days). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-05",
+  "day": "Tue",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Open pick from the 0d replicate list, 'What it used to be' (a mall, arena, park or campus that was something else), not used before and not a place used Dec 31-Jan 13",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates 'What it used to be' (Chinook drive-in 29,707). Not Montgomery (the day's flagship). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-06",
+  "day": "Wed",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "skill": "calgary-origins-documentary",
+  "category": "Calgary Origins",
+  "topic": "Ep 9: Victoria Park and Stampede Park: how the fairground grew over a neighbourhood",
+  "length": "~10 min film + 4 parts",
+  "format": "1920x1080 film + 4 x 1080x1920 parts (Parts 2-4 posted Thu/Fri/Sat 10:00)",
+  "note": "Weekly review Dec 14: Replicates 'What it used to be' / 'This was all of it' (Lake Bonavista 16,084, boundary map 141,281) with then-and-now maps. Facebook gets one part only (0d rule 4). The Dec 15 Saddledome flagship is 22 days earlier: keep the Saddledome out of the Facebook part. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-06",
+  "day": "Wed",
+  "slot": "CIVIC",
+  "type": "civic",
+  "skill": "calgary-storyteller",
+  "category": "Calgary news",
+  "topic": "Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",
+  "length": "30-60 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: News slot (Mon/Wed/Fri). Facebook only if the story passes the 0d Facebook topic test. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-06",
+  "day": "Wed",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Open pick from the 0d replicate list, 'This was all of it / it was almost something else' (a park that was almost housing, a place that was its own town), not used before and not Montgomery, Forest Lawn or Bowness",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 14: Replicates Nose Hill almost a suburb (29,690) and the zoo on an island (33,637). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  }
 ]

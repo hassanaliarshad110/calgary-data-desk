@@ -1,0 +1,142 @@
+TOTAL views on this week's posts 133378: FB 102892 (26 reels)  IG 30025 (34 reels)  YT 461 (25 uploads with data)
+prev 370382 (FB 325499 IG 44349 YT 534); change -237004 (-64.0%) FB -68.4% IG -32.3% YT -13.7%
+YT channel views in period, all videos: 789 over 86 videos
+FB median 2306.5; IG median 477.0; IG median skip 59.8% (prev 50.4)
+IG shares 231 saves 88; YT shares 0; IG+YT shares 231 (prev 264); IG saves prev 143
+FB view-weighted avg watch 12.5s; IG 11.2s
+FB posts >=10,000: [('Giant white numbers on a hill made by soldiers', 14634), ('CTrain runs on the wind', 11351), ('Ring road took a lifetime to close (flagship)', 13963)]
+FB studio-log posts 20 views 91347; extras 11545
+
+=== FACEBOOK per post ===
+ 14634 |  10s | act  25 | likes 204 | Thu 18:30 | PM        | places           | place with a twist   | 24 | Giant white numbers on a hill made by soldiers
+ 13963 |  21s | act  45 | likes 127 | Sun 12:31 | FLAGSHIP  | growth           | place with a twist   | 59 | Ring road took a lifetime to close (flagship)
+ 11351 |   9s | act  28 | likes 128 | Sat 20:45 | PM        | places           | place with a twist   | 25 | CTrain runs on the wind
+  8148 |   8s | act  55 | likes 233 | Tue 18:30 | PM        | places           | headline             | 22 | Glenbow will be free. Forever.
+  7848 |  18s | act  17 | likes 105 | Sat 10:06 | ORIGINS   | history          | surprising number    | None | Airport Pt 4: longest runway in Canada
+  4934 |  19s | act  10 | likes  46 | Mon 13:08 | FLAGSHIP  | growth           | hidden past          | 64 | Inglewood was planned for industry and a highway (flagship)
+  4516 |  11s | act  11 | likes  44 | Mon 16:30 | ORIGINS-EXTRA | history          | contrast headline    | None | Lost Capital Pt 1: bigger town, still lost the capital
+  4341 |   9s | act  12 | likes  28 | Fri 20:45 | PM        | places           | place with a twist   | 22 | McMahon Stadium built in a few months
+  4216 |  13s | act  16 | likes  72 | Wed 12:31 | FLAGSHIP  | places           | place was different  | 49 | Nothing in Calgary used to be taller than this (flagship)
+  3847 |   7s | act   7 | likes  38 | Wed 18:30 | PM        | places           | where it comes from  | 21 | Your tap water starts in the Rockies
+  2806 |  27s | act  14 | likes  60 | Fri 09:07 | EXTRA     | history          | story                | None | Heroes of Calgary Ep 1 film (Bazalgette)
+  2705 |   7s | act   9 | likes  34 | Thu 14:03 | NOSTALGIA | history          | nostalgia / was once | 33 | Remember This: art gallery was the science centre
+  2312 |  11s | act   1 | likes  16 | Wed 11:09 | HISTORY   | history          | date-led             | 49 | On This Day 1911: neighbourhood team vs Liverpool
+  2301 |   9s | act  20 | likes  22 | Sat 11:04 | HISTORY   | history          | date-led             | 39 | On This Day 1916: Calgary voted down DST
+  2123 |   7s | act   3 | likes  13 | Mon 18:30 | PM        | places           | hidden past          | 25 | Calgary Expo started on half a floor
+  2010 |   8s | act   2 | likes  15 | Mon 11:11 | HISTORY   | history          | date-led             | 42 | On This Day 1900: the fair moves to midsummer
+  1952 |  17s | act   5 | likes  23 | Fri 18:03 | EXTRA     | history          | story                | None | Heroes Pt 1: Lancaster burning, he stays
+  1668 |   6s | act   3 | likes  26 | Mon 15:03 | CIVIC     | news             | headline             | 44 | Last Teddy Bear Toss at the Saddledome
+  1526 |   9s | act   2 | likes   9 | Tue 16:02 | ORIGINS-EXTRA | history          | headline             | None | Lost Capital Pt 2: riding map a gerrymander
+  1476 |   7s | act   1 | likes  10 | Sun 11:08 | HISTORY   | history          | date-led             | 45 | On This Day 1904: Calgary leads the North-West in building
+  1382 |  10s | act   2 | likes  13 | Fri 11:09 | HISTORY   | history          | date-led             | 49 | On This Day 1902: getting rid of US silver dollars
+   730 |   7s | act   1 | likes   3 | Tue 17:30 | HISTORY   | history          | date-led             | 44 | On This Day 1903: mayor won without a vote
+   725 |   5s | act   1 | likes   6 | Thu 11:02 | HISTORY   | history          | date-led             | 44 | On This Day 1913: woman beat the board chairman
+   633 |   8s | act   1 | likes   6 | Sun 20:45 | PM        | places           | hidden past          | 24 | Mount Royal was once called American Hill
+   384 |   8s | act   1 | likes   2 | Sun 18:01 | EXTRA     | history          | story                | None | Heroes Pt 3: 4 August 1944
+   361 |   5s | act   1 | likes   1 | Sat 18:04 | EXTRA     | history          | story                | None | Heroes Pt 2: the Pathfinder
+FB median by slot: ORIGINS n=1 7,848; FLAGSHIP n=3 4,934; PM n=7 4,341; ORIGINS-EXTRA n=2 3,021; NOSTALGIA n=1 2,705; CIVIC n=1 1,668; HISTORY n=7 1,476; EXTRA n=4 1,168
+FB median by topic: growth n=2 9,448; places n=8 4,278; history n=15 1,952; news n=1 1,668
+FB median by hook: place with a twist n=4 12,657; surprising number n=1 7,848; contrast headline n=1 4,516; place was different n=1 4,216; where it comes from n=1 3,847; nostalgia / was once n=1 2,705; hidden past n=3 2,123; headline n=3 1,668; date-led n=7 1,476; story n=4 1,168
+FB median by band: <=25 s n=7 4,341; 46-75 s n=5 4,216; unknown n=7 1,952; 26-45 s n=7 1,668
+FB median by tb: morning 9-11 n=2 5,327; midday 12-14 n=3 4,934; night 20+ n=3 4,341; afternoon 14-17 n=4 2,186; evening 17-20 n=8 2,038; late morning 11-12 n=6 1,743
+
+=== INSTAGRAM per post ===
+ 4800 |   9.5s | skip 51.8% | sh 84 (17.5/1k) | sv 28 | cm 0 | Fri 19:45 | RIGHTNOW  | right-now: event   | you / today          | Right Now: missed the Holiday Train?
+ 1920 |   9.2s | skip 59.6% | sh 20 (10.4/1k) | sv  2 | cm 0 | Thu 19:45 | RIGHTNOW  | right-now: weather | you / today          | Right Now: warm today, storm tomorrow
+ 1814 |  10.0s | skip 43.4% | sh 28 (15.4/1k) | sv  4 | cm 0 | Thu 18:31 | PM        | places             | place with a twist   | Giant white numbers on a hill made by soldiers
+ 1767 |   8.8s | skip 46.9% | sh 12 ( 6.8/1k) | sv  4 | cm 1 | Sat 20:46 | PM        | places             | place with a twist   | CTrain runs on the wind
+ 1666 |  12.9s | skip 48.5% | sh  5 ( 3.0/1k) | sv  2 | cm 2 | Fri 15:03 | CIVIC     | money and bills    | you / number         | Your property tax decided by a single vote
+ 1639 |  21.0s | skip 39.3% | sh  1 ( 0.6/1k) | sv  5 | cm 3 | Sun 12:33 | FLAGSHIP  | growth             | place with a twist   | Ring road took a lifetime to close (flagship)
+ 1568 |  17.1s | skip 38.0% | sh  2 ( 1.3/1k) | sv  5 | cm 0 | Mon 13:09 | FLAGSHIP  | growth             | hidden past          | Inglewood was planned for industry and a highway (flagship)
+ 1410 |   8.4s | skip 48.0% | sh  2 ( 1.4/1k) | sv  3 | cm 0 | Fri 20:45 | PM        | places             | place with a twist   | McMahon Stadium built in a few months
+ 1365 |   9.5s | skip 49.7% | sh 10 ( 7.3/1k) | sv  6 | cm 0 | Tue 18:32 | PM        | places             | headline             | Glenbow will be free. Forever.
+ 1358 |  15.7s | skip 45.5% | sh  6 ( 4.4/1k) | sv  5 | cm 0 | Sat 10:08 | ORIGINS   | history            | surprising number    | Airport Pt 4: longest runway in Canada
+ 1287 |   6.5s | skip 63.5% | sh 23 (17.9/1k) | sv  1 | cm 0 | Wed 18:32 | PM        | places             | where it comes from  | Your tap water starts in the Rockies
+ 1281 |   8.7s | skip 38.2% | sh  7 ( 5.5/1k) | sv  7 | cm 0 | Sun 20:46 | PM        | places             | hidden past          | Mount Royal was once called American Hill
+ 1270 |  15.3s | skip 45.4% | sh  2 ( 1.6/1k) | sv  2 | cm 1 | Wed 12:32 | FLAGSHIP  | places             | place was different  | Nothing in Calgary used to be taller than this (flagship)
+ 1170 |   9.8s | skip 47.1% | sh  1 ( 0.9/1k) | sv  0 | cm 0 | Sat 19:45 | RIGHTNOW  | right-now: sport   | contrast headline    | TRIAL Right Now: same score, opposite nights (trial)
+ 1097 |  10.2s | skip 55.4% | sh  6 ( 5.5/1k) | sv  2 | cm 1 | Mon 15:05 | CIVIC     | news               | headline             | Last Teddy Bear Toss at the Saddledome
+  886 |  19.9s | skip 48.5% | sh  2 ( 2.3/1k) | sv  4 | cm 0 | Fri 18:05 | EXTRA     | history            | story                | Heroes Pt 1: Lancaster burning, he stays
+  537 |  10.9s | skip 54.8% | sh  3 ( 5.6/1k) | sv  3 | cm 1 | Wed 10:09 | ORIGINS   | history            | story                | Airport Pt 1: first airmail forced down on a farm
+  417 |  24.4s | skip 52.8% | sh  0 ( 0.0/1k) | sv  1 | cm 0 | Mon 18:33 | PM        | places             | hidden past          | Calgary Expo started on half a floor
+  237 |   5.8s | skip 62.0% | sh  0 ( 0.0/1k) | sv  1 | cm 0 | Wed 11:11 | HISTORY   | history            | date-led             | On This Day 1911: neighbourhood team vs Liverpool
+  216 |   4.8s | skip 73.4% | sh  0 ( 0.0/1k) | sv  1 | cm 0 | Mon 11:36 | HISTORY   | history            | date-led             | On This Day 1900: the fair moves to midsummer
+  216 |   5.5s | skip 75.6% | sh 17 (78.7/1k) | sv  0 | cm 0 | Thu 11:04 | HISTORY   | history            | date-led             | On This Day 1913: woman beat the board chairman
+  214 |   5.6s | skip 73.6% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Tue 16:04 | ORIGINS-EXTRA | history            | headline             | Lost Capital Pt 2: riding map a gerrymander
+  189 |   5.4s | skip 60.4% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Wed 15:05 | CIVIC     | money and bills    | headline             | Budget has a Thursday-night deadline
+  179 |  10.2s | skip 59.9% | sh  0 ( 0.0/1k) | sv  0 | cm 1 | Thu 10:04 | ORIGINS   | history            | story                | Airport Pt 2: pilot landed on a merry-go-round
+  168 |   5.7s | skip 68.0% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Thu 14:04 | NOSTALGIA | history            | nostalgia / was once | Remember This: art gallery was the science centre
+  163 |   8.4s | skip 60.0% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Fri 10:07 | ORIGINS   | history            | hidden past          | Airport Pt 3: named for the merry-go-round pilot
+  160 |   4.4s | skip 77.2% | sh  0 ( 0.0/1k) | sv  1 | cm 0 | Sat 11:07 | HISTORY   | history            | date-led             | On This Day 1916: Calgary voted down DST
+  156 |   4.8s | skip 73.5% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Wed 19:45 | RIGHTNOW  | right-now: sport   | you / today          | Right Now: Backlund passes Nieuwendyk
+  155 |   4.5s | skip 76.1% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Fri 11:10 | HISTORY   | history            | date-led             | On This Day 1902: getting rid of US silver dollars
+  152 |   4.2s | skip 69.9% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Sun 19:46 | RIGHTNOW  | right-now: wildlife | you / today          | Right Now: help count Calgary's birds
+  148 |   4.1s | skip 80.1% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Sat 18:05 | EXTRA     | history            | story                | Heroes Pt 2: the Pathfinder
+  147 |   5.1s | skip 70.4% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Sun 11:10 | HISTORY   | history            | date-led             | On This Day 1904: Calgary leads the North-West in building
+  145 |   5.5s | skip 72.5% | sh  0 ( 0.0/1k) | sv  1 | cm 0 | Tue 17:32 | HISTORY   | history            | date-led             | On This Day 1903: mayor won without a vote
+  128 |   3.5s | skip 84.9% | sh  0 ( 0.0/1k) | sv  0 | cm 0 | Sun 18:04 | EXTRA     | history            | story                | Heroes Pt 3: 4 August 1944
+IG median views by slot: FLAGSHIP n=3 1,568; PM n=7 1,365; RIGHTNOW n=5 1,170; CIVIC n=3 1,097; ORIGINS n=4 358; ORIGINS-EXTRA n=1 214; NOSTALGIA n=1 168; HISTORY n=7 160; EXTRA n=3 148
+IG median skip by slot: FLAGSHIP n=3 39.3%; PM n=7 48.0%; CIVIC n=3 55.4%; ORIGINS n=4 57.3%; RIGHTNOW n=5 59.6%; NOSTALGIA n=1 68.0%; HISTORY n=7 73.4%; ORIGINS-EXTRA n=1 73.6%; EXTRA n=3 80.1%
+IG median views by topic: right-now: event n=1 4,800; right-now: weather n=1 1,920; growth n=2 1,604; places n=8 1,326; news n=1 1,097; money and bills n=2 928; right-now: sport n=2 663; history n=16 174; right-now: wildlife n=1 152
+IG median skip by topic: growth n=2 38.6%; places n=8 47.5%; right-now: event n=1 51.8%; money and bills n=2 54.5%; news n=1 55.4%; right-now: weather n=1 59.6%; right-now: sport n=2 60.3%; right-now: wildlife n=1 69.9%; history n=16 71.5%
+IG median views by hook: place with a twist n=4 1,703; you / number n=1 1,666; surprising number n=1 1,358; where it comes from n=1 1,287; place was different n=1 1,270; contrast headline n=1 1,170; you / today n=4 1,038; hidden past n=4 849; headline n=4 656; story n=5 179; nostalgia / was once n=1 168; date-led n=7 160
+IG median skip by hook: place with a twist n=4 45.1%; place was different n=1 45.4%; hidden past n=4 45.5%; surprising number n=1 45.5%; contrast headline n=1 47.1%; you / number n=1 48.5%; headline n=4 57.9%; story n=5 59.9%; where it comes from n=1 63.5%; you / today n=4 64.8%; nostalgia / was once n=1 68.0%; date-led n=7 73.4%
+IG median views by band: <=25 s n=10 1,326; 46-75 s n=5 1,270; 26-45 s n=11 216; unknown n=8 196
+IG median skip by band: 46-75 s n=5 45.4%; <=25 s n=10 50.8%; unknown n=8 60.0%; 26-45 s n=11 68.0%
+IG median views by tb: midday 12-14 n=3 1,568; night 20+ n=3 1,410; evening 17-20 n=13 886; morning 9-11 n=4 358; afternoon 14-17 n=5 214; late morning 11-12 n=6 188
+IG median skip by tb: midday 12-14 n=3 39.3%; night 20+ n=3 46.9%; morning 9-11 n=4 57.3%; evening 17-20 n=13 59.6%; afternoon 14-17 n=5 60.4%; late morning 11-12 n=6 74.5%
+IG skip<45%: 4/34 ['inglewood', 'signal', 'stoney', 'mountroyal']; shares>=5/1k: 10/34 [('teddy', 5.5), ('glenbow', 7.3), ('air1', 5.6), ('tapwater', 17.9), ('otd1210', 78.7), ('signal', 15.4), ('whiplash', 10.4), ('train', 17.5), ('ctrain', 6.8), ('mountroyal', 5.5)]
+IG overall shares per 1k views 7.7
+Trial reels: [('samescore', 1170, 47.1, 0.9)]; normal RIGHTNOW reels median views 1038.0 skip 64.75 sh/1k 5.2
+RIGHTNOW total IG views 8198 shares 105 saves 30 median skip 59.6
+
+=== YOUTUBE per upload ===
+  71 | long  | avd  78s | wm  93.2 | lk 0 cm 1 sh 0 | Wed 09:32 | air_film
+  46 | long  | avd  46s | wm  35.5 | lk 0 cm 0 sh 0 | Fri 09:00 | heroes (film)
+  41 | short | avd   9s | wm   6.7 | lk 2 cm 1 sh 0 | Thu 19:46 | whiplash
+  39 | short | avd   6s | wm   4.5 | lk 1 cm 0 sh 0 | Tue 10:06 | bow-hudson (deferred Short of Dec 5 fun fact)
+  39 | short | avd  18s | wm  12.2 | lk 3 cm 0 sh 0 | Wed 12:32 | tower
+  28 | short | avd  17s | wm   8.0 | lk 0 cm 2 sh 0 | Mon 16:31 | lostcap1
+  25 | short | avd   7s | wm   3.1 | lk 1 cm 1 sh 0 | Thu 14:05 | planet
+  22 | short | avd   9s | wm   3.4 | lk 0 cm 1 sh 0 | Fri 19:46 | train
+  21 | short | avd  21s | wm   7.6 | lk 1 cm 0 sh 0 | Tue 14:04 | inglewood
+  17 | long  | avd 125s | wm  35.6 | lk 1 cm 0 sh 0 | Fri 16:02 | pipe_film
+  16 | short | avd   7s | wm   1.9 | lk 0 cm 0 sh 0 | Tue 11:06 | expo
+  16 | short | avd   5s | wm   1.5 | lk 0 cm 1 sh 0 | Wed 22:15 | backlund
+  13 | short | avd  17s | wm   3.7 | lk 0 cm 1 sh 0 | Wed 10:10 | air1
+  12 | short | avd   6s | wm   1.4 | lk 0 cm 3 sh 0 | Tue 16:05 | lostcap2
+   9 | short | avd  10s | wm   1.6 | lk 0 cm 1 sh 0 | Thu 10:05 | air2
+   8 | short | avd  17s | wm   2.4 | lk 0 cm 1 sh 0 | Mon 15:05 | teddy
+   7 | long  | avd  19s | wm   2.3 | lk 1 cm 0 sh 0 | Wed 17:31 | tower (film)
+   7 | short | avd   1s | wm   0.2 | lk 0 cm 1 sh 0 | Fri 10:08 | air3
+   4 | long  | avd   3s | wm   0.2 | lk 0 cm 0 sh 0 | Mon 17:31 | inglewood (film)
+   4 | long  | avd 160s | wm  10.7 | lk 0 cm 0 sh 0 | Tue 15:55 | heroes (Ep 1 'Did I Get Jimmy Out?')
+   4 | short | avd   8s | wm   0.6 | lk 0 cm 0 sh 0 | Thu 10:04 | glenbow
+   4 | short | avd  28s | wm   1.9 | lk 0 cm 1 sh 0 | Fri 15:04 | budget2
+   3 | short | avd   9s | wm   0.5 | lk 0 cm 0 sh 0 | Mon 10:18 | zoo (deferred Short of Dec 5 flagship)
+   3 | short | avd   2s | wm   0.1 | lk 1 cm 0 sh 0 | Thu 11:11 | budget1
+   2 | long  | avd   6s | wm   0.2 | lk 0 cm 0 sh 0 | Tue 20:31 | Absent Data (UCalgary idea)
+YT long: 7 views 151 watch min 177.7; view-weighted AVD 71s; >=120s: ["heroes (Ep 1 'Did I Get Jimmy Out?')", 'pipe_film']
+YT shorts: 18 views 310 median 14.5
+YT traffic sources (Metricool window): SHORTS 3336 (59%); YT_SEARCH 1108 (20%); SUBSCRIBER 657 (12%); YT_CHANNEL 221 (4%); RELATED_VIDEO 100 (2%); YT_OTHER_PAGE 96 (2%); EXT_URL 52 (1%); NO_LINK_OTHER 30 (1%); NOTIFICATION 11 (0%); PLAYLIST 2 (0%)
+YT subscribers {'2026-12-07': 17, '2026-12-13': 17, 'gained': 0}; need 83 more by Jan 31 (~7 weeks => ~12/week)
+
+=== top/bottom 3 ===
+FB top3: [('Giant white numbers on a hill made by soldiers', 14634), ('Ring road took a lifetime to close (flagship)', 13963), ('CTrain runs on the wind', 11351)]
+FB bottom3: [('Mount Royal was once called American Hill', 633), ('Heroes Pt 3: 4 August 1944', 384), ('Heroes Pt 2: the Pathfinder', 361)]
+IG top3: [('Right Now: missed the Holiday Train?', 4800), ('Right Now: warm today, storm tomorrow', 1920), ('Giant white numbers on a hill made by soldiers', 1814)]
+IG bottom3: [('On This Day 1904: Calgary leads the North-West in building', 147), ('On This Day 1903: mayor won without a vote', 145), ('Heroes Pt 3: 4 August 1944', 128)]
+YT top3: [('air_film', 71), ('heroes (film)', 46), ('whiplash', 41)]
+YT bottom3: [('zoo (deferred Short of Dec 5 flagship)', 3), ('budget1', 3), ('Absent Data (UCalgary idea)', 2)]
+
+=== best times (top 3 hours per day) ===
+FB: Mon 10:00,12:00,11:00 | Tue 10:00,12:00,11:00 | Wed 12:00,10:00,11:00 | Thu 10:00,12:00,11:00 | Fri 10:00,12:00,11:00 | Sat 10:00,11:00,12:00 | Sun 10:00,12:00,18:00
+IG: Mon 20:00,19:00,21:00 | Tue 20:00,19:00,17:00 | Wed 20:00,11:00,17:00 | Thu 12:00,15:00,14:00 | Fri 19:00,15:00,17:00 | Sat 20:00,19:00,13:00 | Sun 20:00,18:00,17:00
+YT: Mon 16:00,15:00,14:00 | Tue 16:00,17:00,15:00 | Wed 16:00,15:00,14:00 | Thu 16:00,10:00,15:00 | Fri 16:00,10:00,14:00 | Sat 16:00,10:00,17:00 | Sun 16:00,17:00,18:00
+COMBINED videos 44 (reel videos 36); median reel video 2343.5 (prev 3709)
+without biggest: 116930 vs prev 266612 (-56%)
+studio-calendar PM fun facts FB median: 4341; flagships FB median 4934
+PM fun facts FB excl. Mount Royal (<1 day old): median 6244.5
+IG excl. HISTORY/EXTRA/ORIGINS-EXTRA: median skip 51.8% n=23
+IG HISTORY (On This Day) views 1276 median skip 73.4; FB HISTORY median 1476
+Heroes (Hassan's/other task) FB 5503 IG 1162

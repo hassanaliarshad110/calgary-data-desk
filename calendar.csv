@@ -75,8 +75,8 @@ date,day,slot,type,skill,category,topic,length,format
 2026-12-02,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
 2026-12-02,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,The Elbow River and how it got its name,15-35 s,1080x1920 vertical
 2026-12-03,Thu,AM,quick-insight,calgary-data-explainer,Fun fact,The Calgary Folk Music Festival on Prince's Island,15-35 s,1080x1920 vertical
-2026-12-03,Thu,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Scotsman's Hill: the free seat above the Stampede, and how the hill got its name,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-03,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Stampede pancake breakfasts,15-35 s,1080x1920 vertical
+2026-12-03,Thu,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"Scotsman's Hill: the free seat above the Stampede, and how the hill got its name",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
+2026-12-03,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,"Lake Bonavista: Calgary's lake was dug, not found (the city's first lake community)",15-35 s,1080x1920 vertical
 2026-12-04,Fri,AM,quick-insight,calgary-data-explainer,Fun fact,Why Calgary is called Cowtown,15-35 s,1080x1920 vertical
 2026-12-04,Fri,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
 2026-12-04,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's off-leash dog parks,15-35 s,1080x1920 vertical
@@ -84,7 +84,7 @@ date,day,slot,type,skill,category,topic,length,format
 2026-12-05,Sat,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"Zoolights and the Calgary Zoo: a century on St. George's Island, floods included",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-05,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,(open: weak topic dropped; pick a twist-style fun fact at run time or skip),15-35 s,1080x1920 vertical
 2026-12-06,Sun,AM,quick-insight,calgary-data-explainer,Fun fact,The Weaselhead: wilderness inside the city,15-35 s,1080x1920 vertical
-2026-12-06,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's tallest building,15-35 s,1080x1920 vertical
+2026-12-06,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,17th Avenue was once the Red Mile: the 2004 Flames playoff run,15-35 s,1080x1920 vertical
 2026-12-07,Mon,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's most spoken languages after English,15-35 s,1080x1920 vertical
 2026-12-07,Mon,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Inglewood: Calgary's oldest neighbourhood and the railway decision that nearly erased it,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-07,Mon,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
@@ -97,37 +97,37 @@ date,day,slot,type,skill,category,topic,length,format
 2026-12-09,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
 2026-12-09,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's tap water started as Rocky Mountain snow: the trip from the mountains to your kitchen (Bow and Elbow rivers to the two water plants; verify every step with City of Calgary sources),15-35 s,1080x1920 vertical
 2026-12-10,Thu,AM,quick-insight,calgary-data-explainer,Fun fact,Fort Calgary's site today,15-35 s,1080x1920 vertical
-2026-12-10,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's sunniest season: winter chinook days,15-35 s,1080x1920 vertical
+2026-12-10,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Those giant white numbers on Signal Hill were made by First World War soldiers (Battalion Park),15-35 s,1080x1920 vertical
 2026-12-11,Fri,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's record-breaking temperature swings,15-35 s,1080x1920 vertical
 2026-12-11,Fri,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"Hail Alley: why Calgary gets some of Canada's costliest hailstorms, and the 2020 storm",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-11,Fri,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
-2026-12-11,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Olympic Plaza: from medal ceremonies to rebuild,15-35 s,1080x1920 vertical
+2026-12-11,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,McMahon Stadium was built in 103 days in 1960 (and a contractor bet it couldn't be done),15-35 s,1080x1920 vertical
 2026-12-12,Sat,AM,quick-insight,calgary-data-explainer,Fun fact,Canada Olympic Park: from the Games to a winter playground,15-35 s,1080x1920 vertical
 2026-12-12,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,The CTrain's Ride the Wind program,15-35 s,1080x1920 vertical
 2026-12-13,Sun,AM,quick-insight,calgary-data-explainer,Fun fact,The 7th Avenue free fare zone,15-35 s,1080x1920 vertical
 2026-12-13,Sun,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Stoney Trail: the 50-year story of the ring road and the Tsuut'ina Nation agreement,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-13,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Lake Bonavista: Calgary's lake was dug, not found (the city's first lake community),15-35 s,1080x1920 vertical
+2026-12-13,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Stampede pancake breakfasts,15-35 s,1080x1920 vertical
 2026-12-14,Mon,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's first library: the 1912 Memorial Park Library,15-35 s,1080x1920 vertical
 2026-12-14,Mon,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
 2026-12-14,Mon,PM,quick-insight,calgary-data-explainer,Fun fact,"The Weaselhead: a wild river delta hiding inside the city, where the Elbow River meets Glenmore Reservoir (verify with City of Calgary / Weaselhead Society sources)",15-35 s,1080x1920 vertical
 2026-12-15,Tue,AM,quick-insight,calgary-data-explainer,Fun fact,St. Patrick's Island: a park rebuilt in the Bow,15-35 s,1080x1920 vertical
 2026-12-15,Tue,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"The Saddledome: from 1983 icon to flood survivor to its replacement, Scotia Place",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-15,Tue,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary Tower's flame: lit for special occasions,15-35 s,1080x1920 vertical
+2026-12-15,Tue,PM,quick-insight,calgary-data-explainer,Fun fact,Forest Lawn was its own town until Calgary took it in (map: the town's limits lit inside today's city; verify the annexation year and town status with City of Calgary / Glenbow sources),15-35 s,1080x1920 vertical
 2026-12-16,Wed,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's Chinook arch: the cloud that means warm weather is coming,15-35 s,1080x1920 vertical
 2026-12-16,Wed,ORIGINS,origins,calgary-origins-documentary,Calgary Origins,Ep 6: Ogden Shops: how the CPR's giant rail yards built a working-class Calgary,~10 min film + 4 parts,1920x1080 film + 4 x 1080x1920 parts (Parts 2-4 posted Thu/Fri/Sat 10:00)
 2026-12-16,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
 2026-12-16,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,"Paskapoo Slopes: the hill beside Canada Olympic Park was a bison hunting site long before the ski jumps (verify with archaeological and City sources; if not confirmed, use another verified place-with-a-twist)",15-35 s,1080x1920 vertical
 2026-12-17,Thu,AM,quick-insight,calgary-data-explainer,Fun fact,"Calgary's Nagar Kirtan, one of Canada's largest",15-35 s,1080x1920 vertical
 2026-12-17,Thu,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Eau Claire and Prince's Island: from lumber mill to Calgary's front yard,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-17,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's Lilac Festival on 4th Street,15-35 s,1080x1920 vertical
+2026-12-17,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Marda Loop's name: a movie theatre and a streetcar turnaround (verify the Marda Theatre and the streetcar loop with City / heritage sources),15-35 s,1080x1920 vertical
 2026-12-18,Fri,AM,quick-insight,calgary-data-explainer,Fun fact,GlobalFest fireworks,15-35 s,1080x1920 vertical
 2026-12-18,Fri,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
-2026-12-18,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's ski hill inside city limits,15-35 s,1080x1920 vertical
+2026-12-18,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Pearce Estate Park in Inglewood hides a fish hatchery (verify the Sam Livingston Fish Hatchery with Alberta / City sources),15-35 s,1080x1920 vertical
 2026-12-19,Sat,AM,quick-insight,calgary-data-explainer,Fun fact,The Bow River's world-famous trout fishing,15-35 s,1080x1920 vertical
 2026-12-19,Sat,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"The Peace Bridge: the red bridge Calgary argued about, and how it is used today",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-19,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's urban beekeepers and bees,15-35 s,1080x1920 vertical
+2026-12-19,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,Lincoln Park: Mount Royal University's campus was once an air force airfield (verify RCAF / Lincoln Park history with MRU and City sources),15-35 s,1080x1920 vertical
 2026-12-20,Sun,AM,quick-insight,calgary-data-explainer,Fun fact,Prairie dogs? No: Calgary's ground squirrels,15-35 s,1080x1920 vertical
-2026-12-20,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's mule deer and moose sightings,15-35 s,1080x1920 vertical
+2026-12-20,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Edworthy Park was a brick-making village (Brickburn): verify the brickyard and the village with City / heritage sources,15-35 s,1080x1920 vertical
 2026-12-21,Mon,AM,quick-insight,calgary-data-explainer,Fun fact,Daylight on Calgary's shortest day of the year,15-35 s,1080x1920 vertical
 2026-12-21,Mon,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"From Bow Glacier to downtown: the journey of the Bow River, the river Calgary grew up around",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-21,Mon,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
@@ -138,24 +138,24 @@ date,day,slot,type,skill,category,topic,length,format
 2026-12-23,Wed,ORIGINS,origins,calgary-origins-documentary,Calgary Origins,"Ep 7: A Frontier Christmas: the origins of Calgary's Christmas traditions, from the fort and the first churches to Stephen Avenue's lights",~10 min film + 4 parts,1920x1080 film + 4 x 1080x1920 parts (Parts 2-4 posted Thu/Fri/Sat 10:00)
 2026-12-23,Wed,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Heritage Park and the Calgary that was moved: buildings saved by relocating them,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-23,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
-2026-12-23,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,The Langevin Bridge's new name,15-35 s,1080x1920 vertical
+2026-12-23,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary has bobcats living in its neighbourhoods (verify with City / Alberta Fish and Wildlife sources; no attack or injury stories),15-35 s,1080x1920 vertical
 2026-12-24,Thu,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's riverbank rock art and history markers,15-35 s,1080x1920 vertical
 2026-12-24,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's odds of a white Christmas,15-35 s,1080x1920 vertical
 2026-12-25,Fri,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's warmest and coldest Christmas Days on record,15-35 s,1080x1920 vertical
 2026-12-25,Fri,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Calgary's Christmas givers: the stories behind the city's oldest holiday toy and food drives,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-25,Fri,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
-2026-12-25,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's annual snowfall: less than you think,15-35 s,1080x1920 vertical
+2026-12-25,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,Where the Elbow River starts: from a mountain lake in Kananaskis to Calgary (map trace; verify the source with Alberta Parks / Government of Alberta),15-35 s,1080x1920 vertical
 2026-12-26,Sat,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's first car and first traffic laws,15-35 s,1080x1920 vertical
-2026-12-26,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,"17th Avenue was once the Red Mile: the 2004 Flames playoff run",15-35 s,1080x1920 vertical
+2026-12-26,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,"Everything you see here was farmland: a deep-south Calgary suburb lit over today's map, with the year it became Calgary (map reveal; verify annexation and first-homes years)",15-35 s,1080x1920 vertical
 2026-12-27,Sun,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's grain elevators that vanished,15-35 s,1080x1920 vertical
 2026-12-27,Sun,FLAGSHIP,flagship,calgary-storyteller,Calgary story,From cowtown to one of Canada's most diverse cities: how immigration remade Calgary,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-27,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's movie and TV shoots,15-35 s,1080x1920 vertical
+2026-12-27,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,Riley Park was a family's hay field before it was a park (verify the Riley family gift and date with City of Calgary sources),15-35 s,1080x1920 vertical
 2026-12-28,Mon,AM,quick-insight,calgary-data-explainer,Fun fact,Brokeback Mountain and other films shot near Calgary,15-35 s,1080x1920 vertical
 2026-12-28,Mon,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
-2026-12-28,Mon,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's famous people born in the city,15-35 s,1080x1920 vertical
+2026-12-28,Mon,PM,quick-insight,calgary-data-explainer,Fun fact,Pelicans spend every summer on the Bow River in the middle of Calgary (verify with City / Alberta wildlife sources),15-35 s,1080x1920 vertical
 2026-12-29,Tue,AM,quick-insight,calgary-data-explainer,Fun fact,Calgary's oldest sports team,15-35 s,1080x1920 vertical
 2026-12-29,Tue,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Ginger beef and the Caesar: the two famous Canadian tastes that were invented in Calgary,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
-2026-12-29,Tue,PM,quick-insight,calgary-data-explainer,Fun fact,The Calgary Stampeders' first Grey Cup,15-35 s,1080x1920 vertical
+2026-12-29,Tue,PM,quick-insight,calgary-data-explainer,Fun fact,"After the 1886 fire, Calgary rebuilt downtown in stone: the 'Sandstone City' (show today's surviving sandstone buildings; verify with City heritage sources)",15-35 s,1080x1920 vertical
 2026-12-30,Wed,AM,quick-insight,calgary-data-explainer,Hidden Calgary,"Calgary's Cold War bunker: the emergency-government and civil-defence shelters built for a nuclear attack (verify exactly what existed in or near Calgary with archives and reputable sources; if nothing can be confirmed, say so and use another verified fun fact)",15-35 s,1080x1920 vertical
 2026-12-30,Wed,ORIGINS,origins,calgary-origins-documentary,Calgary Origins,"Ep 8: Ringing in the New Year: how Calgary has welcomed each new year, from frontier Hogmanay to downtown fireworks",~10 min film + 4 parts,1920x1080 film + 4 x 1080x1920 parts (Parts 2-4 posted Thu/Fri/Sat 10:00)
 2026-12-30,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
@@ -163,3 +163,16 @@ date,day,slot,type,skill,category,topic,length,format
 2026-12-31,Thu,AM,quick-insight,calgary-data-explainer,Fun fact,"Open pick: a surprising, verified Calgary fun fact or mini-story not used before",15-35 s,1080x1920 vertical
 2026-12-31,Thu,FLAGSHIP,flagship,calgary-storyteller,Calgary story,The Big Four: the four ranchers who bankrolled the first Calgary Stampede in 1912,60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
 2026-12-31,Thu,PM,quick-insight,calgary-data-explainer,Fun fact,Calgary's coldest and warmest New Year's Eves on record,15-35 s,1080x1920 vertical
+2027-01-01,Fri,FLAGSHIP,flagship,calgary-storyteller,Calgary story,"Watch the Beltline change: from rail yards and warehouses to Calgary's busiest neighbourhood (then-and-now / time-lapse, today's map north up)",60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
+2027-01-01,Fri,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
+2027-01-01,Fri,PM,quick-insight,calgary-data-explainer,Fun fact,"Open pick from the 0d replicate list, 'What it used to be' (a mall, arena, park or campus that was something else), not used before and not a place used Dec 31-Jan 13",15-35 s,1080x1920 vertical
+2027-01-02,Sat,PM,quick-insight,calgary-data-explainer,Fun fact,Inglewood Bird Sanctuary was a colonel's estate (verify Col. James Walker and the sanctuary's founding with City sources),15-35 s,1080x1920 vertical
+2027-01-03,Sun,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Calgary's lost Ice Age lake: a giant glacial lake once covered where the city stands (map over today's Calgary; verify with Alberta Geological Survey sources),60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
+2027-01-03,Sun,PM,quick-insight,calgary-data-explainer,Fun fact,"Open pick from the 0d replicate list, 'Nature that doesn't belong here' (an unusual tree, plant or animal in a Calgary park), not used before",15-35 s,1080x1920 vertical
+2027-01-04,Mon,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
+2027-01-04,Mon,PM,quick-insight,calgary-data-explainer,Fun fact,"Open pick from the 0d replicate list, 'Where it goes / where it came from' (a landmark rock, hill, valley or street with a surprising origin), not used before",15-35 s,1080x1920 vertical
+2027-01-05,Tue,FLAGSHIP,flagship,calgary-storyteller,Calgary story,Montgomery was its own town: the Bow-side town Calgary took in (map: the town lit inside today's city; verify the annexation year and town history with City sources),60-120 s,1080x1920 Short + 1920x1080 YouTube + teaser
+2027-01-05,Tue,PM,quick-insight,calgary-data-explainer,Fun fact,"Open pick from the 0d replicate list, 'What it used to be' (a mall, arena, park or campus that was something else), not used before and not a place used Dec 31-Jan 13",15-35 s,1080x1920 vertical
+2027-01-06,Wed,ORIGINS,origins,calgary-origins-documentary,Calgary Origins,Ep 9: Victoria Park and Stampede Park: how the fairground grew over a neighbourhood,~10 min film + 4 parts,1920x1080 film + 4 x 1080x1920 parts (Parts 2-4 posted Thu/Fri/Sat 10:00)
+2027-01-06,Wed,CIVIC,civic,calgary-storyteller,Calgary news,"Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",30-60 s,1080x1920 vertical
+2027-01-06,Wed,PM,quick-insight,calgary-data-explainer,Fun fact,"Open pick from the 0d replicate list, 'This was all of it / it was almost something else' (a park that was almost housing, a place that was its own town), not used before and not Montgomery, Forest Lawn or Bowness",15-35 s,1080x1920 vertical
