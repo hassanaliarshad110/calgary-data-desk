@@ -11654,11 +11654,11 @@
      "facebook": "https://facebook.com/reel/1402712718451319",
      "instagram": "https://www.instagram.com/reel/Dg782H4NXy6/"
     },
-    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts)"
+    "confirmed_by": "2026-12-14 CIVIC run (getScheduledPosts); status re-confirmed PUBLISHED by the 2026-12-14 PM run"
    }
   ],
   "publish_at": "2026-12-14T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-14",
@@ -11912,5 +11912,78 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Calgary's only river delta started with a dam (Weaselhead Flats)",
+  "topic_used": "Weaselhead Flats (City of Calgary park page): the only delta in the city, at the mouth of the Elbow River in southwest Calgary; as the Elbow flows into the Glenmore Reservoir it slows and deposits sand and gravel, creating a network of bars, channels and marsh; the flats as we know them started developing in 1933 when the Glenmore Dam was created; best opportunity to see black bears in the City's park system.",
+  "changed_from_calendar": null,
+  "repeat_check": "No Weaselhead story in log.json; Dec 9 PM tap water (Glenmore as water source) is a different subject; Dec 13 ring-road flagship has no Weaselhead content; today's other posts: 1909 union depot, school flag rules, Heroes Part 4, weather swing.",
+  "facebook_topic_test": "PASS: nature place many Calgarians know + one plain twist",
+  "central_figure": "the only delta in the city; started developing in 1933 with the Glenmore Dam (City of Calgary)",
+  "sources": [
+   "https://www.calgary.ca/parks/weaselhead-flats.html"
+  ],
+  "link": "https://calgaryinsight.ca/visit/river/ (checked 200 this run)",
+  "length_s": 23.43,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-PM/weaselhead-river-delta.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-14-PM/weaselhead-river-delta-thumb.jpg",
+  "package": "packages/2026-12-14-PM-weaselhead-river-delta.md",
+  "identity": "Data Explainer lead (kinetic hook at frame 0, chips, stamps, fast map dive) + Civic real map (Weaselhead Flats outline lit, Elbow River flowing into Glenmore Reservoir, OSM/City data credited) + Storyteller drawn plates (top-down delta forming: grains slow and settle, sandbars, braided channels, marsh; spruce forest with a walking black bear)",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-14-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    3
+   ],
+   "names_heard": "Weaselhead, Elbow River, Glenmore Reservoir heard correctly"
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: map diving onto the Weaselhead with the river lit, hook 'CALGARY'S ONLY RIVER DELTA' fully on screen at frame 0 (124 px), chip by 1.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "12-frame contact sheet: 7 scenes, captions = approved narration, chips above the caption band, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.5 LUFS; 23.4 s; 3.8 MB; thumbnail checked at 270 px",
+   "scores": "no 0s (hook, motion-explains, text size, safe areas/full frame, captions, sound, accuracy all pass)"
+  },
+  "posted": [
+   {
+    "metricool_id": 468625209,
+    "uuid": "-1642411284291039917",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1642411284291039917",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-14T20:45 America/Edmonton",
+    "status": "PENDING (scheduled; confirmed by the next run)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 468625230,
+    "uuid": "7500062541540904557",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7500062541540904557",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-14T20:45 America/Edmonton",
+    "status": "PENDING (scheduled; confirmed by the next run)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "time_note": "18:30 not allowed: Heroes of Calgary Part 4 at 18:00 and Right Now at 19:45 (60-min rule); the pre-18:00 window had passed when the video was ready (17:34); earliest allowed 20:45.",
+  "status": "done"
  }
 ]

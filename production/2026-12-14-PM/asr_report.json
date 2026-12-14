@@ -1,0 +1,157 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    3
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary's only river delta started with a dam.",
+    "said": "Calgary's only river delta started with a dam.",
+    "heard": "Calgary's only river delta started with a dam.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.709,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "This is the Weaselhead, where the Elbow River runs into the Glenmore Reservoir.",
+    "said": "This is the Weaselhead, where the Elbow River runs into the Glenmore Reservoir.",
+    "heard": "This is the Weaselhead, where the Elbow River runs into the Glenmore Reservoir.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.651,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Since the dam went in, the river slows there and drops sand and gravel, building channels, sandbars and marsh.",
+    "said": "Since the dam went in, the river slows there and drops sand and gravel, building channels, sandbars and marsh.",
+    "heard": "Since the dam went in, the river slows there and drops sand and gravel, building channels, sandbars and marsh.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.293,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It's also your best chance in the City's parks to see a black bear.",
+    "said": "It's also your best chance in the City's parks to see a black bear.",
+    "heard": "It's also your best chance in the city's parks to see a black bear.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.265,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "parks",
+      "before": "to",
+      "at": 2.14,
+      "was": 0.23,
+      "words": [
+       [
+        "parks",
+        1.72,
+        2.0
+       ],
+       [
+        "to",
+        2.0,
+        2.46
+       ],
+       [
+        "see",
+        2.46,
+        2.6
+       ],
+       [
+        "a",
+        2.6,
+        2.72
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Have you walked the Weaselhead? Yes or no? Drop your thoughts below.",
+    "said": "Have you walked the Weaselhead? Yes or no? Drop your thoughts below.",
+    "heard": "Have you walked the weasel head, yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.789,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
