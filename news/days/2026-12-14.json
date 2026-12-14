@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-14",
+ "published_at": "2026-12-14T23:41:06Z",
+ "articles": [
+  {
+   "title": "Council drew about $165 million from city reserves to trim the 2027 tax increase",
+   "dek": "New details from last week's budget debate show council leaned on savings accounts, including about $42 million from a parking reserve, to bring the 2027 property tax increase down to 12.86 per cent.",
+   "section": "City Hall",
+   "updated_from": "2026-12-11-calgary-council-passes-four-year-budget-with-a-12-86-per-cent-tax-incr",
+   "body": [
+    "Calgary city council used about $165 million from the City's reserve funds to pay for items in the 2027-2030 budget it approved last week, according to a review of the debate published on Saturday [1]. The reserve decisions split council along the same lines as the 8-7 vote on the budget itself [1].",
+    "The City's final budget numbers put 2027 operating spending at $6 billion and capital investment at $20 billion over four years [2]. The City says the change in property tax revenue from existing properties is 12.9 per cent in 2027, down from the 15 per cent first proposed; with the reduction in the provincial portion, total property tax rises 6.1 per cent [2]. For a typical single-residential home with a median assessment of $688,000, the City estimates an increase of $21 a month in property tax plus $16 a month for water, waste and recycling, for a total of $37 a month [2].",
+    "A City report from June 2026 showed $4.182 billion in total reserves, with about $3 billion committed to approved projects and $1.179 billion available across 46 reserve accounts [1]. The uncommitted portion of the Fiscal Stability Reserve stood at $320 million [1].",
+    "About $42 million of the draws came from the Calgary Parking Capital Reserve and went to items not related to parking [1]. City mobility director Troy McLeod put that reserve at $168 million, so the draw took roughly a quarter of it [1]. A final motion that would have taken more from the parking reserve, to cover $28 million lost to provincial changes to photo radar, failed; it would have cut the tax increase by another 1.1 percentage points [1]. McLeod told council that a larger draw would require redoing the asset management plan for more than $950 million in assets [1].",
+    "Councillors disagreed on the approach. Ward 3 Coun. Andrew Yule and Ward 13 Coun. Dan McLean criticized using reserves for ongoing costs, while Ward 10 Coun. Andre Chabot defended the draws, saying some of the money had sat in reserves for decades [1]. Ward 14 Coun. Landon Johnston criticized the reserve use after the final vote [1].",
+    "Mayor Jeromy Farkas called the budget's approval \"a turning point for Calgary\" in the City's release [2]. Property assessment notices are to be mailed on January 13, 2027, and tax bills in May; budgets for 2028 to 2030 will be reviewed each year [2]."
+   ],
+   "key_facts": [
+    "About $165 million drawn from reserves to fund budget items",
+    "About $42 million taken from the $168-million parking capital reserve",
+    "$1.179 billion in uncommitted reserves as of June 2026",
+    "Assessment notices go out January 13, 2027"
+   ],
+   "topics": [
+    "City Council",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "charts": [
+    {
+     "title": "City of Calgary reserves, June 2026",
+     "kind": "bar",
+     "labels": [
+      "Total reserves",
+      "Committed to projects (approx.)",
+      "Uncommitted",
+      "Fiscal Stability Reserve (uncommitted)"
+     ],
+     "series": [
+      {
+       "name": "Reserves",
+       "values": [
+        4.182,
+        3.0,
+        1.179,
+        0.32
+       ]
+      }
+     ],
+     "unit": "$B",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "'Raided': Calgary reserves come up big in 2027 budget debate",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/13/raided-calgary-reserves-come-up-big-in-2027-budget-debate/",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "Council approves 2027-2030 Budget focused on Calgarians' priorities",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/",
+     "published": "2026-12-10"
+    }
+   ],
+   "id": "2026-12-14-council-drew-about-165-million-from-city-reserves-to-trim-the-2027-tax",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T23:41:06Z",
+   "words": 401
+  },
+  {
+   "title": "Police link six alley bin fires in Mount Pleasant and Crescent Heights and ask for witnesses",
+   "dek": "Calgary police say six garbage and recycling bin fires set within about 90 minutes on December 1 may be connected, and no suspects are in custody.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police are asking for help after six garbage and recycling bin fires were deliberately set in back alleys in Mount Pleasant and Crescent Heights on the evening of Tuesday, December 1 [1][2]. The appeal was issued on Monday, December 14 [1].",
+    "According to police, the fires were set between about 7:20 p.m. and 8:50 p.m. [1]. The first was reported at 7:24 p.m. at 1204 Edmonton Trail N.E., followed by 826 Edmonton Trail N.E. at 7:32 p.m., 16 Avenue and 2A Street N.W. at 7:55 p.m., the 600 block of 17 Avenue N.W. at 8:16 p.m., the 1800 block of Fourth Street N.W. at 8:44 p.m. and the 3000 block of Fifth Street N.W. at 8:48 p.m. [1].",
+    "Some bins were completely destroyed, but police say no surrounding property was damaged [1]. The service's arson unit believes the fires may be connected because they happened close together over a short period [1][2]. No suspects are in custody [1].",
+    "Police are asking anyone who was in Mount Pleasant or Crescent Heights between 7 and 9 p.m. on December 1, or who has dashcam or security camera footage from the area, to come forward [1]. Information can be given to the police non-emergency line at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Six bin fires set between about 7:20 and 8:50 p.m. on December 1",
+    "Locations along Edmonton Trail N.E. and in northwest alleys",
+    "No damage to surrounding property; no suspects in custody",
+    "Police non-emergency line: 403-266-1234"
+   ],
+   "topics": [
+    "Public safety",
+    "Community"
+   ],
+   "image_query": "garbage bin alley Calgary",
+   "communities": [
+    "Mount Pleasant",
+    "Crescent Heights"
+   ],
+   "location": {
+    "lat": 51.0617,
+    "lon": -114.0569,
+    "label": "Edmonton Trail N.E., Crescent Heights"
+   },
+   "sources": [
+    {
+     "title": "Police seek public assistance in series of deliberately set fires",
+     "outlet": "City of Calgary Newsroom (Calgary Police Service)",
+     "url": "https://newsroom.calgary.ca/police-seek-public-assistance-in-series-of-deliberately-set-fires/",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "6 garbage bins set on fire, Calgary police seeking witnesses",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/6-garbage-bins-set-on-fire-calgary-police-seeking-witnesses/",
+     "published": "2026-12-14"
+    }
+   ],
+   "id": "2026-12-14-police-link-six-alley-bin-fires-in-mount-pleasant-and-crescent-heights",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T23:41:06Z",
+   "words": 206
+  },
+  {
+   "title": "Councillors seek clearer tracking of 311 requests, from first call to closure",
+   "dek": "A notice of motion for Tuesday's council meeting asks City staff to streamline how 311 service requests are handled and to explain what it means when a request is marked closed.",
+   "section": "City Hall",
+   "body": [
+    "A notice of motion going to Calgary city council's regular meeting on Tuesday, December 15, asks City administration to clarify and streamline how 311 service requests are handled from first contact through action, escalation, resolution and closure [1]. The motion is co-sponsored by Couns. Mike Jamieson and Myke Atkinson [1].",
+    "The motion also asks for a report on how 311 requests interact with councillors' offices, for administration to identify any resourcing or funding gaps, and for a cost estimate to put changes in place [1]. A full report would go to the Community Development committee no later than the third quarter of 2027 [1].",
+    "The City handles more than one million contacts a year, including nearly 500,000 formal service requests across nearly 500 categories [1].",
+    "Ward 3 Coun. Andrew Yule said the intake side of 311 works well but that follow-up needs review, pointing to confusion over what a closed request means [1]. A 2021 City audit found an inconsistent approach to reporting closed requests; in some cases, closed meant a request had been passed to a business unit rather than that the work was done [1]. A May 2024 briefing to the Executive Committee defined a closed request as one where work was done, the work was added to a future workplan, or the request was denied, with the resident told in each case [1].",
+    "A five-phase rollout of improvements was due by the end of 2025, but it is not clear whether that work was completed [1]. The City acknowledged a request for comment but had not responded when the report was published [1]."
+   ],
+   "key_facts": [
+    "Motion goes to council on Tuesday, December 15",
+    "City handles more than 1 million contacts and nearly 500,000 service requests a year",
+    "A 2021 audit found inconsistent reporting of closed requests",
+    "Report back due by the third quarter of 2027"
+   ],
+   "topics": [
+    "City Council",
+    "City services"
+   ],
+   "image_query": "Calgary City Hall",
+   "wards": [
+    3
+   ],
+   "sources": [
+    {
+     "title": "Still not closed: Calgary councillors push for clearer tracking of 311 requests",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/14/calgary-311-requests-tracking-closed/",
+     "published": "2026-12-14"
+    }
+   ],
+   "id": "2026-12-14-councillors-seek-clearer-tracking-of-311-requests-from-first-call-to-c",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T23:41:06Z",
+   "words": 266
+  },
+  {
+   "title": "Coalhurst holds vigil for two young brothers killed by a school bus near their school",
+   "dek": "The southern Alberta town is mourning two boys, aged six and 10, who were struck by a school bus at a crosswalk before sunrise on December 10.",
+   "section": "Alberta and Canada",
+   "body": [
+    "A community vigil was planned for Monday evening, December 14, in Coalhurst for two young brothers who were struck and killed by a school bus last week [1].",
+    "RCMP say the boys, aged six and 10, were hit by the bus at about 8:25 a.m. on Thursday, December 10, while crossing at an intersection near Coalhurst Elementary School [2]. RCMP Sgt. Sean Dutch said the six-year-old died at the scene and the 10-year-old later died in hospital [2]. Police noted sunrise that morning was at about 9:15 a.m., but Dutch would not say whether darkness or other factors played a role [2].",
+    "The crosswalk where the collision happened has no lights, unlike two other crosswalks nearby, and a resident described the street as dark in the mornings with few streetlights [2]. Flowers, a teddy bear and other tributes have been left at a 30 km/h speed limit sign near a playground [2][3].",
+    "Coalhurst Elementary said it would provide counsellors and specialized support staff [2]. Some families organized a food train, and some parents said they planned to send their children to school in high-visibility vests [2].",
+    "Coalhurst, a town of about 3,200 people, is about 165 kilometres southeast of Calgary [2]. Alberta ended seasonal time changes this year; the premier's office declined to comment on whether the collision raises concerns about permanent daylight time [2]."
+   ],
+   "key_facts": [
+    "Brothers aged 6 and 10 struck at 8:25 a.m. on December 10",
+    "Sunrise that day was about 9:15 a.m., RCMP said",
+    "The crosswalk has no lights",
+    "Vigil planned for Monday evening, December 14"
+   ],
+   "topics": [
+    "Provincial",
+    "Public safety",
+    "Community",
+    "Education"
+   ],
+   "image_query": "school bus Alberta",
+   "sources": [
+    {
+     "title": "Vigil planned for two brothers killed in Coalhurst school bus incident",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/vigil-planned-for-two-brothers-killed-in-coalhurst-school-bus-incident/",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "Alberta town grieves after young brothers killed in collision with school bus",
+     "outlet": "The Canadian Press (via Daily Guardian)",
+     "url": "https://dailyguardian.ca/alberta-town-grieves-after-young-brothers-killed-in-collision-with-school-bus/",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Coalhurst, Alta., a town in mourning in aftermath of young brothers' deaths",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/coalhurst-alta-a-town-in-mourning-in-aftermath-of-young-brothers-deaths/",
+     "published": "2026-12-11"
+    }
+   ],
+   "id": "2026-12-14-coalhurst-holds-vigil-for-two-young-brothers-killed-by-a-school-bus-ne",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T23:41:06Z",
+   "words": 225
+  },
+  {
+   "title": "Alberta recognizes December as Christian Heritage Month and plans to make it permanent",
+   "dek": "The province marked the month in a joint statement on Monday, following a motion that passed in the legislature in March; it does not create a holiday.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The Alberta government issued a joint statement on Monday, December 14, recognizing December as Christian Heritage Month [1][2]. The statement came from Tanya Fir, Minister of Arts, Culture and Status of Women, and Jennifer Johnson, MLA for Lacombe-Ponoka [1]. Fir said December fits with Advent and preparations for Christmas [1].",
+    "The recognition follows Motion 509, introduced by Johnson on March 30, which urged the province to recognize December as Christian Heritage Month and passed the same afternoon [1]. The legislative record does not show individual votes [1]. Speakers in favour included NDP MLA David Shepherd and government MLAs Shane Getson, Nolan Dyck and Justin Wright [1]. Johnson described the motion as \"recognition, not endorsement\" [1].",
+    "The month does not create a holiday, a day off or extra pay [1]. The province says it intends to declare the month permanently but has not said when or how [1].",
+    "According to the 2021 census figures cited in the report, 48.1 per cent of Albertans identified as Christian, 40.1 per cent reported no religion and 11.8 per cent reported other faiths [1]. The report also notes the Grey Nuns, who opened Holy Cross Hospital in Calgary in 1891 [1]. Saskatchewan recognized a similar month in 2025, and similar bills are before the Senate and the Ontario and Manitoba legislatures [1]."
+   ],
+   "key_facts": [
+    "Joint statement issued Monday, December 14",
+    "Follows Motion 509, passed March 30",
+    "No new holiday, day off or extra pay",
+    "Province plans to make it permanent; timing not set"
+   ],
+   "topics": [
+    "Provincial",
+    "Community"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "charts": [
+    {
+     "title": "Religious identity in Alberta, 2021 census",
+     "kind": "hbar",
+     "labels": [
+      "Christian",
+      "No religion",
+      "Other faiths"
+     ],
+     "series": [
+      {
+       "name": "Share of population",
+       "values": [
+        48.1,
+        40.1,
+        11.8
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alberta Officially Recognizes December as Christian Heritage Month, Plans to Make It Permanent",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/alberta-officially-recognizes-december-as-christian-heritage-month-plans-to-make-it-permanent",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "Government of Alberta news announcements",
+     "outlet": "Government of Alberta",
+     "url": "https://www.alberta.ca/announcements.cfm",
+     "published": ""
+    }
+   ],
+   "id": "2026-12-14-alberta-recognizes-december-as-christian-heritage-month-and-plans-to-m",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T23:41:06Z",
+   "words": 217
+  }
+ ]
+}
