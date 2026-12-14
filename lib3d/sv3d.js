@@ -1732,3 +1732,62 @@ export function volumeRow({ n = 10, th = .13, bh = .5, bd = .36, cover = '#5a1e1
   g.userData.glow = v => { gm.emissiveIntensity = clamp(v) * 1.6; };
   g.userData.width = W; g.userData.grow(1); return g;
 }
+
+// ---------- added ep65 (Samarra: the shrine's builders — Hamdanid first building, the 1905 gold dome, al-Nasir's inscription in the sardab) ----------
+// gildDome: a plain (brick/tile) shell laid over a gold dome with the SAME r/h/drumH/onion, clipped by a horizontal plane; userData.gild(u) moves the
+// plane from the shell's base (u 0: fully plain) to above its top (u 1: all gold shows) — "the dome is covered in gold from the bottom up".
+// Needs the renderer's localClippingEnabled = true (the page sets ST.R.localClippingEnabled). Place it at the gold dome's own position.
+// userData.edge is a thin glowing ring that rides the gilding line (k(v) its strength).
+export function gildDome({ r = 12, h = 18, drumH = 11.4, onion = 1.06, mat = null } = {}) {
+  const g = new THREE.Group(); const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+  const m = mat || new THREE.MeshStandardMaterial({ map: brickTex({ base: '#b08a5e', mortar: '#7a5a3a', repeat: [14, 6] }), roughness: .95 });
+  m.clippingPlanes = [plane]; m.side = THREE.DoubleSide;
+  const prof = onionProfile(r * 1.012, h * 1.004, onion);
+  const shell = new THREE.Mesh(new THREE.LatheGeometry(prof, 64), m); shell.position.y = drumH; g.add(shell);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(1, .012, 6, 64), new THREE.MeshBasicMaterial({ color: '#ffe6a0', transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+  ring.rotation.x = Math.PI / 2; g.add(ring);
+  const radAt = y => { let best = prof[0].x, d = 1e9; prof.forEach(p => { const dd = Math.abs(p.y - y); if (dd < d) { d = dd; best = p.x; } }); return best; };
+  g.userData.gild = u => { u = clamp(u); const y = lerp(-.5, h * 1.02, u); g.updateMatrixWorld(); const wy = new THREE.Vector3(0, drumH + y, 0).applyMatrix4(g.matrixWorld).y;
+    plane.constant = -wy; shell.visible = u < 1; ring.visible = u > 0 && u < .99; const rr = radAt(y) * 1.01; ring.scale.set(rr, rr, rr * 3); ring.position.y = drumH + y; };
+  g.userData.k = v => { ring.material.opacity = clamp(v); };
+  g.userData.gild(0); return g;
+}
+// earlyShrine: an original model of an early (4th-century AH style) brick shrine over a grave: a square brick hall with blind arches on each face and an
+// arched door on the front (+z), a plain brick dome on a low octagon-ish drum, a parapet. Origin at the base centre. userData.grow(u) raises it out
+// of the ground course by course (u 0..1: walls, then drum, then dome), with a dust ring; userData.door (glow plane), domeTop.
+export function earlyShrine({ s = 14, seed = 65, col = '#b8936a' } = {}) {
+  const g = new THREE.Group(); const bm = new THREE.MeshStandardMaterial({ map: brickTex({ base: col, mortar: '#8a6a48', repeat: [4, 2] }), roughness: .95 });
+  const hh = s * .62; const walls = new THREE.Group(); g.add(walls);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(s, hh, s), bm); body.position.y = hh / 2; walls.add(body);
+  [0, 1, 2, 3].forEach(k => { const a = archWall({ w: s * .9, h: hh * .9, aw: s * .2, ah: hh * .62, depth: .5, mat: bm }); const ry = k * Math.PI / 2;
+    a.position.set(Math.sin(ry) * (s / 2 + .2), 0, Math.cos(ry) * (s / 2 + .2)); a.rotation.y = ry; walls.add(a); });
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(s * .2, hh * .55), new THREE.MeshBasicMaterial({ color: '#2a1a0c' })); door.position.set(0, hh * .28, s / 2 + .46); walls.add(door);
+  const par = new THREE.Mesh(new THREE.BoxGeometry(s + .6, .7, s + .6), bm); par.position.y = hh + .35; walls.add(par);
+  const top = new THREE.Group(); top.position.y = hh + .7; g.add(top);
+  const drum = new THREE.Mesh(new THREE.CylinderGeometry(s * .36, s * .4, s * .18, 8), bm); drum.position.y = s * .09; top.add(drum);
+  const dm = new THREE.Mesh(new THREE.SphereGeometry(s * .36, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), bm); dm.position.y = s * .18; dm.scale.y = 1.15; top.add(dm);
+  const fin = new THREE.Mesh(new THREE.ConeGeometry(s * .03, s * .14, 8), bm); fin.position.y = s * .18 + s * .36 * 1.15 + s * .06; top.add(fin);
+  const dust = particles({ n: 260, box: [s * 1.6, 3, s * 1.6], center: [0, 0, 0], color: '#e8cfa4', size: 7, speed: .5, seed, opacity: .0 }); g.add(dust);
+  g.userData.grow = u => { u = clamp(u); const kw = easeOut(clamp(u / .55)), kt = easeOut(clamp((u - .5) / .5));
+    walls.scale.y = Math.max(.001, kw); walls.visible = kw > .001; top.scale.setScalar(Math.max(.001, kt)); top.visible = kt > .001;
+    dust.material.uniforms && dust.material.uniforms.opacity && (dust.material.uniforms.opacity.value = .6 * Math.sin(Math.PI * clamp(u)) ); };
+  g.userData.door = door; g.userData.domeTop = hh + .7 + s * .18 + s * .36 * 1.15; g.userData.grow(1); return g;
+}
+// sardab: an original vaulted cellar reached by steps — stone floor, barrel-vault ceiling, blind arches along both walls, a broad flight of steps coming
+// down from +z, and a back wall (at z = -d/2) with a framed panel for an inscription. Origin at floor centre. userData.back (z of the back wall face),
+// lamps (lantern groups on the side walls). Keep the camera inside x ±w/2, y < h.
+export function sardab({ w = 6, d = 12, h = 4.2, seed = 65 } = {}) {
+  const g = new THREE.Group(); const sm = stoneMat('#a89272'); const r = rng(seed);
+  const fl = tiledFloor({ w, d, base: '#8a7458', line: '#5a4632', accent: '#3a2a1a', rep: 4 }); fl.position.y = .01; g.add(fl);
+  const vault = new THREE.Mesh(new THREE.CylinderGeometry(w / 2, w / 2, d, 32, 1, true, Math.PI / 2, Math.PI), stoneMat('#a89272')); vault.rotation.x = Math.PI / 2;
+  vault.position.y = h - w / 2 + .01; vault.material.side = THREE.DoubleSide; g.add(vault);
+  const wallH = h - w / 2 + .02;
+  [-1, 1].forEach(k => { const a = arcade({ n: Math.max(2, Math.round(d / 3)), w: d / Math.max(2, Math.round(d / 3)), h: wallH + .4, aw: 1.4, ah: Math.min(wallH * .85, 2.2), depth: .4, mat: sm });
+    a.rotation.y = k * Math.PI / 2; a.position.set(-k * (w / 2 - .2), 0, 0); g.add(a); });
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(w, h + .2), sm); back.position.set(0, (h + .2) / 2, -d / 2); g.add(back);
+  const frame = new THREE.Mesh(new THREE.BoxGeometry(w * .62, 1.5, .12), new THREE.MeshStandardMaterial({ color: '#6a5236', roughness: .8 })); frame.position.set(0, 1.9, -d / 2 + .06); g.add(frame);
+  const steps = new THREE.Group(); for (let i = 0; i < 9; i++) { const st = new THREE.Mesh(new THREE.BoxGeometry(w * .7, .22 * (9 - i), .42), sm); st.position.set(0, .11 * (9 - i), d / 2 - .21 - i * .42); steps.add(st); } g.add(steps);
+  const lamps = []; [-1, 1].forEach(k => [-.3, .2].forEach(f => { const l = lantern({ intensity: 6, dist: 7, size: .22, seed: 70 + lamps.length }); l.position.set(k * (w / 2 - .6), 2.5, f * d); g.add(l); lamps.push(l); }));
+  g.add(particles({ n: 240, box: [w * .9, h * .9, d * .9], center: [0, h * .45, 0], color: '#ffe6b8', size: 1.1, speed: .12, opacity: .5, seed }));
+  g.userData = { back: -d / 2, lamps, frameY: 1.9 }; return g;
+}
