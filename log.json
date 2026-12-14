@@ -11884,5 +11884,33 @@
     "status": "PENDING (scheduled; confirmed by the next run)"
    }
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watching: Dec 14 chinook high (16:41 check)",
+  "status": "watching",
+  "checked_at": "2026-12-14 16:41 Calgary (23:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-22Z): low -7.3 C (min_air_temp_pst1hr 14Z), high so far 7.9 C (max_air_temp_pst1hr 22Z, 4 PM MST), still rising (6.6 at 21Z). Dec 14 warmest highs 1926-2025: 16.1 (1952), 14.6 (1997), 11.2 (2025), 10.1 (2023), 9.6 (1980): 7.9 not top 5 yet.",
+   "chinook_ge_15": true,
+   "chinook_note": "rise 15.2 C (-7.3 at 14Z to 7.9 at 22Z) meets the section 9 threshold, but this exact event is already today's RIGHTNOW reel (status scheduled, 'Calgary Weather Swing: -7.3 to +7.9 by 4 PM'); not repeated as a MOMENT.",
+   "gust": "latest max_wnd_gst_spd_10m_pst10mts 28.8 km/h at 22Z; day peak 44.3 (01Z): < 80",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "20 (from 07Z to 22:30Z) vs prior 365-day p99 53 / max 111: not rare",
+   "news": "web search 16:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing new qualified; chinook rise already reported by RIGHTNOW",
+  "watch_note": "At 19:41: only post a MOMENT if the CYYC Dec 14 high reaches >= 9.6 C (ties 1980 for 5th warmest since 1926; >= 10.1 = 4th) — a distinct 'top-5 warm Dec 14' angle, not the swing — or gust >= 80 / ECCC warning / traffic >= 53 / confirmed news.",
+  "evidence": "production/2026-12-14-MOMENT-watch/check-1641/",
+  "next_check": "19:41",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261214/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
