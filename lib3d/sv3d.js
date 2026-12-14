@@ -1683,3 +1683,52 @@ export function hill({ r = 90, h = 32, seed = 63, color = '#8a7458', flat = .22 
   const m = new THREE.Mesh(gg, new THREE.MeshStandardMaterial({ color, roughness: .97, flatShading: true }));
   const g = new THREE.Group(); g.add(m); g.userData.top = h; return g;
 }
+
+// ---------- ep64 (al-Tabrisi, Majma' al-Bayan): cairoMinaret, volumeRow ----------
+// cairoMinaret: original model in the manner of Cairo's Mamluk minarets: square stone base with a moulded cornice, an octagonal middle storey on a
+// balcony, a round upper storey on a second balcony, an open pavilion of eight slim columns round a lamp, and a bulb top with a finial.
+// Origin at the base centre; userData.height; userData.lamp (emissive material, set emissiveIntensity to dim it by day).
+export function cairoMinaret({ h = 40, r = 2.4, stone = '#dcc9a4', seed = 64, lampCol = '#ffcf7a' } = {}) {
+  const g = new THREE.Group(); const sm = new THREE.MeshStandardMaterial({ color: stone, roughness: .86 }); const dk = new THREE.MeshStandardMaterial({ color: new THREE.Color(stone).multiplyScalar(.72), roughness: .9 });
+  const lm = new THREE.MeshStandardMaterial({ color: '#3a2a10', emissive: lampCol, emissiveIntensity: 1.4 });
+  const add = (geo, m, y) => { const o = new THREE.Mesh(geo, m); o.position.y = y; g.add(o); return o; };
+  add(new THREE.BoxGeometry(r * 2.2, h * .38, r * 2.2), sm, h * .19);
+  for (const k of [.12, .26]) add(new THREE.BoxGeometry(r * 2.24, h * .012, r * 2.24), dk, h * k);   // string courses
+  [0, 1, 2, 3].forEach(i => { const a = i * Math.PI / 2; const w = add(new THREE.BoxGeometry(r * .5, h * .07, .1), dk, h * .3); w.position.x = Math.sin(a) * r * 1.11; w.position.z = Math.cos(a) * r * 1.11; w.rotation.y = a; });  // window slots
+  for (let k = 0; k < 3; k++) add(new THREE.BoxGeometry(r * (2.3 + k * .12), h * .012, r * (2.3 + k * .12)), dk, h * (.382 + k * .012));   // stepped cornice
+  add(new THREE.CylinderGeometry(r * 1.42, r * 1.3, h * .02, 8), dk, h * .412);   // balcony 1
+  add(new THREE.TorusGeometry(r * 1.4, r * .04, 4, 8), dk, h * .43).rotation.x = Math.PI / 2;
+  add(new THREE.CylinderGeometry(r * .92, r * 1.0, h * .25, 8), sm, h * .42 + h * .125);
+  for (let i = 0; i < 8; i++) { const a = (i + .5) / 8 * Math.PI * 2; const n = add(new THREE.BoxGeometry(r * .32, h * .09, .08), dk, h * .56); n.position.x = Math.sin(a) * r * .95; n.position.z = Math.cos(a) * r * .95; n.rotation.y = a; }
+  add(new THREE.CylinderGeometry(r * 1.2, r * .95, h * .03, 16), dk, h * .675);   // balcony 2 (corbelled)
+  add(new THREE.TorusGeometry(r * 1.18, r * .035, 4, 24), dk, h * .695).rotation.x = Math.PI / 2;
+  add(new THREE.CylinderGeometry(r * .68, r * .74, h * .13, 16), sm, h * .69 + h * .065);
+  add(new THREE.CylinderGeometry(r * .9, r * .72, h * .015, 16), dk, h * .825);
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; const c = add(new THREE.CylinderGeometry(r * .05, r * .05, h * .075, 6), sm, h * .87); c.position.x = Math.sin(a) * r * .6; c.position.z = Math.cos(a) * r * .6; }
+  add(new THREE.CylinderGeometry(r * .32, r * .32, h * .06, 12), lm, h * .87);
+  add(new THREE.CylinderGeometry(r * .78, r * .78, h * .012, 16), dk, h * .91);
+  add(new THREE.LatheGeometry(onionProfile(r * .62, h * .085, 1.18), 24), sm, h * .915);
+  add(new THREE.CylinderGeometry(r * .03, r * .03, h * .05, 6), dk, h * 1.02);
+  add(new THREE.SphereGeometry(r * .07, 10, 8), MAT.gold(), h * 1.045);
+  g.userData.height = h * 1.06; g.userData.lamp = lm; return g;
+}
+// volumeRow: n bound volumes standing upright side by side along x (a multi-volume work on a shelf or table): leather covers, cream page blocks,
+// gilt bands and a gilt title panel on each spine (spines face +z). userData.grow(u) slides them in one by one from above (u 0..1, u = 1 all in place);
+// userData.glow(v) lights the gilt. Origin at the row's bottom centre.
+export function volumeRow({ n = 10, th = .13, bh = .5, bd = .36, cover = '#5a1e14', seed = 64, gap = .006 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed); const vols = [];
+  const pm = new THREE.MeshStandardMaterial({ color: '#efe2c0', roughness: .9 });
+  const gm = new THREE.MeshStandardMaterial({ color: '#e2b04f', metalness: .9, roughness: .3, emissive: '#ffb347', emissiveIntensity: 0 });
+  const W = n * (th + gap);
+  for (let i = 0; i < n; i++) { const v = new THREE.Group(); const c = new THREE.Color(cover).multiplyScalar(.85 + r() * .3);
+    const cm = new THREE.MeshStandardMaterial({ color: c, roughness: .6 });
+    const cv = new THREE.Mesh(new THREE.BoxGeometry(th, bh, bd), cm); cv.position.y = bh / 2; v.add(cv);
+    const pg = new THREE.Mesh(new THREE.BoxGeometry(th * .86, bh * .94, bd * .98), pm); pg.position.set(0, bh / 2, -.012); v.add(pg);
+    [.12, .2, .8, .88].forEach(k => { const b = new THREE.Mesh(new THREE.BoxGeometry(th * 1.02, bh * .018, .01), gm); b.position.set(0, bh * k, bd / 2 + .004); v.add(b); });
+    const tp = new THREE.Mesh(new THREE.BoxGeometry(th * .7, bh * .22, .01), gm); tp.position.set(0, bh * .55, bd / 2 + .004); v.add(tp);
+    v.userData.x = -W / 2 + (i + .5) * (th + gap); g.add(v); vols.push(v); }
+  g.userData.grow = u => { const k = clamp(u) * n; vols.forEach((v, i) => { const q = clamp(k - i); v.visible = q > 0; const d = (1 - easeOut(q)) * bh * 2.2;
+    v.position.set(v.userData.x, d, 0); v.rotation.z = (1 - easeOut(q)) * .3; }); };
+  g.userData.glow = v => { gm.emissiveIntensity = clamp(v) * 1.6; };
+  g.userData.width = W; g.userData.grow(1); return g;
+}
