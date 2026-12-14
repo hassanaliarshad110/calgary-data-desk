@@ -11799,10 +11799,10 @@
   "type": "right-now",
   "kind": 1,
   "category": "Calgary Right Now",
-  "title": "Calgary Weather Swing: −7.3°C to +6.6°C in One Day | Calgary Right Now",
-  "topic": "Same-day swing at YYC: low −7.3 °C this morning (07:00-08:00 ABT) to +6.6 °C at 3:00 PM ABT (13.9 °C rise; normal high −1); ECCC forecast Tuesday: north gusts to 70 km/h, 60% chance of flurries, Tuesday night low −9.",
+  "title": "Calgary Weather Swing: −7.3°C to +7.9°C by 4 PM | Calgary Right Now",
+  "topic": "Same-day swing at YYC: low −7.3 °C this morning (07:00-08:00 ABT) to +7.9 °C at 4:00 PM ABT (15.2 °C rise; normal high −1); ECCC 4 PM forecast Tuesday: north gusts to 70 km/h, 60% chance of flurries, Tuesday night low −10.",
   "status": "in-progress",
-  "note": "Weather story taken by today's RIGHTNOW (19:45 IG+YT); a same-day MOMENT on this swing would duplicate it.",
+  "note": "Weather story taken by today's RIGHTNOW (19:45 IG+YT): YYC −7.3 °C this morning to +7.9 °C at 4:00 PM ABT (rise 15.2 °C). A same-day MOMENT on this swing would duplicate it.",
   "package": "packages/2026-12-14-RIGHTNOW-fourteen-degree-swing.md",
   "production": "production/2026-12-14-RIGHTNOW-fourteen-degree-swing/"
  }
