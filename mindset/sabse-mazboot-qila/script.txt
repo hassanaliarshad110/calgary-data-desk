@@ -1,0 +1,15 @@
+h1 [N] Her fortress was called impenetrable... and it still couldn't save her.
+n2 [N] Forlì, fourteen eighty eight. The count is murdered. His widow, Caterina Sforza, holds the fortress... until Milan sends help.
+n3 [N] Eleven years later, Cesare Borgia comes. The city gives itself up... and the fortress falls within weeks.
+n4 [N] Same walls. But now, in Machiavelli's words, the people were her enemy... allied with foreigners.
+n5 [N] His verdict, in The Prince:
+q1 [Q] "…it would have been safer for her… not to have been hated by the people than to have had the fortresses."
+n6 [N] His rule:
+q2 [Q] "…the best possible fortress is—not to be hated by the people…"
+n7 [N] In essence: hate inside the walls finds help outside... sooner or later.
+n8 [N] Picture a gym contract nobody can cancel. Members stay... resentful.
+n9 [N] Then a rival opens across the street. That contract was the fortress... the rival is Borgia.
+n10 [N] The twist: walls aren't the problem. In essence, he blames whoever trusts them... and ignores being hated.
+n11 [N] This morning, make one thing easier for one person who has to deal with you.
+n12 [N] Which company keeps you only because leaving is hard? Tell me below.
+n13 [N] Follow Awazzzz... and be someone people would defend.

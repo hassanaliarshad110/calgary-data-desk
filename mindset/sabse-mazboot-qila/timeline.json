@@ -1,0 +1,203 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.116
+},
+{
+"id": "sc2",
+"start": 3.116,
+"lines": [
+"n2"
+],
+"dur": 6.908
+},
+{
+"id": "sc3",
+"start": 10.024,
+"lines": [
+"n3"
+],
+"dur": 5.499
+},
+{
+"id": "sc4",
+"start": 15.523,
+"lines": [
+"n4"
+],
+"dur": 5.495
+},
+{
+"id": "sc5",
+"start": 21.018,
+"lines": [
+"n5",
+"q1"
+],
+"dur": 6.489
+},
+{
+"id": "sc6",
+"start": 27.507,
+"lines": [
+"n6",
+"q2"
+],
+"dur": 4.465
+},
+{
+"id": "sc7",
+"start": 31.972,
+"lines": [
+"n7"
+],
+"dur": 4.035
+},
+{
+"id": "sc8",
+"start": 36.007,
+"lines": [
+"n8"
+],
+"dur": 3.99
+},
+{
+"id": "sc9",
+"start": 39.997,
+"lines": [
+"n9"
+],
+"dur": 4.669
+},
+{
+"id": "sc10",
+"start": 44.666,
+"lines": [
+"n10"
+],
+"dur": 5.448
+},
+{
+"id": "sc11",
+"start": 50.114,
+"lines": [
+"n11"
+],
+"dur": 3.558
+},
+{
+"id": "sc12",
+"start": 53.672,
+"lines": [
+"n12"
+],
+"dur": 3.235
+},
+{
+"id": "sc13",
+"start": 56.907,
+"lines": [
+"n13"
+],
+"dur": 2.97
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.006,
+"kind": "N",
+"cap": "Her fortress was called impenetrable... and it still couldn't save her."
+},
+"n2": {
+"start": 3.176,
+"dur": 6.788,
+"kind": "N",
+"cap": "Forl\u00ec, fourteen eighty eight. The count is murdered. His widow, Caterina Sforza, holds the fortress... until Milan sends help."
+},
+"n3": {
+"start": 10.084,
+"dur": 5.379,
+"kind": "N",
+"cap": "Eleven years later, Cesare Borgia comes. The city gives itself up... and the fortress falls within weeks."
+},
+"n4": {
+"start": 15.583,
+"dur": 5.375,
+"kind": "N",
+"cap": "Same walls. But now, in Machiavelli's words, the people were her enemy... allied with foreigners."
+},
+"n5": {
+"start": 21.078,
+"dur": 1.496,
+"kind": "N",
+"cap": "His verdict, in The Prince:"
+},
+"q1": {
+"start": 22.824,
+"dur": 4.543,
+"kind": "Q",
+"cap": "\"\u2026it would have been safer for her\u2026 not to have been hated by the people than to have had the fortresses.\""
+},
+"n6": {
+"start": 27.567,
+"dur": 0.691,
+"kind": "N",
+"cap": "His rule:"
+},
+"q2": {
+"start": 28.458,
+"dur": 3.374,
+"kind": "Q",
+"cap": "\"\u2026the best possible fortress is\u2014not to be hated by the people\u2026\""
+},
+"n7": {
+"start": 32.032,
+"dur": 3.785,
+"kind": "N",
+"cap": "In essence: hate inside the walls finds help outside... sooner or later."
+},
+"n8": {
+"start": 36.067,
+"dur": 3.87,
+"kind": "N",
+"cap": "Picture a gym contract nobody can cancel. Members stay... resentful."
+},
+"n9": {
+"start": 40.057,
+"dur": 4.549,
+"kind": "N",
+"cap": "Then a rival opens across the street. That contract was the fortress... the rival is Borgia."
+},
+"n10": {
+"start": 44.726,
+"dur": 5.328,
+"kind": "N",
+"cap": "The twist: walls aren't the problem. In essence, he blames whoever trusts them... and ignores being hated."
+},
+"n11": {
+"start": 50.174,
+"dur": 3.438,
+"kind": "N",
+"cap": "This morning, make one thing easier for one person who has to deal with you."
+},
+"n12": {
+"start": 53.732,
+"dur": 3.115,
+"kind": "N",
+"cap": "Which company keeps you only because leaving is hard? Tell me below."
+},
+"n13": {
+"start": 56.967,
+"dur": 2.61,
+"kind": "N",
+"cap": "Follow Awazzzz... and be someone people would defend."
+}
+},
+"total": 59.877
+}
