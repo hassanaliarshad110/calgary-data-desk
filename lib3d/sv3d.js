@@ -1791,3 +1791,65 @@ export function sardab({ w = 6, d = 12, h = 4.2, seed = 65 } = {}) {
   g.add(particles({ n: 240, box: [w * .9, h * .9, d * .9], center: [0, h * .45, 0], color: '#ffe6b8', size: 1.1, speed: .12, opacity: .5, seed }));
   g.userData = { back: -d / 2, lamps, frameY: 1.9 }; return g;
 }
+
+// ---------- ep66 (Hisham ibn al-Hakam: the debate in the mosque of Basra): squareMinaret, seatedRing, ancientScroll ----------
+// an early Iraqi square minaret (original): a tapering square brick/stone tower in three stages with string courses, a small arched balcony
+// lantern and a short domed cap. userData.lamp (emissive material of the lantern openings: dim by day), userData.top. Origin = ground centre.
+export function squareMinaret({ h = 30, w = 4.2, col = '#c8a87c', seed = 66 } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ map: brickTex({ base: col, mortar: '#8a6a48', repeat: [2, 6] }), roughness: .9 });
+  const trim = new THREE.MeshStandardMaterial({ color: '#e2cfa8', roughness: .8 }); let y = 0; const st = [[.5, 1], [.32, .82], [.18, .66]];
+  st.forEach(([f, k]) => { const sh = h * f, ww = w * k; const b = new THREE.Mesh(new THREE.BoxGeometry(ww, sh, ww), m); b.position.y = y + sh / 2; g.add(b);
+    const c = new THREE.Mesh(new THREE.BoxGeometry(ww * 1.12, .35, ww * 1.12), trim); c.position.y = y + sh - .1; g.add(c);
+    for (let s = 0; s < 4; s++) { const a = s * Math.PI / 2; const n = new THREE.Mesh(new THREE.PlaneGeometry(ww * .22, sh * .28), new THREE.MeshStandardMaterial({ color: '#2a1c10', roughness: 1 }));
+      n.position.set(Math.sin(a) * (ww / 2 + .01), y + sh * .6, Math.cos(a) * (ww / 2 + .01)); n.rotation.y = a; g.add(n); }
+    y += sh; });
+  const lw = w * .5, lh = h * .09; const lampM = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffcf7a', emissiveIntensity: 1, roughness: .8 });
+  const core = new THREE.Mesh(new THREE.BoxGeometry(lw * .8, lh, lw * .8), lampM); core.position.y = y + lh / 2; g.add(core);
+  [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([a, b]) => { const p = new THREE.Mesh(new THREE.BoxGeometry(.28, lh, .28), trim); p.position.set(a * lw / 2, y + lh / 2, b * lw / 2); g.add(p); });
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(lw * 1.2, .3, lw * 1.2), trim); roof.position.y = y + lh + .15; g.add(roof);
+  const cap = new THREE.Mesh(new THREE.SphereGeometry(lw * .45, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), m); cap.position.y = y + lh + .3; g.add(cap);
+  g.userData.lamp = lampM; g.userData.top = y + lh + .3 + lw * .45; return g;
+}
+// a teaching circle (halqa): rows of seated featureless figures round a centre, as ONE InstancedMesh, all facing the centre.
+// gap = [angle, width] leaves an opening (e.g. towards a kursi or the camera); r0 = first row radius, rows, dr = row spacing.
+// userData.update(t) gives a slight sway; userData.count(u) shows a fraction (grow the gathering). Origin = centre on the floor.
+export function seatedRing({ n = 60, r0 = 4, rows = 3, dr = 1.1, h = 1.72, seed = 66, gap = null, mat = null } = {}) {
+  const prof = [[0, 0], [.36, 0], [.33, .25], [.26, .45], [.22, .52], [.12, .56], [0, .57]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
+  const geo = mergeGeometries([new THREE.LatheGeometry(prof, 10).toNonIndexed(), new THREE.SphereGeometry(h * .085, 8, 6).translate(0, h * .64, 0).toNonIndexed(),
+    new THREE.SphereGeometry(h * .095, 8, 6, 0, Math.PI * 2, 0, Math.PI * .55).translate(0, h * .67, 0).toNonIndexed()]);
+  const im = new THREE.InstancedMesh(geo, mat || MAT.dark(), n); const r = rng(seed); const P = [];
+  const per = Math.ceil(n / rows);
+  for (let i = 0; i < n; i++) { const row = Math.floor(i / per), k = i % per; const rr = r0 + row * dr; let a = (k + (row % 2) * .5) / per * Math.PI * 2 + (r() - .5) * .05;
+    if (gap) { const [ga, gw] = gap; a = ga + gw / 2 + (k + (row % 2) * .5) / per * (Math.PI * 2 - gw); }
+    P.push({ x: Math.sin(a) * rr, z: Math.cos(a) * rr, ry: a + Math.PI, s: .92 + r() * .16, ph: r() * 6.3 }); }
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3(), E = new THREE.Euler();
+  const set = t => { P.forEach((p, i) => { E.set(Math.sin(t * 1.1 + p.ph) * .03, p.ry, 0); Q.setFromEuler(E); V.set(p.x, 0, p.z); S.setScalar(p.s); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  set(0); im.frustumCulled = false; im.userData.update = set; im.userData.count = u => { im.count = Math.max(0, Math.round(n * clamp(u))); }; return im;
+}
+// an ancient scroll (sahifa): a parchment sheet hanging between two wooden rollers with knobs, abstract script (NOT real text).
+// userData.unroll(u) opens it from the top roller down (0 = rolled up), userData.reveal(u) lights the script gold. Origin = top roller centre; the sheet hangs along -y.
+export function ancientScroll({ w = 1.2, h = 1.8, seed = 66, parchment = '#ecdcb4' } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const script = (col, bg) => canvasTex(384, 576, (c, W, H) => {
+    if (bg) { c.fillStyle = bg; c.fillRect(0, 0, W, H); const r0 = rng(seed + 5); for (let i = 0; i < 700; i++) { c.fillStyle = `rgba(110,80,30,${r0() * .07})`; c.fillRect(r0() * W, r0() * H, 3 + r0() * 12, 3 + r0() * 12); }
+      c.strokeStyle = 'rgba(140,90,30,.7)'; c.lineWidth = 4; c.strokeRect(22, 22, W - 44, H - 44); }
+    const rr = rng(seed + 9); c.strokeStyle = col; c.fillStyle = col; c.lineCap = 'round';
+    for (let row = 0; row < 12; row++) { const y = 64 + row * 41; for (let x = W - 48; x > 48;) { const k = rr(); c.lineWidth = 3 + rr() * 2;
+      if (k < .45) { c.beginPath(); c.moveTo(x, y + 10); c.lineTo(x - 2, y - 9 - rr() * 6); c.stroke(); x -= 9 + rr() * 8; }
+      else if (k < .82) { const l = 18 + rr() * 36; c.beginPath(); c.moveTo(x, y + 6); c.bezierCurveTo(x - l * .2, y + 16, x - l * .8, y + 16, x - l, y + 3); c.stroke(); x -= l * .8; }
+      else { c.beginPath(); c.arc(x - 4, y - 5, 3, 0, 7); c.fill(); x -= 9; } } } });
+  const pageT = script('rgba(48,30,12,.9)', parchment), glowT = script('#ffd36a', null);
+  const sheet = new THREE.Group(); g.add(sheet);
+  const pm = new THREE.MeshStandardMaterial({ map: pageT, roughness: .9, side: THREE.DoubleSide });
+  const geo = new THREE.PlaneGeometry(w, h, 1, 12); const p = geo.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin((p.getY(i) / h + .5) * Math.PI * 3) * .03); geo.computeVertexNormals(); geo.translate(0, -h / 2, 0);
+  const pg = new THREE.Mesh(geo, pm); sheet.add(pg);
+  const gm = new THREE.MeshBasicMaterial({ map: glowT, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, color: new THREE.Color(1.1, .82, .4), opacity: 0 });
+  const gl = new THREE.Mesh(geo, gm); gl.position.z = .006; sheet.add(gl);
+  const wm = new THREE.MeshStandardMaterial({ color: '#5a3418', roughness: .6 }); const km = MAT.gold();
+  const roller = () => { const q = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, w + .24, 12), wm); c.rotation.z = Math.PI / 2; q.add(c);
+    [-1, 1].forEach(k => { const kn = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), km); kn.position.x = k * (w / 2 + .14); q.add(kn); }); return q; };
+  const top = roller(); g.add(top); const bot = roller(); bot.scale.setScalar(1.25); g.add(bot);
+  g.userData.unroll = u => { u = clamp(u); sheet.scale.y = Math.max(.001, u); bot.position.y = -h * u; };
+  g.userData.reveal = u => { gm.opacity = clamp(u); };
+  g.userData.unroll(1); return g;
+}
