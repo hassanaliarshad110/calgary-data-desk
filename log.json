@@ -11891,7 +11891,7 @@
   "type": "moment",
   "category": "Same-day moment (watch)",
   "title": "Watching: Dec 14 chinook high (16:41 check)",
-  "status": "watching",
+  "status": "closed",
   "checked_at": "2026-12-14 16:41 Calgary (23:41 UTC)",
   "detection": {
    "temp": "CYYC SWOB local day so far (07Z-22Z): low -7.3 C (min_air_temp_pst1hr 14Z), high so far 7.9 C (max_air_temp_pst1hr 22Z, 4 PM MST), still rising (6.6 at 21Z). Dec 14 warmest highs 1926-2025: 16.1 (1952), 14.6 (1997), 11.2 (2025), 10.1 (2023), 9.6 (1980): 7.9 not top 5 yet.",
@@ -11911,7 +11911,8 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
-  ]
+  ],
+  "closed_note": "19:41 check: high 8.8 C so far, below 9.6 C; no moment"
  },
  {
   "date": "2026-12-14",
@@ -11985,5 +11986,31 @@
   ],
   "time_note": "18:30 not allowed: Heroes of Calgary Part 4 at 18:00 and Right Now at 19:45 (60-min rule); the pre-18:00 window had passed when the video was ready (17:34); earliest allowed 20:45.",
   "status": "done"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 14 (19:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-14 19:41 Calgary (01:41 UTC Dec 15)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z Dec 14 to 01Z Dec 15): low -7.3 C (14Z), high so far 8.8 C (max_air_temp_pst1hr 23Z and 00Z); 8.5 C at 01Z (6 PM MST). Below the Dec 14 top-5 threshold of 9.6 C (1980): not top 5.",
+   "chinook": "rise 16.1 C (-7.3 to 8.8) but the swing was already today's RIGHTNOW reel; not repeated",
+   "gust": "day peak max_wnd_gst_spd_10m_pst10mts 46.4 km/h (23Z): < 80",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "24 (07Z to 01:17Z) vs prior 365-day p99 58 / max 111: not rare",
+   "news": "web search 19:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified; the 16:41 watch (high >= 9.6 C) closed without reaching the threshold. No post.",
+  "evidence": "production/2026-12-14-MOMENT-watch/check-1941/",
+  "sources": [
+   "https://dd.weather.gc.ca/20261214/WXO-DD/observations/swob-ml/20261214/CYYC/",
+   "https://dd.weather.gc.ca/20261215/WXO-DD/observations/swob-ml/20261215/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
