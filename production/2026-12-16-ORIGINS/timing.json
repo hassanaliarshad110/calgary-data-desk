@@ -1,0 +1,591 @@
+{
+ "film": [
+  {
+   "i": "S00",
+   "in": "00:00.00",
+   "out": "00:07.22",
+   "dur": 7.22,
+   "scene": "P1 hook",
+   "cap": "L0",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S01",
+   "in": "00:07.22",
+   "out": "00:15.53",
+   "dur": 8.31,
+   "scene": "P1 citymap",
+   "cap": "L1",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S02",
+   "in": "00:15.53",
+   "out": "00:20.23",
+   "dur": 4.69,
+   "scene": "P1 chapter",
+   "cap": "L2",
+   "sfx": "crowd_murmur, wind"
+  },
+  {
+   "i": "S03",
+   "in": "00:20.23",
+   "out": "00:30.87",
+   "dur": 10.64,
+   "scene": "P1 doc",
+   "cap": "L3",
+   "sfx": "click, shutter, whoosh"
+  },
+  {
+   "i": "S04",
+   "in": "00:30.87",
+   "out": "00:37.40",
+   "dur": 6.53,
+   "scene": "P1 stats",
+   "cap": "L4",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S05",
+   "in": "00:37.40",
+   "out": "00:46.24",
+   "dur": 8.84,
+   "scene": "P1 citymap",
+   "cap": "L5",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S06",
+   "in": "00:46.24",
+   "out": "00:50.38",
+   "dur": 4.14,
+   "scene": "P1 land",
+   "cap": "L6",
+   "sfx": "click, thud, wind"
+  },
+  {
+   "i": "S07",
+   "in": "00:50.38",
+   "out": "00:59.29",
+   "dur": 8.92,
+   "scene": "P1 land",
+   "cap": "L7",
+   "sfx": "clank, whoosh, wind"
+  },
+  {
+   "i": "S08",
+   "in": "00:59.29",
+   "out": "01:05.67",
+   "dur": 6.38,
+   "scene": "P1 stats",
+   "cap": "L8",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S09",
+   "in": "01:05.67",
+   "out": "01:14.82",
+   "dur": 9.15,
+   "scene": "P1 land",
+   "cap": "L9",
+   "sfx": "clank, wind"
+  },
+  {
+   "i": "S10",
+   "in": "01:14.82",
+   "out": "01:22.17",
+   "dur": 7.36,
+   "scene": "P1 land",
+   "cap": "L10",
+   "sfx": "wind"
+  },
+  {
+   "i": "S11",
+   "in": "01:22.17",
+   "out": "01:26.23",
+   "dur": 4.05,
+   "scene": "P1 land",
+   "cap": "L11",
+   "sfx": "wind"
+  },
+  {
+   "i": "S12",
+   "in": "01:26.23",
+   "out": "01:33.96",
+   "dur": 7.73,
+   "scene": "P1 name",
+   "cap": "L12",
+   "sfx": "wind"
+  },
+  {
+   "i": "S13",
+   "in": "01:33.96",
+   "out": "01:38.41",
+   "dur": 4.46,
+   "scene": "P1 name",
+   "cap": "L13",
+   "sfx": "wind"
+  },
+  {
+   "i": "S14",
+   "in": "01:38.41",
+   "out": "01:44.88",
+   "dur": 6.46,
+   "scene": "P1 land",
+   "cap": "L14",
+   "sfx": "click, rumble, steam, whoosh, wind"
+  },
+  {
+   "i": "S15",
+   "in": "01:44.88",
+   "out": "01:52.98",
+   "dur": 8.11,
+   "scene": "P1 stats",
+   "cap": "L15",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S16",
+   "in": "01:52.98",
+   "out": "01:58.69",
+   "dur": 5.71,
+   "scene": "P1 question",
+   "cap": "L16",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S17",
+   "in": "01:58.69",
+   "out": "02:07.65",
+   "dur": 8.96,
+   "scene": "P2 hook",
+   "cap": "L17",
+   "sfx": "bell, impact, rumble, whoosh"
+  },
+  {
+   "i": "S18",
+   "in": "02:07.65",
+   "out": "02:16.64",
+   "dur": 8.99,
+   "scene": "P2 citymap",
+   "cap": "L18",
+   "sfx": "bell, ping, pop, rumble"
+  },
+  {
+   "i": "S19",
+   "in": "02:16.64",
+   "out": "02:24.68",
+   "dur": 8.04,
+   "scene": "P2 land",
+   "cap": "L19",
+   "sfx": "bell, wind"
+  },
+  {
+   "i": "S20",
+   "in": "02:24.68",
+   "out": "02:33.64",
+   "dur": 8.96,
+   "scene": "P2 land",
+   "cap": "L20",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S21",
+   "in": "02:33.64",
+   "out": "02:38.52",
+   "dur": 4.88,
+   "scene": "P2 land",
+   "cap": "L21",
+   "sfx": "wind"
+  },
+  {
+   "i": "S22",
+   "in": "02:38.52",
+   "out": "02:51.26",
+   "dur": 12.74,
+   "scene": "P2 citymap",
+   "cap": "L22",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S23",
+   "in": "02:51.26",
+   "out": "02:57.74",
+   "dur": 6.48,
+   "scene": "P2 name",
+   "cap": "L23",
+   "sfx": "wind"
+  },
+  {
+   "i": "S24",
+   "in": "02:57.74",
+   "out": "03:07.98",
+   "dur": 10.24,
+   "scene": "P2 land",
+   "cap": "L24",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S25",
+   "in": "03:07.98",
+   "out": "03:12.86",
+   "dur": 4.88,
+   "scene": "P2 stats",
+   "cap": "L25",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S26",
+   "in": "03:12.86",
+   "out": "03:22.27",
+   "dur": 9.41,
+   "scene": "P2 land",
+   "cap": "L26",
+   "sfx": "wind"
+  },
+  {
+   "i": "S27",
+   "in": "03:22.27",
+   "out": "03:32.13",
+   "dur": 9.86,
+   "scene": "P2 land",
+   "cap": "L27",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S28",
+   "in": "03:32.13",
+   "out": "03:38.25",
+   "dur": 6.12,
+   "scene": "P2 land",
+   "cap": "L28",
+   "sfx": "crowd_murmur, whoosh, wind"
+  },
+  {
+   "i": "S29",
+   "in": "03:38.25",
+   "out": "03:46.27",
+   "dur": 8.02,
+   "scene": "P2 stats",
+   "cap": "L29",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S30",
+   "in": "03:46.27",
+   "out": "03:55.42",
+   "dur": 9.15,
+   "scene": "P2 land",
+   "cap": "L30",
+   "sfx": "click, crowd_murmur, wind"
+  },
+  {
+   "i": "S31",
+   "in": "03:55.42",
+   "out": "04:01.74",
+   "dur": 6.32,
+   "scene": "P2 question",
+   "cap": "L31",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S32",
+   "in": "04:01.74",
+   "out": "04:07.18",
+   "dur": 5.44,
+   "scene": "P3 hook",
+   "cap": "L32",
+   "sfx": "clank, impact, rumble, whoosh"
+  },
+  {
+   "i": "S33",
+   "in": "04:07.18",
+   "out": "04:13.11",
+   "dur": 5.93,
+   "scene": "P3 land",
+   "cap": "L33",
+   "sfx": "clank, click, wind"
+  },
+  {
+   "i": "S34",
+   "in": "04:13.11",
+   "out": "04:18.76",
+   "dur": 5.65,
+   "scene": "P3 rail",
+   "cap": "L34",
+   "sfx": "pop, rumble"
+  },
+  {
+   "i": "S35",
+   "in": "04:18.76",
+   "out": "04:25.22",
+   "dur": 6.46,
+   "scene": "P3 land",
+   "cap": "L35",
+   "sfx": "clank, wind"
+  },
+  {
+   "i": "S36",
+   "in": "04:25.22",
+   "out": "04:33.35",
+   "dur": 8.13,
+   "scene": "P3 rail",
+   "cap": "L36",
+   "sfx": "pop, rumble"
+  },
+  {
+   "i": "S37",
+   "in": "04:33.35",
+   "out": "04:39.30",
+   "dur": 5.95,
+   "scene": "P3 land",
+   "cap": "L37",
+   "sfx": "clank, whoosh, wind"
+  },
+  {
+   "i": "S38",
+   "in": "04:39.30",
+   "out": "04:50.16",
+   "dur": 10.86,
+   "scene": "P3 stats",
+   "cap": "L38",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S39",
+   "in": "04:50.16",
+   "out": "04:54.54",
+   "dur": 4.38,
+   "scene": "P3 land",
+   "cap": "L39",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S40",
+   "in": "04:54.54",
+   "out": "05:03.12",
+   "dur": 8.58,
+   "scene": "P3 stats",
+   "cap": "L40",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S41",
+   "in": "05:03.12",
+   "out": "05:10.07",
+   "dur": 6.95,
+   "scene": "P3 sea",
+   "cap": "L41",
+   "sfx": "sea, whoosh"
+  },
+  {
+   "i": "S42",
+   "in": "05:10.07",
+   "out": "05:17.98",
+   "dur": 7.91,
+   "scene": "P3 stats",
+   "cap": "L42",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S43",
+   "in": "05:17.98",
+   "out": "05:26.20",
+   "dur": 8.22,
+   "scene": "P3 doc",
+   "cap": "L43",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S44",
+   "in": "05:26.20",
+   "out": "05:33.75",
+   "dur": 7.55,
+   "scene": "P3 land",
+   "cap": "L44",
+   "sfx": "click, rumble, steam, wind"
+  },
+  {
+   "i": "S45",
+   "in": "05:33.75",
+   "out": "05:39.81",
+   "dur": 6.06,
+   "scene": "P3 land",
+   "cap": "L45",
+   "sfx": "wind"
+  },
+  {
+   "i": "S46",
+   "in": "05:39.81",
+   "out": "05:45.20",
+   "dur": 5.39,
+   "scene": "P3 question",
+   "cap": "L46",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S47",
+   "in": "05:45.20",
+   "out": "05:49.90",
+   "dur": 4.7,
+   "scene": "P4 hook",
+   "cap": "L47",
+   "sfx": "impact, rumble, whoosh"
+  },
+  {
+   "i": "S48",
+   "in": "05:49.90",
+   "out": "05:57.91",
+   "dur": 8.01,
+   "scene": "P4 land",
+   "cap": "L48",
+   "sfx": "rumble, steam, wind"
+  },
+  {
+   "i": "S49",
+   "in": "05:57.91",
+   "out": "06:02.94",
+   "dur": 5.03,
+   "scene": "P4 land",
+   "cap": "L49",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S50",
+   "in": "06:02.94",
+   "out": "06:13.21",
+   "dur": 10.27,
+   "scene": "P4 land",
+   "cap": "L50",
+   "sfx": "click, thud, whoosh, wind"
+  },
+  {
+   "i": "S51",
+   "in": "06:13.21",
+   "out": "06:22.66",
+   "dur": 9.45,
+   "scene": "P4 bars",
+   "cap": "L51",
+   "sfx": "impact, riser"
+  },
+  {
+   "i": "S52",
+   "in": "06:22.66",
+   "out": "06:31.98",
+   "dur": 9.32,
+   "scene": "P4 citymap",
+   "cap": "L52",
+   "sfx": "ping, pop, whoosh"
+  },
+  {
+   "i": "S53",
+   "in": "06:31.98",
+   "out": "06:39.14",
+   "dur": 7.15,
+   "scene": "P4 stats",
+   "cap": "L53",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S54",
+   "in": "06:39.14",
+   "out": "06:44.42",
+   "dur": 5.28,
+   "scene": "P4 land",
+   "cap": "L54",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S55",
+   "in": "06:44.42",
+   "out": "06:49.90",
+   "dur": 5.48,
+   "scene": "P4 stats",
+   "cap": "L55",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S56",
+   "in": "06:49.90",
+   "out": "07:01.01",
+   "dur": 11.11,
+   "scene": "P4 land",
+   "cap": "L56",
+   "sfx": "city, clank, wind"
+  },
+  {
+   "i": "S57",
+   "in": "07:01.01",
+   "out": "07:11.57",
+   "dur": 10.56,
+   "scene": "P4 land",
+   "cap": "L57",
+   "sfx": "wind"
+  },
+  {
+   "i": "S58",
+   "in": "07:11.57",
+   "out": "07:19.25",
+   "dur": 7.68,
+   "scene": "P4 timeline",
+   "cap": "L58",
+   "sfx": "music bed"
+  },
+  {
+   "i": "S59",
+   "in": "07:19.25",
+   "out": "07:25.58",
+   "dur": 6.33,
+   "scene": "P4 citymap",
+   "cap": "L59",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S60",
+   "in": "07:25.58",
+   "out": "07:33.62",
+   "dur": 8.03,
+   "scene": "P4 question",
+   "cap": "L60",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "END",
+   "in": "07:33.62",
+   "out": "07:46.58",
+   "dur": 12.96,
+   "scene": "end card",
+   "cap": "END",
+   "sfx": "swell, click"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Out on the Open Prairie",
+   "t": "0:00"
+  },
+  {
+   "n": 2,
+   "title": "A Town Built for a Shop",
+   "t": "1:58"
+  },
+  {
+   "n": 3,
+   "title": "The Gun Factory",
+   "t": "4:01"
+  },
+  {
+   "n": 4,
+   "title": "From Shops to Headquarters",
+   "t": "5:45"
+  }
+ ],
+ "total": 466.58,
+ "parts": {
+  "1": 63.696999999999996,
+  "2": 65.62499999999999,
+  "3": 60.332,
+  "4": 72.60099999999998
+ }
+}

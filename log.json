@@ -12381,5 +12381,310 @@
     "title_len": 91
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "category": "Calgary Origins",
+  "series": "Calgary Insight Origins",
+  "title": "The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary",
+  "topic_used": "Ogden Shops, southeast Calgary, 1911-2017: Dec 1911 CPR-City agreement for a facility outside the city limits of the time ($2 million locomotive and car shops); 1913 article: about 7 km (4.5 mi, converted) east of Calgary, practically on the open prairie; ground broken Apr 1, 1912; Westinghouse, Church, Kerr & Co.; ~2 million kg of steel in 11.5 months; bunkhouses of 32 men, mess for ~400; erecting shop 778 ft (237 m, 'more than 230 m'), 35 bays; 200 ft (~60 m) chimney; named after VP finance and accounting I.G. Ogden, oldest living officer; locomotive shop in full operation by Mar 17, 1913; 12 buildings and 1,200 men (Harry Sanders); Dec 31, 1912 Ogden streetcar with free rides (to 1950; route 24 'Ogden' today); Ogden Hotel 1912 by the Calgary Brewing and Malting Co. (3 storeys, 64 bedrooms), Red Cross convalescent home Oct 1915-1919, provincial hostel from 1935, Alyth Lodge 1970, Victory Manor today; Millican named for W.J. Millican; self-contained town; ~1,400 men early; Hong Lee Laundry in the Ogden Block; Depression 600 staff, 10 days a month; WWII: refitted early 1941, first gun Nov 1941 to Halifax, Angus Shops built Valentine tanks, 3,000+ guns and 1,650 mounts (VAC), 12-pounder, 105 mm howitzers, Battle of the Atlantic, 2,000-2,500 workers (estimates), back to locomotives Aug 1945, an Ogden-built 12-pounder at 7550 Ogden Dale Road SE; Alstom from June 2001; overhauls end Aug 2011 (175 staff); CP head office decision late 2012, $15M+/yr downtown rent, former steel car shop, 2,000+ employees moved 2013; Locomotive 29 (1887, 91 t) moved later.",
+  "changed_from_calendar": null,
+  "central_figure": "The CPR's Ogden Shops were built 'practically on the open prairie' about 7 km east of Calgary (1912-13); in WWII they made more than 3,000 naval guns (VAC); since 2013 the site is the railway's head office",
+  "sources": [
+   "https://alberta.preserve.ucalgary.ca/sites/the-hong-lee-laundry-ogden-block/",
+   "https://amp.cbc.ca/lite/story/1.4166562",
+   "https://amp.cbc.ca/news/canada/calgary/calgary-second-world-war-history-1.6641678",
+   "https://ble-t.org/news/canadian-pacific-railway-plans-to-be-out-of-downtown-calgary-by-end-of-year",
+   "https://calgaryheritage.org/phpbb/viewtopic.php?p=2155",
+   "https://cptdb.ca/wiki/index.php/Calgary_Municipal_Railway",
+   "https://creb.com/News/CREBNow/2021/March/railroad_ties_ramsay_ogden",
+   "https://janeswalk.calgarycommunities.com/?p=1676",
+   "https://janeswalk.calgarycommunities.com/?p=2403",
+   "https://moca.squarespace.com/community-history",
+   "https://mural.themilitarymuseums.ca/panels/row11/210-cpr-shops",
+   "https://okthepk.ca/dataCprSiding/articles/201107/month00.htm",
+   "https://okthepk.ca/dataCprSiding/articles/201107/news05.htm",
+   "https://okthepk.ca/dataCprSiding/cprNews/cpNews100/20130604.htm",
+   "https://okthepk.ca/dataCprSiding/cprNews/cpNews70/96030104.htm",
+   "https://okthepk.ca/dataCprSiding/news/2011/11042701a.htm",
+   "https://okthepk.ca/dataCprSiding/news/2021/2021031101.htm",
+   "https://progressiverailroading.com/canadian_pacific/news.aspx?id=61291",
+   "https://searcharchives.ucalgary.ca/odgen-hostel",
+   "https://valourcanada.ca/military-history-library/ogden-shops/",
+   "https://veterans.gc.ca/en/node/158278",
+   "https://www.bigdoer.com/?p=66170",
+   "https://www.heritageinspiresyyc.org/heritage-places/revitalizing-sites-residential/"
+  ],
+  "package": "packages/2026-12-16-ORIGINS-ogden-shops.md",
+  "production": "production/2026-12-16-ORIGINS/",
+  "identity": "Storyteller lead (painted parallax prairie: survey stakes, steel frame rising, bunkhouses, the long brick locomotive shop and chimney, streetcar, Ogden Hotel through its lives, Ogden Block laundry, gun shop with naval gun on a flatcar, North Atlantic warship, shop doors closing, head office, Locomotive 29 lifted downtown) + Data Explainer counters and a to-scale bar comparison + Civic Analyst document cards, a schematic Canada route map and real Calgary maps (Ogden Shops and Ogden community outlines, downtown → Ogden line); engine 3D downtown (OSM) behind the rent figure; library: MUS-001 documentary bed; synthesised steam, rumble, bell, clank and sea effects",
+  "link": "https://calgaryinsight.ca/communities/ogden/?utm_source=<platform>&utm_medium=social&utm_campaign=origins-ogden-shops-part-<n>",
+  "link_check": "HTTP 200 by curl on Dec 15, 2026 (title 'Ogden, Calgary: population, 311 requests and crime | Calgary Insight'); WebFetch of calgaryinsight.ca was refused in this run (PROVENANCE_REQUIRED)",
+  "facebook_part": {
+   "part": 3,
+   "why": "'This Calgary railway shop built naval guns': a Calgary place people drive past (the Ogden yards, now the railway's head office) + one surprise in one plain sentence, the 0b.2b formula; Parts 1, 2 and 4 go to Instagram and YouTube only (0d rule 4)"
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 57,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-16-ORIGINS.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.987,
+   "lines": 62,
+   "check_lines_note": "after re-voice: 1 film line flagged only for digit formatting by the listen-back model ('2,000' for 'two thousand'); the CTA line flagged only because it wrote 'calgaryinsight.ca'; first pass heard 'Kerr' as 'care' and 'lawyer' as 'liar', both fixed in the voice list and re-voiced; Alyth heard as 'Ayleth' (voice list); pauses closed by the flow check in 21 lines",
+   "lexicon_added": [
+    "Kerr",
+    "lawyer"
+   ]
+  },
+  "length_s": 466.6,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Out on the Open Prairie",
+    "t": "0:00"
+   },
+   {
+    "n": 2,
+    "title": "A Town Built for a Shop",
+    "t": "1:58"
+   },
+   {
+    "n": 3,
+    "title": "The Gun Factory",
+    "t": "4:01"
+   },
+   {
+    "n": 4,
+    "title": "From Shops to Headquarters",
+    "t": "5:45"
+   }
+  ],
+  "video_path": "social-media/social/calgary-origins-ogden-shops/ogden-shops-film.mp4, ogden-shops-part1..4.mp4 (+ thumbnails)",
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "no 0s; item 8 = 1: small Ogden Shops pin label sits just above the caption band on two widescreen map scenes",
+    "stills fixes: buildings raised and widescreen lower-thirds moved to the top, hook maps re-centred on Ogden Shops, Locomotive 29 scene lightened, vertical buildings enlarged",
+    "film -14.4 LUFS; parts -14.4 to -14.5 LUFS"
+   ]
+  },
+  "website": "not added: this run's task forbids touching main/the website (playbook section 8 website step skipped)",
+  "status": "done",
+  "blocked_reason": null,
+  "posted": [
+   {
+    "metricool_id": 470221679,
+    "uuid": "1947718262126628368",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1947718262126628368",
+    "providers": [
+     "youtube-video"
+    ],
+    "file": "ogden-shops-film.mp4",
+    "publish_at": "2026-12-16T09:30",
+    "status": "scheduled",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-thumb-yt.jpg"
+   }
+  ],
+  "pending_link": [
+   {
+    "part": 1,
+    "file": "ogden-shops-part1.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part1.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part1-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Ogden Shops Calgary: Built on the Open Prairie | Part 1 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Ogden Shops",
+       "Ogden Calgary",
+       "Canadian Pacific",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "This corner of southeast Calgary started as one giant railway shop on the open prairie.\nCalgary Insight Origins, Part 1 of 4: the main shop was running in under a year, practically on the open prairie.\nWould you have taken a job way out on the prairie? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "You can still see where it began: this corner of southeast Calgary started as one giant railway shop on the open prairie.\nCalgary Insight Origins, Part 1 of 4: the main shop was running in under a year, practically on the open prairie.\nWould you have taken a job way out on the prairie? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #Ogden #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #CalgaryHistory #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ogden-shops-part-one",
+    "first_comment_instagram": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ogden-shops-part-one",
+    "first_comment_youtube": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=youtube&utm_medium=social&utm_campaign=origins-ogden-shops-part-one",
+    "post_at": "2026-12-16T10:00",
+    "link_to": 470221679,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 63.7,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 3 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 2,
+    "file": "ogden-shops-part2.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part2.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part2-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Calgary Once Ran a Streetcar to Ogden, With Free Rides | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Ogden Shops",
+       "Ogden Calgary",
+       "Canadian Pacific",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Calgary once ran a streetcar all the way out to Ogden, and the first rides were free.\nCalgary Insight Origins, Part 2 of 4: the Ogden Hotel by the shop gates became a Red Cross home for wounded soldiers, then a hostel.\nDid you know about the Ogden streetcar? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Ever taken the Ogden bus? Calgary once ran a streetcar out there, and the first rides were free.\nCalgary Insight Origins, Part 2 of 4: the Ogden Hotel by the shop gates became a Red Cross home for wounded soldiers, then a hostel.\nDid you know about the Ogden streetcar? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #Ogden #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #CalgaryHistory #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ogden-shops-part-two",
+    "first_comment_instagram": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ogden-shops-part-two",
+    "first_comment_youtube": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=youtube&utm_medium=social&utm_campaign=origins-ogden-shops-part-two",
+    "post_at": "2026-12-17T10:00",
+    "link_to": 470221679,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 65.6,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 3 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 3,
+    "file": "ogden-shops-part3.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part3.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part3-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL",
+      "own_post": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "This Calgary Rail Shop Built Naval Guns in WWII | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Ogden Shops",
+       "Ogden Calgary",
+       "Canadian Pacific",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "During the Second World War, this Calgary railway shop built naval guns.\nCalgary Insight Origins, Part 3 of 4: the Ogden Shops in southeast Calgary switched from locomotives to guns for warships in the Battle of the Atlantic, and one of its guns stands there today.\nDid you know Calgary built naval guns? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "You may drive past it: during the Second World War, this Calgary railway shop built naval guns.\nCalgary Insight Origins, Part 3 of 4: the Ogden Shops in southeast Calgary switched from locomotives to guns for warships in the Battle of the Atlantic, and one of its guns stands there today.\nDid you know Calgary built naval guns? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #Ogden #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #CalgaryHistory #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ogden-shops-part-three",
+    "first_comment_instagram": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ogden-shops-part-three",
+    "first_comment_youtube": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=youtube&utm_medium=social&utm_campaign=origins-ogden-shops-part-three",
+    "post_at": "2026-12-18T10:00",
+    "link_to": 470221679,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 60.3,
+    "status": "pending_link",
+    "facebook_note": "Facebook: this is the episode's ONE Reel (PLAYBOOK 0d rule 4): 'this Calgary railway shop built naval guns' is a Calgary place people drive past + one surprise (0b.2b). Own Metricool post, provider facebook only, same caption with '▶ Full film on our YouTube channel: Calgary Insight' (no URL); firstCommentText = '▶ Full film: https://youtu.be/<id>' then first_comment."
+   },
+   {
+    "part": 4,
+    "file": "ogden-shops-part4.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part4.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-part4-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "How CP's Head Office Ended Up at the Old Ogden Shops | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Ogden Shops",
+       "Ogden Calgary",
+       "Canadian Pacific",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "The railway that built the Ogden Shops now has its head office right there.\nCalgary Insight Origins, Part 4 of 4: the overhauls ended, then the railway left its downtown tower and chose an old car shop for its new head office.\nHave you ever driven past the Ogden yards? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "You've probably driven past it: the railway that built the Ogden Shops now has its head office right there.\nCalgary Insight Origins, Part 4 of 4: the overhauls ended, then the railway left its downtown tower and chose an old car shop for its new head office.\nHave you ever driven past the Ogden yards? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #Ogden #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #CalgaryHistory #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=facebook&utm_medium=social&utm_campaign=origins-ogden-shops-part-four",
+    "first_comment_instagram": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=instagram&utm_medium=social&utm_campaign=origins-ogden-shops-part-four",
+    "first_comment_youtube": "🔗 See the Ogden community today: https://calgaryinsight.ca/communities/ogden/?utm_source=youtube&utm_medium=social&utm_campaign=origins-ogden-shops-part-four",
+    "post_at": "2026-12-19T10:00",
+    "link_to": 470221679,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 72.6,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 3 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   }
+  ]
  }
 ]

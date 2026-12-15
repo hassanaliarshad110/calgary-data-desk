@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (91 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (93 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -18,6 +18,8 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Royal (Mount Royal) | ROY-ul (two syllables) | Upper/Lower Mount Royal; listen-back heard 'Rile' on Dec 13, 2026; fixed in the voice list |
 | Altadore | AL-tuh-dor | Calgary community, said AL-tuh-dor |
 | Alyth | AY-lith | Alyth Yard, said AY-lith; default said AL-ith |
+| Kerr | KUR | Westinghouse, Church, Kerr & Co. (Ogden Shops builders); default said 'care' (listen-back, Dec 15, 2026) |
+| lawyer | LAW-yer | listen-back heard 'liar' for the default 'loyer' (Dec 15, 2026) |
 | Atletico | at-LET-ih-koh | Atletico Ottawa (CPL club); Kokoro said 'atelrico', heard as 'Adel to Co' (QC Nov 23, 2026) |
 | Bjarke | BYAR-kuh | Bjarke Ingels, TELUS Sky architect; test heard 'Bjork' |
 | Bow | BOH | Bow River / The Bow rhymes with 'go', not 'cow' |
