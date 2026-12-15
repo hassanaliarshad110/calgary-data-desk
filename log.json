@@ -12686,5 +12686,32 @@
     "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 3 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 15 (16:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-15 16:41 Calgary (23:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z-22Z): high 8.2 C (max_air_temp_pst1hr hour ending 07Z), low 0.0 C (19Z); 2.0 C at 22Z (3 PM MST). Top-5 high for Dec 15 needs >= 11.8: no rank; low not a candidate (forecast -9 tonight).",
+   "chinook_ge_15": false,
+   "gust": "day peak max_wnd_gst_spd_10m_pst10mts 61.2 km/h (17Z): < 80",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "13 (07Z to 22:14Z) vs prior 365-day p99 53 / max 111: not rare",
+   "news": "web search 16:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified at 16:41",
+  "watch_note": "At 19:41: gust >= 80, an ECCC warning, a traffic spike (>= 53) or confirmed news.",
+  "evidence": "production/2026-12-15-MOMENT-watch/check-1641/",
+  "next_check": "19:41",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261215/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
