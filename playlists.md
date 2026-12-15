@@ -191,4 +191,5 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
 - [ ] 2026-12-12 · Flames Shut Out 4-0 in Philadelphia, Hitmen Win 4-0 · YouTube: [Short](https://www.youtube.com/shorts/XRNYTztZ1r4) · Instagram: [trial reel](https://www.instagram.com/reel/Dg3urjzMBoD/)
 - [ ] 2026-12-13 · Calgary Christmas Bird Count: Most Magpies in North America · YouTube: [Short](https://www.youtube.com/shorts/c1bWZkQ-xo4) · Instagram: [reel](https://www.instagram.com/reel/Dg6TjlUoyAu/)
-- [ ] 2026-12-14 · Calgary Weather Swing: −7.3°C to +7.9°C by 4 PM · (scheduled 19:45, not published yet)
+- [ ] 2026-12-14 · Calgary Weather Swing: −7.3°C to +7.9°C by 4 PM · YouTube: [Short](https://www.youtube.com/shorts/yoh_yvGvB2A) · Instagram: [reel](https://www.instagram.com/reel/Dg84RNeTu8M/)
+- [ ] 2026-12-15 · Calgary New Year's Eve: Free Fireworks at Prince's Island Park · (scheduled 19:45 Dec 15, not published yet; also on Facebook)

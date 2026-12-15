@@ -11867,7 +11867,7 @@
    "scores": "no 0s; fixes before final: hook number overflow (230->210 px, slam 1.25->1.12), chart and bars moved clear of captions, low counter overflow (280->230 px), frame-0 empty source bar removed"
   },
   "youtube_24h_count": "5 incl. this one (Dec 13 19:45 bird count, Dec 13 20:45 Mount Royal, Dec 14 11:00 Signal Hill, Dec 14 15:00 school flags): under 8",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 468532817,
@@ -11881,7 +11881,12 @@
     "publish_at": "2026-12-14T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "firstComment": true,
-    "status": "PENDING (scheduled; confirmed by the next run)"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg84RNeTu8M/",
+     "youtube": "https://www.youtube.com/shorts/yoh_yvGvB2A"
+    },
+    "confirmed": "2026-12-14 20:30 (same session)"
    }
   ]
  },
@@ -12012,5 +12017,94 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Calgary New Year's Eve: Free Fireworks at Prince's Island Park | Calgary Right Now",
+  "requested_by": "Hassan, live on Mon Dec 14, 2026 (from a yyc Instagram post): a video people share with family and friends; chose Instagram + YouTube + Facebook (one-time exception to the 0d Facebook topic test) and Tue Dec 15 19:45 + a Dec 30 reminder",
+  "topic": "The City's free New Year's Eve, Thu Dec 31, 2026: Eau Claire Plaza and Prince's Island Park from 7 p.m.; food trucks, skating (weather dependent), live DJ; new kids' countdown 8 p.m.; midnight fireworks from Prince's Island Park timed to CJSW 90.9 FM; CTrain until 4 a.m. Jan 1 (regular fare); free shuttles 9 p.m.-1:30 a.m. via Lot 59.",
+  "hook": "Free fireworks over Prince's Island Park this New Year's Eve. (on screen: SEND THIS TO YOUR NYE CREW + DEC 31 + FREE)",
+  "why_this_story": "Hassan's request. Kind 3 (last RIGHTNOW Dec 14 was kind 1). No NYE/fireworks/Prince's Island topic in the last 14 days.",
+  "central_figure": "Thu Dec 31, 2026: free, 7 p.m. start, midnight fireworks, CTrain until 4 a.m.",
+  "sources": [
+   "https://newsroom.calgary.ca/ring-in-2027-with-fireworks-music-and-celebration",
+   "https://www.calgary.ca/events/new-years-eve.html",
+   "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/new-years-eve-in-calgary",
+   "https://exploredowntownyyc.com/adventures/holiday-magic/",
+   "https://www.openstreetmap.org/way/1411670731"
+  ],
+  "facebook_topic_test": "FAIL (event), posted to Facebook as Hassan's explicit one-time exception (Dec 14) for family sharing",
+  "instagram_type_note": "normal REEL on a Tuesday instead of TRIAL_REEL: the video is for followers to share; switch in Metricool if a trial is wanted",
+  "pre_post_recheck": "Dec 14 20:38: calgary.ca/NYE still shows 7 p.m. to midnight, kids' countdown 8 p.m., CJSW 90.9 FM, CTrain until 4 a.m. Jan 1, shuttles until 1:30 a.m., skating; no cancellation.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-15-RIGHTNOW-round2.md",
+   "round1": "audits/2026-12-15-RIGHTNOW-round1.md (NOT APPROVED: '2026' in the YouTube title; optional caption, shuttle-chip and map-pin fixes)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [
+    0,
+    4
+   ],
+   "durs": [
+    3.343,
+    4.16,
+    4.139,
+    3.648,
+    3.81,
+    2.533
+   ],
+   "names_heard": "Prince's Island Park, Eau Claire Plaza, CJSW (spelled as letters), CTrain heard correctly",
+   "lexicon_added": []
+  },
+  "length_s": 24.27,
+  "identity": "Data Explainer lead with engine-drawn fireworks, skyline and river; night map (Prince's Island Park lit, Eau Claire pin, CTrain network); full frame; no logos or photos",
+  "package": "packages/2026-12-15-RIGHTNOW-nye-fireworks.md",
+  "production": "production/2026-12-15-RIGHTNOW-nye-fireworks/",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-RIGHTNOW-nye-fireworks/nye-fireworks.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-RIGHTNOW-nye-fireworks/nye-fireworks-thumb.jpg",
+  "link": "https://calgaryinsight.ca/visit/river/ (utm_campaign=calgary_right_now; HTTP 200 Dec 14)",
+  "qc": {
+   "stills": "0/0.5/1/1.5 s: fireworks bursting, DEC 31 and 'SEND' at frame 0, FREE stamp by 0.5 s, full hook by 0.5 s",
+   "final": "12-frame contact sheet: 7 scenes, captions = narration, chips match claims, closer with Tag them below + Drop your thoughts below + calgaryinsight.ca, ending 2.5 s + 1.4 s hold, no end card; -14.8 LUFS; 24.3 s; 6.2 MB",
+   "scores": "no 0s; fixes: river ground instead of a dark band, list text size, shuttle chip wording, cover chip removed"
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 468786168,
+    "uuid": "5154018393663095857",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5154018393663095857",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal)",
+    "publish_at": "2026-12-15T19:45 America/Edmonton",
+    "status": "PENDING"
+   },
+   {
+    "metricool_id": 468786190,
+    "uuid": "5315159808341525786",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5315159808341525786",
+    "providers": [
+     "facebook reel"
+    ],
+    "publish_at": "2026-12-15T19:45 America/Edmonton",
+    "status": "PENDING"
+   }
+  ],
+  "follow_up": "Dec 30 reminder reel requested; the one-time scheduled task could not be created from this run and needs Hassan's go-ahead in a new message"
  }
 ]
