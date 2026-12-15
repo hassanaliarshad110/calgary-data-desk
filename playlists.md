@@ -40,7 +40,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
-- [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: (scheduled 17:30, Metricool 466463655)
+- [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: [film](https://www.youtube.com/watch?v=S1Ls28J8QvQ)
+- [ ] 2026-12-15 · The Saddledome's Last Winter · (scheduled, not published yet: Facebook Reel, Instagram Reel and YouTube Short 2026-12-15 12:30, Metricool 469856164 / 469856203 / 469856602; YouTube film 2026-12-15 17:30, Metricool 469856648)
 
 ## Calgary Fun Facts
 
@@ -57,7 +58,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-11 · How Fast Was McMahon Stadium Built? Just 103 Days · YouTube: [Short](https://www.youtube.com/shorts/izYa4hMlt0w) · Facebook: [reel](https://facebook.com/reel/1410501750950752) · Instagram: [reel](https://www.instagram.com/reel/Dg1QwGKI_Jf/)
 - [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · YouTube: [Short](https://www.youtube.com/shorts/wKkFhZmZdTE) · Facebook: [reel](https://facebook.com/reel/1225084060083769) · Instagram: [reel](https://www.instagram.com/reel/Dg31kfszGZS/)
 - [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
-- [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · (scheduled, not published yet: Facebook Reel 2026-12-14 20:45, Metricool 468625209; Instagram Reel + YouTube Short 2026-12-14 20:45, Metricool 468625230)
+- [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · YouTube: [Short](https://www.youtube.com/shorts/BtQrSp4krq8) · Facebook: [reel](https://facebook.com/reel/2196591337622662) · Instagram: [reel](https://www.instagram.com/reel/Dg8_Iy0Becg/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -98,7 +99,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Monday/Wednesday/Friday news explained.
 
 ### To add
-- [ ] 2026-12-14 · Alberta School Flag Rules Explained: What Changes January 4 · YouTube: (scheduled, not published yet)
+- [ ] 2026-12-14 · Alberta School Flag Rules Explained: What Changes January 4 · YouTube: [Short](https://www.youtube.com/shorts/8BOpekUaYok) · Instagram: [reel](https://www.instagram.com/reel/Dg8YKHGi8gr/)
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
 - [ ] 2026-12-07 · Calgary's Last Teddy Bear Toss at the Saddledome · YouTube: [Short](https://www.youtube.com/shorts/mo6xYDQecAs) · Facebook: [reel](https://facebook.com/reel/1183704860858655)
 - [ ] 2026-12-09 · Calgary Budget Deadline: What It Means for Your Property Tax · YouTube: [Short](https://www.youtube.com/shorts/PysMYC2R45I) · Instagram: [reel](https://www.instagram.com/reel/DgvgIqfCCAt/) · no Facebook (fails the 0d topic test)

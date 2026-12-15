@@ -1,0 +1,367 @@
+{
+ "summary": {
+  "v": {
+   "lines": 13,
+   "check": [],
+   "pauses_closed": [
+    4,
+    7
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This is the Flames' last winter under this roof.",
+    "said": "This is the Flames' last winter under this roof.",
+    "heard": "This is the flames last winter under this roof.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.432,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Work began in Victoria Park in July nineteen eighty-one, on a building first called the Olympic Coliseum.",
+    "said": "Work began in Victoria Park in July nineteen eighty-one, on a building first called the Olympic Coliseum.",
+    "heard": "Work began in Victoria Park in July 1981 on a building first called the Olympic Coliseum.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.4,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "With shovels already in the ground, it helped Calgary win the bid for the nineteen eighty-eight Winter Olympics that September.",
+    "said": "With shovels already in the ground, it helped Calgary win the bid for the nineteen eighty-eight Winter Olympics that September.",
+    "heard": "with shovels already in the ground. It helped Calgary win the bid for the 1988 Winter Olympics that September.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.677,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The twist is the roof: a saddle of concrete panels, hung on a web of steel cables.",
+    "said": "The twist is the roof: a saddle of concrete panels, hung on a web of steel cables.",
+    "heard": "The twist is the roof, a saddle of concrete panels hung on a web of steel cables.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.141,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Three hundred and ninety-one panels cover a span of one hundred and twenty-two metres, with no pillars. The roof is only sixty centimetres thick.",
+    "said": "Three hundred and ninety-one panels cover a span of one hundred and twenty-two metres, with no pillars. The roof is only sixty centimetres thick.",
+    "heard": "391 panels cover a span of 122 meters with no pillars. The roof is only 60 centimeters thick.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.497,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "panels",
+      "before": "cover",
+      "at": 1.89,
+      "was": 0.29,
+      "words": [
+       [
+        "panels",
+        1.38,
+        1.8
+       ],
+       [
+        "cover",
+        1.8,
+        2.34
+       ],
+       [
+        "a",
+        2.34,
+        2.56
+       ],
+       [
+        "span",
+        2.56,
+        2.84
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "When it was built, it was the world's largest clear-span concrete roof.",
+    "said": "When it was built, it was the world's largest clear-span concrete roof.",
+    "heard": "When it was built, it was the world's largest clear span concrete roof.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.84,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "It opened on October fifteenth, nineteen eighty-three, with the Flames against the Oilers. The Oilers won.",
+    "said": "It opened on October fifteenth, nineteen eighty-three, with the Flames against the Oilers. The Oilers won.",
+    "heard": "It opened on October 15, 1983, with the flames against the oilers. The oilers won.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.252,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "It was built to host Olympic hockey and figure skating in nineteen eighty-eight.",
+    "said": "It was built to host Olympic hockey and figure skating in nineteen eighty-eight.",
+    "heard": "It was built to host Olympic hockey and figure skating in 1988.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.171,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "hockey",
+      "before": "and",
+      "at": 1.89,
+      "was": 0.29,
+      "words": [
+       [
+        "hockey",
+        1.36,
+        1.76
+       ],
+       [
+        "and",
+        1.76,
+        2.28
+       ],
+       [
+        "figure",
+        2.28,
+        2.54
+       ],
+       [
+        "skating",
+        2.54,
+        2.92
+       ]
+      ]
+     },
+     {
+      "after": "skating",
+      "before": "in",
+      "at": 3.09,
+      "was": 0.16,
+      "words": [
+       [
+        "skating",
+        2.54,
+        2.92
+       ],
+       [
+        "in",
+        2.92,
+        3.34
+       ],
+       [
+        "nineteen",
+        3.34,
+        3.96
+       ],
+       [
+        "eighty",
+        3.34,
+        3.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "In June twenty thirteen, floodwater reached the eighth row of seats. It reopened that September.",
+    "said": "In June twenty thirteen, floodwater reached the eighth row of seats. It reopened that September.",
+    "heard": "In June 2013, floodwater reached the 8th row of seats. It reopened that September.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.527,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Now its replacement is rising at Twelfth Avenue and Olympic Way: Scotia Place, set to open in fall twenty twenty-seven.",
+    "said": "Now its replacement is rising at Twelfth Avenue and Olympic Way: Scotia Place, set to open in fall twenty twenty-seven.",
+    "heard": "Now its replacement is rising at 12th Avenue and Olympic Way. Scotia Place, set to open in Fall 2027.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.829,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "After that, the City says the Saddledome will be taken apart, and its land handed over to the Calgary Stampede.",
+    "said": "After that, the City says the Saddledome will be taken apart, and its land handed over to the Calgary Stampede.",
+    "heard": "After that, the city says the saddle dome will be taken apart, and it's land handed over to the Calgary Stampede.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.421,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Will you miss the Saddledome?",
+    "said": "Will you miss the Saddledome?",
+    "heard": "Will you miss the saddle dome?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.429,
+    "input_lufs": -20.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "yes or no. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

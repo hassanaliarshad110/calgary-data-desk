@@ -11375,7 +11375,11 @@
      "youtube video"
     ],
     "publish_at": "2026-12-13T17:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=S1Ls28J8QvQ"
+    },
+    "confirmed": "confirmed 2026-12-15 (FLAGSHIP run)"
    }
   ]
  },
@@ -11786,10 +11790,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-14T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
     "firstCommentText": true,
-    "youtube_count_note": "24 h window around 15:00: Dec 13 17:30 film, 19:45, 20:45; Dec 14 11:00, this; later Dec 14 slots (18:30 fun fact, 19:45 Right Now) at most 2 more = <= 8"
+    "youtube_count_note": "24 h window around 15:00: Dec 13 17:30 film, 19:45, 20:45; Dec 14 11:00, this; later Dec 14 slots (18:30 fun fact, 19:45 Right Now) at most 2 more = <= 8",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg8YKHGi8gr/",
+     "youtube": "https://www.youtube.com/shorts/8BOpekUaYok"
+    },
+    "confirmed": "confirmed 2026-12-15 (FLAGSHIP run)"
    }
   ]
  },
@@ -11970,10 +11979,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-14T20:45 America/Edmonton",
-    "status": "PENDING (scheduled; confirmed by the next run)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2196591337622662"
+    },
+    "confirmed": "confirmed 2026-12-15 (FLAGSHIP run)"
    },
    {
     "metricool_id": 468625230,
@@ -11984,9 +11997,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-14T20:45 America/Edmonton",
-    "status": "PENDING (scheduled; confirmed by the next run)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg8_Iy0Becg/",
+     "youtube": "https://www.youtube.com/shorts/BtQrSp4krq8"
+    },
+    "confirmed": "confirmed 2026-12-15 (FLAGSHIP run)"
    }
   ],
   "time_note": "18:30 not allowed: Heroes of Calgary Part 4 at 18:00 and Right Now at 19:45 (60-min rule); the pre-18:00 window had passed when the video was ready (17:34); earliest allowed 20:45.",
@@ -12234,6 +12252,134 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=15&timeframe=2&submit=Download+Data"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "The Saddledome's Last Winter (Calgary Insight Origins)",
+  "topic_used": "Scotiabank Saddledome: 2026-27 farewell season (City FAQ); ground broken July 1981 in Victoria Park as the Olympic Coliseum, helped win the 1988 bid that September; reverse hyperbolic paraboloid roof of 391 precast panels on post-tensioned steel cables, 122 m pillar-free span, 600 mm thick, world's largest clear-span concrete roof when built; opened Oct 15 1983 (Oilers beat the Flames); built to host 1988 Olympic hockey and figure skating; June 2013 flood to row 8, reopened Sept 1 2013; Scotia Place at 12 Ave & Olympic Way SE opening fall 2027; City plans to deconstruct the Saddledome and turn the land over to the Calgary Stampede.",
+  "changed_from_calendar": null,
+  "central_figure": "391 concrete panels hung on steel cables over a 122 m pillar-free span; world's largest clear-span concrete roof when built (CPCI; Global News Oct 2023)",
+  "sources": [
+   "https://www.calgary.ca/major-projects/scotia-place/frequently-asked-questions.html",
+   "https://www.calgary.ca/major-projects/scotia-place.html",
+   "https://globalnews.ca/news/10018393/saddledome-40-year-anniversary",
+   "https://www.nhl.com/flames/news/birth-of-the-saddledome-shaping-the-saddle",
+   "https://www4.cpci.ca/en/about_us/project_month/january_2013/",
+   "https://www.cbc.ca/sports/hockey/nhl/flames-say-lower-part-of-saddledome-total-loss-from-flooding-1.1301599",
+   "https://globalnews.ca/news/664536/floods-drown-dressing-rooms-at-saddledome/",
+   "https://globalnews.ca/news/11887553/calgary-scotia-place-project-update-june/",
+   "https://globalnews.ca/news/11588444/calgary-new-event-centre-on-time-budget-2026"
+  ],
+  "length_s": {
+   "short": 62.49,
+   "youtube": 74.18
+  },
+  "video_path": {
+   "short": "studio-videos/2026-12-15-FLAGSHIP/saddledome-last-winter-short.mp4",
+   "youtube": "studio-videos/2026-12-15-FLAGSHIP/saddledome-last-winter-youtube.mp4"
+  },
+  "thumbnail": {
+   "short": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-FLAGSHIP/saddledome-last-winter-thumb.jpg",
+   "youtube": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-FLAGSHIP/saddledome-last-winter-thumb-yt.jpg"
+  },
+  "package": "packages/2026-12-15-FLAGSHIP-saddledome-last-winter.md",
+  "scene": "production/2026-12-15-FLAGSHIP/scene.js",
+  "cues": "production/2026-12-15-FLAGSHIP/cues.json",
+  "identity": "storyteller lead (night snow push-ins and orbits on a schematic saddle roof over real OSM Stampede Park/downtown footprints, map dive to the site) + data explainer (391 counter slam, date stamps) + civic analyst (exploded cable-net cutaway, schematic flood section, UNDER CONSTRUCTION chip, attributed City-plan chip)",
+  "library": "animation-studio select_assets.py run; matched assets already drawn by the engine (3D downtown from OSM, night set, snow, pins, documentary bed); nothing extra imported (production/2026-12-15-FLAGSHIP/library_note.txt)",
+  "link": "https://calgaryinsight.ca/visit/after-dark/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=saddledome-last-winter",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in site source on main: web/visit_content.py slug 'after-dark' with card 'Flames at the Saddledome' ('this is the last season to see one there'), built by web/visit_pages.py",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 24,
+   "verdict": "approved",
+   "report": "audits/2026-12-15-FLAGSHIP.md",
+   "note": "r1: L7 'were held' -> 'built to host', caption record wording, map source; r2: caption 'hosted' -> 'built for', YouTube description = Short text + chapters"
+  },
+  "asr_mean_acc": 1.0,
+  "asr_check": [],
+  "pauses_closed": [
+   4,
+   7
+  ],
+  "lexicon_added": [],
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "vertical 'schematic' note at y 1505 (disclaimer only)",
+    "closer to last frame 4.2 s"
+   ]
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 469856164,
+    "uuid": "3630574374855724209",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3630574374855724209",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-15T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "note": "Facebook gets only this vertical Reel (FACEBOOK RULE)"
+   },
+   {
+    "metricool_id": 469856203,
+    "uuid": "-2728149823309198094",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2728149823309198094",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-15T12:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 469856602,
+    "uuid": "-6972300172155206216",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6972300172155206216",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-15T12:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "title_len": 93
+   },
+   {
+    "metricool_id": 469856648,
+    "uuid": "919343867678113911",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=919343867678113911",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-15T17:30 America/Edmonton",
+    "status": "scheduled",
+    "videoThumbnailUrl": true,
+    "title_len": 91
+   }
   ]
  }
 ]
