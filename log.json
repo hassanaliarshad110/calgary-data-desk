@@ -12205,5 +12205,35 @@
   "publish_at": "2026-12-15T11:00",
   "status": "scheduled",
   "notes": "studio-probe workflow fixed this run: the runner's apt-get update failed on a Microsoft package source (403), so the ffmpeg install step now removes that source first and tolerates an update error (commit on studio-probe)."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 15 (nothing rare so far)",
+  "status": "none",
+  "checked_at": "2026-12-15 10:41 Calgary (17:41 UTC)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (08Z-16Z): high 7.1 C (max_air_temp_pst1hr 08Z, just after midnight; 8.2 C in the hour ending 07Z belongs to Dec 14), low 0.4 C (min_air_temp_pst1hr 12Z); latest 3.0 C at 16Z, falling. Dec 15 history 1926-2025 (100 years): warmest highs 16.4 (1980), 16.1 (1962), 13.4 (2025), 12.8 (1976), 11.8 (2002); warmest lows 5.9 (1980), 3.3 (1962), 1.9 (1991), -0.7 (2002), -1.1 (1939, 1942); coldest highs -27.8 (1964), -24.8 (1979), -22.4 (2000), -21.7 (1951), -21.1 (1933); coldest lows -33.9 (1964), -33.1 (1979), -30.6 (2008), -29.4 (2009), -28.9 (1926). High 7.1 reached in 17 of 100 years: no rank. Low so far would be a warm top-5, but ECCC forecasts a low of -9 tonight: not a candidate.",
+   "chinook_ge_15": false,
+   "chinook_note": "temperature falling since 9.7 C (03Z) to 0.4 C (12Z); the Dec 14 rise was already the Dec 14 RIGHTNOW reel",
+   "gust": "peak max_wnd_gst_spd_10m_pst10mts in local day 47.5 km/h at 05Z (Dec 14 local), 27.0 at 13Z; ECCC forecast north 40 gusting to 70 this afternoon: < 80",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "snow": "snow depth 1 cm at 12Z; not first snow (Nov 17); a few showers/flurries forecast",
+   "traffic_incidents_today_so_far": "7 (from 07Z) vs prior 365-day p99 53 / max 111: not rare",
+   "news": "web search 10:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified at 10:41",
+  "watch_note": "At 16:41/19:41: gust >= 80 (forecast gusts to 70), an ECCC warning for Calgary, a traffic spike (>= 53) or confirmed news. Temperature ranks out of reach (top-5 high needs >= 11.8; tonight's forecast low -9).",
+  "evidence": "production/2026-12-15-MOMENT-watch/check-1041/",
+  "next_check": "16:41",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261215/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=<2205|50430>&Year=<1926-2025>&Month=12&Day=15&timeframe=2&submit=Download+Data"
+  ]
  }
 ]
