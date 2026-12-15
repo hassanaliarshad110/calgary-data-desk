@@ -1,0 +1,9 @@
+{"episode": 20, "title_roman": "Dhund Mein Cycle", "build": "2.5D (Dec 15 run)",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep20/",
+ "metricool": {"youtube_full": {"when": "2026-12-16 18:30 PKT", "uuid": "9020691403472912832"}, "instagram_reel": {"when": "2026-12-16 19:35 PKT", "uuid": "-8607902312846441244"},
+  "facebook_reel": {"when": "2026-12-16 19:35 PKT", "uuid": "2604651316022101840"}, "youtube_short": {"when": "2026-12-17 18:30 PKT", "uuid": "7692506801802791386"},
+  "instagram_short_reel": {"when": "2026-12-17 19:35 PKT", "uuid": "6069112071919060294"}, "facebook_short_reel": {"when": "2026-12-17 19:35 PKT", "uuid": "-4408750065828343946"}},
+ "youtube_title": "धुंध में खुला गड्ढा! Dhund Wala Cartoon | Susuman Ep 20 | Hindi Urdu Cartoon for Kids",
+ "short_title": "धुंध में दादा अबू और खुला गड्ढा! | Susuman | Hindi Urdu Cartoon #shorts",
+ "chapters": ["0:00 Dhund mein gaddha! Dada Abu khatre mein", "0:25 Mama! Suusuu aayi hai! (Sakina ki chappal)", "0:40 SUUU-SUUU-MAN! Suusuu light on", "1:05 Truck aa raha hai!", "1:31 Kuch nahi Mama!", "1:46 Agle episode mein… + aaj ki seekh"],
+ "notes": "No 😱 in titles and no keyword list in the description (Nov 20 kids-quality rule). New lines in voices used again: Dada Abu (Kokoro hm_omega), Dadi (ur-IN-GulNeural -10%), Latifa (ur-IN-GulNeural +20Hz) - TORCH/TRUCK written in Latin inside the Urdu lines (ASR-checked). New in code: the foggy dhalaan set dhund(), SUUSUU LIGHT fog-hole, Dada Abu's cycle with doodh dolchi, CAST.dadaAbuJ (reflective jacket, ep20/sk.html), the Ep 21 lift."}
