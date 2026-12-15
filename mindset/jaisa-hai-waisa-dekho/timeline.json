@@ -1,0 +1,210 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 2.22
+},
+{
+"id": "sc2",
+"start": 2.22,
+"lines": [
+"n2"
+],
+"dur": 3.021
+},
+{
+"id": "sc3",
+"start": 5.241,
+"lines": [
+"n3"
+],
+"dur": 3.404
+},
+{
+"id": "sc4",
+"start": 8.645,
+"lines": [
+"n4"
+],
+"dur": 4.103
+},
+{
+"id": "sc5",
+"start": 12.748,
+"lines": [
+"n5"
+],
+"dur": 4.565
+},
+{
+"id": "sc6",
+"start": 17.313,
+"lines": [
+"q1"
+],
+"dur": 3.246
+},
+{
+"id": "sc7",
+"start": 20.559,
+"lines": [
+"n6",
+"q2"
+],
+"dur": 6.766
+},
+{
+"id": "sc8",
+"start": 27.325,
+"lines": [
+"n7"
+],
+"dur": 4.074
+},
+{
+"id": "sc9",
+"start": 31.399,
+"lines": [
+"n8"
+],
+"dur": 4.012
+},
+{
+"id": "sc10",
+"start": 35.411,
+"lines": [
+"n9"
+],
+"dur": 4.409
+},
+{
+"id": "sc11",
+"start": 39.82,
+"lines": [
+"n10"
+],
+"dur": 6.995
+},
+{
+"id": "sc12",
+"start": 46.815,
+"lines": [
+"n11"
+],
+"dur": 7.557
+},
+{
+"id": "sc13",
+"start": 54.372,
+"lines": [
+"n12"
+],
+"dur": 2.96
+},
+{
+"id": "sc14",
+"start": 57.332,
+"lines": [
+"n13"
+],
+"dur": 2.46
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 2.16,
+"kind": "N",
+"cap": "I did everything right... so why did they pick him?"
+},
+"n2": {
+"start": 2.28,
+"dur": 2.951,
+"kind": "N",
+"cap": "Three years. Never late. Best numbers on the team."
+},
+"n3": {
+"start": 5.301,
+"dur": 3.284,
+"kind": "N",
+"cap": "The promotion goes to the guy who chats with the boss... every Friday."
+},
+"n4": {
+"start": 8.705,
+"dur": 4.033,
+"kind": "N",
+"cap": "Machiavelli named this gap five centuries ago... in chapter fifteen of The Prince."
+},
+"n5": {
+"start": 12.808,
+"dur": 4.365,
+"kind": "N",
+"cap": "Other writers, he says, pictured states nobody had ever seen. He wanted the real thing."
+},
+"q1": {
+"start": 17.373,
+"dur": 3.096,
+"kind": "Q",
+"cap": "\"\u2026how one lives is so far distant from how one ought to live\u2026\""
+},
+"n6": {
+"start": 20.619,
+"dur": 1.815,
+"kind": "N",
+"cap": "And ignoring that gap has a price."
+},
+"q2": {
+"start": 22.634,
+"dur": 4.601,
+"kind": "Q",
+"cap": "\"\u2026he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation\u2026\""
+},
+"n7": {
+"start": 27.385,
+"dur": 4.004,
+"kind": "N",
+"cap": "In plain words: the world you wish for won't protect you. The real one decides."
+},
+"n8": {
+"start": 31.459,
+"dur": 3.942,
+"kind": "N",
+"cap": "Here, the real rule is simple: your boss can't fight for work she never sees."
+},
+"n9": {
+"start": 35.471,
+"dur": 4.339,
+"kind": "N",
+"cap": "You don't need to become the Friday guy. Just make your best work visible... and say what it changed."
+},
+"n10": {
+"start": 39.88,
+"dur": 6.925,
+"kind": "N",
+"cap": "The part people skip: his very next sentence says a ruler must know how to do wrong. I stop there. See the game clearly... and play it clean."
+},
+"n11": {
+"start": 46.875,
+"dur": 7.487,
+"kind": "N",
+"cap": "Today, write down one rule you trust... like, good work speaks for itself. Then check it against the last three times it was tested at work. Did it hold?"
+},
+"n12": {
+"start": 54.432,
+"dur": 2.89,
+"kind": "N",
+"cap": "Which \"should\" rule has cost you the most? Put it in the comments."
+},
+"n13": {
+"start": 57.392,
+"dur": 1.986,
+"kind": "N",
+"cap": "See it straight. Follow Awazzzz."
+}
+},
+"total": 59.792
+}
