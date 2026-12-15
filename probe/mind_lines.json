@@ -29,7 +29,7 @@
 },
 {
 "id": "n5",
-"text": "The third swims wildly... round and round. Caught.",
+"text": "The third swims wildly about... Caught.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -64,7 +64,7 @@
 },
 {
 "id": "n9",
-"text": "At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One complains... until March.",
+"text": "At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One just complains.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
