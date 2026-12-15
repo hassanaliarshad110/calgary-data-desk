@@ -147,6 +147,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-14 · On this day in Calgary, 1909: one train station for three railways? · (scheduled, not published yet: 11:00, Metricool 467701022)
+- [ ] 2026-12-15 · On this day in Calgary, 1906: a paper said the railway hadn't bought the Alberta Hotel · (scheduled, not published yet: 11:00, Metricool 469461941)
 - [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · Facebook: [reel](https://facebook.com/reel/1015105907824551)
 - [ ] 2026-12-12 · On this day in Calgary, 1916: Calgary voted down daylight saving time · Facebook: [reel](https://facebook.com/reel/1472197664412048)
 - [ ] 2026-12-13 · On this day in Calgary, 1904: for its size, Calgary "leads the entire North-West" in building · Facebook: [reel](https://facebook.com/reel/2794694564280485) · Instagram: [reel](https://www.instagram.com/reel/Dg5Yc5nML6P/)

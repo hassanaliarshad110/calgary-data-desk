@@ -12106,5 +12106,104 @@
    }
   ],
   "follow_up": "Dec 30 reminder reel requested; the one-time scheduled task could not be created from this run and needs Hassan's go-ahead in a new message"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1906: a paper said the railway hadn't bought the Alberta Hotel",
+  "topic_used": "Edmonton Daily Bulletin, Sat Dec 15, 1906, p. 6, 'CALGARY NOTES.' (Bulletin Special, dateline Calgary, Dec. 15): the report that the Alberta Hotel has been sold to the C.P.R. is incorrect; the hotel has been leased to the manager of the Hotel Vancouver. Background: the hotel opened in 1890 (U of C Archives; Avenue Calgary), was said to have the longest bar in Western Canada (City of Calgary walking tour), and Prohibition closed the bar in 1916, when it became a commercial block (City of Calgary brochure). Today beat: the building still stands on Stephen Avenue at 1 Street SW (City of Calgary; Avenue Calgary; HMdb).",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily), Vol. IV Number 276",
+  "page": 6,
+  "year": 1906,
+  "issue_date": "1906-12-15",
+  "archive_id": "EDF_1906121501",
+  "scan_shown": "real page images: page-1 nameplate 'Edmonton Daily Bulletin.' with the date line 'EDMONTON BULLETIN, SATURDAY, DECEMBER 15, 1906.' (front-page headlines outside the crop) and the page-6 'CALGARY NOTES.' heading and first item only (the next item, a court case, and the rest of the page are never on screen)",
+  "central_figure": "leased, not sold to the C.P.R.",
+  "sources": [
+   "https://archive.org/details/EDF_1906121501",
+   "https://archive.org/metadata/EDF_1906121501",
+   "https://archive.org/download/EDF_1906121501/page/n5.jpg",
+   "https://archive.org/download/EDF_1906121501/page/n0.jpg",
+   "https://archive.org/download/EDF_1906121501/EDF_1906121501_djvu.txt",
+   "https://searcharchives.ucalgary.ca/alberta-hotel-fonds",
+   "https://www.avenuecalgary.com/city-life/calgary-history/calgary-then-and-now-stephen-avenue-in-1889/",
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-walking-tours/heritage-historic-dwtn-calgary-brochure.pdf",
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-walking-tours/heritage-stephen-ave-students-walk-tour.pdf",
+   "https://www.hmdb.org/m.asp?m=220699",
+   "https://calgaryinsight.ca/visit/downtown/"
+  ],
+  "package": "packages/2026-12-15-HISTORY-1906-alberta-hotel.md",
+  "production": "production/2026-12-15-HISTORY-1906-alberta-hotel/",
+  "identity": "storyteller (sepia film, torn clippings, highlighted scan, drawn hotel front, long bar, street-corner map)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-15-HISTORY.md",
+   "note": "R1 APPROVED an earlier wording (audits/2026-12-15-HISTORY-round1.md) but it voiced at 51.9 s, over the 50 s cap, so lines 1, 4, 5, 6 were tightened. R2 NOT APPROVED (audits/2026-12-15-HISTORY-round2.md): line 0 'Calgary learned…' said more than the paper, line 4 'The hotel' ambiguous after 'Hotel Vancouver', caption line 1 not in reported form. R3 APPROVED (14 claims). Advisories applied: item crop trimmed so no part of the next (court) item shows; only the item crop of page 6 is ever on screen; pin on the SE corner."
+  },
+  "stories_dropped": [
+   "1902, 1903, 1904, 1909, 1911, 1913, 1916: years used in the last 7 days",
+   "1900 Edmonton Bulletin Dec 17: Calgary only in ads and personal notes",
+   "1901 Edmonton Bulletin Dec 16: Calgary recruits for the South African war contingent (war); curling, personal notes",
+   "1905 Daily Edmonton Bulletin Dec 15: Alberta Normal School to open at Calgary's Central school Jan 3 (Normal School was the Dec 2 ORIGINS subject: repeat); a train collision and a libel suit (excluded); curling meeting (thin)",
+   "1906 Dec 17: 'Calgary claims three million' in building (building record ran Dec 13: backup 2); cheap Calgary power rates letter (city rivalry)",
+   "1906 Saturday News Dec 15: baseball played in Calgary in January, in a chinook quote (chinook ran Nov 29: backup 3)",
+   "1907 Dec 16: Calgary bonds below par (abstract); labour convention (politics); boxing (excluded)",
+   "1908 Dec 15-16: bowling, personal notes; a Calgary street-railway heater item that predates Calgary's 1909 street railway (unverifiable)",
+   "1910 Dec 15: trunk telephone line (phones ran Dec 6); Alberta Electric Railway charter notice (dated October); poultry show",
+   "1912, 1914, 1915: sports, notes, a coroner's inquest (excluded)",
+   "1917-1928: prize steer sale (thin), a house furnace explosion (excluded), Calgary Earl sold (horse story ran Dec 2), elections, team business",
+   "1931 Dec 15: Ottawa's $100,000 for Calgary's Fourth Street subway (backup 1: today location not confirmed by a source this run)"
+  ],
+  "backups": [
+   "Edmonton Bulletin, Dec 15, 1931: federal $100,000 toward Calgary's Fourth Street subway (relief scheme)",
+   "Edmonton Daily Bulletin, Dec 17, 1906: 'Calgary claims three million' in building",
+   "Saturday News, Dec 15, 1906: baseball in Calgary in January"
+  ],
+  "length_s": 49.6,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-HISTORY-1906-alberta-hotel/calgary-on-this-day-2026-12-15.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-15-HISTORY-1906-alberta-hotel/calgary-on-this-day-2026-12-15-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-15-HISTORY-1906-alberta-hotel/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-15-HISTORY-1906-alberta-hotel/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -4.9 dBFS",
+   "size_mb": 6.4,
+   "asr": "mean 0.99, 8 lines, no check lines (line 1 scored 0.92 only because 'a hundred and twenty' was transcribed as digits); pauses_closed [2, 6] (silences re-measured); line 0 colon pause trimmed 0.54 -> 0.30 s and its trailing silence 0.24 -> 0.05 s locally to fit the 50 s cap",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 469461941,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5380655137894779292",
+    "providers": [
+     "instagram-reel",
+     "facebook-reel"
+    ],
+    "publish_at": "2026-12-15T11:00",
+    "first_comment": "🔗 Explore Stephen Avenue and downtown Calgary today: https://calgaryinsight.ca/visit/downtown/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+    "thumbnail": "set (videoThumbnailUrl accepted)"
+   }
+  ],
+  "publish_at": "2026-12-15T11:00",
+  "status": "scheduled",
+  "notes": "studio-probe workflow fixed this run: the runner's apt-get update failed on a Microsoft package source (403), so the ffmpeg install step now removes that source first and tolerates an update error (commit on studio-probe)."
  }
 ]

@@ -1,0 +1,246 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    2,
+    6
+   ],
+   "mean_acc": 0.99
+  }
+ },
+ "lexicon_entries": 97,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh six, Calgary's Alberta Hotel was in the paper: leased, not sold to the railway.",
+    "said": "On this day in nineteen oh six, Calgary's Alberta Hotel was in the paper: leased, not sold to the railway.",
+    "heard": "On this day in 1906, Calgary's Alberta Hotel was in the paper, leased, not sold to the railway.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.907,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 0.95
+     },
+     {
+      "speed": 0.983,
+      "acc": 0.95
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.213,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty years ago today, an Edmonton paper printed the news.",
+    "said": "A hundred and twenty years ago today, an Edmuntn paper printed the news.",
+    "heard": "120 years ago today, an Edmonton paper printed the news.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.923
+     }
+    ],
+    "dur": 5.12,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A report said the hotel had been sold to the Canadian Pacific. The paper said that was incorrect.",
+    "said": "A report said the hotel had been sold to the Canadian Pacific. The paper said that was incorrect.",
+    "heard": "A report said the hotel had been sold to the Canadian Pacific. The paper said that was incorrect.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.657,
+    "input_lufs": -23.4,
+    "flow_fixed": [
+     {
+      "after": "sold",
+      "before": "to",
+      "at": 2.49,
+      "was": 0.21,
+      "words": [
+       [
+        "sold",
+        1.98,
+        2.36
+       ],
+       [
+        "to",
+        2.36,
+        2.78
+       ],
+       [
+        "the",
+        2.78,
+        2.92
+       ],
+       [
+        "canadian",
+        2.92,
+        3.44
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Instead, it had been leased to a man who had managed the Hotel Vancouver for years.",
+    "said": "Instead, it had been leased to a man who had managed the Hotel Vancouver for years.",
+    "heard": "Instead, it had been leased to a man who had managed the Hotel Vancouver for years.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.141,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The Alberta Hotel had opened in eighteen ninety, and was said to have the longest bar in Western Canada.",
+    "said": "The Alberta Hotel had opened in eighteen ninety, and was said to have the longest bar in Western Canada.",
+    "heard": "The Alberta Hotel had opened in 1890 and was said to have the longest bar in western Canada.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.147,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Prohibition closed that bar in nineteen sixteen, and the hotel became a commercial block.",
+    "said": "Prohibition closed that bar in nineteen sixteen, and the hotel became a commercial block.",
+    "heard": "Prohibition closed that bar in 1916, and the hotel became a commercial block.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.059,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Today the old Alberta Hotel still stands on Stephen Avenue.",
+    "said": "Today the old Alberta Hotel still stands on Stephen Avenue.",
+    "heard": "Today, the old Alberta Hotel still stands on Stephen Avenue.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.059,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "hotel",
+      "before": "still",
+      "at": 1.94,
+      "was": 0.31,
+      "words": [
+       [
+        "hotel",
+        1.34,
+        1.88
+       ],
+       [
+        "still",
+        1.88,
+        2.48
+       ],
+       [
+        "stands",
+        2.48,
+        2.9
+       ],
+       [
+        "on",
+        2.9,
+        3.1
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Have you walked past the old Alberta Hotel? Yes or no?",
+    "said": "Have you walked past the old Alberta Hotel? Yes or no?",
+    "heard": "Have you walked past the old Alberta Hotel? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.475,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
