@@ -1,0 +1,196 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 4.181
+},
+{
+"id": "sc2",
+"start": 4.181,
+"lines": [
+"n2"
+],
+"dur": 5.273
+},
+{
+"id": "sc3",
+"start": 9.454,
+"lines": [
+"n3"
+],
+"dur": 3.52
+},
+{
+"id": "sc4",
+"start": 12.974,
+"lines": [
+"n4"
+],
+"dur": 4.707
+},
+{
+"id": "sc5",
+"start": 17.681,
+"lines": [
+"n5"
+],
+"dur": 2.821
+},
+{
+"id": "sc6",
+"start": 20.502,
+"lines": [
+"n6",
+"q1"
+],
+"dur": 4.665
+},
+{
+"id": "sc7",
+"start": 25.167,
+"lines": [
+"q2"
+],
+"dur": 5.695
+},
+{
+"id": "sc8",
+"start": 30.862,
+"lines": [
+"n8"
+],
+"dur": 3.976
+},
+{
+"id": "sc9",
+"start": 34.838,
+"lines": [
+"n9"
+],
+"dur": 8.335
+},
+{
+"id": "sc10",
+"start": 43.173,
+"lines": [
+"n11"
+],
+"dur": 4.695
+},
+{
+"id": "sc11",
+"start": 47.868,
+"lines": [
+"n12"
+],
+"dur": 4.474
+},
+{
+"id": "sc12",
+"start": 52.342,
+"lines": [
+"n13"
+],
+"dur": 2.9
+},
+{
+"id": "sc13",
+"start": 55.242,
+"lines": [
+"n14"
+],
+"dur": 4.709
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.911,
+"kind": "N",
+"cap": "Three fish saw the same danger. The one that died... was the busiest."
+},
+"n2": {
+"start": 4.241,
+"dur": 5.053,
+"kind": "N",
+"cap": "Rumi's Masnavi, Book Four. Fishermen spot fish in a lake... and run home for their nets."
+},
+"n3": {
+"start": 9.514,
+"dur": 3.3,
+"kind": "N",
+"cap": "The first fish doesn't wait a minute. It slips out by the stream."
+},
+"n4": {
+"start": 13.034,
+"dur": 4.487,
+"kind": "N",
+"cap": "The second waits for the nets, then floats... playing dead. Tossed into the stream."
+},
+"n5": {
+"start": 17.741,
+"dur": 2.521,
+"kind": "N",
+"cap": "The third swims wildly about... Caught."
+},
+"n6": {
+"start": 20.562,
+"dur": 1.099,
+"kind": "N",
+"cap": "Rumi's verdict:"
+},
+"q1": {
+"start": 21.861,
+"dur": 3.066,
+"kind": "Q",
+"cap": "\"The wise man is he who possesses a torch of his own\u2026\""
+},
+"q2": {
+"start": 25.227,
+"dur": 5.395,
+"kind": "Q",
+"cap": "\"He has no lamp wherewith to light himself on his way, nor half a lamp which might recognize and seek light.\""
+},
+"n8": {
+"start": 30.922,
+"dur": 3.676,
+"kind": "N",
+"cap": "In essence: no light of his own... and too ashamed to follow one."
+},
+"n9": {
+"start": 34.898,
+"dur": 8.035,
+"kind": "N",
+"cap": "At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One just complains."
+},
+"n11": {
+"start": 43.233,
+"dur": 4.395,
+"kind": "N",
+"cap": "Rumi doesn't mock the second fish. Half a lamp is enough... if it finds a whole one."
+},
+"n12": {
+"start": 47.928,
+"dur": 4.194,
+"kind": "N",
+"cap": "Today, find someone who already made the change you're avoiding. Ask one question."
+},
+"n13": {
+"start": 52.402,
+"dur": 2.62,
+"kind": "N",
+"cap": "Which fish were you, last time? Tell me below."
+},
+"n14": {
+"start": 55.302,
+"dur": 2.449,
+"kind": "N",
+"cap": "Carry your own torch. Follow Awazzzz."
+}
+},
+"total": 59.951
+}

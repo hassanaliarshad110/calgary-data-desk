@@ -1,0 +1,14 @@
+h1 [N] Three fish saw the same danger. The one that died... was the busiest.
+n2 [N] Rumi's Masnavi, Book Four. Fishermen spot fish in a lake... and run home for their nets.
+n3 [N] The first fish doesn't wait a minute. It slips out by the stream.
+n4 [N] The second waits for the nets, then floats... playing dead. Tossed into the stream.
+n5 [N] The third swims wildly about... Caught.
+n6 [N] Rumi's verdict:
+q1 [Q] "The wise man is he who possesses a torch of his own…"
+q2 [Q] "He has no lamp wherewith to light himself on his way, nor half a lamp which might recognize and seek light."
+n8 [N] In essence: no light of his own... and too ashamed to follow one.
+n9 [N] At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One just complains.
+n11 [N] Rumi doesn't mock the second fish. Half a lamp is enough... if it finds a whole one.
+n12 [N] Today, find someone who already made the change you're avoiding. Ask one question.
+n13 [N] Which fish were you, last time? Tell me below.
+n14 [N] Carry your own torch. Follow Awazzzz.
