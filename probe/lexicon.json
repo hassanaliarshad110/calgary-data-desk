@@ -484,5 +484,15 @@
   "say": "Roiyal",
   "why": "Mount Royal (Calgary community); listen-back heard 'Rile' (one syllable) on Dec 13, 2026; must be two syllables ROY-ul",
   "ipa": "ɹˈɔɪjəl"
+ },
+ "Kerr": {
+  "say": "Kur",
+  "ipa": "kˈɜːɹ",
+  "why": "Westinghouse, Church, Kerr & Co. (Ogden Shops builders); default said 'care' (listen-back, Dec 15, 2026)"
+ },
+ "lawyer": {
+  "say": "Lawyer",
+  "ipa": "lˈɔːjɚ",
+  "why": "listen-back heard 'liar' for the default 'loyer' (Dec 15, 2026); said LAW-yer"
  }
 }
