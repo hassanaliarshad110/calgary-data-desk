@@ -1,105 +1,98 @@
 [
 {
 "id": "h1",
-"text": "Her fortress was called impenetrable... and it still couldn't save her.",
+"text": "Three fish saw the same danger. The one that died... was the busiest.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Forlee, fourteen eighty eight. The count is murdered. His widow, Katerina Sforza, holds the fortress... until Milan sends help.",
+"text": "Rumi's Masnavi, Book Four. Fishermen spot a lake... and run home for their nets.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "Eleven years later, Chezaray Borja comes. The city gives itself up... and the fortress falls within weeks.",
+"text": "The first fish doesn't wait a minute. It slips out by the stream.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "Same walls. But now, in Machiavelli's words, the people were her enemy... allied with foreigners.",
+"text": "The second waits for the nets, then floats... playing dead. Tossed into the stream.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "His verdict, in The Prince:",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "q1",
-"text": "it would have been safer for her... not to have been hated by the people... than to have had the fortresses.",
+"text": "The third swims wildly... round and round. Caught.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n6",
-"text": "His rule:",
+"text": "Rumi's verdict:",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "q1",
+"text": "The wise man... is he who possesses a torch of his own.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q2",
-"text": "the best possible fortress is... not to be hated by the people.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n7",
-"text": "In essence: hate inside the walls finds help outside... sooner or later.",
+"text": "He has no lamp wherewith to light himself on his way... nor half a lamp, which might recognize and seek light.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "Picture a gym contract nobody can cancel. Members stay... resentful.",
+"text": "In essence: no light of his own... and too ashamed to follow one.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "Then a rival opens across the street. That contract was the fortress... the rival is Borja.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n10",
-"text": "The twist: walls aren't the problem. In essence, he blames whoever trusts them... and ignores being hated.",
+"text": "At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One complains... until March.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "This morning, make one thing easier for one person who has to deal with you.",
+"text": "Rumi doesn't mock the second fish. Half a lamp is enough... if it finds a whole one.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n12",
-"text": "Which company keeps you only because leaving is hard? Tell me below.",
+"text": "Today, find someone who already made the change you're avoiding. Ask one question.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n13",
-"text": "Follow Awaaz... and be someone people would defend.",
+"text": "Which fish were you, last time? Tell me below.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n14",
+"text": "Carry your own torch. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
