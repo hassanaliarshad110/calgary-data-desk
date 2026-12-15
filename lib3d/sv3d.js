@@ -1853,3 +1853,39 @@ export function ancientScroll({ w = 1.2, h = 1.8, seed = 66, parchment = '#ecdcb
   g.userData.reveal = u => { gm.opacity = clamp(u); };
   g.userData.unroll(1); return g;
 }
+
+
+// ---------- added ep67 (al-Muhaqqiq al-Hilli: the qibla question) ----------
+// kaaba: a plain black cube with a gold band and a gold door — the qibla as a direction marker, seen from far away (no figures).
+// Origin = ground centre; s = side length. userData.top (y of the roof).
+export function kaaba({ s = 1, h = 1.15 } = {}) {
+  const g = new THREE.Group();
+  const cloth = new THREE.MeshStandardMaterial({ color: '#0d0c0e', roughness: .55, metalness: .1 });
+  const gold = new THREE.MeshStandardMaterial({ color: '#e2b04f', metalness: .9, roughness: .3, emissive: '#ffb347', emissiveIntensity: .35 });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(s, h * s, s * .86), cloth); body.position.y = h * s / 2; g.add(body);
+  const band = new THREE.Mesh(new THREE.BoxGeometry(s * 1.004, h * s * .07, s * .866), gold); band.position.y = h * s * .74; g.add(band);
+  const door = new THREE.Mesh(new THREE.BoxGeometry(s * .18, h * s * .32, .01), gold); door.position.set(s * .2, h * s * .42, s * .432); g.add(door);
+  const base = new THREE.Mesh(new THREE.BoxGeometry(s * 1.06, s * .05, s * .92), new THREE.MeshStandardMaterial({ color: '#d8ccb4', roughness: .8 })); base.position.y = s * .025; g.add(base);
+  g.userData.top = h * s; return g;
+}
+// haramZone: the sacred precinct as a wide soft golden region on the ground around a centre point — for "the qibla of one far away is the Haram".
+// The region reaches further to the -x side (left of a viewer facing -z) by kL. userData.k(v) fades it in (0..1), userData.ring = outline.
+// Origin = the centre (the Ka'ba's position); r = radius on the +x side.
+export function haramZone({ r = 200, kL = 1.8, color = '255,214,130', seed = 67 } = {}) {
+  const g = new THREE.Group(); const W = r * (1 + kL), D = r * 1.5;
+  const tex = canvasTex(512, 256, (c, w, h) => { const fx = w * kL / (1 + kL) - w / 2, rx = w * .48, ry = h * .46; c.save(); c.translate(w / 2, h / 2); c.scale(1, ry / rx);
+    const gr = c.createRadialGradient(fx, 0, 4, 0, 0, rx); gr.addColorStop(0, `rgba(${color},1)`); gr.addColorStop(.3, `rgba(${color},.6)`); gr.addColorStop(.75, `rgba(${color},.18)`); gr.addColorStop(1, `rgba(${color},0)`);
+    c.fillStyle = gr; c.beginPath(); c.arc(0, 0, rx, 0, 7); c.fill(); c.restore(); }, { srgb: true });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(W, D), new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false }));
+  m.rotation.x = -Math.PI / 2; m.position.set(-(W / 2 - r), .5, 0); m.renderOrder = 2; g.add(m);
+  // dashed outline of the precinct (an ellipse offset to -x)
+  const pts = []; const cxo = -(r * kL - r) / 2, rx = (r + r * kL) / 2, rz = D * .38;
+  for (let i = 0; i <= 160; i++) { const a = i / 160 * Math.PI * 2; pts.push(new THREE.Vector3(cxo + Math.cos(a) * rx, .8, Math.sin(a) * rz)); }
+  const ring = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: '#ffe2a0', dashSize: r * .06, gapSize: r * .04, transparent: true, opacity: 0, depthTest: false }));
+  ring.renderOrder = 3;
+  ring.computeLineDistances(); g.add(ring);
+  const pil = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,236,190,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 }));
+  pil.scale.set(r * .35, r * .7, 1); pil.position.y = r * .2; g.add(pil);
+  g.userData.ring = ring; g.userData.k = v => { v = clamp(v); m.material.opacity = .85 * v; ring.material.opacity = .9 * v; pil.material.opacity = .55 * v; };
+  return g;
+}
