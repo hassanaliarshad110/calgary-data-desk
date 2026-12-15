@@ -21,7 +21,7 @@ jobs:
             voices-v1.0.bin
             ~/.cache/huggingface
           key: studio-voice-models-v2
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - run: which ffmpeg || (sudo rm -f /etc/apt/sources.list.d/microsoft* /etc/apt/sources.list.d/*microsoft*; sudo apt-get update -q || true; sudo apt-get install -y -q ffmpeg)
       - run: python probe/tts.py _b
       - run: |
           mkdir -p _b && date -u > _b/ran_at.txt
