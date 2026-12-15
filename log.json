@@ -12217,7 +12217,13 @@
     ],
     "publish_at": "2026-12-15T11:00",
     "first_comment": "🔗 Explore Stephen Avenue and downtown Calgary today: https://calgaryinsight.ca/visit/downtown/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
-    "thumbnail": "set (videoThumbnailUrl accepted)"
+    "thumbnail": "set (videoThumbnailUrl accepted)",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1044606691246083",
+     "instagram": "https://www.instagram.com/reel/Dg-hinKzHqT/"
+    },
+    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
    }
   ],
   "publish_at": "2026-12-15T11:00",
@@ -12339,10 +12345,14 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-15T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "note": "Facebook gets only this vertical Reel (FACEBOOK RULE)"
+    "note": "Facebook gets only this vertical Reel (FACEBOOK RULE)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1137014545610588"
+    },
+    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
    },
    {
     "metricool_id": 469856203,
@@ -12352,9 +12362,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-15T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dg-rg-MsQQC/"
+    },
+    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
    },
    {
     "metricool_id": 469856602,
@@ -12364,9 +12378,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-15T12:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "title_len": 93
+    "title_len": 93,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/VZ3I1_8h6U4"
+    },
+    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
    },
    {
     "metricool_id": 469856648,
@@ -12713,5 +12731,37 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Forest Lawn Calgary Was Once Its Own Town",
+  "topic_used": "Forest Lawn: hamlets reorganized into villages in 1934, Village of Forest Lawn 1935, elected council 1946, town 1952, annexed by Calgary 1961; name reportedly from the Los Angeles cemetery (City of Calgary International Avenue ARP s.1.1)",
+  "changed_from_calendar": "Map lights today's Forest Lawn community boundary (labelled) instead of the old town limits: no source read this run gives the town's street limits",
+  "repeat_check": "No Forest Lawn story in log.json (only named in passing in the Nov 23 annexation flagship); nearest posts Dec 14 Weaselhead, Dec 15 Saddledome, Dec 15 NYE, Dec 16 Ogden Origins (different subject)",
+  "facebook_topic_test": "PASS (neighbourhood most Calgarians know + one twist; sibling of 'Bowness was a town')",
+  "central_figure": "town 1952, annexed 1961 (City of Calgary ARP)",
+  "sources": [
+   "https://www.calgary.ca/content/dam/www/engage/documents/18-00228199-international-avenue-arp-v-drive-oct-25.pdf",
+   "https://www.creb.com/News/CREBNow/2014/October/a_city_founded/"
+  ],
+  "package": "packages/2026-12-15-PM-forest-lawn-own-town.md",
+  "production": "production/2026-12-15-PM/scene.js (written, not rendered)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 10,
+   "verdict": "NOT APPROVED",
+   "reports": [
+    "audits/2026-12-15-PM-round1.md",
+    "audits/2026-12-15-PM-round2.md",
+    "audits/2026-12-15-PM.md"
+   ],
+   "reasons": "R1: village chip '1935' vs narration 'nineteen thirties' (fixed to 1930s). R2: decade numbers in the YouTube description; captions 'started out as a village' (source: hamlets first) (both fixed). R3: every claim PASS; one claims-table wording error in row C5 (quoted a YouTube description phrase that is no longer in it), corrected after the round."
+  },
+  "link": "https://calgaryinsight.ca/communities/forest-lawn/ (not fetched: web fetch permission timed out this run; slug from the site builder web/seo_pages.py)",
+  "status": "blocked-by-audit",
+  "note": "Not narrated, rendered or posted (PLAYBOOK 3b: no APPROVED after 3 rounds). Content passed in round 3; a later run can re-audit the corrected package and produce it."
  }
 ]
