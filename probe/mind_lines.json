@@ -1,98 +1,105 @@
 [
 {
 "id": "h1",
-"text": "Three fish saw the same danger. The one that died... was the busiest.",
+"text": "I did everything right... so why did they pick him?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n2",
-"text": "Rumi's Masnavi, Book Four. Fishermen spot fish in a lake... and run home for their nets.",
+"text": "Three years. Never late. Best numbers on the team.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n3",
-"text": "The first fish doesn't wait a minute. It slips out by the stream.",
+"text": "The promotion goes to the guy who chats with the boss... every Friday.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n4",
-"text": "The second waits for the nets, then floats... playing dead. Tossed into the stream.",
+"text": "Machiavelli named this gap five centuries ago... in chapter fifteen of The Prince.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "The third swims wildly about... Caught.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n6",
-"text": "Rumi's verdict:",
+"text": "Other writers, he says, pictured states nobody had ever seen. He wanted the real thing.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q1",
-"text": "The wise man... is he who possesses a torch of his own.",
+"text": "how one lives is so far distant from how one ought to live...",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n6",
+"text": "And ignoring that gap has a price.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "q2",
-"text": "He has no lamp wherewith to light himself on his way... nor half a lamp, which might recognize and seek light.",
+"text": "he who neglects what is done for what ought to be done... sooner effects his ruin than his preservation.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n7",
+"text": "In plain words: the world you wish for won't protect you. The real one decides.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n8",
-"text": "In essence: no light of his own... and too ashamed to follow one.",
+"text": "Here, the real rule is simple: your boss can't fight for work she never sees.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n9",
-"text": "At work, the old system dies in March. One colleague learns the new one tonight. One waits, then borrows her notes. One just complains.",
+"text": "You don't need to become the Friday guy. Just make your best work visible... and say what it changed.",
+"name": "en-US-ChristopherNeural",
+"rate": "-8%",
+"pitch": "-6Hz"
+},
+{
+"id": "n10",
+"text": "The part people skip: his very next sentence says a ruler must know how to do wrong. I stop there. See the game clearly... and play it clean.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n11",
-"text": "Rumi doesn't mock the second fish. Half a lamp is enough... if it finds a whole one.",
+"text": "Today, write down one rule you trust... like, good work speaks for itself. Then check it against the last three times it was tested at work. Did it hold?",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n12",
-"text": "Today, find someone who already made the change you're avoiding. Ask one question.",
+"text": "Which should-rule has cost you the most? Put it in the comments.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n13",
-"text": "Which fish were you, last time? Tell me below.",
-"name": "en-US-ChristopherNeural",
-"rate": "-8%",
-"pitch": "-6Hz"
-},
-{
-"id": "n14",
-"text": "Carry your own torch. Follow Awaaz.",
+"text": "See it straight. Follow Awaaz.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
