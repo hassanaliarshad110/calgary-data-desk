@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Apex Sky Physiotherapy · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for Apex Sky Physiotherapy in Skyview, NE Calgary, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Apex Sky Physiotherapy · unofficial website concept">
+<meta property="og:description" content="Physiotherapy, massage, acupuncture, chiropractic and psychology on Country Hills Blvd NE. A design concept by Calgary Insight.">
+<meta name="theme-color" content="#0E2238">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2238'/%3E%3Cpath d='M14 46 L32 18 L50 46' fill='none' stroke='%237CC4F0' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='40' r='4' fill='%23F2C38B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2238; --navy-2:#16314F; --sky:#7CC4F0; --sky-ink:#1F6FA8; --sky-soft:#E6F3FC;
+  --sand:#F2C38B; --sand-soft:#FBF1E4; --ink:#101A26; --muted:#4F5B69; --faint:#7A8592;
+  --line:#DCE3EA; --paper:#F7F9FB; --white:#FFFFFF;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sky-ink);outline-offset:2px;border-radius:4px}
+
+/* text styles (B1) */
+.heading-1{font-size:3.75rem;line-height:1;font-weight:600;letter-spacing:-0.02em}
+.heading-2{font-size:3rem;line-height:1;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:2.25rem;line-height:2.5rem;font-weight:600;letter-spacing:-0.01em}
+.heading-4{font-size:1.875rem;line-height:2.25rem;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:1.5rem;line-height:2rem;font-weight:600}
+.heading-6{font-size:1.25rem;line-height:1.75rem;font-weight:600}
+.title-2{font-size:1.125rem;line-height:1.75rem;font-weight:500}
+.title-3{font-size:1rem;line-height:1.5rem;font-weight:500}
+.title-4{font-size:.875rem;line-height:1.25rem;font-weight:500}
+.body-2{font-size:1rem;line-height:1.5rem;font-weight:500}
+.body-3{font-size:1rem;line-height:1.5rem;font-weight:400}
+.body-6{font-size:.875rem;line-height:1.25rem;font-weight:400}
+.button-md{font-size:1rem;line-height:1.5rem;font-weight:600}
+.button-sm{font-size:.875rem;line-height:1.25rem;font-weight:600}
+.caption-3{font-size:.75rem;line-height:1rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.caption-4{font-size:.75rem;line-height:1rem;font-weight:500}
+.caption-5{font-size:.75rem;line-height:1rem;font-weight:400}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{text-wrap:pretty}
+.muted{color:var(--muted)} .faint{color:var(--faint)}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--sand);color:var(--navy);text-align:center;padding:8px 16px}
+.concept strong{font-weight:600}
+
+.skip{position:absolute;left:16px;top:-48px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;z-index:80;text-decoration:none}
+.skip:focus{top:40px}
+
+/* nav */
+.nav-wrap{position:sticky;top:48px;z-index:50;display:flex;justify-content:center;padding:0 16px;margin-top:16px;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(14,34,56,.08);box-shadow:0 8px 32px rgba(14,34,56,.08)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand-name{white-space:nowrap}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.nav-links a:hover{background:var(--sky-soft);color:var(--navy)}
+.nav-links a.active{color:var(--navy);background:var(--sky-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--navy)}
+.btn-ghost:hover{background:var(--white);border-color:var(--sky)}
+.btn-sky{background:var(--sky);color:var(--navy)}
+.btn-sky:hover{background:#95D0F4}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--white);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:var(--navy);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(247,249,251,.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;color:var(--navy);padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* layout */
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{scroll-margin-top:128px}
+.section{padding:96px 0}
+.eyebrow{color:var(--sky-ink);margin-bottom:12px;display:block}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:64px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.hero .sub{max-width:680px;margin-top:24px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.proof span{display:inline-flex;align-items:center;gap:8px;color:var(--muted)}
+.proof svg{color:var(--sky-ink);flex:none}
+.status-card{background:var(--navy);color:#fff;border-radius:24px;padding:32px;position:relative;overflow:hidden}
+.status-card .ring{position:absolute;right:-64px;top:-64px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(124,196,240,.25)}
+.status-card .ring.two{right:-24px;top:-24px;width:160px;height:160px;border-color:rgba(124,196,240,.35)}
+.live{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:rgba(124,196,240,.16);color:var(--sky)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.live.closed{background:rgba(242,195,139,.16);color:var(--sand)}
+.live.closed .dot{background:var(--sand)}
+.status-card h2{margin-top:16px}
+.status-card .rows{margin-top:24px;display:grid;gap:8px}
+.status-card .row{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.06);color:rgba(255,255,255,.82)}
+.status-card .row.today{background:rgba(124,196,240,.18);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chip{padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.86)}
+
+/* services */
+.head{max-width:680px;margin-bottom:48px}
+.head p{margin-top:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.card:hover{transform:translateY(-4px);border-color:var(--sky)}
+.icon{width:48px;height:48px;border-radius:12px;background:var(--sky-soft);color:var(--sky-ink);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin-bottom:8px}
+.card ul{list-style:none;margin-top:16px;display:grid;gap:8px}
+.card li{display:flex;gap:8px;align-items:flex-start;color:var(--muted)}
+.card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-top:7px}
+.extras{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.extra{background:var(--sand-soft);border:1px solid #F0DFC7;border-radius:16px;padding:16px 24px}
+.extra p{margin-top:4px}
+
+/* conditions */
+.cond{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cond-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font:inherit;cursor:pointer;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--navy);transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .5s var(--ease)}
+.pill:hover{border-color:var(--sky)}
+.pill:active{transform:scale(.98)}
+.pill[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.answer{background:var(--sky-soft);border-radius:16px;padding:32px;min-height:240px}
+.answer .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{padding:4px 12px;border-radius:999px;background:var(--white);color:var(--sky-ink)}
+.answer .note{margin-top:24px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px 24px}
+.num{width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--sky);display:grid;place-items:center;margin-bottom:24px}
+.step p{margin-top:8px}
+
+/* tagline */
+.tagline{background:var(--navy);padding:96px 0}
+.tagline p{max-width:760px;color:#fff}
+.tagline .w{color:rgba(255,255,255,.3);transition:color .6s var(--ease)}
+.tagline .w.on{color:#fff}
+.tagline .w.hl.on{color:var(--sky)}
+
+/* roof */
+.roof{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.roof-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.roof-item{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px}
+.roof-item .icon{margin-bottom:12px}
+.callout{margin-top:32px;background:var(--sand-soft);border:1px solid #F0DFC7;border-radius:16px;padding:24px;display:flex;gap:16px}
+.callout svg{flex:none;color:#B9772D}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel-card{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:32px}
+.hours{list-style:none;margin-top:24px;display:grid;gap:4px}
+.hours li{display:flex;justify-content:space-between;padding:12px 16px;border-radius:12px}
+.hours li.today{background:var(--sky-soft);color:var(--navy);font-weight:600}
+.hours li span{white-space:nowrap}
+.contact-rows{margin-top:24px;display:grid;gap:12px}
+.contact-row{display:flex;gap:16px;align-items:flex-start;padding:16px;border-radius:12px;border:1px solid var(--line);text-decoration:none;transition:border-color .3s var(--ease),transform .5s var(--ease)}
+a.contact-row:hover{border-color:var(--sky);transform:translateY(-2px)}
+.contact-row .icon{margin:0;width:40px;height:40px}
+.contact-row span{display:block}
+
+/* faq */
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:24px 0}
+summary::-webkit-details-marker{display:none}
+summary .plus{flex:none;width:24px;height:24px;position:relative;transition:transform .5s var(--ease)}
+summary .plus::before,summary .plus::after{content:"";position:absolute;left:4px;right:4px;top:11px;height:2px;background:var(--navy);border-radius:2px}
+summary .plus::after{transform:rotate(90deg)}
+details[open] summary .plus{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:680px}
+
+/* final */
+.final{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:64px 32px;text-align:center}
+.final h2{max-width:680px;margin:0 auto}
+.final p{max-width:560px;margin:16px auto 0}
+.final .hero-ctas{justify-content:center}
+
+footer{padding:48px 0 128px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:32px}
+.foot a{color:var(--navy)}
+
+/* mobile action bar */
+.actionbar{display:none}
+
+@media (max-width:1000px){
+  .nav-links{display:none}
+  .nav .btn-primary{display:none}
+  .menu-btn{display:block}
+  .hero-grid,.cond-grid,.roof,.visit{grid-template-columns:1fr}
+  .grid-3,.steps{grid-template-columns:1fr 1fr}
+  .extras{grid-template-columns:1fr 1fr}
+  .heading-1{font-size:3rem;line-height:1}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .section{padding:64px 0}
+  .hero{padding:40px 0 64px}
+  .heading-1{font-size:2.25rem;line-height:2.5rem}
+  .heading-2{font-size:1.875rem;line-height:2.25rem}
+  .heading-3{font-size:1.5rem;line-height:2rem}
+  .grid-3,.steps,.extras,.roof-list{grid-template-columns:1fr}
+  .status-card,.panel-card,.answer{padding:24px}
+  .tagline{padding:64px 0}
+  .final{padding:48px 16px}
+  .nav{gap:12px}
+  .brand-name{font-size:.875rem}
+  .actionbar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;position:fixed;left:8px;right:8px;bottom:8px;z-index:40;padding:8px;border-radius:16px;background:rgba(14,34,56,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .actionbar a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;border-radius:8px;color:#fff;text-decoration:none}
+  .actionbar a:first-child{background:var(--sky);color:var(--navy)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{transform:none}
+  .tagline .w{color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="concept caption-5" role="note"><strong>Unofficial design concept</strong> by Hassan Ali · Calgary Insight. Not the official Apex Sky Physiotherapy website.</div>
+<a class="skip button-sm" href="#main">Skip to content</a>
+
+<div class="nav-wrap" id="navwrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Apex Sky Physiotherapy, back to top">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E2238"/><path d="M14 46 L32 18 L50 46" fill="none" stroke="#7CC4F0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="40" r="4" fill="#F2C38B"/></svg>
+      <span class="brand-name title-3">Apex Sky Physiotherapy</span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#conditions">What we treat</a></li>
+      <li><a href="#how">Your first visit</a></li>
+      <li><a href="#visit">Hours</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+15873278800">Call to book</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+<div class="panel heading-5" id="panel" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#conditions">What we treat</a>
+  <a href="#how">Your first visit</a>
+  <a href="#visit">Hours and location</a>
+  <a href="#faq">FAQ</a>
+  <a href="tel:+15873278800">Call 587 327 8800</a>
+</div>
+
+<main id="main">
+<span id="top"></span>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow caption-3">Skyview · NE Calgary</span>
+      <h1 class="heading-1">Get back to moving<br>without the ache.</h1>
+      <p class="sub body-3 muted" style="font-size:1.125rem;line-height:1.75rem">Physiotherapy, massage, acupuncture, chiropractic and psychology under one roof at Apex Sky Medical Center on Country Hills Blvd NE. Open weekday evenings until 8 pm.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+15873278800">
+          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.5l-47.1-21.1a16 16 0 0 0-15.2 1.4 8.6 8.6 0 0 0-.8.6l-24.6 21a76.5 76.5 0 0 1-35.1-34.8l21-25a7 7 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1L101.5 37.6A16 16 0 0 0 84.9 28 56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 56-48.9 16 16 0 0 0-5.6-12.6z"/></svg>
+          Call 587 327 8800 to book</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:skyviewphysio@outlook.com?subject=Appointment%20question">Email the clinic</a>
+      </div>
+      <div class="proof body-6">
+        <span><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24zm45.7 85.7l-56 56a8 8 0 0 1-11.3 0l-24-24a8 8 0 0 1 11.3-11.3L112 148.7l50.3-50.4a8 8 0 0 1 11.4 11.4z"/></svg>Works with major insurance companies</span>
+        <span><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24zm56 112h-56a8 8 0 0 1-8-8V72a8 8 0 0 1 16 0v48h48a8 8 0 0 1 0 16z"/></svg>Monday to Friday until 8 pm</span>
+      </div>
+    </div>
+    <aside class="status-card reveal" aria-label="Clinic hours today">
+      <div class="ring"></div><div class="ring two"></div>
+      <span class="live caption-4" id="live"><span class="dot"></span><span id="liveText">Checking today's hours</span></span>
+      <h2 class="heading-5" id="liveHead">Hours this week</h2>
+      <div class="rows body-6" id="rows">
+        <div class="row" data-days="1,2,3,4,5"><span>Monday to Friday</span><span>9:00 am to 8:00 pm</span></div>
+        <div class="row" data-days="6"><span>Saturday</span><span>9:00 am to 2:00 pm</span></div>
+        <div class="row" data-days="0"><span>Sunday</span><span>Closed</span></div>
+      </div>
+      <div class="chips caption-4">
+        <span class="chip">Physiotherapy</span><span class="chip">Massage</span><span class="chip">Sports massage</span><span class="chip">Acupuncture</span><span class="chip">Chiropractic</span><span class="chip">Psychology</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services" style="padding-top:32px">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow caption-3">Services</span>
+      <h2 class="heading-3">Six kinds of care, one front desk</h2>
+      <p class="body-3 muted">Start with physiotherapy and add what your body needs. Each service is planned around you, not a fixed routine.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M160 40a32 32 0 1 0-32 32 32 32 0 0 0 32-32zm-32 16a16 16 0 1 1 16-16 16 16 0 0 1-16 16zm83 51.7l-.4-.2-56.6-21.4a8 8 0 0 0-2.8-.5h-46.4a8 8 0 0 0-2.8.5L45.4 107.5l-.4.2a16 16 0 0 0 13 29.2l30-11.2v24.6l-35.8 59.7a16 16 0 0 0 26.6 17.9L128 175.6l49.2 52.3a16 16 0 0 0 26.6-17.9L168 150.3v-24.6l30 11.2a16 16 0 0 0 13-29.2z"/></svg></div>
+        <h3 class="heading-6">Physiotherapy</h3>
+        <p class="body-6 muted">Hands on assessment and treatment for aches and pains from the jaw down to the feet.</p>
+        <ul class="body-6"><li>Manual therapy and exercise programs</li><li>Ultrasound and interferential current</li><li>Shockwave and traction therapy</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 64h-40V48a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v16H40a16 16 0 0 0-16 16v128a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V80a16 16 0 0 0-16-16zM96 48a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v16H96zm56 104h-16v16a8 8 0 0 1-16 0v-16h-16a8 8 0 0 1 0-16h16v-16a8 8 0 0 1 16 0v16h16a8 8 0 0 1 0 16z"/></svg></div>
+        <h3 class="heading-6">Massage therapy</h3>
+        <p class="body-6 muted">From lighter Swedish massage to deep tissue work, adjusted to the knots you walk in with.</p>
+        <ul class="body-6"><li>Swedish and deep tissue</li><li>Prenatal massage</li><li>Adjusted to what you need that day</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M152 80a32 32 0 1 0-32-32 32 32 0 0 0 32 32zm0-48a16 16 0 1 1-16 16 16 16 0 0 1 16-16zm72 112a8 8 0 0 1-8 8c-35.3 0-52.9-17.8-67.1-32.1l-5.4-5.4-17.6 40.5 35.2 25.2a8 8 0 0 1 3.1 8.4l-16 64a8 8 0 0 1-15.5-3.9l14.7-58.7-29.6-21.2-31.7 72.9a8 8 0 1 1-14.7-6.4L114 101.9l-18.2 7.4-33.1 43.2a8 8 0 1 1-12.7-9.7l34.4-44.9a8 8 0 0 1 3.3-2.5l48-19.6a8 8 0 0 1 8.7 1.8l16.6 16.6C174.4 107.6 187 120 216 120a8 8 0 0 1 8 8z"/></svg></div>
+        <h3 class="heading-6">Sports massage</h3>
+        <p class="body-6 muted">Deep tissue work and fascia stretching for people who train hard and want to keep training.</p>
+        <ul class="body-6"><li>Baseline check of problem muscles</li><li>Routine sessions in your program</li><li>Pairs with physiotherapy</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 26.3a8 8 0 0 0-11.4 0L176 68.7l-10.3-10.4a8 8 0 0 0-11.4 11.4l4.7 4.6-84.7 84.7a16 16 0 0 0 0 22.6l1.4 1.4-44 44a8 8 0 0 0 11.4 11.4l44-44 1.4 1.4a16 16 0 0 0 22.6 0L196.3 112l4.7 4.7a8 8 0 0 0 11.3-11.4L201.9 95l42.4-42.3a8 8 0 0 0 0-11.4zM100 200l-1.4-1.4 0 0-11.3-11.3 0 0L86 185.9 120 152l12 12zm43.3-43.3l-12-12 12.7-12.7 12 12zm23.4-23.4l-12-12 30-30 12 12z"/></svg></div>
+        <h3 class="heading-6">Acupuncture</h3>
+        <p class="body-6 muted">Western medical acupuncture that works with the nervous system to ease pain.</p>
+        <ul class="body-6"><li>Myofascial and chronic pain</li><li>Headaches and vertigo</li><li>Edema, nausea and tinnitus</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a32 32 0 0 0-8 63v25H96a8 8 0 0 0 0 16h24v24H96a8 8 0 0 0 0 16h24v24H96a8 8 0 0 0 0 16h24v24a8 8 0 0 0 16 0v-24h24a8 8 0 0 0 0-16h-24v-24h24a8 8 0 0 0 0-16h-24v-24h24a8 8 0 0 0 0-16h-24V79a32 32 0 0 0-8-63zm0 48a16 16 0 1 1 16-16 16 16 0 0 1-16 16z"/></svg></div>
+        <h3 class="heading-6">Chiropractic</h3>
+        <p class="body-6 muted">Chiropractic care is offered at the same clinic, booked through the same front desk.</p>
+        <ul class="body-6"><li>One phone number for every service</li><li>Can sit alongside physio or massage</li><li>Ask about availability when you call</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 48H40a16 16 0 0 0-16 16v160a15.8 15.8 0 0 0 9.3 14.5A16 16 0 0 0 40 240a15.9 15.9 0 0 0 10.2-3.7l.1-.1L82.5 208H216a16 16 0 0 0 16-16V64a16 16 0 0 0-16-16zM84 140a12 12 0 1 1 12-12 12 12 0 0 1-12 12zm44 0a12 12 0 1 1 12-12 12 12 0 0 1-12 12zm44 0a12 12 0 1 1 12-12 12 12 0 0 1-12 12z"/></svg></div>
+        <h3 class="heading-6">Psychology</h3>
+        <p class="body-6 muted">Counselling for children, youth, young adults and adults, in a culturally sensitive setting.</p>
+        <ul class="body-6"><li>Cognitive behavioural therapy</li><li>Solution focused counselling</li><li>Trauma informed care</li></ul>
+      </article>
+    </div>
+    <div class="extras">
+      <div class="extra reveal"><span class="title-3">Custom orthotics</span><p class="body-6 muted">Fitted inserts for plantar fasciitis, arch support and flat feet.</p></div>
+      <div class="extra reveal"><span class="title-3">Compression stockings</span><p class="body-6 muted">For edema, phlebitis and other venous problems.</p></div>
+      <div class="extra reveal"><span class="title-3">Shockwave therapy</span><p class="body-6 muted">Offered as part of physiotherapy care.</p></div>
+      <div class="extra reveal"><span class="title-3">Senior discounts</span><p class="body-6 muted">Ask the front desk what applies to you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS -->
+<section class="section cond" id="conditions">
+  <div class="wrap cond-grid">
+    <div class="reveal">
+      <span class="eyebrow caption-3">What we treat</span>
+      <h2 class="heading-3">Tap what hurts.<br>See where to start.</h2>
+      <p class="body-3 muted" style="margin-top:16px;margin-bottom:32px">These are the problems the clinic lists on its own pages. Pick one to see which services usually help.</p>
+      <div class="pills body-6" id="pills" role="group" aria-label="Conditions">
+        <button class="pill" aria-pressed="true" data-k="mva">Car accident injury</button>
+        <button class="pill" aria-pressed="false" data-k="work">Work injury</button>
+        <button class="pill" aria-pressed="false" data-k="back">Low back pain</button>
+        <button class="pill" aria-pressed="false" data-k="sport">Sports injury</button>
+        <button class="pill" aria-pressed="false" data-k="sprain">Sprain or strain</button>
+        <button class="pill" aria-pressed="false" data-k="post">After surgery or a fracture</button>
+        <button class="pill" aria-pressed="false" data-k="head">Headaches</button>
+        <button class="pill" aria-pressed="false" data-k="tmj">Jaw pain (TMJ)</button>
+        <button class="pill" aria-pressed="false" data-k="vertigo">Vertigo</button>
+        <button class="pill" aria-pressed="false" data-k="arth">Arthritis or tendonitis</button>
+        <button class="pill" aria-pressed="false" data-k="pelvic">Pelvic health</button>
+        <button class="pill" aria-pressed="false" data-k="feet">Foot and heel pain</button>
+        <button class="pill" aria-pressed="false" data-k="swell">Swelling in the legs</button>
+        <button class="pill" aria-pressed="false" data-k="stress">Stress, anxiety or low mood</button>
+      </div>
+    </div>
+    <div class="answer reveal" aria-live="polite">
+      <span class="caption-3" style="color:var(--sky-ink)">Where to start</span>
+      <h3 class="heading-5" id="ansTitle" style="margin-top:8px">Car accident injury</h3>
+      <p class="body-3 muted" id="ansText" style="margin-top:8px"></p>
+      <div class="tags caption-4" id="ansTags"></div>
+      <a class="btn btn-primary button-sm note" href="tel:+15873278800">Call to book an assessment</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow caption-3">Your first visit</span>
+      <h2 class="heading-3">Three steps from first call to feeling better</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num title-3">1</div><h3 class="heading-6">Assessment</h3><p class="body-6 muted">We go over your pain history, then do a physical exam with a postural scan and tests for mobility and strength.</p></div>
+      <div class="step reveal"><div class="num title-3">2</div><h3 class="heading-6">A plan built on your goals</h3><p class="body-6 muted">We explain what we found and agree on the goal with you: pain relief, more strength or long term management.</p></div>
+      <div class="step reveal"><div class="num title-3">3</div><h3 class="heading-6">Treatment and home advice</h3><p class="body-6 muted">Manual therapy and modalities in the clinic, plus exercises, posture and desk advice, bracing tips and help getting back to work.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE -->
+<section class="tagline" aria-label="Our approach">
+  <div class="wrap">
+    <p class="heading-2" id="tag">Every body is different.<br>So every plan starts with what you want to get back to.</p>
+  </div>
+</section>
+
+<!-- ONE ROOF -->
+<section class="section">
+  <div class="wrap roof">
+    <div class="reveal">
+      <span class="eyebrow caption-3">Apex Sky Medical Center</span>
+      <h2 class="heading-3">Your physio is down the hall from your doctor</h2>
+      <p class="body-3 muted" style="margin-top:16px">The clinic sits inside Apex Sky Medical Center, which also has a family medical clinic, a pharmacy, optometry and a laboratory. One trip can cover a lot.</p>
+      <div class="callout">
+        <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24zm-8 56a8 8 0 0 1 16 0v56a8 8 0 0 1-16 0zm8 104a12 12 0 1 1 12-12 12 12 0 0 1-12 12z"/></svg>
+        <p class="body-6"><strong>Seeing the psychologist after a car accident?</strong> Get a doctor's note before you book your MVA assessment. The psychologist sends it to your insurance company for approval.</p>
+      </div>
+    </div>
+    <div class="roof-list">
+      <div class="roof-item reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 40H40a16 16 0 0 0-16 16v144a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16zm-56 96h-24v24a8 8 0 0 1-16 0v-24H96a8 8 0 0 1 0-16h24V96a8 8 0 0 1 16 0v24h24a8 8 0 0 1 0 16z"/></svg></div><h3 class="title-2">Medical clinic</h3><p class="body-6 muted">Family practice and walk in care.</p></div>
+      <div class="roof-item reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216.1 39.9a56.1 56.1 0 0 0-79.2 0L39.9 136.9a56 56 0 0 0 79.2 79.2l97-97a56.1 56.1 0 0 0 0-79.2zm-11.3 67.9L160 152.7 103.3 96l44.9-44.9a40 40 0 0 1 56.6 56.6z"/></svg></div><h3 class="title-2">Pharmacy</h3><p class="body-6 muted">Fill a prescription on the way out.</p></div>
+      <div class="roof-item reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M247.3 124.8c-.3-.8-8.8-19.6-27.6-38.5C194.6 61.3 162.9 48 128 48S61.4 61.3 36.3 86.3C17.5 105.2 9 124 8.7 124.8a8 8 0 0 0 0 6.5c.3.7 8.8 19.5 27.6 38.4C61.4 194.7 93.1 208 128 208s66.6-13.3 91.7-38.3c18.8-18.9 27.3-37.7 27.6-38.4a8 8 0 0 0 0-6.5zM128 168a40 40 0 1 1 40-40 40 40 0 0 1-40 40z"/></svg></div><h3 class="title-2">Optometry</h3><p class="body-6 muted">Eye exams in the same building.</p></div>
+      <div class="roof-item reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.7 197.3 160 90.7V40h8a8 8 0 0 0 0-16H88a8 8 0 0 0 0 16h8v50.7L34.3 197.3A16 16 0 0 0 48 221.3h160a16 16 0 0 0 13.7-24zM112 92.9V40h32v52.9a8 8 0 0 0 1.1 4L172.9 144H83.1l27.8-47.1a8 8 0 0 0 1.1-4z"/></svg></div><h3 class="title-2">Laboratory</h3><p class="body-6 muted">Lab services on site.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="section" id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow caption-3">Hours and location</span>
+      <h2 class="heading-3">Find us in Skyview, off Country Hills Blvd NE</h2>
+    </div>
+    <div class="visit">
+      <div class="panel-card reveal">
+        <h3 class="heading-6">Opening hours</h3>
+        <ul class="hours body-3" id="hoursList">
+          <li data-d="1"><span>Monday</span><span>9:00 am to 8:00 pm</span></li>
+          <li data-d="2"><span>Tuesday</span><span>9:00 am to 8:00 pm</span></li>
+          <li data-d="3"><span>Wednesday</span><span>9:00 am to 8:00 pm</span></li>
+          <li data-d="4"><span>Thursday</span><span>9:00 am to 8:00 pm</span></li>
+          <li data-d="5"><span>Friday</span><span>9:00 am to 8:00 pm</span></li>
+          <li data-d="6"><span>Saturday</span><span>9:00 am to 2:00 pm</span></li>
+          <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+      <div class="panel-card reveal">
+        <h3 class="heading-6">Get in touch</h3>
+        <div class="contact-rows">
+          <a class="contact-row" href="tel:+15873278800"><div class="icon"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.5l-47.1-21.1a16 16 0 0 0-15.2 1.4 8.6 8.6 0 0 0-.8.6l-24.6 21a76.5 76.5 0 0 1-35.1-34.8l21-25a7 7 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1L101.5 37.6A16 16 0 0 0 84.9 28 56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 56-48.9 16 16 0 0 0-5.6-12.6z"/></svg></div><div><span class="title-3">587 327 8800</span><span class="body-6 muted">Call to book or ask a question</span></div></a>
+          <a class="contact-row" href="mailto:skyviewphysio@outlook.com"><div class="icon"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.6 16L128 133.2 52.6 64zM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2V192z"/></svg></div><div><span class="title-3">skyviewphysio@outlook.com</span><span class="body-6 muted">Questions about orthotics, stockings or discounts</span></div></a>
+          <a class="contact-row" href="https://www.google.com/maps/search/?api=1&amp;query=6004+Country+Hills+Blvd+NE+Calgary+AB+T3N+1T8" target="_blank" rel="noopener"><div class="icon"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg></div><div><span class="title-3">#1410, 6004 Country Hills Blvd NE</span><span class="body-6 muted">Calgary, AB T3N 1T8 · inside Apex Sky Medical Center · open in Maps</span></div></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow caption-3">FAQ</span>
+      <h2 class="heading-3">Questions people ask before booking</h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary class="title-2">How do I book an appointment?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Call 587 327 8800 during opening hours, or email skyviewphysio@outlook.com and the clinic will get back to you.</p></details>
+      <details><summary class="title-2">Can I come in the evening?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Yes. The clinic is open Monday to Friday from 9 am to 8 pm and Saturday from 9 am to 2 pm. It is closed on Sunday.</p></details>
+      <details><summary class="title-2">Do you work with my insurance?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">The clinic works with major insurance companies. Call with your plan details and the front desk can tell you what applies.</p></details>
+      <details><summary class="title-2">Do you treat car accident and work injuries?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Yes. Motor vehicle injuries and work related injuries are both on the list of what the clinic treats.</p></details>
+      <details><summary class="title-2">I was in a car accident and want to see the psychologist. What do I need?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Get a doctor's note before you book the MVA assessment. The psychologist submits it to your insurance company for approval, and the assessment happens before counselling starts.</p></details>
+      <details><summary class="title-2">What happens at the first visit?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">An assessment: your pain history, a physical exam with a postural scan, and tests for mobility and strength. Then you agree on a treatment plan together.</p></details>
+      <details><summary class="title-2">Can I get orthotics or compression stockings here?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Yes. The clinic fits custom orthotic inserts and offers compression stockings. Email or call with questions.</p></details>
+      <details><summary class="title-2">Is there a discount for seniors?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">The clinic offers senior discounts. Ask the front desk what you qualify for when you book.</p></details>
+      <details><summary class="title-2">Where exactly is the clinic?<span class="plus" aria-hidden="true"></span></summary><p class="body-3">Unit #1410 at 6004 Country Hills Blvd NE, inside Apex Sky Medical Center in Skyview. Call 587 327 8800 if you need directions on the day.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2 class="heading-3">Book your assessment<br>this week</h2>
+      <p class="body-3 muted">Weekday appointments until 8 pm in Skyview, NE Calgary.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+15873278800">Call 587 327 8800 to book</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:skyviewphysio@outlook.com?subject=Appointment%20question">Email the clinic</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <span class="title-3" style="color:var(--navy)">Apex Sky Physiotherapy</span>
+      <p class="body-6" style="margin-top:8px">#1410, 6004 Country Hills Blvd NE, Calgary, AB T3N 1T8<br>587 327 8800 · <a href="mailto:skyviewphysio@outlook.com">skyviewphysio@outlook.com</a></p>
+    </div>
+    <p class="caption-5 faint" style="max-width:520px">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official Apex Sky Physiotherapy website. Facts are taken from the clinic's public pages; the official site is <a href="https://skyviewphysio.ca/" rel="noopener">skyviewphysio.ca</a>.</p>
+  </div>
+</footer>
+
+<nav class="actionbar caption-4" aria-label="Quick actions">
+  <a href="tel:+15873278800"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.5l-47.1-21.1a16 16 0 0 0-15.2 1.4 8.6 8.6 0 0 0-.8.6l-24.6 21a76.5 76.5 0 0 1-35.1-34.8l21-25a7 7 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1L101.5 37.6A16 16 0 0 0 84.9 28 56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 56-48.9 16 16 0 0 0-5.6-12.6z"/></svg>Call</a>
+  <a href="mailto:skyviewphysio@outlook.com"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.6 16L128 133.2 52.6 64zM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2V192z"/></svg>Email</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=6004+Country+Hills+Blvd+NE+Calgary+AB+T3N+1T8" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg>Directions</a>
+</nav>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // menu
+  var btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  function setMenu(open){
+    document.body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',!open);
+    panel.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});
+  }
+  btn.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'));});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+
+  // reveals
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else { els.forEach(function(el){el.classList.add('in');}); }
+
+  // active nav
+  var links=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+    ['services','conditions','how','visit','faq'].forEach(function(id){var s=document.getElementById(id); if(s) so.observe(s);});
+  }
+
+  // Calgary time + live hours
+  function calgaryNow(){
+    try{
+      var p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Edmonton',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+      var o={}; p.forEach(function(x){o[x.type]=x.value;});
+      var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      return {d:map[o.weekday], m:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
+    }catch(e){var n=new Date();return {d:n.getDay(),m:n.getHours()*60+n.getMinutes()};}
+  }
+  var hrs={0:null,1:[540,1200],2:[540,1200],3:[540,1200],4:[540,1200],5:[540,1200],6:[540,840]};
+  var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'pm':'am';h=h%12||12;return h+(mm?':'+(mm<10?'0':'')+mm:'')+' '+ap;}
+  function nextOpen(d,m){for(var i=0;i<8;i++){var dd=(d+i)%7,h=hrs[dd];if(h&&(i>0||m<h[0]))return (i===0?'today':(i===1?'tomorrow':names[dd]))+' at '+fmt(h[0]);}return '';}
+  var now=calgaryNow(), h=hrs[now.d], live=document.getElementById('live'), lt=document.getElementById('liveText');
+  if(h && now.m>=h[0] && now.m<h[1]){ lt.textContent='Open now · until '+fmt(h[1]); }
+  else { live.classList.add('closed'); lt.textContent='Closed now · opens '+nextOpen(now.d,now.m); }
+  document.querySelectorAll('#rows .row').forEach(function(r){ if(r.getAttribute('data-days').split(',').indexOf(String(now.d))>-1) r.classList.add('today'); });
+  document.querySelectorAll('#hoursList li').forEach(function(li){ if(li.getAttribute('data-d')===String(now.d)){ li.classList.add('today'); li.setAttribute('aria-current','date'); li.setAttribute('title','Today'); } });
+
+  // conditions picker
+  var data={
+    mva:['Car accident injury','Motor vehicle injuries are on the clinic\'s treatment list. Start with a physiotherapy assessment. If the accident left you anxious or low, psychology can help too (bring a doctor\'s note for the MVA assessment).',['Physiotherapy','Massage therapy','Psychology']],
+    work:['Work injury','Work related injuries are treated here. Care can include exercise programs, ergonomic advice and help planning your return to work.',['Physiotherapy','Massage therapy']],
+    back:['Low back pain','Low back pain is on the clinic\'s treatment list. Expect a postural scan, mobility tests and a plan of manual therapy and exercise.',['Physiotherapy','Chiropractic','Acupuncture']],
+    sport:['Sports injury','Sports injuries get a full assessment, then treatment and a plan to keep you training. Sports massage can be added to your program.',['Physiotherapy','Sports massage','Acupuncture']],
+    sprain:['Sprain or strain','Sprains and strains are treated with manual therapy, modalities like ultrasound and a home exercise plan.',['Physiotherapy','Massage therapy']],
+    post:['After surgery or a fracture','Post operative and post fracture rehab is on the clinic\'s list. The plan focuses on strength and getting your movement back.',['Physiotherapy']],
+    head:['Headaches','Mechanical headaches are treated with physiotherapy, and acupuncture is also used for headaches.',['Physiotherapy','Acupuncture','Massage therapy']],
+    tmj:['Jaw pain (TMJ)','TMJ problems are treated here. Physiotherapy covers the whole body, from the jaw down to the feet.',['Physiotherapy']],
+    vertigo:['Vertigo','Vertigo is on the physiotherapy list, and acupuncture is also used for vertigo, nausea and tinnitus.',['Physiotherapy','Acupuncture']],
+    arth:['Arthritis or tendonitis','Arthritis and tendonitis are treated with physiotherapy. Shockwave and traction therapy are also offered.',['Physiotherapy','Shockwave therapy','Acupuncture']],
+    pelvic:['Pelvic health','Pelvic health issues are on the physiotherapy list. Call to ask about booking.',['Physiotherapy']],
+    feet:['Foot and heel pain','Custom fit orthotic inserts help with plantar fasciitis, arch support and flat feet, alongside physiotherapy.',['Custom orthotics','Physiotherapy']],
+    swell:['Swelling in the legs','Compression stockings are offered for edema, phlebitis and thrombosis. Acupuncture is also used for edema.',['Compression stockings','Acupuncture']],
+    stress:['Stress, anxiety or low mood','Psychologists see children, youth, young adults and adults, using CBT, solution focused counselling and trauma informed care.',['Psychology']]
+  };
+  var pills=document.querySelectorAll('.pill');
+  function show(k){
+    var d=data[k]; if(!d) return;
+    document.getElementById('ansTitle').textContent=d[0];
+    document.getElementById('ansText').textContent=d[1];
+    var t=document.getElementById('ansTags'); t.innerHTML='';
+    d[2].forEach(function(s){var sp=document.createElement('span');sp.className='tag';sp.textContent=s;t.appendChild(sp);});
+    pills.forEach(function(p){p.setAttribute('aria-pressed',p.getAttribute('data-k')===k?'true':'false');});
+  }
+  pills.forEach(function(p){p.addEventListener('click',function(){show(p.getAttribute('data-k'));});});
+  show('mva');
+
+  // tagline word reveal
+  var tag=document.getElementById('tag');
+  var hl=['every','plan','get','back'];
+  var html=[]; tag.innerHTML.split(/<br>/).forEach(function(line,li){
+    line.split(' ').forEach(function(w){ if(!w) return; var clean=w.replace(/[^a-z]/gi,'').toLowerCase(); html.push('<span class="w'+(li===1&&hl.indexOf(clean)>-1?' hl':'')+'">'+w+'</span> '); });
+    if(li===0) html.push('<br>');
+  });
+  tag.innerHTML=html.join('');
+  var words=tag.querySelectorAll('.w');
+  if(reduce || !('IntersectionObserver' in window)){ words.forEach(function(w){w.classList.add('on');}); }
+  else {
+    var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');wo.unobserve(e.target);}});},{rootMargin:'0px 0px -35% 0px'});
+    words.forEach(function(w){wo.observe(w);});
+  }
+})();
+</script>
+</body>
+</html>
