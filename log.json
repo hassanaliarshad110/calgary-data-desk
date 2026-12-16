@@ -12788,5 +12788,109 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1910: Alberta approved a railway to Chestermere Lake. It was never finished",
+  "topic_used": "Edmonton Daily Bulletin, Fri Dec 16, 1910, p. 1, 'LIEUT GOV. BULYEA PROROGUES HOUSE' (Fifty-Seven Bills Are Assented to): Bill No. 61, An Act to incorporate Chestermere and Calgary Suburban Railway Company. Background: Bill 61 s. 4 route from Calgary easterly to Chestermere Lake (Legislative Assembly of Alberta); Edmonton Capital Dec 16-17, 1910 confirms assent; Chestermere Lake an irrigation reservoir (City of Chestermere; Chestermere Historical Foundation); local historians: part of the grade built, line never finished (Airdrie City View quoting Eileen McElroy; Kay Clarke talk notes 2017). Today beat: Chestermere a city since Jan 1, 2015, next to Calgary.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily), Vol. VIII Number 137",
+  "page": 1,
+  "year": 1910,
+  "issue_date": "1910-12-16",
+  "archive_id": "EDH_1910121601",
+  "scan_shown": "real page-1 image crops only: nameplate + date line 'EDMONTON, ALBERTA, FRIDAY, DECEMBER 16, 1910.' (price and issue number outside the crop); the 'PROROGUES HOUSE' headline, deck and first paragraph (own column); Bills 60-62 of the assented list. The trapped-miners box, an accident item, the Winnipeg strike and the Puffer/Bennett item are outside every crop.",
+  "central_figure": "Bill No. 61 (Chestermere and Calgary Suburban Railway Company), never finished",
+  "sources": [
+   "https://archive.org/details/EDH_1910121601",
+   "https://archive.org/metadata/EDH_1910121601",
+   "https://archive.org/download/EDH_1910121601/page/n0.jpg",
+   "https://archive.org/download/EDH_1910121601/EDH_1910121601_djvu.txt",
+   "https://archive.org/details/EDC_1910121701",
+   "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_2/session_2/19101110_bill-061.pdf",
+   "https://home.cc.umanitoba.ca/~wyatt/alltime/paper-railways.html",
+   "https://www.airdriecityview.com/rocky-view-news/chestermere-historical-foundation-to-host-transportation-focused-presentation-on-aug-1-7304797",
+   "https://chestermerehistoricalfoundation.org/wp-content/uploads/2020/11/Talk-Chestermere-Station-Kay-Clarke-notes-Feb-2017.pdf",
+   "https://www.theanchor.ca/2012/we-are-a-railway-town/",
+   "https://thecityofchestermere.ca/cityhall/history/",
+   "https://en.wikipedia.org/wiki/Chestermere",
+   "https://en.wikipedia.org/wiki/Chestermere_Lake",
+   "https://www.airdrietoday.com/local-news/chestermere-graduates-from-town-to-city-in-2015-1413451",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "package": "packages/2026-12-16-HISTORY-1910-chestermere-railway.md",
+  "production": "production/2026-12-16-HISTORY-1910-chestermere-railway/",
+  "identity": "storyteller (sepia film, torn clippings, highlighted scan, drawn schematic map Calgary to Chestermere Lake with a planned line that stops short, rail car, today map)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-16-HISTORY.md",
+   "note": "R1 NOT APPROVED (audits/2026-12-16-HISTORY-round1.md): 'fifty-seven bills' stated as fact while the Edmonton Capital counted 55 (count dropped), 'meant to bring picnickers' unattributed (cut). R2 NOT APPROVED (round2.md): 'just east of the city' overstated (now 'east of the city', cited to Bill 61 s. 4); crop boxes in the package corrected. R3 APPROVED; advisories applied (header text fixes)."
+  },
+  "stories_dropped": [
+   "1902, 1904, 1906, 1909, 1911, 1913, 1916: years used in the last 7 days",
+   "1900 Edmonton Bulletin Dec 17 (Dec 16 a Sunday): Calgary only in ads and personal notes",
+   "1901 Dec 16: Calgary contingent for the South African war (war); curling; Calgary Weekly Herald Dec 19 not this date",
+   "1903 Dec 16: a Calgary manhunt (crime)",
+   "1905 Dec 16: Calgary Colonization Co. stone building with seed sample room (thin: backup 3); sugar-tariff hearing (not a Calgary story)",
+   "1907 Dec 16: labour convention candidates (politics); bonds at 87 (abstract); skating races in Edmonton; immigration agent interview beside fire items",
+   "1908 Dec 16: Toronto Globe / Calgary News quotes on Calgary rushing to lay street car tracks in mid-December (streetcar topic: Nov 19 flagship within 30 days on Facebook, 0d rule 3)",
+   "1910 Dec 16 same list: Bill 56 Mount Royal College and Bill 48 Calgary College (Dec 1 HISTORY subject: repeat); Edmonton Capital Dec 16: Calgary street railway heaters (streetcar topic)",
+   "1912 Dec 16: coroner's verdict (excluded); boxing",
+   "1914-1915 Dec 16: wartime items, bonds, poultry show (thin)",
+   "1918 Dec 16: liquor seizure (crime), influenza quarantine",
+   "1919 Dec 16: runaway Calgary street car crash with a death (tragedy)",
+   "1920 Dec 16: Calgary mayoralty result (mayor topic ran Dec 8)"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin, Dec 16, 1910, p. 1: Bill 58 incorporating the Calgary Golf and Country Club",
+   "Same list: Bill 42 incorporating the Calgary Young Women's Christian Association",
+   "Daily Edmonton Bulletin, Dec 16, 1905: the Calgary Colonization Co.'s stone building and seed sample room"
+  ],
+  "length_s": 40.4,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-HISTORY-1910-chestermere-railway/calgary-on-this-day-2026-12-16.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-HISTORY-1910-chestermere-railway/calgary-on-this-day-2026-12-16-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-16-HISTORY-1910-chestermere-railway/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-16-HISTORY-1910-chestermere-railway/final_sheet.jpg",
+   "loudness": "-14.1 LUFS, peak -4.6 dBFS",
+   "size_mb": 5.4,
+   "asr": "mean 0.99, 7 lines, no check lines (line 1 scored 0.94 only because 'a hundred and sixteen' was transcribed as digits); 'Chestermere' heard correctly in every line (phonemes tʃˈɛstɚmˌɪɹ); pauses_closed [1, 2, 3], re-measured with silencedetect: only the comma pauses remain (line 0 after 'nineteen ten,', line 1 after 'today,')",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 471164120,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4222361967630698436",
+    "providers": [
+     "instagram-reel",
+     "facebook-reel"
+    ],
+    "publish_at": "2026-12-16T11:00",
+    "first_comment": "🔗 Explore Calgary's places and their stories: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+    "thumbnail": "set (videoThumbnailUrl accepted)",
+    "status": "PENDING"
+   }
+  ],
+  "publish_at": "2026-12-16T11:00",
+  "status": "scheduled"
  }
 ]

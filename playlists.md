@@ -148,6 +148,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-16 · On this day in Calgary, 1910: Alberta approved a railway to Chestermere Lake. It was never finished · (scheduled, not published yet: 11:00, Metricool 471164120)
 - [ ] 2026-12-14 · On this day in Calgary, 1909: one train station for three railways? · (scheduled, not published yet: 11:00, Metricool 467701022)
 - [ ] 2026-12-15 · On this day in Calgary, 1906: a paper said the railway hadn't bought the Alberta Hotel · Facebook: [reel](https://facebook.com/reel/1044606691246083) · Instagram: [reel](https://www.instagram.com/reel/Dg-hinKzHqT/)
 - [ ] 2026-12-11 · On this day in Calgary, 1902: Calgary was getting rid of American silver dollars · Facebook: [reel](https://facebook.com/reel/1015105907824551)

@@ -1,0 +1,285 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    1,
+    2,
+    3
+   ],
+   "mean_acc": 0.992
+  }
+ },
+ "lexicon_entries": 99,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen ten, Alberta approved a railway company to link Calgary and Chestermere Lake.",
+    "said": "On this day in nineteen ten, Alberta approved a railway company to link Calgary and Chestermere Lake.",
+    "heard": "On this day in 1910, Alberta approved a railway company to link Calgary and Chestermere Lake.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.677,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and sixteen years ago today, an Edmonton paper listed the bills that had just become law.",
+    "said": "A hundred and sixteen years ago today, an Edmuntn paper listed the bills that had just become law.",
+    "heard": "116 years ago today, an Edmonton paper listed the bills that had just become law.",
+    "acc": 0.944,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.856,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "paper",
+      "before": "listed",
+      "at": 4.31,
+      "was": 0.18,
+      "words": [
+       [
+        "paper",
+        3.64,
+        4.16
+       ],
+       [
+        "listed",
+        4.16,
+        4.72
+       ],
+       [
+        "the",
+        4.72,
+        4.98
+       ],
+       [
+        "bills",
+        4.98,
+        5.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Bill sixty-one created the Chestermere and Calgary Suburban Railway Company.",
+    "said": "Bill sixty-one created the Chestermere and Calgary Suburban Railway Company.",
+    "heard": "Bill 61 created the Chestermere and Calgary Suburban Railway Company.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.205,
+    "input_lufs": -23.1,
+    "flow_fixed": [
+     {
+      "after": "one",
+      "before": "created",
+      "at": 1.32,
+      "was": 0.3,
+      "words": [
+       [
+        "one",
+        0.32,
+        1.14
+       ],
+       [
+        "created",
+        1.14,
+        1.96
+       ],
+       [
+        "the",
+        1.96,
+        2.2
+       ],
+       [
+        "chestermere",
+        2.2,
+        2.9
+       ]
+      ]
+     },
+     {
+      "after": "chestermere",
+      "before": "and",
+      "at": 2.96,
+      "was": 0.29,
+      "words": [
+       [
+        "chestermere",
+        2.2,
+        2.9
+       ],
+       [
+        "and",
+        2.9,
+        3.38
+       ],
+       [
+        "calgary",
+        3.38,
+        3.86
+       ],
+       [
+        "suburban",
+        3.86,
+        4.56
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Chestermere Lake was an irrigation reservoir east of the city.",
+    "said": "Chestermere Lake was an irrigation reservoir east of the city.",
+    "heard": "Chestermere Lake was an irrigation reservoir east of the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.049,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "lake",
+      "before": "was",
+      "at": 1.06,
+      "was": 0.32,
+      "words": [
+       [
+        "lake",
+        0.64,
+        0.96
+       ],
+       [
+        "was",
+        0.96,
+        1.5
+       ],
+       [
+        "an",
+        1.5,
+        1.72
+       ],
+       [
+        "irrigation",
+        1.72,
+        2.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Local historians say part of the rail bed was built, but the line was never finished.",
+    "said": "Local historians say part of the rail bed was built, but the line was never finished.",
+    "heard": "Local historians say part of the rail bed was built, but the line was never finished.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.931,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, Chestermere is a city of its own, right next to Calgary.",
+    "said": "Today, Chestermere is a city of its own, right next to Calgary.",
+    "heard": "Today, Chestermere is a city of its own, right next to Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.437,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Would you take a train to Chestermere Lake? Yes or no?",
+    "said": "Would you take a train to Chestermere Lake? Yes or no?",
+    "heard": "Would you take a train to Chestermere Lake? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.304,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
