@@ -1889,3 +1889,56 @@ export function haramZone({ r = 200, kL = 1.8, color = '255,214,130', seed = 67 
   g.userData.ring = ring; g.userData.k = v => { v = clamp(v); m.material.opacity = .85 * v; ring.material.opacity = .9 * v; pil.material.opacity = .55 * v; };
   return g;
 }
+
+// ---------- ep68 (Allama al-Hilli at the Ilkhan's court) ----------
+// mintCoin: one large struck coin (original design, NOT a copy of any real coin): gold disc with a raised rim, beaded border, two rings of
+// abstract pseudo-script round a central cartouche of abstract script. Faces ±z (both sides the same). userData.reveal(u) lights the script
+// gold (emissive) and a glint; userData.spin(a) sets its rotation about y. Use with coins() raining behind it: "coins struck in the names of...".
+export function mintCoin({ r = 1, th = .1, seed = 68 } = {}) {
+  const R = rng(seed);
+  const face = canvasTex(1024, 1024, (c, W, H) => {
+    const cx = W / 2, cy = H / 2; const gr = c.createRadialGradient(cx, cy, 40, cx, cy, W / 2); gr.addColorStop(0, '#f2cc6a'); gr.addColorStop(1, '#b8862e'); c.fillStyle = gr; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 1600; i++) { c.fillStyle = `rgba(90,60,10,${R() * .12})`; c.fillRect(R() * W, R() * H, 2 + R() * 3, 2 + R() * 3); }
+    c.strokeStyle = '#7a5410'; c.lineWidth = 14; c.beginPath(); c.arc(cx, cy, W * .47, 0, 7); c.stroke();
+    for (let k = 0; k < 90; k++) { const a = k / 90 * Math.PI * 2; c.fillStyle = '#8a6418'; c.beginPath(); c.arc(cx + Math.cos(a) * W * .44, cy + Math.sin(a) * W * .44, 7, 0, 7); c.fill(); }
+    [.4, .29, .2].forEach(f => { c.lineWidth = 6; c.beginPath(); c.arc(cx, cy, W * f, 0, 7); c.stroke(); });
+    const glyphRing = (r0, n, sz) => { for (let k = 0; k < n; k++) { const a = k / n * Math.PI * 2; c.save(); c.translate(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); c.rotate(a + Math.PI / 2);
+      c.strokeStyle = '#6a4608'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); const w = sz * (.6 + R() * .8); c.moveTo(-w / 2, 0); c.quadraticCurveTo(0, sz * (R() - .5) * .8, w / 2, 0);
+      if (R() < .5) { c.moveTo(-w * .2, 0); c.lineTo(-w * .2, -sz * (.4 + R() * .5)); } if (R() < .35) { c.moveTo(w * .3, -sz * .1); c.arc(w * .3, -sz * .25, sz * .12, 0, 7); } c.stroke(); c.restore(); } };
+    glyphRing(W * .345, 34, 46); glyphRing(W * .245, 22, 40);
+    for (let row = -2; row <= 2; row++) { const y = cy + row * 36; const half = Math.sqrt(Math.max(0, (W * .17) ** 2 - (row * 36) ** 2)); let x = cx - half + 10;
+      while (x < cx + half - 20) { const w = 18 + R() * 40; c.strokeStyle = '#6a4608'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + w / 2, y + (R() - .5) * 18, x + w, y);
+        if (R() < .45) { c.moveTo(x + w * .8, y); c.lineTo(x + w * .8, y - 22 - R() * 14); } c.stroke(); x += w + 10; } }
+  });
+  const emis = canvasTex(1024, 1024, (c, W, H) => { c.drawImage(face.image, 0, 0); const d = c.getImageData(0, 0, W, H); const p = d.data;
+    for (let i = 0; i < p.length; i += 4) { const dark = p[i] < 140 ? 1 : 0; p[i] = 255 * dark; p[i + 1] = 200 * dark; p[i + 2] = 90 * dark; } c.putImageData(d, 0, 0); });
+  const fm = new THREE.MeshStandardMaterial({ map: face, metalness: .85, roughness: .32, emissive: '#ffffff', emissiveMap: emis, emissiveIntensity: 0, bumpMap: face, bumpScale: 2 });
+  const sm = new THREE.MeshStandardMaterial({ color: '#c99a40', metalness: 1, roughness: .3, emissive: '#3a2400', emissiveIntensity: .3 });
+  const g = new THREE.Group(); const body = new THREE.Group(); g.add(body);
+  const edge = new THREE.Mesh(new THREE.CylinderGeometry(r, r, th, 96, 1, true), sm); edge.rotation.x = Math.PI / 2; body.add(edge);
+  [1, -1].forEach(s => { const f = new THREE.Mesh(new THREE.CircleGeometry(r, 96), fm); f.position.z = s * th / 2; if (s < 0) f.rotation.y = Math.PI; body.add(f);
+    const rim = new THREE.Mesh(new THREE.TorusGeometry(r * .985, th * .28, 10, 96), sm); rim.position.z = s * th / 2; body.add(rim); });
+  const glint = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,246,214,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 }));
+  glint.scale.set(r * .9, r * .9, 1); glint.position.set(r * .45, r * .45, th); g.add(glint);
+  g.userData.reveal = u => { u = clamp(u); fm.emissiveIntensity = .9 * u; glint.material.opacity = .8 * u; };
+  g.userData.spin = a => { body.rotation.y = a; };
+  return g;
+}
+// tugStandard: a steppe-style standard (original): tall pole, gilt finial with a crescent-and-trident form, a ring of hanging dark horsehair
+// tassels below it and a small cloth pennant; userData.update(t) sways the tassels. Courts and camps of the Ilkhans (generic, no symbols).
+export function tugStandard({ h = 7, col = '#1a1410', pennant = '#5a1418', seed = 68 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const pole = new THREE.Mesh(new THREE.CylinderGeometry(.06, .08, h, 8), MAT.wood()); pole.position.y = h / 2; g.add(pole);
+  const gold = MAT.gold(); const ball = new THREE.Mesh(new THREE.SphereGeometry(.16, 12, 10), gold); ball.position.y = h + .1; g.add(ball);
+  const tri = new THREE.Group(); tri.position.y = h + .2; g.add(tri);
+  [-1, 0, 1].forEach(k => { const p = new THREE.Mesh(new THREE.ConeGeometry(.06, k ? .45 : .7, 6), gold); p.position.set(k * .18, k ? .22 : .35, 0); tri.add(p); });
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(.5, .05, .05), gold); tri.add(bar);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(.2, .04, 6, 16), gold); ring.rotation.x = Math.PI / 2; ring.position.y = h - .2; g.add(ring);
+  const hm = new THREE.MeshStandardMaterial({ color: col, roughness: 1 }); const tass = [];
+  for (let k = 0; k < 18; k++) { const a = k / 18 * Math.PI * 2; const len = 1.2 + R() * .5; const t = new THREE.Mesh(new THREE.ConeGeometry(.08, len, 5).translate(0, -len / 2, 0), hm);
+    const piv = new THREE.Group(); piv.position.set(Math.cos(a) * .2, h - .2, Math.sin(a) * .2); piv.add(t); g.add(piv); tass.push({ piv, a, ph: R() * 6 }); }
+  const pg = new THREE.PlaneGeometry(.9, .45, 8, 2).translate(.45, 0, 0); const base = pg.attributes.position.array.slice();
+  const pen = new THREE.Mesh(pg, new THREE.MeshStandardMaterial({ color: pennant, roughness: .9, side: THREE.DoubleSide })); pen.position.y = h - 1.9; g.add(pen);
+  g.userData.update = t => { tass.forEach(o => { o.piv.rotation.set(Math.sin(t * 1.7 + o.ph) * .08 + Math.sin(o.a) * .12, 0, Math.cos(o.a) * -.12 + Math.cos(t * 1.3 + o.ph) * .06); });
+    const a = pg.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const x = base[i]; a[i + 2] = Math.sin(x * 5 - t * 5) * .08 * x; } pg.attributes.position.needsUpdate = true; };
+  return g;
+}
