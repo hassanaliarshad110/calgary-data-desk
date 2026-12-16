@@ -13119,10 +13119,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-16T15:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "24 h window around 15:00 Dec 16: Dec 15 17:30 and 19:45, Dec 16 09:30 and 10:00, Dec 17 10:00, + this; with today's 18:30 and 19:45 slots = 8 (<= 8)"
+    "youtube_count_note": "24 h window around 15:00 Dec 16: Dec 15 17:30 and 19:45, Dec 16 09:30 and 10:00, Dec 17 10:00, + this; with today's 18:30 and 19:45 slots = 8 (<= 8)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhBhkqtsPPv/",
+     "youtube": "https://www.youtube.com/shorts/kuaTZKQ11QA"
+    },
+    "confirmed": "confirmed 2026-12-16 (PM run)"
    }
   ]
  },
@@ -13239,5 +13244,81 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Long before the ski jumps, these slopes were a bison trap (Paskapoo Slopes, Canada Olympic Park)",
+  "topic_used": "City of Calgary archaeology booklet: the slopes east (Paskapoo) and west (Valley Ridge) of Canada Olympic Park hold a significant concentration of pre-contact sites, mostly large bison killsites with processing camps; hunters built corrals or traps used through winter/spring seasons; some ravine killsites older than 7,000 years, most within the last 3,000.",
+  "changed_from_calendar": null,
+  "repeat_check": "No Paskapoo or Canada Olympic Park fun fact in log.json; COP last appeared in the Nov 29 Olympics flagship (17 days ago, Games angle); Fish Creek bison pounds (Nov 16) is a different park; today's other posts: Ogden Origins, 1910 Chestermere railway, transit fares, late sunrise.",
+  "facebook_topic_test": "PASS: landmark most Calgarians know (Canada Olympic Park and its slopes) + one plain twist",
+  "central_figure": "some sites more than 7,000 years old (City of Calgary, Archaeology and Calgary Parks, p. 40)",
+  "sources": [
+   "https://www.calgary.ca/content/dam/www/csps/parks/documents/history/archaeology-and-calgary-parks.pdf",
+   "https://calgaryheritage.org/wp/paskapoo-slopes-our-winter-playground/",
+   "https://calgaryguardian.com/?p=153"
+  ],
+  "link": "https://calgaryinsight.ca/visit/explore/ (checked 200 this run)",
+  "length_s": 20.41,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-PM/paskapoo-bison-trap.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-PM/paskapoo-bison-trap-thumb.jpg",
+  "package": "packages/2026-12-16-PM-paskapoo-bison-trap.md",
+  "identity": "Data Explainer lead (kinetic hook at frame 0, stamps, chips, 7,000+ counter on a timeline) + Civic real map (city-to-Canada Olympic Park dive, park polygon lit, Paskapoo east / Valley Ridge west slopes pulse, OSM/City data credited) + Storyteller drawn plates (dusk hillside with ski-jump towers and a bison herd; top-down winter corral)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-16-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.982,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "names_heard": "Canada Olympic Park heard correctly; line 3 'seven thousand' transcribed as digits (not an error)"
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: dusk hillside with ski-jump towers pushing in, hook 'BEFORE THE SKI JUMPS…' (128 px) on screen at frame 0, bison herd entering from 0.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "13-frame contact sheet: 6 scenes, captions = approved narration, labels/stamps above the caption band, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.6 LUFS; 20.4 s; 3.8 MB; thumbnail checked at 270 px",
+   "scores": "no 0s (hook, motion-explains, text size, safe areas/full frame, captions, sound, accuracy, ending all 2)"
+  },
+  "posted": [
+   {
+    "metricool_id": 472024599,
+    "uuid": "5754835190600846861",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5754835190600846861",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-16T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 472024622,
+    "uuid": "-1099626245321046404",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1099626245321046404",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-16T18:30 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "time_note": "18:30 slot kept: 90 min after the 17:00 Heroes post and 75 min before Right Now 19:45; YouTube 24-hour count 7 with this Short.",
+  "status": "done"
  }
 ]

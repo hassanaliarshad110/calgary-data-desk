@@ -91,6 +91,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-04 · This giant rock near Calgary came all the way from Jasper · YouTube: Short (scheduled Dec 6 14:00, not published yet) · Facebook: [reel](https://facebook.com/reel/4639826509621953) · Instagram: [reel](https://www.instagram.com/reel/Dgi_28UB_Nc/)
 - [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: [Short](https://www.youtube.com/shorts/WFk4T_uQmKQ)
 - [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · YouTube: [Short](https://www.youtube.com/shorts/84UCpoEuN5g) · Facebook: [reel](https://facebook.com/reel/1698924431640378) · Instagram: [reel](https://www.instagram.com/reel/DgoJecEBx8_/)
+- [ ] 2026-12-16 · The Slopes Beside Canada Olympic Park Were a Bison Trap Long Before the Ski Jumps · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 2026-12-16 18:30, Metricool 472024599 / 472024622)
 
 ## Calgary News Explained
 
@@ -116,7 +117,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-30 · Calgary's Water Restrictions Expected to Stay a Few More Days · YouTube: [Short](https://www.youtube.com/shorts/zuRop5xyCOQ) · Instagram: [reel](https://www.instagram.com/reel/DgYVH_mBgjr/) · Facebook: [reel](https://facebook.com/reel/29266082869725931)
 - [ ] 2026-12-02 · Calgary's Police and Fire Chiefs Make Their Case for More Money · YouTube: [Short](https://www.youtube.com/shorts/oTOmH1OqRZ4) · Facebook: [reel](https://facebook.com/reel/1170508132355555)
 - [ ] 2026-12-11 · Calgary Property Tax 2027: Budget Passes by One Vote · YouTube: [Short](https://www.youtube.com/shorts/ZS2k57Qm35I) · Instagram: [reel](https://www.instagram.com/reel/Dg0pmvABpt1/) · no Facebook (0d topic test)
-- [ ] 2026-12-16 · Calgary Transit Fares 2027: What Changes and When · (scheduled, not published yet: Instagram Reel + YouTube Short 2026-12-16 15:00, Metricool 471730491) · no Facebook (0d topic test)
+- [ ] 2026-12-16 · Calgary Transit Fares 2027: What Changes and When · YouTube: [Short](https://www.youtube.com/shorts/kuaTZKQ11QA) · Instagram: [reel](https://www.instagram.com/reel/DhBhkqtsPPv/) · no Facebook (0d topic test)
 
 ## Calgary Moments
 
