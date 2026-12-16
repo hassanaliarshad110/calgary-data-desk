@@ -1,12 +1,17 @@
 {
  "v": [
-  "On this day in nineteen ten, Alberta approved a railway company to link Calgary and Chestermere Lake.",
-  "A hundred and sixteen years ago today, an Edmonton paper listed the bills that had just become law.",
-  "Bill sixty-one created the Chestermere and Calgary Suburban Railway Company.",
-  "Chestermere Lake was an irrigation reservoir east of the city.",
-  "Local historians say part of the rail bed was built, but the line was never finished.",
-  "Today, Chestermere is a city of its own, right next to Calgary.",
-  "Would you take a train to Chestermere Lake? Yes or no?"
+  "Most bus and CTrain fares go up January first.",
+  "A single adult fare rises from four dollars to four dollars and fifteen cents.",
+  "The adult monthly pass goes from one hundred twenty-six dollars to one hundred thirty-one.",
+  "One fare will also give you two hours to transfer, up from ninety minutes.",
+  "Kids twelve and under still ride free.",
+  "The City says fare increases help keep pace with the rising cost of running transit.",
+  "Next, on March first, reserved park and ride parking goes from ninety-five dollars a month to one hundred thirty-nine, plus GST.",
+  "Will two-hour transfers change how you ride? Yes or no? Drop your thoughts below."
  ],
- "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
+ "_cfg": {
+  "speed": {
+   "v": 1.05
+  }
+ }
 }
