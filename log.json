@@ -13125,5 +13125,93 @@
     "youtube_count_note": "24 h window around 15:00 Dec 16: Dec 15 17:30 and 19:45, Dec 16 09:30 and 10:00, Dec 17 10:00, + this; with today's 18:30 and 19:45 slots = 8 (<= 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 5,
+  "category": "Calgary Right Now",
+  "title": "Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker | Calgary Right Now",
+  "topic": "Sunrise in Calgary on Wed Dec 16, 2026 was 9:34 local (UTC-6; ECCC, USNO, timeanddate); sunrise keeps getting later to about 9:40 around New Year's (USNO 9:40 Dec 28-Jan 1; timeanddate 9:39 Dec 26-Jan 4); the catch: the earliest sunsets (5:29 PM; USNO Dec 10-14, timeanddate Dec 8-16) have already passed; Monday Dec 21 is the solstice (USNO 14:50 local; timeanddate), the shortest day (timeanddate 7:54:19).",
+  "hook": "The sun didn't rise in Calgary until nine thirty-four this morning. (on screen: YOUR SUNRISE TODAY + 9:34 AM + WED DEC 16 · CALGARY)",
+  "why_this_story": "Kind 5 ('the catch' fact about daylight people feel this week; sun times, not a weather reading); last RIGHTNOW (Dec 15) was kind 3. No MOMENT posted today. No sunrise/sunset/solstice topic in the last 14 days (Dec 12 HISTORY was the 1916 daylight-saving vote, a different subject). Useful today: Calgary's first winter on UTC-6 makes 9:30+ sunrises.",
+  "candidates_considered": [
+   "Flames lost 4-3 in Buffalo Tue Dec 15 (score recaps fell flat per Dec 14 review; Flames used Dec 9 and Dec 12)",
+   "ECCC 'brief warm-up to end the week' (third warm-weather reel in a week; Dec 10, Dec 14)"
+  ],
+  "dropped": [],
+  "central_figure": "Sunrise 9:34 AM, Wed Dec 16, 2026, Calgary (UTC-6)",
+  "sources": [
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/21/20261216T210144.522Z_MSC_CitypageWeather_s0000047_en.xml",
+   "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-16&coords=51.046,-114.057&tz=-6",
+   "https://aa.usno.navy.mil/api/seasons?year=2026&tz=-6&dst=false",
+   "https://www.timeanddate.com/sun/canada/calgary?month=12&year=2026",
+   "https://www.timeanddate.com/sun/canada/calgary?month=1&year=2027"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "Sun times are fixed astronomical values (sunrise already past at 15:39); USNO arrays re-verified by round 3 at 21:31-21:34 UTC.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 8,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-16-RIGHTNOW.md",
+   "round1": "audits/2026-12-16-RIGHTNOW-round1.md (NOT APPROVED: /visit/ link shows 4:30 pm sunset)",
+   "round2": "audits/2026-12-16-RIGHTNOW-round2.md (APPROVED, no required fixes)",
+   "round3": "audits/2026-12-16-RIGHTNOW-round3.md (NOT APPROVED on non-factual sync/paperwork after two post-approval edits; all claims and all 92 chart values PASS); edits withdrawn, video conformed to the round-2 approved package"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 0.972,
+   "check_lines": [
+    1
+   ],
+   "check_note": "line 1 'nine forty' written by the listen-back model as '940' and scored as 'nine hundred and forty' (number normalisation, all three takes); input had words only, accepted as on Dec 12-14",
+   "pauses_closed": [
+    0
+   ],
+   "durs": [
+    3.496,
+    4.011,
+    1.195,
+    3.776,
+    3.093,
+    5.157
+   ],
+   "names_heard": "Calgary, New Year's heard correctly",
+   "lexicon_added": []
+  },
+  "length_s": 23.16,
+  "identity": "Data Explainer lead (counter slam, kinetic hook, clock, two USNO line charts, stamp, calendar flip) + Storyteller skies and skyline silhouette; dawn rose/gold vs dusk violet/orange; full frame edge to edge; no logos or photos",
+  "package": "packages/2026-12-16-RIGHTNOW-late-sunrise.md",
+  "production": "production/2026-12-16-RIGHTNOW-late-sunrise/",
+  "video_path": "studio-videos/2026-12-16-RIGHTNOW-late-sunrise/late-sunrise.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-RIGHTNOW-late-sunrise/late-sunrise.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-16-RIGHTNOW-late-sunrise/late-sunrise-thumb.jpg",
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now (HTTP 200 Dec 16; /visit/ avoided: its 'Sunset today' shows 4:30 pm)",
+  "site_issue": "calgaryinsight.ca/visit/ 'Sunset today' box shows a fixed '4:30 pm (approx.)' for December (old UTC-7 table); actual about 5:30 pm. Not fixed (runs never touch the site); reported to Hassan.",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: 'YOUR' + 9:34 at frame 0, full hook + AM + date chip by 0.5 s, voice from 0.25 s; full frame, no boxed picture",
+   "final": "12-frame contact sheet: 10 shots, cuts 1.2-2.4 s, captions = approved narration (checked in code), chart values = USNO, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.7 LUFS; 23.2 s; 4.9 MB; thumbnail checked at 270 px",
+   "scores": "no 0s; fixes before final: hook sun raised, WINTER SOLSTICE chip moved off the caption, closer divider removed; ending ~6.4 s (approved closing line incl. spoken 'Drop your thoughts below'), over the 4 s guide, kept to stay within the approved narration"
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 471887612,
+    "uuid": "276573609401272191",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=276573609401272191",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal, Wednesday)",
+    "publish_at": "2026-12-16T19:45 America/Edmonton",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ]
  }
 ]

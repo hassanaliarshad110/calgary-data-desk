@@ -1,0 +1,8 @@
+https://www.timeanddate.com/sun/canada/calgary?month=12&year=2026
+https://www.timeanddate.com/sun/canada/calgary?month=1&year=2027
+https://aa.usno.navy.mil/api/rstt/oneday?date=YYYY-MM-DD&coords=51.046,-114.057&tz=-6 (each date Dec 1, 2026 - Jan 15, 2027)
+https://aa.usno.navy.mil/api/seasons?year=2026&tz=-6&dst=false
+https://dd.weather.gc.ca/today/citypage_weather/AB/21/20261216T210144.522Z_MSC_CitypageWeather_s0000047_en.xml (ECCC Calgary city page, riseSet)
+https://calgaryinsight.ca/visit/explore/ (first-comment link, HTTP 200; explore.html)
+https://calgaryinsight.ca/visit/ (NOT linked: its 'Sunset today' box shows 4:30 pm for December; visit.html kept as evidence of that)
+fetched 2026-12-16T21:17:43Z
