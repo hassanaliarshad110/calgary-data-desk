@@ -1,0 +1,168 @@
+{
+"scenes": [
+{
+"id": "sc1",
+"start": 0,
+"lines": [
+"h1"
+],
+"dur": 3.57
+},
+{
+"id": "sc2",
+"start": 3.57,
+"lines": [
+"n2"
+],
+"dur": 5.074
+},
+{
+"id": "sc3",
+"start": 8.644,
+"lines": [
+"n3"
+],
+"dur": 5.359
+},
+{
+"id": "sc4",
+"start": 14.003,
+"lines": [
+"n4"
+],
+"dur": 3.804
+},
+{
+"id": "sc5",
+"start": 17.807,
+"lines": [
+"n5",
+"q1"
+],
+"dur": 8.184
+},
+{
+"id": "sc6",
+"start": 25.991,
+"lines": [
+"n6"
+],
+"dur": 7.29
+},
+{
+"id": "sc7",
+"start": 33.281,
+"lines": [
+"n7"
+],
+"dur": 4.195
+},
+{
+"id": "sc8",
+"start": 37.476,
+"lines": [
+"q2"
+],
+"dur": 5.888
+},
+{
+"id": "sc9",
+"start": 43.364,
+"lines": [
+"n8"
+],
+"dur": 6.536
+},
+{
+"id": "sc10",
+"start": 49.9,
+"lines": [
+"n9"
+],
+"dur": 3.6
+},
+{
+"id": "sc11",
+"start": 53.5,
+"lines": [
+"n10"
+],
+"dur": 4.724
+}
+],
+"lines": {
+"h1": {
+"start": 0.05,
+"dur": 3.28,
+"kind": "N",
+"cap": "That habit you swear is dead?... It's not dead. It's cold."
+},
+"n2": {
+"start": 3.63,
+"dur": 4.854,
+"kind": "N",
+"cap": "In Rumi's Masnavi, a snake-catcher finds a large snake in the mountains... frozen stiff."
+},
+"n3": {
+"start": 8.704,
+"dur": 5.109,
+"kind": "N",
+"cap": "Thinking it's dead, he ties it up... and takes it to Baghdad. The idlers crowd round to stare."
+},
+"n4": {
+"start": 14.063,
+"dur": 3.454,
+"kind": "N",
+"cap": "The sun warms it. It wakes... and the crowd pays the price."
+},
+"n5": {
+"start": 17.867,
+"dur": 5.131,
+"kind": "N",
+"cap": "Rumi calls that snake lust... in essence, the hungry self in all of us. And he asks:"
+},
+"q1": {
+"start": 23.198,
+"dur": 2.503,
+"kind": "Q",
+"cap": "\"How say you it is dead? It is only frozen\u2026\""
+},
+"n6": {
+"start": 26.051,
+"dur": 7.04,
+"kind": "N",
+"cap": "So your cold was never willpower. It was circumstance. No money kept the spending small. Being the new guy kept the ego quiet."
+},
+"n7": {
+"start": 33.341,
+"dur": 3.845,
+"kind": "N",
+"cap": "Then the sun comes out. A bonus. A title. A big win."
+},
+"q2": {
+"start": 37.536,
+"dur": 5.538,
+"kind": "Q",
+"cap": "\"So long as that snake is frozen, it is well; When it finds release from frost you become its prey.\""
+},
+"n8": {
+"start": 43.424,
+"dur": 6.236,
+"kind": "N",
+"cap": "Today, while it's still cold, name one. And set its rule now... like where the bonus goes, before it lands."
+},
+"n9": {
+"start": 49.96,
+"dur": 3.32,
+"kind": "N",
+"cap": "Which snake did you think was dead? One word... in the comments."
+},
+"n10": {
+"start": 53.56,
+"dur": 2.464,
+"kind": "N",
+"cap": "Mind the warm days. Follow Awazzzz."
+}
+},
+"total": 58.224
+}
