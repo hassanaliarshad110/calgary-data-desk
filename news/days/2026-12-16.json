@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-16",
+ "published_at": "2026-12-16T23:42:28Z",
+ "articles": [
+  {
+   "title": "Council picks Jasper's top administrator, Bill Given, as Calgary's next chief administrative officer",
+   "dek": "Bill Given, a former Grande Prairie mayor who has led the Municipality of Jasper's administration since 2021, will take over the city's top staff job on March 1, 2027.",
+   "section": "City Hall",
+   "body": [
+    "Calgary city council has chosen Bill Given as the city's next chief administrative officer, the most senior job in the municipal public service, the City of Calgary announced on Wednesday, December 16 [1][2]. Given is scheduled to start on March 1, 2027 [1][2].",
+    "The city said the choice followed a recruitment process led by council and supported by an independent executive search firm [1]. The release did not give details of any council vote [1]. LiveWire Calgary reported that the announcement came shortly after council's chief administrative officer recruitment and appointment sub-committee met on Wednesday and approved an onboarding plan [2].",
+    "That plan, as described by LiveWire Calgary, sets out three stages: a period to connect and learn during the first 30 days, a focus on leadership and alignment from day 31 to day 60, and work on a longer-term direction from day 61 to day 90 [2].",
+    "Given has served as chief administrative officer of the Municipality of Jasper since January 2021 [1]. Before that, according to the city, he spent nearly 20 years on Grande Prairie city council, including more than a decade as mayor [1]. LiveWire Calgary described his record as 10 years as mayor of Grande Prairie within 19 years in municipal government, so the two accounts differ slightly on the length of his service there [2]. The city said his experience also includes work with Aquatera, a municipally owned regional utility, serving as founding chief executive of the Jasper Municipal Housing Corporation, and governance roles with Alberta Municipalities, the Alberta Municipal Services Corporation and the Alberta Law Enforcement Response Teams [1]. He holds a master's degree in leadership from Royal Roads University and the Certified Local Government Manager designation [1].",
+    "Given will replace David Duckworth, whose last day was November 30, LiveWire Calgary reported [2]. The city release referred only to a planned leadership transition announced in April 2026 [1]. City Solicitor Jill Floen has been leading the administration in the meantime and will remain interim chief administrative officer until Given arrives [1][2].",
+    "Mayor Jeromy Farkas thanked Floen for her service during the transition and said, \"Calgary is entering an important period of growth\" [1]. Neither source reported Given's salary [1][2]."
+   ],
+   "key_facts": [
+    "Bill Given named Calgary's next chief administrative officer",
+    "Start date: March 1, 2027",
+    "Jasper's chief administrative officer since January 2021; former Grande Prairie mayor",
+    "Jill Floen stays as interim until then"
+   ],
+   "topics": [
+    "City Council",
+    "City services"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "location": {
+    "lat": 51.0453,
+    "lon": -114.0577,
+    "label": "Calgary Municipal Building"
+   },
+   "sources": [
+    {
+     "title": "Calgary City Council selects new Chief Administrative Officer",
+     "outlet": "City of Calgary Newsroom",
+     "url": "https://newsroom.calgary.ca/calgary-city-council-selects-new-chief-administrative-officer/",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Calgary selects Bill Given as its new Chief Administrative Officer",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/16/calgary-selects-bill-given-as-its-new-chief-administrative-officer/",
+     "published": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-council-picks-jasper-s-top-administrator-bill-given-as-calgary-s-next-",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 366
+  },
+  {
+   "title": "Missing-person reports in Calgary reach 597 in November, well above the usual level, police say",
+   "dek": "Calgary police say repeat reports involving young people drove a sharp rise in missing-person cases in November, as violent crime also runs above its five-year average.",
+   "section": "Public safety",
+   "body": [
+    "The Calgary Police Service received 597 missing-person reports in November, 62 per cent more than the five-year average for that month, according to a summary of a CTV News report published on Wednesday, December 16 [1]. CTV News reported that police are raising concerns about the growing number of reports involving vulnerable youth [2].",
+    "Police Chief Katie McLellan said repeat reports involving young people account for much of the increase, according to the summary of her comments, which were made in a police newsletter [1]. CTV News said McLellan had recently identified a troubling trend in missing youth in the city [2].",
+    "The same report set out wider crime figures for 2026 so far: 11,070 violent crimes and nearly 44,000 property crimes [1]. Calls for service are running 7 per cent above the five-year average, and violent crime is 6 per cent above it [1].",
+    "Police also pointed to enforcement results. The report said the service disrupted a drug trafficking network and seized more than $6.8 million in narcotics and $2 million in cash [1]. Operation Restore, which focused on the East Village and the Stephen Avenue corridor, involved more than 13,400 calls for service, more than 5,500 warrants executed and more than 4,600 referrals to social support programs [1].",
+    "The figures come days after city council approved a four-year budget that, according to the report, fully meets the police service's request [1][2]. The summary said the $3.3 billion four-year request includes hiring 309 more officers by 2030, with the police operating budget rising 19 per cent over four years and the capital budget growing 73 per cent by 2030 [1].",
+    "Separately on Wednesday, CTV News reported that Calgary police arrested a 57-year-old man for drug trafficking after a patrol found what police described as a pound of fentanyl at a downtown restaurant in one of the city's social disorder hot spots [3]. The man faces several charges [3].",
+    "The detailed figures in this article come from a news summary of the CTV report; the full CTV article could not be read, so the numbers have not been checked against the original."
+   ],
+   "key_facts": [
+    "597 missing-person reports in November, 62% above the five-year average",
+    "Repeat reports involving youth drive much of the rise, the chief says",
+    "Violent crime 6% above the five-year average in 2026",
+    "Separate downtown arrest with about a pound of fentanyl"
+   ],
+   "topics": [
+    "Public safety",
+    "Budget and taxes"
+   ],
+   "image_query": "Calgary Police Service headquarters",
+   "charts": [
+    {
+     "title": "Operation Restore results (East Village and Stephen Avenue)",
+     "kind": "hbar",
+     "labels": [
+      "Calls for service",
+      "Warrants executed",
+      "Referrals to social supports"
+     ],
+     "series": [
+      {
+       "name": "More than",
+       "values": [
+        13400,
+        5500,
+        4600
+       ]
+      }
+     ],
+     "unit": "count",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary Police Missing Persons Reports Surge 62% as Violent Crime Rises",
+     "outlet": "Head Topics (summary of CTV News)",
+     "url": "https://ca.headtopics.com/news/calgary-police-missing-persons-reports-surge-62-as-violent-90793778",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Calgary police report increase in missing youth reports and violent crime",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-police-report-increase-in-missing-youth-reports-and-violent-crime/",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Pound of fentanyl seized by downtown Calgary police patrol",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/pound-of-fentanyl-seized-by-downtown-calgary-police-patrol/",
+     "published": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-missing-person-reports-in-calgary-reach-597-in-november-well-above-the",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 352
+  },
+  {
+   "title": "Police watchdog finds force was appropriate in December 2025 shooting at Dalhousie LRT station",
+   "dek": "Calgary officers will not face charges after the Alberta Serious Incident Response Team reviewed the shooting of a man holding a knife at the Dalhousie station a year ago.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police officers will not face charges over the shooting of a man at the Dalhousie LRT station in December 2025, CTV News reported on Wednesday, December 16 [1]. According to CTV News, a report issued Wednesday by the Alberta Serious Incident Response Team, the province's police watchdog, found that officers used an appropriate amount of force against a man who was armed with a knife [1].",
+    "The shooting happened one year earlier, on December 16, 2025 [1][2]. LiveWire Calgary reported at the time that police were called to the station's parking lot around 11:30 a.m. after peace officers said a man with a knife was acting aggressively toward them [2]. An altercation followed and a Calgary police officer fired their weapon [2]. CTV News described the man as acting erratically while holding a knife at the station crosswalk [1].",
+    "The man was taken to hospital in serious but stable condition, and no officers or members of the public were hurt, LiveWire Calgary reported [2]. The station was closed during the initial investigation, and the response team took over the file, as it does when police actions cause serious injury [2].",
+    "At the time, Supt. Joe Brar said a bylaw officer had been carrying out their duties when police were called [2]. Police Chief Katie McLellan said then that the great majority of such encounters end peacefully [2].",
+    "The full text of the watchdog's decision was not available to read for this article, so details such as how many officers were involved and how the team reached its conclusion are not included here. The man shot by police has not been named in the coverage [1][2]."
+   ],
+   "key_facts": [
+    "Shooting happened December 16, 2025, at Dalhousie LRT station",
+    "Watchdog report issued December 16, 2026",
+    "Finding: force was appropriate; no charges for officers",
+    "Man was hospitalized in serious but stable condition"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts",
+    "Transit"
+   ],
+   "image_query": "Dalhousie station Calgary CTrain",
+   "location": {
+    "lat": 51.1052,
+    "lon": -114.1606,
+    "label": "Dalhousie LRT station"
+   },
+   "sources": [
+    {
+     "title": "Calgary officers won't face charges for December 2025 shooting incident on LRT crosswalk",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-officers-wont-face-charges-for-december-2025-shooting-incident-on-lrt-crosswalk/",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Calgary police shoot man at northwest LRT station",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2025/12/16/calgary-police-shoot-man-at-northwest-lrt-station/",
+     "published": "2025-12-16"
+    }
+   ],
+   "id": "2026-12-16-police-watchdog-finds-force-was-appropriate-in-december-2025-shooting-",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 276
+  },
+  {
+   "title": "Three men charged after armed robberies at two southwest Calgary pubs and a Strathmore lounge",
+   "dek": "Calgary police say masked suspects with guns targeted bars on Elbow Drive S.W., Woodpark Boulevard S.W. and in Strathmore between August and October.",
+   "section": "Public safety",
+   "body": [
+    "Three men face charges in a series of armed robberies at bars in Calgary and Strathmore, LiveWire Calgary reported on Wednesday, December 16, citing the Calgary Police Service [1].",
+    "Police say the first robbery happened around 11:30 p.m. on August 10 at Austin's Bar and Grill, 11625 Elbow Drive S.W. [1]. Two masked suspects, one with a handgun and one with a sawed-off rifle, threatened staff and customers and demanded money before leaving in a stolen vehicle driven by a third person [1].",
+    "On September 9, two armed and masked suspects robbed the Red Crowns Pub at 523 Woodpark Blvd. S.W. of an undisclosed amount of cash [1]. On October 24, one masked suspect demanded money at gunpoint at Brander's Lounge in Strathmore's Wheatland Hotel while two others waited outside; nothing was taken [1]. No injuries were reported in the Calgary robberies [1].",
+    "Police arrested the men separately on November 2, November 20 and December 1 [1]. Search warrants turned up a phone, ammunition, two replica firearms, body armour and clothing that police believe is linked to the robberies [1].",
+    "Carl Christopher Quesnell, 54, Shawn Jarvis Hirtle, 50, and Dustin John Severite, 45, each face charges of robbery with a firearm, using a firearm while committing an offence and unlawful confinement [1]. Other charges laid among the three include robbery, disguise with intent, possession of stolen property over $5,000 and firearms offences [1]. None of the charges has been proven in court.",
+    "Acting Insp. Peter Duchnij of the police service's technical investigations section said in a statement that these were serious, violent incidents [1]. Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Robberies on Aug. 10, Sept. 9 and Oct. 24",
+    "Two southwest Calgary pubs and a Strathmore lounge targeted",
+    "Three men, aged 45 to 54, charged",
+    "Replica firearms and body armour seized"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary Police Service car",
+   "sources": [
+    {
+     "title": "Three men charged in a series of armed pub robberies in Calgary, Strathmore",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/16/three-men-charged-armed-pub-robberies-calgary-strathmore/",
+     "published": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-three-men-charged-after-armed-robberies-at-two-southwest-calgary-pubs-",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 273
+  },
+  {
+   "title": "Calgary Public Library moves provincially restricted books to a central warehouse from January 1",
+   "dek": "To comply with new Alberta rules, the library will lend restricted titles by hold only, with access for those 15 and under set by parents.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The Calgary Public Library has changed how young people can borrow books the province now restricts, LiveWire Calgary reported on Wednesday, December 16 [1]. The library said it must follow the law as a public body, while continuing to question the need for the restrictions, in a statement posted on December 2 [1].",
+    "The provincial rules began with a September 2025 ministerial order aimed at material in school libraries that the government considered pornographic [1]. They were later rewritten as amendments to the Libraries Act in May and to the Libraries Regulation in July, which also cover public libraries and restrict visual depictions of sexual acts for youth aged 15 and under [1]. The rules focus on graphic novels, video games and recordings, and exclude biological topics such as puberty, menstruation, pregnancy and breastfeeding [1].",
+    "Under the library's new protocols, starting January 1 the restricted materials will be kept separately at a central warehouse and borrowed only by placing a hold through the catalogue [1]. Card holders 16 and older can borrow any of these titles [1]. For those 15 and under, access depends on parents: unless a parent or guardian signs an opt-out form, the young card holder can borrow restricted titles, use the internet and browse collections [1]. The library board adopted its own policy on provincially restricted works in November [1].",
+    "More than 170 books are affected across the province, LiveWire Calgary reported, including illustrated adaptations of well-known novels, sex education comics and poetry collections [1]. Barb Gillard, the library's executive director of visitor experience, said in an emailed statement that all restricted titles have been removed from the floor so school visits can continue, that all but one came from the graphic novel collection, and that compliance has taken thousands of hours of staff time [1].",
+    "Spencer Miller, a Calgary literary advocate who tracks the restricted titles, told LiveWire Calgary the rules infringe on teens' rights and called them \"government censorship\" [1]. The provincial government's response to that criticism was not included in the report [1]."
+   ],
+   "key_facts": [
+    "Restricted titles move to a central warehouse on January 1",
+    "Borrowing by catalogue hold only",
+    "Ages 16+ unrestricted; under 16 depends on parent opt-out",
+    "More than 170 titles restricted province-wide"
+   ],
+   "topics": [
+    "Provincial",
+    "Arts and culture",
+    "Education"
+   ],
+   "image_query": "Calgary Central Library",
+   "sources": [
+    {
+     "title": "Calgary libraries update youth borrowing policy as advocate condemns provincial rules",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/16/calgary-library-youth-alberta-rules/",
+     "published": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-calgary-public-library-moves-provincially-restricted-books-to-a-centra",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 340
+  },
+  {
+   "title": "Crews begin filling the new Bearspaw feeder main on a cold, clear Wednesday",
+   "dek": "The city says the replacement water main remains on track to enter service by the end of December, after a chilly, slippery start to the day.",
+   "section": "Environment and weather",
+   "body": [
+    "The City of Calgary says crews have started filling the new Bearspaw feeder main as work on the pipeline moves closer to completion, CTV News Calgary reported in its noon update on Wednesday, December 16 [1]. The city says the new main remains on track to be in service by the end of December [1].",
+    "The update did not say what testing or other steps remain before the new main begins carrying water, and the city's project page could not be read for this article, so details such as the pipe's length and cost are not included here [1]. This article updates earlier coverage of the feeder main from December 10, when the city lifted water restrictions.",
+    "Wednesday's weather started cold. CTV News reported that temperatures around the Calgary area were between -6 C and -10 C at the start of the day, with a slippery start giving way to a clear day [2]. The five-day forecast from CTV's Sky Watch Weather Centre calls for a mild Wednesday followed by a brief warm-up to end the week [2]."
+   ],
+   "key_facts": [
+    "Crews have started filling the new Bearspaw feeder main",
+    "Still on track for service by the end of December",
+    "Morning temperatures between -6 C and -10 C",
+    "Brief warm-up forecast to end the week"
+   ],
+   "topics": [
+    "Water",
+    "Weather",
+    "City services"
+   ],
+   "image_query": "Bearspaw Dam Calgary",
+   "updated_from": "2026-12-10-calgary-lifts-water-restrictions-as-the-repaired-bearspaw-south-feeder",
+   "sources": [
+    {
+     "title": "Bearspaw feeder main on track for December service | CTV News Calgary Noon Update for Dec. 16, 2026",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/video/2026/12/16/bearspaw-feeder-main-on-track-for-december-service-ctv-news-calgary-noon-update-for-dec-16-2026/",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Calgary weather: Mild Wednesday before a brief warm-up to end the week",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-weather-mild-wednesday-before-a-brief-warm-up-to-end-the-week/",
+     "published": "2026-12-16"
+    }
+   ],
+   "id": "2026-12-16-crews-begin-filling-the-new-bearspaw-feeder-main-on-a-cold-clear-wedne",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 178
+  },
+  {
+   "title": "Community associations line up skates with Santa, a Snow Ball and family countdowns through New Year's Eve",
+   "dek": "Neighbourhood groups across Calgary are hosting holiday events from bingo nights to outdoor skates in the last two weeks of December.",
+   "section": "Community and events",
+   "body": [
+    "Calgary community associations have a full slate of holiday events planned for the second half of December, according to a listing compiled by the Calgary Citizen [1].",
+    "On Wednesday, December 16, the Meadowlark Park community hosts holiday bingo from 6 to 8 p.m. at 623 58 Ave. S.W., at no charge for members [1]. On Friday, December 18, Capitol Hill holds its Snow Ball from 6 to 10 p.m. at 1531 21 Ave. N.W., included with membership [1].",
+    "Saturday, December 19, is the busiest day on the list [1]. West Hillhurst offers reindeer cake decorating from 11:30 a.m. to 1:30 p.m. at The Nest, 1940 6 Ave. N.W., for $35 for members and $50 for non-members, with registration closing Thursday, December 17 [1]. Monterey Park holds a kids' Christmas party from 11 a.m. to 1 p.m. at 2707 Catalina Blvd. N.E., at no cost [1]. Rocky Ridge and Royal Oak host an outdoor skate and barbecue from 11 a.m. to 3 p.m. at 9000 Royal Oak Way N.W., and McKenzie Towne runs a Grinch tree workshop from 6 to 8 p.m. for $55 for residents and $60 for non-residents [1].",
+    "On Sunday, December 20, Millican-Ogden hosts a Santa skate at no charge at 1:30 p.m. at Jack Setters Arena [1]. Oakridge holds a skate with Santa from 9:30 to 11 a.m. on Christmas Eve at 9504 Oakfield Dr. S.W. [1].",
+    "To close the year, Willow Ridge hosts a family New Year's Eve party from 6 to 8:30 p.m. on December 31 at 680 Acadia Dr. S.E., with an early countdown at 8 p.m. [1]. Details can change, so residents are advised to check with each community association before attending."
+   ],
+   "key_facts": [
+    "Events in all quadrants from Dec. 16 to Dec. 31",
+    "Santa skates in Millican-Ogden (Dec. 20) and Oakridge (Dec. 24)",
+    "Capitol Hill Snow Ball on Dec. 18",
+    "Willow Ridge family countdown at 8 p.m. on Dec. 31"
+   ],
+   "topics": [
+    "Community",
+    "Events",
+    "Parks and recreation"
+   ],
+   "image_query": "outdoor skating rink Calgary",
+   "sources": [
+    {
+     "title": "Santa skates and a Snow Ball: Calgary community holiday events, Dec. 15 to 31",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-community-holiday-events-dec-15-31",
+     "published": "2026-12-09"
+    }
+   ],
+   "id": "2026-12-16-community-associations-line-up-skates-with-santa-a-snow-ball-and-famil",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T23:42:28Z",
+   "words": 279
+  }
+ ]
+}
