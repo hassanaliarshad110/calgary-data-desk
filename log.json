@@ -12763,5 +12763,30 @@
   "link": "https://calgaryinsight.ca/communities/forest-lawn/ (not fetched: web fetch permission timed out this run; slug from the site builder web/seo_pages.py)",
   "status": "blocked-by-audit",
   "note": "Not narrated, rendered or posted (PLAYBOOK 3b: no APPROVED after 3 rounds). Content passed in round 3; a later run can re-audit the corrected package and produce it."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 15 (19:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-15 19:41 Calgary (01:41 UTC Dec 16)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z Dec 15 to 01:37Z Dec 16): high 8.2 C (max_air_temp_pst1hr hour ending 07Z; 7.1 C from 08Z on), low 0.0 C (19Z); -0.2 C at 01:37Z (6:37 PM MST). Top-5 high for Dec 15 needs >= 11.8: no rank; low not a top-5 candidate.",
+   "chinook_ge_15": false,
+   "gust": "day peak max_wnd_gst_spd_10m_pst10mts 61.2 km/h (17Z): < 80",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "17 (from 07Z) vs prior days since Dec 1, 2025 p99 58 / max 111: not rare",
+   "news": "web search 19:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified at 19:41; day closed with no moment",
+  "evidence": "production/2026-12-15-MOMENT-watch/check-1941/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261215/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
