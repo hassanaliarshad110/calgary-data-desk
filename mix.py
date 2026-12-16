@@ -1,6 +1,6 @@
 """Build narration + ambience + score for one language:
     python3 mix.py <lang> <audio_dir> [episode_dir]   (default episodes/ep02)
-Sound effects come from the episode's moods.json: "crackle": [[scene, level]], "thud": [[scene, fraction_of_scene]].
+Sound effects come from the episode's moods.json: "crackle": [[scene, level]], "thud": [[scene, fraction_of_scene | "beat name"]].
 Renders write cfg.json into <episode_dir>/out_<lang> (or ep2_<lang> for ep02)."""
 import json, sys, subprocess, numpy as np, wave, pathlib
 lang, adir = sys.argv[1], pathlib.Path(sys.argv[2])
@@ -51,8 +51,8 @@ for sc_i, sec in CUES.items():   # riser into the twist: filtered noise swell + 
     f = 180 * 2 ** (u * 2.6); ph = 2 * np.pi * np.cumsum(f) / SR
     rise = (nz * .22 + np.sin(ph) * .35 + np.sin(ph * 1.5) * .15) * (u ** 2.2)
     bed[s:e] += rise.astype(np.float32) * MOODS.get('riser_gain', .45)
-for sc_i, frac in MOODS.get('thud', []):
-    imp = starts[sc_i] + cfg['scenes'][sc_i]['dur'] * frac; s = int(imp * SR); n = int(SR * 1.2); tt = np.arange(n) / SR
+for sc_i, frac in MOODS.get('thud', []):   # frac: fraction of the scene, or (ep69) the name of a measured beat in cfg['beats'] (seconds into the scene)
+    imp = starts[sc_i] + (cfg['beats'][frac] if isinstance(frac, str) else cfg['scenes'][sc_i]['dur'] * frac); s = int(imp * SR); n = int(SR * 1.2); tt = np.arange(n) / SR
     thud = (np.sin(2 * np.pi * 55 * tt) + .5 * rng.standard_normal(n) * np.exp(-tt * 30)) * np.exp(-tt * 5)
     bed[s:s + n] += thud.astype(np.float32)[:max(0, N - s)] * .55
 # score (per-scene moods)

@@ -1942,3 +1942,82 @@ export function tugStandard({ h = 7, col = '#1a1410', pennant = '#5a1418', seed 
     const a = pg.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const x = base[i]; a[i + 2] = Math.sin(x * 5 - t * 5) * .08 * x; } pg.attributes.position.needsUpdate = true; };
   return g;
 }
+
+// ---------- ep69 (Samarra: the 2006 bombing of the golden dome and its rebuilding) ----------
+// shatterDome: a gold onion dome shell (same r/h/onion profile as dome()/askariShrine) cut into nA x nB curved pieces + finial, so it can BREAK:
+// userData.fall(u) (u 0..1 over ~3 s of action) throws every piece outward and down with spin and lands it on groundAt(x, z) (local y), with a
+// dust cloud (smoke) and a rubble mound; fall(0) = intact. Put it at askariShrine's dome position and hide that dome's shell + finial
+// (hideShell(dm) below). Building damage only — never people. userData.dust (smoke), rubble, k(v) dims the gold glints.
+export function shatterDome({ r = 12, h = 18, drumH = 11.4, onion = 1.06, nA = 14, nB = 5, seed = 69, groundAt = () => -1, mat = null } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const gold = mat || MAT.gold(); const prof = onionProfile(r, h, onion); const per = Math.floor(prof.length / nB);
+  const pieces = [];
+  for (let b = 0; b < nB; b++) { const seg = prof.slice(b * per, b === nB - 1 ? prof.length : (b + 1) * per + 1); if (seg.length < 2) continue;
+    for (let a = 0; a < nA; a++) { const p0 = a / nA * Math.PI * 2, pl = Math.PI * 2 / nA;
+      const geo = new THREE.LatheGeometry(seg, 6, p0, pl); geo.computeBoundingBox(); const c = new THREE.Vector3(); geo.boundingBox.getCenter(c); geo.translate(-c.x, -c.y, -c.z);
+      const m = new THREE.Mesh(geo, gold); m.position.set(c.x, c.y + drumH, c.z); g.add(m);
+      const dir = new THREE.Vector3(c.x, 0, c.z).normalize(); const hy = (c.y) / h;
+      pieces.push({ m, p0: m.position.clone(), dir, vOut: 3 + R() * 7, vUp: 2 + R() * 6 * hy, spin: new THREE.Vector3((R() - .5) * 6, (R() - .5) * 4, (R() - .5) * 6), d: (1 - hy) * .12 + R() * .18 }); } }
+  const fin = new THREE.Group(); { const y0 = drumH + h; [[.12, 0], [.08, .1], [.06, .19]].forEach(([s, dy]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r * s, 16, 12), gold); b.position.y = r * dy + r * s * .5; fin.add(b); });
+    const rod = new THREE.Mesh(new THREE.CylinderGeometry(r * .015, r * .015, r * .5, 6), gold); rod.position.y = r * .45; fin.add(rod); fin.position.y = y0; g.add(fin);
+    pieces.push({ m: fin, p0: fin.position.clone(), dir: new THREE.Vector3(.6, 0, .8), vOut: 4, vUp: 7, spin: new THREE.Vector3(2, 1, 3), d: .05 }); }
+  // rubble mound (broken brick + gold flecks), grows as pieces land
+  const rb = new THREE.Group(); const bm = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#a07a52', mortar: '#6a4a30', repeat: [2, 1] }), roughness: 1 });
+  for (let i = 0; i < 90; i++) { const s = .6 + R() * 1.8; const blk = new THREE.Mesh(new THREE.BoxGeometry(s, s * .6, s * .8), i % 6 ? bm : gold); const a = R() * Math.PI * 2, rr = Math.sqrt(R()) * r * 1.05;
+    blk.position.set(Math.cos(a) * rr, 0, Math.sin(a) * rr); blk.rotation.set(R() * 3, R() * 3, R() * 3); blk.userData.y = groundAt(blk.position.x, blk.position.z) + s * .25 + (1 - rr / (r * 1.05)) * 2.2; rb.add(blk); }
+  g.add(rb);
+  const dust = smoke({ n: 220, w: r * 2.2, h: h * 2.2, size: 900, seed: seed + 3, color: '#c9ab84', opacity: .55 }); dust.position.y = drumH * .6; g.add(dust);
+  const flash = new THREE.PointLight('#ffd8a0', 0, r * 10, 1.4); flash.position.y = drumH + h * .4; g.add(flash);
+  g.userData.fall = u => { const T = clamp(u) * 3;
+    pieces.forEach(o => { const tt = Math.max(0, T - o.d); const p = o.m.position; const gy = groundAt(o.p0.x + o.dir.x * o.vOut * tt, o.p0.z + o.dir.z * o.vOut * tt);
+      p.set(o.p0.x + o.dir.x * o.vOut * tt, o.p0.y + o.vUp * tt - 9.8 * tt * tt, o.p0.z + o.dir.z * o.vOut * tt); if (p.y < gy) p.y = gy;
+      o.m.rotation.set(o.spin.x * tt, o.spin.y * tt, o.spin.z * tt); o.m.visible = !(tt > 2.2 && p.y <= gy + .01) || T < 2.8; });
+    const kr = easeOut(clamp((T - .4) / 2)); rb.children.forEach(bk => { bk.position.y = lerp(bk.userData.y - 3, bk.userData.y, kr); }); rb.visible = kr > .01;
+    dust.userData.k(Math.sin(Math.PI * clamp((T - .05) / 3.4)) * 1.0 + (T >= 3 ? .35 : 0)); flash.intensity = T > 0 && T < .6 ? 40 * (1 - T / .6) : 0; };
+  g.userData.dust = dust; g.userData.rubble = rb; g.userData.fall(0); return g;
+}
+// hideShell(dm): hide a dome()'s onion shell + finial (keep the drum) so shatterDome / gildDome can stand in for it.
+export function hideShell(dm) { dm.children.forEach(c => { if ((c.geometry && c.geometry.type === 'LatheGeometry') || (c.isGroup)) c.visible = false; }); }
+// domeBand: a ring inscription band round a dome's lower shell (abstract pseudo-script in gold on deep lapis, NOT real text), built from
+// 72 curved panels so userData.reveal(u) lights it round the dome panel by panel (RTL, from the front); y = band centre above the drum base.
+export function domeBand({ r = 12.6, h = 2.4, seed = 69, base = '#0b2a5c', glow = 1.3 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const N = 72;
+  const tex = canvasTex(2048, 128, (c, W, H) => { c.fillStyle = base; c.fillRect(0, 0, W, H); c.strokeStyle = '#d9a640'; c.lineWidth = 8; c.strokeRect(4, 4, W - 8, H - 8);
+    c.strokeStyle = '#ffd36a'; c.fillStyle = '#ffd36a'; c.lineCap = 'round';
+    for (let x = 30; x < W - 30;) { const k = R(); c.lineWidth = 6 + R() * 4;
+      if (k < .45) { c.beginPath(); c.moveTo(x, H * .82); c.lineTo(x + 4, H * (.16 + R() * .1)); c.stroke(); x += 16 + R() * 14; }
+      else if (k < .75) { const l = 40 + R() * 70; c.beginPath(); c.moveTo(x, H * .55); c.bezierCurveTo(x + l * .2, H * .95, x + l * .8, H * .95, x + l, H * (.5 + R() * .2)); c.stroke(); x += l * .7; }
+      else { c.beginPath(); c.arc(x + 8, H * (.3 + R() * .4), 5 + R() * 3, 0, 7); c.fill(); x += 16; } } });
+  tex.wrapS = THREE.RepeatWrapping;
+  const panels = [];
+  for (let i = 0; i < N; i++) { const t = tex.clone(); t.needsUpdate = true; t.repeat.set(1 / N, 1); t.offset.set(i / N, 0);
+    const m = new THREE.MeshStandardMaterial({ map: t, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0, roughness: .4, metalness: .2, side: THREE.DoubleSide });
+    const geo = new THREE.CylinderGeometry(r, r, h, 2, 1, true, Math.PI / 2 - (i + 1) / N * Math.PI * 2, Math.PI * 2 / N); const p = new THREE.Mesh(geo, m); g.add(p); panels.push(p); }
+  g.userData.reveal = u => { u = clamp(u); panels.forEach((p, i) => { const k = clamp(u * N - i); p.visible = k > 0; p.material.emissiveIntensity = glow * k * (1 + .6 * Math.exp(-(u * N - i) * .6)); }); };
+  g.userData.reveal(0); return g;
+}
+// starCluster: a small bright cluster of seven stars (an original Pleiades-like pattern — "al-Thurayya") with soft halos; userData.k(v), update(t) twinkles.
+export function starCluster({ s = 40, seed = 69, col = 'rgba(220,235,255,1)' } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const P = [[0, 0], [.9, .25], [1.6, -.15], [.55, -.75], [-.6, -.45], [-.25, .8], [1.25, .85]];
+  const st = P.map(([x, y], i) => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex(col, 'rgba(160,190,255,0)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 }));
+    const sc = s * (i === 0 ? .55 : .3 + R() * .2); sp.scale.setScalar(sc); sp.position.set(x * s, y * s, 0); g.add(sp); return { sp, ph: R() * 6, sc }; });
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(150,180,255,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.setScalar(s * 4.5); halo.position.set(s * .5, 0, -1); g.add(halo);
+  let K = 0; g.userData.k = v => { K = clamp(v); }; g.userData.update = t => { st.forEach(o => { o.sp.material.opacity = K * (.8 + .2 * Math.sin(t * 3 + o.ph)); }); halo.material.opacity = .22 * K; };
+  return g;
+}
+// dustToStars: n motes that start as a low dust cloud round `from` (spread fr) and fly up along curved paths to the star positions round `to`
+// (spread tr); userData.set(u) 0..1 moves them (dust colour → star white, small → bright). The image of «أرادوها ثرى فأصبحت ثريا».
+export function dustToStars({ n = 500, from = [0, 4, 0], fr = 30, to = [0, 300, -400], tr = 60, seed = 69, size = 9 } = {}) {
+  const R = rng(seed); const A = [], B = [], C = [], ph = [];
+  for (let i = 0; i < n; i++) { const a = R() * Math.PI * 2, rr = Math.sqrt(R()) * fr; A.push([from[0] + Math.cos(a) * rr, from[1] + R() * 6, from[2] + Math.sin(a) * rr]);
+    const b = R() * Math.PI * 2, r2 = Math.pow(R(), 1.8) * tr; B.push([to[0] + Math.cos(b) * r2, to[1] + Math.sin(b) * r2 * .7, to[2] + (R() - .5) * 20]);
+    C.push([lerp(A[i][0], B[i][0], .4) + (R() - .5) * fr * 2, lerp(A[i][1], B[i][1], .55), lerp(A[i][2], B[i][2], .4) + (R() - .5) * fr * 2]); ph.push(R() * .35); }
+  const pos = new Float32Array(n * 3), col = new Float32Array(n * 3); const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const m = new THREE.PointsMaterial({ size, map: glowTex('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), vertexColors: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, sizeAttenuation: false, fog: false });
+  const p = new THREE.Points(geo, m); p.frustumCulled = false; const c0 = new THREE.Color('#d8b080'), c1 = new THREE.Color('#e8f0ff'), c = new THREE.Color();
+  p.userData.set = u => { for (let i = 0; i < n; i++) { const k = ease(clamp((u - ph[i]) / .65)); const q = 1 - k;
+      for (let j = 0; j < 3; j++) pos[i * 3 + j] = q * q * A[i][j] + 2 * q * k * C[i][j] + k * k * B[i][j];
+      c.copy(c0).lerp(c1, k).multiplyScalar(.45 + .75 * k); col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; }
+    geo.attributes.position.needsUpdate = true; geo.attributes.color.needsUpdate = true; m.opacity = clamp(u * 6); p.visible = u > .001; };
+  p.userData.set(0); return p;
+}
