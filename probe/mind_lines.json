@@ -8,7 +8,7 @@
 },
 {
 "id": "n2",
-"text": "In Rumi's Masnavi, a snake-catcher finds a huge snake in the mountains... frozen stiff.",
+"text": "In Rumi's Masnavi, a snake-catcher finds a large snake in the mountains... frozen stiff.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
@@ -22,14 +22,14 @@
 },
 {
 "id": "n4",
-"text": "The sun warms it. It wakes... and the crowd pays.",
+"text": "The sun warms it. It wakes... and the crowd pays the price.",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
 },
 {
 "id": "n5",
-"text": "Rumi's word for that snake is lust... in essence, the hungry self in all of us. And he asks:",
+"text": "Rumi calls that snake lust... in essence, the hungry self in all of us. And he asks:",
 "name": "en-US-ChristopherNeural",
 "rate": "-8%",
 "pitch": "-6Hz"
