@@ -1,0 +1,20 @@
+name: tmp fetch
+on:
+  push:
+    branches: ['tmp-jimmy-*']
+    paths: ['trigger.txt']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: timeout 240 python3 -m pip install --quiet pillow imageio-ffmpeg pymupdf
+      - run: python3 job.py run
+      - if: always()
+        run: python3 job.py pack

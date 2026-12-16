@@ -1,0 +1,30 @@
+{"tag":"c1","commons_budget":420,
+"commons":[
+ {"prefix":"mccall","q":"Frederick McCall","max":10},
+ {"prefix":"mccall2","q":"Fred McCall Calgary","max":8},
+ {"prefix":"carousel","q":"McCall merry-go-round Calgary 1919","max":6},
+ {"prefix":"jenny","q":"Curtiss JN-4 Canuck","max":8},
+ {"prefix":"jenny2","q":"Curtiss JN-4 Jenny 1919 barnstorming","max":6},
+ {"prefix":"se5","q":"Royal Aircraft Factory S.E.5a 1918","max":8},
+ {"prefix":"re8","q":"Royal Aircraft Factory R.E.8","max":6},
+ {"prefix":"cgyex","q":"Calgary Exhibition Stampede 1919","max":8},
+ {"prefix":"cgy1910","q":"Calgary 1910s Stephen Avenue","max":6},
+ {"prefix":"wopmay","q":"Wop May 1920 Calgary","max":6},
+ {"prefix":"stinson","q":"Stinson Detroiter SB-1","max":5},
+ {"prefix":"mc","q":"Military Cross medal ribbon","max":4},
+ {"prefix":"dso","q":"Distinguished Service Order insignia","max":4},
+ {"prefix":"dfc","q":"Distinguished Flying Cross United Kingdom medal","max":4},
+ {"prefix":"union","q":"Union Cemetery Calgary","max":6},
+ {"prefix":"yycold","q":"Calgary airport McCall Field","max":6},
+ {"prefix":"fokker","q":"Fokker D.VII 1918 Jasta","max":5},
+ {"prefix":"rfc","q":"Royal Flying Corps pilots 1918 aerodrome France","max":6},
+ {"prefix":"cef175","q":"175th Battalion CEF Medicine Hat","max":4},
+ {"prefix":"vernon","q":"Vernon British Columbia 1900s","max":4},
+ {"prefix":"hangar","q":"Hangar Flight Museum Calgary","max":6}
+],
+"og":[
+ {"prefix":"ucal/mccall_richardson","url":"https://digitalcollections.ucalgary.ca/asset-management/2R3BF1Y37KZ"}
+],
+"pdf":[
+ {"name":"ref/glenbow_mccall","url":"https://www.glenbow.org/wp-content/uploads/2024/10/McCall_Freddie.pdf","pages":[1,2,3],"dpi":150}
+]}
