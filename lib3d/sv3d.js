@@ -2021,3 +2021,86 @@ export function dustToStars({ n = 500, from = [0, 4, 0], fr = 30, to = [0, 300, 
     geo.attributes.position.needsUpdate = true; geo.attributes.color.needsUpdate = true; m.opacity = clamp(u * 6); p.visible = u > .001; };
   p.userData.set(0); return p;
 }
+
+// ---------- ep70 (Najaf: the hidden grave, the hunt and the first dome): quadruped (gazelle / hound / horse), horseRider, falcon, clayDome ----------
+// quadruped: stylised, featureless animal built from primitives; head towards -z, origin at the ground under the body centre.
+// userData.run(ph, amp) animates a bounding gallop (amp 0 = standing), userData.h = shoulder height. Original modelling only.
+function quadruped({ h = 1, col = '#b98a52', len = .9, girth = .2, neck = [.18, .42], neckR = .06, head = [.07, .075, .17], horns = false, ears = 'up', tail = 'short', legR = .035, belly = null } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: col, roughness: .9 });
+  const torso = new THREE.Group(); torso.position.y = h * 1.0; g.add(torso);
+  const body = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), m); body.scale.set(h * girth * .8, h * girth, h * len * .5); torso.add(body);
+  if (belly) { const bm = new THREE.MeshStandardMaterial({ color: belly, roughness: .9 }); const b = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 10), bm); b.scale.set(h * girth * .74, h * girth * .7, h * len * .44); b.position.y = -h * girth * .32; torso.add(b); }
+  const nk = new THREE.Group(); nk.position.set(0, h * girth * .5, -h * len * .42); torso.add(nk);
+  const nc = new THREE.CatmullRomCurve3([new THREE.Vector3(0, -h * .05, h * .04), new THREE.Vector3(0, h * neck[1] * .5, -h * neck[0] * .45), new THREE.Vector3(0, h * neck[1], -h * neck[0])]);
+  nk.add(new THREE.Mesh(new THREE.TubeGeometry(nc, 12, h * neckR, 8, false), m));
+  const hd = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), m); hd.scale.set(h * head[0], h * head[1], h * head[2]); hd.position.set(0, h * neck[1] + h * .02, -h * neck[0] - h * head[2] * .55); hd.rotation.x = .35; nk.add(hd);
+  if (horns) [-1, 1].forEach(s => { const c = new THREE.CatmullRomCurve3([new THREE.Vector3(s * h * .03, 0, 0), new THREE.Vector3(s * h * .045, h * .14, h * .06), new THREE.Vector3(s * h * .03, h * .3, h * .07), new THREE.Vector3(s * h * .05, h * .38, -h * .02)]);
+    const hn = new THREE.Mesh(new THREE.TubeGeometry(c, 12, h * .012, 5, false), new THREE.MeshStandardMaterial({ color: '#2a1e14', roughness: .6 })); hn.position.set(0, h * neck[1] + h * .07, -h * neck[0] - h * .05); nk.add(hn); });
+  [-1, 1].forEach(s => { const e = new THREE.Mesh(new THREE.ConeGeometry(h * .025, h * (ears === 'up' ? .09 : .06), 6), m); e.position.set(s * h * .045, h * neck[1] + h * .08, -h * neck[0] + h * .01);
+    e.rotation.z = s * (ears === 'up' ? -.4 : -1.3); nk.add(e); });
+  const tl = new THREE.Group(); tl.position.set(0, h * girth * .3, h * len * .48); torso.add(tl);
+  if (tail === 'long') { const c = new THREE.CatmullRomCurve3([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, -h * .12, h * .14), new THREE.Vector3(0, -h * .05, h * .32), new THREE.Vector3(0, h * .08, h * .4)]); tl.add(new THREE.Mesh(new THREE.TubeGeometry(c, 10, h * .015, 5, false), m)); }
+  else if (tail === 'horse') { const c = new THREE.CatmullRomCurve3([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, -h * .15, h * .12), new THREE.Vector3(0, -h * .45, h * .16)]); tl.add(new THREE.Mesh(new THREE.TubeGeometry(c, 10, h * .05, 6, false), new THREE.MeshStandardMaterial({ color: '#140c08', roughness: 1 }))); }
+  else { const t2 = new THREE.Mesh(new THREE.ConeGeometry(h * .025, h * .1, 6), m); t2.rotation.x = 2.4; tl.add(t2); }
+  const legs = []; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz], i) => { const lg = new THREE.Group(); lg.position.set(sx * h * girth * .55, h * .92, sz * h * len * .36);
+    lg.add(new THREE.Mesh(new THREE.CylinderGeometry(h * legR * 1.5, h * legR, h * .48, 7).translate(0, -h * .24, 0), m));
+    const lo = new THREE.Group(); lo.position.y = -h * .46; lo.add(new THREE.Mesh(new THREE.CylinderGeometry(h * legR * .9, h * legR * .7, h * .46, 6).translate(0, -h * .23, 0), m)); lg.add(lo); g.add(lg); legs.push({ lg, lo, front: sz < 0, s: sx }); });
+  g.userData.h = h;
+  g.userData.run = (ph, amp = 1) => { legs.forEach(L => { const p = ph + (L.front ? 0 : Math.PI * .9) + L.s * .25; const a = Math.sin(p);
+      L.lg.rotation.x = (L.front ? -a : a) * .75 * amp; L.lo.rotation.x = (L.front ? Math.max(0, Math.cos(p)) * -.9 : Math.max(0, -Math.cos(p)) * .9) * amp; });
+    torso.rotation.x = Math.sin(ph) * .12 * amp; torso.position.y = h * 1.0 + Math.abs(Math.sin(ph)) * h * .1 * amp; nk.rotation.x = Math.cos(ph) * .1 * amp; };
+  g.userData.run(0, 0); return g;
+}
+export function gazelle({ h = .9, col = '#c08f55' } = {}) { return quadruped({ h, col, len: .95, girth: .19, neck: [.12, .45], neckR: .05, head: [.06, .065, .15], horns: true, ears: 'up', tail: 'short', legR: .028, belly: '#efe2c8' }); }
+export function hound({ h = .72, col = '#3a2e24' } = {}) { return quadruped({ h, col, len: 1.05, girth: .17, neck: [.2, .32], neckR: .055, head: [.055, .06, .2], ears: 'flop', tail: 'long', legR: .03 }); }
+// horseRider: a horse (quadruped) with a featureless dark rider seated on it; userData.run(ph, amp); userData.rider.
+export function horseRider({ h = 1.5, col = '#3b2618', rider = true } = {}) {
+  const g = quadruped({ h, col, len: 1.1, girth: .24, neck: [.3, .55], neckR: .1, head: [.08, .1, .26], ears: 'up', tail: 'horse', legR: .05 });
+  const mane = new THREE.Mesh(new THREE.BoxGeometry(h * .04, h * .45, h * .2), new THREE.MeshStandardMaterial({ color: '#140c08', roughness: 1 })); mane.position.set(0, h * 1.35, -h * .62); mane.rotation.x = -.6; g.add(mane);
+  if (rider) { const r = silhouette({ pose: 'stand', h: 1.7 }); r.scale.set(1, .62, 1); r.position.set(0, h * 1.12, 0); g.add(r); g.userData.rider = r;
+    const cloak = new THREE.Mesh(new THREE.ConeGeometry(.55, 1.1, 12, 1, true), MAT.dark()); cloak.position.set(0, h * 1.12 + .75, .05); g.add(cloak); }
+  const run0 = g.userData.run; g.userData.run = (ph, amp = 1) => { run0(ph, amp); if (g.userData.rider) g.userData.rider.position.y = h * 1.12 + Math.abs(Math.sin(ph)) * h * .1 * amp; };
+  return g;
+}
+// falcon: small dark bird with flapping wings; userData.flap(ph, amp); head towards -z.
+export function falcon({ span = 1.1, col = '#2a2018' } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: col, roughness: .8, side: THREE.DoubleSide });
+  const b = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), m); b.scale.set(span * .07, span * .07, span * .22); g.add(b);
+  const hd = new THREE.Mesh(new THREE.SphereGeometry(span * .06, 10, 8), m); hd.position.set(0, span * .02, -span * .22); g.add(hd);
+  const tail = new THREE.Mesh(new THREE.CircleGeometry(span * .14, 8, -Math.PI * .7, Math.PI * .4), m); tail.rotation.x = -Math.PI / 2; tail.position.z = span * .14; g.add(tail);
+  const ws = new THREE.Shape(); ws.moveTo(0, -span * .1); ws.lineTo(span * .5, -span * .02); ws.lineTo(span * .42, span * .1); ws.lineTo(0, span * .12); ws.closePath();
+  const wings = [-1, 1].map(s => { const p = new THREE.Group(); const w = new THREE.Mesh(new THREE.ShapeGeometry(ws), m); w.rotation.x = -Math.PI / 2; w.scale.x = s; p.add(w); g.add(p); return p; });
+  g.userData.flap = (ph, amp = 1) => { wings.forEach((p, i) => { p.rotation.z = (i ? 1 : -1) * Math.sin(ph) * .7 * amp; }); };
+  return g;
+}
+// clayDome: the first small domed building over a grave as the narration describes it — a plain mud-brick square room with an arched door,
+// a low drum and a dome of RED CLAY, a GREEN glazed JAR set on its top. userData.grow(u) raises it course by course (walls, then dome, then jar),
+// glow(u) lights the doorway from within. Origin = ground centre. userData.top = y of the jar's top.
+export function clayDome({ r = 3, seed = 70 } = {}) {
+  const g = new THREE.Group(); const clay = new THREE.MeshStandardMaterial({ color: '#a8583c', roughness: .95 }), wall = new THREE.MeshStandardMaterial({ color: '#b98c62', roughness: .95 });
+  const W = r * 2.3, Hw = r * 1.25;
+  const walls = new THREE.Mesh(new THREE.BoxGeometry(W, Hw, W), wall); walls.position.y = Hw / 2;
+  const dm = new THREE.MeshStandardMaterial({ color: '#1a0e06', emissive: '#ffc070', emissiveIntensity: 0 });
+  const door = new THREE.Group(); const dw = r * .7, dh = r * .9;
+  const dr = new THREE.Mesh(new THREE.PlaneGeometry(dw, dh), dm); dr.position.y = dh / 2; door.add(dr);
+  const arch = new THREE.Mesh(new THREE.CircleGeometry(dw / 2, 16, 0, Math.PI), dm); arch.position.y = dh; door.add(arch); door.position.z = W / 2 + .02;
+  const wallG = new THREE.Group(); wallG.add(walls, door); g.add(wallG);
+  const parapet = new THREE.Mesh(new THREE.BoxGeometry(W * 1.04, r * .12, W * 1.04), clay); parapet.position.y = Hw + r * .06; wallG.add(parapet);
+  const drum = new THREE.Mesh(new THREE.CylinderGeometry(r * .92, r * .95, r * .35, 32), clay); drum.position.y = Hw + r * .3;
+  const prof = []; for (let i = 0; i <= 24; i++) { const a = i / 24 * Math.PI / 2; prof.push(new THREE.Vector2(Math.cos(a) * r * .92, Math.sin(a) * r * 1.05 + Math.pow(i / 24, 6) * r * .18)); }
+  const shell = new THREE.Mesh(new THREE.LatheGeometry(prof, 40), clay); shell.position.y = Hw + r * .47;
+  const domeG = new THREE.Group(); domeG.add(drum, shell); g.add(domeG);
+  const jp = [[0, 0], [.16, 0], [.26, .12], [.3, .3], [.24, .5], [.12, .62], [.1, .72], [.15, .78], [0, .78]].map(([x, y]) => new THREE.Vector2(x * r * .9, y * r * .9));
+  const jm = new THREE.MeshStandardMaterial({ color: '#2f8a52', roughness: .25, metalness: .1, emissive: '#0a3a1a', emissiveIntensity: .3 });
+  const jar = new THREE.Mesh(new THREE.LatheGeometry(jp, 24), jm); const jy = Hw + r * .47 + r * 1.23 - r * .05; jar.position.y = jy; g.add(jar);
+  const L = new THREE.PointLight('#ffc878', 0, r * 6, 1.6); L.position.set(0, dh * .6, W / 2 + r * .6); g.add(L);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,220,150,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.setScalar(r * 2.2); halo.position.set(0, dh * .55, W / 2 + .3); g.add(halo);
+  const dust = particles({ n: 160, box: [W * 1.6, r * 3, W * 1.6], center: [0, r * 1.5, 0], color: '#e8c89a', size: 3, speed: .5, seed, opacity: 0 }); g.add(dust);
+  g.userData.top = jy + r * .7;
+  g.userData.grow = u => { const a = clamp(u / .5), b = clamp((u - .5) / .35), c = clamp((u - .85) / .15);
+    wallG.scale.set(1, Math.max(.001, easeOut(a)), 1); wallG.visible = a > 0; domeG.visible = b > 0; domeG.scale.set(1, 1, 1);
+    domeG.position.y = -(1 - easeOut(b)) * (r * 1.6); domeG.scale.y = Math.max(.001, easeOut(b)); jar.visible = c > 0; jar.scale.setScalar(Math.max(.001, easeOut(c)));
+    dust.material.uniforms.opacity.value = .7 * Math.sin(clamp(u) * Math.PI); };
+  g.userData.glow = u => { const k = clamp(u); dm.emissiveIntensity = .9 * k; L.intensity = 6 * k; halo.material.opacity = .3 * k; };
+  g.userData.grow(1); g.userData.glow(0); return g;
+}
