@@ -1,0 +1,200 @@
+{
+ "kokoro": [
+  {
+   "id": "b1",
+   "text": "मैं दरवाज़ा खोल देता हूँ!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k0",
+   "text": "मामा! दादी और बासिम लिफ़्ट में फँस गए!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "b2",
+   "text": "अंदर तो अँधेरा हो गया!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "मामाऽऽ... मुझे बहुत डर लग रहा हैऽऽ... मुझे गले लगाओऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "q1",
+   "text": "दादी, बासिम! मैं आ रहा हूँ!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "एक... दो... तीन... उठाओ!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b3",
+   "text": "लिफ़्ट ऊपर जा रही है!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "उफ़! बहुत भारी है!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q4",
+   "text": "अब ऊपर चलो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "dn",
+   "text": "मॉल की लिफ़्ट में फिर दिखा... छोटा सुनहरा हीरो!",
+   "voice": "hm_omega",
+   "speed": 1.0
+  },
+  {
+   "id": "ar",
+   "text": "आख़िर कौन है ये छोटा हीरो?",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "k2",
+   "text": "दादी, लिफ़्ट में अँधेरा था ना... सब सपना लगा होगा!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "k3",
+   "text": "मेरा पेज! पकड़ो!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "dd1",
+   "text": "ہائے! یہ تو دو منزلوں کے بیچ میں اٹک گئی!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "dd2",
+   "text": "نہیں باسم! دروازے کو ہاتھ مت لگاؤ!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "a1",
+   "text": "ہائے! لفٹ تو بیچ میں رک گئی ہے!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "bb1",
+   "text": "میں بٹن دباتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "bb2",
+   "text": "ارے! یہ تو چل ہی نہیں رہا!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "am1",
+   "text": "بجلی کا جھٹکا لگا ہے! میں کنٹرول روم جاتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "a2",
+   "text": "ابھی نہیں قاسم! سب یہیں رکو!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a4",
+   "text": "اچھا اچھا، رو مت! ادھر آؤ!",
+   "asr": 0,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "dd3",
+   "text": "ہائے! نیچے گر رہی ہے!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "dd4",
+   "text": "باسم! وہ پیلی گھنٹی دباؤ!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "am2",
+   "text": "گھنٹی بجی! ایمرجنسی بریک لگاتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "am3",
+   "text": "دروازہ میں کھولتا ہوں! آرام سے باہر آؤ۔",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "am4",
+   "text": "لفٹ میں پھنسو تو گھنٹی دباؤ، گھبراؤ مت... اور دروازہ خود کبھی مت کھولو!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "dd5",
+   "text": "ایک چھوٹا سا سنہرا ہیرو تھا... بالکل ہمارے قاسم جتنا!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، لفٹ میں پھنسو تو گھنٹی دباؤ، اور گھبراؤ مت! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"episode": 21, "title_roman": "Lift Mein Phanse", "build": "2.5D (Dec 17 run)",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep21/",
+ "metricool": {"youtube_full": {"when": "2026-12-18 18:30 PKT", "uuid": "5881188344905352581"}, "instagram_reel": {"when": "2026-12-18 19:35 PKT", "uuid": "-691621712276077345"},
+  "facebook_reel": {"when": "2026-12-18 19:35 PKT", "uuid": "2342088821030407377"}, "youtube_short": {"when": "2026-12-19 18:30 PKT", "uuid": "-6229460497581653671"},
+  "instagram_short_reel": {"when": "2026-12-19 19:35 PKT", "uuid": "-2578549413456887257"}, "facebook_short_reel": {"when": "2026-12-19 19:35 PKT", "uuid": "4599932979713099954"}},
+ "youtube_title": "लिफ़्ट बीच में रुक गई! Lift Wala Cartoon | Susuman Ep 21 | Hindi Urdu Cartoon for Kids",
+ "short_title": "लिफ़्ट में फँसे दादी और बासिम! | Susuman | Hindi Urdu Cartoon #shorts",
+ "chapters": ["0:00 Lift ruk gayi! Dadi aur Basim andar", "0:11 Mall mein hungama — button bekaar, bijli ka jhatka", "0:28 Mama! Suusuu aayi hai! (Sakina ki jhappi)", "0:51 SUUU-SUUU-MAN lift ke neeche — lift gir rahi hai!", "1:05 Peeli ghanti dabao! Emergency brake", "1:18 Darwaza khula — sab sahi salamat", "1:37 Kuch nahi Mama!", "1:52 Agle episode mein… + aaj ki seekh"],
+ "notes": "No 😱 in titles and no keyword list in the description (Nov 20 kids-quality rule). Voices: Ammar (ur-IN-SalmanNeural -5%/-15Hz) and the TV anchors Daniel (Kokoro hm_omega) + Amara (Kokoro hf_alpha) used again, ASR-checked; 'Emergency brake' written in Urdu script inside Ammar's line (ASR heard it fine). New in code: the 2.5D MALL ATRIUM (atrium(), glass lift tower, festoons, shop rows), the shaft cutaway (cutBack/cutMid/cutCabin/cutFront, Ep 20 flash coordinates), the mall washroom corridor (corridorWC), control-room inset, mall big screen (mallNews), Ep 22 diary-page flash."}
