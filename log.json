@@ -13920,5 +13920,33 @@
     "status": "PENDING"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 17 (16:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-17 16:41 check (22:41 UTC); data fetched ~23:00 UTC (first probe run hung and was cancelled; retried with a watchdog)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z to 23Z Dec 17): high 5.5 C (max_air_temp_pst1hr, hour ending 21Z), low -2.3 C (08Z hour); 3.5 C at 23Z. Top-5 high for Dec 17 (1926-2025) needs >= 11.7; bottom-5 low needs <= -25.0: neither close.",
+   "chinook_ge_15": false,
+   "max_24h_rise_c": 13.0,
+   "chinook_note": "largest 24 h rise still -9.2 (Dec 16 14Z) to 3.8 (Dec 17 07:52Z) = 13.0 C, below 15",
+   "gust": "max gust today 70.6 km/h (10Z), below 80; afternoon gusts 27-42",
+   "snow": "no precipitation reported (pcpn_amt_pst6hrs 0.0, snow depth 0)",
+   "alerts": "same 3 wind warnings (issued 10:27Z) for Foothills Co. and Rocky View Co., not Calgary; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "15 (local day to 22:58Z) vs 365 prior days: max 111 / p99 53; same-time-of-day p99 37 (max 90): not rare",
+   "news": "web search ~16:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified at 16:41; no moment posted; 19:41 check continues",
+  "evidence": "production/2026-12-17-MOMENT-watch/check-1641/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261217/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
