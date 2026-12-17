@@ -1,13 +1,19 @@
 {
  "v": [
-  "On this day in nineteen oh three, Calgary was waiting on a new phone line to Edmonton.",
-  "A hundred and twenty-three years ago today, the Edmonton Bulletin said Bell linemen were stringing the wire into Lacombe.",
-  "The whole line, Edmonton to Calgary, was expected to work by the end of next week.",
-  "It took longer.",
-  "Five days later, the paper said the wire was done, but the phones for the northern section hadn't arrived.",
-  "In January, the paper reported the line was in regular working order.",
-  "Today, you can call Edmonton from your pocket.",
-  "Could you wait weeks for a phone line to Edmonton? Yes or no?"
+  "Calgary had its own Triple A baseball team.",
+  "The Calgary Cannons played at Burns Stadium, just north of McMahon Stadium.",
+  "Their first season was nineteen eighty-five, and the home opener was snowed out.",
+  "Future big-league stars played here, including Edgar Martinez and Alex Rodriguez.",
+  "After two thousand two, the team moved to Albuquerque and became the Isotopes.",
+  "In twenty twenty-five, the stadium came down, to make way for a planned fieldhouse.",
+  "Did you ever catch a Cannons game? Yes or no? Drop your memories below."
  ],
- "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
+ "_cfg": {
+  "voice": {
+   "v": "af_heart"
+  },
+  "speed": {
+   "v": 1.0
+  }
+ }
 }
