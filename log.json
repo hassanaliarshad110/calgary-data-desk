@@ -13347,5 +13347,87 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1903: a phone line to Edmonton was expected \"by the end of next week\"",
+  "topic_used": "Daily Edmonton Bulletin, Thu Dec 17, 1903, p. 2: 'The Bell Telephone linemen are stringing the wires into Lacombe for the long distance line. It is expected to have the entire line from Edmonton to Calgary in working order by the end of next week.' Follow-ups in the same paper: Dec 22, 1903 p. 8 (line completed Calgary to Edmonton; instruments for the northern section expected daily); Jan 2, 1904 p. 4 (working Wetaskiwin-Calgary only); Jan 11, 1904 p. 4 (communication established Calgary-Edmonton, regular working order). Today beat: you can call Edmonton from your pocket.",
+  "changed_from_calendar": null,
+  "paper": "Daily Edmonton Bulletin (Edmonton, Alta., daily), Vol. 1 No. 292",
+  "page": 2,
+  "year": 1903,
+  "issue_date": "1903-12-17",
+  "archive_id": "EDE_1903121701",
+  "scan_shown": "real page-image crops only: p. 1 nameplate + date line 'EDMONTON, ALBERTA, THURSDAY, DECEMBER 17, 1903'; p. 2 item only; Dec 22, 1903 p. 8 item only; Jan 11, 1904 p. 4 item only. No crime, death or tragedy in any crop.",
+  "central_figure": "Bell long-distance line Edmonton-Calgary expected 'by the end of next week'; reported in regular working order Jan 11, 1904",
+  "sources": [
+   "https://archive.org/details/EDE_1903121701",
+   "https://archive.org/metadata/EDE_1903121701",
+   "https://archive.org/download/EDE_1903121701/page/n0.jpg",
+   "https://archive.org/download/EDE_1903121701/page/n1.jpg",
+   "https://archive.org/download/EDE_1903121701/EDE_1903121701_djvu.txt",
+   "https://archive.org/details/EDE_1903122201",
+   "https://archive.org/download/EDE_1903122201/page/n7.jpg",
+   "https://archive.org/details/EDE_1904010201",
+   "https://archive.org/details/EDE_1904011101",
+   "https://archive.org/download/EDE_1904011101/page/n3.jpg",
+   "https://en.wikipedia.org/wiki/Lacombe,_Alberta",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "package": "packages/2026-12-17-HISTORY-1903-phone-line.md",
+  "production": "production/2026-12-17-HISTORY-1903-phone-line/",
+  "identity": "storyteller (sepia film, torn clippings, highlighted scans, drawn route map Calgary-Lacombe-Edmonton with a wire on poles that stops short, tear-off calendar, drawn pocket phone)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-17-HISTORY.md",
+   "note": "R1 NOT APPROVED (audits/2026-12-17-HISTORY-round1.md): hook/line 0 paraphrased 'by the end of next week' as 'by next week' (quote now exact); 'finally' removed; calendar re-timed to DEC 26 → JAN. R2 APPROVED; table-only advisories applied."
+  },
+  "stories_dropped": [
+   "1902, 1904, 1906, 1909, 1910, 1913, 1916: years used in the last 7 days",
+   "1900 Edmonton Bulletin Dec 17: Calgary only in ads, hotel arrivals, a merchant biography and a swindler item (crime)",
+   "1901: no Dec 17 issue in the archive",
+   "1905 and 1911: Dec 17 a Sunday",
+   "1907 Dec 17: 'Cheap power at Calgary' letter (one writer's claim: backup 1); running championship (thin)",
+   "1908 Dec 17: mayoral election (mayor story ran Dec 8); Eye Opener (Dec 3 story); court case; death notice",
+   "1912 Dec 17: building permits table (building record ran Dec 13)",
+   "1914-1915 Dec 17: war/convention notices; forgery sentence and a murder (excluded)"
+  ],
+  "backups": [
+   "Edmonton Daily Bulletin, Dec 17, 1907: 'CHEAP POWER AT CALGARY' letter",
+   "Daily Edmonton Bulletin, Dec 17, 1903, p. 2: CPR coal rate Strathcona to Calgary",
+   "Edmonton Bulletin Dec 17, 1919 / 1921 issues (unread)"
+  ],
+  "no_repeat_note": "Dec 6 HISTORY (1907) was Calgary's local government phone exchange; today is Bell's intercity long-distance line (auditor: distinct story, soft thematic overlap 11 days apart, outside the 7-day window).",
+  "length_s": 43.5,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-HISTORY-1903-phone-line/calgary-on-this-day-2026-12-17.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-HISTORY-1903-phone-line/calgary-on-this-day-2026-12-17-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-17-HISTORY-1903-phone-line/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-17-HISTORY-1903-phone-line/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -4.6 dBFS",
+   "size_mb": 6.1,
+   "asr": "mean 0.988, 8 lines, no check lines, pauses_closed none; 'Lacombe' heard as 'the comb' (voice-list luh-KOHM)",
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "status": "scheduled",
+  "publish_at": "2026-12-17T11:00",
+  "schedule_note": "11:00 slot as planned (other Calgary Insight posts today: 10:00, 17:00)",
+  "posted": [
+   {
+    "metricool_id": 472821003,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2908361309379211621",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-17T11:00"
+   }
+  ]
  }
 ]

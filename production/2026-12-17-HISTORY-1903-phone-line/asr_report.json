@@ -1,0 +1,186 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.988
+  }
+ },
+ "lexicon_entries": 99,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh three, Calgary was waiting on a new phone line to Edmonton.",
+    "said": "On this day in nineteen oh three, Calgary was waiting on a new phone line to Edmuntn.",
+    "heard": "On this day in 1903, Calgary was waiting on a new phone line to Edmonton.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.739,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-three years ago today, the Edmonton Bulletin said Bell linemen were stringing the wire into Lacombe.",
+    "said": "A hundred and twenty-three years ago today, the Edmuntn Bulletin said Bell linemen were stringing the wire into Lacombe.",
+    "heard": "123 years ago today, the Edmonton Bulletin said Bell Lineman were stringing the wire into the comb.",
+    "acc": 0.9,
+    "mismatches": [
+     "a->one",
+     "lacombe->the"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.9
+     }
+    ],
+    "dur": 7.893,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The whole line, Edmonton to Calgary, was expected to work by the end of next week.",
+    "said": "The whole line, Edmuntn to Calgary, was expected to work by the end of next week.",
+    "heard": "The whole line, Edmonton to Calgary, was expected to work by the end of next week.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.739,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It took longer.",
+    "said": "It took longer.",
+    "heard": "It took longer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.344,
+    "input_lufs": -20.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Five days later, the paper said the wire was done, but the phones for the northern section hadn't arrived.",
+    "said": "Five days later, the paper said the wire was done, but the phones for the northern section hadn't arrived.",
+    "heard": "Five days later the paper said the wire was done, but the phones for the northern section hadn't arrived.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.04,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "In January, the paper reported the line was in regular working order.",
+    "said": "In January, the paper reported the line was in regular working order.",
+    "heard": "In January, the paper reported the line was in regular working order.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.013,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Today, you can call Edmonton from your pocket.",
+    "said": "Today, you can call Edmuntn from your pocket.",
+    "heard": "Today, you can call Edmonton from your pocket.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.965,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Could you wait weeks for a phone line to Edmonton? Yes or no?",
+    "said": "Could you wait weeks for a phone line to Edmuntn? Yes or no?",
+    "heard": "Could you wait weeks for a phone line to Edmonton? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.603,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
