@@ -13429,5 +13429,34 @@
     "publish_at": "2026-12-17T11:00"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 17 (10:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-17 10:41 Calgary (16:41 UTC); data fetched 16:59 UTC",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z to 16Z Dec 17): high 3.8 C (07:52Z special obs; max_air_temp_pst1hr 3.8 at 08Z), low -2.3 C (08Z hour); 0.5 C at 16Z. Top-5 high for Dec 17 (1926-2025) needs >= 11.7 (record 13.9 in 1953 and 1954); bottom-5 low needs <= -25.0: neither close. ECCC forecast high +3, low -2 tonight.",
+   "chinook_ge_15": false,
+   "max_24h_rise_c": 13.0,
+   "chinook_note": "westerly wind shift at 07:48Z (dir 289) lifted temp from -2.2 to 3.6 C within the hour; rise from Dec 16 low -9.2 (14Z) to 3.8 is 13.0 C, below the 15 C threshold",
+   "gust": "max gust 70.6 km/h (10Z, max_wnd_gst_spd_10m_pst10mts), below 80; forecast gusts 40-50",
+   "snow": "no snowfall/precip reported today (pcpn_amt_pst6hrs 0.0)",
+   "alerts": "api.weather.gc.ca bbox: 3 wind warnings issued 10:27Z for Foothills Co. (Okotoks/De Winton, Priddis) and Rocky View Co. (Bragg Creek/Tsuu T'ina), not for Calgary; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "5 (local day to 16:36Z) vs 364 prior days: p99 58 / max 111; same-time-of-day p99 26: not rare",
+   "news": "web search 11:05: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified at 10:41; no moment posted; 16:41 and 19:41 checks continue",
+  "evidence": "production/2026-12-17-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261217/CYYC/",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html (stations 2205, 50430; Dec 17 1926-2025)",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]

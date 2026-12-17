@@ -1,0 +1,2618 @@
+{
+"2205_1926": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1926-12-17",
+"Max Temp (\u00b0C)": "-2.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1927": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1927-12-17",
+"Max Temp (\u00b0C)": "-3.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-10.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1928": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1928-12-17",
+"Max Temp (\u00b0C)": "9.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1929": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1929-12-17",
+"Max Temp (\u00b0C)": "-15.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-23.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-19.5",
+"Total Snow (cm)": "2.5",
+"Total Precip (mm)": "2.5",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1930": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1930-12-17",
+"Max Temp (\u00b0C)": "3.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1931": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1931-12-17",
+"Max Temp (\u00b0C)": "6.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1932": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1932-12-17",
+"Max Temp (\u00b0C)": "-2.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1933": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1933-12-17",
+"Max Temp (\u00b0C)": "2.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-3.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1934": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1934-12-17",
+"Max Temp (\u00b0C)": "0.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1935": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1935-12-17",
+"Max Temp (\u00b0C)": "4.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1936": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1936-12-17",
+"Max Temp (\u00b0C)": "5.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1937": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1937-12-17",
+"Max Temp (\u00b0C)": "5.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1938": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1938-12-17",
+"Max Temp (\u00b0C)": "4.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1939": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1939-12-17",
+"Max Temp (\u00b0C)": "2.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1940": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1940-12-17",
+"Max Temp (\u00b0C)": "1.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-6.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1941": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1941-12-17",
+"Max Temp (\u00b0C)": "1.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1942": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1942-12-17",
+"Max Temp (\u00b0C)": "-9.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-11.7",
+"Total Snow (cm)": "0.3",
+"Total Precip (mm)": "0.3",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1943": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1943-12-17",
+"Max Temp (\u00b0C)": "11.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1944": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1944-12-17",
+"Max Temp (\u00b0C)": "5.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-10.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1945": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1945-12-17",
+"Max Temp (\u00b0C)": "-11.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-18.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-14.7",
+"Total Snow (cm)": "0.3",
+"Total Precip (mm)": "0.3",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1946": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1946-12-17",
+"Max Temp (\u00b0C)": "-2.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-20.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-11.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1947": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1947-12-17",
+"Max Temp (\u00b0C)": "3.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1948": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1948-12-17",
+"Max Temp (\u00b0C)": "-6.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-24.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-15.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1949": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1949-12-17",
+"Max Temp (\u00b0C)": "-19.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-21.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-20.3",
+"Total Snow (cm)": "2.0",
+"Total Precip (mm)": "2.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1950": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1950-12-17",
+"Max Temp (\u00b0C)": "6.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1951": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1951-12-17",
+"Max Temp (\u00b0C)": "-15.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-20.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-18.1",
+"Total Snow (cm)": "2.3",
+"Total Precip (mm)": "2.3",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1952": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1952-12-17",
+"Max Temp (\u00b0C)": "-5.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-6.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1953": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1953-12-17",
+"Max Temp (\u00b0C)": "13.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-11.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1954": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1954-12-17",
+"Max Temp (\u00b0C)": "13.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "2.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "8.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1955": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1955-12-17",
+"Max Temp (\u00b0C)": "-16.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-25.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-20.9",
+"Total Snow (cm)": "0.8",
+"Total Precip (mm)": "0.8",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "35",
+"Dir of Max Gust (10s deg)": "36"
+}
+]
+},
+"2205_1956": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1956-12-17",
+"Max Temp (\u00b0C)": "7.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-21.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "12",
+"Spd of Max Gust (km/h)": "76",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1957": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1957-12-17",
+"Max Temp (\u00b0C)": "8.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-3.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.8",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "55",
+"Dir of Max Gust (10s deg)": "25"
+}
+]
+},
+"2205_1958": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1958-12-17",
+"Max Temp (\u00b0C)": "7.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "2.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "61",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1959": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1959-12-17",
+"Max Temp (\u00b0C)": "-4.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-10.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "45",
+"Dir of Max Gust (10s deg)": "16"
+}
+]
+},
+"2205_1960": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1960-12-17",
+"Max Temp (\u00b0C)": "-6.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-9.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "58",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1961": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1961-12-17",
+"Max Temp (\u00b0C)": "-10.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-24.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-17.2",
+"Total Snow (cm)": "9.1",
+"Total Precip (mm)": "6.6",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "68",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1962": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1962-12-17",
+"Max Temp (\u00b0C)": "6.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1963": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1963-12-17",
+"Max Temp (\u00b0C)": "-15.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-28.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-22.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "13",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1964": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1964-12-17",
+"Max Temp (\u00b0C)": "-10.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-28.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-19.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1965": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1965-12-17",
+"Max Temp (\u00b0C)": "0.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.8",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "56",
+"Dir of Max Gust (10s deg)": "25"
+}
+]
+},
+"2205_1966": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1966-12-17",
+"Max Temp (\u00b0C)": "6.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "64",
+"Dir of Max Gust (10s deg)": "25"
+}
+]
+},
+"2205_1967": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1967-12-17",
+"Max Temp (\u00b0C)": "-3.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.4",
+"Total Snow (cm)": "0.8",
+"Total Precip (mm)": "0.5",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "58",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1968": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1968-12-17",
+"Max Temp (\u00b0C)": "0.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-15.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.8",
+"Total Snow (cm)": "2.0",
+"Total Precip (mm)": "2.0",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "39",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1969": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1969-12-17",
+"Max Temp (\u00b0C)": "1.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-6.1",
+"Total Snow (cm)": "0.3",
+"Total Precip (mm)": "0.3",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "39",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1970": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1970-12-17",
+"Max Temp (\u00b0C)": "-17.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-23.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-20.6",
+"Total Snow (cm)": "1.8",
+"Total Precip (mm)": "1.3",
+"Snow on Grnd (cm)": "10",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1971": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1971-12-17",
+"Max Temp (\u00b0C)": "-2.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.3",
+"Total Snow (cm)": "13.0",
+"Total Precip (mm)": "9.1",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "35",
+"Dir of Max Gust (10s deg)": "2"
+}
+]
+},
+"2205_1972": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1972-12-17",
+"Max Temp (\u00b0C)": "5.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-14.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "13",
+"Spd of Max Gust (km/h)": "48",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1973": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1973-12-17",
+"Max Temp (\u00b0C)": "-2.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.2",
+"Total Snow (cm)": "3.6",
+"Total Precip (mm)": "2.3",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1974": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1974-12-17",
+"Max Temp (\u00b0C)": "5.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.9",
+"Total Snow (cm)": "1.0",
+"Total Precip (mm)": "0.5",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "64",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1975": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1975-12-17",
+"Max Temp (\u00b0C)": "3.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-17.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "15",
+"Spd of Max Gust (km/h)": "53",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1976": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1976-12-17",
+"Max Temp (\u00b0C)": "10.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-3.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "3.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "97",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1977": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1977-12-17",
+"Max Temp (\u00b0C)": "-3.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1978": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1978-12-17",
+"Max Temp (\u00b0C)": "-6.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-15.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-10.8",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1979": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1979-12-17",
+"Max Temp (\u00b0C)": "3.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "16",
+"Spd of Max Gust (km/h)": "33",
+"Dir of Max Gust (10s deg)": "26"
+}
+]
+},
+"2205_1980": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1980-12-17",
+"Max Temp (\u00b0C)": "2.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-11.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.4",
+"Total Snow (cm)": "3.4",
+"Total Precip (mm)": "1.8",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "56",
+"Dir of Max Gust (10s deg)": "2"
+}
+]
+},
+"2205_1981": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1981-12-17",
+"Max Temp (\u00b0C)": "2.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1982": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1982-12-17",
+"Max Temp (\u00b0C)": "6.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-0.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "54",
+"Dir of Max Gust (10s deg)": "30"
+}
+]
+},
+"2205_1983": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1983-12-17",
+"Max Temp (\u00b0C)": "-19.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-31.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-25.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "13",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1984": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1984-12-17",
+"Max Temp (\u00b0C)": "-14.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-26.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-20.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1985": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1985-12-17",
+"Max Temp (\u00b0C)": "7.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-3.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "61",
+"Dir of Max Gust (10s deg)": "26"
+}
+]
+},
+"2205_1986": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1986-12-17",
+"Max Temp (\u00b0C)": "10.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-10.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "59",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"2205_1987": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1987-12-17",
+"Max Temp (\u00b0C)": "-3.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-15.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-9.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1988": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1988-12-17",
+"Max Temp (\u00b0C)": "12.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "3.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "41",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1989": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1989-12-17",
+"Max Temp (\u00b0C)": "-9.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-19.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-14.8",
+"Total Snow (cm)": "1.0",
+"Total Precip (mm)": "0.6",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "35",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"2205_1990": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1990-12-17",
+"Max Temp (\u00b0C)": "3.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-14.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.2",
+"Total Snow (cm)": "0.2",
+"Total Precip (mm)": "0.2",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "87",
+"Dir of Max Gust (10s deg)": "36"
+}
+]
+},
+"2205_1991": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1991-12-17",
+"Max Temp (\u00b0C)": "3.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1992": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1992-12-17",
+"Max Temp (\u00b0C)": "-8.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-22.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-15.2",
+"Total Snow (cm)": "1.0",
+"Total Precip (mm)": "1.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "67",
+"Dir of Max Gust (10s deg)": "35"
+}
+]
+},
+"2205_1993": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1993-12-17",
+"Max Temp (\u00b0C)": "2.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1994": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1994-12-17",
+"Max Temp (\u00b0C)": "3.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1995": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1995-12-17",
+"Max Temp (\u00b0C)": "-2.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-17.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-10.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "22",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1996": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1996-12-17",
+"Max Temp (\u00b0C)": "-13.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-21.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-17.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "15",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_1997": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1997-12-17",
+"Max Temp (\u00b0C)": "8.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "63",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_1998": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1998-12-17",
+"Max Temp (\u00b0C)": "10.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.7",
+"Total Snow (cm)": "0.2",
+"Total Precip (mm)": "0.2",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "85",
+"Dir of Max Gust (10s deg)": "35"
+}
+]
+},
+"2205_1999": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "1999-12-17",
+"Max Temp (\u00b0C)": "4.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "39",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_2000": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2000-12-17",
+"Max Temp (\u00b0C)": "2.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "48",
+"Dir of Max Gust (10s deg)": "30"
+}
+]
+},
+"2205_2001": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2001-12-17",
+"Max Temp (\u00b0C)": "7.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "61",
+"Dir of Max Gust (10s deg)": "30"
+}
+]
+},
+"2205_2002": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2002-12-17",
+"Max Temp (\u00b0C)": "5.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-8.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "35",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_2003": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2003-12-17",
+"Max Temp (\u00b0C)": "3.5",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "56",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"2205_2004": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2004-12-17",
+"Max Temp (\u00b0C)": "10.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "57",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_2005": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2005-12-17",
+"Max Temp (\u00b0C)": "-11.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-17.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-14.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_2006": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2006-12-17",
+"Max Temp (\u00b0C)": "-0.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-15.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-7.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "37",
+"Dir of Max Gust (10s deg)": "29"
+}
+]
+},
+"2205_2007": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2007-12-17",
+"Max Temp (\u00b0C)": "3.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_2008": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2008-12-17",
+"Max Temp (\u00b0C)": "-7.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-21.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-14.5",
+"Total Snow (cm)": "3.0",
+"Total Precip (mm)": "1.4",
+"Snow on Grnd (cm)": "25",
+"Spd of Max Gust (km/h)": "56",
+"Dir of Max Gust (10s deg)": "36"
+}
+]
+},
+"2205_2009": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2009-12-17",
+"Max Temp (\u00b0C)": "6.5",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_2010": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2010-12-17",
+"Max Temp (\u00b0C)": "-10.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-13.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-12.2",
+"Total Snow (cm)": "2.2",
+"Total Precip (mm)": "0.4",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"2205_2011": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2011-12-17",
+"Max Temp (\u00b0C)": "11.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "50",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"2205_2012": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2012-12-17",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"50430_2012": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2012-12-17",
+"Max Temp (\u00b0C)": "-4.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-12.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.4",
+"Total Snow (cm)": "1.0",
+"Total Precip (mm)": "1.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "44",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"50430_2013": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2013-12-17",
+"Max Temp (\u00b0C)": "9.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "14",
+"Spd of Max Gust (km/h)": "56",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"50430_2014": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2014-12-17",
+"Max Temp (\u00b0C)": "2.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-10.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.4",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "37",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"50430_2015": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2015-12-17",
+"Max Temp (\u00b0C)": "-8.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-18.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-13.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "7",
+"Spd of Max Gust (km/h)": "<31",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+},
+"50430_2016": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2016-12-17",
+"Max Temp (\u00b0C)": "-6.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-23.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-15.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "50",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"50430_2017": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2017-12-17",
+"Max Temp (\u00b0C)": "6.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "63",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"50430_2018": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2018-12-17",
+"Max Temp (\u00b0C)": "9.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "7",
+"Spd of Max Gust (km/h)": "50",
+"Dir of Max Gust (10s deg)": "27"
+}
+]
+},
+"50430_2019": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2019-12-17",
+"Max Temp (\u00b0C)": "7.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "0.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "3.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "58",
+"Dir of Max Gust (10s deg)": "28"
+}
+]
+},
+"50430_2020": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2020-12-17",
+"Max Temp (\u00b0C)": "5.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-8.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "55",
+"Dir of Max Gust (10s deg)": "2"
+}
+]
+},
+"50430_2021": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2021-12-17",
+"Max Temp (\u00b0C)": "-15.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-24.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-20.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "37",
+"Dir of Max Gust (10s deg)": "36"
+}
+]
+},
+"50430_2022": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2022-12-17",
+"Max Temp (\u00b0C)": "-2.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-21.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-12.2",
+"Total Snow (cm)": "7.2",
+"Total Precip (mm)": "1.6",
+"Snow on Grnd (cm)": "6",
+"Spd of Max Gust (km/h)": "60",
+"Dir of Max Gust (10s deg)": "3"
+}
+]
+},
+"50430_2023": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2023-12-17",
+"Max Temp (\u00b0C)": "6.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.8",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "46",
+"Dir of Max Gust (10s deg)": "1"
+}
+]
+},
+"50430_2024": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2024-12-17",
+"Max Temp (\u00b0C)": "-9.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-13.0",
+"Total Snow (cm)": "1.8",
+"Total Precip (mm)": "1.8",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "31",
+"Dir of Max Gust (10s deg)": "12"
+}
+]
+},
+"50430_2025": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2025-12-17",
+"Max Temp (\u00b0C)": "0.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-16.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "5",
+"Spd of Max Gust (km/h)": "91",
+"Dir of Max Gust (10s deg)": "34"
+}
+]
+},
+"50430_2026": {
+"status": "ok",
+"rows": [
+{
+"Date/Time": "2026-11-01",
+"Max Temp (\u00b0C)": "8.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-02",
+"Max Temp (\u00b0C)": "12.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "3.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-03",
+"Max Temp (\u00b0C)": "14.5",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "6.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-04",
+"Max Temp (\u00b0C)": "9.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "32",
+"Dir of Max Gust (10s deg)": "13"
+},
+{
+"Date/Time": "2026-11-05",
+"Max Temp (\u00b0C)": "12.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "58",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-11-06",
+"Max Temp (\u00b0C)": "14.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-0.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "6.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "67",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-11-07",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "M",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "M",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "78",
+"Dir of Max Gust (10s deg)": "26"
+},
+{
+"Date/Time": "2026-11-08",
+"Max Temp (\u00b0C)": "14.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "4.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "9.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "78",
+"Dir of Max Gust (10s deg)": "26"
+},
+{
+"Date/Time": "2026-11-09",
+"Max Temp (\u00b0C)": "10.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "0.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "41",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-11-10",
+"Max Temp (\u00b0C)": "13.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "2.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "8.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "45",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-11-11",
+"Max Temp (\u00b0C)": "13.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "1.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "7.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-12",
+"Max Temp (\u00b0C)": "13.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "4.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "9.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-13",
+"Max Temp (\u00b0C)": "12.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "32",
+"Dir of Max Gust (10s deg)": "5"
+},
+{
+"Date/Time": "2026-11-14",
+"Max Temp (\u00b0C)": "13.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.0",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "42",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-11-15",
+"Max Temp (\u00b0C)": "14.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "6.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "41",
+"Dir of Max Gust (10s deg)": "29"
+},
+{
+"Date/Time": "2026-11-16",
+"Max Temp (\u00b0C)": "10.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "42",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-11-17",
+"Max Temp (\u00b0C)": "3.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.6",
+"Total Snow (cm)": "7.7",
+"Total Precip (mm)": "7.7",
+"Snow on Grnd (cm)": "6",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-18",
+"Max Temp (\u00b0C)": "0.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-3.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.5",
+"Total Snow (cm)": "10.0",
+"Total Precip (mm)": "10.0",
+"Snow on Grnd (cm)": "13",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-19",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "M",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "M",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "14",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-20",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "M",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "M",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "12",
+"Spd of Max Gust (km/h)": "48",
+"Dir of Max Gust (10s deg)": "35"
+},
+{
+"Date/Time": "2026-11-21",
+"Max Temp (\u00b0C)": "-4.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-6.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "12",
+"Spd of Max Gust (km/h)": "33",
+"Dir of Max Gust (10s deg)": "33"
+},
+{
+"Date/Time": "2026-11-22",
+"Max Temp (\u00b0C)": "-6.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-10.6",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-8.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "7",
+"Spd of Max Gust (km/h)": "39",
+"Dir of Max Gust (10s deg)": "17"
+},
+{
+"Date/Time": "2026-11-23",
+"Max Temp (\u00b0C)": "-0.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-10.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "7",
+"Spd of Max Gust (km/h)": "32",
+"Dir of Max Gust (10s deg)": "18"
+},
+{
+"Date/Time": "2026-11-24",
+"Max Temp (\u00b0C)": "4.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "6",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-25",
+"Max Temp (\u00b0C)": "10.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-0.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "8",
+"Spd of Max Gust (km/h)": "37",
+"Dir of Max Gust (10s deg)": "21"
+},
+{
+"Date/Time": "2026-11-26",
+"Max Temp (\u00b0C)": "11.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "2.8",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "6.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "6",
+"Spd of Max Gust (km/h)": "65",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-11-27",
+"Max Temp (\u00b0C)": "8.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "0.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "55",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-11-28",
+"Max Temp (\u00b0C)": "4.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-29",
+"Max Temp (\u00b0C)": "3.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-0.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-11-30",
+"Max Temp (\u00b0C)": "-2.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.2",
+"Total Snow (cm)": "3.6",
+"Total Precip (mm)": "3.6",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "32",
+"Dir of Max Gust (10s deg)": "15"
+},
+{
+"Date/Time": "2026-12-01",
+"Max Temp (\u00b0C)": "8.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "33",
+"Dir of Max Gust (10s deg)": "16"
+},
+{
+"Date/Time": "2026-12-02",
+"Max Temp (\u00b0C)": "7.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-5.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "3",
+"Spd of Max Gust (km/h)": "35",
+"Dir of Max Gust (10s deg)": "22"
+},
+{
+"Date/Time": "2026-12-03",
+"Max Temp (\u00b0C)": "7.8",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.4",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "45",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-12-04",
+"Max Temp (\u00b0C)": "0.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-6.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-2.9",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "4",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-05",
+"Max Temp (\u00b0C)": "4.9",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-1.4",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-06",
+"Max Temp (\u00b0C)": "8.3",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.7",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "0.3",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "0",
+"Spd of Max Gust (km/h)": "50",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-12-07",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "M",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "M",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "58",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-12-08",
+"Max Temp (\u00b0C)": "8.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-2.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "3.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "63",
+"Dir of Max Gust (10s deg)": "28"
+},
+{
+"Date/Time": "2026-12-09",
+"Max Temp (\u00b0C)": "9.0",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-0.1",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "4.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "45",
+"Dir of Max Gust (10s deg)": "29"
+},
+{
+"Date/Time": "2026-12-10",
+"Max Temp (\u00b0C)": "11.5",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-1.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "5.1",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "46",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-12-11",
+"Max Temp (\u00b0C)": "7.4",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-4.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "2",
+"Spd of Max Gust (km/h)": "61",
+"Dir of Max Gust (10s deg)": "33"
+},
+{
+"Date/Time": "2026-12-12",
+"Max Temp (\u00b0C)": "-2.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.0",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-5.6",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "45",
+"Dir of Max Gust (10s deg)": "33"
+},
+{
+"Date/Time": "2026-12-13",
+"Max Temp (\u00b0C)": "2.6",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.5",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-3.5",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "54",
+"Dir of Max Gust (10s deg)": "30"
+},
+{
+"Date/Time": "2026-12-14",
+"Max Temp (\u00b0C)": "9.7",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-7.3",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "1.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "54",
+"Dir of Max Gust (10s deg)": "27"
+},
+{
+"Date/Time": "2026-12-15",
+"Max Temp (\u00b0C)": "8.2",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-3.9",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "2.2",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "63",
+"Dir of Max Gust (10s deg)": "35"
+},
+{
+"Date/Time": "2026-12-16",
+"Max Temp (\u00b0C)": "-0.1",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "-9.2",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "-4.7",
+"Total Snow (cm)": "0.0",
+"Total Precip (mm)": "0.0",
+"Snow on Grnd (cm)": "1",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-17",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-18",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-19",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-20",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-21",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-22",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-23",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-24",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-25",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-26",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-27",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-28",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-29",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-30",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+},
+{
+"Date/Time": "2026-12-31",
+"Max Temp (\u00b0C)": "",
+"Max Temp Flag": "",
+"Min Temp (\u00b0C)": "",
+"Min Temp Flag": "",
+"Mean Temp (\u00b0C)": "",
+"Total Snow (cm)": "",
+"Total Precip (mm)": "",
+"Snow on Grnd (cm)": "",
+"Spd of Max Gust (km/h)": "",
+"Dir of Max Gust (10s deg)": ""
+}
+]
+}
+}
