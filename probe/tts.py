@@ -25,7 +25,7 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary MOMENT watch fetch (2026-12-17 16:41) ---
+# --- temporary MOMENT watch fetch (2026-12-17 16:41, retry) ---
 import csv, io, concurrent.futures as cf, urllib.parse
 def _get(u, t=60):
     err = ''
@@ -37,6 +37,11 @@ def _get(u, t=60):
             err = 'ERR ' + repr(e)
     return err
 mw = os.path.join(out, 'moment1641'); os.makedirs(mw, exist_ok=True)
+import threading, socket
+socket.setdefaulttimeout(40)
+def _wd():
+    import time; time.sleep(420); open(os.path.join(mw,'WATCHDOG.txt'),'w').write('timed out'); print('watchdog exit'); os._exit(0)
+threading.Thread(target=_wd, daemon=True).start()
 res = {}
 for day in ["20261216","20261217"]:
     for base in ["https://dd.weather.gc.ca/today/observations/swob-ml/%s/CYYC/" % day, "https://dd.weather.gc.ca/%s/WXO-DD/observations/swob-ml/%s/CYYC/" % (day, day)]:
@@ -65,7 +70,7 @@ jobs = [('alerts_api.json','https://api.weather.gc.ca/collections/weather-alerts
 def dl(j):
     open(os.path.join(mw, j[0]), 'w').write(_get(j[1], 120))
 with cf.ThreadPoolExecutor(8) as ex: list(ex.map(dl, jobs))
-print('moment fetch done'); sys.exit(0)
+print('moment fetch done'); sys.stdout.flush(); os._exit(0)
 # --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
