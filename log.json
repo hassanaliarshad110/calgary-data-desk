@@ -13794,7 +13794,8 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrl": "https://facebook.com/reel/1145048545101963"
    },
    {
     "metricool_id": 473291395,
@@ -13803,7 +13804,8 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrl": "https://www.instagram.com/reel/DhD0_wkh-xd/"
    },
    {
     "metricool_id": 473291425,
@@ -13812,7 +13814,8 @@
      "youtube short"
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrl": "https://www.youtube.com/shorts/J4o91DepYN4"
    },
    {
     "metricool_id": 473291681,
