@@ -1,9 +1,13 @@
 {
  "v": [
-  "Long before the ski jumps, these slopes were a bison trap.",
-  "The hillsides beside Canada Olympic Park hide a cluster of ancient bison kill sites.",
-  "Hunters built corrals here to trap bison in winter and spring.",
-  "Some of these sites are more than seven thousand years old.",
-  "Did you know this? Yes or no? Drop your thoughts below."
- ]
+  "On this day in nineteen oh three, Calgary was waiting on a new phone line to Edmonton.",
+  "A hundred and twenty-three years ago today, the Edmonton Bulletin said Bell linemen were stringing the wire into Lacombe.",
+  "The whole line, Edmonton to Calgary, was expected to work by the end of next week.",
+  "It took longer.",
+  "Five days later, the paper said the wire was done, but the phones for the northern section hadn't arrived.",
+  "In January, the paper reported the line was in regular working order.",
+  "Today, you can call Edmonton from your pocket.",
+  "Could you wait weeks for a phone line to Edmonton? Yes or no?"
+ ],
+ "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
 }
