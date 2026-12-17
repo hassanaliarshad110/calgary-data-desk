@@ -182,6 +182,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
 - [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · YouTube: [Short](https://www.youtube.com/shorts/_y3JmbrEP6I) · Facebook: [reel](https://facebook.com/reel/1148885157743002) · Instagram: [reel](https://www.instagram.com/reel/Dgx-Dzcs4RE/)
+- [ ] 2026-12-17 · Calgary Cannons: When Calgary Had Triple-A Baseball · (scheduled, not published yet: Metricool 473190617, 14:00 Calgary time)
 
 
 ## Calgary Right Now

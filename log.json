@@ -12649,7 +12649,12 @@
     "film_link": "https://youtu.be/89NqE_0nTVU",
     "scheduled_by": "link-up task, 2026-12-16 09:44 MST",
     "metricool_ids": {
-     "instagram_youtube": 471373015
+     "instagram_youtube": 471373015,
+     "confirm_2026_12_17": {
+      "instagram": "PUBLISHED https://www.instagram.com/reel/DhDkXCvBlmQ/",
+      "youtube": "ERROR: The request metadata specifies an invalid or empty video title.",
+      "confirmed_by": "2026-12-17 NOSTALGIA run"
+     }
     },
     "scheduled_posts": [
      {
@@ -12660,7 +12665,12 @@
        "youtube-short"
       ],
       "publish_at": "2026-12-17T10:00",
-      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=773067825022126987"
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=773067825022126987",
+      "confirm_2026_12_17": {
+       "instagram": "PUBLISHED https://www.instagram.com/reel/DhDkXCvBlmQ/",
+       "youtube": "ERROR: The request metadata specifies an invalid or empty video title.",
+       "confirmed_by": "2026-12-17 NOSTALGIA run"
+      }
      }
     ],
     "link_placement": "Instagram/YouTube caption: ▶ Full film line with youtu.be link"
@@ -13313,9 +13323,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-16T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "instagram PUBLISHED, youtube ERROR",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhB5UWZhANu/"
+    },
+    "youtube_error": "The request metadata specifies an invalid or empty video title.",
+    "confirmed_by": "2026-12-17 NOSTALGIA run"
    }
   ],
   "time_note": "18:30 slot kept: 90 min after the 17:00 Heroes post and 75 min before Right Now 19:45; YouTube 24-hour count 7 with this Short.",
@@ -13458,5 +13473,90 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "NOSTALGIA",
+  "type": "nostalgia",
+  "series": "Remember This, Calgary?",
+  "category": "nostalgia",
+  "episode": 3,
+  "title": "Calgary Cannons: When Calgary Had Triple-A Baseball | Remember This, Calgary?",
+  "topic": "The Calgary Cannons, Triple-A Pacific Coast League baseball at Burns Stadium (later Foothills Stadium), just north of McMahon Stadium, 1985-2002; home opener snowed out in 1985; Edgar Martinez and Alex Rodriguez played here; moved to Albuquerque after 2002 and became the Isotopes; stadium demolished 2025 for a planned fieldhouse",
+  "topic_used": "Calgary Cannons / Burns Stadium",
+  "decade": "1990s",
+  "years": "1985-2002 (team in Calgary); THEN -> NOW 2025",
+  "hook": "Calgary had its own Triple A baseball team.",
+  "changed_from_calendar": null,
+  "central_figure": "1985-2002",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calgary_Cannons",
+   "https://www.baseball-reference.com/bullpen/Calgary_Cannons",
+   "https://en.wikipedia.org/wiki/Foothills_Stadium",
+   "https://calgaryjournal.ca/2019/10/12/city-of-calgary-ready-to-say-goodbye-to-foothills-stadium/",
+   "https://en.wikipedia.org/wiki/Albuquerque_Isotopes",
+   "https://ca.news.yahoo.com/fans-lament-demolition-calgarys-cathedral-185857924.html",
+   "https://www.ctvnews.ca/calgary/article/foothills-stadium-demolished-for-new-calgary-fieldhouse/",
+   "https://albertadugoutstories.com/2025/02/25/the-rise-and-fall-of-foothills-stadium/"
+  ],
+  "image_rights": "all engine-drawn; team, stadium and player names as plain text only (no logos, uniforms, cannon graphic or likeness); map OSM + City of Calgary Open Data (credited); no photos or people",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-17-NOSTALGIA.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "lines": 7,
+   "mean_acc": 0.989,
+   "check": [],
+   "pauses_closed": [],
+   "durs": [
+    2.411,
+    4.373,
+    4.224,
+    5.056,
+    4.587,
+    4.992,
+    5.216
+   ],
+   "note": "'Triple A' heard as 'triple of' on first voicing; added to probe/lexicon.json + PRONUNCIATION.md and re-voiced; all names heard right"
+  },
+  "length_s": 34.5,
+  "loudness_lufs": -14.0,
+  "size_mb": 6.1,
+  "video_path": "studio-videos/2026-12-17-NOSTALGIA-calgary-cannons/calgary-cannons.mp4",
+  "thumbnail": "studio-videos/2026-12-17-NOSTALGIA-calgary-cannons/calgary-cannons-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-NOSTALGIA-calgary-cannons/calgary-cannons.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-NOSTALGIA-calgary-cannons/calgary-cannons-thumb.jpg"
+  },
+  "identity": "explainer lead + storyteller map pin by McMahon and map arc out of Calgary + THEN->NOW wipe; retro VHS finish; original synth bed",
+  "qc": {
+   "stills": "pass (0.0/0.5/1.0/1.5 s hook frames; overlaps fixed before final)",
+   "final": "pass (15-frame contact sheet)",
+   "scores": "no zeros; full-frame; no end card; close 5.2 s voice + 1.6 s hold"
+  },
+  "first_comment_link_check": "live fetch of calgaryinsight.ca blocked for this run (permission not answered); web/visit/explore/index.html confirmed in main via GitHub API; same link published Dec 3 and Dec 10",
+  "youtube_24h_count": "5 others in the 48 h window around 14:00 (2 failed), 6 with this one (cap 8)",
+  "posted": [
+   {
+    "metricool_id": 473190617,
+    "uuid": "1373966263618191697",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1373966263618191697",
+    "providers": [
+     "instagram",
+     "facebook",
+     "youtube"
+    ],
+    "publish_at": "2026-12-17T14:00 America/Edmonton",
+    "status": "scheduled",
+    "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
+    "videoThumbnailUrl": "accepted"
+   }
+  ],
+  "status": "done"
  }
 ]

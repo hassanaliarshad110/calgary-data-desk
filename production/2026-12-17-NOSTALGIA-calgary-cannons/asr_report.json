@@ -1,0 +1,166 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.989
+  }
+ },
+ "lexicon_entries": 100,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary had its own Triple A baseball team.",
+    "said": "Calgary had its own Triple Ay baseball team.",
+    "heard": "Calgary had its own triple-A baseball team.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 0.75
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.411,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Calgary Cannons played at Burns Stadium, just north of McMahon Stadium.",
+    "said": "The Calgary Cannons played at Burns Stadium, just north of Mickman Stadium.",
+    "heard": "The Calgary Cannons played at Burns Stadium, just north of McMahon Stadium.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.373,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Their first season was nineteen eighty-five, and the home opener was snowed out.",
+    "said": "Their first season was nineteen eighty-five, and the home opener was snowed out.",
+    "heard": "Their first season was 1985, and the home opener was snowed out.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.224,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Future big-league stars played here, including Edgar Martinez and Alex Rodriguez.",
+    "said": "Future big-league stars played here, including Edgar Martinez and Alex Rodriguez.",
+    "heard": "Future big league stars played here, including Edgar Martinez and Alex Rodriguez.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.056,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "After two thousand two, the team moved to Albuquerque and became the Isotopes.",
+    "said": "After two thousand two, the team moved to Albuquerque and became the Isotopes.",
+    "heard": "After 2002, the team moved to Albuquerque and became the isotopes.",
+    "acc": 0.923,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 4.587,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "In twenty twenty-five, the stadium came down, to make way for a planned fieldhouse.",
+    "said": "In twenty twenty-five, the stadium came down, to make way for a planned fieldhouse.",
+    "heard": "In 2025, the stadium came down to make way for a planned field house.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.992,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Did you ever catch a Cannons game? Yes or no? Drop your memories below.",
+    "said": "Did you ever catch a Cannons game? Yes or no? Drop your memories below.",
+    "heard": "Did you ever catch a Canons game? Yes or no? Drop your memories below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.216,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

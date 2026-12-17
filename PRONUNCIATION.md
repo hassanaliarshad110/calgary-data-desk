@@ -68,6 +68,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | MacInnis | muh-KIN-iss | Al MacInnis, Flames great; default stressed the last syllable (QC Dec 9, 2026) |
 | Macleod | muh-KLOWD | Macleod Trail, Fort Macleod, Colonel James Macleod |
 | McMahon | mik-MAN | McMahon Stadium (QC Dec 1, 2026) |
+| Triple A | TRIP-ul AY | Triple-A baseball (Calgary Cannons); default read 'triple of' (QC Dec 17, 2026) |
 | Metis | MAY-tee | same, without the accent |
 | Mewata | meh-WAH-tuh | Mewata Armoury, said meh-WAH-tuh; test heard 'Muada' |
 | Mohkinstsis | MOH-kin-stsis | Blackfoot name for the Calgary area |
