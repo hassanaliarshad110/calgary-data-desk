@@ -13831,5 +13831,94 @@
    "2026-12-16 PM YouTube Short ERROR: invalid or empty video title (title over 100 characters)",
    "2026-12-17 ORIGINS Part 2 YouTube Short ERROR: invalid or empty video title (title over 100 characters)"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 1,
+  "category": "Calgary Right Now",
+  "title": "Calgary Weather Forecast: +6°C Friday, Then Snow | Calgary Right Now",
+  "topic": "Environment Canada's Calgary forecast issued 4:00 PM ABT Thu Dec 17, 2026: Friday high 6 (mainly sunny), Saturday high zero, Sunday high minus 3, snow Sunday night (low minus 9) and Monday (high minus 8, the lowest forecast high), Tuesday minus 5, Wednesday plus 4. No warnings for Calgary.",
+  "hook": "Enjoy Friday. Snow's in the forecast. (on screen: ENJOY FRIDAY. THEN SNOW. + big +6°C + FRIDAY'S HIGH · FORECAST)",
+  "why_this_story": "Kind 1 (weather people feel this week: what's coming); last RIGHTNOW (Dec 16) was kind 5. No MOMENT posted today (10:41 watch: nothing rare; Metricool shows none) and no ECCC warning for Calgary. Replicates the Dec 10 'warm today, storm tomorrow' winner (useful, forward-looking) on a different event and days; no snow-this-weekend topic in the last 14 days.",
+  "candidates_considered": [
+   "Flames 4-3 OT loss in Buffalo Wed Dec 16 (score recaps fell flat)",
+   "Roughnecks home opener (promo style fell flat)",
+   "Calgary Winter Market past 95,000 visitors (one newsletter source)"
+  ],
+  "dropped": [],
+  "central_figure": "+6 °C forecast high Friday Dec 18, then snow Sunday night and Monday (Monday high minus 8), ECCC Calgary forecast issued 4:00 PM ABT Dec 17, 2026",
+  "sources": [
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/22/20261217T220148.940Z_MSC_CitypageWeather_s0000047_en.xml",
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/21/20261217T210126.555Z_MSC_CitypageWeather_s0000047_en.xml",
+   "https://weather.gc.ca/en/location/index.html?coords=51.046%2C-114.057",
+   "https://www.ctvnews.ca/calgary/article/calgarys-temperature-to-plummet-over-the-weekend/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "16:14 ABT: newest ECCC Calgary file still the 4:00 PM ABT issue (AB/22 220148Z, byte-identical to evidence), no warnings.",
+  "audit": {
+   "rounds": 4,
+   "claims_checked": 10,
+   "verdict": "APPROVED (round 4, forecast-change re-audit)",
+   "report": "audits/2026-12-17-RIGHTNOW-round4.md",
+   "round1": "audits/2026-12-17-RIGHTNOW-round1.md (NOT APPROVED: YouTube title needed a forecast label)",
+   "round2": "audits/2026-12-17-RIGHTNOW-round2.md (NOT APPROVED: Tuesday scene drew snow not in the forecast)",
+   "round3": "audits/2026-12-17-RIGHTNOW-round3.md (NOT APPROVED only because ECCC's 4:00 PM ABT issue changed Sunday -4→-3, Tuesday -6→-5, Monday -4→-8; all other claims PASS)",
+   "round4": "audits/2026-12-17-RIGHTNOW-round4.md (APPROVED against the 4:00 PM issue; run under the task's same-day re-check rule: a changed figure is updated and re-audited)",
+   "forecast_change": "11:00 AM → 4:00 PM ABT issue: Sunday high minus 4 → minus 3; Monday minus 4 → minus 8 (Monday line replaced the Tuesday line); Tuesday minus 6 → minus 5 (no longer used); Wednesday plus 1 → plus 4"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [
+    1
+   ],
+   "durs": [
+    2.689,
+    4.186,
+    3.543,
+    2.091,
+    1.984,
+    2.533
+   ],
+   "names_heard": "Calgary, Environment Canada heard correctly",
+   "lexicon_added": []
+  },
+  "length_s": 19.75,
+  "identity": "Data Explainer lead (counter slams, kinetic hook, split before/after, cumulative bars to scale) + Civic map (real city limits, rivers, roads); warm-to-cold palette; full frame; no logos or photos",
+  "package": "packages/2026-12-17-RIGHTNOW-friday-then-snow.md",
+  "production": "production/2026-12-17-RIGHTNOW-friday-then-snow/",
+  "video_path": "studio-videos/2026-12-17-RIGHTNOW-friday-then-snow/friday-then-snow.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-RIGHTNOW-friday-then-snow/friday-then-snow.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-RIGHTNOW-friday-then-snow/friday-then-snow-thumb.jpg",
+  "link": "https://calgaryinsight.ca/?view=cameras&utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "curl HTTP 200 on Dec 17, 2026 (evidence/calgaryinsight_cameras.html; data-view cameras); no weather-specific page on the site",
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: +6°C and first hook word at frame 0, hook complete by 0.5 s, voice from 0.25 s; full frame; no snow on Friday",
+   "final": "16-frame contact sheet; captions = voiced lines (script check); figures = 4:00 PM forecast; bars to scale; closer with Drop your thoughts below + calgaryinsight.ca; no end card; -14.6 LUFS; 19.75 s; 4.8 MB",
+   "scores": "no 0s; fixes: hook split into two shots (first cut was 3.1 s), split-shot layout"
+  },
+  "youtube_24h_count": "6 incl. this one (Dec 17 10:00 Ogden Part 2 [YouTube ERROR], 12:30 Fort Calgary Short, 14:00 Cannons, 17:30 Fort Calgary film, Dec 18 10:00 Ogden Part 3): under 8",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 473607753,
+    "uuid": "1720315519293869105",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1720315519293869105",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal; Thursday)",
+    "publish_at": "2026-12-17T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING"
+   }
+  ]
  }
 ]
