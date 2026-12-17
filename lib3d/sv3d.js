@@ -2104,3 +2104,56 @@ export function clayDome({ r = 3, seed = 70 } = {}) {
   g.userData.glow = u => { const k = clamp(u); dm.emissiveIntensity = .9 * k; L.intensity = 6 * k; halo.material.opacity = .3 * k; };
   g.userData.grow(1); g.userData.glow(0); return g;
 }
+
+// ---------- added ep71 (Sayyid Ibn Tawus: the day of taklif kept like an Eid) ----------
+// lanternGarland: a festive string of small glass lanterns hung on a sagging cord between two points (Eid / celebration decoration).
+// userData.set(a, b, sag) hangs it; light(u) lights the lanterns one by one from end a to end b (u 0..1); sway(t) swings them gently.
+// No point light per lantern (cheap): pass light:true to add one soft light at the middle of the string.
+export function lanternGarland({ n = 14, size = .16, colors = ['#ffb347', '#ffd46a', '#ff8a5a', '#9fe0a0', '#ffe8a0'], seed = 71, light = false } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const line = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: '#3a2a18' })); g.add(line);
+  const metal = new THREE.MeshStandardMaterial({ color: '#3a2812', metalness: .7, roughness: .45 });
+  const items = Array.from({ length: n }, (_, i) => { const c = colors[Math.floor(R() * colors.length)];
+    const gm = new THREE.MeshStandardMaterial({ color: '#000', emissive: c, emissiveIntensity: 0 }); const it = new THREE.Group();
+    const body = new THREE.Mesh(new THREE.SphereGeometry(size, 10, 8).scale(1, 1.35, 1), gm); it.add(body);
+    const cap = new THREE.Mesh(new THREE.ConeGeometry(size * .75, size * .7, 6), metal); cap.position.y = size * 1.55; it.add(cap);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,220,150,1)'), color: c, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.setScalar(size * 5.5); it.add(halo);
+    g.add(it); return { it, gm, halo, ph: R() * 6.28 }; });
+  const L = light ? new THREE.PointLight('#ffc878', 0, 14, 1.6) : null; if (L) g.add(L);
+  let A = new THREE.Vector3(), B = new THREE.Vector3(1, 0, 0), S = 1, U = 1;
+  const at = s => { const p = A.clone().lerp(B, s); p.y -= S * 4 * s * (1 - s); return p; };
+  g.userData.set = (a, b, sag = 1) => { A.set(...a); B.set(...b); S = sag; const pts = Array.from({ length: 33 }, (_, i) => at(i / 32)); line.geometry.setFromPoints(pts);
+    items.forEach((o, i) => { const p = at((i + .5) / n); o.it.position.set(p.x, p.y - size * 2.2, p.z); }); if (L) L.position.copy(at(.5)).add(new THREE.Vector3(0, -.6, 0)); };
+  g.userData.light = u => { U = clamp(u); items.forEach((o, i) => { const k = clamp((U * (n + 2) - i) / 2); o.gm.emissiveIntensity = 2.6 * k; o.halo.material.opacity = .55 * k; }); if (L) L.intensity = 8 * U; };
+  g.userData.update = t => items.forEach(o => { o.it.rotation.z = Math.sin(t * 1.3 + o.ph) * .08; const f = .9 + .1 * Math.sin(t * 7 + o.ph); o.halo.material.opacity = Math.min(o.halo.material.opacity, .55) * (U > 0 ? f / .95 : 1); });
+  g.userData.set([0, 0, 0], [6, 0, 0], 1); g.userData.light(1); return g;
+}
+// coinStacks: n stacks of `per` gold coins standing in a row (or arc), e.g. 15 x 10 = 150 dinars. userData.grow(u) drops the coins in stack by stack
+// (u 0..1, a coin falls from above and settles); userData.count(u) = how many coins have landed (for an on-screen counter). Origin at the row's centre on the ground.
+export function coinStacks({ n = 15, per = 10, r = .16, gap = .4, arc = 0, seed = 71 } = {}) {
+  const th = r * .2, N = n * per; const im = new THREE.InstancedMesh(new THREE.CylinderGeometry(r, r, th, 24), MAT.gold(), N); const R = rng(seed);
+  const base = Array.from({ length: n }, (_, i) => { const x = (i - (n - 1) / 2) * gap; return [x, -arc * x * x]; });   // arc > 0 bends the row towards -z at its ends
+  const J = Array.from({ length: N }, () => [(R() - .5) * r * .12, (R() - .5) * r * .12, R() * 6.28]);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), S1 = new THREE.Vector3(1, 1, 1), V = new THREE.Vector3();
+  let C = 0;
+  im.userData.grow = u => { const f = clamp(u) * N; C = Math.min(N, Math.floor(f)); for (let k = 0; k < N; k++) { const s = Math.floor(k / per), j = k % per; const [bx, bz] = base[s];
+      const land = clamp(f - k); const y = th / 2 + j * th * 1.02 + (1 - easeOut(clamp(land * 1.6))) * 1.2;
+      E.set((1 - land) * 1.2, J[k][2], 0); Q.setFromEuler(E); V.set(bx + J[k][0], y, bz + J[k][1]); M.compose(V, Q, land > 0 ? S1 : new THREE.Vector3(.0001, .0001, .0001)); im.setMatrixAt(k, M); }
+    im.instanceMatrix.needsUpdate = true; };
+  im.userData.count = u => Math.min(N, Math.floor(clamp(u) * N)); im.userData.n = N; im.frustumCulled = false; im.userData.grow(1); return im;
+}
+// monthRing: twelve small crescents in a ring (the twelve months of the year: "month by month"); each a sprite with its own phase.
+// userData.light(u) lights them one by one round the ring (u 0..1); spin(a) turns the ring. Lay it flat (rotation.x = -PI/2) over a book or stand it up.
+export function monthRing({ r = 1.6, size = .32, n = 12, color = '#fff2c8' } = {}) {
+  const g = new THREE.Group(); const ring = new THREE.Group(); g.add(ring);
+  const mats = Array.from({ length: n }, (_, i) => { const ph = .12 + .5 * Math.sin(i / n * Math.PI);
+    const tex = canvasTex(128, 128, (c, w, h) => { const R = w * .36, cx = w / 2, cy = h / 2; c.clearRect(0, 0, w, h); c.save(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.clip();
+      c.fillStyle = color; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill(); c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(cx + R * 2 * ph, cy - R * .05, R * 1.02, 0, 7); c.fill(); c.restore(); });
+    const m = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, opacity: .12 }); const s = new THREE.Sprite(m); s.scale.setScalar(size);
+    const a = i / n * Math.PI * 2; s.position.set(Math.sin(a) * r, 0, Math.cos(a) * r); ring.add(s);
+    const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,225,160,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); h.scale.setScalar(size * 2.6); h.position.copy(s.position); ring.add(h);
+    return { m, h }; });
+  const band = new THREE.Mesh(new THREE.TorusGeometry(r, .012, 6, 96), new THREE.MeshBasicMaterial({ color: '#ffd98a', transparent: true, opacity: .25, blending: THREE.AdditiveBlending, depthWrite: false })); band.rotation.x = Math.PI / 2; ring.add(band);
+  g.userData.light = u => mats.forEach((o, i) => { const k = clamp(clamp(u) * (n + 1) - i); o.m.opacity = .12 + .88 * k; o.h.material.opacity = .45 * k * (1 - .5 * clamp(clamp(u) * (n + 1) - i - 1)); });
+  g.userData.spin = a => { ring.rotation.y = a; }; g.userData.light(0); return g;
+}
