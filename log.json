@@ -13562,7 +13562,7 @@
    "asr": "mean 0.988, 8 lines, no check lines, pauses_closed none; 'Lacombe' heard as 'the comb' (voice-list luh-KOHM)",
    "scores": "all 2 except sound 1 (no human listen)"
   },
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-17T11:00",
   "schedule_note": "11:00 slot as planned (other Calgary Insight posts today: 10:00, 17:00)",
   "posted": [
@@ -13577,18 +13577,19 @@
     "confirmed": [
      {
       "network": "facebook",
-      "status": "PENDING",
-      "publicUrl": null,
-      "detail": "Pending"
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1185893527240382",
+      "detail": "Published"
      },
      {
       "network": "instagram",
-      "status": "PENDING",
-      "publicUrl": null,
-      "detail": "Pending"
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhDrorahewe/",
+      "detail": "Published"
      }
     ],
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "confirmed_by": "2026-12-17 PM run"
    }
   ]
  },
@@ -13699,9 +13700,15 @@
      "youtube"
     ],
     "publish_at": "2026-12-17T14:00 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
-    "videoThumbnailUrl": "accepted"
+    "videoThumbnailUrl": "accepted",
+    "confirmed_by": "2026-12-17 PM run",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1948972486481630",
+     "instagram": "https://www.instagram.com/reel/DhD_qAnsEk9/",
+     "youtube": "https://www.youtube.com/shorts/HN2g1NzBbZ8"
+    }
    }
   ],
   "status": "done"
@@ -13948,5 +13955,100 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Marda Loop's name hides two people and a streetcar",
+  "topic_used": "Marda Loop's name: the Marda Theatre (opened in the 1950s at the SW corner of 33 Ave and 20 St SW; owners Marc and Mada Jenkins blended their first names into 'Marda') + the No. 7 streetcar loop around South Calgary (1913-1948) and the later trolley bus turnaround on 33 Ave just past the theatre; the name 'Marda Loop' was chosen in a 1985 business-area naming contest.",
+  "changed_from_calendar": null,
+  "repeat_check": "No Marda Loop / South Calgary post within 7 days (log.json, calendar.json). The Nov 19 streetcars flagship (28 days ago) had one line on the streetcar loop and the name; today's central fact (the owners' blended first names and the 1985 contest) is new and Marda Loop never had its own Facebook post (0d rule 3). Today's other posts: Fort Calgary flagship, Calgary Cannons nostalgia, 1903 phone line, weather Right Now, Heroes part.",
+  "facebook_topic_test": "PASS: neighbourhood most Calgarians know + one plain twist (sibling of 'What it used to be' / 'Who made it')",
+  "central_figure": "none (name origin; 1985 naming contest: Wikipedia, Daily Hive, Heritage Inspires YYC)",
+  "sources": [
+   "https://www.visitmardaloop.com/history/",
+   "https://www.visitmardaloop.com/marda-loop-blog/last-run-of-the-no-7-south-calgary-streetcar/",
+   "https://dailyhive.com/calgary/calgary-marda-loop-history",
+   "https://www.heritageinspiresyyc.org/heritage-places/communities-south-calgary-altadore/",
+   "https://en.wikipedia.org/wiki/Marda_Loop,_Calgary"
+  ],
+  "link": "https://calgaryinsight.ca/communities/south-calgary/?utm_source=<facebook|instagram>&utm_medium=social&utm_campaign=marda-loop-name",
+  "link_check": "curl HTTP 200 this run, title 'South Calgary, Calgary: population, 311 requests and crime | Calgary Insight'",
+  "length_s": 24.93,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-PM/marda-loop-name.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-17-PM/marda-loop-name-thumb.jpg",
+  "package": "packages/2026-12-17-PM-marda-loop-name.md",
+  "identity": "Data Explainer lead (kinetic hook at frame 0, MARC + MADA -> MARDA letter merge, chips, stamps, MARDA LOOP slam) + Civic real map (inner-city dive to 33 Ave + 20 St SW, South Calgary outline from City data, schematic No. 7 streetcar loop and 33 Ave trolley bus turnaround, OSM/City credited) + Storyteller drawn plate (1950s neighbourhood theatre marquee at dusk)",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-17-PM.md"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.967,
+   "lines_checked": 6,
+   "check": [
+    1
+   ],
+   "check_note": "line 1 flagged only because the listen-back model wrote 'nineteen fifties' as '1950s' (heard correctly); flow fix closed a 0.26 s gap between 'nineteen' and 'fifties' (no silence >0.12 s left)",
+   "pauses_closed": [
+    1
+   ],
+   "names_heard": "Marda: phonemes mˈɑːɹdə (MAR-duh, correct); 'Marta' in the transcript is the flapped d; South Calgary heard correctly"
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s: map already zooming onto South Calgary with the area lit at frame 0, hook 'MARDA LOOP = TWO PEOPLE + A STREETCAR' (122 px) on screen at frame 0, gold pin drops by 0.5 s, 'MARDA LOOP' label 92 px by 1.0 s, whip to the marquee at 1.4 s; voice from 0.25 s; full frame, no borders, no logo before 3 s",
+   "final": "contact sheet checked: map dive, 1950s stamp, letter merge, streetcar + trolley loops, 1985 slam, closer with 'Drop your thoughts below 👇' and calgaryinsight.ca; letter-merge marquee moved above the caption band after the first sheet; 24.93 s, 1080x1920 30 fps, -14.6 LUFS, 5.8 MB, no end card",
+   "scores": {
+    "1_opening": 2,
+    "2_every_scene_informs": 2,
+    "3_achievable": 2,
+    "4_transitions": 2,
+    "5_consistent_style": 2,
+    "6_data_accurate": 2,
+    "7_documentary_not_slideshow": 2,
+    "7b_no_step_back": 2,
+    "8_safe_areas": 2,
+    "9_captions_match": 2,
+    "10_sound": 2,
+    "11_ending": 2
+   },
+   "result": "PASS (no 0)"
+  },
+  "posted": [
+   {
+    "metricool_id": 473697608,
+    "uuid": "-8545735879945534925",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8545735879945534925",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-17T18:30 America/Edmonton",
+    "status": "PENDING",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+   },
+   {
+    "metricool_id": 473697665,
+    "uuid": "-2287525428164604424",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2287525428164604424",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-17T18:30 America/Edmonton",
+    "status": "PENDING",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "24 h window around 18:30 Dec 17: Dec 16 18:30 and 19:45, Dec 17 12:30, 14:00, 17:30, 19:45, Dec 18 10:00 + this = 8 (<= 8); Dec 17 10:00 YouTube failed (not uploaded)"
+   }
+  ],
+  "status": "done"
  }
 ]

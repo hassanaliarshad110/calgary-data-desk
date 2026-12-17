@@ -61,6 +61,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · YouTube: [Short](https://www.youtube.com/shorts/wKkFhZmZdTE) · Facebook: [reel](https://facebook.com/reel/1225084060083769) · Instagram: [reel](https://www.instagram.com/reel/Dg31kfszGZS/)
 - [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
 - [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · YouTube: [Short](https://www.youtube.com/shorts/BtQrSp4krq8) · Facebook: [reel](https://facebook.com/reel/2196591337622662) · Instagram: [reel](https://www.instagram.com/reel/Dg8_Iy0Becg/)
+- [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · (scheduled, not published yet: Facebook Reel 2026-12-17 18:30, Metricool 473697608; Instagram Reel + YouTube Short 2026-12-17 18:30, Metricool 473697665)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
