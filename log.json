@@ -13320,5 +13320,32 @@
   ],
   "time_note": "18:30 slot kept: 90 min after the 17:00 Heroes post and 75 min before Right Now 19:45; YouTube 24-hour count 7 with this Short.",
   "status": "done"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 16 (19:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-16 19:41 Calgary (02:41 UTC Dec 17)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (07Z to 23Z Dec 16): high -0.1 C (max_air_temp_pst1hr), low -9.2 C (14Z); last obs 23Z -2.8 C and falling. Top-5 high for Dec 16 needs >= 12.2; bottom-5 low needs <= -29.4: neither close.",
+   "chinook_ge_15": false,
+   "max_24h_rise_c": 7.5,
+   "gust": "no gust >= 80 km/h (16:41 check max 36.7 km/h; no gust values in later MAN files)",
+   "snow": "no snowfall/precip reported today",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "36 (local day) vs 380 prior days: p99 58 / max 111: not rare",
+   "news": "web search 19:45: no confirmed rare Calgary event today"
+  },
+  "verdict": "nothing qualified today; no moment posted",
+  "evidence": "production/2026-12-16-MOMENT-watch/check-1941/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261216/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
