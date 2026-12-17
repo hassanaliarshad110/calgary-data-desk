@@ -1,0 +1,339 @@
+{
+ "summary": {
+  "v": {
+   "lines": 13,
+   "check": [],
+   "pauses_closed": [
+    4,
+    11
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 100,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Fort Calgary stood right here. Then it was sold to a railway.",
+    "said": "Fort Calgary stood right here. Then it was sold to a railway.",
+    "heard": "Fort Calgary stood right here, then it was sold to a railway.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.393,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "In eighteen seventy-five, the North-West Mounted Police built a wooden fort here, where the Bow and Elbow rivers meet.",
+    "said": "In eighteen seventy-five, the North-West Mounted Police built a wooden fort here, where the Boe and Elbow rivers meet.",
+    "heard": "In 1875, the Northwest Mounted Police built a wooden fort here, where the Bow and Elbow Rivers meet.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.997,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Long before the fort, this meeting of two rivers was a gathering place for Indigenous peoples, to hunt, trade and hold ceremonies.",
+    "said": "Long before the fort, this meeting of two rivers was a gathering place for Indigenous peoples, to hunt, trade and hold ceremonies.",
+    "heard": "Long before the fort, this meeting of two rivers was a gathering place for indigenous peoples to hunt, trade, and hold ceremonies.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.765,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "In eighteen eighty-two, the fort was rebuilt as the police headquarters for the district.",
+    "said": "In eighteen eighty-two, the fort was rebuilt as the police headquarters for the district.",
+    "heard": "In 1882, the fort was rebuilt as the police headquarters for the district.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.587,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Then, in nineteen fourteen, the police left. The Grand Trunk Pacific Railway had bought the site.",
+    "said": "Then, in nineteen fourteen, the police left. The Grand Trunk Pacific Railway had bought the site.",
+    "heard": "Then, in 1914, the police left. The Grand Trunk Pacific Railway had bought the site.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.469,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "railway",
+      "before": "had",
+      "at": 4.57,
+      "was": 0.16,
+      "words": [
+       [
+        "railway",
+        3.96,
+        4.44
+       ],
+       [
+        "had",
+        4.44,
+        4.82
+       ],
+       [
+        "bought",
+        4.82,
+        5.0
+       ],
+       [
+        "the",
+        5.0,
+        5.14
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "The fort's buildings were torn down to make way for a rail terminal.",
+    "said": "The fort's buildings were torn down to make way for a rail terminal.",
+    "heard": "The fort's buildings were torn down to make way for a rail terminal.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.456,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "In nineteen twenty-five, Canada named it a national historic site. But it stayed a rail yard for another fifty years.",
+    "said": "In nineteen twenty-five, Canada named it a national historic site. But it stayed a rail yard for another fifty years.",
+    "heard": "In 1925, Canada named it a National Historic Site, but it stayed a rail yard for another 50 years.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.807,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In nineteen seventy-five, the City of Calgary bought the land.",
+    "said": "In nineteen seventy-five, the City of Calgary bought the land.",
+    "heard": "In 1975, the city of Calgary bought the land.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.477,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Archaeologists dug where the fort had stood, and found parts of the original wooden fort.",
+    "said": "Archaeologists dug where the fort had stood, and found parts of the original wooden fort.",
+    "heard": "Archaeologists dug where the fort had stood and found parts of the original wooden fort.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.949,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "In nineteen seventy-eight, it opened as Fort Calgary Historic Park. Later, the barracks and stables were rebuilt.",
+    "said": "In nineteen seventy-eight, it opened as Fort Calgary Historic Park. Later, the barracks and stables were rebuilt.",
+    "heard": "In 1978, it opened as Fort Calgary Historic Park. Later, the barracks and stables were rebuilt.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.593,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "In twenty twenty-four, it got a new name: The Confluence, for the place where two rivers meet.",
+    "said": "In twenty twenty-four, it got a new name: The Confluence, for the place where two rivers meet.",
+    "heard": "In 2024, it got a new name, the confluence for the place where two rivers meet.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.205,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Did you know the Fort Calgary site was a rail yard for decades?",
+    "said": "Did you know the Fort Calgary site was a rail yard for decades?",
+    "heard": "Did you know the Fort Calgary site was a rail yard for decades?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.355,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "site",
+      "before": "was",
+      "at": 1.59,
+      "was": 0.31,
+      "words": [
+       [
+        "site",
+        1.18,
+        1.54
+       ],
+       [
+        "was",
+        1.54,
+        2.0
+       ],
+       [
+        "a",
+        2.0,
+        2.14
+       ],
+       [
+        "rail",
+        2.14,
+        2.38
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

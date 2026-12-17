@@ -8639,7 +8639,7 @@
   },
   "link": "https://calgaryinsight.ca/wards/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "page fetched Dec 8, 2026 via the studio-probe lane ('Calgary wards and councillors: residents, 311 and crime by ward | Calgary Insight')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 459310008,
@@ -9248,7 +9248,7 @@
   },
   "link": "https://calgaryinsight.ca/communities/hillhurst/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "page fetched Dec 9, 2026 via the studio-probe lane ('Hillhurst, Calgary: population, 311 requests and crime | Calgary Insight')",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 460850299,
@@ -9604,7 +9604,7 @@
   },
   "link": "https://calgaryinsight.ca/visit/after-dark/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
   "link_check": "WebFetch of calgaryinsight.ca refused on this unattended run (PROVENANCE_REQUIRED), as in earlier runs; page confirmed from the site source on main: web/visit_pages.py builds visit/<slug>/ for every page in web/visit_content.py PAGES, which includes 'after-dark' with 'Flames at the Saddledome'.",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 461536172,
@@ -10309,7 +10309,7 @@
   },
   "link": "https://calgaryinsight.ca/city-stories/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
   "link_check": "200 via the studio-probe lane, Dec 11, 2026 ('YYC City Stories · Calgary Insight'), with and without the utm parameters",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 463925293,
@@ -11217,7 +11217,7 @@
    }
   ],
   "publish_at": "2026-12-13T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-13",
@@ -12115,7 +12115,20 @@
      "instagram": "https://www.instagram.com/reel/Dg_dGY8o_GX/",
      "youtube": "https://www.youtube.com/shorts/WYAeZUHiw1w"
     },
-    "confirmed": "2026-12-16 13:40 (CIVIC run)"
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/Dg_dGY8o_GX/",
+      "detail": "Published"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/WYAeZUHiw1w",
+      "detail": "Published"
+     }
+    ]
    },
    {
     "metricool_id": 468786190,
@@ -12129,7 +12142,14 @@
     "publicUrls": {
      "facebook": "https://facebook.com/reel/996742799842494"
     },
-    "confirmed": "2026-12-16 13:40 (CIVIC run)"
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/996742799842494",
+      "detail": "Published"
+     }
+    ]
    }
   ],
   "follow_up": "Dec 30 reminder reel requested; the one-time scheduled task could not be created from this run and needs Hassan's go-ahead in a new message"
@@ -12232,11 +12252,24 @@
      "facebook": "https://facebook.com/reel/1044606691246083",
      "instagram": "https://www.instagram.com/reel/Dg-hinKzHqT/"
     },
-    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1044606691246083",
+      "detail": "Published"
+     },
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/Dg-hinKzHqT/",
+      "detail": "Published"
+     }
+    ]
    }
   ],
   "publish_at": "2026-12-15T11:00",
-  "status": "scheduled",
+  "status": "done",
   "notes": "studio-probe workflow fixed this run: the runner's apt-get update failed on a Microsoft package source (403), so the ffmpeg install step now removes that source first and tolerates an update error (commit on studio-probe)."
  },
  {
@@ -12361,7 +12394,14 @@
     "publicUrls": {
      "facebook": "https://facebook.com/reel/1137014545610588"
     },
-    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1137014545610588",
+      "detail": "Published"
+     }
+    ]
    },
    {
     "metricool_id": 469856203,
@@ -12377,7 +12417,14 @@
     "publicUrls": {
      "instagram": "https://www.instagram.com/reel/Dg-rg-MsQQC/"
     },
-    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/Dg-rg-MsQQC/",
+      "detail": "Published"
+     }
+    ]
    },
    {
     "metricool_id": 469856602,
@@ -12393,7 +12440,14 @@
     "publicUrls": {
      "youtube": "https://www.youtube.com/shorts/VZ3I1_8h6U4"
     },
-    "confirmed": "confirmed 2026-12-15 17:2x (PM run)"
+    "confirmed": [
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/VZ3I1_8h6U4",
+      "detail": "Published"
+     }
+    ]
    },
    {
     "metricool_id": 469856648,
@@ -12409,7 +12463,14 @@
     "publicUrls": {
      "youtube": "https://www.youtube.com/watch?v=UR6dl9tPaGk"
     },
-    "confirmed": "2026-12-16 13:40 (CIVIC run)"
+    "confirmed": [
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/watch?v=UR6dl9tPaGk",
+      "detail": "Published"
+     }
+    ]
    }
   ]
  },
@@ -12537,7 +12598,15 @@
     "status": "PUBLISHED",
     "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-ogden-shops/ogden-shops-thumb-yt.jpg",
     "publicUrl": "https://www.youtube.com/watch?v=89NqE_0nTVU",
-    "confirmed_by": "link-up task 2026-12-16 09:41 run (getScheduledPosts)"
+    "confirmed_by": "link-up task 2026-12-16 09:41 run (getScheduledPosts)",
+    "confirmed": [
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/watch?v=89NqE_0nTVU",
+      "detail": "Published"
+     }
+    ]
    }
   ],
   "pending_link": [
@@ -13003,7 +13072,20 @@
      "facebook": "https://facebook.com/reel/1153240144174978",
      "instagram": "https://www.instagram.com/reel/DhBHRB6uZRO/"
     },
-    "confirmed": "2026-12-16 13:40 (CIVIC run)"
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1153240144174978",
+      "detail": "Published"
+     },
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhBHRB6uZRO/",
+      "detail": "Published"
+     }
+    ]
    }
   ],
   "publish_at": "2026-12-16T11:00",
@@ -13137,7 +13219,20 @@
      "instagram": "https://www.instagram.com/reel/DhBhkqtsPPv/",
      "youtube": "https://www.youtube.com/shorts/kuaTZKQ11QA"
     },
-    "confirmed": "confirmed 2026-12-16 (PM run)"
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhBhkqtsPPv/",
+      "detail": "Published"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/kuaTZKQ11QA",
+      "detail": "Published"
+     }
+    ]
    }
   ]
  },
@@ -13212,7 +13307,7 @@
    "final": "12-frame contact sheet: 10 shots, cuts 1.2-2.4 s, captions = approved narration (checked in code), chart values = USNO, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.7 LUFS; 23.2 s; 4.9 MB; thumbnail checked at 270 px",
    "scores": "no 0s; fixes before final: hook sun raised, WINTER SOLSTICE chip moved off the caption, closer divider removed; ending ~6.4 s (approved closing line incl. spoken 'Drop your thoughts below'), over the 4 s guide, kept to stay within the approved narration"
   },
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 471887612,
@@ -13224,8 +13319,22 @@
     ],
     "instagram_type": "REEL (normal, Wednesday)",
     "publish_at": "2026-12-16T19:45 America/Edmonton",
-    "status": "PENDING",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "status": "PUBLISHED",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhCB3BmhrO0/",
+      "detail": "Published"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/HKCs3QQ59VE",
+      "detail": "Published"
+     }
+    ]
    }
   ]
  },
@@ -13309,10 +13418,18 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-16T18:30 America/Edmonton",
-    "status": "scheduled",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)",
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/2395821491180421",
+      "detail": "Published"
+     }
+    ]
    },
    {
     "metricool_id": 472024622,
@@ -13323,18 +13440,33 @@
      "youtube short"
     ],
     "publish_at": "2026-12-16T18:30 America/Edmonton",
-    "status": "instagram PUBLISHED, youtube ERROR",
+    "status": "ERROR",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
     "publicUrls": {
      "instagram": "https://www.instagram.com/reel/DhB5UWZhANu/"
     },
     "youtube_error": "The request metadata specifies an invalid or empty video title.",
-    "confirmed_by": "2026-12-17 NOSTALGIA run"
+    "confirmed_by": "2026-12-17 NOSTALGIA run",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhB5UWZhANu/",
+      "detail": "Published"
+     },
+     {
+      "network": "youtube",
+      "status": "ERROR",
+      "publicUrl": null,
+      "detail": "The request metadata specifies an invalid or empty video title."
+     }
+    ]
    }
   ],
   "time_note": "18:30 slot kept: 90 min after the 17:00 Heroes post and 75 min before Right Now 19:45; YouTube 24-hour count 7 with this Short.",
-  "status": "done"
+  "status": "done",
+  "confirm_note": "Dec 17 FLAGSHIP run: YouTube Short ERROR \"The request metadata specifies an invalid or empty video title.\" (title over 100 characters); Facebook and Instagram PUBLISHED."
  },
  {
   "date": "2026-12-16",
@@ -13441,7 +13573,22 @@
      "instagram",
      "facebook"
     ],
-    "publish_at": "2026-12-17T11:00"
+    "publish_at": "2026-12-17T11:00",
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PENDING",
+      "publicUrl": null,
+      "detail": "Pending"
+     },
+     {
+      "network": "instagram",
+      "status": "PENDING",
+      "publicUrl": null,
+      "detail": "Pending"
+     }
+    ],
+    "status": "PENDING"
    }
   ]
  },
@@ -13558,5 +13705,128 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Fort Calgary Was Sold to a Railway (Calgary Insight Origins)",
+  "topic_used": "Fort Calgary site: 1875 NWMP wooden fort at the Bow-Elbow confluence (an Indigenous gathering place long before); rebuilt 1882 as district HQ; 1914 police left, Grand Trunk Pacific Railway bought the site and tore the fort down for a rail terminal; National Historic Site 1925 but a rail yard until 1975; City bought the land 1975; archaeology found parts of the original wooden fort; Fort Calgary Historic Park 1978, barracks and stables rebuilt; renamed The Confluence: Historic Site & Parkland (May 2, 2024).",
+  "changed_from_calendar": "Calendar topic 'Eau Claire and Prince's Island: from lumber mill to Calgary's front yard' repeats the Nov 23 PM fun fact (Prince's Island named after lumberman Peter Prince; the mill's log channel made the island) and Prince's Island was on Facebook again Dec 15 (NYE fireworks): second Facebook post of the same topic within 30 days (0d rule 3) + same central fact (section 2). Replaced with a 0d replicate-list 'What it used to be' place story with the 0b.2b map hook.",
+  "central_figure": "The fort site was a rail yard from 1914 until the City bought the land in 1975, fifty years after it became a National Historic Site (CBC News 2024; Parks Canada / Canada's Historic Places)",
+  "sources": [
+   "https://amp.cbc.ca/news/canada/calgary/fort-calgary-the-confluence-alberta-history-1.7192227",
+   "https://globalnews.ca/news/10467062/fort-calgary-confluence-historic-site-parkland",
+   "https://newswire.ca/news-releases/calgary-landmark-reimagined-fort-calgary-rebrands-to-the-confluence-historic-site-amp-parkland-808407870.html",
+   "https://calgary.ctvnews.ca/fort-calgary-rebranded-as-the-confluence-1.6870382",
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=12522",
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=8807",
+   "https://thecanadianencyclopedia.ca/en/article/fort-calgary",
+   "https://en.wikipedia.org/wiki/Fort_Calgary",
+   "https://www.deanehouse.com/history-blog/2020/1/21/fort-calgary",
+   "https://everydaytourist.ca/calgary-visitor-information/2014/9/22/fort-calgary-the-citys-sacred-ground"
+  ],
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=fort-calgary-rail-yard",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/visit_content.py slug 'river', intro: 'Calgary began where the Bow and the Elbow meet, at Fort Calgary in 1875').",
+  "length_s": {
+   "short": 61.08,
+   "youtube": 71.46
+  },
+  "video_path": [
+   "studio-videos/2026-12-17-FLAGSHIP/fort-calgary-rail-yard-short.mp4",
+   "studio-videos/2026-12-17-FLAGSHIP/fort-calgary-rail-yard-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-17-FLAGSHIP/fort-calgary-rail-yard-thumb.jpg",
+   "studio-videos/2026-12-17-FLAGSHIP/fort-calgary-rail-yard-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-17-FLAGSHIP-fort-calgary-rail-yard.md",
+  "production": "production/2026-12-17-FLAGSHIP/",
+  "identity": "Storyteller lead (night 3D of the real confluence, map dive, crane reveal); Data Explainer borrowed (year stamps, 1875-1975 timeline); Civic Analyst borrowed (underground cutaway, before/after wipe, attributed chips)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 18,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-17-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 13,
+   "check": 0,
+   "pauses_closed": [
+    4,
+    11
+   ],
+   "note": "first lane run voiced nothing (moment-watch fetch block still in tts.py at clone time; hung, cancelled); re-voiced on the restored tts.py"
+  },
+  "qc": {
+   "stills": "pass (opening black voids fixed with a flat navy ground before the final render)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "frame 0 moving map dive + 'FORT' on screen",
+    "short 61.1 s / wide 71.5 s, no end card, closer 4.1 s",
+    "-14.5 LUFS both; 5.9 MB / 8.1 MB"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 473291042,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7906938800895474073",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-17T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 473291395,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-221348551107460239",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-17T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 473291425,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6285005619064518055",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-17T12:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 473291681,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-225140137806378150",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-17T17:30 America/Edmonton",
+    "status": "scheduled"
+   }
+  ],
+  "confirm_errors_reported": [
+   "2026-12-16 PM YouTube Short ERROR: invalid or empty video title (title over 100 characters)",
+   "2026-12-17 ORIGINS Part 2 YouTube Short ERROR: invalid or empty video title (title over 100 characters)"
+  ]
  }
 ]
