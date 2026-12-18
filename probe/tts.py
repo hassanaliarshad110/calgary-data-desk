@@ -1,24 +1,19 @@
-import sys,os,json,re,time,urllib.request
+import sys,os,urllib.request,re,html
 out=sys.argv[1]; os.makedirs(out,exist_ok=True)
-def get(u,n=4):
-    for k in range(n):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'calgaryinsight-research/1.0'}),timeout=180).read()
-        except Exception as e: err=e; time.sleep(3*(k+1))
-    print('FAIL',u,err)
-J={'EDH_1907121801':['BY-LAW','26,000|overwhelm','Calgary Carries','BURN DEFEATED'],'CHR_1908121801':['60,000']}
-import subprocess
-subprocess.run('pip install -q pillow',shell=True); from PIL import Image; import io
-for i,pats in J.items():
-    m=get(f'https://archive.org/metadata/{i}'); d=json.loads(m); open(f'{out}/{i}_metadata.json','w').write(json.dumps(d.get('metadata'),indent=1))
-    print([f['name'] for f in d['files']])
-    x=get(f'https://archive.org/download/{i}/{i}_djvu.xml')
-    if x: open(f'{out}/{i}_djvu.xml','wb').write(x)
-    pages=re.split(r'<OBJECT ',x.decode('utf8','ignore'))[1:]; want={0}
-    for k,p in enumerate(pages):
-        t=' '.join(re.findall(r'>([^<>]+)</WORD>',p))
-        if any(re.search(q,t) for q in pats): want.add(k)
-    print(i,len(pages),want)
-    for k in sorted(want):
-        b=get(f'https://archive.org/download/{i}/page/n{k}.jpg')
-        if not b: continue
-        open(f'{out}/{i}_n{k}.jpg','wb').write(b); im=Image.open(io.BytesIO(b)); print(k,im.size,len(b))
+U={'ci_stampede':'https://calgaryinsight.ca/visit/stampede/','ci_explore':'https://calgaryinsight.ca/visit/explore/','wiki_park':'https://en.wikipedia.org/wiki/Stampede_Park_(Calgary)','wiki_stampede':'https://en.wikipedia.org/wiki/Calgary_Stampede','sam':'https://samcentre.calgarystampede.com/explore-and-learn/stampede-through-the-years/chapter-1','stamp':'https://canadianstampnews.com/otd-100000-people-gather-for-dominion-exhibition-in-calgary/','wiki_dom':'https://en.wikipedia.org/wiki/Dominion_Exhibition','foran':'https://www.aupress.ca/app/uploads/120142_99Z_Foran_2008-Calgary_Stampede.pdf'}
+log=open(out+'/status.txt','w')
+for k,u in U.items():
+    try:
+        r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'calgaryinsight-research/1.0'}),timeout=90); b=r.read(); log.write(f'{k} {r.status} {r.url} {len(b)}\n')
+        if k=='foran':
+            open('/tmp/f.pdf','wb').write(b); os.system('pip install -q pypdf'); from pypdf import PdfReader
+            R=PdfReader('/tmp/f.pdf'); s=''
+            for i in range(0,130):
+                t=R.pages[i].extract_text() or ''
+                if '1908' in t or 'Weadick' in t: s+=f'\n=====PDFPAGE {i+1}\n'+t
+            open(out+'/foran.txt','w').write(s)
+        else:
+            t=b.decode('utf8','ignore'); ti=re.search(r'<title>(.*?)</title>',t,re.S); t=re.sub(r'<(script|style).*?</\1>',' ',t,flags=re.S); t=html.unescape(re.sub(r'<[^>]+>',' ',t)); t=re.sub(r'[ \t]+',' ',t); t=re.sub(r'\n\s*\n+','\n',t)
+            open(f'{out}/{k}.txt','w').write((ti.group(1) if ti else '')+'\n'+t)
+    except Exception as e: log.write(f'{k} ERR {e}\n')
+log.close(); print(open(out+'/status.txt').read())
