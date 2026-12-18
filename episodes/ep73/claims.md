@@ -1,0 +1,20 @@
+# ep73 — Masjid al-Hannana, Najaf: the pillar that bowed, the place that mourned twice (Topic 1, Dec 18 2026 / 9 Rajab 1448)
+
+Scope: historic Shia sacred site (Masjid al-Hannana, between Kufa and the shrine of Imam Ali (a.s.), beside the old cemetery of al-Thawiyya).
+
+| Claim (script) | Source |
+|---|---|
+| Hook (line 1) / line 3: a pillar ("al-Qa'im al-Ma'il", the leaning standing structure on the road to al-Ghari) bowed in grief when the bier of Imam Ali (a.s.) passed; this was Imam Ja'far al-Sadiq's answer when asked about it | al-Tusi, al-Amali p. 682 no. 1451 (Abdullah ibn Muskan ← Imam al-Sadiq): «سألته عن القائم المائل في طريق الغري. فقال: نعم، إنه لما جاوز سرير أمير المؤمنين علي (عليه السلام) انحنى أسفا وحزنا على أمير المؤمنين (عليه السلام)» (text: https://raw.githubusercontent.com/OpenITI/0475AH/master/data/0460ShaykhTusi/0460ShaykhTusi.Amali/0460ShaykhTusi.Amali.Zaydiyya0000277-ara1 ); WikiShia https://en.wikishia.net/view/Al-Hannana_Mosque ("this pillar leaned out of sorrow for his demise"); Ibn Tawus, Farhat al-Ghari p. 127 h. 69, quoted at https://forums.alkafeel.net/node/36431 ; Shafaqna https://en.shafaqna.com/375952/al-hannanah-mosque-in-najaf/ ("leaning of a pillar (or wall) when the coffin of Imam Ali (AS) passed by it") |
+| Line 2: 40 AH; at night; his sons carried the bier from Kufa to Najaf | al-Islam.org https://al-islam.org/pilgrimage-sites/iraq ("when Imam Hasan [a] and Imam Husayn [a] were carrying the janaza of Imam Ali [a] from Kufa to Najaf"); hadith.net https://hadith.net/en/post/59597/imam-ali-s-martyrdom/ ("took Imam (a) out of Kufa nightly and hiddenly from sight buried him"); date 21 Ramadan 40 AH: https://al-islam.org/hi/one-thousand-virtues-merits-amir-al-muminin-ali-ibn-abu-talib/appendix-ali-and-martyrdom |
+| Line 4: Imam al-Sadiq passed the leaning pillar, prayed two rak'as there and was asked "What is this prayer?" | al-Tusi, al-Amali p. 682 no. 1450 (al-Mufaddal ibn Umar): «جاز مولانا جعفر بن محمد الصادق (عليه السلام) بالقائم المائل في طريق الغري، فصلى عنده ركعتين، فقيل له: ما هذه الصلاة؟» (same text URL); WikiShia; Shafaqna |
+| Line 5 TWIST: "This is the place of the head of my grandfather al-Husayn; they put it here" | al-Tusi, al-Amali no. 1450: «هذا موضع رأس جدي الحسين بن علي (عليهما السلام)، وضعوه هاهنا»; WikiShia ("They put the head of my grandfather Imam al-Husayn (a) here") |
+| "Twenty years later" (Ramadan 40 AH → Muharram 61 AH = 20 years and about 3½ months); the head was brought to Kufa after Ashura | https://al-islam.org/node/13280 (the head of al-Husayn arrived at Ibn Ziyad in Kufa, al-Irshad); dates above |
+| "It is said the name al-Hannana comes from this grief" (attributed) | WikiShia: "It is narrated that the site of this mosque wept/mourned for the Ahl al-Bayt (a) two times"; https://en.wikipedia.org/wiki/Al-Hannanah_Mosque (named for weeping twice: Imam Ali's bier and the head of Imam Husayn); al-Kafeel forum https://forums.alkafeel.net/node/48338 |
+| On-screen: Shaykh al-Tusi, al-Amali; "between Kufa and Najaf" | above; al-islam.org pilgrimage-sites/iraq ("This mosque is between Kufa and Najaf") |
+| Tomorrow: Wiladat Imam Muhammad al-Taqi al-Jawad (a.s.), 10 Rajab | calendar |
+
+Contested / left out: another explanation derives the name from a Christian monastery (Dayr Hanna), so the name is given as "it is said"; the calendar hook "his body rested here" is not what the narrations say (they say the bier PASSED), so it is not used; builder and date of the mosque differ between sources (462 AH, Ghazan, Shah Abbas): left out.
+The two narrations are separate reports; the script says "once" and does not order them.
+
+Fact check: independent reviewer — round 1 NOT APPROVED (the quoted question in line 3 needs a second voice; Urdu line 5 did not say the name belongs to a mosque); fixed; round 2 APPROVED. After that only pronunciation/length edits: «رأسُ ابنِه», «نعشُ الإمامِ عليٍّ», «سنةَ أربعين، ليلاً», «امام محمد تقی جواد».
+Posted: Facebook Reels, Dec 18 2026, 19:00 Urdu / 21:00 Arabic (Asia/Dubai).

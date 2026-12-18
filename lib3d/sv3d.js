@@ -2298,3 +2298,65 @@ export function starTrails({ n = 260, radius = 1900, pole = [0, .55, -1], span =
     fragmentShader: 'uniform float d,k; varying float vU; varying vec3 vC; void main(){ if(vU>d) discard; float h=smoothstep(d-.5,d,vU); gl_FragColor=vec4(vC*(.35+.9*h),k); }' });
   const L = new THREE.LineSegments(g, m); L.frustumCulled = false; L.userData.draw = u => { m.uniforms.d.value = clamp(u); }; L.userData.k = v => { m.uniforms.k.value = clamp(v); }; return L;
 }
+
+// ---------- ep73 (Masjid al-Hannana, Najaf) ----------
+// leaningPillar: an old free-standing brick pillar ("al-Qa'im al-Ma'il") that can bow: n drums whose tilt grows with height, so it bends like a head bowing.
+// Original design (square footing, two tile bands, stepped capital). userData: lean(u) 0 straight → 1 bowed (towards local -x), tears(k, t) beads of light that
+// run down its side and drop from the bowed top (grief as light), glow(u) warm light on the brick, tip (Object3D at the top), dust (smoke at the foot: k(v)).
+export function leaningPillar({ h = 13, r = .95, n = 30, max = 1.02, seed = 73, col = '#c9a274' } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const dh = h / n;
+  const bm = new THREE.MeshStandardMaterial({ map: brickTex({ base: col, mortar: '#8a6848', repeat: [5, .5] }), roughness: .92, emissive: '#ffb050', emissiveIntensity: 0 });
+  const tm = MAT.tile({ base: '#166a7a', line: '#f1e6c8', accent: '#d9a640', repeat: [8, 1] });
+  const foot = new THREE.Mesh(new THREE.BoxGeometry(r * 3.1, .7, r * 3.1), bm); foot.position.y = .35; g.add(foot);
+  const foot2 = new THREE.Mesh(new THREE.BoxGeometry(r * 2.5, .5, r * 2.5), bm); foot2.position.y = .95; g.add(foot2);
+  const D = [];
+  for (let i = 0; i < n; i++) { const u = i / (n - 1); const band = i === Math.round(n * .3) || i === Math.round(n * .72); const k = band ? 1.08 : 1; const rb = r * (1.04 - .2 * u) * k, rt = r * (1.04 - .2 * (u + 1 / n)) * k;
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(rt, rb, dh * 1.32, 22), band ? tm : bm); m.rotation.order = 'ZYX'; m.userData.ry = R() * 6; D.push(m); g.add(m); }
+  const cap = new THREE.Group(); [[1.15, .34, 0], [1.42, .34, .32], [1.12, .3, .62]].forEach(([k, hh, y]) => { const b = new THREE.Mesh(new THREE.CylinderGeometry(r * k, r * k * .9, hh, 22), bm); b.position.y = y + hh / 2; cap.add(b); });
+  const kn = new THREE.Mesh(new THREE.LatheGeometry(onionProfile(r * .72, r * 1.35, 1.08), 24), tm); kn.position.y = .92; cap.add(kn); g.add(cap);
+  const tip = new THREE.Object3D(); g.add(tip); const AX = [];                                  // axis points [x, y, θ] for the tears
+  const lean = u => { let x = 0, y = 1.2; AX.length = 0; for (let i = 0; i < n; i++) { const th = clamp(u, 0, 1.15) * max * Math.pow((i + .5) / n, 1.45); x -= Math.sin(th) * dh; y += Math.cos(th) * dh; AX.push([x, y, th]);
+      const m = D[i]; m.position.set(x + Math.sin(th) * dh / 2, y - Math.cos(th) * dh / 2, 0); m.rotation.set(0, m.userData.ry, th); }
+    const L = AX[n - 1]; cap.position.set(L[0], L[1] - .05, 0); cap.rotation.z = L[2]; tip.position.set(L[0] - Math.sin(L[2]) * 1.6, L[1] + Math.cos(L[2]) * 1.6, 0); };
+  const NT = 150, P = new Float32Array(NT * 3), S = Array.from({ length: NT }, () => [R(), .35 + R() * .5, (R() - .5) * 2.2, R() < .4]); const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(P, 3));
+  const pm = new THREE.PointsMaterial({ size: .34, map: glowTex('rgba(255,244,214,1)'), color: '#ffe9b8', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }); const pts = new THREE.Points(geo, pm); pts.frustumCulled = false; g.add(pts);
+  const dust = smoke({ n: 46, w: 7, h: 3.2, size: 330, seed, color: '#c9ab84', opacity: .3 }); dust.userData.k(0); g.add(dust);
+  g.userData = { lean, tip, dust, pillar: true, glow: v => { bm.emissiveIntensity = .22 * clamp(v); },
+    tears: (k, t) => { pm.opacity = .95 * clamp(k); pts.visible = k > .003; if (!pts.visible) return; const top = AX[n - 1];
+      S.forEach(([p, v, a, drop], i) => { const f = (p + t * v * .42) % 1; let x, y, z;
+        if (drop) { x = top[0] - .5 + a * .5; y = (top[1] + .3) * (1 - f * f); z = a * .45; }                                                       // drops falling from the bowed head
+        else { const s = (1 - f) * (n - 1), j = Math.floor(s), A = AX[j], rr = r * (1.06 - .2 * j / n); x = A[0] + Math.cos(A[2]) * rr * Math.sin(a); y = A[1] + Math.sin(A[2]) * rr * Math.sin(a); z = rr * Math.cos(a); }   // beads running down its side
+        P[i * 3] = x; P[i * 3 + 1] = y; P[i * 3 + 2] = z; }); geo.attributes.position.needsUpdate = true; } };
+  lean(0); return g;
+}
+// hannanaMosque: an original brick-and-turquoise mosque in the manner of a Najaf neighbourhood mosque: arcaded front with a tall tiled iwan, one ribbed turquoise dome
+// on a tiled drum, two tiled minarets, a paved forecourt with low walls. NOT a survey of the real building. Front faces +z; origin at the front centre.
+// userData.grow(u) raises floor → walls → dome → minarets, glow(u) lights iwan and arches, domeAnchor.
+export function hannanaMosque({ w = 34, d = 20, h = 9, domeR = 7, minH = 34, seed = 73 } = {}) {
+  const g = new THREE.Group(); const br = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d8b88a', mortar: '#a88660', repeat: [10, 3] }), roughness: .9 });
+  const tl = MAT.tile({ base: '#0f7f93', line: '#f4ecd2', accent: '#e0b040', repeat: [3, 4] }); const tq = new THREE.MeshStandardMaterial({ map: tileTex({ base: '#17a0ae', line: '#e6f4ea', accent: '#e0b040', repeat: [8, 4] }), roughness: .35, metalness: .12 });
+  const wm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffbe62', emissiveIntensity: .9 });
+  const floor = new THREE.Group(); const fl = tiledFloor({ w: w + 14, d: 26, base: '#e2d6bc', line: '#a8906a', accent: '#0f7f93', rep: 11 }); fl.position.set(0, .06, 13); floor.add(fl); g.add(floor);
+  const body = new THREE.Group(); g.add(body); const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), br); hall.position.set(0, h / 2, -d / 2 - .6); body.add(hall);
+  [-1, 1].forEach(s => { const n = 3, bw = (w / 2 - 5) / n; const a = arcade({ n, w: bw, h, aw: bw * .68, ah: h * .78, depth: 1, mat: br, trim: tl }); a.position.set(s * (5 + (w / 2 - 5) / 2), 0, 0); body.add(a);
+    for (let i = 0; i < n; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(bw * .7, h * .78), wm); p.position.set(s * (5 + bw * (i + .5)), h * .39, -.56); body.add(p); } });
+  const iw = archWall({ w: 10.4, h: h * 1.5, aw: 6.2, ah: h * 1.2, depth: 1.6, mat: tl, trim: MAT.gold() }); iw.position.set(0, 0, .3); body.add(iw); const ip = new THREE.Mesh(new THREE.PlaneGeometry(6.4, h * 1.2), wm); ip.position.set(0, h * .6, -.56); body.add(ip);
+  const cb = calligraphyBand({ w: w * .96, h: .9, seed }); if (cb) { cb.position.set(0, h + .5, .02); body.add(cb); }
+  const dm = dome({ r: domeR, h: domeR * 1.35, drumH: domeR * .62, onion: 1.06, mat: tq, drumMat: tl, ribs: 20 }); dm.position.set(0, h, -d / 2 - .6); g.add(dm);
+  const mins = [-1, 1].map(s => { const m = minaret({ h: minH, r: 1.45, tile: MAT.tile({ base: '#0f7f93', line: '#f4ecd2', accent: '#e0b040', repeat: [3, 10] }), gold: tq, mat: br, balconies: 1 }); m.position.set(s * (w / 2 + .4), 0, -1.2); g.add(m); return m; });
+  const L = new THREE.PointLight('#ffc87a', 0, 60, 1.5); L.position.set(0, 7, 7); g.add(L); const an = new THREE.Object3D(); an.position.set(0, h + domeR * 2.6, -d / 2); g.add(an);
+  g.userData = { domeAnchor: an, dome: dm, mins, body, glow: v => { wm.emissiveIntensity = .9 * clamp(v); L.intensity = 110 * clamp(v); },
+    grow: u => { const s = (o, a, b) => { const k = easeOut(clamp((u - a) / (b - a))); o.scale.y = Math.max(.002, k); o.visible = k > .002; }; floor.visible = u > 0; s(body, 0, .55); s(dm, .4, .85); dm.position.y = h * easeOut(clamp(u / .55)); mins.forEach(m => s(m, .25, 1)); g.visible = u > 0; } };
+  return g;
+}
+// lightBier: a green-covered bier carried through the night by light only (for the funeral of a holy personality: the bearers are never figures).
+// userData.update(t, k) sways it; move the whole group along -z.
+export function lightBier({ y = 1.65, seed = 73 } = {}) {
+  const g = new THREE.Group(); const b = bier({ l: 2.5, w: .9 }); b.position.y = y; g.add(b);
+  const H = [[-.95, 1.9], [.95, 1.9]].map(([x, z], i) => { const l = holyLight3D({ h: 2.0, intensity: 5, seed: seed + i }); l.position.set(x, 0, z); g.add(l); return l; });
+  const F = [[-.8, -1.9], [.8, -1.9]].map(([x, z]) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(225,236,255,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .55 })); s.scale.set(1.2, 2.4, 1); s.position.set(x, 1.1, z); g.add(s); return s; });
+  const tr = particles({ n: 240, box: [3, 3, 14], center: [0, 1.6, 7], color: '#ffeec4', size: 1.6, speed: .5, seed }); g.add(tr); const pl = new THREE.PointLight('#ffdca0', 14, 16, 1.5); pl.position.set(0, 3.4, 0); g.add(pl);
+  const an = new THREE.Object3D(); an.position.set(0, y + 1.2, 0); g.add(an); g.userData.anchor = an; const keep = H.map(h => h.userData.update); H.forEach(h => { h.userData.update = null; });
+  g.userData.update = (t, k = .62) => { b.position.y = y + Math.sin(t * 3.4) * .05; b.rotation.z = Math.sin(t * 1.7) * .015; keep.forEach(f => f(t, k)); F.forEach((s, i) => { s.material.opacity = .42 + .1 * Math.sin(t * 2.4 + i * 2); }); };
+  return g;
+}
