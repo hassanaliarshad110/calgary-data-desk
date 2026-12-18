@@ -1,0 +1,216 @@
+{
+ "summary": {
+  "v": {
+   "lines": 9,
+   "check": [
+    2
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.983
+  }
+ },
+ "lexicon_entries": 100,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh seven, Calgary's vote for a big fair made the news.",
+    "said": "On this day in nineteen oh seven, Calgary's vote for a big fair made the news.",
+    "heard": "On this day in 1907, Calgary's vote for a big fair made the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.227,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Only eleven votes were against it.",
+    "said": "Only eleven votes were against it.",
+    "heard": "Only 11 votes were against it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.496,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A hundred and nineteen years ago today, the Edmonton Bulletin said ratepayers had agreed to raise thirty-five thousand dollars.",
+    "said": "A hundred and nineteen years ago today, the Edmuntn Bulletin said ratepayers had agreed to raise thirty-five thousand dollars.",
+    "heard": "119 years ago today, the Edmonton Bulletin said ratepayers had agreed to raise $35,000.",
+    "acc": 0.85,
+    "mismatches": [
+     "a->one",
+     "thousand->zero",
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.85
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.85
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.85
+     }
+    ],
+    "dur": 8.853,
+    "input_lufs": -24.1,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 3,
+    "text": "It was for more buildings for the Dominion Fair, a national fair due the next summer.",
+    "said": "It was for more buildings for the Dominion Fair, a national fair due the next summer.",
+    "heard": "It was for more buildings for the Dominion Fair, a national fair due the next summer.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.44,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "That fair drew more than a hundred thousand people, and an airship flew over the grounds.",
+    "said": "That fair drew more than a hundred thousand people, and an airship flew over the grounds.",
+    "heard": "That fair drew more than a hundred thousand people, and an airship flew over the grounds.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It also brought a Wild West show, and a trick roper named Guy Weadick.",
+    "said": "It also brought a Wild West show, and a trick roper named Guy Weedick.",
+    "heard": "It also brought a wild west show and a trick roper named Guy Weedick.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.864,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Four years later, he came back and staged the first Calgary Stampede.",
+    "said": "Four years later, he came back and staged the first Calgary Stampede.",
+    "heard": "Four years later, he came back and staged the first Calgary Stampede.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.779,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Today, the Stampede still calls those grounds home.",
+    "said": "Today, the Stampede still calls those grounds home.",
+    "heard": "Today, the stampede still calls those grounds home.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.264,
+    "input_lufs": -22.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Would you have voted yes or no?",
+    "said": "Would you have voted yes or no?",
+    "heard": "Would you have voted yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.261,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

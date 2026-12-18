@@ -1,0 +1,21 @@
+{
+ "v": [
+  "On this day in nineteen oh seven, Calgary's vote for a big fair made the news.",
+  "Only eleven votes were against it.",
+  "A hundred and nineteen years ago today, the Edmonton Bulletin said ratepayers had agreed to raise thirty-five thousand dollars.",
+  "It was for more buildings for the Dominion Fair, a national fair due the next summer.",
+  "That fair drew more than a hundred thousand people, and an airship flew over the grounds.",
+  "It also brought a Wild West show, and a trick roper named Guy Weadick.",
+  "Four years later, he came back and staged the first Calgary Stampede.",
+  "Today, the Stampede still calls those grounds home.",
+  "Would you have voted yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}

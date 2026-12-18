@@ -13831,7 +13831,15 @@
      "youtube video"
     ],
     "publish_at": "2026-12-17T17:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "confirmed": [
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/watch?v=3B4MXjHdFmU"
+     }
+    ],
+    "confirmed_by": "2026-12-18 HISTORY run"
    }
   ],
   "confirm_errors_reported": [
@@ -13910,7 +13918,7 @@
    "scores": "no 0s; fixes: hook split into two shots (first cut was 3.1 s), split-shot layout"
   },
   "youtube_24h_count": "6 incl. this one (Dec 17 10:00 Ogden Part 2 [YouTube ERROR], 12:30 Fort Calgary Short, 14:00 Cannons, 17:30 Fort Calgary film, Dec 18 10:00 Ogden Part 3): under 8",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 473607753,
@@ -13924,7 +13932,20 @@
     "publish_at": "2026-12-17T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "firstComment": true,
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhEmpzshqzE/"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/wiurespAWZo"
+     }
+    ],
+    "confirmed_by": "2026-12-18 HISTORY run"
    }
   ]
  },
@@ -14029,10 +14050,18 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-17T18:30 America/Edmonton",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)"
+    "note": "Separate Facebook post because the Instagram caption has its own first line (0d)",
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1698447345352555"
+     }
+    ],
+    "confirmed_by": "2026-12-18 HISTORY run"
    },
    {
     "metricool_id": 473697665,
@@ -14043,10 +14072,23 @@
      "youtube short"
     ],
     "publish_at": "2026-12-17T18:30 America/Edmonton",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "24 h window around 18:30 Dec 17: Dec 16 18:30 and 19:45, Dec 17 12:30, 14:00, 17:30, 19:45, Dec 18 10:00 + this = 8 (<= 8); Dec 17 10:00 YouTube failed (not uploaded)"
+    "youtube_count_note": "24 h window around 18:30 Dec 17: Dec 16 18:30 and 19:45, Dec 17 12:30, 14:00, 17:30, 19:45, Dec 18 10:00 + this = 8 (<= 8); Dec 17 10:00 YouTube failed (not uploaded)",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhEeLHeogf5/"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/exR4zTpkpbQ"
+     }
+    ],
+    "confirmed_by": "2026-12-18 HISTORY run"
    }
   ],
   "status": "done"
@@ -14077,6 +14119,86 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no",
+  "topic_used": "Edmonton Daily Bulletin, Wed Dec 18, 1907, p. 1: 'DOMINION FAIR BY-LAW. Voted on in Calgary—Passed by Large Majority.' Ratepayers decided to raise thirty-five thousand dollars for buildings for the 1908 Dominion Fair; 'There were only 11 votes against the by-law'. Follow-through: over 100,000 people, Strobel's airship, the Miller Brothers 101 Ranch show with Guy Weadick, who returned in 1912 to stage the first Calgary Stampede. Today beat: the Stampede is still on those grounds.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily), Vol. V No. 296",
+  "page": 1,
+  "year": 1907,
+  "issue_date": "1907-12-18",
+  "archive_id": "EDH_1907121801",
+  "scan_shown": "real page-image crops only: p. 1 nameplate + date line; p. 1 item only. No crime, death or tragedy in any crop.",
+  "central_figure": "11 votes against the Dominion Fair by-law ($35,000)",
+  "sources": [
+   "https://archive.org/details/EDH_1907121801",
+   "https://archive.org/metadata/EDH_1907121801",
+   "https://archive.org/download/EDH_1907121801/page/n0.jpg",
+   "https://archive.org/download/EDH_1907121801/page/n2.jpg",
+   "https://www.aupress.ca/app/uploads/120142_99Z_Foran_2008-Calgary_Stampede.pdf",
+   "https://samcentre.calgarystampede.com/explore-and-learn/stampede-through-the-years/chapter-1",
+   "https://canadianstampnews.com/otd-100000-people-gather-for-dominion-exhibition-in-calgary/",
+   "https://en.wikipedia.org/wiki/Dominion_Exhibition",
+   "https://en.wikipedia.org/wiki/Calgary_Stampede",
+   "https://en.wikipedia.org/wiki/Guy_Weadick",
+   "https://calgaryinsight.ca/visit/stampede/"
+  ],
+  "package": "packages/2026-12-18-HISTORY-1907-dominion-fair-vote.md",
+  "production": "production/2026-12-18-HISTORY-1907-dominion-fair-vote/",
+  "identity": "storyteller (sepia film, torn clipping with highlighted words, full-frame drawn fairground, NO ballots, airship, lariat and hat, real-geography map)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-18-HISTORY.md",
+   "note": "R1 NOT APPROVED (audits/2026-12-18-HISTORY-round1.md): caption line 1 dated the vote itself to Dec 18 (the paper says 'yesterday'); now 'the news was that the city had voted'. R2 APPROVED, no must-fix."
+  },
+  "stories_dropped": [
+   "1902, 1903, 1904, 1906, 1909, 1910, 1916: years used in the last 7 days",
+   "1900: no Dec 18 issue in the archive; 1901 (Le Manitoba): no Calgary item",
+   "1905 Daily Edmonton Bulletin Dec 18: Calgary only in ads and hotel notes",
+   "1907 same issue: five-mile race and bets (thin); house and shop fires (excluded)",
+   "1908 Claresholm Review Dec 18 'Calgary Land Sale' (backup 1); Strathcona Chronicle: Calgarian admires Edmonton's wide streets (streetcar topic within 30 days on Facebook: backup 2); boxing (excluded)",
+   "1911-1913 Dec 18: hockey-league politics, swimming championships, notes, ads (thin)"
+  ],
+  "backups": [
+   "Claresholm Review, Dec 18, 1908, p. 3: CPR land sale near Calgary at $24 an acre",
+   "Strathcona Chronicle, Dec 18, 1908: Calgary's narrow streets and coming street cars",
+   "Edmonton Capital, Dec 18, 1913: Alberta swimming championships at the Calgary Y.M.C.A."
+  ],
+  "no_repeat_note": "Dec 7 HISTORY (1900) was the fair's move to midsummer; today's is the 1907 vote for the 1908 national fair, with the airship and Weadick (both audit rounds: distinct story; the Stampede ending overlaps).",
+  "length_s": 46.1,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-HISTORY-1907-dominion-fair-vote/calgary-on-this-day-2026-12-18.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-HISTORY-1907-dominion-fair-vote/calgary-on-this-day-2026-12-18-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-18-HISTORY-1907-dominion-fair-vote/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-18-HISTORY-1907-dominion-fair-vote/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -4.9 dBFS",
+   "size_mb": 10.0,
+   "asr": "mean 0.983, 9 lines, pauses_closed none; line 2 flagged only because the recogniser wrote '$35,000' and '119' as figures (heard text correct); 'Weadick' heard as 'Weedick' (= WEE-dik)",
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "status": "scheduled",
+  "publish_at": "2026-12-18T11:00",
+  "schedule_note": "11:00 slot as planned (other Calgary Insight posts today: 10:00, 17:00)",
+  "posted": [
+   {
+    "metricool_id": 474490003,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-58342529856158872",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-18T11:00",
+    "status": "PENDING"
+   }
   ]
  }
 ]
