@@ -25,47 +25,6 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary MOMENT watch fetch (2026-12-18 16:41 gust) ---
-import csv, io, concurrent.futures as cf, urllib.parse
-def _get(u, t=60):
-    err = ''
-    for _ in range(3):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t)
-            return r.read().decode('utf-8', 'replace')
-        except Exception as e:
-            err = 'ERR ' + repr(e)
-    return err
-mw = os.path.join(out, 'momentgust'); os.makedirs(mw, exist_ok=True)
-import threading, socket
-socket.setdefaulttimeout(40)
-def _wd():
-    import time; time.sleep(420); open(os.path.join(mw,'WATCHDOG.txt'),'w').write('timed out'); print('watchdog exit'); os._exit(0)
-threading.Thread(target=_wd, daemon=True).start()
-
-def hist(job):
-    sid, y = job
-    u = "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=%d&Year=%d&Month=12&Day=18&timeframe=2&submit=Download+Data" % (sid, y)
-    t = _get(u, 90)
-    if t.startswith('ERR'): return sid, y, t, []
-    rows = [[r.get('Date/Time'), r.get('Spd of Max Gust (km/h)'), r.get('Dir of Max Gust (10s deg)'), r.get('Spd of Max Gust Flag'), r.get('Max Temp (°C)')] for r in csv.DictReader(io.StringIO(t.lstrip('\ufeff')))]
-    return sid, y, 'ok', rows
-jobs = [(2205, y) for y in range(1953, 2013)] + [(50430, y) for y in range(2012, 2027)]
-H = {}
-with cf.ThreadPoolExecutor(12) as ex:
-    for sid, y, st, rows in ex.map(hist, jobs): H['%d_%d' % (sid, y)] = {'status': st[:200], 'rows': rows}
-json.dump(H, open(os.path.join(mw, 'gust_daily_all_years.json'), 'w'))
-for st in ('CYYC', 'CYBW'):
-    base = "https://dd.weather.gc.ca/today/observations/swob-ml/20261218/%s/" % st
-    idx = _get(base); open(os.path.join(mw, st + '_index.txt'), 'w').write(idx[:20000])
-    for f in sorted(set(re.findall(r'href="([^"]+\.xml)"', idx))):
-        if f[11:15] >= '2000': open(os.path.join(mw, f), 'w').write(_get(base + f))
-for n, u in (('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC,CYBW&hours=16&format=raw'),
-             ('alerts_api.json', 'https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'),
-             ('citypage_ab52.json', 'https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en')):
-    open(os.path.join(mw, n), 'w').write(_get(u, 90))
-print('moment fetch done'); sys.stdout.flush(); os._exit(0)
-# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
