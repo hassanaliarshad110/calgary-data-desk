@@ -8,5 +8,12 @@
   "The City says the chlorine is within the normal range, and your water stays safe to drink.",
   "Until the switch, the old pipe is in use. The City said last week it's still at risk of a break, which would bring back water restrictions.",
   "Ever had cloudy tap water? Yes or no? Drop your thoughts below."
- ]
+ ],
+ "_cfg": {
+  "speed": {
+   "v": 1.07
+  },
+  "hook_speed": 1.04,
+  "close_speed": 1.0
+ }
 }
