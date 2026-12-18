@@ -14505,11 +14505,69 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment",
-  "title": "88.6 km/h wind gust at the Calgary airport",
-  "status": "in_progress",
+  "title": "88.6 km/h wind gust at the Calgary airport just before 4 p.m.",
+  "status": "done",
   "checked_at": "2026-12-18 16:41 check (22:41 UTC)",
   "trigger": "CYYC max_wnd_gst_spd_10m_pst10mts 88.6 km/h in the 22:00Z SWOB file (>= 80, PLAYBOOK s9)",
-  "note": "The 16:41 run is making and posting this one. Later checks: do not start a second copy; only take over if this entry is still in_progress and no Metricool post for it exists.",
-  "evidence": "production/2026-12-18-MOMENT-wind-gust/"
+  "evidence": "production/2026-12-18-MOMENT-wind-gust/",
+  "not_claimed": "not a record and not the strongest of the year/season (105 on 2026-04-24; 91 on 2025-12-17); 'strongest today' not claimed because some SWOB hours carry no gust value",
+  "central_figure": "88.6 km/h gust, CYYC, 10 minutes to 22:00Z (3:50-4:00 p.m., UTC-6), preliminary SWOB; only Dec 18 1965 (92) stronger in 71 years of daily peak gusts (1955-2025); temperature 7.0 to 1.3 C in the same hour",
+  "other_checks": {
+   "alerts": "0 for Calgary",
+   "traffic_incidents_today_so_far": "22 at 16:43 (full-day median 22, p99 52, max 110): not rare",
+   "high_low": "7.0 / -3.5 C so far: not top/bottom 5",
+   "news": "nothing else rare confirmed; downtown CTrain closure from 10 p.m. is planned repair work"
+  },
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261218/CYYC/",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html (stations 2205, 50430; daily, 1955-2026)",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=16&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ],
+  "length_s": 27.5,
+  "video_path": "studio-videos/2026-12-18-MOMENT-wind-gust/wind-gust-dec18.mp4",
+  "thumbnail": "studio-videos/2026-12-18-MOMENT-wind-gust/wind-gust-dec18-thumb.jpg",
+  "identity": "Data Explainer lead (drone hook in wind streaks, gauge, thermometer drop, one dot per Dec 18, closer)",
+  "narration_qc": {
+   "voice": "af_heart",
+   "mean_acc": 0.96,
+   "check": [
+    0
+   ],
+   "note": "line 0 flagged only because the listen-back writes '88.6 km' for the spoken words; figures heard correctly",
+   "pauses_closed": [
+    0
+   ]
+  },
+  "qc": {
+   "stills": "hook 0/0.5/1.0/1.5 s, every scene, closer; snow flecks removed from the dot chart, today label moved clear of other dots",
+   "final": "contact sheet checked; 1080x1920 h264; -14.6 LUFS; 9.1 MB; no end card"
+  },
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "file": "audits/2026-12-18-MOMENT.md",
+   "note": "auditor could not open the live ECCC pages; checked the raw saved downloads"
+  },
+  "pre_post_recheck": "17:03: latest SWOB 23:00Z, gust 38.5 km/h; 88.6 still the highest reported; 0 alerts",
+  "package": "packages/2026-12-18-MOMENT-wind-gust.md",
+  "site": "agent.py published fact added on main (commit 1177d01); no video card (PLAYBOOK s0/s9, Hassan Nov 25)",
+  "posted": [
+   {
+    "metricool_id": 475257532,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=826642992650276105",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-18T20:45:00 America/Edmonton",
+    "thumbnail": "set (accepted)",
+    "status": "PENDING"
+   }
+  ],
+  "next_check": "19:41 check: moment already done; second one only for an unrelated, truly exceptional event"
  }
 ]

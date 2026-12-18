@@ -1,0 +1,607 @@
+{
+ "calgary_time": "Alberta Time, UTC-6 year-round since Nov 1 2026",
+ "swob_late_afternoon": {
+  "2026-12-18-1900": {
+   "air_temp": "5.4",
+   "max_air_temp_pst1hr": "5.4",
+   "min_air_temp_pst1hr": "4.2",
+   "max_wnd_gst_spd_10m_pst10mts": "40.3",
+   "avg_wnd_spd_10m_pst2mts": "26.3",
+   "avg_wnd_dir_10m_pst2mts": "226"
+  },
+  "2026-12-18-2000": {
+   "air_temp": "6.0",
+   "max_air_temp_pst1hr": "6.0",
+   "min_air_temp_pst1hr": "5.4",
+   "max_wnd_gst_spd_10m_pst10mts": "27.7",
+   "avg_wnd_spd_10m_pst2mts": "17.6",
+   "avg_wnd_dir_10m_pst2mts": "220"
+  },
+  "2026-12-18-2100": {
+   "air_temp": "6.3",
+   "max_air_temp_pst1hr": "7.0",
+   "min_air_temp_pst1hr": "6.0",
+   "max_wnd_gst_spd_10m_pst10mts": "47.9",
+   "avg_wnd_spd_10m_pst2mts": "36.7",
+   "avg_wnd_dir_10m_pst2mts": "291"
+  },
+  "2026-12-18-2149": {
+   "air_temp": "4.9",
+   "max_air_temp_pst1hr": null,
+   "min_air_temp_pst1hr": null,
+   "max_wnd_gst_spd_10m_pst10mts": "84.6",
+   "avg_wnd_spd_10m_pst2mts": "59.4",
+   "avg_wnd_dir_10m_pst2mts": "306"
+  },
+  "2026-12-18-2200": {
+   "air_temp": "1.3",
+   "max_air_temp_pst1hr": "7.0",
+   "min_air_temp_pst1hr": "1.3",
+   "max_wnd_gst_spd_10m_pst10mts": "88.6",
+   "avg_wnd_spd_10m_pst2mts": "60.8",
+   "avg_wnd_dir_10m_pst2mts": "313"
+  },
+  "2026-12-18-2213": {
+   "air_temp": "2.3",
+   "max_air_temp_pst1hr": null,
+   "min_air_temp_pst1hr": null,
+   "max_wnd_gst_spd_10m_pst10mts": "40.3",
+   "avg_wnd_spd_10m_pst2mts": "23.4",
+   "avg_wnd_dir_10m_pst2mts": "298"
+  }
+ },
+ "dec18_daily_peak_gust_1955_2025": [
+  {
+   "year": 1955,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1956,
+   "raw": "61",
+   "kmh": 61,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1957,
+   "raw": "64",
+   "kmh": 64,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1958,
+   "raw": "66",
+   "kmh": 66,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1959,
+   "raw": "63",
+   "kmh": 63,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1960,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1961,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1962,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1963,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1964,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1965,
+   "raw": "92",
+   "kmh": 92,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1966,
+   "raw": "85",
+   "kmh": 85,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1967,
+   "raw": "56",
+   "kmh": 56,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1968,
+   "raw": "51",
+   "kmh": 51,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1969,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1970,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1971,
+   "raw": "39",
+   "kmh": 39,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1972,
+   "raw": "69",
+   "kmh": 69,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1973,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1974,
+   "raw": "55",
+   "kmh": 55,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1975,
+   "raw": "56",
+   "kmh": 56,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1976,
+   "raw": "53",
+   "kmh": 53,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1977,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1978,
+   "raw": "37",
+   "kmh": 37,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1979,
+   "raw": "67",
+   "kmh": 67,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1980,
+   "raw": "59",
+   "kmh": 59,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1981,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1982,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1983,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1984,
+   "raw": "57",
+   "kmh": 57,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1985,
+   "raw": "33",
+   "kmh": 33,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1986,
+   "raw": "46",
+   "kmh": 46,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1987,
+   "raw": "72",
+   "kmh": 72,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1988,
+   "raw": "37",
+   "kmh": 37,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1989,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1990,
+   "raw": "87",
+   "kmh": 87,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1991,
+   "raw": "39",
+   "kmh": 39,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1992,
+   "raw": "32",
+   "kmh": 32,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1993,
+   "raw": "61",
+   "kmh": 61,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1994,
+   "raw": "54",
+   "kmh": 54,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1995,
+   "raw": "39",
+   "kmh": 39,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1996,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1997,
+   "raw": "48",
+   "kmh": 48,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1998,
+   "raw": "70",
+   "kmh": 70,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 1999,
+   "raw": "74",
+   "kmh": 74,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2000,
+   "raw": "56",
+   "kmh": 56,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2001,
+   "raw": "37",
+   "kmh": 37,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2002,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2003,
+   "raw": "33",
+   "kmh": 33,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2004,
+   "raw": "46",
+   "kmh": 46,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2005,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2006,
+   "raw": "83",
+   "kmh": 83,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2007,
+   "raw": "44",
+   "kmh": 44,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2008,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2009,
+   "raw": "61",
+   "kmh": 61,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2010,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2011,
+   "raw": "32",
+   "kmh": 32,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2012,
+   "raw": "46",
+   "kmh": 46,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2013,
+   "raw": "57",
+   "kmh": 57,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2014,
+   "raw": "<31",
+   "kmh": null,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2015,
+   "raw": "37",
+   "kmh": 37,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2016,
+   "raw": "74",
+   "kmh": 74,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2017,
+   "raw": "37",
+   "kmh": 37,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2018,
+   "raw": "48",
+   "kmh": 48,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2019,
+   "raw": "59",
+   "kmh": 59,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2020,
+   "raw": "42",
+   "kmh": 42,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2021,
+   "raw": "42",
+   "kmh": 42,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2022,
+   "raw": "48",
+   "kmh": 48,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2023,
+   "raw": "45",
+   "kmh": 45,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2024,
+   "raw": "49",
+   "kmh": 49,
+   "flag": "",
+   "station_id": "50430"
+  },
+  {
+   "year": 2025,
+   "raw": "39",
+   "kmh": 39,
+   "flag": "",
+   "station_id": "50430"
+  }
+ ],
+ "n_years": 71,
+ "top": [
+  {
+   "year": 1965,
+   "raw": "92",
+   "kmh": 92,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1990,
+   "raw": "87",
+   "kmh": 87,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 1966,
+   "raw": "85",
+   "kmh": 85,
+   "flag": "",
+   "station_id": "2205"
+  },
+  {
+   "year": 2006,
+   "raw": "83",
+   "kmh": 83,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 1999,
+   "raw": "74",
+   "kmh": 74,
+   "flag": "E",
+   "station_id": "2205"
+  },
+  {
+   "year": 2016,
+   "raw": "74",
+   "kmh": 74,
+   "flag": "",
+   "station_id": "50430"
+  }
+ ],
+ "years_stronger_than_88.6": [
+  {
+   "year": 1965,
+   "raw": "92",
+   "kmh": 92,
+   "flag": "",
+   "station_id": "2205"
+  }
+ ],
+ "under_31": 20
+}
