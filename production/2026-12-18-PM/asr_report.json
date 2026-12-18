@@ -1,0 +1,234 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    2,
+    4
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 100,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "About a million trout a year grow up in this Calgary park.",
+    "said": "About a million trout a year grow up in this Calgary park.",
+    "heard": "About a million trout a year grow up in this Calgary park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.029,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Not in the river. Indoors.",
+    "said": "Not in the river. Indoors.",
+    "heard": "Not in the river. Indoors.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.241,
+    "input_lufs": -20.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Pearce Estate Park is home to one of the largest indoor fish hatcheries in North America.",
+    "said": "Pearce Estate Park is home to one of the largest indoor fish hatcheries in North America.",
+    "heard": "Pierce Estate Park is home to one of the largest indoor fish hatcheries in North America.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.212,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "park",
+      "before": "is",
+      "at": 1.14,
+      "was": 0.27,
+      "words": [
+       [
+        "park",
+        0.7,
+        1.06
+       ],
+       [
+        "is",
+        1.06,
+        1.52
+       ],
+       [
+        "home",
+        1.52,
+        1.8
+       ],
+       [
+        "to",
+        1.8,
+        2.12
+       ]
+      ]
+     },
+     {
+      "after": "hatcheries",
+      "before": "in",
+      "at": 4.39,
+      "was": 0.27,
+      "words": [
+       [
+        "hatcheries",
+        3.72,
+        4.36
+       ],
+       [
+        "in",
+        4.36,
+        4.76
+       ],
+       [
+        "north",
+        4.76,
+        4.98
+       ],
+       [
+        "america",
+        4.98,
+        5.36
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Eggs become young trout, then head to lakes and ponds across Alberta.",
+    "said": "Eggs become young trout, then head to lakes and ponds across Alberta.",
+    "heard": "Eggs become young trout, then head to lakes and ponds across Alberta.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.032,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "So the trout you caught at the lake may have grown up in Calgary.",
+    "said": "So the trout you caught at the lake may have grown up in Calgary.",
+    "heard": "So the trout you caught at the lake may have grown up in Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.906,
+    "input_lufs": -21.8,
+    "flow_fixed": [
+     {
+      "after": "lake",
+      "before": "may",
+      "at": 1.47,
+      "was": 0.29,
+      "words": [
+       [
+        "the",
+        1.1,
+        1.18
+       ],
+       [
+        "lake",
+        1.18,
+        1.48
+       ],
+       [
+        "may",
+        1.48,
+        1.86
+       ],
+       [
+        "have",
+        1.86,
+        1.98
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Did you know this? Yes or no? Drop your thoughts below.",
+    "said": "Did you know this? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know this? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.341,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

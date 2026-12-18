@@ -185,6 +185,7 @@ Expected pronunciations from the original dictionary. Not yet tested on the voic
 | Kelvin Grove | KEL-vin grove | Communities, A to Z (part 1) |
 | Killarney | kih-LAR-nee | More communities |
 | Lakeview | LAYK-vyoo | Communities, A to Z (part 1) |
+| Pearce (Pearce Estate Park) | PEERSS | Dec 18, 2026 fun fact: Kokoro default, listen-back heard "Pierce" (correct) |
 | Livingston | LIV-ing-stun | Communities, A to Z (part 1) |
 | Lougheed House | LAW-heed house | Landmarks |
 | Lynnwood | LIN-wood | Communities, A to Z (part 1) |

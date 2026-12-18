@@ -13761,12 +13761,32 @@
     "status": "PUBLISHED",
     "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
     "videoThumbnailUrl": "accepted",
-    "confirmed_by": "2026-12-17 PM run",
+    "confirmed_by": "2026-12-18 PM run",
     "publicUrls": {
      "facebook": "https://facebook.com/reel/1948972486481630",
      "instagram": "https://www.instagram.com/reel/DhD_qAnsEk9/",
      "youtube": "https://www.youtube.com/shorts/HN2g1NzBbZ8"
-    }
+    },
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1948972486481630",
+      "detail": "Published"
+     },
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhD_qAnsEk9/",
+      "detail": "Published"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/HN2g1NzBbZ8",
+      "detail": "Published"
+     }
+    ]
    }
   ],
   "status": "done"
@@ -13860,7 +13880,16 @@
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
     "status": "PUBLISHED",
-    "publicUrl": "https://facebook.com/reel/1145048545101963"
+    "publicUrl": "https://facebook.com/reel/1145048545101963",
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/1145048545101963",
+      "detail": "Published"
+     }
+    ],
+    "confirmed_by": "2026-12-18 PM run"
    },
    {
     "metricool_id": 473291395,
@@ -13870,7 +13899,16 @@
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
     "status": "PUBLISHED",
-    "publicUrl": "https://www.instagram.com/reel/DhD0_wkh-xd/"
+    "publicUrl": "https://www.instagram.com/reel/DhD0_wkh-xd/",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhD0_wkh-xd/",
+      "detail": "Published"
+     }
+    ],
+    "confirmed_by": "2026-12-18 PM run"
    },
    {
     "metricool_id": 473291425,
@@ -13880,7 +13918,16 @@
     ],
     "publish_at": "2026-12-17T12:30 America/Edmonton",
     "status": "PUBLISHED",
-    "publicUrl": "https://www.youtube.com/shorts/J4o91DepYN4"
+    "publicUrl": "https://www.youtube.com/shorts/J4o91DepYN4",
+    "confirmed": [
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/J4o91DepYN4",
+      "detail": "Published"
+     }
+    ],
+    "confirmed_by": "2026-12-18 PM run"
    },
    {
     "metricool_id": 473291681,
@@ -14569,5 +14616,98 @@
    }
   ],
   "next_check": "19:41 check: moment already done; second one only for an unrelated, truly exceptional event"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "A million trout a year grow up in this Calgary park",
+  "topic_used": "Pearce Estate Park, in a bend of the Bow River in Inglewood, is home to the Sam Livingston Fish Hatchery (opened 1973), one of the largest indoor fish hatcheries in North America; about a million trout a year are raised from eggs there and stocked in over 200 lakes and ponds across Alberta.",
+  "changed_from_calendar": null,
+  "repeat_check": "No Pearce Estate, hatchery or trout post in log.json. Nearest: Weaselhead delta (Dec 14), Inglewood flagship (Dec 7), both different subjects. The Dec 19 AM 'Bow River trout fishing' row is a retired AM slot (one fun fact a day).",
+  "facebook_topic_test": "PASS: a park on the Bow + one plain twist",
+  "central_figure": "about a million trout a year (My Wild Alberta: approximately 1 million; Bow Habitat Station: over a million)",
+  "sources": [
+   "https://bowhabitat.alberta.ca/visit/fish-hatchery.aspx",
+   "https://bowhabitat.alberta.ca/whats-on/fish-hatchery-tours.aspx",
+   "https://bowhabitat.alberta.ca/about/our-story.aspx",
+   "https://mywildalberta.ca/fishing/fish-stocking/default.aspx",
+   "https://www.calgary.ca/parks/pearce-estate-park.html",
+   "https://www.travelalberta.com/listings/pearce-estate-park-6699"
+  ],
+  "link": "https://calgaryinsight.ca/communities/inglewood/?utm_source=<facebook|instagram>&utm_medium=social&utm_campaign=trout-nursery",
+  "link_check": "NOT opened live this run: WebFetch of calgaryinsight.ca needed a permission nobody could answer (PROVENANCE_REQUIRED), and it was not worked around. The page is written by web/seo_pages.py on main (communities/<slug>/ for every community), and the Dec 7 log entry recorded it loading 200 on Dec 6.",
+  "length_s": 23.7,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-PM/trout-nursery.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-PM/trout-nursery-thumb.jpg",
+  "package": "packages/2026-12-18-PM-trout-nursery-pearce-estate.md",
+  "identity": "Data Explainer lead (kinetic hook, strike-out, stamps, egg-fry-trout sequence) + Civic real map (Bow River, park outline, OSM/City credited) + Storyteller drawn plates (indoor hatchery hall, lake at golden hour)",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 11,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-18-PM.md",
+   "note": "two on-screen strings then reworded to the auditor's own suggestions and confirmed PASS by the same auditor before narration"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 6,
+   "check": [],
+   "pauses_closed": [
+    2,
+    4
+   ],
+   "names_heard": "Pearce heard as 'Pierce' (same sound, correct)"
+  },
+  "qc": {
+   "stills": "0/0.5/1.0/1.5 s: map already diving to the lit park, trout swimming, hook 132 px on screen at frame 0; full frame, no logo before 3 s",
+   "final": "contact sheet checked; 23.7 s, 1080x1920 30 fps, -14.4 LUFS, 9.8 MB, no end card",
+   "scores": {
+    "1_opening": 2,
+    "2_every_scene_informs": 2,
+    "3_achievable": 2,
+    "4_transitions": 2,
+    "5_consistent_style": 2,
+    "6_data_accurate": 2,
+    "7_documentary_not_slideshow": 2,
+    "7b_no_step_back": 2,
+    "8_safe_areas": 2,
+    "9_captions_match": 2,
+    "10_sound": 2,
+    "11_ending": 2
+   },
+   "result": "PASS (no 0)"
+  },
+  "posted": [
+   {
+    "metricool_id": 475287106,
+    "uuid": "-467067900129359218",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-467067900129359218",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-18T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 475287127,
+    "uuid": "-7460956969791569150",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7460956969791569150",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-18T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]
