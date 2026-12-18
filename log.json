@@ -14499,5 +14499,17 @@
     "status": "PENDING (scheduled; next run confirms)"
    }
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment",
+  "title": "88.6 km/h wind gust at the Calgary airport",
+  "status": "in_progress",
+  "checked_at": "2026-12-18 16:41 check (22:41 UTC)",
+  "trigger": "CYYC max_wnd_gst_spd_10m_pst10mts 88.6 km/h in the 22:00Z SWOB file (>= 80, PLAYBOOK s9)",
+  "note": "The 16:41 run is making and posting this one. Later checks: do not start a second copy; only take over if this entry is still in_progress and no Metricool post for it exists.",
+  "evidence": "production/2026-12-18-MOMENT-wind-gust/"
  }
 ]
