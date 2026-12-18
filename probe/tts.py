@@ -1,28 +1,24 @@
-import sys,os,json,re,time,urllib.request,urllib.parse
-from concurrent.futures import ThreadPoolExecutor
-out=sys.argv[1]; os.makedirs(out+'/txt',exist_ok=True)
+import sys,os,json,re,time,urllib.request
+out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 def get(u,n=4):
     for k in range(n):
-        try:
-            return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'calgaryinsight-research/1.0'}),timeout=90).read()
-        except Exception as e:
-            err=e; time.sleep(2*(k+1))
-    print('FAIL',u,err); return None
-def search(y):
-    q=f'date:[{y}-12-18 TO {y}-12-20] AND mediatype:texts'
-    u='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode([('q',q),('fl[]','identifier'),('fl[]','title'),('fl[]','date'),('fl[]','collection'),('rows','500'),('output','json')])
-    b=get(u)
-    try: d=json.loads(b)['response']['docs']
-    except Exception as e: print('bad',y,e); return y,[]
-    return y,[x for x in d if re.match(r'^[A-Z0-9]{2,4}_\d{10}',x['identifier'])]
-idx={}
-with ThreadPoolExecutor(6) as ex:
-    for y,d in ex.map(search,range(1900,1970)): idx[y]=d
-json.dump(idx,open(out+'/index.json','w'),indent=0)
-ids=[x['identifier'] for y in idx for x in idx[y] if x['identifier'][4:12][4:]=='1218' or (str(x.get('date',''))[5:10]=='12-18')]
-ids=sorted(set(ids),key=lambda i:i[4:]); print(len(ids),ids)
-def t(i):
-    b=get(f'https://archive.org/download/{i}/{i}_djvu.txt')
-    if b: open(f'{out}/txt/{i}.txt','wb').write(b)
-    return i,bool(b)
-with ThreadPoolExecutor(8) as ex: print(list(ex.map(t,ids)))
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'calgaryinsight-research/1.0'}),timeout=180).read()
+        except Exception as e: err=e; time.sleep(3*(k+1))
+    print('FAIL',u,err)
+J={'EDH_1907121801':['BY-LAW','26,000|overwhelm','Calgary Carries','BURN DEFEATED'],'CHR_1908121801':['60,000']}
+import subprocess
+subprocess.run('pip install -q pillow',shell=True); from PIL import Image; import io
+for i,pats in J.items():
+    m=get(f'https://archive.org/metadata/{i}'); d=json.loads(m); open(f'{out}/{i}_metadata.json','w').write(json.dumps(d.get('metadata'),indent=1))
+    print([f['name'] for f in d['files']])
+    x=get(f'https://archive.org/download/{i}/{i}_djvu.xml')
+    if x: open(f'{out}/{i}_djvu.xml','wb').write(x)
+    pages=re.split(r'<OBJECT ',x.decode('utf8','ignore'))[1:]; want={0}
+    for k,p in enumerate(pages):
+        t=' '.join(re.findall(r'>([^<>]+)</WORD>',p))
+        if any(re.search(q,t) for q in pats): want.add(k)
+    print(i,len(pages),want)
+    for k in sorted(want):
+        b=get(f'https://archive.org/download/{i}/page/n{k}.jpg')
+        if not b: continue
+        open(f'{out}/{i}_n{k}.jpg','wb').write(b); im=Image.open(io.BytesIO(b)); print(k,im.size,len(b))
