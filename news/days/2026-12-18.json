@@ -67,7 +67,8 @@
    "id": "2026-12-18-every-downtown-ctrain-station-closes-at-10-p-m-tonight-for-emergency-r",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 267
+   "words": 267,
+   "image_tried": "Calgary CTrain 7 Avenue station"
   },
   {
    "title": "Strathmore issues water supply alert after its only supply line from Calgary breaks",
@@ -128,7 +129,8 @@
    "id": "2026-12-18-strathmore-issues-water-supply-alert-after-its-only-supply-line-from-c",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 279
+   "words": 279,
+   "image_tried": "Strathmore Alberta"
   },
   {
    "title": "Man struck by CTrain on Banff Trail N.W. has died, police say",
@@ -180,7 +182,18 @@
    "id": "2026-12-18-man-struck-by-ctrain-on-banff-trail-n-w-has-died-police-say",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 244
+   "words": 244,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/20130704_28_Calgary_LRT_%40_Banff_Trail_%2812646448385%29.jpg/1280px-20130704_28_Calgary_LRT_%40_Banff_Trail_%2812646448385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20130704_28_Calgary_LRT_@_Banff_Trail_(12646448385).jpg",
+    "credit": "David Wilson from Oak Park, Illinois, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "20130704 28 Calgary LRT @ Banff Trail (12646448385)",
+    "query": "Banff Trail station Calgary CTrain",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Banff Trail station Calgary CTrain"
   },
   {
    "title": "Police report a run of extreme speeding stops, including 200 km/h on Deerfoot Trail",
@@ -263,7 +276,8 @@
    "id": "2026-12-18-police-report-a-run-of-extreme-speeding-stops-including-200-km-h-on-de",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 304
+   "words": 304,
+   "image_tried": "Deerfoot Trail Calgary"
   },
   {
    "title": "Man, 20, charged with aggravated assault after weapon attack on Dermot Baldwin Way S.E.",
@@ -309,7 +323,8 @@
    "id": "2026-12-18-man-20-charged-with-aggravated-assault-after-weapon-attack-on-dermot-b",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 235
+   "words": 235,
+   "image_tried": "Calgary police car"
   },
   {
    "title": "Police seize drugs worth nearly $23,000 after southwest Calgary investigation",
@@ -355,7 +370,18 @@
    "id": "2026-12-18-police-seize-drugs-worth-nearly-23-000-after-southwest-calgary-investi",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 229
+   "words": 229,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Calgary_Police_Vehicle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Police_Vehicle_2.jpg",
+    "credit": "Politcalguru",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Calgary Police Vehicle 2",
+    "query": "Calgary police vehicle",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary police vehicle"
   },
   {
    "title": "Man faces 21 charges after ATM is dragged out of a northeast Calgary lounge",
@@ -399,7 +425,18 @@
    "id": "2026-12-18-man-faces-21-charges-after-atm-is-dragged-out-of-a-northeast-calgary-l",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 235
+   "words": 235,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "automated teller machine"
   },
   {
    "title": "Alberta's economy forecast to grow 2.6 per cent in 2027, ahead of Canada, ATB says",
@@ -477,7 +514,18 @@
    "id": "2026-12-18-alberta-s-economy-forecast-to-grow-2-6-per-cent-in-2027-ahead-of-canad",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 235
+   "words": 235,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Downtown_Calgary_skyline.jpg/1280px-Downtown_Calgary_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Calgary_skyline.jpg",
+    "credit": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "Downtown Calgary skyline",
+    "query": "downtown Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "downtown Calgary skyline"
   },
   {
    "title": "Calgary data centre cooling firm CoolIT plans to more than double its workforce in 2027",
@@ -516,7 +564,18 @@
    "id": "2026-12-18-calgary-data-centre-cooling-firm-coolit-plans-to-more-than-double-its-",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 264
+   "words": 264,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Liquid_cooling_garment.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Liquid_cooling_garment.JPG",
+    "credit": "NASA",
+    "license": "Public domain",
+    "license_url": "",
+    "alt": "Liquid cooling garment",
+    "query": "data center liquid cooling",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "data center liquid cooling"
   },
   {
    "title": "Calgary Winter Market passes 95,000 visitors with six days left in its first season",
@@ -603,7 +662,18 @@
    "id": "2026-12-18-calgary-winter-market-passes-95-000-visitors-with-six-days-left-in-its",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 213
+   "words": 213,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sheraton_Suites_Calgary_Eau_Claire_2.jpg/1280px-Sheraton_Suites_Calgary_Eau_Claire_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sheraton_Suites_Calgary_Eau_Claire_2.jpg",
+    "credit": "Grungaloo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Sheraton Suites Calgary Eau Claire 2",
+    "query": "Eau Claire Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Eau Claire Calgary"
   },
   {
    "title": "Last weekend before Christmas brings Heritage Park finale, light displays and a lacrosse opener",
@@ -648,7 +718,18 @@
    "id": "2026-12-18-last-weekend-before-christmas-brings-heritage-park-finale-light-displa",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 279
+   "words": 279,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Heritage_park_Calgary_%2811506476156%29.jpg/1280px-Heritage_park_Calgary_%2811506476156%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Heritage_park_Calgary_(11506476156).jpg",
+    "credit": "Thank you for visiting my page",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Heritage park Calgary (11506476156)",
+    "query": "Heritage Park Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Heritage Park Calgary"
   },
   {
    "title": "City warns Calgarians to stay off storm ponds as winter ice forms",
@@ -699,7 +780,18 @@
    "id": "2026-12-18-city-warns-calgarians-to-stay-off-storm-ponds-as-winter-ice-forms",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 237
+   "words": 237,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "stormwater pond Calgary"
   },
   {
    "title": "Mild Friday gives way to snow and Arctic air as the Prairies head for their coldest stretch of the season",
@@ -748,7 +840,18 @@
    "id": "2026-12-18-mild-friday-gives-way-to-snow-and-arctic-air-as-the-prairies-head-for-",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 237
+   "words": 237,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary winter snow"
   },
   {
    "title": "Smith calls for changes to equalization as payments reach a record $28.4 billion",
@@ -832,7 +935,18 @@
    "id": "2026-12-18-smith-calls-for-changes-to-equalization-as-payments-reach-a-record-28-",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 301
+   "words": 301,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parliament_Hill_from_the_Ottawa_River.JPG/1280px-Parliament_Hill_from_the_Ottawa_River.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_from_the_Ottawa_River.JPG",
+    "credit": "Óðinn",
+    "license": "CC BY-SA 2.5 ca",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+    "alt": "Parliament Hill from the Ottawa River",
+    "query": "Parliament Hill Ottawa",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Parliament Hill Ottawa"
   },
   {
    "title": "Alberta car insurance prices rise 22.5 per cent in a year, the largest increase in Canada",
@@ -907,7 +1021,18 @@
    "id": "2026-12-18-alberta-car-insurance-prices-rise-22-5-per-cent-in-a-year-the-largest-",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 331
+   "words": 331,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Centre_Street_Bridge._Calgary._%289004154579%29.jpg/1280px-Centre_Street_Bridge._Calgary._%289004154579%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_Street_Bridge._Calgary._(9004154579).jpg",
+    "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Centre Street Bridge. Calgary. (9004154579)",
+    "query": "Calgary traffic cars",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary traffic cars"
   },
   {
    "title": "B.C. gains more people than Alberta from other provinces for the first time since 2022",
@@ -966,7 +1091,18 @@
    "id": "2026-12-18-b-c-gains-more-people-than-alberta-from-other-provinces-for-the-first-",
    "date": "2026-12-18",
    "published_at": "2026-12-18T23:45:38Z",
-   "words": 246
+   "words": 246,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_11.jpg/1280px-Alberta_Legislature_Building%2C_Edmonton%2C_Alberta%2C_2026-09-27_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building,_Edmonton,_Alberta,_2026-09-27_11.jpg",
+    "credit": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Alberta Legislature Building, Edmonton, Alberta, 2026-09-27 11",
+    "query": "Alberta Legislature Building",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Alberta Legislature Building"
   }
  ]
 }
