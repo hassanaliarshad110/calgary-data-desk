@@ -14396,10 +14396,107 @@
      "youtube short"
     ],
     "publish_at": "2026-12-18T15:00 America/Edmonton",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 18, with this one: 7 (<= 8)"
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 18, with this one: 7 (<= 8)",
+    "confirmed": [
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhGrFgtzyiK/"
+     },
+     {
+      "network": "youtube",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/shorts/yQrXWqngeFQ"
+     }
+    ],
+    "confirmed_by": "2026-12-18 RIGHTNOW run"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday | Calgary Right Now",
+  "topic": "City of Calgary holiday cart pickup: Friday Dec 25, 2026 (Christmas Day) moves to Monday Dec 28; Friday Jan 1, 2027 (New Year's Day) moves to Monday Jan 4; no other pickup day changes (Dec 24, 26, 31 unchanged). Burned-out Christmas lights stay out of the blue cart; City Eco Centres take them free, otherwise black cart.",
+  "hook": "Carts out on Fridays, Calgary? Not next week. (on screen: FRIDAY CARTS? NOT NEXT WEEK. + big DEC 25)",
+  "why_this_story": "Kind 3 (last RIGHTNOW Dec 17 was kind 1). Today is a Friday and next Friday is Christmas Day, so Friday-pickup homes can still plan. Useful-today stories win on Instagram (Dec 14 review). No cart or garbage topic in the log before.",
+  "candidates_considered": [
+   "Flames 4-3 loss in Tampa Bay Thu Dec 17 (score recaps fall flat)",
+   "City outdoor rinks still listed closed (status stamps on the City page are months old, so today's status can't be proven)",
+   "Last-chance weekend events (promo style)"
+  ],
+  "dropped": [],
+  "central_figure": "Fri Dec 25 pickup -> Mon Dec 28, 2026; Fri Jan 1 -> Mon Jan 4, 2027",
+  "sources": [
+   "https://www.calgary.ca/waste/residential/holiday-waste-cart-pickup-schedule.html",
+   "https://www.calgary.ca/waste/residential/holiday-waste.html",
+   "https://calgarycitizen.com/p/calgary-december-2026-what-to-watch-for",
+   "https://newsroom.calgary.ca/put-holiday-waste-in-the-right-place-simple-action-big-impact/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "15:43 Dec 18: calgary.ca/holidaywaste still says Friday pickup is collected Monday, Dec. 28 and Monday, Jan. 4; schedule page unchanged.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED (round 3)",
+   "report": "audits/2026-12-18-RIGHTNOW.md",
+   "round1": "audits/2026-12-18-RIGHTNOW-round1.md (NOT APPROVED: thumbnail wording mismatch and missing claims-table rows; all facts PASS)",
+   "round2": "audits/2026-12-18-RIGHTNOW-round2.md (NOT APPROVED: auditor could not open the first-comment page; all facts PASS)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 0.975,
+   "check_lines": [],
+   "pauses_closed": [],
+   "durs": [
+    3.195,
+    4.587,
+    4.119,
+    2.789,
+    5.991,
+    1.813
+   ],
+   "note": "only homophones differ in the listen-back (too/two, City/Citi, carts/cards)",
+   "lexicon_added": []
+  },
+  "length_s": 24.69,
+  "identity": "Data Explainer lead: drawn dusk street, three plain carts, full-frame calendar strip, gold landing days, stamps; full frame; no logos or photos",
+  "package": "packages/2026-12-18-RIGHTNOW-friday-carts.md",
+  "production": "production/2026-12-18-RIGHTNOW-friday-carts/",
+  "video_path": "studio-videos/2026-12-18-RIGHTNOW-friday-carts/friday-carts.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-RIGHTNOW-friday-carts/friday-carts.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-18-RIGHTNOW-friday-carts/friday-carts-thumb.jpg",
+  "link": "https://calgaryinsight.ca/bill?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "WebFetch of calgaryinsight.ca refused in this run (PROVENANCE_REQUIRED, as in earlier runs). The round 1 auditor opened /bill (HTTP 200); round 3 confirmed bill/index.html in today's successful site deployment.",
+  "qc": {
+   "stills": "0/0.5/1.0/1.5 s: FRIDAY + DEC 25 + carts at frame 0, full hook by 1.0 s, voice from 0.2 s",
+   "final": "16-frame contact sheet: captions = approved narration (script check), dates = City schedule, full frame, closer with Drop your thoughts below + calgaryinsight.ca, no end card; -14.6 LUFS; 24.7 s; 5.5 MB; thumbnail checked",
+   "scores": "no 0s; fixes: carts raised clear of the caption, scope note fitted to its box, outline spikes removed"
+  },
+  "youtube_24h_count": "at most 7 in any 24 h around 19:45 Dec 18 incl. this one and tonight's fun fact: under 8",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 475175768,
+    "uuid": "1080414472385021412",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1080414472385021412",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL (normal; Friday)",
+    "publish_at": "2026-12-18T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING (scheduled; next run confirms)"
    }
   ]
  }

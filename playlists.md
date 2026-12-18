@@ -207,3 +207,4 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-15 · Calgary New Year's Eve: Free Fireworks at Prince's Island Park · YouTube: [Short](https://www.youtube.com/shorts/WYAeZUHiw1w) · Instagram: [reel](https://www.instagram.com/reel/Dg_dGY8o_GX/) · Facebook: [reel](https://facebook.com/reel/996742799842494)
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
+- [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · Instagram Reel + YouTube Short at 19:45 (scheduled, not published yet)

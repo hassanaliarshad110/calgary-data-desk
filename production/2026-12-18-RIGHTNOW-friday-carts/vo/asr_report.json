@@ -1,0 +1,149 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.975
+  }
+ },
+ "lexicon_entries": 100,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Carts out on Fridays, Calgary? Not next week.",
+    "said": "Carts out on Fridays, Calgary? Not next week.",
+    "heard": "Carts out on Fridays, Calgary. Not next week.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.195,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Next Friday is Christmas Day, so pickup moves to Monday, December twenty-eighth.",
+    "said": "Next Friday is Christmas Day, so pickup moves to Monday, December twenty-eighth.",
+    "heard": "Next Friday is Christmas Day, so pick up moves to Monday, December 28.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.587,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "New Year's Day, too. That pickup moves to Monday, January fourth.",
+    "said": "New Year's Day, too. That pickup moves to Monday, January fourth.",
+    "heard": "New Year's Day 2. That pickup moves to Monday, January 4th.",
+    "acc": 0.909,
+    "mismatches": [
+     "too->two"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 4.119,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Any other cart day? Nothing changes.",
+    "said": "Any other cart day? Nothing changes.",
+    "heard": "Any other cart day, nothing changes.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.789,
+    "input_lufs": -21.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "And burned-out Christmas lights? Keep them out of the blue cart. City Eco Centres take them free.",
+    "said": "And burned-out Christmas lights? Keep them out of the blue cart. City Eco Centres take them free.",
+    "heard": "and burned out Christmas lights. Keep them out of the blue cart. Citi EcoCentres take them free.",
+    "acc": 0.941,
+    "mismatches": [
+     "city->citi"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.941
+     }
+    ],
+    "dur": 5.991,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Who takes the carts out at your place?",
+    "said": "Who takes the carts out at your place?",
+    "heard": "who takes the cards out at your place.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.813,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
