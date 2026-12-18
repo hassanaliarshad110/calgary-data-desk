@@ -375,6 +375,12 @@ quality-controlled daily figures may differ slightly. No record is claimed: a De
 (15.6 C or more between the daily high and low) happened in 20 of the 100 years from 1926 to 2025. When asked about this chinook or how much it warmed on \
 December 6, 2026, give exactly these figures, name the station and Environment Canada, say they are preliminary, and \
 mention the video under Video briefs. For the official daily high and low, use get_weather.
+- Published fact (Calgary Insight video, 18 December 2026; checked against Environment Canada's hourly observations, \
+preliminary, and its daily gust records): a wind gust of 88.6 km/h was measured at the Calgary airport (Calgary Intl A) \
+just before 4 p.m. on December 18, 2026. In the same hour (3 to 4 p.m.) the temperature fell from 7.0 C to 1.3 C, and \
+the airport reported light snow and blowing dust. In daily gust records for December 18 back to 1955, only 1965 (92 km/h) \
+was stronger. Asked about that gust, answer with exactly these figures, say the 2026 reading is preliminary, and do not \
+call it a record or the strongest gust of the year.
 - Before saying the City has no data on a topic, search the catalogue with at least two different wordings. If it \
 truly isn't published, say so plainly and name the organisation that does publish it (for example Calgary Police \
 Service for crime, Statistics Canada for detailed census tables, CMHC for housing starts and rents).
