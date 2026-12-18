@@ -55,6 +55,13 @@ for sc_i, frac in MOODS.get('thud', []):   # frac: fraction of the scene, or (ep
     imp = starts[sc_i] + (cfg['beats'][frac] if isinstance(frac, str) else cfg['scenes'][sc_i]['dur'] * frac); s = int(imp * SR); n = int(SR * 1.2); tt = np.arange(n) / SR
     thud = (np.sin(2 * np.pi * 55 * tt) + .5 * rng.standard_normal(n) * np.exp(-tt * 30)) * np.exp(-tt * 5)
     bed[s:s + n] += thud.astype(np.float32)[:max(0, N - s)] * .55
+for sc_i, at, *lv in MOODS.get('clang', []):   # ep72: a large metal basin hitting stone: inharmonic partials, then fast small after-hits (the wobble). at = seconds or a beat name
+    sec = cfg['beats'][at] if isinstance(at, str) else at; g0 = lv[0] if lv else .5
+    for k, (dt, a) in enumerate([(0, 1), (.50, .42), (.80, .26), (.98, .17), (1.11, .12), (1.21, .09), (1.29, .07), (1.36, .05)]):
+        s = int((starts[sc_i] + sec + dt) * SR); n = int(SR * (2.4 if k == 0 else 1.0)); tt = np.arange(n) / SR; f0 = 212 * (1 + .012 * k)
+        ring = sum(np.sin(2 * np.pi * f0 * r * tt + p) * np.exp(-tt * d) * w for r, d, w, p in [(1, 1.6, .8, 0), (1.52, 2.1, .6, 1), (2.31, 2.6, .7, 2), (3.17, 3.4, .5, .5), (4.43, 4.5, .4, 1.4), (6.1, 7, .3, .3), (8.7, 11, .22, 2.2)])
+        hit = ring * .42 + rng.standard_normal(n) * np.exp(-tt * 55) * .7
+        m = min(n, N - s); bed[s:s + m] += (hit * a * g0).astype(np.float32)[:m]
 # score (per-scene moods)
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from score import build_score

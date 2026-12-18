@@ -2157,3 +2157,144 @@ export function monthRing({ r = 1.6, size = .32, n = 12, color = '#fff2c8' } = {
   g.userData.light = u => mats.forEach((o, i) => { const k = clamp(clamp(u) * (n + 1) - i); o.m.opacity = .12 + .88 * k; o.h.material.opacity = .45 * k * (1 - .5 * clamp(clamp(u) * (n + 1) - i - 1)); });
   g.userData.spin = a => { ring.rotation.y = a; }; g.userData.light(0); return g;
 }
+
+// ---------- added ep72 (Khwaja Nasir al-Din al-Tusi: the falling basin and the Maragheh observatory) ----------
+// copperBasin: a large hammered copper basin (tasht): lathe bowl with a rolled lip, three beaten rings and a dented surface. Origin at the
+// centre of its base, opening up (+y). userData.glow(u) lights it gold (a remembered / foreseen basin).
+export function copperBasin({ r = .9, h = .5, seed = 72 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const m = new THREE.MeshStandardMaterial({ color: '#d07a3c', metalness: .92, roughness: .3, side: THREE.DoubleSide, emissive: '#7a3208', emissiveIntensity: .25 });
+  const prof = [[0, 0], [.5, 0], [.62, .04], [.78, .3], [.9, .72], [.97, .96], [1.06, 1.0], [1.08, .95], [1.0, .9]].map(([x, y]) => new THREE.Vector2(x * r, y * h));
+  const geo = new THREE.LatheGeometry(new THREE.SplineCurve(prof).getPoints(40), 56); const p = geo.attributes.position;
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = Math.atan2(z, x); const k = 1 + (noise2(a * 6 + 20, y * 14 + seed) - .5) * .025; p.setX(i, x * k); p.setZ(i, z * k); }
+  geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, m));
+  const rm = new THREE.MeshStandardMaterial({ color: '#f0a860', metalness: 1, roughness: .22 });
+  [[.84, .5], [.95, .84], [1.06, .99]].forEach(([k, y], i) => { const t = new THREE.Mesh(new THREE.TorusGeometry(r * k * (i < 2 ? 1.01 : 1), r * (i < 2 ? .012 : .03), 8, 64), rm); t.rotation.x = Math.PI / 2; t.position.y = y * h; g.add(t); });
+  [0, Math.PI].forEach(a => { const t = new THREE.Mesh(new THREE.TorusGeometry(r * .16, r * .025, 8, 20, Math.PI), rm); t.position.set(Math.cos(a) * r * 1.02, h * .78, Math.sin(a) * r * 1.02); t.rotation.set(0, -a + Math.PI / 2, 0); g.add(t); });
+  g.userData.glow = u => { m.emissive.set(u > .01 ? '#ffb040' : '#7a3208'); m.emissiveIntensity = .25 + .6 * clamp(u); }; return g;
+}
+// crash: the burst of dust where something heavy lands: a flat expanding ring + a rising puff + grit thrown up. userData.set(u) with u 0..1 over ~2.5 s
+// (hold u to freeze time). Origin = the point of impact on the ground.
+export function crash({ r = 7, n = 260, color = '#d8b88a', seed = 72 } = {}) {
+  const R = rng(seed), P = []; const pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const a = R() * 6.283, ring = i < n * .62; P.push({ a, v: ring ? .72 + R() * .34 : R() * .5, up: ring ? .25 + R() * .5 : 1 + R() * 2.2, ph: R() }); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const m = new THREE.PointsMaterial({ map: glowTex('rgba(255,255,255,1)', 'rgba(255,255,255,0)'), color, size: 2.2, transparent: true, opacity: 0, depthWrite: false, sizeAttenuation: true });
+  const pts = new THREE.Points(geo, m); pts.frustumCulled = false;
+  const gr = new Float32Array(150 * 3), GP = Array.from({ length: 150 }, () => ({ a: R() * 6.283, v: 1 + R() * 4, up: 4 + R() * 5 })); const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.BufferAttribute(gr, 3));
+  const gm = new THREE.PointsMaterial({ color: '#6a4a2a', size: .09, transparent: true, opacity: 0 }); const gp = new THREE.Points(gg, gm); gp.frustumCulled = false;
+  const ringM = new THREE.MeshBasicMaterial({ color: '#ffe2b0', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }); const ring = new THREE.Mesh(new THREE.RingGeometry(.93, 1, 72), ringM); ring.rotation.x = -Math.PI / 2; ring.position.y = .06;
+  const g = new THREE.Group(); g.add(pts, gp, ring);
+  g.userData.set = u => { u = clamp(u); g.visible = u > 0; const e = 1 - Math.pow(1 - u, 2.6), ts = u * 2.5;
+    P.forEach((p, i) => { pos[i * 3] = Math.cos(p.a) * r * p.v * e; pos[i * 3 + 1] = .3 + p.up * e * 1.1; pos[i * 3 + 2] = Math.sin(p.a) * r * p.v * e; }); geo.attributes.position.needsUpdate = true;
+    m.size = .9 + 2.6 * e; m.opacity = .42 * clamp(u / .04) * Math.pow(1 - u, .8);
+    GP.forEach((p, i) => { gr[i * 3] = Math.cos(p.a) * p.v * ts; gr[i * 3 + 1] = Math.max(.02, p.up * ts - 4.9 * ts * ts); gr[i * 3 + 2] = Math.sin(p.a) * p.v * ts; }); gg.attributes.position.needsUpdate = true; gm.opacity = clamp(u / .02) * clamp((1 - u) * 2);
+    ring.scale.setScalar(Math.max(.01, r * 1.25 * e)); ringM.opacity = .5 * Math.pow(1 - clamp(u / .45), 1.5) * clamp(u / .01); };
+  g.userData.set(0); return g;
+}
+// scatterCrowd: standing featureless figures round a point (0,0) as ONE InstancedMesh. userData.pose(t, s): s = seconds since the fright
+// (s < 0 = calm, gentle sway). On the fright they jump, lean away and hurry outward; every third one cowers where it stands.
+export function scatterCrowd({ n = 70, r0 = 2.6, r1 = 13, h = 1.72, seed = 72, clear = [], run = 4.5, pow = .75, mat = null } = {}) {
+  const prof = [[0, 0], [.34, 0], [.3, .35], [.24, .62], [.22, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
+  const geo = mergeGeometries([new THREE.LatheGeometry(prof, 14).toNonIndexed(), new THREE.SphereGeometry(h * .078, 10, 8).translate(0, h * .92, 0).toNonIndexed(),
+    new THREE.SphereGeometry(h * .09, 10, 8, 0, Math.PI * 2, 0, Math.PI * .55).translate(0, h * .95, 0).toNonIndexed()]);
+  const im = new THREE.InstancedMesh(geo, mat || MAT.dark(), n); const R = rng(seed), P = [];
+  for (let i = 0; i < n; i++) { let x = 0, z = 0; for (let k = 0; k < 30; k++) { const a = R() * 6.283, q = r0 + Math.pow(R(), pow) * (r1 - r0); x = Math.sin(a) * q; z = Math.cos(a) * q; if (!clear.some(c => c(x, z)) && !P.some(o => Math.hypot(o.x - x, o.z - z) < .75)) break; }
+    const d = Math.hypot(x, z); P.push({ x, z, d, nx: x / d, nz: z / d, s: .9 + R() * .2, ph: R() * 6.3, cow: i % 3 === 0, v: .7 + R() * .6, bad: clear.some(c => c(x, z)) }); }
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3(), A = new THREE.Vector3();
+  im.userData.pose = (t, s = -1) => { P.forEach((p, i) => { const lt = s - p.d * .018; let dx = Math.sin(t * 1.3 + p.ph) * .04, y = 0, lean = 0, sy = 1;
+      if (lt > 0) { const j = clamp(lt / .5); y = Math.sin(j * Math.PI) * .34; lean = .42 * easeOut(lt / .22) * (p.cow ? 1 : Math.exp(-lt * .25)); const go = p.cow ? .5 * easeOut(lt / .6) : run * p.v * (1 - Math.exp(-lt * .75)); dx = go; if (p.cow) sy = 1 - .36 * easeOut((lt - .25) / .5); else y += Math.abs(Math.sin(lt * 9 + p.ph)) * .07 * Math.exp(-lt * .5); }
+      else if (s < 0) dx = dx; V.set(p.x + p.nx * dx, y, p.z + p.nz * dx); A.set(p.nz, 0, -p.nx); Q.setFromAxisAngle(A, lean); S.set(p.s, p.s * sy, p.s); if (p.bad) S.setScalar(0); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  im.userData.pose(0, -1); im.frustumCulled = false; return im;
+}
+// stoneTower: an old round watch tower (rough stone courses, two string courses, slit windows, crenellated top platform). userData.top = platform y.
+export function stoneTower({ h = 20, r = 3.4, col = '#c2a27a', seed = 72 } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ map: brickTex({ base: col, mortar: '#7a5f42', repeat: [9, 14] }), roughness: .94 }); const trim = new THREE.MeshStandardMaterial({ color: '#dcc49a', roughness: .85 });
+  const b = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.22, h, 40), m); b.position.y = h / 2; g.add(b);
+  [.38, .72, 1].forEach(k => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r * lerp(1.24, 1.08, k), r * lerp(1.2, 1.02, k), .45, 40), trim); c.position.y = h * k - .2; g.add(c); });
+  const merl = []; for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; merl.push(new THREE.BoxGeometry(r * .24, .85, .34).rotateY(a).translate(Math.sin(a) * r * .96, h + .42, Math.cos(a) * r * .96)); } g.add(new THREE.Mesh(mergeGeometries(merl), m));
+  const deck = new THREE.Mesh(new THREE.CircleGeometry(r * .95, 40), new THREE.MeshStandardMaterial({ map: brickTex({ base: '#a98a64', mortar: '#6f5438', repeat: [3, 5] }), roughness: .96 })); deck.rotation.x = -Math.PI / 2; deck.position.y = h + .05; g.add(deck);
+  const dk = new THREE.MeshStandardMaterial({ color: '#1c120a', roughness: 1 }); for (let i = 0; i < 9; i++) { const a = i * 2.4, y = h * (.2 + (i % 3) * .26); const rr = lerp(r * 1.22, r, y / h); const s = new THREE.Mesh(new THREE.BoxGeometry(.34, 1.2, .2), dk); s.position.set(Math.sin(a) * rr, y, Math.cos(a) * rr); s.rotation.y = a; g.add(s); }
+  g.userData.top = h; return g;
+}
+// royalPavilion: an open court pavilion for seated rulers: carpeted low platform, four gilt poles, a scalloped canopy, bolsters. Faces +z. userData.seatY.
+export function royalPavilion({ w = 5.4, d = 3.6, h = 3.9, cloth = '#7a1a22', seed = 72 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold(); const wood = new THREE.MeshStandardMaterial({ color: '#4a2a18', roughness: .6 });
+  const pl = new THREE.Mesh(new THREE.BoxGeometry(w, .6, d), wood); pl.position.y = .3; g.add(pl); const tr = new THREE.Mesh(new THREE.BoxGeometry(w + .08, .07, d + .08), gold); tr.position.y = .6; g.add(tr);
+  const rg = rug({ w: w * .96, d: d * .94, seed, base: '#5a1418', field: '#8a2a20', border: '#1e2a4a' }); rg.position.y = .65; g.add(rg);
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => { const p = new THREE.Mesh(new THREE.CylinderGeometry(.06, .07, h, 10), gold); p.position.set(a * w * .48, .6 + h / 2 - .3, b * d * .46); g.add(p); const bl = new THREE.Mesh(new THREE.SphereGeometry(.14, 12, 10), gold); bl.position.set(a * w * .48, h + .5, b * d * .46); g.add(bl); });
+  const cm = new THREE.MeshStandardMaterial({ color: cloth, roughness: .85, side: THREE.DoubleSide }); const cg = new THREE.ConeGeometry(Math.hypot(w, d) * .53, 1.5, 4, 1, true).rotateY(Math.PI / 4); cg.scale(w / Math.hypot(w, d) * 1.42, 1, d / Math.hypot(w, d) * 1.42); const roof = new THREE.Mesh(cg, cm); roof.position.y = h + 1.05; g.add(roof);
+  const sc = []; const N = 12; for (let i = 0; i < N; i++) for (const s of [-1, 1]) sc.push(new THREE.CircleGeometry(w / N * .56, 12, Math.PI, Math.PI).translate(-w / 2 + (i + .5) * w / N, h + .34, s * d * .5)); const val = new THREE.Mesh(mergeGeometries(sc), new THREE.MeshStandardMaterial({ color: '#d8a848', roughness: .7, side: THREE.DoubleSide })); g.add(val);
+  const fin = new THREE.Mesh(new THREE.SphereGeometry(.2, 12, 10), gold); fin.position.y = h + 1.85; g.add(fin);
+  const back = new THREE.Mesh(new THREE.PlaneGeometry(w * .96, h * .82), new THREE.MeshStandardMaterial({ color: '#c8742e', roughness: .95, side: THREE.DoubleSide })); back.position.set(0, .6 + h * .41, -d * .46); g.add(back);
+  [-1, 1].forEach(s => { const b = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, 1.5, 14).rotateZ(Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#1e4a5a', roughness: .8 })); b.position.set(s * 1.15, .86, -d * .32); g.add(b); });
+  g.userData.seatY = .66; return g;
+}
+// armillary: an armillary sphere on a stand: meridian, horizon, equator, tilted ecliptic with graduations, polar axis and a small globe. userData.spin(a).
+export function armillary({ r = 1, col = '#d9a24a' } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: col, metalness: .95, roughness: .28, emissive: '#3a2000', emissiveIntensity: .4 }); const T = (R, t) => new THREE.TorusGeometry(R, t, 8, 72);
+  const hor = new THREE.Mesh(T(r * 1.12, r * .035), m); hor.rotation.x = Math.PI / 2; const mer = new THREE.Mesh(T(r * 1.06, r * .03), m); const base = new THREE.Group(); base.position.y = r * 2.1; base.add(hor, mer); g.add(base);
+  const ball = new THREE.Group(); const eq = new THREE.Mesh(T(r, r * .024), m); eq.rotation.x = Math.PI / 2; const ec = new THREE.Mesh(T(r, r * .04), m); ec.rotation.x = Math.PI / 2 + .41; const c1 = new THREE.Mesh(T(r, r * .02), m); const c2 = new THREE.Mesh(T(r, r * .02), m); c2.rotation.y = Math.PI / 2;
+  [-.42, .42].forEach(k => { const tp = new THREE.Mesh(T(r * Math.cos(k), r * .016), m); tp.rotation.x = Math.PI / 2; tp.position.y = Math.sin(k) * r; ball.add(tp); });
+  const tk = []; for (let i = 0; i < 60; i++) { const a = i / 60 * 6.283; tk.push(new THREE.BoxGeometry(r * .012, r * (i % 5 ? .05 : .1), r * .03).translate(0, r * 1.02, 0).rotateZ(a)); } const ticks = new THREE.Mesh(mergeGeometries(tk), m); ec.add(ticks);
+  const ax = new THREE.Mesh(new THREE.CylinderGeometry(r * .016, r * .016, r * 2.2, 6), m); const gl = new THREE.Mesh(new THREE.SphereGeometry(r * .16, 20, 14), new THREE.MeshStandardMaterial({ color: '#2a6a8a', roughness: .5, metalness: .3, emissive: '#1a5a7a', emissiveIntensity: .5 }));
+  ball.add(eq, ec, c1, c2, ax, gl); const tilt = new THREE.Group(); tilt.rotation.z = -.92; tilt.add(ball); base.add(tilt);
+  const ped = new THREE.Mesh(new THREE.LatheGeometry([[0, 0], [.6, 0], [.58, .08], [.2, .16], [.1, .4], [.16, .62], [.09, .84], [.12, .95], [0, .96]].map(([x, y]) => new THREE.Vector2(x * r, y * r * 1.06)), 24), m); g.add(ped);
+  g.userData.spin = a => { ball.rotation.y = a; }; return g;
+}
+// muralQuadrant: a quarter-circle measuring arc of copper set against a wall of masonry, with degree marks and a sighting arm. The arc stands in the
+// x-y plane (facing +z), centre of the arc at (0, r). userData.aim(u) sweeps the arm 0..90 degrees.
+export function muralQuadrant({ r = 6, wall = true } = {}) {
+  const g = new THREE.Group(); const cu = new THREE.MeshStandardMaterial({ color: '#d98a4a', metalness: .95, roughness: .28, emissive: '#4a2000', emissiveIntensity: .4 }); const st = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c8ac84', mortar: '#8a6c4c', repeat: [3, 2] }), roughness: .92 });
+  if (wall) { const w = new THREE.Mesh(new THREE.BoxGeometry(r * 1.25, r * 1.12, .9), st); w.position.set(r * .5, r * .56, -.6); g.add(w); }
+  const arc = new THREE.Mesh(new THREE.RingGeometry(r * .9, r, 72, 1, -Math.PI / 2, Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#d98a4a', metalness: .9, roughness: .32, side: THREE.DoubleSide, emissive: '#4a2000', emissiveIntensity: .4 })); arc.position.set(0, r, 0); g.add(arc);
+  const tk = []; for (let i = 0; i <= 90; i += 2) { const a = -Math.PI / 2 + i / 90 * Math.PI / 2; const l = i % 10 ? .035 : .075; tk.push(new THREE.BoxGeometry(r * l, r * .006, .06).translate(r * (.9 - l / 2 + .04), 0, .04).rotateZ(a)); } const tm = new THREE.Mesh(mergeGeometries(tk), new THREE.MeshStandardMaterial({ color: '#2a1608', roughness: .7 })); tm.position.y = r; g.add(tm);
+  const arm = new THREE.Group(); arm.position.set(0, r, .12); const bar = new THREE.Mesh(new THREE.BoxGeometry(r * 1.02, r * .02, .06).translate(r * .5, 0, 0), cu); arm.add(bar); [.12, .86].forEach(k => { const s = new THREE.Mesh(new THREE.BoxGeometry(.06, r * .07, .16), cu); s.position.x = r * k; arm.add(s); }); g.add(arm);
+  g.userData.aim = u => { arm.rotation.z = -Math.PI / 2 + clamp(u) * Math.PI / 2; }; g.userData.aim(.4); return g;
+}
+// observatory: original model of a hilltop observatory in the spirit of the excavated plan of Maragheh (central round tower, round instrument platforms,
+// a library building beside it, an enclosure wall) — NOT a reconstruction of its unknown elevation. The dome has an open slit with the copper arc of the
+// great quadrant and a warm light inside. userData: glow(u), turn(a) (armillaries + sighting arms), grow(u) (rises from the ground), tower height H.
+export function observatory({ r = 10, h = 15, seed = 72 } = {}) {
+  const g = new THREE.Group(); const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c09468', mortar: '#8a6444', repeat: [14, 6] }), roughness: .9 }); const trim = MAT.tile({ base: '#14707e', line: '#f1e6c8', accent: '#d9a640', repeat: [26, 1] });
+  const body = new THREE.Group(); g.add(body); const add = (o, x = 0, y = 0, z = 0) => { o.position.set(x, y, z); body.add(o); return o; };
+  add(new THREE.Mesh(new THREE.CylinderGeometry(r * 1.18, r * 1.24, .9, 56), brick), 0, .45); add(new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.03, h, 56), brick), 0, .9 + h / 2);
+  const warm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffb85a', emissiveIntensity: 1.2 }); const winM = new THREE.MeshStandardMaterial({ color: '#7a5636', roughness: 1 });
+  const ash = archShape(r * .42, h * .42, r * .3, h * .36); const N = 14;
+  for (let lv = 0; lv < 2; lv++) for (let i = 0; i < N; i++) { const a = (i + .5) / N * Math.PI * 2; const y = 1.1 + lv * h * .46; const f = new THREE.Mesh(new THREE.ExtrudeGeometry(ash, { depth: .35, bevelEnabled: false }), brick); f.position.set(Math.sin(a) * r * 1.0, y, Math.cos(a) * r * 1.0); f.rotation.y = a; body.add(f);
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(r * .3, h * .34), (i + lv) % 3 ? winM : warm); p.position.set(Math.sin(a) * r * 1.012, y + h * .17, Math.cos(a) * r * 1.012); p.rotation.y = a; body.add(p); }
+  const bd = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.035, r * 1.035, h * .085, 56, 1, true), trim); add(bd, 0, .9 + h * .955); const cor = new THREE.Mesh(new THREE.TorusGeometry(r * 1.04, .22, 8, 56), MAT.gold()); cor.rotation.x = Math.PI / 2; add(cor, 0, .9 + h);
+  const slit = .62; const dm = new THREE.Mesh(new THREE.SphereGeometry(r * .97, 56, 26, slit / 2 + Math.PI / 2, Math.PI * 2 - slit, 0, Math.PI / 2), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#1a7f8c', line: '#d8ecdf', accent: '#d9a640', repeat: [20, 7] }), roughness: .4, metalness: .12, side: THREE.DoubleSide })); dm.scale.y = .86; dm.userData.ghostGeo = new THREE.SphereGeometry(r * .97, 22, 6, slit / 2 + Math.PI / 2, Math.PI * 2 - slit, 0, Math.PI / 2); add(dm, 0, .9 + h);
+  const q = muralQuadrant({ r: r * .95, wall: false }); q.rotation.y = -Math.PI / 2; add(q, 0, .9 + h - r * .22, -r * .12);
+  const inner = new THREE.Mesh(new THREE.SphereGeometry(r * .5, 20, 14), new THREE.MeshBasicMaterial({ color: '#ffc46a', transparent: true, opacity: .55 })); add(inner, 0, .9 + h + r * .1);
+  const L = new THREE.PointLight('#ffbf6a', 0, 60, 1.5); L.position.set(0, .9 + h + r * .3, r * .7); g.add(L);
+  // round platforms with instruments
+  const arms = [], quads = [q]; const pm = new THREE.MeshStandardMaterial({ color: '#c9ae86', roughness: .9 });
+  [[-19, 11, 'a'], [19, 12, 'q'], [-21, -9, 'q'], [20, -11, 'a'], [0, 23, 'a']].forEach(([x, z, k], i) => { const p = new THREE.Mesh(new THREE.CylinderGeometry(3.6, 3.9, .8, 32), pm); p.position.set(x, .4, z); body.add(p);
+    if (k === 'a') { const a = armillary({ r: 1.5 }); a.position.set(x, .8, z); body.add(a); arms.push(a); } else { const u = muralQuadrant({ r: 3.6 }); u.position.set(x - 1.8, .8, z); u.rotation.y = x > 0 ? -.4 : .4; body.add(u); quads.push(u); } });
+  // library building: long low hall with three small domes
+  const lb = new THREE.Mesh(new THREE.BoxGeometry(20, 5, 9), brick); lb.position.set(-6, 2.5, -24); body.add(lb); [-6, 0, 6].forEach(x => { const d = dome({ r: 2.5, h: 3.2, drumH: 1, mat: MAT.tile({ base: '#1a7f8c', repeat: [8, 4] }), windows: 6, ribs: 0, finial: false }); d.position.set(-6 + x, 5, -24); body.add(d); });
+  const lamps = []; [[-12, 20], [12, 20], [26, 0], [-26, 2]].forEach(([x, z], i) => { const l = lantern({ intensity: 14, dist: 18, size: .4, seed: seed + i }); l.position.set(x, 2.6, z); body.add(l); lamps.push(l); });
+  g.userData.H = .9 + h + r * .85; g.userData.glow = u => { warm.emissiveIntensity = 1.5 * clamp(u); inner.material.opacity = .55 * clamp(u); L.intensity = 70 * clamp(u); };
+  g.userData.turn = a => { arms.forEach((o, i) => o.userData.spin(a * (i % 2 ? -1 : 1))); quads.forEach((o, i) => o.userData.aim(.45 + .3 * Math.sin(a * .7 + i))); };
+  g.userData.grow = u => { const e = easeOut(u); body.scale.set(1, Math.max(.002, e), 1); body.visible = u > 0; }; g.userData.glow(1); return g;
+}
+// wireGhost: a drawing in light of any model (its feature edges as thin additive gold lines) — a plan in someone's mind. Same place/scale as the source
+// object (call after positioning it; the source can stay out of the scene). userData.reveal(u) draws it from the ground up (needs
+// renderer.localClippingEnabled), k(v) strength. Instanced parts and lights are skipped.
+export function wireGhost(src, { color = '#ffd27a', angle = 28, y0 = 0, y1 = 30, opacity = .75 } = {}) {
+  src.updateMatrixWorld(true); const g = new THREE.Group(); const plane = new THREE.Plane(new THREE.Vector3(0, -1, 0), y0);
+  const m = new THREE.LineBasicMaterial({ color, transparent: true, opacity, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, clippingPlanes: [plane] });
+  src.traverse(o => { if (!o.isMesh || o.isInstancedMesh) return; const e = new THREE.LineSegments(new THREE.EdgesGeometry(o.userData.ghostGeo || o.geometry, o.userData.ghostGeo ? 1 : angle), m); e.applyMatrix4(o.matrixWorld); g.add(e); });
+  g.userData.reveal = u => { plane.constant = lerp(y0, y1, clamp(u)); }; g.userData.k = v => { m.opacity = opacity * clamp(v); g.visible = v > .003; }; g.userData.reveal(0); return g;
+}
+// starTrails: the night sky turning round the pole: n arcs of light centred on a pole direction. userData.draw(u) lengthens them, k(v) strength.
+export function starTrails({ n = 260, radius = 1900, pole = [0, .55, -1], span = .9, seed = 72 } = {}) {
+  const R = rng(seed); const P = new THREE.Vector3(...pole).normalize(); const U = new THREE.Vector3(1, 0, 0).cross(P).normalize(), V = P.clone().cross(U); const SEG = 26; const pos = [], uu = [], cc = [];
+  for (let i = 0; i < n; i++) { const th = .03 + Math.pow(R(), .7) * 1.15, a0 = R() * 6.283, b = .35 + R() * .65, warm = R(); const at = k => { const a = a0 + k / SEG * span; return P.clone().multiplyScalar(Math.cos(th)).addScaledVector(U, Math.sin(th) * Math.cos(a)).addScaledVector(V, Math.sin(th) * Math.sin(a)).multiplyScalar(radius); };
+    for (let k = 0; k < SEG; k++) { const A = at(k), B = at(k + 1); if (Math.min(A.y, B.y) < 20) continue; pos.push(A.x, A.y, A.z, B.x, B.y, B.z); uu.push(k / SEG, (k + 1) / SEG); for (let z = 0; z < 2; z++) cc.push(b * (.8 + .2 * warm), b * .88, b * (1 - .25 * warm)); } }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('u', new THREE.Float32BufferAttribute(uu, 1)); g.setAttribute('c', new THREE.Float32BufferAttribute(cc, 3));
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, uniforms: { d: { value: 0 }, k: { value: 1 } }, vertexShader: 'attribute float u; attribute vec3 c; varying float vU; varying vec3 vC; void main(){ vU=u; vC=c; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: 'uniform float d,k; varying float vU; varying vec3 vC; void main(){ if(vU>d) discard; float h=smoothstep(d-.5,d,vU); gl_FragColor=vec4(vC*(.35+.9*h),k); }' });
+  const L = new THREE.LineSegments(g, m); L.frustumCulled = false; L.userData.draw = u => { m.uniforms.d.value = clamp(u); }; L.userData.k = v => { m.uniforms.k.value = clamp(v); }; return L;
+}
