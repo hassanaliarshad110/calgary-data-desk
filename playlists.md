@@ -39,10 +39,10 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-07 · How Calgary's Oldest Neighbourhood Beat the Downtown Penetrator · Instagram: [reel](https://www.instagram.com/reel/DgqJVjEB-my/) · Facebook: [reel](https://facebook.com/reel/1144706458171228) · YouTube: [film](https://www.youtube.com/watch?v=RhzW3hPqDYA) / [Short](https://www.youtube.com/shorts/GGy627erZYg)
 - [ ] 2026-12-02 · Calgary's Lost University: How the University of Calgary Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-02 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
 - [ ] 2026-12-09 · From a Grass Field to YYC: How Calgary's Airport Began (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-09 09:30; Parts 1-4 Wed-Sat 10:00 via the link-up task)
-- [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
+- [ ] 2026-12-09 · Nothing in Calgary Used to Be Taller Than This: the Calgary Tower (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/vKdHzSAZVG0), [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1535862275268855)
 - [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: [film](https://www.youtube.com/watch?v=S1Ls28J8QvQ)
 - [ ] 2026-12-15 · The Saddledome's Last Winter · YouTube: [Short](https://www.youtube.com/shorts/VZ3I1_8h6U4) / [film](https://www.youtube.com/watch?v=UR6dl9tPaGk) · Facebook: [reel](https://facebook.com/reel/1137014545610588) · Instagram: [reel](https://www.instagram.com/reel/Dg-rg-MsQQC/)
-- [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
+- [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 
 ## Calgary Fun Facts
@@ -61,7 +61,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-12 · Is Calgary's CTrain Wind Powered? How It Works · YouTube: [Short](https://www.youtube.com/shorts/wKkFhZmZdTE) · Facebook: [reel](https://facebook.com/reel/1225084060083769) · Instagram: [reel](https://www.instagram.com/reel/Dg31kfszGZS/)
 - [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
 - [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · YouTube: [Short](https://www.youtube.com/shorts/BtQrSp4krq8) · Facebook: [reel](https://facebook.com/reel/2196591337622662) · Instagram: [reel](https://www.instagram.com/reel/Dg8_Iy0Becg/)
-- [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · (scheduled, not published yet: Facebook Reel 2026-12-17 18:30, Metricool 473697608; Instagram Reel + YouTube Short 2026-12-17 18:30, Metricool 473697665)
+- [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · YouTube: [Short](https://www.youtube.com/shorts/exR4zTpkpbQ) · Facebook: [reel](https://facebook.com/reel/1698447345352555) · Instagram: [reel](https://www.instagram.com/reel/DhEeLHeogf5/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -120,6 +120,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-02 · Calgary's Police and Fire Chiefs Make Their Case for More Money · YouTube: [Short](https://www.youtube.com/shorts/oTOmH1OqRZ4) · Facebook: [reel](https://facebook.com/reel/1170508132355555)
 - [ ] 2026-12-11 · Calgary Property Tax 2027: Budget Passes by One Vote · YouTube: [Short](https://www.youtube.com/shorts/ZS2k57Qm35I) · Instagram: [reel](https://www.instagram.com/reel/Dg0pmvABpt1/) · no Facebook (0d topic test)
 - [ ] 2026-12-16 · Calgary Transit Fares 2027: What Changes and When · YouTube: [Short](https://www.youtube.com/shorts/kuaTZKQ11QA) · Instagram: [reel](https://www.instagram.com/reel/DhBhkqtsPPv/) · no Facebook (0d topic test)
+- [ ] 2026-12-18 · Why Calgary Tap Water Could Look Cloudy Soon: New Feeder Main · (scheduled, not published yet: Instagram Reel + YouTube Short 2026-12-18 15:00, Metricool 475016807) · no Facebook (0d topic test)
 
 ## Calgary Moments
 
@@ -152,7 +153,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · (scheduled, not published yet: 11:00, Metricool 474490003)
+- [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · Facebook: [reel](https://facebook.com/reel/1511858507755231) · Instagram: [reel](https://www.instagram.com/reel/DhGQ0USA5r0/)
 - [ ] 2026-12-17 · On this day in Calgary, 1903: a phone line to Edmonton was expected "by the end of next week" · Facebook: [reel](https://facebook.com/reel/1185893527240382) · Instagram: [reel](https://www.instagram.com/reel/DhDrorahewe/)
 - [ ] 2026-12-16 · On this day in Calgary, 1910: Alberta approved a railway to Chestermere Lake. It was never finished · Facebook: [reel](https://facebook.com/reel/1153240144174978) · Instagram: [reel](https://www.instagram.com/reel/DhBHRB6uZRO/)
 - [ ] 2026-12-14 · On this day in Calgary, 1909: one train station for three railways? · (scheduled, not published yet: 11:00, Metricool 467701022)
@@ -185,7 +186,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
 - [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · YouTube: [Short](https://www.youtube.com/shorts/_y3JmbrEP6I) · Facebook: [reel](https://facebook.com/reel/1148885157743002) · Instagram: [reel](https://www.instagram.com/reel/Dgx-Dzcs4RE/)
-- [ ] 2026-12-17 · Calgary Cannons: When Calgary Had Triple-A Baseball · (scheduled, not published yet: Metricool 473190617, 14:00 Calgary time)
+- [ ] 2026-12-17 · Calgary Cannons: When Calgary Had Triple-A Baseball · YouTube: [Short](https://www.youtube.com/shorts/HN2g1NzBbZ8) · Facebook: [reel](https://facebook.com/reel/1948972486481630) · Instagram: [reel](https://www.instagram.com/reel/DhD_qAnsEk9/)
 
 
 ## Calgary Right Now
@@ -205,4 +206,4 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-14 · Calgary Weather Swing: −7.3°C to +7.9°C by 4 PM · YouTube: [Short](https://www.youtube.com/shorts/yoh_yvGvB2A) · Instagram: [reel](https://www.instagram.com/reel/Dg84RNeTu8M/)
 - [ ] 2026-12-15 · Calgary New Year's Eve: Free Fireworks at Prince's Island Park · YouTube: [Short](https://www.youtube.com/shorts/WYAeZUHiw1w) · Instagram: [reel](https://www.instagram.com/reel/Dg_dGY8o_GX/) · Facebook: [reel](https://facebook.com/reel/996742799842494)
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
-- [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · (scheduled 19:45, not published yet)
+- [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
