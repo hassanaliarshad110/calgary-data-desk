@@ -25,69 +25,6 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary MOMENT watch fetch (2026-12-18 10:41) ---
-import csv, io, concurrent.futures as cf, urllib.parse
-def _get(u, t=60):
-    err = ''
-    for _ in range(3):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t)
-            return r.read().decode('utf-8', 'replace')
-        except Exception as e:
-            err = 'ERR ' + repr(e)
-    return err
-mw = os.path.join(out, 'moment1041'); os.makedirs(mw, exist_ok=True)
-import threading, socket
-socket.setdefaulttimeout(40)
-def _wd():
-    import time; time.sleep(420); open(os.path.join(mw,'WATCHDOG.txt'),'w').write('timed out'); print('watchdog exit'); os._exit(0)
-threading.Thread(target=_wd, daemon=True).start()
-res = {}
-for day in ["20261216","20261217","20261218"]:
-    for base in ["https://dd.weather.gc.ca/today/observations/swob-ml/%s/CYYC/" % day, "https://dd.weather.gc.ca/%s/WXO-DD/observations/swob-ml/%s/CYYC/" % (day, day)]:
-        idx = _get(base)
-        if idx.startswith('ERR'): res[base] = idx; continue
-        files = sorted(set(re.findall(r'href="([^"]+\.xml)"', idx)))
-        res[base] = files
-        if not files: continue
-        obs = {}
-        def one(f, base=base):
-            x = _get(base + f); d = {}
-            for m in re.finditer(r'<element name="([^"]+)"[^>]*?value="([^"]*)"', x): d[m.group(1)] = m.group(2)
-            return f, d
-        with cf.ThreadPoolExecutor(16) as ex:
-            for f, d in ex.map(one, files): obs[f] = d
-        json.dump(obs, open(os.path.join(mw, f'swob_{day}.json'), 'w'), indent=0)
-        break
-json.dump(res, open(os.path.join(mw, 'swob_index.json'), 'w'), indent=1)
-# ECCC daily history: Dec 16 every year 1926-2025, plus Dec 2026 so far
-def hist(job):
-    sid, y = job
-    u = "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=%d&Year=%d&Month=12&Day=18&timeframe=2&submit=Download+Data" % (sid, y)
-    t = _get(u, 90); rows = []
-    if t.startswith('ERR'): return sid, y, t, rows
-    for r in csv.DictReader(io.StringIO(t.lstrip('﻿'))):
-        dt = r.get('Date/Time') or ''
-        if dt.endswith('-12-18') or (y == 2026 and dt[5:7] in ('11','12')):
-            rows.append({k: r.get(k) for k in ('Date/Time','Max Temp (°C)','Max Temp Flag','Min Temp (°C)','Min Temp Flag','Mean Temp (°C)','Total Snow (cm)','Total Precip (mm)','Snow on Grnd (cm)','Spd of Max Gust (km/h)','Dir of Max Gust (10s deg)')})
-    return sid, y, 'ok', rows
-jobs = [(2205, y) for y in range(1926, 2013)] + [(50430, y) for y in range(2012, 2027)]
-H = {}
-with cf.ThreadPoolExecutor(12) as ex:
-    for sid, y, st, rows in ex.map(hist, jobs): H['%d_%d' % (sid, y)] = {'status': st[:200], 'rows': rows}
-json.dump(H, open(os.path.join(mw, 'hist_dec18.json'), 'w'), indent=0)
-q = urllib.parse.quote("start_dt_utc >= '2026-12-18T06:00:00'")
-dq = "https://data.calgary.ca/resource/35ra-9556.json?$select=start_dt_utc&$where=" + urllib.parse.quote("start_dt_utc >= '2025-12-01T00:00:00'") + "&$limit=50000&$order=start_dt_utc"
-jobs = [('alerts_api.json','https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'),
-        ('citypage_ab52.json','https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en'),
-        ('traffic_today.json','https://data.calgary.ca/resource/35ra-9556.json?$where=' + q + '&$limit=5000&$order=start_dt_utc'),
-        ('traffic_daily.json', dq),
-        ('traffic_latest.json','https://data.calgary.ca/resource/35ra-9556.json?$order=start_dt_utc%20DESC&$limit=20')]
-def dl(j):
-    open(os.path.join(mw, j[0]), 'w').write(_get(j[1], 120))
-with cf.ThreadPoolExecutor(8) as ex: list(ex.map(dl, jobs))
-print('moment fetch done'); sys.stdout.flush(); os._exit(0)
-# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
