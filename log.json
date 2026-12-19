@@ -14945,8 +14945,12 @@
      "youtube video"
     ],
     "publish_at": "2026-12-19T15:00 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=5eHoMDa7DKk"
+    },
+    "confirmed_by": "2026-12-19 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -15077,9 +15081,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-19T12:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1205103035422340"
+    },
+    "confirmed_by": "2026-12-19 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 476116256,
@@ -15089,9 +15097,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-19T12:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhI-sogB8B-/"
+    },
+    "confirmed_by": "2026-12-19 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 476116280,
@@ -15112,8 +15124,12 @@
      "youtube video"
     ],
     "publish_at": "2026-12-19T17:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=P4rp6mXHdA0"
+    },
+    "confirmed_by": "2026-12-19 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -15231,5 +15247,97 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json (503)"
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary campus was a wartime airfield (Mount Royal University)",
+  "topic_used": "Mount Royal University's Lincoln Park campus stands on a wartime air force airfield (No. 3 Service Flying Training School, opened Oct 28, 1940). The airfield closed in 1964, an old runway became a racing strip for sports cars and motorcycles until 1983, and the college moved in in 1972 while the racing went on.",
+  "changed_from_calendar": null,
+  "repeat_check": "No Lincoln Park, Mount Royal University or Currie post in log.json. Nearest: Mount Royal 'American Hill' (Dec 13, a different place) and the airport Origins film (Dec 9-12, a different airfield).",
+  "facebook_topic_test": "PASS: a campus most Calgarians know + one plain twist",
+  "central_figure": "opened 1940; closed 1964; college 1972; racing until 1983",
+  "sources": [
+   "https://mtroyal.ca/Summit/aviation.htm",
+   "https://www.mtroyal.ca/AboutMountRoyal/MediaRoom/Stories/2023/02/the-runway-ahead.htm",
+   "https://www.mtroyal.ca/AboutMountRoyal/celebrating-lincoln-park.htm",
+   "https://rcaf.info/rcaf-stations/alberta-rcaf-stations/rcaf-station-calgary-lincoln-park/",
+   "https://amp.cbc.ca/news/canada/calgary/calgary-second-world-war-history-1.6641678",
+   "https://rcafcalgary.blogspot.com/2016/11/remnants-of-second-world-war-flying.html",
+   "https://en.wikipedia.org/wiki/Lincoln_Park,_Calgary"
+  ],
+  "link": "https://calgaryinsight.ca/communities/lincoln-park/?utm_source=<facebook|instagram>&utm_medium=social&utm_campaign=campus-airfield",
+  "link_check": "200 with curl this run",
+  "length_s": 21.0,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-PM/campus-airfield.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-PM/campus-airfield-thumb.jpg",
+  "package": "packages/2026-12-19-PM-campus-was-an-airfield.md",
+  "identity": "Data Explainer lead + Civic real map (runway layout traced from RCAF plans over today's Lincoln Park) + Storyteller drawn plates (one runway camera, three eras)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 3)",
+   "report": "audits/2026-12-19-PM.md",
+   "note": "Round 1: YouTube title reworded, T1 row added. Round 2 approved. Round 3 after the spoken comment prompt was cut and M2 added. The Facebook title field was written at posting and not separately audited; it restates C2/T1."
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [],
+   "names_heard": "first take heard 'Mount Ryan University's', a later one 'Mount Ryle'; 'Mount Royal University's' added to the voice list as a whole phrase, final take heard correctly"
+  },
+  "qc": {
+   "stills": "0/0.5/1.0/1.5 s: map zooming, runways lit, plane moving, hook 124 px on screen at frame 0; full frame, no logo before 3 s",
+   "final": "18-frame sheet checked; 21.0 s, 1080x1920 30 fps, -14.6 LUFS, 9.2 MB, closing scene 3.96 s, no end card",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "result": "PASS (no 0)"
+  },
+  "youtube_24h_count": "8 in the 24 h to 18:30 Dec 19 counting this one and last night's 18:30 Short: at the cap, not over",
+  "posted": [
+   {
+    "metricool_id": 476450578,
+    "uuid": "4312728024084729093",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4312728024084729093",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-19T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 476450590,
+    "uuid": "-916463531414107354",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-916463531414107354",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-19T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]

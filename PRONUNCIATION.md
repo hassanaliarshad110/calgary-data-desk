@@ -10,12 +10,13 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (94 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (95 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
 | Acheson | ATCH-uh-sun | Assistant Commissioner Acheson Irvine; Kokoro said 'Aixson' (QC Nov 17, 2026) |
 | Royal (Mount Royal) | ROY-ul (two syllables) | Upper/Lower Mount Royal; listen-back heard 'Rile' on Dec 13, 2026; fixed in the voice list |
+| Mount Royal University's | mownt ROY-ul yoo-nih-VUR-sih-teez | whole phrase in one piece; with the word-only 'Royal' entry the listen-back heard 'Mount Ryan University's' (QC Dec 19, 2026) |
 | Altadore | AL-tuh-dor | Calgary community, said AL-tuh-dor |
 | Alyth | AY-lith | Alyth Yard, said AY-lith; default said AL-ith |
 | Kerr | KUR | Westinghouse, Church, Kerr & Co. (Ogden Shops builders); default said 'care' (listen-back, Dec 15, 2026) |
