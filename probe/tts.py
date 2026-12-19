@@ -25,25 +25,6 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary MOMENT watch fetch (2026-12-19 16:41 traffic retry) ---
-import time, urllib.parse
-mw = os.path.join(out, 'moment1641b'); os.makedirs(mw, exist_ok=True)
-def _get(u, n, pause):
-    err = ''
-    for i in range(n):
-        try:
-            return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read().decode('utf-8', 'replace')
-        except Exception as e:
-            err = 'ERR ' + repr(e); print(u[:80], err, flush=True); time.sleep(pause)
-    return err
-S = 'https://data.calgary.ca/resource/35ra-9556.json?'
-W = urllib.parse.quote
-for name, u, n in [('traffic_daily.json', S + '$select=start_dt_utc&$where=' + W("start_dt_utc >= '2025-12-01T00:00:00'") + '&$limit=50000&$order=start_dt_utc', 8),
-                ('traffic_today.json', S + '$where=' + W("start_dt_utc >= '2026-12-19T06:00:00'") + '&$limit=5000&$order=start_dt_utc', 3),
-                ('alerts_api.json', 'https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50', 3)]:
-    open(os.path.join(mw, name), 'w').write(_get(u, n, 30))
-sys.stdout.flush(); os._exit(0)
-# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
