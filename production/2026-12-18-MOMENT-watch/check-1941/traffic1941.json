@@ -1,0 +1,10 @@
+{
+ "asof": "2026-12-18 19:44:31.233469-06:00",
+ "today_so_far": 28,
+ "prior_days": 365,
+ "fullday_median": 21,
+ "fullday_p99": 58,
+ "fullday_max": 110,
+ "same_time_median": 19,
+ "same_time_p99": 53
+}

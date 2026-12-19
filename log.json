@@ -14615,7 +14615,7 @@
     "status": "PENDING"
    }
   ],
-  "next_check": "19:41 check: moment already done; second one only for an unrelated, truly exceptional event"
+  "check_1941": "19:44 Calgary: 88.6 km/h still the highest gust reported (SWOB to 01:00Z: gust field MSNG; METARs since 22:13Z peak at G22KT); 0 ECCC alerts; traffic incidents 28 so far (prior 365 days: same-time median 19, p99 53): not rare; no second moment. 20:45 post still PENDING in Metricool, left as is. Evidence: production/2026-12-18-MOMENT-watch/check-1941/"
  },
  {
   "date": "2026-12-18",
