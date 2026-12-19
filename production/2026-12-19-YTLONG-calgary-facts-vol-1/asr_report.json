@@ -1,0 +1,1823 @@
+{
+ "summary": {
+  "v": {
+   "lines": 55,
+   "check": [
+    46,
+    48,
+    54
+   ],
+   "pauses_closed": [
+    0,
+    4,
+    5,
+    8,
+    10,
+    16,
+    17,
+    19,
+    21,
+    32,
+    34,
+    40,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    54
+   ],
+   "mean_acc": 0.98
+  },
+  "speed": {
+   "lines": 1,
+   "check": [
+    0
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.0
+  }
+ },
+ "lexicon_entries": 101,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "The river through Calgary ends up in Hudson Bay.",
+    "said": "The river through Calgary ends up in Hudson Bay.",
+    "heard": "The river through Calgary ends up in Hudson Bay.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.413,
+    "input_lufs": -21.6,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "ends",
+      "at": 1.06,
+      "was": 0.25,
+      "words": [
+       [
+        "calgary",
+        0.54,
+        0.96
+       ],
+       [
+        "ends",
+        0.96,
+        1.46
+       ],
+       [
+        "up",
+        1.46,
+        1.68
+       ],
+       [
+        "in",
+        1.68,
+        1.82
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "That's the first of eight things most Calgarians don't know about their city, and the land around it. Keep count of how many you already knew.",
+    "said": "That's the first of eight things most Calgarians don't know about their city, and the land around it. Keep count of how many you already knew.",
+    "heard": "That's the first of eight things most Calgarians don't know about their city and the land around it. Keep count of how many you already knew.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.383,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Number one. Where the Bow River goes. It begins in Banff National Park, fed by the Bow Glacier.",
+    "said": "Number one. Where the Boe River goes. It begins in Banff National Park, fed by the Boe Glacier.",
+    "heard": "Number 1. Where the Bow River Goes. It begins in Banff National Park, fed by the Bow Glacier.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.424,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It runs past Lake Louise and Banff, then through Calgary.",
+    "said": "It runs past Lake Louise and Banff, then through Calgary.",
+    "heard": "It runs past like Louise and Banff, then through Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.093,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Downstream, it meets the Oldman River, and together they form the South Saskatchewan. That river alone is almost fourteen hundred kilometres long.",
+    "said": "Downstream, it meets the Oldman River, and together they form the South Saskatchewan. That river alone is almost fourteen hundred kilometres long.",
+    "heard": "Downstream, it meets the Oldman River, and together they form the South Saskatchewan. That river alone is almost 1,400 kilometers long.",
+    "acc": 0.955,
+    "mismatches": [
+     "fourteen->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 8.571,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "alone",
+      "before": "is",
+      "at": 6.26,
+      "was": 0.28,
+      "words": [
+       [
+        "alone",
+        5.7,
+        6.08
+       ],
+       [
+        "is",
+        6.08,
+        6.64
+       ],
+       [
+        "almost",
+        6.64,
+        6.96
+       ],
+       [
+        "one",
+        6.96,
+        7.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "From there, the water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "said": "From there, the water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "heard": "From there, the water crosses Saskatchewan and Manitoba to Lake Winnipeg.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.128,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "manitoba",
+      "before": "to",
+      "at": 3.14,
+      "was": 0.22,
+      "words": [
+       [
+        "manitoba",
+        2.54,
+        2.96
+       ],
+       [
+        "to",
+        2.96,
+        3.46
+       ],
+       [
+        "lake",
+        3.46,
+        3.64
+       ],
+       [
+        "winnipeg",
+        3.64,
+        3.92
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Then the Nelson River carries it the rest of the way, to Hudson Bay.",
+    "said": "Then the Nelson River carries it the rest of the way, to Hudson Bay.",
+    "heard": "Then the Nelson River carries it the rest of the way to Hudson Bay.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.691,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Number two. Calgary's CTrain runs on the wind.",
+    "said": "Number two. Calgary's SeeTrain runs on the wind.",
+    "heard": "Number 2. Calgary C-Train Runs on the Wind.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.223,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "It started in two thousand one, with a project called Ride the Wind. Twelve new wind turbines went up in southern Alberta.",
+    "said": "It started in two thousand one, with a project called Ride the Wind. Twelve new wind turbines went up in southern Alberta.",
+    "heard": "It started in 2001 with a project called Ride the Wind. Twelve new wind turbines went up in southern Alberta.",
+    "acc": 0.955,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 7.031,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "turbines",
+      "before": "went",
+      "at": 5.65,
+      "was": 0.22,
+      "words": [
+       [
+        "turbines",
+        4.98,
+        5.56
+       ],
+       [
+        "went",
+        5.56,
+        5.96
+       ],
+       [
+        "up",
+        5.96,
+        6.12
+       ],
+       [
+        "in",
+        6.12,
+        6.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "The trains aren't wired to the turbines. They run on the regular power grid, and enough wind power is bought to match what they use.",
+    "said": "The trains aren't wired to the turbines. They run on the regular power grid, and enough wind power is bought to match what they use.",
+    "heard": "The trains aren't wired to the turbines. They run on the regular power grid, and enough wind power is bought to match what they use.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.383,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Calgary Transit says it's the only light rail system in North America powered by wind.",
+    "said": "Calgary Transit says it's the only light rail system in North America powered by wind.",
+    "heard": "Calgary Transit says it's the only light rail system in North America powered by wind.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.987,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "transit",
+      "before": "says",
+      "at": 1.03,
+      "was": 0.25,
+      "words": [
+       [
+        "transit",
+        0.32,
+        0.9
+       ],
+       [
+        "says",
+        0.9,
+        1.42
+       ],
+       [
+        "its",
+        1.42,
+        1.64
+       ],
+       [
+        "the",
+        1.64,
+        1.76
+       ]
+      ]
+     },
+     {
+      "after": "america",
+      "before": "powered",
+      "at": 4.06,
+      "was": 0.28,
+      "words": [
+       [
+        "america",
+        3.5,
+        4.04
+       ],
+       [
+        "powered",
+        4.04,
+        4.6
+       ],
+       [
+        "by",
+        4.6,
+        4.9
+       ],
+       [
+        "wind",
+        4.9,
+        5.14
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "And it moves a lot of people. In twenty eighteen, riders took more than ninety-one million trips on the CTrain.",
+    "said": "And it moves a lot of people. In twenty eighteen, riders took more than ninety-one million trips on the SeeTrain.",
+    "heard": "and it moves a lot of people. In 2018, riders took more than 91 million trips on the C-Train.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.401,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Number three. This giant rock, near Okotoks, came all the way from Jasper.",
+    "said": "Number three. This giant rock, near Ohkuhtohks, came all the way from Jasper.",
+    "heard": "Number 3. This giant rock, near Okotoks, came all the way from Jasper.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.972,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "It's called Big Rock. It's about the size of a three-storey apartment building, and it weighs about sixteen thousand five hundred tonnes.",
+    "said": "It's called Big Rock. It's about the size of a three-storey apartment building, and it weighs about sixteen thousand five hundred tonnes.",
+    "heard": "It's called Big Rock. It's about the size of a three-story apartment building, and it weighs about 16,500 tons.",
+    "acc": 0.957,
+    "mismatches": [
+     "thousand->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.957
+     }
+    ],
+    "dur": 7.553,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "In the last ice age, a rockslide dropped it onto a glacier.",
+    "said": "In the last ice age, a rockslide dropped it onto a glacier.",
+    "heard": "In the last ice age, a rock slide dropped it onto a glacier.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.499,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 15,
+    "text": "By one estimate, the ice carried it nearly four hundred kilometres, then left it on the prairie.",
+    "said": "By one estimate, the ice carried it nearly four hundred kilometres, then left it on the prairie.",
+    "heard": "By one estimate, the ice carried it nearly 400 kilometers, then left it on the prairie.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.376,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 16,
+    "text": "Its name in Blackfoot comes from the word for rock. So does the name of the town next door, Okotoks.",
+    "said": "Its name in Blackfoot comes from the word for rock. So does the name of the town next door, Ohkuhtohks.",
+    "heard": "Its name in Blackfoot comes from the word for rock. So does the name of the town next door, Okotoks.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.559,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "blackfoot",
+      "before": "comes",
+      "at": 1.08,
+      "was": 0.22,
+      "words": [
+       [
+        "blackfoot",
+        0.54,
+        1.02
+       ],
+       [
+        "comes",
+        1.02,
+        1.46
+       ],
+       [
+        "from",
+        1.46,
+        1.72
+       ],
+       [
+        "the",
+        1.72,
+        1.82
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 17,
+    "text": "Number four. The giant white numbers on a hill in southwest Calgary were made by soldiers.",
+    "said": "Number four. The giant white numbers on a hill in southwest Calgary were made by soldiers.",
+    "heard": "Number 4. The giant white numbers on a hill in southwest Calgary were made by soldiers.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.578,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "were",
+      "at": 4.26,
+      "was": 0.35,
+      "words": [
+       [
+        "calgary",
+        3.62,
+        4.12
+       ],
+       [
+        "were",
+        4.12,
+        4.68
+       ],
+       [
+        "made",
+        4.68,
+        4.9
+       ],
+       [
+        "by",
+        4.9,
+        5.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 18,
+    "text": "During the First World War, they trained nearby at Sarcee Camp, on land that had been part of the Tsuut'ina Nation's reserve.",
+    "said": "During the First World War, they trained nearby at Sarcee Camp, on land that had been part of the Sootinah Nation's reserve.",
+    "heard": "During the First World War, they trained nearby at Sarsi Camp, on land that had been part of the Tsutena Nation's reserve.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.147,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 19,
+    "text": "More than forty-five thousand Canadians trained there before going overseas.",
+    "said": "More than forty-five thousand Canadians trained there before going overseas.",
+    "heard": "More than 45,000 Canadians trained there before going overseas.",
+    "acc": 0.909,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 4.26,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "canadians",
+      "before": "trained",
+      "at": 2.28,
+      "was": 0.28,
+      "words": [
+       [
+        "canadians",
+        1.58,
+        2.08
+       ],
+       [
+        "trained",
+        2.08,
+        2.78
+       ],
+       [
+        "there",
+        2.78,
+        3.1
+       ],
+       [
+        "before",
+        3.1,
+        3.36
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 20,
+    "text": "Soldiers hauled thousands of stones up the hill in sacks, and spelled out the numbers of their battalions.",
+    "said": "Soldiers hauled thousands of stones up the hill in sacks, and spelled out the numbers of their battalions.",
+    "heard": "Soldiers hauled thousands of stones up the hill in sacks and spelled out the numbers of their battalions.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.589,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 21,
+    "text": "Today, one original number and several recreated ones mark the hill, in Battalion Park.",
+    "said": "Today, one original number and several recreated ones mark the hill, in Battalion Park.",
+    "heard": "Today, one original number and several recreated ones mark the hill in Battalion Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.313,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "number",
+      "before": "and",
+      "at": 1.65,
+      "was": 0.23,
+      "words": [
+       [
+        "number",
+        1.14,
+        1.52
+       ],
+       [
+        "and",
+        1.52,
+        1.98
+       ],
+       [
+        "several",
+        1.98,
+        2.38
+       ],
+       [
+        "recreated",
+        2.38,
+        2.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 22,
+    "text": "That's four. How many have you known so far?",
+    "said": "That's four. How many have you known so far?",
+    "heard": "That's four. How many have you known so far?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.86,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 23,
+    "text": "Number five. Hockey fans gave a Calgary street a new nickname.",
+    "said": "Number five. Hockey fans gave a Calgary street a new nickname.",
+    "heard": "Number 5. Hockey fans gave a Calgary street a new nickname.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.927,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 24,
+    "text": "In two thousand four, the Flames knocked the Vancouver Canucks out of the playoffs, and fans poured onto Seventeenth Avenue Southwest.",
+    "said": "In two thousand four, the Flames knocked the Vancouver kuhNUCKS out of the playoffs, and fans poured onto Seventeenth Avenue Southwest.",
+    "heard": "In 2004, the Flames knocked the Vancouver Canucks out of the playoffs, and fans poured onto 17th Avenue Southwest.",
+    "acc": 0.952,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.952
+     }
+    ],
+    "dur": 7.765,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 25,
+    "text": "The crowds grew to tens of thousands. A sea of red jerseys. The street became the Red Mile.",
+    "said": "The crowds grew to tens of thousands. A sea of red jerseys. The street became the Red Mile.",
+    "heard": "The crowds grew to tens of thousands, a sea of red jerseys. The street became the red mile.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.763,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 26,
+    "text": "The Flames lost the Stanley Cup Final in the seventh game. But the name stuck.",
+    "said": "The Flames lost the Stanley Cup Final in the seventh game. But the name stuck.",
+    "heard": "The Flames lost the Stanley Cup final in the seventh game, but the name stuck.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.673,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 27,
+    "text": "Fans came back to the Red Mile in two thousand six, and again in twenty twenty-two.",
+    "said": "Fans came back to the Red Mile in two thousand six, and again in twenty twenty-two.",
+    "heard": "Fans came back to the red mile in 2006, and again in 2022.",
+    "acc": 0.941,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.941
+     }
+    ],
+    "dur": 4.885,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 28,
+    "text": "Number six. Calgary has a river delta.",
+    "said": "Number six. Calgary has a river delta.",
+    "heard": "Number 6. Calgary has a river delta.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.86,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 29,
+    "text": "It's called the Weaselhead, and it's where the Elbow River runs into the Glenmore Reservoir.",
+    "said": "It's called the Weaselhead, and it's where the Elbow River runs into the Glenmore Reservoir.",
+    "heard": "It's called the Weaselhead, and it's where the Elbow River runs into the Glenmore Reservoir.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.864,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 30,
+    "text": "It started to take shape in nineteen thirty-three, when the Glenmore Dam was created.",
+    "said": "It started to take shape in nineteen thirty-three, when the Glenmore Dam was created.",
+    "heard": "It started to take shape in 1933, when the Glenmore Dam was created.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.587,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 31,
+    "text": "The river slows down as it reaches the reservoir, and drops its sand and gravel. That makes sandbars, channels and marsh.",
+    "said": "The river slows down as it reaches the reservoir, and drops its sand and gravel. That makes sandbars, channels and marsh.",
+    "heard": "The river slows down as it reaches the reservoir and drops its sand and gravel. That makes sandbars, channels and marsh.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.276,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 32,
+    "text": "The City calls it the only delta in Calgary. It's also the best place in the City's parks to see a black bear.",
+    "said": "The City calls it the only delta in Calgary. It's also the best place in the City's parks to see a black bear.",
+    "heard": "The city calls it the only delta in Calgary. It's also the best place in the city's parks to see a black bear.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.082,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "parks",
+      "before": "to",
+      "at": 4.96,
+      "was": 0.23,
+      "words": [
+       [
+        "parks",
+        4.52,
+        4.82
+       ],
+       [
+        "to",
+        4.82,
+        5.26
+       ],
+       [
+        "see",
+        5.26,
+        5.42
+       ],
+       [
+        "a",
+        5.42,
+        5.54
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 33,
+    "text": "Its name likely comes from a Tsuut'ina chief, Weaselhead.",
+    "said": "Its name likely comes from a Sootinah chief, Weaselhead.",
+    "heard": "Its name likely comes from a sutena chief, Weaselhead.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.136,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 34,
+    "text": "And it comes with a warning. The military trained here until nineteen ninety-eight, and the twenty thirteen flood uncovered old explosives. If you ever see one, don't touch it. Leave right away, and call nine one one.",
+    "said": "And it comes with a warning. The military trained here until nineteen ninety-eight, and the twenty thirteen flood uncovered old explosives. If you ever see one, don't touch it. Leave right away, and call nine one one.",
+    "heard": "And it comes with a warning. The military trained here until 1998, and the 2013 flood uncovered old explosives. If you ever see one, don't touch it. Leave right away and call 911.",
+    "acc": 0.947,
+    "mismatches": [
+     "one->hundred",
+     "one->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.947
+     }
+    ],
+    "dur": 13.017,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "flood",
+      "before": "uncovered",
+      "at": 6.44,
+      "was": 0.21,
+      "words": [
+       [
+        "flood",
+        5.8,
+        6.3
+       ],
+       [
+        "uncovered",
+        6.3,
+        7.04
+       ],
+       [
+        "old",
+        7.04,
+        7.4
+       ],
+       [
+        "explosives",
+        7.4,
+        7.94
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 35,
+    "text": "Number seven. Calgary's zoo is on an island, in the Bow River.",
+    "said": "Number seven. Calgary's zoo is on an island, in the Boe River.",
+    "heard": "Number 7. Calgary Zoo is on an island in the Bow River.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.905,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 36,
+    "text": "In eighteen ninety, the Town of Calgary leased three river islands from the federal government, and named the lower one for Saint George.",
+    "said": "In eighteen ninety, the Town of Calgary leased three river islands from the federal government, and named the lower one for Saint George.",
+    "heard": "In 1890, the town of Calgary leased three river islands from the federal government and named the lower one for St. George.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.652
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.659,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 37,
+    "text": "A ferry was set up to reach them. The river swept it away, twice.",
+    "said": "A ferry was set up to reach them. The river swept it away, twice.",
+    "heard": "A ferry was set up to reach them. The river swept it away twice.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.863,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 38,
+    "text": "In nineteen seventeen, two deer were caged on the island. It was the start of an animal park, and in nineteen twenty-nine, it became the Calgary Zoo.",
+    "said": "In nineteen seventeen, two deer were caged on the island. It was the start of an animal park, and in nineteen twenty-nine, it became the Calgary Zoo.",
+    "heard": "In 1917, two deer were caged on the island. It was the start of an animal park, and in 1929, it became the Calgary Zoo.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.791,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 39,
+    "text": "But an island comes with a risk. In June twenty thirteen, the river flooded, and staff moved more than a hundred animals in about ten hours.",
+    "said": "But an island comes with a risk. In June twenty thirteen, the river flooded, and staff moved more than a hundred animals in about ten hours.",
+    "heard": "But an island comes with a risk. In June 2013, the river flooded, and staff moved more than 100 animals in about 10 hours.",
+    "acc": 0.962,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.962
+     }
+    ],
+    "dur": 8.449,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 40,
+    "text": "In low-lying areas, the water reached four metres. A young hippo named Lobi got out of his enclosure and roamed the building.",
+    "said": "In low-lying areas, the water reached four metres. A young hippo named Lobi got out of his enclosure and roamed the building.",
+    "heard": "In low-lying areas, the water reached four meters. A young hippo named Lobi got out of his enclosure and roamed the building.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.121,
+    "input_lufs": -22.7,
+    "flow_fixed": [
+     {
+      "after": "enclosure",
+      "before": "and",
+      "at": 6.05,
+      "was": 0.3,
+      "words": [
+       [
+        "enclosure",
+        5.44,
+        5.88
+       ],
+       [
+        "and",
+        5.88,
+        6.46
+       ],
+       [
+        "roamed",
+        6.46,
+        6.76
+       ],
+       [
+        "the",
+        6.76,
+        6.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 41,
+    "text": "The flood did about fifty million dollars in damage. The zoo fully reopened five months later.",
+    "said": "The flood did about fifty million dollars in damage. The zoo fully reopened five months later.",
+    "heard": "The flood did about $50 million in damage. The zoo fully reopened five months later.",
+    "acc": 0.938,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.938
+     }
+    ],
+    "dur": 5.42,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 42,
+    "text": "On winter nights, the island glows. This season, Zoolights is celebrating its thirtieth anniversary, with more than a million lights.",
+    "said": "On winter nights, the island glows. This season, Zoolights is celebrating its thirtieth anniversary, with more than a million lights.",
+    "heard": "On winter nights, the island glows. This season, Zoo Lights is celebrating its 30th anniversary, with more than a million lights.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.681,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 43,
+    "text": "Number eight. The ring road around Calgary took a lifetime to complete.",
+    "said": "Number eight. The ring road around Calgary took a lifetime to complete.",
+    "heard": "Number eight, the ring road around Calgary took a lifetime to complete.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.315,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "took",
+      "at": 2.75,
+      "was": 0.29,
+      "words": [
+       [
+        "calgary",
+        2.18,
+        2.64
+       ],
+       [
+        "took",
+        2.64,
+        3.14
+       ],
+       [
+        "a",
+        3.14,
+        3.3
+       ],
+       [
+        "lifetime",
+        3.3,
+        3.7
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 44,
+    "text": "The idea goes back to nineteen fifty-two, when the city first pictured a bypass west of the Glenmore Reservoir.",
+    "said": "The idea goes back to nineteen fifty-two, when the city first pictured a bypass west of the Glenmore Reservoir.",
+    "heard": "The idea goes back to 1952, when the city first pictured a bypass west of the Glenmore Reservoir.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.472,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "bypass",
+      "before": "west",
+      "at": 4.78,
+      "was": 0.18,
+      "words": [
+       [
+        "bypass",
+        4.2,
+        4.6
+       ],
+       [
+        "west",
+        4.6,
+        5.12
+       ],
+       [
+        "of",
+        5.12,
+        5.36
+       ],
+       [
+        "the",
+        5.36,
+        5.46
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 45,
+    "text": "But the first stretch of Stoney Trail only opened in nineteen ninety-seven, in the northwest.",
+    "said": "But the first stretch of Stoney Trail only opened in nineteen ninety-seven, in the northwest.",
+    "heard": "But the first stretch of Stoney Trail only opened in 1997 in the northwest.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.909,
+    "input_lufs": -22.0,
+    "flow_fixed": [
+     {
+      "after": "trail",
+      "before": "only",
+      "at": 1.67,
+      "was": 0.25,
+      "words": [
+       [
+        "trail",
+        1.26,
+        1.56
+       ],
+       [
+        "only",
+        1.56,
+        2.14
+       ],
+       [
+        "opened",
+        2.14,
+        2.54
+       ],
+       [
+        "in",
+        2.54,
+        2.74
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 46,
+    "text": "The northwest and northeast sections were open by two thousand nine. The southeast followed in two thousand thirteen.",
+    "said": "The northwest and northeast sections were open by two thousand nine. The southeast followed in two thousand thirteen.",
+    "heard": "The northwest and northeast sections were open by 2009. The southeast followed in 2013.",
+    "acc": 0.833,
+    "mismatches": [
+     "(extra)->and",
+     "two->twenty",
+     "thousand->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.833
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.833
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.833
+     }
+    ],
+    "dur": 6.653,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "sections",
+      "before": "were",
+      "at": 1.98,
+      "was": 0.32,
+      "words": [
+       [
+        "sections",
+        1.28,
+        1.82
+       ],
+       [
+        "were",
+        1.82,
+        2.38
+       ],
+       [
+        "open",
+        2.38,
+        2.74
+       ],
+       [
+        "by",
+        2.74,
+        2.98
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 47,
+    "text": "That left the west and the southwest. The southwest route crossed land of the Tsuut'ina Nation.",
+    "said": "That left the west and the southwest. The southwest route crossed land of the Sootinah Nation.",
+    "heard": "that left the west and the southwest. The southwest route crossed land of the Tsutena Nation.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.089,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "route",
+      "before": "crossed",
+      "at": 3.22,
+      "was": 0.22,
+      "words": [
+       [
+        "route",
+        2.76,
+        3.18
+       ],
+       [
+        "crossed",
+        3.18,
+        3.64
+       ],
+       [
+        "land",
+        3.64,
+        4.02
+       ],
+       [
+        "of",
+        4.02,
+        4.26
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 48,
+    "text": "In two thousand nine, Nation members voted a deal down. In two thousand thirteen, they voted yes.",
+    "said": "In two thousand nine, Nation members voted a deal down. In two thousand thirteen, they voted yes.",
+    "heard": "In 2009, nation members voted a deal down. In 2013, they voted yes.",
+    "acc": 0.824,
+    "mismatches": [
+     "(extra)->and",
+     "two->twenty",
+     "thousand->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.824
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.824
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.824
+     }
+    ],
+    "dur": 5.975,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 49,
+    "text": "The Nation transferred land for the road, in exchange for new land and two hundred and seventy-five million dollars from the province.",
+    "said": "The Nation transferred land for the road, in exchange for new land and two hundred and seventy-five million dollars from the province.",
+    "heard": "The nation transferred land for the road, in exchange for new land and $275 million from the province.",
+    "acc": 0.957,
+    "mismatches": [
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.957
+     }
+    ],
+    "dur": 7.589,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "land",
+      "before": "and",
+      "at": 4.2,
+      "was": 0.3,
+      "words": [
+       [
+        "land",
+        3.72,
+        4.16
+       ],
+       [
+        "and",
+        4.16,
+        4.6
+       ],
+       [
+        "two",
+        4.6,
+        5.54
+       ],
+       [
+        "hundred",
+        4.6,
+        5.54
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 50,
+    "text": "Part of the new road is named Tsuut'ina Trail. It opened in twenty twenty, and the rest of the southwest a year later.",
+    "said": "Part of the new road is named Sootinah Trail. It opened in twenty twenty, and the rest of the southwest a year later.",
+    "heard": "Part of the new road is named Tsutena Trail. It opened in 2020 and the rest of the Southwest a year later.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.605,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "road",
+      "before": "is",
+      "at": 0.93,
+      "was": 0.24,
+      "words": [
+       [
+        "road",
+        0.58,
+        0.9
+       ],
+       [
+        "is",
+        0.9,
+        1.26
+       ],
+       [
+        "named",
+        1.26,
+        1.56
+       ],
+       [
+        "tsutena",
+        1.56,
+        2.02
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 51,
+    "text": "The last piece, in the west, opened on December nineteenth, twenty twenty-three.",
+    "said": "The last piece, in the west, opened on December nineteenth, twenty twenty-three.",
+    "heard": "The last piece in the West opened on December 19, 2023.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.459,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 52,
+    "text": "A hundred and one kilometres of freeway, all the way around the city.",
+    "said": "A hundred and one kilometres of freeway, all the way around the city.",
+    "heard": "101 kilometers of freeway all the way around the city.",
+    "acc": 0.923,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.923
+     }
+    ],
+    "dur": 3.755,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 53,
+    "text": "So, how many of these eight did you already know? And which one surprised you most? Drop your thoughts below.",
+    "said": "So, how many of these eight did you already know? And which one surprised you most? Drop your thoughts below.",
+    "heard": "So, how many of these eight did you already know? And which one surprised you most? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.453,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 54,
+    "text": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit calgary insight dot c a.",
+    "said": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit calgary insight dot c a.",
+    "heard": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit CalgaryInsight.ca.",
+    "acc": 0.864,
+    "mismatches": [
+     "calgary->calgaryinsight",
+     "insight->(missing)",
+     "dot->(missing)"
+    ],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 0.864
+     },
+     {
+      "speed": 1.009,
+      "acc": 0.864
+     },
+     {
+      "speed": 0.931,
+      "acc": 0.864
+     },
+     {
+      "speed": 0.912,
+      "acc": 0.864
+     },
+     {
+      "speed": 1.028,
+      "acc": 0.864
+     }
+    ],
+    "dur": 8.933,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "insight",
+      "before": "for",
+      "at": 1.65,
+      "was": 0.28,
+      "words": [
+       [
+        "insight",
+        1.1,
+        1.56
+       ],
+       [
+        "for",
+        1.56,
+        2.02
+       ],
+       [
+        "more",
+        2.02,
+        2.22
+       ],
+       [
+        "stories",
+        2.22,
+        2.62
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   }
+  ],
+  "speed": [
+   {
+    "i": 0,
+    "text": "v",
+    "said": "v",
+    "heard": "vie",
+    "acc": 0.0,
+    "mismatches": [
+     "v->vie"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.04,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.96,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.0
+     }
+    ],
+    "dur": 0.704,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "check"
+   }
+  ]
+ }
+}

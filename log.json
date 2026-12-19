@@ -14812,5 +14812,127 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "YTLONG",
+  "type": "youtube-long",
+  "series": "Calgary Insight Long Videos",
+  "volume": 1,
+  "title": "Calgary Facts Most Locals Don't Know: 8 Surprising Stories (Vol. 1) | Calgary Insight",
+  "stories_used": [
+   "2026-12-05 PM bow-ends-in-hudson-bay",
+   "2026-12-12 PM ctrain-runs-on-wind",
+   "2026-12-04 PM big-rock-from-jasper",
+   "2026-12-10 PM signal-hill-soldiers-numbers",
+   "2026-12-06 PM red-mile",
+   "2026-12-14 PM weaselhead-river-delta",
+   "2026-12-05 FLAGSHIP zoo-on-an-island",
+   "2026-12-13 FLAGSHIP stoney-trail-ring-road"
+  ],
+  "stories_note": "Volume 1: the Dec 12 attempt was blocked before narration. Still free for later volumes: chinook-drive-in, lake-bonavista-man-made, nose-hill-almost-a-suburb.",
+  "selection": "Metricool FB + IG reel views, Dec 5-19: Bow 159685, Big Rock 50906, Zoo 47946, Ring road 36090, Signal Hill 29265, CTrain wind 23850, Red Mile 14116, Weaselhead 8986",
+  "package": "packages/2026-12-19-YTLONG-calgary-facts-vol-1.md",
+  "production": "production/2026-12-19-YTLONG-calgary-facts-vol-1/",
+  "sources": [
+   "https://thecanadianencyclopedia.ca/en/article/bow-river",
+   "https://thecanadianencyclopedia.ca/en/article/south-saskatchewan-river",
+   "https://thecanadianencyclopedia.ca/en/article/saskatchewan-river",
+   "https://prod-front.thecanadianencyclopedia.ca/en/article/lake-winnipeg",
+   "https://www.thecanadianencyclopedia.ca/en/article/nelson-river",
+   "https://transit-prd.calgary.ca/about-calgary-transit/commitment-to-the-environment.html",
+   "https://thecanadianencyclopedia.ca/index.php/en/article/ctrain",
+   "https://www.pembina.org/media-release/ride-wind",
+   "https://www.metro-magazine.com/10009332/wind-powered-rail-helps-calgary-meet-its-clean-air-goals",
+   "https://greenenergyfutures.ca/?p=284",
+   "https://calgary.ca/green-line/trains/signals-tracks-and-power.html",
+   "https://alberta.ca/okotoks-erratic-big-rock",
+   "https://alberta.preserve.ucalgary.ca/sites/okotoks-erratic-big-rock/",
+   "https://www.thecanadianencyclopedia.ca/en/article/okotoks",
+   "https://natural-resources.canada.ca/maps-tools-publications/maps/geographical-names-canada/okotoks",
+   "https://www.calgary.ca/parks/battalion-park.html",
+   "https://www.veterans.gc.ca/en/node/158362",
+   "https://www.parks.canada.ca/culture/designation/evenement-event/sarcee-camp",
+   "https://en.wikipedia.org/wiki/Red_Mile",
+   "https://globalnews.ca/news/10379980/calgary-flames-red-mile-anniversary",
+   "https://amp.cbc.ca/news/canada/calgary/throwback-thursday-2004-flames-fever-1.3034394",
+   "https://calgary.ca/parks/weaselhead-flats.html",
+   "https://newsroom.calgary.ca/weaselhead-park-reopens/",
+   "https://www.cbc.ca/news/canada/calgary/weaselhead-flats-reopens-but-beware-of-explosives-city-1.2495220",
+   "https://en.wikipedia.org/wiki/Weaselhead_Flats_Natural_Environment_Park",
+   "https://www.calgary.ca/content/dam/www/csps/parks/documents/history/parks-100-book.pdf",
+   "https://calgaryheritage.org/wp/the-calgary-zoo-past-and-present/",
+   "https://dailyhive.com/calgary/calgary-st-georges-island-history-zoo",
+   "https://beta.theglobeandmail.com/news/national/calgary-zoo-animals-torn-out-of-their-home/article12796852/",
+   "https://www.canadahelps.org/en/giving-life/featured-series/crisis-in-calgary-a-zoo-underwater/",
+   "https://amp.cbc.ca/lite/story/1.2443719",
+   "https://globalnews.ca/news/990885/calgary-zoo-set-to-reopen-after-flooding",
+   "https://www.calgaryzoo.com/?p=4978",
+   "https://www.alberta.ca/calgary-ring-road",
+   "https://globalnews.ca/news/924750/its-a-yes-for-the-ring-road-in-southwest-calgary/",
+   "https://calgary.ctvnews.ca/tsuu-t-ina-members-approve-ring-road-plan-1.1512844",
+   "https://www.cbc.ca/1.848388",
+   "https://amp.cbc.ca/news/canada/calgary/calgary-ring-road-open-1.7062792",
+   "https://globalnews.ca/news/10177482/calgary-ring-road-opens-months-ahead-of-schedule"
+  ],
+  "length_s": 367,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-YTLONG-calgary-facts-vol-1/calgary-facts-vol-1-youtube.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-YTLONG-calgary-facts-vol-1/calgary-facts-vol-1-thumb-yt.jpg",
+  "identity": "Storyteller lead + Data Explainer counters + Civic maps",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 140,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-19-YTLONG.md",
+   "note": "rounds 1 and 2 asked for 4 small wording fixes; all 39 sources re-opened each round"
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "mean_acc": 0.98,
+   "lines_checked": 55,
+   "check": [
+    46,
+    48,
+    54
+   ],
+   "check_note": "number and site-name formatting only; heard correctly",
+   "lexicon_added": [
+    "Canucks"
+   ],
+   "atempo": 0.955
+  },
+  "qc": {
+   "stills": "pass after fixes",
+   "final": "pass: -14.4 LUFS, 9-frame sheet read, thumbnail read at 270 px",
+   "scores": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "agreement card near-still for about 5 s at 5:23"
+   ]
+  },
+  "youtube_cap": "7 YouTube uploads in the 24 h ending at 15:00, under the cap of 8; nothing moved",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 476057854,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3334765619119897335",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-19T15:00 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true
+   }
+  ]
  }
 ]

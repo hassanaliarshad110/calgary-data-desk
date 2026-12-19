@@ -26,6 +26,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Bowness | BO-ness | Calgary community, said BO-ness (Hassan, Nov 27, 2026) |
 | Braeside | BRAY-side | Calgary community, said BRAY-side; default said BREE-side |
 | Brisebois | BREEZ-bwah | Inspector Ephrem Brisebois, Brisebois Drive (French name) |
+| Canucks | kuh-NUCKS | Vancouver Canucks; Kokoro's default stressed the first syllable (phoneme check, Dec 19, 2026) |
 | Casavant | KAZ-uh-vahn | Casavant Frères organ builders (Jack Singer Concert Hall organ); test heard 'Cass Avent' |
 | Cedarbrae | SEE-dar-bray | Calgary community, said SEE-dar-bray; default said SED-ar-bree |
 | Chinook | shih-NOOK | Calgary's warm wind, said shi-NOOK |

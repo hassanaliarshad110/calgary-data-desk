@@ -210,3 +210,14 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
 - [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · YouTube: [Short](https://www.youtube.com/shorts/0eyz2l1514Q) · Instagram: [reel](https://www.instagram.com/reel/DhHLfjdh6m8/)
+
+## Calgary Insight Long Videos
+
+- Playlist name (YouTube): **Calgary Insight Long Videos**
+- Playlist description: Surprising Calgary stories in one sitting: places, history and how the city works. A new long video every Saturday.
+- Series hashtag: `#CalgaryInsight`
+- Weekly YouTube long video (PLAYBOOK section 13). YouTube only.
+
+### To add
+
+- [ ] 2026-12-19 · Calgary Facts Most Locals Don't Know: 8 Surprising Stories (Vol. 1) · (scheduled, not published yet: YouTube film 2026-12-19 15:00)
