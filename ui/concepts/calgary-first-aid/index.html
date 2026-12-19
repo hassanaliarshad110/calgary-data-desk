@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>CalgaryFirstAid.com · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for CalgaryFirstAid.com in NE Calgary, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="CalgaryFirstAid.com · unofficial website concept">
+<meta property="og:description" content="A design concept by Hassan Ali of Calgary Insight. Not the official CalgaryFirstAid.com website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307382A'/%3E%3Cpath d='M8 7l8 6 8-6M8 14l8 6 8-6M8 25h16' fill='none' stroke='%23CFF25E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E1F18;--mut:#4A5C53;--line:#D3DED7;--deep:#07382A;--deep2:#0D4A38;--green:#0B6B45;--mint:#EDF4EF;--lime:#CFF25E;--white:#fff;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px;-webkit-text-size-adjust:100%}
+body{font:400 16px/24px Manrope,system-ui,sans-serif;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:600;text-wrap:balance;letter-spacing:-.025em}
+p,li,dd{text-wrap:pretty}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--lime)}
+.i{width:24px;height:24px;fill:currentColor;flex:none}
+.wrap{max-width:1168px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:99;background:#fff;padding:8px 12px}
+.notice{position:sticky;top:0;z-index:30;background:var(--ink);color:#fff;font-size:12px;line-height:16px;font-weight:500;text-align:center;padding:8px 16px}
+.heading-1{font-size:60px;line-height:60px}.heading-2{font-size:48px;line-height:48px}.heading-4{font-size:30px;line-height:36px}.heading-5{font-size:24px;line-height:32px}.heading-6{font-size:20px;line-height:28px}
+.title-2{font-size:18px;line-height:28px;font-weight:500}.lead{font-size:18px;line-height:28px;color:var(--mut)}
+.small{font-size:14px;line-height:20px}.mut{color:var(--mut)}
+.num{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:12px;font-weight:600;text-decoration:none;transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn .i{width:20px;height:20px}
+.lime{background:var(--lime);color:var(--ink)}.lime:hover{background:#DDF98A}
+.solid{background:var(--green);color:#fff}.solid:hover{background:var(--deep)}
+.ghost{border:1px solid var(--line)}.ghost:hover{background:var(--mint)}
+.dark .ghost{border-color:#3F7663}.dark .ghost:hover{background:var(--deep2)}
+
+/* nav */
+.bar{position:sticky;top:32px;z-index:29;background:var(--deep);color:#fff}
+.bar .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:18px;line-height:28px;letter-spacing:-.02em;margin-right:auto}
+.brand svg{width:36px;height:36px}
+.bar nav{display:flex;gap:24px}
+.bar nav a{font-size:14px;line-height:20px;font-weight:500;text-decoration:none;padding:12px 0;color:#CFE0D7;transition:color .3s var(--ease)}
+.bar nav a:hover,.bar nav a[aria-current]{color:var(--lime)}
+.bar .btn{min-height:40px;padding:8px 16px;font-size:14px;line-height:20px;border-radius:8px}
+.tog{display:none;width:48px;height:48px;position:relative;margin-right:-12px}
+.tog i{position:absolute;left:12px;width:24px;height:2px;background:#fff;border-radius:2px;transition:transform .5s var(--ease)}
+.tog i:first-child{top:19px}.tog i:last-child{top:27px}
+.tog[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}.tog[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;padding:64px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 416px;gap:64px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#fff,#A9C6B8);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:8px}
+.hero .lead{color:#CFE0D7;max-width:544px;margin:16px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:8px;margin-top:32px;padding:0;list-style:none;color:#CFE0D7;font-size:14px;line-height:20px;font-weight:500}
+.facts li{display:flex;gap:8px}.facts .i{width:20px;height:20px;color:var(--lime)}
+.ticket{background:#fff;color:var(--ink);border-radius:24px;position:relative}
+.ticket .top{padding:24px 24px 32px}
+.ticket .kick{display:flex;justify-content:space-between;gap:16px;font-size:14px;line-height:20px;font-weight:600;color:var(--green)}
+.date{display:flex;align-items:flex-end;gap:16px;margin:24px 0 16px}
+.date b{font-weight:600;font-size:128px;line-height:96px;letter-spacing:-.06em}
+.date span{font-size:20px;line-height:28px;font-weight:600}
+.date span small{display:block;font-size:14px;line-height:20px;color:var(--mut);font-weight:500}
+.rows{display:grid;gap:8px;padding:0;list-style:none;font-size:14px;line-height:20px;font-weight:500}
+.rows li{display:flex;gap:8px}.rows .i{width:20px;height:20px;color:var(--green)}
+.tear{height:0;border-top:2px dashed var(--line);margin:0 24px;position:relative}
+.tear:before,.tear:after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--deep)}
+.tear:before{left:-36px}.tear:after{right:-36px}
+.ticket .bot{padding:24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.price{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-.03em}
+.price small{display:block;font-size:12px;line-height:16px;font-weight:500;color:var(--mut);letter-spacing:0}
+.date.num,.price.num,.online.num,.aed.num{font-variant-numeric:normal}
+.beat{display:flex;align-items:flex-end;gap:8px;height:80px;margin-top:48px;padding:0 24px;max-width:none}
+.beat i{flex:1;height:100%;background:var(--deep2);transform-origin:bottom;transform:scaleY(var(--h));animation:beat 1.09s var(--ease) infinite;animation-delay:calc(var(--n)*-.109s)}
+@keyframes beat{0%,100%{transform:scaleY(var(--h))}40%{transform:scaleY(calc(var(--h)*.35))}}
+
+section{padding:96px 0}
+.head{max-width:680px;margin-bottom:48px}.head p{margin-top:16px}
+.mint{background:var(--mint)}.dark{background:var(--deep);color:#fff}.dark .mut,.dark .lead{color:#BBD2C6}
+
+/* finder */
+.finder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start}
+.ask{display:grid;gap:32px;padding-right:24px}
+fieldset{border:0;padding:0;min-width:0}
+legend{font-weight:600;margin-bottom:12px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:block;padding:12px 16px;border:1px solid var(--line);background:#fff;border-radius:12px;font-size:14px;line-height:20px;font-weight:600;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.opts span:hover{background:#DFEBE3}
+.opts input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.opts input:focus-visible+span{outline:3px solid var(--green);outline-offset:2px}
+.res{display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.hit{display:grid;gap:16px}
+.hit .l1{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}
+.hit .meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;line-height:20px;font-weight:500;color:var(--mut)}
+.hit .meta span{display:flex;gap:4px;align-items:center}.hit .meta .i{width:20px;height:20px;color:var(--green)}
+
+/* list */
+.list{border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) 128px 96px 112px;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+ul.list{padding:0;list-style:none}
+.list b{font-weight:600}.list small{display:block;font-size:14px;line-height:20px;color:var(--mut)}
+.list .p{font-weight:600;font-size:20px;line-height:28px}
+.list a{font-size:14px;line-height:20px;font-weight:600;color:var(--green);text-align:right;padding:12px 0}
+.list a:hover{color:var(--ink)}
+
+/* reveal */
+.say{padding:96px 0}.say p{font-size:48px;line-height:56px;font-weight:600;letter-spacing:-.03em;max-width:960px;text-wrap:balance}
+.js .say span{opacity:.28;transition:opacity .6s var(--ease)}.js .say span.on{opacity:1}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pan{border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.pan .i.big{width:40px;height:40px}
+.pan ul{padding:0;list-style:none;display:grid;gap:8px}.pan li{display:flex;gap:8px}.pan li .i{width:20px;height:20px;margin-top:2px}
+.pan .btn{margin-top:auto}
+.pan.g{background:var(--green);color:#fff}.pan.g .mut{color:#D5E8DD}
+.pan.y{background:var(--lime)}.pan.y .mut{color:#33461F}
+
+.online{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2A6351;border:1px solid #2A6351;border-radius:24px;overflow:hidden}
+.online>div{background:var(--deep);padding:24px;display:grid;gap:8px;align-content:start}
+.online .p{font-size:30px;line-height:36px;font-weight:600;color:var(--lime);letter-spacing:-.03em}
+.online>div:first-child{grid-column:span 2;grid-row:span 2;align-content:space-between;background:var(--deep2)}
+.online>div:first-child .p{font-size:72px;line-height:72px}
+.online>div:last-child{grid-column:span 3;grid-template-columns:auto 1fr;gap:8px 24px;align-items:center}
+
+/* kit */
+.kit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:8px;margin:24px 0}
+.dots i{aspect-ratio:1;border-radius:50%;background:#D5E0D9;transition:background-color .3s var(--ease)}.dots i.on{background:var(--green)}
+input[type=range]{width:100%;accent-color:var(--green);height:32px}
+.count{display:flex;align-items:baseline;gap:12px}.count b{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-.04em}
+.case{display:grid;gap:0;padding:0;list-style:none;width:100%}
+.case li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-weight:500}
+.case li b{font-weight:600}
+.aed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:24px}
+.aed .card{display:grid;gap:8px;align-content:start}
+
+.ev{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+.ev ul{padding:0;list-style:none;border-top:1px solid var(--line)}
+.ev li{padding:16px 0;border-bottom:1px solid var(--line);font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.02em}
+.ev li small{display:block;font-size:14px;line-height:20px;color:var(--mut);font-weight:500;letter-spacing:0}
+blockquote{display:grid;gap:24px;align-content:space-between}
+blockquote p{font-size:24px;line-height:32px;font-weight:500;letter-spacing:-.015em}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;gap:8px;align-content:start}
+.steps li:before{content:counter(s);font-size:48px;line-height:48px;font-weight:600;color:var(--green);letter-spacing:-.04em;margin-bottom:8px}
+
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;cursor:pointer;list-style:none;font-size:18px;line-height:28px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .i{color:var(--green);transition:transform .5s var(--ease)}details[open] summary .i{transform:rotate(45deg)}
+details p{padding:0 40px 24px 0;color:var(--mut)}
+
+.end .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+.end dl{display:grid;gap:24px}.end dt{font-size:14px;line-height:20px;color:#BBD2C6;font-weight:500}.end dd{margin:0;font-size:20px;line-height:28px;font-weight:600;overflow-wrap:anywhere}
+footer{background:var(--ink);color:#B9C7BF;padding:48px 0 96px;font-size:14px;line-height:20px}
+footer p{max-width:800px}footer p+p{margin-top:12px}footer a{color:#fff}
+.stick{display:none}
+.js .r{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.js .r.in{opacity:1;transform:none}
+
+@media(max-width:1023px){
+ .tog{display:block}.bar>.wrap>.btn{display:none}
+ .bar nav{position:fixed;inset:104px 0 0;height:calc(100dvh - 104px);background:var(--deep);flex-direction:column;gap:0;padding:24px;visibility:hidden;opacity:0;transition:opacity .5s var(--ease),visibility .5s}
+ .bar nav.open{visibility:visible;opacity:1}
+ .bar nav a{font-size:30px;line-height:36px;font-weight:600;color:#fff;padding:16px 0;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+ .bar nav.open a{opacity:1;transform:none;transition-delay:calc(var(--k)*60ms)}
+ .hero .wrap,.finder,.kit,.ev,.faq,.end .wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+ .ask{padding:0}.aed{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ticket{max-width:480px;width:100%}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:136px}
+ .wrap{padding:0 16px}section,.say{padding:64px 0}.head{margin-bottom:32px}
+ .notice{min-height:48px;display:grid;place-items:center;text-wrap:balance}.bar{top:48px}.bar .wrap{min-height:64px}
+ .bar nav{inset:112px 0 0;height:calc(100dvh - 112px)}
+ .heading-1{font-size:36px;line-height:40px}.heading-2{font-size:30px;line-height:36px}.say p{font-size:30px;line-height:36px}
+ .hero{padding-top:32px}.hero .wrap{gap:32px}.hero .lead{font-size:16px;line-height:24px;margin:12px 0 24px}
+ .hero .cta .btn{flex:1 1 auto}
+ .date{margin:16px 0}.date b{font-size:96px;line-height:72px}
+ .beat{gap:4px;height:48px;margin-top:32px;padding:0}.beat i:nth-child(n+25){display:none}
+ .two,.online,.steps,.aed{grid-template-columns:minmax(0,1fr)}
+ .online>div:first-child,.online>div:last-child{grid-column:auto;grid-row:auto;grid-template-columns:1fr}.online>div:first-child{gap:24px}
+ .pan{padding:24px}.aed{gap:12px}.steps{gap:32px}
+ .list li{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}.list li .t{grid-column:1;grid-row:2;font-size:14px;line-height:20px;color:var(--mut)}.list li .p{grid-column:2;grid-row:1;text-align:right}.list li a{grid-column:2;grid-row:2;padding:4px 0 12px}
+ .dots{gap:4px}.card{padding:16px}.hit .btn{width:100%}
+ .stick{display:block;position:fixed;left:0;right:0;bottom:0;z-index:28;background:#fff;border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .5s var(--ease)}
+ .stick.up{transform:none}.stick .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}html{scroll-behavior:auto}.js .r{transform:none}.js .say span{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="certificate" viewBox="0 0 256 256"><path d="M128,136a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h48A8,8,0,0,1,128,136Zm-8-40H72a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm112,65.47V224A8,8,0,0,1,220,231l-24-13.74L172,231A8,8,0,0,1,160,224V200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16V86.53a51.88,51.88,0,0,1,0,74.94ZM160,184V161.47A52,52,0,0,1,216,76V56H40V184Zm56-12a51.88,51.88,0,0,1-40,0v38.22l16-9.16a8,8,0,0,1,7.94,0l16,9.16Zm16-48a36,36,0,1,0-36,36A36,36,0,0,0,232,124Z"/></symbol><symbol id="map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol><symbol id="users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol><symbol id="laptop" viewBox="0 0 256 256"><path d="M232,168h-8V72a24,24,0,0,0-24-24H56A24,24,0,0,0,32,72v96H24a8,8,0,0,0-8,8v16a24,24,0,0,0,24,24H216a24,24,0,0,0,24-24V176A8,8,0,0,0,232,168ZM48,72a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8v96H48ZM224,192a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8v-8H224ZM152,88a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,88Z"/></symbol><symbol id="first-aid-kit" viewBox="0 0 256 256"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,200H40V72H216V200Zm-56-64a8,8,0,0,1-8,8H136v16a8,8,0,0,1-16,0V144H104a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,160,136Z"/></symbol><symbol id="heartbeat" viewBox="0 0 256 256"><path d="M72,144H32a8,8,0,0,1,0-16H67.72l13.62-20.44a8,8,0,0,1,13.32,0l25.34,38,9.34-14A8,8,0,0,1,136,128h24a8,8,0,0,1,0,16H140.28l-13.62,20.44a8,8,0,0,1-13.32,0L88,126.42l-9.34,14A8,8,0,0,1,72,144ZM178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,.75,0,1.5,0,2.25a8,8,0,1,0,16-.5c0-.58,0-1.17,0-1.75A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46c0,53.61-77.76,102.15-96,112.8-10.83-6.31-42.63-26-66.68-52.21a8,8,0,1,0-11.8,10.82c31.17,34,72.93,56.68,74.69,57.63a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40Z"/></symbol><symbol id="envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol><symbol id="phone" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol><symbol id="calendar-blank" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></symbol><symbol id="clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol><symbol id="arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol><symbol id="check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol><symbol id="hard-hat" viewBox="0 0 256 256"><path d="M224,152V136a96.37,96.37,0,0,0-64-90.51V40a16,16,0,0,0-16-16H112A16,16,0,0,0,96,40v5.49A96.37,96.37,0,0,0,32,136v16a16,16,0,0,0-16,16v24a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V168A16,16,0,0,0,224,152Zm-16-16v16H160V62.67A80.36,80.36,0,0,1,208,136ZM144,40V152H112V40ZM48,136A80.36,80.36,0,0,1,96,62.67V152H48Zm176,56H32V168H224v24Z"/></symbol><symbol id="tent" viewBox="0 0 256 256"><path d="M255.31,188.75l-64-144A8,8,0,0,0,184,40H72a8,8,0,0,0-7.27,4.69.21.21,0,0,0,0,.06l0,.12,0,0L.69,188.75A8,8,0,0,0,8,200H248a8,8,0,0,0,7.31-11.25ZM64,184H20.31L64,85.7Zm16,0V85.7L123.69,184Zm61.2,0L84.31,56H178.8l56.89,128Z"/></symbol></svg>
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice" role="note">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official CalgaryFirstAid.com website.</div>
+<header class="bar dark"><div class="wrap">
+ <a class="brand" href="#main" aria-label="Calgary First Aid, top of page"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#CFF25E"/><path d="M8 7l8 6 8-6M8 14l8 6 8-6M8 25h16" fill="none" stroke="#07382A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Calgary First Aid</a>
+ <nav id="nav" aria-label="Main"><a style="--k:1" href="#courses">Courses</a><a style="--k:2" href="#groups">Groups</a><a style="--k:3" href="#online">Online</a><a style="--k:4" href="#kits">Kits and AEDs</a><a style="--k:5" href="#events">Events</a><a style="--k:6" href="#faq">Questions</a></nav>
+ <a class="btn lime" data-mail="Registration" href="mailto:info@calgaryfirstaid.com">Register</a>
+ <button class="tog" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+
+<main id="main">
+<div class="hero dark">
+ <div class="wrap">
+  <div>
+   <h1 class="heading-1">Get your first aid certificate in one day</h1>
+   <p class="lead">Basic First Aid with CPR C and AED, recognized by St John Ambulance Alberta. Our classroom is on 11 Street NE.</p>
+   <div class="cta"><a class="btn lime" id="heroCta" data-mail="Registration" href="mailto:info@calgaryfirstaid.com"><svg class="i" aria-hidden="true"><use href="#envelope-simple"/></svg><span>Register by email</span></a><a class="btn ghost" href="#courses">Find my course</a></div>
+   <ul class="facts">
+    <li><svg class="i" aria-hidden="true"><use href="#certificate"/></svg>St John Ambulance Partner Provider</li>
+    <li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Certificates recognized by Alberta OHS</li>
+    <li><svg class="i" aria-hidden="true"><use href="#users-three"/></svg>Training Calgary since 2010</li>
+   </ul>
+  </div>
+  <article class="ticket" id="ticket" aria-live="polite">
+   <div class="top"><div class="kick"><span>Next public class</span><span>Basic First Aid</span></div>
+    <div class="date num"><b id="tD">19</b><span><span id="tM">January</span><small id="tW">Tuesday, 2027</small></span></div>
+    <ul class="rows"><li><svg class="i" aria-hidden="true"><use href="#clock"/></svg><span>7:30 am to 4:30 pm</span></li><li><svg class="i" aria-hidden="true"><use href="#map-pin"/></svg><span>2816 11 Street NE, Unit 202, upper level</span></li><li><svg class="i" aria-hidden="true"><use href="#heartbeat"/></svg><span>Includes CPR C and AED</span></li></ul>
+   </div>
+   <div class="tear"></div>
+   <div class="bot"><div class="price num">$124<small>plus GST, per person</small></div><a class="btn solid" id="tBtn" data-mail="Registration" href="mailto:info@calgaryfirstaid.com">Save my seat</a></div>
+  </article>
+ </div>
+ <div class="beat" aria-hidden="true" id="beat"></div>
+</div>
+
+<section class="mint" id="courses"><div class="wrap">
+ <div class="head r"><h2 class="heading-2">Which course do you need?</h2><p class="lead">Answer two or three questions and see the course, the length and the price.</p></div>
+ <div class="finder r">
+  <form class="ask" id="ask" onsubmit="return false">
+   <fieldset><legend>What is it for?</legend><div class="opts">
+    <label><input type="radio" name="g" value="work" checked><span>Work or volunteering</span></label><label><input type="radio" name="g" value="health"><span>A health care role</span></label><label><input type="radio" name="g" value="cpr"><span>CPR and AED only</span></label></div></fieldset>
+   <fieldset><legend>Do you hold a current certificate?</legend><div class="opts">
+    <label><input type="radio" name="n" value="first" checked><span>No, this is my first</span></label><label><input type="radio" name="n" value="renew"><span>Yes, I am renewing</span></label></div></fieldset>
+   <fieldset id="fs3"><legend>How do you want to learn?</legend><div class="opts">
+    <label><input type="radio" name="m" value="class" checked><span>All in class</span></label><label><input type="radio" name="m" value="blend"><span>Theory online first</span></label></div></fieldset>
+  </form>
+  <div><div class="res" id="res" aria-live="polite"></div><p class="small mut" style="margin-top:16px">Not sure which level your job asks for? Check with your employer or licensing body, or email us and we will help.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head r"><h2 class="heading-2">Every course, with its price</h2><p class="lead">Emergency and Standard First Aid are designed to comply with the CSA Z1210-17 standard.</p></div>
+ <ul class="list r" id="list"></ul>
+</div></section>
+
+<div class="say dark"><div class="wrap"><p id="say">One day in class. Then, when someone beside you goes down, you are the person who knows what to do.</p></div></div>
+
+<section id="groups"><div class="wrap">
+ <div class="head r"><h2 class="heading-2">Training for your whole crew</h2></div>
+ <div class="two">
+  <article class="pan g r"><svg class="i big" aria-hidden="true"><use href="#users-three"/></svg><h3 class="heading-4">We come to your workplace</h3><p class="mut">Bring us five or more people and we teach the class at your location, so nobody loses travel time.</p><ul><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Private first aid and CPR classes</li><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Five people minimum</li><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>CPR and AED practice for the whole team</li></ul><a class="btn lime" data-mail="Group training quote" href="mailto:info@calgaryfirstaid.com">Ask for a group price</a></article>
+  <article class="pan y r"><svg class="i big" aria-hidden="true"><use href="#hard-hat"/></svg><h3 class="heading-4">Fall protection, $150 per person</h3><p class="mut">Required for anyone who works at heights. Designed by workers, for workers, with content that fits roofing crews.</p><ul><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Equipment inspection and harness fitting</li><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Handbook and certification card included</li><li><svg class="i" aria-hidden="true"><use href="#check"/></svg>Certificate valid for three years</li></ul><a class="btn solid" data-mail="Fall protection dates" href="mailto:info@calgaryfirstaid.com">Ask for the next date</a></article>
+ </div>
+</div></section>
+
+<section class="dark" id="online"><div class="wrap">
+ <div class="head r"><h2 class="heading-2">Safety tickets you can finish online</h2><p class="lead">Start in minutes, stop when you need to, and print the certificate when you pass.</p></div>
+ <div class="online r num">
+  <div><p class="p">$35</p><div style="display:grid;gap:8px"><h3 class="heading-4">WHMIS (GHS)</h3><p class="mut">For anyone who handles workplace chemicals. Danatec's course with five real workplace stories, a final exam, a certificate and a shareable digital badge.</p></div></div>
+  <div><p class="p">$40</p><h3 class="heading-6">Transportation of Dangerous Goods</h3><p class="small mut">For shippers, receivers and drivers. Valid for three years.</p></div>
+  <div><p class="p">$25</p><h3 class="heading-6">Bear Awareness</h3><p class="small mut">Two to three hours, for crews working in the field.</p></div>
+  <div><p class="p">$40</p><h3 class="heading-6">Bloodborne Pathogens</h3><p class="small mut">Three to four hours, at your own pace.</p></div>
+  <div><p class="p">$35</p><h3 class="heading-6">Canada Labour Code Orientation</h3><p class="small mut">For federally regulated workplaces. Three to five hours.</p></div>
+  <div><p class="p">$45</p><h3 class="heading-6">Cannabis Workplace Safety</h3><p class="small mut">For employees, with real scenarios.</p></div>
+  <div><p class="p">$320</p><p><b style="font-weight:600">Medical Terminology</b> <span class="mut">15 modules, about 12 to 24 hours. An introduction to the language of medicine.</span></p></div>
+ </div>
+ <a class="btn lime r" style="margin-top:32px" data-mail="Online course" href="mailto:info@calgaryfirstaid.com"><svg class="i" aria-hidden="true"><use href="#laptop"/></svg>Get my online course</a>
+</div></section>
+
+<section id="kits"><div class="wrap">
+ <div class="head r"><h2 class="heading-2">The right first aid kit for your workplace</h2><p class="lead">Move the slider to your busiest shift. The CSA kit and its price update as you go.</p></div>
+ <div class="kit">
+  <div class="card r">
+   <div class="count num"><b id="kN">18</b><label for="kR" class="title-2">people on shift</label></div>
+   <div class="dots" id="dots" aria-hidden="true"></div>
+   <input type="range" id="kR" min="1" max="100" value="18">
+   <fieldset style="margin-top:24px"><legend>How risky is the work?</legend><div class="opts"><label><input type="radio" name="k" value="2" checked><span>Low risk, like an office</span></label><label><input type="radio" name="k" value="3"><span>Higher risk, like a shop or site</span></label></div></fieldset>
+  </div>
+  <div class="card r" aria-live="polite" style="display:flex;flex-direction:column;gap:16px"><p class="small" style="font-weight:600;color:var(--green)" id="kT"></p><h3 class="heading-4" id="kH"></h3><ul class="case num" id="kC"></ul><a class="btn solid" id="kB" data-mail="Kit order" href="mailto:info@calgaryfirstaid.com" style="margin-top:auto"><svg class="i" aria-hidden="true"><use href="#first-aid-kit"/></svg>Order this kit</a><p class="small mut">A guide only. Confirm the kit your site needs against Alberta OHS rules.</p></div>
+ </div>
+ <div class="aed num">
+  <article class="card r"><h3 class="title-2" style="font-weight:600">ZOLL AED 3</h3><p class="price">$2,700</p><p class="small mut">Full colour screen, live feedback on compression depth and rate.</p></article>
+  <article class="card r"><h3 class="title-2" style="font-weight:600">ZOLL AED Plus</h3><p class="price">$2,100</p><p class="small mut">Voice prompts and a metronome that keeps you at the right pace.</p></article>
+  <article class="card r"><h3 class="title-2" style="font-weight:600">Philips HeartStart FRx</h3><p class="price">$2,650</p><p class="small mut">Built for rough handling. One set of pads for adults and children.</p></article>
+  <article class="card r"><h3 class="title-2" style="font-weight:600">Philips HeartStart OnSite</h3><p class="price">$1,950</p><p class="small mut">Step by step voice guidance for people with little or no training.</p></article>
+ </div>
+ <p class="mut r" style="margin-top:24px">For home and play: Family kit $47, Sports kit $49, Vehicle kit $36, Fanny pack $35, Pocket mask $20, Keychain mask $12. We service AEDs too.</p>
+</div></section>
+
+<section class="mint" id="events"><div class="wrap ev">
+ <div class="r"><h2 class="heading-2">First aid cover for your event</h2><p class="lead" style="margin:16px 0 24px">Our team brings backgrounds in emergency medical services, nursing, physiotherapy and occupational health. We bring the people and all the equipment.</p><a class="btn solid" data-mail="Event coverage" href="mailto:info@calgaryfirstaid.com"><svg class="i" aria-hidden="true"><use href="#tent"/></svg>Cover my event</a></div>
+ <ul class="r"><li>Run Bowness</li><li>Bowness Mainstreet Festival</li><li>Wings and Wheels<small>Aerospace Museum, Calgary</small></li><li>School sport<small>Wrestling, rugby, track and field with the Calgary Independent School Athletic Association</small></li><li>Calgary Selects Basketball</li></ul>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head r"><h2 class="heading-2">What people say about the class</h2></div>
+ <div class="two">
+  <blockquote class="card r"><p>“Dan was an amazing host for our First Aid course! Engaging and helped relate to our business.”</p><footer style="background:none;padding:0;color:var(--mut)">Caitlyn Sullivan, Google review</footer></blockquote>
+  <blockquote class="card r"><p>“Dan was very professional and helped with individual training for each of us during his first aid training.”</p><footer style="background:none;padding:0;color:var(--mut)">Justin Hill, Google review</footer></blockquote>
+ </div>
+ <p class="small mut r" style="margin-top:16px">From the Google reviews of 6 Stars Group, the parent company, as shown on <a href="https://reviews.birdeye.com/6-stars-group-166884128355220" rel="noopener">Birdeye</a>, posted about four years ago. Shortened.</p>
+</div></section>
+
+<section class="mint"><div class="wrap">
+ <div class="head r"><h2 class="heading-2">How it works</h2></div>
+ <ol class="steps r"><li><h3 class="heading-6">Pick a course</h3><p class="mut">Use the course finder, or choose from the price list.</p></li><li><h3 class="heading-6">Email us</h3><p class="mut">Every button here opens an email with the course already filled in. Add your name and send.</p></li><li><h3 class="heading-6">Come and practise</h3><p class="mut">Public classes run 7:30 am to 4:30 pm at 2816 11 Street NE, on the upper level.</p></li></ol>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+ <div class="r"><h2 class="heading-2">Good to know</h2></div>
+ <div class="r">
+  <details open><summary>Will my certificate be accepted at work?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>We are a St John Ambulance Partner Provider. All CPR and first aid certificates we issue are recognized by St John Ambulance Alberta and Alberta OHS.</p></details>
+  <details><summary>What is the difference between Basic and Intermediate?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Basic, also called Emergency First Aid, is one day and covers life threatening emergencies, CPR and AED. Intermediate, also called Standard First Aid, is two days and adds head and spinal injuries, fractures and other illnesses.</p></details>
+  <details><summary>How do the blended courses work?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>You finish the theory online, then come to class to show your skills and write the final exam. If you do not pass, you need to take the full course at your own cost. There are no refunds or second tests.</p></details>
+  <details><summary>Can I just renew my certificate?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes, if it is still current. Review the theory before you come: the renewal starts with a multiple choice exam, then skills testing.</p></details>
+  <details><summary>Is there a minimum age?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>For Standard First Aid with BLS CPR and for the BLS CPR courses, you need to be at least 16.</p></details>
+  <details><summary>Will my school or licensing body accept BLS?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Our certificates are widely accepted, but not every school or licensing body takes every provider. Check with yours before you register.</p></details>
+  <details><summary>Where is the classroom?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>2816 11 Street NE, Unit 202, on the upper level.</p></details>
+ </div>
+</div></section>
+
+<section class="dark end"><div class="wrap">
+ <div class="r"><h2 class="heading-2">Be ready before someone needs you</h2><p class="lead" style="margin:16px 0 32px" id="endP">Basic First Aid takes one day and costs $124 plus GST.</p><div class="cta"><a class="btn lime" data-mail="Registration" href="mailto:info@calgaryfirstaid.com"><svg class="i" aria-hidden="true"><use href="#envelope-simple"/></svg>Register by email</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=2816+11+Street+NE+Calgary" rel="noopener"><svg class="i" aria-hidden="true"><use href="#map-pin"/></svg>Directions</a></div></div>
+ <dl class="r"><div><dt>Email</dt><dd><a href="mailto:info@calgaryfirstaid.com">info@calgaryfirstaid.com</a></dd></div><div><dt>6 Stars Group office</dt><dd class="num"><a href="tel:+14036814558">403 681 4558</a></dd></div><div><dt>Classroom</dt><dd>2816 11 Street NE, Unit 202, Calgary</dd></div></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><p>This page is an unofficial design concept made by Hassan Ali of Calgary Insight for the owners of CalgaryFirstAid.com, a division of the 6 Stars Group of Companies. It is not their website. Courses, prices and dates were read on <a href="http://calgaryfirstaid.com/" rel="noopener">calgaryfirstaid.com</a> on December 19, 2026 and may change. The office phone number is from 6starsgroup.com.</p><p>The Treaty 7 land acknowledgement on their site would carry over here, word for word.</p><p>This page collects no information. Questions about the concept: <a href="mailto:hello@calgaryinsight.ca">hello@calgaryinsight.ca</a></p></div></footer>
+<div class="stick" id="stick"><a class="btn solid" data-mail="Registration" href="mailto:info@calgaryfirstaid.com"><svg class="i" aria-hidden="true"><use href="#envelope-simple"/></svg><span id="stickT">Register by email</span></a></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},M='info@calgaryfirstaid.com';
+function mail(s,b){return 'mailto:'+M+'?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b||'Hello,\n\n\n\nName:\nPhone:\n')}
+function ico(n){return '<svg class="i" aria-hidden="true"><use href="#'+n+'"/></svg>'}
+document.querySelectorAll('[data-mail]').forEach(function(a){a.href=mail(a.dataset.mail)});
+
+/* public dates: past ones drop off by themselves */
+var DATES=['2027-01-19'];
+var today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Edmonton'}).format(new Date());
+var next=DATES.filter(function(d){return d>=today}).sort()[0];
+if(next){var d=new Date(next+'T12:00:00Z'),f=function(o){o.timeZone='UTC';return new Intl.DateTimeFormat('en-CA',o).format(d)};
+ var md=f({month:'long'})+' '+d.getUTCDate();
+ $('tD').textContent=d.getUTCDate();$('tM').textContent=f({month:'long'});$('tW').textContent=f({weekday:'long'})+', '+d.getUTCFullYear();
+ var mm=mail('Register: Basic First Aid, '+md,'Hello,\n\nPlease register me for Basic First Aid on '+f({weekday:'long'})+', '+md+', '+d.getUTCFullYear()+'.\n\nName:\nPhone:\n');
+ ['heroCta','tBtn'].forEach(function(i){$(i).href=mm});$('heroCta').querySelector('span').textContent='Register for '+md;
+ $('stickT').textContent='Register for '+md;$('stick').firstChild.href=mm;
+}else{$('tD').textContent='?';$('tM').textContent='New dates soon';$('tW').textContent='Email us to hear first';$('tBtn').textContent='Tell me first';$('tBtn').href=mail('Next Basic First Aid date')}
+
+/* courses */
+var C=[
+['Emergency First Aid, CPR C and AED','Basic. Life threatening emergencies, wound care, CPR for all ages',124,'1 day',['work-first-class']],
+['Emergency First Aid, blended','Basic. Theory online, then skills and exam in class',124,'Half day in class',['work-first-blend']],
+['Standard First Aid, CPR C and AED','Intermediate. Adds spinal injuries, fractures and illnesses',169,'2 days',['work-first-class']],
+['Standard First Aid, blended','Intermediate. Theory online, then skills and exam in class',169,'1 day in class',['work-first-blend']],
+['Standard First Aid renewal','Intermediate. For a current Standard, Level C certificate',169,'1 day',['work-renew']],
+['Standard First Aid with BLS CPR','Intermediate, with the health care provider level of CPR',192,'2 days',['health-first']],
+['Standard First Aid with BLS CPR, renewal','For a current Standard certificate with BLS CPR',192,'1 day',['health-renew']],
+['Basic Life Support (BLS) CPR','For people working or planning to work in health care',120,'4 hours',['health-first']],
+['Basic Life Support (BLS) CPR, renewal','For a current health care provider CPR certificate',120,'3 hours',['health-renew']],
+['CPR Level C and AED','Adult, child and infant CPR, choking, stroke signs',115,'1 day',['cpr-first']],
+['CPR Level C and AED, renewal','For a current CPR certificate',115,'Half day',['cpr-renew']]];
+function reg(c){return mail('Register: '+c[0],'Hello,\n\nI would like to register for '+c[0]+' ($'+c[2]+'). Which dates do you have?\n\nName:\nPhone:\n')}
+$('list').innerHTML=C.map(function(c){return '<li><div><b>'+c[0]+'</b><small>'+c[1]+'</small></div><span class="t">'+c[3]+'</span><span class="p num">$'+c[2]+'</span><a href="'+reg(c)+'" aria-label="Register for '+c[0]+'">Register</a></li>'}).join('');
+function val(f,n){return f.querySelector('[name='+n+']:checked').value}
+function find(){var f=$('ask'),g=val(f,'g'),n=val(f,'n'),b=g=='work'&&n=='first';$('fs3').hidden=!b;
+ var k=g+'-'+n+(b?'-'+val(f,'m'):'');
+ $('res').innerHTML=C.filter(function(c){return c[4].indexOf(k)>-1}).map(function(c){return '<article class="card hit"><div class="l1"><div><h3 class="heading-5">'+c[0]+'</h3><p class="mut" style="margin-top:4px">'+c[1]+'</p></div><p class="price num">$'+c[2]+'</p></div><div class="meta"><span>'+ico('clock')+c[3]+'</span><span>'+ico('certificate')+'Recognized by St John Ambulance Alberta</span></div><div><a class="btn solid" href="'+reg(c)+'">Register by email</a></div></article>'}).join('')}
+$('ask').addEventListener('change',find);find();
+
+/* kits */
+var K={2:[['Small',25,{'Plastic box':43,'Nylon bag':49,'Padded bag':55,'Metal box':63,'Refill':36}],['Medium',50,{'Nylon bag':68,'Plastic box':71,'Padded bag':86,'Metal box':89,'Refill':55}],['Large',100,{'Nylon bag':108,'Plastic box':117,'Padded bag':134,'Metal box':145,'Refill':89}]],
+3:[['Small',25,{'Nylon bag':107,'Plastic box':114,'Padded bag':125,'Metal box':129,'Refill':86}],['Medium',50,{'Nylon bag':145,'Padded bag':157,'Metal box':181,'Refill':118}],['Large',100,{'Nylon bag':205,'Padded bag':216,'Metal box':242,'Refill':175}]]};
+$('dots').innerHTML=Array(101).join('<i></i>');var dots=$('dots').children;
+function kit(){var n=+$('kR').value,t=val($('kits'),'k'),r,s,p,h;$('kN').textContent=n;for(var i=0;i<100;i++)dots[i].className=i<n?'on':'';
+ if(n==1){t='1';h='Personal kit';s='For someone working alone';p={'Plastic box':27,'Bag':29,'Metal box':49,'Refill':22}}
+ else{r=K[t].filter(function(x){return n<=x[1]})[0];h=r[0]+(t=='2'?' basic kit':' intermediate kit');s='For '+(r[1]==25?2:r[1]==50?26:51)+' to '+r[1]+' people per shift';p=r[2]}
+ $('kT').textContent='CSA Type '+t+' · '+s;$('kH').textContent=h;
+ $('kC').innerHTML=Object.keys(p).map(function(x){return '<li><span>'+x+'</span><b>$'+p[x]+'</b></li>'}).join('');
+ $('kB').href=mail('Kit order: CSA Type '+t+' '+h,'Hello,\n\nI would like to order a CSA Type '+t+' '+h.toLowerCase()+'.\n\nCase style:\nQuantity:\nName:\nPhone:\n')}
+$('kits').addEventListener('input',kit);kit();
+
+/* compression rhythm strip */
+var b='';for(var i=0;i<48;i++)b+='<i style="--n:'+i%10+';--h:'+(0.35+0.6*Math.abs(Math.sin(i*0.63))).toFixed(2)+'"></i>';$('beat').innerHTML=b;
+
+/* tagline */
+var s=$('say');s.innerHTML=s.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){var w=x.target;setTimeout(function(){w.classList.add('on')},[].indexOf.call(s.children,w)*45);io.unobserve(w)}})},{rootMargin:'0px 0px -25% 0px'});
+[].forEach.call(s.children,function(w){io.observe(w)});
+var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.r').forEach(function(x){ro.observe(x)});
+new IntersectionObserver(function(e){$('stick').classList.toggle('up',!e[0].isIntersecting)}).observe(document.querySelector('.hero .cta'));
+var links=[].slice.call(document.querySelectorAll('#nav a'));
+var no=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)links.forEach(function(l){l.hash=='#'+x.target.id?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')})})},{rootMargin:'-40% 0px -55% 0px'});
+links.forEach(function(l){no.observe(document.querySelector(l.hash))});
+var t=document.querySelector('.tog');function menu(o){$('nav').classList.toggle('open',o);t.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+t.onclick=function(){menu(t.getAttribute('aria-expanded')!='true')};links.forEach(function(l){l.addEventListener('click',function(){menu(false)})});
+addEventListener('keydown',function(e){if(e.key=='Escape')menu(false)});
+})();
+</script>
+</body></html>
