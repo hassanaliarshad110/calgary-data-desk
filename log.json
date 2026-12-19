@@ -15203,5 +15203,33 @@
     "status": "PENDING (scheduled; next run confirms)"
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 19 (16:41 check, nothing confirmed rare; traffic data unavailable)",
+  "status": "none",
+  "checked_at": "2026-12-19 16:41 check; weather data fetched 22:43 UTC, alerts re-checked 23:02 UTC",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 07Z to 22Z Dec 19): high 3.0 C (max_air_temp_pst1hr, hour ending 21Z), low -5.6 C (hour ending 09Z); 1.7 C at 22Z. Top-5 high for Dec 19 (1926-2025, 100 years) needs >= 11.6; bottom-5 low needs <= -29.4: neither close.",
+   "chinook_ge_15": false,
+   "gust": "max reported today 32.4 km/h (21Z; many hours carry no gust value), METAR peak G18KT: < 80",
+   "snow": "pcpn_amt_pst6hrs 0.0 at 12Z and 18Z",
+   "alerts": "ECCC special weather STATEMENT (SPS, not a warning) for the City of Calgary issued 21:26Z (3:26 p.m.): snow Sunday evening through Monday, 15 to 25 cm expected by Tuesday morning, locally up to 40 cm near the foothills, gusty wind Monday. Section 9 needs a warning, so not a moment. Still statements only at 23:02Z.",
+   "traffic_incidents_today_so_far": "NOT CHECKED: data.calgary.ca returned HTTP 503 on the Actions lane at ~22:43, ~22:50 and ~23:02 UTC; no count, no ranking",
+   "news": "web search: no confirmed rare Calgary event today"
+  },
+  "next_check": "19:41: re-pull ECCC alerts (if the statement has become a snowfall warning for Calgary it meets section 9) and retry traffic incidents for the whole day",
+  "verdict": "nothing qualified on the data available at 16:41; traffic criterion still open; no moment posted",
+  "evidence": "production/2026-12-19-MOMENT-watch/check-1641/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261219/CYYC/",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html (stations 2205, 50430; Dec 19 1926-2025)",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json (503)"
+  ]
  }
 ]
