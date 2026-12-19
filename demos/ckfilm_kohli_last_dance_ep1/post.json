@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-20",
+ "post_at": "2026-12-20T11:00:00 Asia/Kolkata",
+ "post_at_regina": "2026-12-19T23:30:00 America/Regina",
+ "format": "Long-form film, 1920x1080, 11 min 48 s",
+ "title": "Kohli: Last Dance, Ep 1 — Woh raat jab 18 saal ka ladka bada ho gaya 🏏",
+ "facebook_title": "Kohli: Last Dance, Ep 1 — the night an 18-year-old grew up",
+ "chapters": ["0:00 19 December 2006: woh raat", "0:48 Nau saal ka ladka", "2:14 Kotla, December 2006", "2:50 Raat ke teen baje", "3:41 Main khelna chahta hoon", "4:13 Lamba khelna hai", "6:03 Malaysia 2008: Under-19 World Cup", "8:19 Bharat ki cap", "9:37 Pehla shatak", "11:23 Aapka jawaab aur agla episode"],
+ "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-20-kohli-last-dance-ep1/CricketKahani_Film_Kohli_Last_Dance_Ep1.mp4",
+ "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2026-12-20-kohli-last-dance-ep1/thumbnail.jpg",
+ "audio": "narration hi-IN-MadhurNeural +10% (edge-tts on the budget-probe lane); mix -14.0 LUFS integrated, peak -2.5 dBFS; music 0.14 ducked to 0.18 under the voice and halved again under the night and mourning chapters; effects at 0.35; crowd bed 0.06 on match scenes only",
+ "metricool": {
+  "blogId": 8137061,
+  "id": 475925463,
+  "uuid": "-2246087639781782565",
+  "networks": ["youtube (video, public, SPORTS)", "facebook (video post)"],
+  "planner": "https://app.metricool.com/planner/calendar?blogId=8137061&openWithPostUuid=-2246087639781782565"
+ }
+}
