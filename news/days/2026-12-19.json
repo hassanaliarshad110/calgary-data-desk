@@ -56,7 +56,18 @@
    "id": "2026-12-19-strathmore-fills-temporary-water-line-as-town-says-residents-are-still",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 337
+   "words": 337,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/StrathmoreBrooks_in_Alberta.jpg/1280px-StrathmoreBrooks_in_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:StrathmoreBrooks_in_Alberta.jpg",
+    "credit": "Own work",
+    "license": "Public domain",
+    "license_url": "",
+    "alt": "StrathmoreBrooks in Alberta",
+    "query": "Strathmore Alberta",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Strathmore Alberta"
   },
   {
    "title": "About 350,000 Albertans may be affected by government data breach, province says",
@@ -107,7 +118,8 @@
    "id": "2026-12-19-about-350-000-albertans-may-be-affected-by-government-data-breach-prov",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 303
+   "words": 303,
+   "image_tried": "Alberta Legislature Building"
   },
   {
    "title": "Heavy snow expected from Sunday evening through Monday, with Arctic cold to follow",
@@ -192,7 +204,18 @@
    "id": "2026-12-19-heavy-snow-expected-from-sunday-evening-through-monday-with-arctic-col",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 278
+   "words": 278,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Snowy_street_in_Calgary_20100211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Snowy_street_in_Calgary_20100211.jpg",
+    "credit": "Jesse Yardley",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Snowy street in Calgary 20100211",
+    "query": "Calgary winter snow street",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary winter snow street"
   },
   {
    "title": "Calgary gas falls below $1 a litre at some stations, the lowest price of 2026",
@@ -258,7 +281,18 @@
    "id": "2026-12-19-calgary-gas-falls-below-1-a-litre-at-some-stations-the-lowest-price-of",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 282
+   "words": 282,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/GasStationPump12.jpg/1280px-GasStationPump12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:GasStationPump12.jpg",
+    "credit": "Raysonho @ Open Grid Scheduler / Grid Engine",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "GasStationPump12",
+    "query": "gas station pump Canada",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "gas station pump Canada"
   },
   {
    "title": "Fieldhouse committee looks at taking on other major sport projects",
@@ -295,7 +329,18 @@
    "id": "2026-12-19-fieldhouse-committee-looks-at-taking-on-other-major-sport-projects",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 276
+   "words": 276,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/McMahon_Stadium_in_Calgary%2C_Alberta.jpg/1280px-McMahon_Stadium_in_Calgary%2C_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:McMahon_Stadium_in_Calgary,_Alberta.jpg",
+    "credit": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "McMahon Stadium in Calgary, Alberta",
+    "query": "McMahon Stadium Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "McMahon Stadium Calgary"
   },
   {
    "title": "New bus routes, snow detours and holiday schedules all arrive for transit riders this week",
@@ -346,7 +391,18 @@
    "id": "2026-12-19-new-bus-routes-snow-detours-and-holiday-schedules-all-arrive-for-trans",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 280
+   "words": 280,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Transit_bus_6093%2C_route_303_Saddletowne%2C_Saddletowne_Stn.%2C_29-09-2023.jpg/1280px-Calgary_Transit_bus_6093%2C_route_303_Saddletowne%2C_Saddletowne_Stn.%2C_29-09-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Transit_bus_6093,_route_303_Saddletowne,_Saddletowne_Stn.,_29-09-2023.jpg",
+    "credit": "St Clair Witch",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Transit bus 6093, route 303 Saddletowne, Saddletowne Stn., 29-09-2023",
+    "query": "Calgary Transit bus",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Transit bus"
   },
   {
    "title": "Volunteers deliver 300 Christmas hampers to veterans in Calgary and southern Alberta",
@@ -394,7 +450,8 @@
    "id": "2026-12-19-volunteers-deliver-300-christmas-hampers-to-veterans-in-calgary-and-so",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 241
+   "words": 241,
+   "image_tried": "Christmas food hamper"
   },
   {
    "title": "Flames fall 4-1 in Florida as three first-period goals decide the game",
@@ -474,7 +531,18 @@
    "id": "2026-12-19-flames-fall-4-1-in-florida-as-three-first-period-goals-decide-the-game",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 231
+   "words": 231,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Scotiabank_Saddledome%2C_southeast_view_20240819_1.jpg/1280px-Scotiabank_Saddledome%2C_southeast_view_20240819_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Scotiabank_Saddledome,_southeast_view_20240819_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Scotiabank Saddledome, southeast view 20240819 1",
+    "query": "Scotiabank Saddledome",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Scotiabank Saddledome"
   },
   {
    "title": "Calgary student groups welcome $3-million plan for no-cost online textbooks",
@@ -533,7 +601,18 @@
    "id": "2026-12-19-calgary-student-groups-welcome-3-million-plan-for-no-cost-online-textb",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 270
+   "words": 270,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Mount Royal University Calgary"
   },
   {
    "title": "Seventeen First Nations sue Alberta and Canada over water rights",
@@ -578,7 +657,18 @@
    "id": "2026-12-19-seventeen-first-nations-sue-alberta-and-canada-over-water-rights",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 234
+   "words": 234,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sagitawa_Lookout%2C_Peace_River%2C_Alberta.jpg/1280px-Sagitawa_Lookout%2C_Peace_River%2C_Alberta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagitawa_Lookout,_Peace_River,_Alberta.jpg",
+    "credit": "awmcphee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Sagitawa Lookout, Peace River, Alberta",
+    "query": "Peace River Alberta",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Peace River Alberta"
   },
   {
    "title": "Alberta libraries count the cost of new book rules as critics plan a court challenge",
@@ -637,7 +727,18 @@
    "id": "2026-12-19-alberta-libraries-count-the-cost-of-new-book-rules-as-critics-plan-a-c",
    "date": "2026-12-19",
    "published_at": "2026-12-19T23:46:20Z",
-   "words": 293
+   "words": 293,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Central_Library_-_Calgary_Public_Library.jpg/1280px-Central_Library_-_Calgary_Public_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Library_-_Calgary_Public_Library.jpg",
+    "credit": "Calgary Public Library",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Central Library - Calgary Public Library",
+    "query": "Calgary Central Library",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Central Library"
   }
  ]
 }
