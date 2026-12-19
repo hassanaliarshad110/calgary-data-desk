@@ -14543,7 +14543,12 @@
     "publish_at": "2026-12-18T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "firstComment": true,
-    "status": "PENDING (scheduled; next run confirms)"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhHLfjdh6m8/",
+     "youtube": "https://www.youtube.com/shorts/0eyz2l1514Q"
+    },
+    "confirmed_by": "2026-12-19 HISTORY run (getScheduledPosts)"
    }
   ]
  },
@@ -14612,7 +14617,13 @@
     ],
     "publish_at": "2026-12-18T20:45:00 America/Edmonton",
     "thumbnail": "set (accepted)",
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2311043986495940",
+     "instagram": "https://www.instagram.com/reel/DhHSYvqqDp8/",
+     "youtube": "https://www.youtube.com/shorts/spsURtTC-TY"
+    },
+    "confirmed_by": "2026-12-19 HISTORY run (getScheduledPosts)"
    }
   ],
   "check_1941": "19:44 Calgary: 88.6 km/h still the highest gust reported (SWOB to 01:00Z: gust field MSNG; METARs since 22:13Z peak at G22KT); 0 ECCC alerts; traffic incidents 28 so far (prior 365 days: same-time median 19, p99 53): not rare; no second moment. 20:45 post still PENDING in Metricool, left as is. Evidence: production/2026-12-18-MOMENT-watch/check-1941/"
@@ -14690,9 +14701,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-18T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1696225815482817"
+    },
+    "confirmed_by": "2026-12-19 HISTORY run (getScheduledPosts)"
    },
    {
     "metricool_id": 475287127,
@@ -14703,11 +14718,99 @@
      "youtube short"
     ],
     "publish_at": "2026-12-18T18:30 America/Edmonton",
+    "status": "PUBLISHED",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhHC9b9Btzt/",
+     "youtube": "https://www.youtube.com/shorts/aRCk4QWy2aY"
+    },
+    "confirmed_by": "2026-12-19 HISTORY run (getScheduledPosts)"
+   }
+  ],
+  "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1901: a Calgary paper wanted pennies gone",
+  "topic_used": "The Weekly Herald (Calgary), Thu Dec 19, 1901, p. 2, col. 3, editorial 'Not Wanted.': the Bank of Montreal had introduced coppers (one-cent coins) into Calgary; an inquiry among merchants 'fails to show that anybody has asked' for them; 'As far as we know Calgary is the first Western town in which coppers have made their appearance'; 'Coppers are a nuisance which nobody wants'. Follow-through: Eaton's sent $500 in one-cent coins to its new Winnipeg store in 1905 and the West was soon 'awash in pennies'. Today beat: the Mint stopped distributing pennies on Feb 4, 2013; cash totals are rounded to the nearest five cents ($1.57 becomes $1.55).",
+  "changed_from_calendar": null,
+  "paper": "The Weekly Herald (Calgary, Alta., weekly), Eighteenth Year",
+  "page": 2,
+  "year": 1901,
+  "issue_date": "1901-12-19",
+  "archive_id": "CAH_1901121901",
+  "scan_shown": "real page-image crops only: p. 1 nameplate + date line; p. 2 editorial 'Not Wanted.' only. No crime, death or tragedy in any crop.",
+  "central_figure": "pennies: 'a nuisance which nobody wants' (1901); gone from change in 2013",
+  "sources": [
+   "https://archive.org/details/CAH_1901121901",
+   "https://archive.org/metadata/CAH_1901121901",
+   "https://archive.org/download/CAH_1901121901/page/n0.jpg",
+   "https://archive.org/download/CAH_1901121901/page/n1.jpg",
+   "https://www.thecanadianencyclopedia.ca/en/article/a-penny-dropped-abolishing-the-cent",
+   "https://macleans.ca/news/canada/a-penny-dropped/",
+   "https://en.wikipedia.org/wiki/Eaton%27s",
+   "https://www.canada.ca/en/news/archive/2013/02/government-canada-royal-canadian-mint-bid-farewell-canadian-penny.html",
+   "https://www.bankofcanadamuseum.ca/2025/08/whatever-happened-to-the-penny-a-history-of-our-one-cent-coin/",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-131/phasing-penny.html",
+   "https://collections.museumsvictoria.com.au/items/59763",
+   "https://en.wikipedia.org/wiki/Penny_(Canadian_coin)",
+   "https://calgaryinsight.ca/visit/downtown/"
+  ],
+  "package": "packages/2026-12-19-HISTORY-1901-pennies-not-wanted.md",
+  "production": "production/2026-12-19-HISTORY-1901-pennies-not-wanted/",
+  "identity": "storyteller (sepia film, torn clipping with highlighted words, full-frame shop counter with drawn one-cent coins, NOT WANTED stamp, crate pour, till receipt)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 17,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-19-HISTORY.md",
+   "note": "R1 APPROVED, no must-fix (script and claims). Two chips then tightened as advised ('in your change', 'the paper:'). R2 (fresh auditor, rendered frames) APPROVED, no must-fix; cosmetic advisories fixed after it (page number in one credit, a drawing gap, labels). First-comment page could not be opened live in this run: verified HTTP 200 in the Dec 14 and Dec 15 audits."
+  },
+  "stories_dropped": [
+   "1900 (Le Manitoba): Calgary only in a timetable and a church notice",
+   "1903, 1904, 1906, 1907, 1909, 1910, 1916: years used in the last 7 days",
+   "1901 same issue: 'Calgary's Interest in the Rockies' (Whymper; overlaps the Dec 5 tourism reel); shorthorn ranch (no twist); 'The Servant Girl Question' (tone); hold-up and inquest (excluded)",
+   "1902 Edmonton Bulletin and Ponoka Herald, 1905 Daily Edmonton Bulletin: ads, hotel registers, short business notes"
+  ],
+  "backups": [
+   "The Weekly Herald, Dec 19, 1901, p. 2: 'Calgary's Interest in the Rockies' (Edward Whymper)",
+   "Edmonton Daily Bulletin, Dec 19, 1911: 'Too Much Coal in Calgary'",
+   "Saturday News (Edmonton), Dec 19, 1908: a hunt club organized in Calgary"
+  ],
+  "no_repeat_note": "Dec 11 HISTORY (1902) was American silver dollars; this is the Canadian one-cent coin (different coin, year, paper, ending). Dec 5 HISTORY used the Dec 5, 1901 issue for a tourism story. The bank's Stephen Avenue corner was left out because the Dec 15 reel ended on that corner.",
+  "length_s": 42.7,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-HISTORY-1901-pennies-not-wanted/calgary-on-this-day-2026-12-19.mp4",
+  "thumbnail_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-HISTORY-1901-pennies-not-wanted/calgary-on-this-day-2026-12-19-thumb.jpg",
+  "qc": {
+   "stills": "production/2026-12-19-HISTORY-1901-pennies-not-wanted/hook_frames.jpg (0/0.5/1/1.5 s)",
+   "final": "production/2026-12-19-HISTORY-1901-pennies-not-wanted/final_sheet.jpg",
+   "loudness": "-14.0 LUFS, peak -5.1 dBFS",
+   "size_mb": 11.9,
+   "asr": "mean 0.994, 9 lines, none flagged; pauses_closed lines 1, 4, 6 (checked on the waveform: no mid-phrase gap of 0.12 s or more left; not heard by a person)",
+   "scores": "all 2 except sound 1 (no human listen)"
+  },
+  "status": "done",
+  "publish_at": "2026-12-19T11:00",
+  "schedule_note": "11:00 slot as planned (other Calgary Insight posts today so far: 09:00, 10:00)",
+  "posted": [
+   {
+    "metricool_id": 475878034,
+    "uuid": "55620196950494678",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=55620196950494678",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-19T11:00",
     "status": "PENDING (scheduled; next run confirms)",
     "firstCommentText": true,
     "videoThumbnailUrl": true
    }
-  ],
-  "status": "done"
+  ]
  }
 ]

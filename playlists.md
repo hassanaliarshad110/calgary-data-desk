@@ -62,7 +62,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
 - [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · YouTube: [Short](https://www.youtube.com/shorts/BtQrSp4krq8) · Facebook: [reel](https://facebook.com/reel/2196591337622662) · Instagram: [reel](https://www.instagram.com/reel/Dg8_Iy0Becg/)
 - [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · YouTube: [Short](https://www.youtube.com/shorts/exR4zTpkpbQ) · Facebook: [reel](https://facebook.com/reel/1698447345352555) · Instagram: [reel](https://www.instagram.com/reel/DhEeLHeogf5/)
-- [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · Facebook Reel + Instagram Reel + YouTube Short at 18:30 (scheduled, not published yet)
+- [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -154,6 +154,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook Reel + Instagram Reel at 11:00 (scheduled, not published yet)
 - [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · Facebook: [reel](https://facebook.com/reel/1511858507755231) · Instagram: [reel](https://www.instagram.com/reel/DhGQ0USA5r0/)
 - [ ] 2026-12-17 · On this day in Calgary, 1903: a phone line to Edmonton was expected "by the end of next week" · Facebook: [reel](https://facebook.com/reel/1185893527240382) · Instagram: [reel](https://www.instagram.com/reel/DhDrorahewe/)
 - [ ] 2026-12-16 · On this day in Calgary, 1910: Alberta approved a railway to Chestermere Lake. It was never finished · Facebook: [reel](https://facebook.com/reel/1153240144174978) · Instagram: [reel](https://www.instagram.com/reel/DhBHRB6uZRO/)
@@ -208,4 +209,4 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-15 · Calgary New Year's Eve: Free Fireworks at Prince's Island Park · YouTube: [Short](https://www.youtube.com/shorts/WYAeZUHiw1w) · Instagram: [reel](https://www.instagram.com/reel/Dg_dGY8o_GX/) · Facebook: [reel](https://facebook.com/reel/996742799842494)
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
-- [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · Instagram Reel + YouTube Short at 19:45 (scheduled, not published yet)
+- [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · YouTube: [Short](https://www.youtube.com/shorts/0eyz2l1514Q) · Instagram: [reel](https://www.instagram.com/reel/DhHLfjdh6m8/)
