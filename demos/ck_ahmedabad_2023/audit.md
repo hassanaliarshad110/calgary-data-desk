@@ -34,3 +34,5 @@ The calendar row said "jab 1 lakh log chup ho gaye" / "100,000 fans". The attend
 5. No exact attendance figure on screen; "92,000+" only.
 6. Claims table: the checker's extra sources added (S15–S18); the mapping notes on S2 and S3 followed.
 7. "Poora stadium khamosh" is mild hyperbole (a few Australian fans were there) in line with the sources' own words; kept.
+8. For length (the Short must stay within 60 s): s1 now ends "Bharat lagataar 10 match jeetkar aaya tha", s5 says "120 gendon mein 137" without "run", s7 asks "kaun sa pal aapko yaad hai"; the voice rate is +25%. Final file: 59.4 s, -13.9 LUFS.
+9. On-screen wording added while animating, all resting on the confirmed facts: the four prompt chips in s7 ("HEAD KA CATCH?", "KOHLI KA WICKET?", "HEAD KE 137?", "47/3 KA SHOR?") and the labels "INDIA · FINAL TAK KA SAFAR", "JAWAB MEIN…", "PHIR GOONJ UTHA!", "SANNATA".
