@@ -14934,5 +14934,34 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 19 (10:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-19 10:41 Calgary (16:41 UTC); data fetched 16:43 UTC",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 07Z to 16Z Dec 19): high 0.6 C (max_air_temp_pst1hr 09Z), low -5.6 C (min_air_temp_pst1hr 09Z); -4.0 C at 16Z. Top-5 high for Dec 19 (1926-2025, 100 years) needs >= 11.6 (record 17.2 in 1954); bottom-5 low needs <= -29.4: neither close.",
+   "chinook_ge_15": false,
+   "gust": "max reported today 29.5 km/h (09Z; many hours carry no gust value): < 80",
+   "snow": "pcpn_amt_pst6hrs 0.0 at 12Z; first measurable snow of the season already passed (7.7 cm Nov 17)",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings []",
+   "traffic_incidents_today_so_far": "4 (local day, latest 14:55Z) vs 364 prior days: full-day median 21 / p99 58 / max 110; same-time median 6 / p99 27: not rare",
+   "news": "web search: 7 Avenue CTrain closure ended 5 a.m. (planned repair); no confirmed rare Calgary event today"
+  },
+  "note_dec18_moment": "ECCC's daily climate record now lists Dec 18, 2026's peak gust as 91 km/h (the posted reel used the preliminary SWOB 88.6). The reel's rank still holds: only Dec 18, 1965 (92) was stronger. Reel and agent.py left unchanged.",
+  "verdict": "nothing qualified at 10:41; no moment posted; 16:41 and 19:41 checks continue",
+  "evidence": "production/2026-12-19-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261219/CYYC/",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html (stations 2205, 50430; Dec 19 1926-2025, Nov-Dec 2026)",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://www.calgarytransit.com/service-updates.html"
+  ]
  }
 ]
