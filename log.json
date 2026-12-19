@@ -15116,5 +15116,92 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 4,
+  "category": "Calgary Right Now",
+  "title": "Calgary Snow Plow Map: Which Streets Get Cleared First? | Calgary Right Now",
+  "topic": "The City's Priority Snow Plan as a map reveal: Priority 1 (busiest roads) within 18 hours after the snow stops, Priority 2 (bus routes, major community roads) within 36; residential streets not typically cleared (ruts levelled as needed); adjacent sidewalks usually the property owner's or occupant's within 24 hours. Real route geometry from City open data. Hook reason: snow forecast Sunday night, Dec 20.",
+  "hook": "Is your street on Calgary's plow map? Snow is forecast Sunday night. (on screen: IS YOUR STREET ON THE PLOW MAP?)",
+  "why_this_story": "Kind 4 (last RIGHTNOW Dec 18 was kind 3). Snow is forecast for Sunday night and Monday, and everyone can look for their own street; city maps earn shares on Instagram. No snow-clearing topic in the log before.",
+  "candidates_considered": [
+   "Flames at Florida this afternoon (score recaps fall flat)",
+   "Wranglers' seven straight wins (score style; sport used Dec 12)",
+   "Full moon this week (better nearer the night)"
+  ],
+  "dropped": [],
+  "central_figure": "18 h / 36 h / 24 h after the snow stops",
+  "sources": [
+   "https://www.calgary.ca/roads/conditions/sanding-plowing-priorities.html",
+   "https://www.calgary.ca/roads/conditions/snow-ice-faqs.html",
+   "https://data.calgary.ca/d/4v8s-3kss",
+   "https://data.calgary.ca/d/4dx8-rtm5",
+   "https://dd.weather.gc.ca/today/citypage_weather/AB/ (s0000047, issued 14:14 and 16:00 ABT Dec 19)"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "16:04 Dec 19: ECCC 4:00 PM issue: Sunday night snow at times heavy, 5 to 10 cm. Special weather statement now in effect for the City of Calgary (15 to 25 cm by Tuesday morning). Claim holds; amounts are not in the reel. City plan page unchanged.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 3)",
+   "report": "audits/2026-12-19-RIGHTNOW.md",
+   "round1": "audits/2026-12-19-RIGHTNOW-round1.md (NOT APPROVED: credit the hours to the City's plan; say the 24 hours starts after the snow stops)",
+   "round2": "audits/2026-12-19-RIGHTNOW-round2.md (NOT APPROVED: same two fixes; the edit had not saved before this round)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [],
+   "durs": [
+    3.877,
+    5.931,
+    4.693,
+    3.664,
+    6.011,
+    2.176
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 28.7,
+  "length_note": "over the 15-25 s target, under the 30 s maximum: the audit fixes added words",
+  "identity": "Data Explainer lead + Civic real map: every City street drawn, gold and blue priority routes spreading from downtown, drawn sidewalk and shovel; full frame",
+  "reusable": "production/2026-12-19-RIGHTNOW-plow-map/snowmap.js + build_data.py (City street centrelines and priority routes in motion/geo coordinates)",
+  "package": "packages/2026-12-19-RIGHTNOW-plow-map.md",
+  "production": "production/2026-12-19-RIGHTNOW-plow-map/",
+  "video_path": "studio-videos/2026-12-19-RIGHTNOW-plow-map/plow-map.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-RIGHTNOW-plow-map/plow-map.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-19-RIGHTNOW-plow-map/plow-map-thumb.jpg",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "NOT opened live this run: WebFetch of calgaryinsight.ca needed a permission nobody could answer (PROVENANCE_REQUIRED) and it was not worked around. web/seo_pages.py on main writes communities/, and the latest github-pages deployment (Dec 19) succeeded.",
+  "qc": {
+   "stills": "0/0.5/1.0/1.5 s: full hook and lit map at frame 0, voice from 0.2 s",
+   "final": "18-frame contact sheet; captions = approved narration; -14.5 LUFS; 28.7 s; 14.2 MB; thumbnail checked",
+   "scores": "no 0s"
+  },
+  "youtube_24h_count": "8 in the 24 h to 19:45 Dec 19 counting this one, tonight's 18:30 fun fact and last night's 19:45 Short: at the cap, not over",
+  "status": "scheduled",
+  "publish_at": "2026-12-19T19:45",
+  "posted": [
+   {
+    "metricool_id": 476369656,
+    "uuid": "153388839680820795",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=153388839680820795",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "TRIAL_REEL (Saturday rule)",
+    "publish_at": "2026-12-19T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING (scheduled; next run confirms)"
+   }
+  ]
  }
 ]

@@ -1,0 +1,894 @@
+{
+  "id" : "4dx8-rtm5",
+  "name" : "Street Centreline",
+  "assetType" : "dataset",
+  "attribution" : "The City of Calgary",
+  "averageRating" : 0,
+  "category" : "Transportation/Transit",
+  "createdAt" : 1595354410,
+  "description" : "Centreline representation of the dedicated street right-of-way. The linear network is broken at the intersection of two or more streets or alleyways.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 981,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 35056859,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1598465683,
+  "publicationGroup" : 17360195,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1796175155,
+  "rowsUpdatedBy" : "55bi-hyk4",
+  "tableId" : 17488389,
+  "totalTimesRated" : 0,
+  "viewCount" : 8814,
+  "viewLastModified" : 1796175142,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1598635286,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 2618997,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1598635286,
+    "targetAudience" : "public",
+    "workflowId" : 2143,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1598635286,
+      "failureCount" : 0,
+      "startedAt" : 1598635286,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "pwgx-sm7j",
+      "displayName" : "Stark, Cameron"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 490891464,
+    "name" : "SEGMENT_ID",
+    "dataTypeName" : "number",
+    "description" : "Unique numeric value for each street segment",
+    "fieldName" : "segment_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 109336805,
+    "cachedContents" : {
+      "non_null" : "120627",
+      "largest" : "1150357",
+      "null" : "0",
+      "top" : [ {
+        "item" : "83970",
+        "count" : "1"
+      }, {
+        "item" : "847835",
+        "count" : "1"
+      }, {
+        "item" : "147077",
+        "count" : "1"
+      }, {
+        "item" : "186836",
+        "count" : "1"
+      }, {
+        "item" : "881753",
+        "count" : "1"
+      }, {
+        "item" : "105796",
+        "count" : "1"
+      }, {
+        "item" : "875632",
+        "count" : "1"
+      }, {
+        "item" : "65792",
+        "count" : "1"
+      }, {
+        "item" : "21232",
+        "count" : "1"
+      }, {
+        "item" : "224113",
+        "count" : "1"
+      }, {
+        "item" : "180429",
+        "count" : "1"
+      }, {
+        "item" : "187197",
+        "count" : "1"
+      }, {
+        "item" : "114416",
+        "count" : "1"
+      }, {
+        "item" : "296119",
+        "count" : "1"
+      }, {
+        "item" : "210359",
+        "count" : "1"
+      }, {
+        "item" : "831380",
+        "count" : "1"
+      }, {
+        "item" : "183177",
+        "count" : "1"
+      }, {
+        "item" : "48621",
+        "count" : "1"
+      }, {
+        "item" : "85687",
+        "count" : "1"
+      }, {
+        "item" : "221909",
+        "count" : "1"
+      } ],
+      "smallest" : "13",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : {
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 490891465,
+    "name" : "FULL_NAME",
+    "dataTypeName" : "text",
+    "description" : "Concatenation of numeric preface, name, street type, and octant of the street",
+    "fieldName" : "full_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336799,
+    "cachedContents" : {
+      "non_null" : "84015",
+      "largest" : "ZOO RD NE",
+      "null" : "36612",
+      "top" : [ {
+        "item" : "52 ST SE",
+        "count" : "455"
+      }, {
+        "item" : "DEERFOOT TR SE",
+        "count" : "360"
+      }, {
+        "item" : "CROWCHILD TR NW",
+        "count" : "355"
+      }, {
+        "item" : "STONEY TR SW",
+        "count" : "317"
+      }, {
+        "item" : "COUNTRY HILLS BV NE",
+        "count" : "308"
+      }, {
+        "item" : "17 AV SW",
+        "count" : "300"
+      }, {
+        "item" : "COUNTRY HILLS BV NW",
+        "count" : "288"
+      }, {
+        "item" : "14 ST NW",
+        "count" : "286"
+      }, {
+        "item" : "SHAGANAPPI TR NW",
+        "count" : "284"
+      }, {
+        "item" : "STONEY TR SE",
+        "count" : "284"
+      }, {
+        "item" : "MACLEOD TR S",
+        "count" : "271"
+      }, {
+        "item" : "STONEY TR NW",
+        "count" : "262"
+      }, {
+        "item" : "32 AV NE",
+        "count" : "250"
+      }, {
+        "item" : "36 ST NE",
+        "count" : "246"
+      }, {
+        "item" : "17 AV SE",
+        "count" : "245"
+      }, {
+        "item" : "BARLOW TR NE",
+        "count" : "243"
+      }, {
+        "item" : "16 AV NW",
+        "count" : "235"
+      }, {
+        "item" : "ELBOW DR SW",
+        "count" : "232"
+      }, {
+        "item" : "114 AV SE",
+        "count" : "201"
+      }, {
+        "item" : "MCKNIGHT BV NE",
+        "count" : "200"
+      } ],
+      "smallest" : "1000 BRIDLEMEADOWS MR SW",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891466,
+    "name" : "BUILT_STATUS",
+    "dataTypeName" : "text",
+    "description" : "Surface construction status of the street",
+    "fieldName" : "built_status",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336783,
+    "cachedContents" : {
+      "non_null" : "120627",
+      "largest" : "Built",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Built",
+        "count" : "120627"
+      } ],
+      "smallest" : "Built",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891467,
+    "name" : "ONE_WAY",
+    "dataTypeName" : "text",
+    "description" : "Contains routing restrictions of streets; B (for both directions), FT (for one direction)",
+    "fieldName" : "one_way",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336794,
+    "cachedContents" : {
+      "non_null" : "120180",
+      "largest" : "FT",
+      "null" : "447",
+      "top" : [ {
+        "item" : "B",
+        "count" : "89617"
+      }, {
+        "item" : "FT",
+        "count" : "30563"
+      } ],
+      "smallest" : "B",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891468,
+    "name" : "NUMERIC_PREFACE",
+    "dataTypeName" : "number",
+    "description" : "Used when there are two or more streets with the same full name",
+    "fieldName" : "numeric_preface",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 109336796,
+    "cachedContents" : {
+      "non_null" : "2858",
+      "largest" : "4000",
+      "null" : "117769",
+      "top" : [ {
+        "item" : "100",
+        "count" : "953"
+      }, {
+        "item" : "200",
+        "count" : "834"
+      }, {
+        "item" : "300",
+        "count" : "472"
+      }, {
+        "item" : "400",
+        "count" : "229"
+      }, {
+        "item" : "500",
+        "count" : "127"
+      }, {
+        "item" : "600",
+        "count" : "60"
+      }, {
+        "item" : "1000",
+        "count" : "50"
+      }, {
+        "item" : "2000",
+        "count" : "40"
+      }, {
+        "item" : "700",
+        "count" : "39"
+      }, {
+        "item" : "800",
+        "count" : "21"
+      }, {
+        "item" : "3000",
+        "count" : "20"
+      }, {
+        "item" : "900",
+        "count" : "8"
+      }, {
+        "item" : "1100",
+        "count" : "3"
+      }, {
+        "item" : "1200",
+        "count" : "1"
+      }, {
+        "item" : "4000",
+        "count" : "1"
+      } ],
+      "smallest" : "100",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891469,
+    "name" : "NAME",
+    "dataTypeName" : "text",
+    "description" : "Contains the name of the street",
+    "fieldName" : "name",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336797,
+    "cachedContents" : {
+      "non_null" : "84015",
+      "largest" : "ZOO",
+      "null" : "36612",
+      "top" : [ {
+        "item" : "STONEY",
+        "count" : "1074"
+      }, {
+        "item" : "COUNTRY HILLS",
+        "count" : "827"
+      }, {
+        "item" : "14",
+        "count" : "798"
+      }, {
+        "item" : "17",
+        "count" : "724"
+      }, {
+        "item" : "16",
+        "count" : "661"
+      }, {
+        "item" : "52",
+        "count" : "659"
+      }, {
+        "item" : "24",
+        "count" : "565"
+      }, {
+        "item" : "DEERFOOT",
+        "count" : "549"
+      }, {
+        "item" : "19",
+        "count" : "549"
+      }, {
+        "item" : "CROWCHILD",
+        "count" : "531"
+      }, {
+        "item" : "4",
+        "count" : "520"
+      }, {
+        "item" : "MACLEOD",
+        "count" : "508"
+      }, {
+        "item" : "36",
+        "count" : "499"
+      }, {
+        "item" : "5",
+        "count" : "476"
+      }, {
+        "item" : "BARLOW",
+        "count" : "475"
+      }, {
+        "item" : "32",
+        "count" : "474"
+      }, {
+        "item" : "MAHOGANY",
+        "count" : "443"
+      }, {
+        "item" : "8",
+        "count" : "437"
+      }, {
+        "item" : "1",
+        "count" : "436"
+      }, {
+        "item" : "6",
+        "count" : "416"
+      } ],
+      "smallest" : "1",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891470,
+    "name" : "STREET_TYPE",
+    "dataTypeName" : "text",
+    "description" : "Contains two letter abbreviation for approved types; For example, RD (for road)",
+    "fieldName" : "street_type",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336789,
+    "cachedContents" : {
+      "non_null" : "83878",
+      "largest" : "WY",
+      "null" : "36749",
+      "top" : [ {
+        "item" : "AV",
+        "count" : "12817"
+      }, {
+        "item" : "ST",
+        "count" : "12631"
+      }, {
+        "item" : "DR",
+        "count" : "10588"
+      }, {
+        "item" : "RD",
+        "count" : "6600"
+      }, {
+        "item" : "BV",
+        "count" : "5728"
+      }, {
+        "item" : "TR",
+        "count" : "5180"
+      }, {
+        "item" : "WY",
+        "count" : "4461"
+      }, {
+        "item" : "CR",
+        "count" : "3050"
+      }, {
+        "item" : "PL",
+        "count" : "2541"
+      }, {
+        "item" : "CL",
+        "count" : "2183"
+      }, {
+        "item" : "CI",
+        "count" : "1969"
+      }, {
+        "item" : "GA",
+        "count" : "1159"
+      }, {
+        "item" : "GR",
+        "count" : "1151"
+      }, {
+        "item" : "CO",
+        "count" : "943"
+      }, {
+        "item" : "PA",
+        "count" : "909"
+      }, {
+        "item" : "MR",
+        "count" : "858"
+      }, {
+        "item" : "RI",
+        "count" : "839"
+      }, {
+        "item" : "GD",
+        "count" : "813"
+      }, {
+        "item" : "TC",
+        "count" : "787"
+      }, {
+        "item" : "VW",
+        "count" : "768"
+      } ],
+      "smallest" : "AL",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891472,
+    "name" : "OCTANT",
+    "dataTypeName" : "text",
+    "description" : "Contains the abbreviated quadrant that the street segment is in",
+    "fieldName" : "octant",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336795,
+    "cachedContents" : {
+      "non_null" : "83865",
+      "largest" : "W",
+      "null" : "36762",
+      "top" : [ {
+        "item" : "SE",
+        "count" : "23112"
+      }, {
+        "item" : "NW",
+        "count" : "22413"
+      }, {
+        "item" : "SW",
+        "count" : "21072"
+      }, {
+        "item" : "NE",
+        "count" : "16362"
+      }, {
+        "item" : "N",
+        "count" : "325"
+      }, {
+        "item" : "S",
+        "count" : "306"
+      }, {
+        "item" : "W",
+        "count" : "166"
+      }, {
+        "item" : "E",
+        "count" : "109"
+      } ],
+      "smallest" : "E",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891474,
+    "name" : "PLAN_STATUS",
+    "dataTypeName" : "text",
+    "description" : "Registration status of the plan to which this segment belongs; RP (for registered plan), AT (for approved tentative plan), TP (for tentative plan)",
+    "fieldName" : "plan_status",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336791,
+    "cachedContents" : {
+      "non_null" : "120180",
+      "largest" : "TP",
+      "null" : "447",
+      "top" : [ {
+        "item" : "RP",
+        "count" : "119817"
+      }, {
+        "item" : "AT",
+        "count" : "319"
+      }, {
+        "item" : "TP",
+        "count" : "44"
+      } ],
+      "smallest" : "AT",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891478,
+    "name" : "CTP_CLASS",
+    "dataTypeName" : "text",
+    "description" : "Calgary Transportation Planning route classification",
+    "fieldName" : "ctp_class",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336801,
+    "cachedContents" : {
+      "non_null" : "120627",
+      "largest" : "Urban Boulevard",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Residential Street",
+        "count" : "58057"
+      }, {
+        "item" : "Collector",
+        "count" : "17361"
+      }, {
+        "item" : "Lanes (Alleys)",
+        "count" : "16594"
+      }, {
+        "item" : "Arterial Street",
+        "count" : "11051"
+      }, {
+        "item" : "Skeletal Road",
+        "count" : "4613"
+      }, {
+        "item" : "Industrial Street",
+        "count" : "4014"
+      }, {
+        "item" : "Activity Center Street",
+        "count" : "1902"
+      }, {
+        "item" : "Primary Collector",
+        "count" : "1894"
+      }, {
+        "item" : "Industrial Arterial",
+        "count" : "1812"
+      }, {
+        "item" : "Urban Boulevard",
+        "count" : "1374"
+      }, {
+        "item" : "Parkway",
+        "count" : "736"
+      }, {
+        "item" : "Neighbourhood Boulevard",
+        "count" : "556"
+      }, {
+        "item" : "PedestrianBridge",
+        "count" : "447"
+      }, {
+        "item" : "Local Arterial",
+        "count" : "107"
+      }, {
+        "item" : "Access Route",
+        "count" : "103"
+      }, {
+        "item" : "Historic Road Allowance",
+        "count" : "6"
+      } ],
+      "smallest" : "Access Route",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891482,
+    "name" : "OWNERSHIP",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether the segment is owned and maintained by The City or privately",
+    "fieldName" : "ownership",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109336793,
+    "cachedContents" : {
+      "non_null" : "120180",
+      "largest" : "Private",
+      "null" : "447",
+      "top" : [ {
+        "item" : "Corporate",
+        "count" : "95875"
+      }, {
+        "item" : "Private",
+        "count" : "24305"
+      } ],
+      "smallest" : "Corporate",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : { }
+  }, {
+    "id" : 490891495,
+    "name" : "CREATED_DT",
+    "dataTypeName" : "date",
+    "description" : "Date when the feature was originally created",
+    "fieldName" : "created_dt",
+    "position" : 12,
+    "renderTypeName" : "date",
+    "tableColumnId" : 113382868,
+    "cachedContents" : {
+      "non_null" : "120627",
+      "largest" : "2026-10-26T15:50:32.000Z",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1999-07-21T00:00:00.000Z",
+        "count" : "53320"
+      }, {
+        "item" : "1899-12-31T16:27:00.000Z",
+        "count" : "425"
+      }, {
+        "item" : "2000-08-17T00:00:00.000Z",
+        "count" : "391"
+      }, {
+        "item" : "2024-07-26T12:02:25.000Z",
+        "count" : "221"
+      }, {
+        "item" : "2001-04-25T00:00:00.000Z",
+        "count" : "193"
+      }, {
+        "item" : "2001-03-31T00:00:00.000Z",
+        "count" : "191"
+      }, {
+        "item" : "2001-04-17T00:00:00.000Z",
+        "count" : "150"
+      }, {
+        "item" : "2001-05-31T00:00:00.000Z",
+        "count" : "148"
+      }, {
+        "item" : "2001-04-09T00:00:00.000Z",
+        "count" : "146"
+      }, {
+        "item" : "2001-03-23T00:00:00.000Z",
+        "count" : "141"
+      }, {
+        "item" : "2001-03-16T00:00:00.000Z",
+        "count" : "130"
+      }, {
+        "item" : "2000-08-18T00:00:00.000Z",
+        "count" : "126"
+      }, {
+        "item" : "2001-05-11T00:00:00.000Z",
+        "count" : "120"
+      }, {
+        "item" : "2001-03-15T00:00:00.000Z",
+        "count" : "117"
+      }, {
+        "item" : "2001-05-10T00:00:00.000Z",
+        "count" : "112"
+      }, {
+        "item" : "2001-03-22T00:00:00.000Z",
+        "count" : "106"
+      }, {
+        "item" : "2001-03-30T00:00:00.000Z",
+        "count" : "106"
+      }, {
+        "item" : "2001-05-29T00:00:00.000Z",
+        "count" : "104"
+      }, {
+        "item" : "2001-01-18T00:00:00.000Z",
+        "count" : "102"
+      }, {
+        "item" : "2001-02-08T00:00:00.000Z",
+        "count" : "101"
+      } ],
+      "smallest" : "1899-12-31T16:27:00.000Z",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : {
+      "view" : "date_ymd"
+    }
+  }, {
+    "id" : 490891493,
+    "name" : "MODIFIED_GEOMETRY_DT",
+    "dataTypeName" : "date",
+    "description" : "Date when the geometry of the feature was last modified",
+    "fieldName" : "modified_geometry_dt",
+    "position" : 13,
+    "renderTypeName" : "date",
+    "tableColumnId" : 113382866,
+    "cachedContents" : {
+      "non_null" : "120627",
+      "largest" : "2026-10-28T15:22:51.000Z",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1899-12-31T16:27:00.000Z",
+        "count" : "13377"
+      }, {
+        "item" : "1999-07-21T00:00:00.000Z",
+        "count" : "7598"
+      }, {
+        "item" : "2002-12-30T00:00:00.000Z",
+        "count" : "5785"
+      }, {
+        "item" : "2004-12-07T00:00:00.000Z",
+        "count" : "4998"
+      }, {
+        "item" : "2004-12-06T00:00:00.000Z",
+        "count" : "4922"
+      }, {
+        "item" : "2000-11-08T00:00:00.000Z",
+        "count" : "1736"
+      }, {
+        "item" : "2004-03-16T00:00:00.000Z",
+        "count" : "304"
+      }, {
+        "item" : "2004-03-15T00:00:00.000Z",
+        "count" : "295"
+      }, {
+        "item" : "2000-11-10T00:00:00.000Z",
+        "count" : "192"
+      }, {
+        "item" : "2013-03-12T16:28:46.000Z",
+        "count" : "171"
+      }, {
+        "item" : "2006-06-20T00:00:00.000Z",
+        "count" : "150"
+      }, {
+        "item" : "2009-12-11T00:00:00.000Z",
+        "count" : "147"
+      }, {
+        "item" : "2006-06-19T00:00:00.000Z",
+        "count" : "146"
+      }, {
+        "item" : "2026-07-10T13:44:05.000Z",
+        "count" : "143"
+      }, {
+        "item" : "2006-04-20T00:00:00.000Z",
+        "count" : "130"
+      }, {
+        "item" : "2004-03-24T00:00:00.000Z",
+        "count" : "128"
+      }, {
+        "item" : "2001-05-11T00:00:00.000Z",
+        "count" : "119"
+      }, {
+        "item" : "2000-11-09T00:00:00.000Z",
+        "count" : "117"
+      }, {
+        "item" : "2004-03-10T00:00:00.000Z",
+        "count" : "114"
+      }, {
+        "item" : "2006-04-26T00:00:00.000Z",
+        "count" : "112"
+      } ],
+      "smallest" : "1899-12-31T16:27:00.000Z",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : {
+      "view" : "date_ymd"
+    }
+  }, {
+    "id" : 490891494,
+    "name" : "MODIFIED_ATTRIBUTE_DT",
+    "dataTypeName" : "date",
+    "description" : "Date when the feature attributes were last modified",
+    "fieldName" : "modified_attribute_dt",
+    "position" : 14,
+    "renderTypeName" : "date",
+    "tableColumnId" : 113382867,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "120627",
+      "count" : "120627",
+      "cardinality" : "120627"
+    },
+    "format" : {
+      "view" : "date_ymd"
+    }
+  }, {
+    "id" : 490891492,
+    "name" : "multiline",
+    "dataTypeName" : "multiline",
+    "description" : "Represents the geographic shape and location of the centre of the street",
+    "fieldName" : "line",
+    "position" : 16,
+    "renderTypeName" : "multiline",
+    "tableColumnId" : 113382865,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "License/Attribution" : {
+        "License URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier" : {
+        "Organization" : "The City of Calgary",
+        "Business Unit" : "Information Technology"
+      },
+      "Time/Date" : {
+        "Update Frequency" : "Quarterly"
+      },
+      "Geospatial Information" : {
+        "Map Projection" : "EPSG:4326 WGS84",
+        "Dataset contains geospatial information" : "Yes"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "road", "street", "transportation", "network", "transnet", "roadnet" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

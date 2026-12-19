@@ -1,0 +1,9 @@
+2026-12-19T21:19:29Z 200 9805 https://data.calgary.ca/api/catalog/v1?domains=data.calgary.ca&search_context=data.calgary.ca&limit=15&q=street%20centreline
+2026-12-19T21:19:29Z 200 6940 https://data.calgary.ca/api/catalog/v1?domains=data.calgary.ca&search_context=data.calgary.ca&limit=15&q=road%20centreline
+2026-12-19T21:19:29Z 200 85228 https://data.calgary.ca/api/catalog/v1?domains=data.calgary.ca&search_context=data.calgary.ca&limit=15&q=streets
+2026-12-19T21:19:29Z 200 22531 https://data.calgary.ca/api/views/4dx8-rtm5.json
+2026-12-19T21:19:38Z 200 77136147 https://data.calgary.ca/resource/4dx8-rtm5.geojson?$limit=200000
+4dx8-rtm5 Street Centreline rows 120627
+2026-12-19T21:19:51Z 200 22531 https://data.calgary.ca/api/views/4dx8-rtm5.json
+2026-12-19T21:20:11Z 200 77136147 https://data.calgary.ca/resource/4dx8-rtm5.geojson?$limit=200000
+4dx8-rtm5 Street Centreline rows 120627

@@ -1,0 +1,147 @@
+{
+  "id" : "4v8s-3kss",
+  "name" : "Snow and Ice Clearing Priority Routes",
+  "assetType" : "dataset",
+  "attribution" : "The City of Calgary",
+  "averageRating" : 0,
+  "category" : "Health and Safety",
+  "createdAt" : 1643649473,
+  "description" : "Snow clearing for Priority 1 (major roads such as Crowchild Trail, Glenmore Trail, Memorial Drive, 16 Avenue) and Priority 2 routes (collector roads, major community access roads, bus routes etc.)\nPriority 1 Routes: Roads carrying  more than 20,000 vehicles per day.\nSnow Clearing Commitment: Priority 1 routes are cleared within 18 hours of snow ending. \nPriority 2 Routes: Roads carrying 5,000-19,999 vehicles per day.\nSnow Clearing Commitment: Priority 2 routes are cleared within 36 hours of snow ending.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 359,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 38183508,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1644515343,
+  "publicationGroup" : 18581879,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1797630215,
+  "rowsUpdatedBy" : "55bi-hyk4",
+  "tableId" : 18590195,
+  "totalTimesRated" : 0,
+  "viewCount" : 2191,
+  "viewLastModified" : 1797630212,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1644522207,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4427819,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1644522207,
+    "targetAudience" : "public",
+    "workflowId" : 2143,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1644522207,
+      "failureCount" : 0,
+      "startedAt" : 1644522207,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "7gje-thpf",
+      "displayName" : "Open Data Administrator"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 555701278,
+    "name" : "PRIORITY",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "priority",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 140732017,
+    "cachedContents" : {
+      "non_null" : "2",
+      "largest" : "2",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "1"
+      }, {
+        "item" : "2",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "2",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 555701279,
+    "name" : "MULTILINESTRING",
+    "dataTypeName" : "multiline",
+    "description" : "",
+    "fieldName" : "multilinestring",
+    "position" : 2,
+    "renderTypeName" : "multiline",
+    "tableColumnId" : 140732016,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "License/Attribution" : {
+        "License URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier" : {
+        "Organization" : "The City of Calgary",
+        "Business Unit" : "Mobility"
+      },
+      "Time/Date" : {
+        "Update Frequency" : "Annual"
+      },
+      "Geospatial Information" : {
+        "Map Projection" : "EPSG:4326 WGS84",
+        "Dataset contains geospatial information" : "Yes"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "snow", "ice", "clearing", "priority" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
