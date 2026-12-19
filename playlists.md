@@ -43,6 +43,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: [film](https://www.youtube.com/watch?v=S1Ls28J8QvQ)
 - [ ] 2026-12-15 · The Saddledome's Last Winter · YouTube: [Short](https://www.youtube.com/shorts/VZ3I1_8h6U4) / [film](https://www.youtube.com/watch?v=UR6dl9tPaGk) · Facebook: [reel](https://facebook.com/reel/1137014545610588) · Instagram: [reel](https://www.instagram.com/reel/Dg-rg-MsQQC/)
 - [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
+- [ ] 2026-12-19 · This Bridge Wasn't Allowed to Stand in the River (Peace Bridge) · YouTube: Short / film · Facebook: reel · Instagram: reel (scheduled, not published yet)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 
 ## Calgary Fun Facts

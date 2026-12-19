@@ -10,7 +10,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (93 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (94 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
@@ -101,6 +101,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 | Silas | SY-luss | Silas Alexander Ramsay, Calgary's mayor in 1904; Kokoro said 'SEE-las', heard as "Cela's" (QC Dec 8, 2026, On This Day) |
 | Stampeders | STAMP-ee-derz | Calgary Stampeders (CFL); Kokoro said 'stamp-ters', heard as 'stampters' (QC Nov 29, 2026) |
 | Sunalta | sun-AL-tuh | Calgary community, said sun-AL-tuh; test heard 'Sinalta' |
+| Sunnyside | SUN-ee-side | Calgary community; Kokoro's default was heard as 'Sunnicide' (Dec 19, 2026 flagship QC); fixed in the voice list |
 | Suncor | SUN-core | Suncor Energy Centre; Kokoro's default was heard as 'Sunker' (Dec 9, 2026 flagship QC); fixed in the voice list |
 | Syne | SYNE (rhymes with line) | Auld Lang Syne: 'syne' rhymes with 'line' |
 | TELUS | TELL-us | TELUS Sky, TELUS Spark: a word, not letters |

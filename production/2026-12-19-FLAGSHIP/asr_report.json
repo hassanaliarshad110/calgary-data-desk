@@ -1,0 +1,416 @@
+{
+ "summary": {
+  "v": {
+   "lines": 12,
+   "check": [],
+   "pauses_closed": [
+    1,
+    2,
+    6,
+    7,
+    9
+   ],
+   "mean_acc": 0.986
+  }
+ },
+ "lexicon_entries": 102,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This bridge wasn't allowed to stand in the river. Or rise too high above it.",
+    "said": "This bridge wasn't allowed to stand in the river. Or rise too high above it.",
+    "heard": "This bridge wasn't allowed to stand in the river or rise too high above it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.247,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Calgary's Peace Bridge crosses the Bow between downtown and Sunnyside. It runs a hundred and twenty-six metres, with nothing holding it up in the middle.",
+    "said": "Calgary's Peace Bridge crosses the Boe between downtown and Sunny side. It runs a hundred and twenty-six metres, with nothing holding it up in the middle.",
+    "heard": "Calgary's Peace Bridge crosses the bow between downtown and Sunnyside. It runs 126 meters, with nothing holding it up in the middle.",
+    "acc": 0.962,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.962
+     }
+    ],
+    "dur": 8.495,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "bridge",
+      "before": "crosses",
+      "at": 1.19,
+      "was": 0.27,
+      "words": [
+       [
+        "bridge",
+        0.7,
+        1.1
+       ],
+       [
+        "crosses",
+        1.1,
+        1.72
+       ],
+       [
+        "the",
+        1.72,
+        1.96
+       ],
+       [
+        "bow",
+        1.96,
+        2.14
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "That's because supports in the water were ruled out, for environmental and safety reasons. This stretch of the Bow is sensitive trout habitat.",
+    "said": "That's because supports in the water were ruled out, for environmental and safety reasons. This stretch of the Boe is sensitive trout habitat.",
+    "heard": "That's because supports in the water were ruled out for environmental and safety reasons. This stretch of the bow is sensitive trout habitat.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.009,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "bow",
+      "before": "is",
+      "at": 6.36,
+      "was": 0.18,
+      "words": [
+       [
+        "bow",
+        6.02,
+        6.24
+       ],
+       [
+        "is",
+        6.24,
+        6.62
+       ],
+       [
+        "sensitive",
+        6.62,
+        7.08
+       ],
+       [
+        "trout",
+        7.08,
+        7.38
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Now look up. When it was designed, a helicopter flight path ran right over this spot.",
+    "said": "Now look up. When it was designed, a helicopter flight path ran right over this spot.",
+    "heard": "Now look up. When it was designed, a helicopter flight path ran right over the spot.",
+    "acc": 0.938,
+    "mismatches": [
+     "this->the"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.938
+     }
+    ],
+    "dur": 5.271,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "So it had to fit in a narrow gap: above the river's flood level, and below the flight path.",
+    "said": "So it had to fit in a narrow gap: above the river's flood level, and below the flight path.",
+    "heard": "So it had to fit in a narrow gap, above the river's flood level and below the flight path.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.077,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "The answer was a see-through red steel tube. Two spirals wrap around each other, and the whole frame works as one long truss.",
+    "said": "The answer was a see-through red steel tube. Two spirals wrap around each other, and the whole frame works as one long truss.",
+    "heard": "The answer was a see-through red steel tube. Two spirals wrap around each other, and the whole frame works as one long truss.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.063,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Its steel pieces were made in Spain, and welded together on the south bank. Then, in late November of twenty eleven, about eight hundred and fifty tonnes of steel were moved across the Bow.",
+    "said": "Its steel pieces were made in Spain, and welded together on the south bank. Then, in late November of twenty eleven, about eight hundred and fifty tonnes of steel were moved across the Boe.",
+    "heard": "Its steel pieces were made in Spain and welded together on the South Bank. Then, in late November of 2011, about 850 tons of steel were moved across the bow.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 10.868,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "steel",
+      "before": "were",
+      "at": 9.54,
+      "was": 0.18,
+      "words": [
+       [
+        "steel",
+        9.1,
+        9.46
+       ],
+       [
+        "were",
+        9.46,
+        9.8
+       ],
+       [
+        "moved",
+        9.8,
+        10.04
+       ],
+       [
+        "across",
+        10.04,
+        10.34
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Calgary argued about it for years. Council approved it by a single vote. Critics attacked the cost, and the lack of a design competition. Some in the arts community were excited to get a bridge by a world-famous architect.",
+    "said": "Calgary argued about it for years. Council approved it by a single vote. Critics attacked the cost, and the lack of a design competition. Some in the arts community were excited to get a bridge by a world-famous architect.",
+    "heard": "Calgary argued about it for years. Council approved it by a single vote. Critics attacked the cost and the lack of a design competition. Some in the arts community were excited to get a bridge by a world famous architect.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 13.208,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "community",
+      "before": "were",
+      "at": 9.89,
+      "was": 0.36,
+      "words": [
+       [
+        "community",
+        9.24,
+        9.7
+       ],
+       [
+        "were",
+        9.7,
+        10.34
+       ],
+       [
+        "excited",
+        10.34,
+        10.74
+       ],
+       [
+        "to",
+        10.74,
+        10.98
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "It finally opened in March of twenty twelve, more than a year later than planned.",
+    "said": "It finally opened in March of twenty twelve, more than a year later than planned.",
+    "heard": "It finally opened in March of 2012, more than a year later than planned.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.373,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "The City says up to nine thousand people a day use it in summer.",
+    "said": "The City says up to nine thousand people a day use it in summer.",
+    "heard": "The city says up to 9,000 people a day use it in summer.",
+    "acc": 0.929,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.929
+     }
+    ],
+    "dur": 3.357,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "people",
+      "before": "a",
+      "at": 2.07,
+      "was": 0.33,
+      "words": [
+       [
+        "people",
+        1.68,
+        2.02
+       ],
+       [
+        "a",
+        2.02,
+        2.48
+       ],
+       [
+        "day",
+        2.48,
+        2.66
+       ],
+       [
+        "use",
+        2.66,
+        2.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "Is the Peace Bridge Calgary's best-looking bridge?",
+    "said": "Is the Peace Bridge Calgary's best-looking bridge?",
+    "heard": "is the Peace Bridge Calgary's best-looking bridge.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.581,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "yes or no. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

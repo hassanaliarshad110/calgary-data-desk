@@ -14807,9 +14807,24 @@
      "facebook"
     ],
     "publish_at": "2026-12-19T11:00",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "confirmed": [
+     {
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/reel/29551724181145933",
+      "detail": "Published"
+     },
+     {
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/reel/DhI1XFGJxaH/",
+      "detail": "Published"
+     }
+    ],
+    "confirmed_by": "2026-12-19 FLAGSHIP run"
    }
   ]
  },
@@ -14962,6 +14977,144 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://www.calgarytransit.com/service-updates.html"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Bridge Wasn't Allowed to Stand in the River: the Peace Bridge (Calgary Insight Origins)",
+  "topic_used": "Peace Bridge: no supports allowed in the Bow (environment, safety, trout habitat), helicopter flight path above at design time, so a low see-through red steel tube (two spirals, one truss), 126 m single span; steel made in Spain, welded on the south bank, about 850 t moved across in late Nov 2011; council 7-6 in 2008, criticism and excitement; opened March 24, 2012; up to 9,000 people a day in summer.",
+  "changed_from_calendar": null,
+  "central_figure": "126 m single span with no supports in the river (Architect Magazine, 2012; CISC)",
+  "sources": [
+   "https://www.architectmagazine.com/technology/architectural-detail/making-peace-bridge_o/",
+   "https://canadianconsultingengineer.com/features/calgarys-peace-bridge",
+   "https://www.cisc-icca.ca/?p=15264",
+   "https://enr.com/articles/4969-calatrava-designed-span-is-a-tough-build",
+   "https://canada.constructconnect.com/joc/news/infrastructure/2011/01/complex-construction-delays-peace-bridge-in-calgary-joc042628w",
+   "https://globalnews.ca/news/211498/long-anticipated-peace-bridge-opening-on-march-24",
+   "https://globalnews.ca/news/8705659/calgary-peace-bridge-turns-10",
+   "https://livewirecalgary.com/2022/03/24/calgarys-peace-bridge-turns-10-years-old",
+   "https://www.creb.com/News/CREBNow/2019/September/war_and_peace_how_one_fateful_bridge_divided_calgarians_then_brought_them_back_together/",
+   "https://macleans.ca/news/canada/peace-bridge-divided-city/",
+   "https://www.cbc.ca/news/canada/calgary/peace-bridge-party-kicks-off-grand-opening-1.1250444",
+   "https://www.cbc.ca/news/canada/calgary/peace-bridge-pieces-come-together-1.877516",
+   "https://newsroom.calgary.ca/the-peace-bridge-railings-have-been-repaired/",
+   "https://www.calgary.ca/peacebridge",
+   "https://www.calgary.ca/roads/permits/heliport-use.html"
+  ],
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=peace-bridge-no-piers",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); page confirmed in the site source on main (web/visit_content.py slug 'river', first place entry 'Peace Bridge · Downtown to Sunnyside').",
+  "length_s": {
+   "short": 74.8,
+   "youtube": 81.03
+  },
+  "video_path": [
+   "studio-videos/2026-12-19-FLAGSHIP/peace-bridge-no-piers-short.mp4",
+   "studio-videos/2026-12-19-FLAGSHIP/peace-bridge-no-piers-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-19-FLAGSHIP/peace-bridge-no-piers-thumb.jpg",
+   "studio-videos/2026-12-19-FLAGSHIP/peace-bridge-no-piers-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-19-FLAGSHIP-peace-bridge.md",
+  "production": "production/2026-12-19-FLAGSHIP/",
+  "identity": "Storyteller lead (night 3D of the real Bow, downtown and OSM bridge footprint); Civic Analyst borrowed (river cross-section, vote lights, attributed cards); Data Explainer borrowed (stamps, counter)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 18,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-19-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.986,
+   "lines": 12,
+   "check": 0,
+   "pauses_closed": [
+    1,
+    2,
+    6,
+    7,
+    9
+   ],
+   "note": "re-voiced once: Sunnyside heard as 'Sunnicide', added to the voice list"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving bridge + hook",
+    "short 74.8 s / wide 81.0 s, no end card, closer 4.0 s",
+    "-14.5 LUFS both; 11.1 MB / 13.6 MB"
+   ]
+  },
+  "status": "done",
+  "youtube_deferred": "Short moved from Dec 19 12:30 to Dec 20 10:00: with the widescreen film it would have been the 9th YouTube upload in the 24 h around 12:30 (cap 8). Film keeps its slot (priority rule, section 7).",
+  "posted": [
+   {
+    "metricool_id": 476116232,
+    "uuid": "7795739175098731702",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7795739175098731702",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-19T12:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 476116256,
+    "uuid": "-3796892261721487052",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3796892261721487052",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-19T12:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 476116280,
+    "uuid": "6647688150957179852",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6647688150957179852",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-20T10:00 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 476116310,
+    "uuid": "-5308958863425057745",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5308958863425057745",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-19T17:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true
+   }
   ]
  }
 ]
