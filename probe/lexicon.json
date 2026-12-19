@@ -512,7 +512,22 @@
  },
  "Mount Royal University's": {
   "say": "Mount Royal University's",
-  "ipa": "mˈaʊnt ɹˈɔɪəl jˌuːnɪvˈɜːsᵻɾiz",
+  "ipa": "mˈaʊnt ɹˈɔɪʊl jˌuːnɪvˈɜːsᵻɾiz",
   "why": "Mount Royal University (Calgary); with the word-only 'Royal' entry the listen-back heard 'Mount Ryan University's' (Dec 19, 2026); whole phrase voiced in one piece"
+ },
+ "Royalone": {
+  "say": "Royal",
+  "ipa": "ɹˈɔɪʊl",
+  "why": "TEMP test"
+ },
+ "Royaltwo": {
+  "say": "Royal",
+  "ipa": "ɹˈɔɪjˌʊl",
+  "why": "TEMP test"
+ },
+ "Royalthree": {
+  "say": "Royal",
+  "ipa": "ɹˈɔːɪjəl",
+  "why": "TEMP test"
  }
 }
