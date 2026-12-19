@@ -509,5 +509,25 @@
   "ipa": "sˈʌnisˌaɪd",
   "say": "Sunny side",
   "why": "Calgary community, said SUN-ee-side; Kokoro's default was heard as 'Sunnicide' (Dec 19, 2026 flagship QC)"
+ },
+ "Mount Royal University's": {
+  "say": "Mount Royal University's",
+  "ipa": "mˈaʊnt ɹˈɔɪəl jˌuːnɪvˈɜːsᵻɾiz",
+  "why": "Mount Royal University (Calgary); with the word-only 'Royal' entry the listen-back heard 'Mount Ryan University's' (Dec 19, 2026); whole phrase voiced in one piece"
+ },
+ "Royaltwo": {
+  "say": "Royal",
+  "ipa": "ɹˈɔɪəl",
+  "why": "TEMP test"
+ },
+ "Royalthree": {
+  "say": "Royal",
+  "ipa": "ɹˈɔɪʊl",
+  "why": "TEMP test"
+ },
+ "Royalfour": {
+  "say": "Royal",
+  "ipa": "ɹˈɔɪjˌʊl",
+  "why": "TEMP test"
  }
 }
