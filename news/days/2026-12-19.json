@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-19",
+ "published_at": "2026-12-19T23:46:20Z",
+ "articles": [
+  {
+   "title": "Strathmore fills temporary water line as town says residents are still using too much",
+   "dek": "A six-inch bypass could begin carrying Calgary water to the town as early as Saturday evening if tests are clear, while the main pipe has no firm repair date.",
+   "section": "Environment and weather",
+   "body": [
+    "Crews in Strathmore have installed and filled a temporary water line around the broken pipe that normally brings the town its water from Calgary, the Calgary Herald reported on Saturday, December 19 [1]. It could begin running as early as Saturday evening, depending on test results [1].",
+    "The bypass is a six-inch line meant to cover the town's minimum needs [1]. The pipe that broke, the East Calgary Regional Waterline, is about 500 millimetres wide and is Strathmore's only water source [1][2].",
+    "The town said residents had not cut their use enough [1]. An emergency alert issued on Friday, when reservoir levels were falling, remained in effect on Saturday, typically the town's busiest day for water use [1]. Trucks are hauling water from Calgary to the reservoir, but they are not keeping up with demand [1]. \"Hauling is not near as fast as a pipe that's on constantly,\" said Jamie Dugdale, the town's director of infrastructure [1].",
+    "Reports differ on when the main pipe will be fixed. The town first estimated two to three days [2][3]. In Saturday's report, Dugdale said no timeline had been set. Parts have been ordered, but the town does not yet know whether they will be fully suitable [1].",
+    "On Friday the town warned that a boil water advisory could follow if use did not fall within 24 to 48 hours [2][3]. None of the reports reviewed said that an advisory had been issued, and the water was described as safe to drink as of Friday afternoon [1][2][3].",
+    "Residents are asked to keep showers under three minutes, flush only when necessary and hold off on laundry and dishwashing. Outdoor water use is not allowed [2]. Bulk water stations are open in nearby communities including Rockyford and Standard [2].",
+    "The location of the break has been identified but its cause is not known [1]. The pipe is about 15 years old and was inspected earlier this year [1][2]. Strathmore, just east of Calgary, has more than 16,000 people, according to Global News [3]."
+   ],
+   "key_facts": [
+    "Temporary six-inch line installed and filled; it could run as early as Saturday evening",
+    "Emergency alert to conserve water still in effect Saturday",
+    "No firm date for repairing the main pipe",
+    "No boil water advisory reported in the coverage reviewed"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "Strathmore Alberta",
+   "sources": [
+    {
+     "title": "Strathmore residents not conserving enough water amid waterline repairs, town says",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/strathmore-residents-not-conserving-enough-221147770.html",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Strathmore Alberta warns it is close to a boil water advisory after town's only water supply line breaks",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/strathmore-alberta-warns-it-is-close-to-a-boil-water-advisory-after-towns-only-water-supply-line-bre",
+     "published": "2026-12-18"
+    },
+    {
+     "title": "Alberta town issues emergency alert following break to its sole waterline",
+     "outlet": "Global News",
+     "url": "https://globalnews.ca/news/12199537/strathmore-emergency-water-alert/",
+     "published": "2026-12-19"
+    }
+   ],
+   "location": {
+    "lat": 51.0378,
+    "lon": -113.4003,
+    "label": "Strathmore, Alta."
+   },
+   "updated_from": "2026-12-18-strathmore-issues-water-supply-alert-after-its-only-supply-line-from-c",
+   "id": "2026-12-19-strathmore-fills-temporary-water-line-as-town-says-residents-are-still",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 337
+  },
+  {
+   "title": "About 350,000 Albertans may be affected by government data breach, province says",
+   "dek": "The province has put a first number on the December 12 cyberattack and is offering credit monitoring and identity theft protection to those affected.",
+   "section": "Alberta and Canada",
+   "body": [
+    "The personal information of about 350,000 people may have been compromised in a cyberattack on the Alberta government, the province said on Saturday, December 19 [1][2]. It is the first estimate of how many people could be affected.",
+    "The number could rise or fall as the government identifies and notifies people, according to a news release cited by The Canadian Press [2].",
+    "The attack took place on December 12 and hit a government testing system that held both real and made-up personal information [1][2]. The exposed data includes names, birth dates, addresses, health card numbers and social insurance numbers [2].",
+    "People who are affected will be contacted directly [1]. The province says it will offer them credit monitoring, identity theft protection and lost-wallet protection worth about $1 million [2]. Global News described the offer as credit protection of up to $1 million for each person, meant to guard against fraudulent loans or lines of credit [1].",
+    "Premier Danielle Smith told Global News on Saturday that the government is still sorting the real records from the fictitious ones. She said real data is needed in testing to make sure systems work [1]. She also said the province has about 25 cybersecurity experts working with outside agencies. \"We're going to continue to face these attacks; we're not immune,\" she said [1].",
+    "On her provincewide radio show the same day, Smith said Alberta has made repairs to its systems and must keep its defences up to date against attacks that use artificial intelligence tools [2].",
+    "The government says it will not call, text or email to ask for a social insurance number, banking details, passwords or payment because of the incident [3]. It advises people to check bank and credit card statements and to report scams to police and the Canadian Anti-Fraud Centre at 1-888-495-8501 [3]."
+   ],
+   "key_facts": [
+    "About 350,000 people may be affected; the number could change",
+    "Breach took place December 12 in a government testing system",
+    "Affected people will be contacted directly",
+    "Canadian Anti-Fraud Centre: 1-888-495-8501"
+   ],
+   "topics": [
+    "Provincial",
+    "Technology",
+    "Public safety"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "sources": [
+    {
+     "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+     "outlet": "Global News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/approximately-350k-people-impacted-cyberattack-224502788.html",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Alberta data breach may affect personal info for 350,000 people",
+     "outlet": "The Canadian Press (via CP24)",
+     "url": "https://www.cp24.com/news/canada/2026/12/19/alberta-data-breach-may-affect-personal-info-for-350000-people/",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Update on the Government of Alberta cybersecurity incident",
+     "outlet": "Government of Alberta",
+     "url": "https://www.alberta.ca/announcements.cfm?xID=9830738BA0264-D60A-7862-A2294DEC3C0F58B6",
+     "published": "2026-12-17"
+    }
+   ],
+   "updated_from": "2026-12-17-alberta-says-stolen-data-may-include-social-insurance-and-health-care-",
+   "id": "2026-12-19-about-350-000-albertans-may-be-affected-by-government-data-breach-prov",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 303
+  },
+  {
+   "title": "Heavy snow expected from Sunday evening through Monday, with Arctic cold to follow",
+   "dek": "Calgary Transit plans snow detours for the Monday commute as forecasts call for the heaviest snow overnight Sunday and Monday morning.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary is expected to get heavy snow from Sunday evening, December 20, through Monday, December 21, according to a weather alert posted by Calgary Transit [1]. The service plans to run buses on snow detour routes for the Monday morning commute and through the day into the evening [1].",
+    "The Weather Network's forecast, read on Saturday, has light snow beginning on Sunday evening with one to three centimetres. It shows another five to 10 centimetres overnight and about 10 more on Monday morning, easing to two to four in the afternoon [2]. Amounts can change as the system gets closer.",
+    "Sunday is expected to start clear and cold, near -14 C, with an afternoon temperature of about -5 C before the snow arrives [2]. Monday stays near -9 C, with a wind chill of about -16 [2].",
+    "An Environment and Climate Change Canada forecast from Friday, as reported by Mcgoo Magazine, also called for snow on Sunday night and Monday, with a high of -5 C on Sunday and -8 C on Monday [3]. No warnings were in effect for Calgary when that report was prepared on Friday [3].",
+    "The coldest stretch follows the snow. The Weather Network shows about -12 C on Tuesday afternoon, falling to -18 C in the evening with a wind chill of -24 [2]. Temperatures are then forecast to recover to about -1 C on the afternoon of Christmas Eve and -4 C on Christmas Day [2].",
+    "CTV News also reported on Friday night that winter was returning to Calgary this weekend [4]. The forecast adds detail to Friday's outlook, which listed snow as possible through Monday without giving amounts for the city."
+   ],
+   "key_facts": [
+    "Snow expected from Sunday evening through Monday",
+    "Snow detour bus routes planned all day Monday",
+    "Tuesday evening wind chill forecast near -24",
+    "Christmas Day afternoon forecast: about -4 C"
+   ],
+   "topics": [
+    "Weather",
+    "Transit",
+    "Roads and traffic"
+   ],
+   "image_query": "Calgary winter snow street",
+   "sources": [
+    {
+     "title": "CTrain Service Information: weather alert",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/service-updates/ctrain-service.html?redirect=%2Fctrain-service",
+     "published": ""
+    },
+    {
+     "title": "Calgary, AB 7 Days Weather",
+     "outlet": "The Weather Network",
+     "url": "https://www.theweathernetwork.com/en/city/ca/alberta/calgary/7-days",
+     "published": ""
+    },
+    {
+     "title": "Flurries, 50 km/h Gusts and -12 Wind Chill: Calgary Weather December 19, 2026",
+     "outlet": "Mcgoo Magazine",
+     "url": "https://www.mcgoo.com.au/flurries-50-km-h-gusts-and-12-wind-chill-calgary-weather-december-19-2026-is-sunday-even-colder/",
+     "published": "2026-12-18"
+    },
+    {
+     "title": "Calgary bracing for a cold, snowy weekend",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-bracing-for-a-cold-snowy-weekend/",
+     "published": "2026-12-18"
+    }
+   ],
+   "charts": [
+    {
+     "title": "Forecast afternoon temperature in Calgary",
+     "kind": "line",
+     "labels": [
+      "Sun Dec 20",
+      "Mon Dec 21",
+      "Tue Dec 22",
+      "Wed Dec 23",
+      "Thu Dec 24",
+      "Fri Dec 25"
+     ],
+     "series": [
+      {
+       "name": "Afternoon temperature",
+       "values": [
+        -5,
+        -9,
+        -12,
+        -8,
+        -1,
+        -4
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 2
+    }
+   ],
+   "updated_from": "2026-12-18-mild-friday-gives-way-to-snow-and-arctic-air-as-the-prairies-head-for-",
+   "id": "2026-12-19-heavy-snow-expected-from-sunday-evening-through-monday-with-arctic-col",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 278
+  },
+  {
+   "title": "Calgary gas falls below $1 a litre at some stations, the lowest price of 2026",
+   "dek": "Prices as low as 96.9 cents were seen on Friday, with lower crude costs, strong refinery output and paused fuel taxes all playing a part.",
+   "section": "Business and economy",
+   "body": [
+    "Several Calgary gas stations were selling regular gasoline for less than $1 a litre on Friday, December 18, the lowest prices the city has seen in 2026, CTV News reported [1].",
+    "The lowest price CTV found was 96.9 cents a litre, near Sarcee Trail and Richmond Road S.W. [1]. In the northeast, Top Car News listed several stations at 97.9 cents, while others nearby were still charging 101.9 and 105.9 cents [2].",
+    "Analysts pointed to falling crude costs, high refinery output and competition between local stations [1]. Regular gasoline in Calgary averaged 157.9 cents in October and 127.6 cents in November, according to Top Car News [2].",
+    "Taxes are part of the picture. Alberta is not collecting its 13-cent-a-litre fuel tax, and on Thursday it extended that break to the end of March [1]. Ottawa has also paused its 10-cent excise tax on gasoline. Together the two measures take 23 cents off each litre [2].",
+    "The extension means the province gives up about $375 million in possible revenue, Finance Minister Jason Nixon said. \"When the books are in good shape, Albertans should see those benefits,\" he said [1]. The province now projects a surplus of $8.5 billion [1].",
+    "Under Alberta's formula, recent oil prices would have brought back nine cents of the provincial tax in January [2]. Premier Danielle Smith said on her Saturday radio show that the surplus allowed the government to keep the full 13 cents off [1].",
+    "The federal relief is due to shrink first. Half of the federal tax returns on February 1 and the full rate on April 1 [1]. Diesel drivers are seeing less relief, at 17 cents a litre from the two governments combined [2]."
+   ],
+   "key_facts": [
+    "Lowest price reported: 96.9 cents a litre in the southwest",
+    "Combined tax relief: 23 cents a litre on gasoline",
+    "Half of the federal tax returns February 1; full rate April 1"
+   ],
+   "topics": [
+    "Economy",
+    "Energy",
+    "Budget and taxes"
+   ],
+   "image_query": "gas station pump Canada",
+   "sources": [
+    {
+     "title": "'A bit more jingle in their pockets': Gas prices plunge below $1 across Calgary",
+     "outlet": "CTV News (via BNN Bloomberg)",
+     "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/19/a-bit-more-jingle-in-their-pockets-gas-prices-plunge-below-1-across-calgary/",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Calgary Gas Station Drops to 97.9 Cents a Litre as Drivers Get 23 Cents in Combined Tax Relief",
+     "outlet": "Top Car News",
+     "url": "https://topcarnews.net/en/calgary-gas-station-drops-to-97-9-cents-a-litre-as-drivers-get-23-cents-in-combined-tax-relief-get-s103520.html",
+     "published": "2026-12-19"
+    }
+   ],
+   "charts": [
+    {
+     "title": "Combined federal and Alberta gasoline tax relief, 2027",
+     "kind": "bar",
+     "labels": [
+      "January",
+      "February",
+      "March"
+     ],
+     "series": [
+      {
+       "name": "Relief per litre",
+       "values": [
+        23,
+        18,
+        18
+       ]
+      }
+     ],
+     "unit": "cents",
+     "source": 2
+    }
+   ],
+   "id": "2026-12-19-calgary-gas-falls-below-1-a-litre-at-some-stations-the-lowest-price-of",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 282
+  },
+  {
+   "title": "Fieldhouse committee looks at taking on other major sport projects",
+   "dek": "Staff will draft a bylaw to widen the committee's role beyond the Foothills fieldhouse, though its chair says the fieldhouse remains the focus.",
+   "section": "City Hall",
+   "body": [
+    "A City of Calgary committee set up to advance the Foothills Multisport Fieldhouse may be given a wider job covering other major sport facilities, LiveWire Calgary reported on Friday, December 18 [1].",
+    "Under the proposal, the group would become the Sport Infrastructure Committee. It would advise council on the fieldhouse and on other sport projects that need money from outside the city [1].",
+    "A project would have to meet three tests: it must benefit the community, be ready to host major competitions and need external funding [1]. Heather Johnson, the city's director of recreation and social programs, said facilities used mostly by the community would not be included. She named McMahon Stadium as the most relevant opportunity after the fieldhouse [1].",
+    "Committee chair Raj Dhaliwal, the Ward 5 councillor, said the discussion is about the fieldhouse, and that he does not want taxpayers to pay for another home for wealthy team owners and players [1]. Vice-chair Andrew Yule, the Ward 3 councillor, called the fieldhouse the first of the \"recreation dominoes\" [1]. Candice Goudie, president of Sport Calgary, supported the wider role and said the city can work on more than one thing at once [1].",
+    "The fieldhouse design is about 60 per cent complete, and an approximate cost of $500 million was cited at the meeting [1]. The city has set aside about a third of that in reserves and still needs provincial and federal money [1]. Staff are aiming for construction to start in late 2028 [1].",
+    "The committee asked administration to return with a proposed new bylaw in the first three months of 2027. City council would have to give final approval [1]."
+   ],
+   "key_facts": [
+    "Committee could be renamed the Sport Infrastructure Committee",
+    "Fieldhouse cost estimate cited: about $500 million",
+    "Design about 60 per cent complete; construction targeted for late 2028",
+    "Draft bylaw due in the first quarter of 2027"
+   ],
+   "topics": [
+    "City Council",
+    "Sports",
+    "Parks and recreation"
+   ],
+   "image_query": "McMahon Stadium Calgary",
+   "sources": [
+    {
+     "title": "Multisport fieldhouse still the focus as committee eyes expanded mandate",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/18/multisport-fieldhouse-still-the-focus-as-committee-eyes-expanded-mandate/",
+     "published": "2026-12-18"
+    }
+   ],
+   "id": "2026-12-19-fieldhouse-committee-looks-at-taking-on-other-major-sport-projects",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 276
+  },
+  {
+   "title": "New bus routes, snow detours and holiday schedules all arrive for transit riders this week",
+   "dek": "South Calgary's bus network changes on Monday, the same day heavy snow is expected, and trains will run until about 4 a.m. on New Year's Eve.",
+   "section": "Transit and roads",
+   "body": [
+    "Calgary Transit riders face several changes at once on Monday, December 21. New winter bus routes begin, snow detours are planned, and extra school trips stop for the holidays [1][2].",
+    "The winter changes include the first phase of a redesigned network in the Fish Creek area of south Calgary. A second phase follows on March 15, 2027 [1]. Some routes are cancelled and replaced, and riders can find the full list on the transit website [1].",
+    "Heavy snow is expected from Sunday evening through Monday, and buses will follow snow detour routes from the Monday morning commute into the evening [1][3]. Riders are asked to check their routes for detours [3].",
+    "School trips are cancelled from December 21 to January 1 and resume on January 4 [2]. Regular recurring bookings on Calgary Transit Access are cancelled from December 21 to January 3, although riders can still book occasional trips [2].",
+    "Buses, CTrains and On Demand will run at a Sunday level of service on Christmas Day, Boxing Day and New Year's Day [2].",
+    "Service is extended on New Year's Eve. Red Line and Blue Line trains will run every 10 minutes until about 9:30 p.m., then every 15 minutes, with service ending at about 4 a.m. [2]. The last trains leave downtown at about 3 a.m. Thirteen bus routes, including the MAX lines, will also have late service, with the last trips leaving downtown at about 3 a.m. [2]. Regular fares apply on Christmas Day and Boxing Day [2].",
+    "The emergency repair work that closed downtown CTrain stations on Friday night was scheduled to end before the start of service on Saturday, December 19, according to the transit service [3]."
+   ],
+   "key_facts": [
+    "Winter bus changes start Monday, December 21",
+    "Snow detours planned all day Monday",
+    "Sunday-level service December 25, December 26 and January 1",
+    "Last New Year's Eve trains leave downtown about 3 a.m."
+   ],
+   "topics": [
+    "Transit",
+    "City services",
+    "Weather"
+   ],
+   "image_query": "Calgary Transit bus",
+   "sources": [
+    {
+     "title": "Winter Service Changes",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/winter-service-changes-2026.html",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "Holiday Service 2026",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/new-years-eve-2026.html",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "CTrain Service Information",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/service-updates/ctrain-service.html?redirect=%2Fctrain-service",
+     "published": ""
+    }
+   ],
+   "updated_from": "2026-12-07-calgary-transit-s-winter-service-changes-start-december-21-with-a-new-",
+   "id": "2026-12-19-new-bus-routes-snow-detours-and-holiday-schedules-all-arrive-for-trans",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 280
+  },
+  {
+   "title": "Volunteers deliver 300 Christmas hampers to veterans in Calgary and southern Alberta",
+   "dek": "The Veterans Association Food Bank spent Saturday taking food, and in some cases gifts and pet supplies, to veterans and their families.",
+   "section": "Community and events",
+   "body": [
+    "The Veterans Association Food Bank delivered 300 Christmas hampers to veterans and their families on Saturday, December 19, CTV News reported [1].",
+    "More than 200 volunteers took part, according to a summary of the CTV report published by Head Topics [2]. They made deliveries in Calgary and in communities around the city, including Airdrie, Cochrane, High River and Okotoks [2].",
+    "Each hamper is meant to feed a household for about a month [2]. The boxes hold a turkey or ham along with canned goods, pasta and other staples. Children's presents and pet supplies are added for families that need them [2].",
+    "The association is led by veterans and supports former service members across Western Canada, the summary said. Its hamper deliveries are concentrated in southern Alberta [2]. Beyond the holidays, it offers access to a food bank and help with finding work [2].",
+    "Board chair Chris Lefaivre encouraged veterans who are going through hardship to contact the organization [2].",
+    "The hampers went out on the last Saturday before Christmas, a day ahead of the heavy snow that Calgary Transit's weather alert says is expected from Sunday evening through Monday [3].",
+    "The two reports describe different parts of the day: CTV's published description gives the number of hampers, while the summary gives the number of volunteers [1][2]. The reports reviewed did not say how many people the hampers will feed in total, or how this year's demand compares with last year's [1][2]."
+   ],
+   "key_facts": [
+    "300 hampers delivered on Saturday",
+    "More than 200 volunteers reported",
+    "Each hamper is meant to last a household about a month"
+   ],
+   "topics": [
+    "Community",
+    "Events"
+   ],
+   "image_query": "Christmas food hamper",
+   "sources": [
+    {
+     "title": "Volunteers deliver Christmas cheer to veterans",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/video/2026/12/19/volunteers-deliver-christmas-cheer-to-veterans/",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Veterans Association helps Calgary vet after health crisis and holiday hardship",
+     "outlet": "Head Topics (summary of CTV News)",
+     "url": "https://ca.headtopics.com/news/veterans-association-helps-calgary-vet-rob-sullivan-after-90888914",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "CTrain Service Information: weather alert",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/service-updates/ctrain-service.html?redirect=%2Fctrain-service",
+     "published": ""
+    }
+   ],
+   "id": "2026-12-19-volunteers-deliver-300-christmas-hampers-to-veterans-in-calgary-and-so",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 241
+  },
+  {
+   "title": "Flames fall 4-1 in Florida as three first-period goals decide the game",
+   "dek": "Former Flame Matthew Tkachuk had a goal and an assist for the Panthers, and Calgary has now won four of its past 15 games.",
+   "section": "Community and events",
+   "body": [
+    "The Calgary Flames lost 4-1 to the Florida Panthers in Sunrise, Florida, on Saturday afternoon, December 19 [1][2].",
+    "The Panthers scored three times in the first period. Matthew Tkachuk, who spent his first six National Hockey League seasons in Calgary, opened the scoring at 4:18 [1][3]. Carter Verhaeghe and Sam Reinhart added goals before the intermission [3].",
+    "Calgary goaltender Devin Cooley was replaced after stopping 10 of 13 shots in the first period. Dustin Wolf took over and stopped 16 of 17 [1].",
+    "Matvei Gridin scored for the Flames 1:59 into the second period, with an assist from Jonathan Huberdeau [1][3]. Huberdeau was traded from Florida to Calgary in the 2022 deal that sent Tkachuk the other way [1]. He was playing his third game since returning from hip surgery [3]. Seth Jones restored Florida's three-goal lead later in the period [3].",
+    "Jacob Markström, also a former Flames goaltender, made 30 saves for the Panthers [1]. It was his 600th NHL game [3].",
+    "The Flames have four wins, eight losses in regulation and three overtime or shootout losses in their past 15 games [1]. Their record is now 14-19-4, for 32 points, which leaves them sixth in the eight-team Pacific Division [2]. Edmonton leads the division with 54 points [2].",
+    "Calgary plays next in Dallas on Tuesday [1]. The Flames and Panthers are due to meet again on January 5 [2]."
+   ],
+   "key_facts": [
+    "Final score: Florida 4, Calgary 1",
+    "Flames record: 14-19-4, 32 points",
+    "Next game: Tuesday in Dallas"
+   ],
+   "topics": [
+    "Sports"
+   ],
+   "image_query": "Scotiabank Saddledome",
+   "sources": [
+    {
+     "title": "Jacob Markström stays red-hot, Matthew Tkachuk scores against former club, Panthers beat Flames 4-1",
+     "outlet": "The Associated Press (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/jacob-markstrm-stays-red-hot-matthew-tkachuk-scores-139065566",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Panthers 4-1 Flames: game recap",
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/nhl/recap?gameId=401892962",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Florida Panthers Get Off to Fast Start, Extinguish Flames",
+     "outlet": "Florida Hockey Now",
+     "url": "https://floridahockeynow.com/florida-panthers-4-calgary-flames-1-dec-19-2026-sunrise-game-recap-summary/",
+     "published": "2026-12-19"
+    }
+   ],
+   "charts": [
+    {
+     "title": "Pacific Division points after Saturday's game",
+     "kind": "hbar",
+     "labels": [
+      "Edmonton",
+      "Vegas",
+      "Anaheim",
+      "San Jose",
+      "Seattle",
+      "Calgary",
+      "Los Angeles",
+      "Vancouver"
+     ],
+     "series": [
+      {
+       "name": "Points",
+       "values": [
+        54,
+        47,
+        37,
+        37,
+        36,
+        32,
+        30,
+        16
+       ]
+      }
+     ],
+     "unit": "points",
+     "source": 2
+    }
+   ],
+   "id": "2026-12-19-flames-fall-4-1-in-florida-as-three-first-period-goals-decide-the-game",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 231
+  },
+  {
+   "title": "Calgary student groups welcome $3-million plan for no-cost online textbooks",
+   "dek": "The province will fund an open online portal of course materials over three years, and student leaders in Calgary say books are a hidden cost of study.",
+   "section": "Community and events",
+   "body": [
+    "Student leaders at the University of Calgary and Mount Royal University have welcomed a provincial plan to provide textbooks online at no cost to students, LiveWire Calgary reported on Friday, December 18 [1].",
+    "The Alberta government announced the plan on December 15. It will give The Alberta Library, a not-for-profit that serves more than 300 libraries, $3 million over three years to build an open online portal for course materials [1].",
+    "The materials are meant for use at some of the province's 27 publicly funded post-secondary institutions [1]. Courses that most schools require, or that enrol many students, will come first. The full list has not been released [1].",
+    "The money will be spent project by project. About $1,000 would go toward obtaining the rights to an existing text, and up to $15,000 toward creating a new one. Larger proposals could receive around $30,000 with approval from the ministry [1].",
+    "The province estimates that students spend about $1,300 to $1,700 a year on textbooks, depending on the school and program [1]. Advanced Education Minister Myles McDougall said the costs add up quickly and that the plan will let students keep more of their money [1].",
+    "Gabriela Dziegielewska, president of the University of Calgary Students' Union, said students have asked for such materials for years [1]. Julia Madden, vice-president academic of the Students' Association of Mount Royal University, said she usually spends about $750 each semester and that many of the books go unused [1].",
+    "The province said it will track the savings and report on them [1]. The report did not say when the first materials will be available [1]."
+   ],
+   "key_facts": [
+    "$3 million over three years for an open online portal",
+    "Province estimates textbooks cost $1,300 to $1,700 a year",
+    "List of courses has not been released"
+   ],
+   "topics": [
+    "Education",
+    "Provincial"
+   ],
+   "image_query": "Mount Royal University Calgary",
+   "sources": [
+    {
+     "title": "Calgary student groups welcome Alberta's $3M investment toward free textbooks",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/18/calgary-student-groups-welcome-albertas-3m-investment-toward-free-textbooks/",
+     "published": "2026-12-18"
+    }
+   ],
+   "charts": [
+    {
+     "title": "Provincial spending per textbook project (approximate maximum)",
+     "kind": "bar",
+     "labels": [
+      "Rights to existing text",
+      "New text",
+      "Larger proposal"
+     ],
+     "series": [
+      {
+       "name": "Amount",
+       "values": [
+        1000,
+        15000,
+        30000
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "id": "2026-12-19-calgary-student-groups-welcome-3-million-plan-for-no-cost-online-textb",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 270
+  },
+  {
+   "title": "Seventeen First Nations sue Alberta and Canada over water rights",
+   "dek": "The claim says the 1930 transfer of resources to the Prairie provinces ignored water rights the nations hold under treaty.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Seventeen First Nations filed a lawsuit against the Alberta and federal governments on Friday, December 18, asking a court to recognize that they hold water rights protected by the Constitution [1][2].",
+    "The statement of claim concerns the Natural Resources Transfer Acts, signed in 1930, which gave Alberta, Saskatchewan and Manitoba control of Crown lands and resources [1]. First Nations had no say in those negotiations, and the federal government did not allow them to hire lawyers to challenge the agreements, The Canadian Press reported [1][2].",
+    "The nations say the two governments infringed their rights by claiming exclusive ownership of, and authority over, water [1]. They say this has harmed water quality, quantity and flow, and with it hunting, fishing, trapping, travel and ceremony [1].",
+    "The case covers the Peace River and Athabasca River watersheds in the north [1]. The nations want good-faith negotiations on how water in their territories is governed [1].",
+    "\"We are not asking governments to grant us new rights,\" said Grand Chief Trevor Mercredi of Treaty 8. He said the nations want recognition of rights they have always held [1][2].",
+    "The federal and provincial governments both declined to comment because the matter is before the courts [1][2]. The claims have not been tested in court.",
+    "Treaty 8 nations have also raised concerns about federal legislation on clean drinking water for First Nations, which is before a House of Commons committee [1]."
+   ],
+   "key_facts": [
+    "17 First Nations filed the claim on Friday",
+    "It concerns resource transfer agreements signed in 1930",
+    "Both governments declined to comment"
+   ],
+   "topics": [
+    "Indigenous",
+    "Courts",
+    "Water",
+    "Provincial",
+    "Federal"
+   ],
+   "image_query": "Peace River Alberta",
+   "sources": [
+    {
+     "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta, Canada",
+     "outlet": "The Canadian Press (via APTN News)",
+     "url": "https://www.aptnnews.ca/national-news/first-nations-file-natural-resources-transfer-acts-lawsuit-against-alberta-canada/",
+     "published": "2026-12-18"
+    },
+    {
+     "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta, Canada",
+     "outlet": "The Canadian Press (via 650 CKOM)",
+     "url": "https://www.ckom.com/2026/12/18/first-nations-file-natural-resources-transfer-acts-lawsuit-against-alberta-canada/",
+     "published": "2026-12-18"
+    }
+   ],
+   "id": "2026-12-19-seventeen-first-nations-sue-alberta-and-canada-over-water-rights",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 234
+  },
+  {
+   "title": "Alberta libraries count the cost of new book rules as critics plan a court challenge",
+   "dek": "Edmonton's library has spent about $85,000 preparing for the January 1 restrictions, and an expression rights group says it will go to court.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Libraries across Alberta are finishing preparations for provincial rules that take effect on January 1, and a national advocacy group is planning a constitutional challenge, The Canadian Press reported on Saturday, December 19 [1].",
+    "The rules restrict access to public library materials that contain visual depictions of sexual acts. Municipal Affairs Minister Dan Williams has said the aim is to keep children aged 15 and under from seeing graphic sexual images on library shelves [1].",
+    "The province did not supply a list of titles, so what is restricted could differ from one community to another [1].",
+    "The Edmonton Public Library says the extra work has cost about $85,000 so far [1]. It posted its list last week and will keep the items in a warehouse, with codes on the shelves showing readers how to request them [1]. Chief executive Sharon Day said she worries about barriers for people without identification [1].",
+    "In Medicine Hat, the library spent about $7,000 with no added provincial money, chief librarian Ken Feser said. Restricted items there will be kept behind the counter [1]. Feser said the rules are not needed, because libraries already have policies on children's access [1].",
+    "The Calgary Public Library will also store restricted items in its warehouse and send them to branches on request. Its online catalogue is due to be ready by January 1 [1]. The library said the work has taken time away from programming, but it gave no cost estimate [1].",
+    "An expression rights centre that has criticized the law is planning the court challenge. Its director, James Turk, said the law gives the minister \"unprecedented authority\" to appoint library inspectors with access to user data [1]. Williams's office did not respond to The Canadian Press's request for comment [1]."
+   ],
+   "key_facts": [
+    "Rules take effect January 1, 2027",
+    "Edmonton's library reports about $85,000 in costs so far",
+    "An expression rights centre is planning a constitutional challenge"
+   ],
+   "topics": [
+    "Provincial",
+    "Education",
+    "Courts"
+   ],
+   "image_query": "Calgary Central Library",
+   "sources": [
+    {
+     "title": "'Same as a burned book': Alberta libraries gearing up to meet demands of new rules",
+     "outlet": "The Canadian Press (via Calgary Journal)",
+     "url": "https://calgaryjournal.ca/2026/12/19/same-as-a-burned-book-alberta-libraries-gearing-up-to-meet-demands-of-new-rules/",
+     "published": "2026-12-19"
+    }
+   ],
+   "charts": [
+    {
+     "title": "Reported library spending on the new rules",
+     "kind": "bar",
+     "labels": [
+      "Edmonton",
+      "Medicine Hat"
+     ],
+     "series": [
+      {
+       "name": "Cost",
+       "values": [
+        85000,
+        7000
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "updated_from": "2026-12-16-calgary-public-library-moves-provincially-restricted-books-to-a-centra",
+   "id": "2026-12-19-alberta-libraries-count-the-cost-of-new-book-rules-as-critics-plan-a-c",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T23:46:20Z",
+   "words": 293
+  }
+ ]
+}
