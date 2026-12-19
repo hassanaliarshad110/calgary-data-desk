@@ -25,6 +25,34 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary MOMENT watch fetch (2026-12-18 19:41 recheck) ---
+import csv, io, concurrent.futures as cf, urllib.parse
+def _get(u, t=60):
+    err = ''
+    for _ in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t)
+            return r.read().decode('utf-8', 'replace')
+        except Exception as e:
+            err = 'ERR ' + repr(e)
+    return err
+mw = os.path.join(out, 'moment1941'); os.makedirs(mw, exist_ok=True)
+import threading, socket
+socket.setdefaulttimeout(40)
+def _wd():
+    import time; time.sleep(420); open(os.path.join(mw,'WATCHDOG.txt'),'w').write('timed out'); print('watchdog exit'); os._exit(0)
+threading.Thread(target=_wd, daemon=True).start()
+
+base = "https://dd.weather.gc.ca/today/observations/swob-ml/20261218/CYYC/"
+b2 = "https://dd.weather.gc.ca/today/observations/swob-ml/20261219/CYYC/"
+for bb in (base, b2):
+    idx = _get(bb)
+    for f in sorted(set(re.findall(r'href="([^"]+\.xml)"', idx))):
+        if bb == b2 or f[11:15] >= '2100': open(os.path.join(mw, f), 'w').write(_get(bb + f))
+for n, u in (('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC&hours=8&format=raw'), ('alerts.json', 'https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'), ('city.json','https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en'), ('traffic.json', 'https://data.calgary.ca/resource/35ra-9556.json?'+urllib.parse.urlencode({'$where':"start_dt >= '2026-12-18T00:00:00'",'$limit':'500'}))):
+    open(os.path.join(mw, n), 'w').write(_get(u, 90))
+print('done'); sys.stdout.flush(); os._exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
