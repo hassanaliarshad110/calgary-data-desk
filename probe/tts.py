@@ -25,6 +25,15 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary MOMENT pre-post recheck 2026-12-20 ---
+import time
+mw = os.path.join(out, 'recheck'); os.makedirs(mw, exist_ok=True)
+for n, u in (('alerts_api.json', 'https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'), ('citypage_ab52.json', 'https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en'), ('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC&hours=8&format=raw')):
+    for i in range(4):
+        try: open(os.path.join(mw, n), 'wb').write(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30).read()); break
+        except Exception as e: print(n, e); time.sleep(8)
+sys.exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
