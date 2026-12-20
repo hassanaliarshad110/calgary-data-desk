@@ -1,0 +1,21 @@
+{
+ "v": [
+  "On this day in nineteen hundred, Calgary had almost no empty houses.",
+  "The Weekly Herald said they were scarcer than hen's teeth.",
+  "A hundred and twenty-six years ago today, it said people arrived nearly every day, and generally searched in vain.",
+  "Its tip? Build eight hundred dollar cottages, and rent them at ten dollars a month.",
+  "Now the twist. This month, a national report gave Calgary the highest rental vacancy rate of Canada's big cities.",
+  "About one in fifteen rental apartments was vacant.",
+  "And ten dollars a month? The average two-bedroom is now about nineteen hundred.",
+  "Is it easy to find a home in Calgary now, yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ },
+ "_note": "voiced as 9 lines; line 4 (tenfold) was cut after voicing for length, not re-voiced"
+}

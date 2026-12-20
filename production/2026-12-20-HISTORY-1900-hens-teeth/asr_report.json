@@ -1,0 +1,376 @@
+{
+ "summary": {
+  "v": {
+   "lines": 9,
+   "check": [
+    3,
+    7
+   ],
+   "pauses_closed": [
+    5,
+    6,
+    7
+   ],
+   "mean_acc": 0.964
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen hundred, Calgary had almost no empty houses.",
+    "said": "On this day in nineteen hundred, Calgary had almost no empty houses.",
+    "heard": "On this day in 1900, Calgary had almost no empty houses.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.949,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Weekly Herald said they were scarcer than hen's teeth.",
+    "said": "The Weekly Herald said they were scarcer than hen's teeth.",
+    "heard": "The Weekly Herald said they were scarcer than hen's teeth.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.307,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A hundred and twenty-six years ago today, it said people arrived nearly every day, and generally searched in vain.",
+    "said": "A hundred and twenty-six years ago today, it said people arrived nearly every day, and generally searched in vain.",
+    "heard": "126 years ago today, it said people arrived nearly every day and generally searched in vain.",
+    "acc": 0.95,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.95
+     }
+    ],
+    "dur": 7.979,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Its tip? Build eight hundred dollar cottages, and rent them at ten dollars a month.",
+    "said": "Its tip? Build eight hundred dollar cottages, and rent them at ten dollars a month.",
+    "heard": "Its tip, build $800 cottages and rent them at $10 a month.",
+    "acc": 0.867,
+    "mismatches": [
+     "dollar->(missing)",
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.867
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.867
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.867
+     }
+    ],
+    "dur": 6.267,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "From nineteen oh one to nineteen eleven, the city grew about tenfold.",
+    "said": "From nineteen oh one to nineteen eleven, the city grew about tenfold.",
+    "heard": "From 1901 to 1911, the city grew about tenfold.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.949,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Now the twist. This month, a national report gave Calgary the highest rental vacancy rate of Canada's big cities.",
+    "said": "Now the twist. This month, a national report gave Calgary the highest rental vacancy rate of Canada's big cities.",
+    "heard": "Now the twist. This month, a national report gave Calgary the highest rental vacancy rate of Canada's big cities.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.251,
+    "input_lufs": -23.2,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "the",
+      "at": 4.54,
+      "was": 0.25,
+      "words": [
+       [
+        "calgary",
+        3.9,
+        4.42
+       ],
+       [
+        "the",
+        4.42,
+        4.9
+       ],
+       [
+        "highest",
+        4.9,
+        5.38
+       ],
+       [
+        "rental",
+        5.38,
+        6.06
+       ]
+      ]
+     },
+     {
+      "after": "highest",
+      "before": "rental",
+      "at": 5.49,
+      "was": 0.26,
+      "words": [
+       [
+        "highest",
+        4.9,
+        5.38
+       ],
+       [
+        "rental",
+        5.38,
+        6.06
+       ],
+       [
+        "vacancy",
+        6.06,
+        6.64
+       ],
+       [
+        "rate",
+        6.64,
+        7.0
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "About one in fifteen rental apartments was vacant.",
+    "said": "About one in fifteen rental apartments was vacant.",
+    "heard": "About 1 in 15 rental apartments was vacant.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.723,
+    "input_lufs": -23.0,
+    "flow_fixed": [
+     {
+      "after": "one",
+      "before": "in",
+      "at": 0.87,
+      "was": 0.22,
+      "words": [
+       [
+        "one",
+        0.36,
+        0.82
+       ],
+       [
+        "in",
+        0.82,
+        1.2
+       ],
+       [
+        "fifteen",
+        1.2,
+        1.74
+       ],
+       [
+        "rental",
+        1.74,
+        2.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "And ten dollars a month? The average two-bedroom is now about nineteen hundred.",
+    "said": "And ten dollars a month? The average two-bedroom is now about nineteen hundred.",
+    "heard": "and $10 a month. The average two-bedroom is now about $1,900.",
+    "acc": 0.857,
+    "mismatches": [
+     "dollars->(missing)",
+     "nineteen->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.857
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.857
+     }
+    ],
+    "dur": 5.804,
+    "input_lufs": -23.0,
+    "flow_fixed": [
+     {
+      "after": "bedroom",
+      "before": "is",
+      "at": 3.66,
+      "was": 0.32,
+      "words": [
+       [
+        "bedroom",
+        3.14,
+        3.48
+       ],
+       [
+        "is",
+        3.48,
+        4.08
+       ],
+       [
+        "now",
+        4.08,
+        4.46
+       ],
+       [
+        "about",
+        4.46,
+        5.0
+       ]
+      ]
+     },
+     {
+      "after": "now",
+      "before": "about",
+      "at": 4.52,
+      "was": 0.22,
+      "words": [
+       [
+        "now",
+        4.08,
+        4.46
+       ],
+       [
+        "about",
+        4.46,
+        5.0
+       ],
+       [
+        "one",
+        5.0,
+        5.22
+       ],
+       [
+        "nine",
+        5.22,
+        5.66
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 8,
+    "text": "Is it easy to find a home in Calgary now, yes or no?",
+    "said": "Is it easy to find a home in Calgary now, yes or no?",
+    "heard": "Is it easy to find a home in Calgary now? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.032,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

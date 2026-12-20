@@ -156,6 +156,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook + Instagram reels at 11:00 (scheduled, not published yet)
 - [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook: [reel](https://facebook.com/reel/29551724181145933) · Instagram: [reel](https://www.instagram.com/reel/DhI1XFGJxaH/)
 - [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · Facebook: [reel](https://facebook.com/reel/1511858507755231) · Instagram: [reel](https://www.instagram.com/reel/DhGQ0USA5r0/)
 - [ ] 2026-12-17 · On this day in Calgary, 1903: a phone line to Edmonton was expected "by the end of next week" · Facebook: [reel](https://facebook.com/reel/1185893527240382) · Instagram: [reel](https://www.instagram.com/reel/DhDrorahewe/)
