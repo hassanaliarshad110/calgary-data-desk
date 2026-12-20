@@ -15442,5 +15442,72 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment",
+  "title": "Snowfall warning for Calgary: 20 to 30 cm expected by Tuesday morning",
+  "status": "done",
+  "checked_at": "2026-12-20 10:41 check",
+  "trigger": "ECCC snowfall warning in effect for the City of Calgary (update 16:34:48Z) (PLAYBOOK s9)",
+  "evidence": "production/2026-12-20-MOMENT-snowfall-warning/",
+  "central_figure": "20 to 30 cm forecast by Tuesday morning; 0.0 cm measured at the airport Dec 1-19 (preliminary); 20 cm+ over three straight December days in only 3 of 100 Decembers 1926-2025 (1927 27.7, 1975 22.3, 2020 27.2; next 1972 19.9)",
+  "not_claimed": "not a record; the amount is a forecast; the rank covers storms inside December only (two month-crossing storms also reached 20 cm)",
+  "other_checks": {
+   "temp": "-2.6 to -11.0 C so far: not top/bottom 5",
+   "gust": "under 80 km/h",
+   "traffic_incidents_today_so_far": "4 by the 10:43 fetch (daily median 22, top-1% 58, max 110): not rare",
+   "news": "nothing else rare confirmed"
+  },
+  "sources": [
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html (stations 2205, 50430; daily, 1926-2026)",
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261220/CYYC/",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ],
+  "length_s": 29.5,
+  "video_path": "studio-videos/2026-12-20-MOMENT-snowfall-warning/snowfall-warning-dec20.mp4",
+  "thumbnail": "studio-videos/2026-12-20-MOMENT-snowfall-warning/snowfall-warning-dec20-thumb.jpg",
+  "identity": "Data Explainer lead (drone in snow, snowbank on a ruler, day tiles, one bar per December, closer)",
+  "narration_qc": {
+   "voice": "af_heart",
+   "mean_acc": 1.0,
+   "check": [],
+   "pauses_closed": [
+    3
+   ],
+   "note": "not heard by a person"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "contact sheet checked; 1080x1920 h264; -14.6 LUFS; 9.8 MB; no end card"
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "file": "audits/2026-12-20-MOMENT.md",
+   "note": "auditors could not open the live ECCC pages; checked raw saved downloads"
+  },
+  "pre_post_recheck": "about 11:10: warning unchanged (20 to 30 cm)",
+  "package": "packages/2026-12-20-MOMENT-snowfall-warning.md",
+  "site": "agent.py published fact added on main (commit 0d5fa19); no video card (PLAYBOOK s0/s9, Hassan Nov 25)",
+  "posted": [
+   {
+    "metricool_id": 477250172,
+    "uuid": "7667211027927941932",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7667211027927941932",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-20T12:15:00 America/Edmonton",
+    "thumbnail": "set (accepted)",
+    "status": "PENDING"
+   }
+  ]
  }
 ]
