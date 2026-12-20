@@ -80,7 +80,18 @@
    "id": "2026-12-20-snowfall-warning-for-calgary-20-to-30-cm-expected-by-tuesday-morning",
    "date": "2026-12-20",
    "published_at": "2026-12-20T23:41:45Z",
-   "words": 431
+   "words": 431,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Snowy_street_in_Calgary_20100211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Snowy_street_in_Calgary_20100211.jpg",
+    "credit": "Jesse Yardley",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Snowy street in Calgary 20100211",
+    "query": "Calgary snow street winter",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary snow street winter"
   },
   {
    "title": "Swimmers turn out for Inglewood pool as council funding runs through 2027",
@@ -120,7 +131,18 @@
    "id": "2026-12-20-swimmers-turn-out-for-inglewood-pool-as-council-funding-runs-through-2",
    "date": "2026-12-20",
    "published_at": "2026-12-20T23:41:45Z",
-   "words": 295
+   "words": 295,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "indoor swimming pool Calgary"
   },
   {
    "title": "Holiday shoppers crowd Calgary stores in the final days before Christmas",
@@ -161,7 +183,18 @@
    "id": "2026-12-20-holiday-shoppers-crowd-calgary-stores-in-the-final-days-before-christm",
    "date": "2026-12-20",
    "published_at": "2026-12-20T23:41:45Z",
-   "words": 202
+   "words": 202,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "shopping mall Christmas Calgary"
   }
  ]
 }
