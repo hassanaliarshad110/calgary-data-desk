@@ -15113,8 +15113,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-20T10:00 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/lxgUXoelTBU"
+    },
+    "confirmed_by": "2026-12-20 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 476116310,
@@ -15324,9 +15328,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-19T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2115792395798766"
+    },
+    "confirmed_by": "2026-12-20 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 476450590,
@@ -15337,9 +15345,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-19T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhJnu6ms3bd/",
+     "youtube": "https://www.youtube.com/shorts/SaNClQ5JEP4"
+    },
+    "confirmed_by": "2026-12-20 PM run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -15428,7 +15441,7 @@
    "asr": "mean 0.964 over the 9 voiced lines; lines 3 and 7 flagged only because the recogniser wrote $800, $10 and $1,900 as figures; pauses_closed lines 5, 6, 7 (checked on the waveform: gaps only at punctuation; not heard by a person)",
    "scores": "all 2 except sound 1 (no human listen) and hook type size 1"
   },
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-20T11:00",
   "schedule_note": "11:00 slot as planned (other Calgary Insight post today so far: 10:00 YouTube)",
   "posted": [
@@ -15441,9 +15454,14 @@
      "facebook"
     ],
     "publish_at": "2026-12-20T11:00",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2391340501682077",
+     "instagram": "https://www.instagram.com/reel/DhLZfjHifCU/"
+    },
+    "confirmed_by": "2026-12-20 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -15510,7 +15528,13 @@
     ],
     "publish_at": "2026-12-20T12:15:00 America/Edmonton",
     "thumbnail": "set (accepted)",
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1797203501350643",
+     "instagram": "https://www.instagram.com/reel/DhLhoxMN0as/",
+     "youtube": "https://www.youtube.com/shorts/tk0C8RwcQ-E"
+    },
+    "confirmed_by": "2026-12-20 PM run (getScheduledPosts)"
    }
   ]
  },

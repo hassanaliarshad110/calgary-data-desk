@@ -43,7 +43,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-13 · This Road Around Calgary Took a Lifetime to Close (Stoney Trail) · Facebook: [reel](https://facebook.com/reel/1718773856584206) · Instagram: [reel](https://www.instagram.com/reel/Dg5h71YTVcG/) · YouTube Short: ERROR at 12:30 (invalid or empty video title, Metricool 466463420) · YouTube film: [film](https://www.youtube.com/watch?v=S1Ls28J8QvQ)
 - [ ] 2026-12-15 · The Saddledome's Last Winter · YouTube: [Short](https://www.youtube.com/shorts/VZ3I1_8h6U4) / [film](https://www.youtube.com/watch?v=UR6dl9tPaGk) · Facebook: [reel](https://facebook.com/reel/1137014545610588) · Instagram: [reel](https://www.instagram.com/reel/Dg-rg-MsQQC/)
 - [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
-- [ ] 2026-12-19 · This Bridge Wasn't Allowed to Stand in the River (Peace Bridge) · YouTube: Short (scheduled Dec 20 10:00, not published yet) / [film](https://www.youtube.com/watch?v=P4rp6mXHdA0) · Facebook: [reel](https://facebook.com/reel/1205103035422340) · Instagram: [reel](https://www.instagram.com/reel/DhI-sogB8B-/)
+- [ ] 2026-12-19 · This Bridge Wasn't Allowed to Stand in the River (Peace Bridge) · YouTube: [Short](https://www.youtube.com/shorts/lxgUXoelTBU) / [film](https://www.youtube.com/watch?v=P4rp6mXHdA0) · Facebook: [reel](https://facebook.com/reel/1205103035422340) · Instagram: [reel](https://www.instagram.com/reel/DhI-sogB8B-/)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 
 ## Calgary Fun Facts
@@ -63,7 +63,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-13 · Why Is It Called Mount Royal? Calgary's "American Hill" · (scheduled, not published yet: Facebook Reel 2026-12-13 20:45, Metricool 466864430; Instagram Reel + YouTube Short 2026-12-13 20:45, Metricool 466864448)
 - [ ] 2026-12-14 · Weaselhead Flats: Calgary's Only River Delta Started With a Dam · YouTube: [Short](https://www.youtube.com/shorts/BtQrSp4krq8) · Facebook: [reel](https://facebook.com/reel/2196591337622662) · Instagram: [reel](https://www.instagram.com/reel/Dg8_Iy0Becg/)
 - [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · YouTube: [Short](https://www.youtube.com/shorts/exR4zTpkpbQ) · Facebook: [reel](https://facebook.com/reel/1698447345352555) · Instagram: [reel](https://www.instagram.com/reel/DhEeLHeogf5/)
-- [ ] 2026-12-19 · Mount Royal University's Campus Was Once a Wartime Airfield · YouTube Short + Facebook reel + Instagram reel at 18:30 (scheduled, not published yet)
+- [ ] 2026-12-19 · Mount Royal University's Campus Was Once a Wartime Airfield · YouTube: [Short](https://www.youtube.com/shorts/SaNClQ5JEP4) · Facebook: [reel](https://facebook.com/reel/2115792395798766) · Instagram: [reel](https://www.instagram.com/reel/DhJnu6ms3bd/)
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
@@ -137,7 +137,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-14 · Almost fourteen degrees in mid-November: tied 5th since 1926 · YouTube: [Short](https://www.youtube.com/shorts/FkGbc05uwnM) · Facebook: [reel](https://facebook.com/reel/1706620387772145)
 - [ ] 2026-11-17 · Fourteen degrees on Sunday, a snowfall warning today · YouTube: [Short](https://www.youtube.com/shorts/iTd5hr4UyA4) · Facebook: [reel](https://facebook.com/reel/1954397502202468)
 - [ ] 2026-12-06 · Calgary airport jumped 15.6°C by 9 a.m.: a chinook · Instagram: [reel](https://www.instagram.com/reel/DgndPDdB--D/) · Facebook: [reel](https://facebook.com/reel/2151695095465365) · YouTube: [Short](https://www.youtube.com/shorts/XpjqpLF8SYA)
-- [ ] 2026-12-20 · Snowfall warning: 20 to 30 cm expected by Tuesday morning · (scheduled 12:15, not published yet)
+- [ ] 2026-12-20 · Snowfall warning: 20 to 30 cm expected by Tuesday morning · YouTube: [Short](https://www.youtube.com/shorts/tk0C8RwcQ-E) · Facebook: [reel](https://facebook.com/reel/1797203501350643) · Instagram: [reel](https://www.instagram.com/reel/DhLhoxMN0as/)
 
 ## Not in a series (your call)
 
@@ -157,7 +157,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook + Instagram reels at 11:00 (scheduled, not published yet)
+- [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook: [reel](https://facebook.com/reel/2391340501682077) · Instagram: [reel](https://www.instagram.com/reel/DhLZfjHifCU/)
 - [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook: [reel](https://facebook.com/reel/29551724181145933) · Instagram: [reel](https://www.instagram.com/reel/DhI1XFGJxaH/)
 - [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · Facebook: [reel](https://facebook.com/reel/1511858507755231) · Instagram: [reel](https://www.instagram.com/reel/DhGQ0USA5r0/)
 - [ ] 2026-12-17 · On this day in Calgary, 1903: a phone line to Edmonton was expected "by the end of next week" · Facebook: [reel](https://facebook.com/reel/1185893527240382) · Instagram: [reel](https://www.instagram.com/reel/DhDrorahewe/)
