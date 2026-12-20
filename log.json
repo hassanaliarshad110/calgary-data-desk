@@ -15629,5 +15629,80 @@
   ],
   "instagram_skip_rate": null,
   "instagram_shares": null
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "A brick factory once stood in this Calgary park (Brickburn, Edworthy Park)",
+  "topic_used": "Brickburn: the Calgary Pressed Brick and Sandstone Company's brick plant stood in what is now Edworthy Park; it was part of the village of Brickburn (post office, church, rail siding/stop); about 80,000 bricks a day at its peak; closed in the Great Depression; small brick piles still visible in the park; City bought the land in 1962 (RETRO / City plaque)",
+  "changed_from_calendar": null,
+  "topic_test": "7b: twist (a riverside park was an industrial brickworks with its own village), one-sentence hook, no Edworthy/Brickburn/brick topic Dec 13-27 (Edworthy firs Nov 26; Sandstone City Dec 29), fits the day. 0d Facebook test PASS (known park + one surprise; 'what it used to be' sibling).",
+  "central_figure": "about 80,000 bricks a day at its peak",
+  "sources": [
+   "https://albertashistoricplaces.com/2025/11/26/layers-of-history-in-edworthy-park-the-university-of-calgarys-2025-field-school-and-public-archaeology-program",
+   "https://albertashistoricplaces.com/tag/edworthy-park/",
+   "https://www.waymarking.com/waymarks/wmDE80_Brickburn_Calgary_Alberta",
+   "https://dailyhive.com/calgary/calgary-edworthy-park-history",
+   "https://everydaytourist.ca/calgary-visitor-information/calgary-had-a-brick-foundary",
+   "https://en.wikipedia.org/wiki/Edworthy_Park"
+  ],
+  "cut_from_research": "Brickburn bricks in Mewata Armoury (Wikipedia says its bricks came from Redcliff and Montgomery factories: sources disagree); founding and closing years (sources differ: 1895/1905, 1931/1932)",
+  "length_s": 19.7,
+  "video_path": "studio-videos/2026-12-20-PM/brickburn.mp4",
+  "thumbnail": "studio-videos/2026-12-20-PM/brickburn-thumb.jpg",
+  "package": "packages/2026-12-20-PM-brickburn.md",
+  "production": "production/2026-12-20-PM/",
+  "identity": "Data Explainer lead (kinetic hook, counter slam, stamps) + Civic real map (Edworthy Park from the geo pack, Brickburn pin approx.) + Storyteller drawn plates (one camera: brickworks, village and train, then a before/after wipe to today's winter park with the brick pile)",
+  "link": "https://calgaryinsight.ca/visit/river/?utm_source=facebook&utm_medium=social&utm_campaign=brickburn",
+  "link_check": "curl from the run: HTTP 200, title 'River & pathways: a visitor's guide · Calgary Insight', lists Edworthy Park",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.982,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": []
+  },
+  "qc": {
+   "stills": "pass (1 fix: CHURCH chip moved out of the right margin)",
+   "final": "pass",
+   "scores": "no 0; see package QC table",
+   "loudness_lufs": -14.7
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 477669029,
+    "uuid": "-1102062442022156812",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1102062442022156812",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-20T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 477669042,
+    "uuid": "-4760510512500489749",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4760510512500489749",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-20T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ]
  }
 ]

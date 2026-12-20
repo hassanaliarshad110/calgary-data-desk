@@ -1,0 +1,128 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.982
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "A brick factory once stood in this Calgary park.",
+    "said": "A brick factory once stood in this Calgary park.",
+    "heard": "A brick factory once stood in this Calgary park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.517,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The factory was part of Brickburn: a village with a post office, a church and its own rail stop.",
+    "said": "The factory was part of Brickburn: a village with a post office, a church and its own rail stop.",
+    "heard": "The factory was part of Brickburn, a village with a post office, a church and its own rail stop.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.568,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "At its peak, it made about eighty thousand bricks a day.",
+    "said": "At its peak, it made about eighty thousand bricks a day.",
+    "heard": "At its peak, it made about 80,000 bricks a day.",
+    "acc": 0.909,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 2.88,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It closed in the Great Depression, but old brick piles are still in the park.",
+    "said": "It closed in the Great Depression, but old brick piles are still in the park.",
+    "heard": "It closed in the Great Depression, but old brick piles are still in the park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.053,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know this? Yes or no?",
+    "said": "Did you know this? Yes or no?",
+    "heard": "Did you know this? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.469,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

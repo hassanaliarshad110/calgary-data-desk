@@ -65,6 +65,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-17 · Where Does the Name Marda Loop Come From? Two People and a Streetcar · YouTube: [Short](https://www.youtube.com/shorts/exR4zTpkpbQ) · Facebook: [reel](https://facebook.com/reel/1698447345352555) · Instagram: [reel](https://www.instagram.com/reel/DhEeLHeogf5/)
 - [ ] 2026-12-19 · Mount Royal University's Campus Was Once a Wartime Airfield · YouTube: [Short](https://www.youtube.com/shorts/SaNClQ5JEP4) · Facebook: [reel](https://facebook.com/reel/2115792395798766) · Instagram: [reel](https://www.instagram.com/reel/DhJnu6ms3bd/)
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
+- [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube Short + Facebook reel + Instagram reel at 18:30 (scheduled, not published yet)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
