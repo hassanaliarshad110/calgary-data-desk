@@ -1,24 +1,14 @@
-import sys,os,json,re,time,urllib.request,urllib.parse
-from concurrent.futures import ThreadPoolExecutor
-out=sys.argv[1]; os.makedirs(out+'/txt',exist_ok=True)
+import sys,os,time,urllib.request
+out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 UA={'User-Agent':'CalgaryInsight-OnThisDay/1.0'}
-def get(u,n=4):
+def get(u,n=5):
+    err=b''
     for i in range(n):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=90).read()
-        except Exception as e: err=e; time.sleep(3*(i+1))
-    return ('ERR '+repr(err)).encode()
-items=[];errs=[]
-for y in range(1900,1970):
-    q=f'date:{y}-12-20 AND mediatype:texts'
-    u='https://archive.org/advancedsearch.php?'+urllib.parse.urlencode([('q',q),('fl[]','identifier'),('fl[]','title'),('fl[]','date'),('rows','300'),('output','json')])
-    b=get(u)
-    try:
-        for d in json.loads(b)['response']['docs']: items.append({'y':y,**d})
-    except Exception as e: errs.append([y,b[:200].decode('utf8','ignore')])
-news=[d for d in items if re.match(r'^[A-Z0-9]{2,5}_\d{8,12}$',d['identifier'])]
-json.dump({'news':news,'other':[d for d in items if d not in news],'errs':errs},open(out+'/items.json','w'),indent=0)
-def f(d):
-    i=d['identifier']; b=get(f'https://archive.org/download/{i}/{i}_djvu.txt'); open(f'{out}/txt/{i}.txt','wb').write(b); return i,len(b)
-with ThreadPoolExecutor(6) as ex: r=list(ex.map(f,news))
-json.dump(r,open(out+'/fetched.json','w'))
-print(len(items),len(news),errs)
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=180).read()
+        except Exception as e: err=('ERR '+repr(e)).encode(); time.sleep(4*(i+1))
+    return err
+I='CAH_1900122001'
+L={f'n{k}.jpg':f'https://archive.org/download/{I}/page/n{k}.jpg' for k in range(0,8)}
+L.update({'meta.json':f'https://archive.org/metadata/{I}','djvu.xml':f'https://archive.org/download/{I}/{I}_djvu.xml'})
+for n,u in L.items():
+    b=get(u); open(f'{out}/{n}','wb').write(b); print(n,len(b),b[:80] if len(b)<500 else '')
