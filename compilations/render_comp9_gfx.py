@@ -1,6 +1,6 @@
 """Render the danger-first compilation graphics (comp9.html / comp9.js) with Playwright.
 Usage: python3 render_comp9_gfx.py <outdir> '<json {"n":9,"hook":"BANDAR KHATRE MEIN!","eps":[5,6,...]}>'
-optional "cells":["bandar","pilla","cat","bees"] picks the 4 thumbnail animals (bandar|gaay|cat|chidiya|pilla|bees)
+optional "cells":["bandar","pilla","cat","bees"] picks the 4 thumbnail animals (bandar|gaay|cat|chidiya|pilla|bees|bakri)
 -> thumb_16x9.png/.jpg (1280x720), hook.png (1920x1080, transparent), badge.png + badge_s.png (75%), ep<N>.png (transparent)"""
 import os, sys, json, threading, functools, http.server, socketserver
 from playwright.sync_api import sync_playwright

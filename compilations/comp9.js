@@ -17,6 +17,7 @@ const CELL = {
   cat: (x, y) => cat({ x, y: y + 100, s: 1.25, pose: 'sit', flip: -1, meow: 1, wide: 1, t: .3 }),
   chidiya: (x, y) => chidiya({ x, y: y + 75, s: 2.0, pose: 'stand', pant: 1, t: .05, rot: -10 }),
   pilla: (x, y) => pilla({ x: x - 8, y: y + 80, s: .88, t: .2, shiver: 0, flip: -1, wag: 1 }),
+  bakri: (x, y) => bakri({ x: x - 22, y: y + 92, s: .5, flip: 1, t: .12, pose: 'run', copy: 1 }), // Chameli (ep19_props.js)
   bees: (x, y) => { let g = compHive(x - 10, y - 95, .62); for (let i = 0; i < 9; i++) { const a = hs(i + 3) * 6.28, r = 70 + 40 * hs(i * 3 + 4); g += compBee(x + Math.cos(a) * r * 1.2, y + 10 + Math.sin(a) * r * .9, 1.15, i, hs(i + 4) > .5 ? 10 : 170); } return g; },
 };
 const COMP9 = {

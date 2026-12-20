@@ -1,0 +1,15 @@
+{
+ "gfx": "/home/claude/work/gfx",
+ "cold": {"src": "/home/claude/susu/episodes/ep5/susuman_ep5_16x9.mp4", "start": 57.4, "end": 66.4},
+ "eps": [
+  {"ep": 5, "src": "/home/claude/susu/episodes/ep5/susuman_ep5_16x9.mp4", "start": 16.43, "end": 107.09, "chapter": "Bandar ne Dadi ka chashma churaya!"},
+  {"ep": 19, "src": "/home/claude/media/ep19/susuman_ep19_16x9.mp4", "start": 0.0, "end": 117.3, "vend": 117.25, "chapter": "Bakri homework ki copy le gayi, thela ludhka!"},
+  {"ep": 6, "src": "/home/claude/susu/episodes/ep6/susuman_ep6_16x9.mp4", "start": 36.3, "end": 110.41, "vend": 110.28, "chapter": "Mele mein nanhi Pari kho gayi!"},
+  {"ep": 10, "src": "/home/claude/media/ep10/susuman_ep10_16x9.mp4", "start": 0.0, "end": 105.6, "vend": 105.3, "chapter": "School van apne aap chal padi!"},
+  {"ep": 16, "src": "/home/claude/media/ep16/susuman_ep16_16x9.mp4", "start": 0.0, "end": 101.35, "chapter": "Kashti beh gayi, Basim akela!"},
+  {"ep": 17, "src": "/home/claude/media/ep17/susuman_ep17_16x9.mp4", "start": 0.0, "end": 94.8, "chapter": "Munni gubbaron ke saath udd gayi!"},
+  {"ep": 11, "src": "/home/claude/media/ep11/susuman_ep11_16x9.mp4", "start": 0.0, "end": 94.75, "vend": 94.7, "chapter": "Golu pilla platform par akela!"},
+  {"ep": 1, "src": "/home/claude/susu/episodes/ep1/susuman_ep1_16x9_true.mp4", "start": 45.4, "end": 104.39, "vend": 104.065, "chapter": "Mano billi ped par phas gayi!"},
+  {"ep": 21, "src": "/home/claude/media/ep21/susuman_ep21_16x9.mp4", "start": 0.0, "end": null, "chapter": "Lift ruk gayi, andar Dadi aur Basim!"}
+ ]
+}

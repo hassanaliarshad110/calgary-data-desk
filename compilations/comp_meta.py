@@ -19,12 +19,16 @@ EP = {1: ('Mano Billi Ko Bachao', '-70Gg8PqdOM', 'Ped par khud mat chadhna, bado
       15: ('Rona Mana Hai!', 'pxmnCyIyMDc', 'Bijli ke taar mein phansi patang kabhi khud mat utaaro, seedha badon ko batao'),
       16: ('Kinaare Ki Kashti', 'j4qCPWHf-Ys', 'Paani ke paas hamesha badon ke saath raho'),
       17: ('Gubbare Wali Udaan', '2QK34wK3qfY', 'Gubbare ki dori kabhi haath par mat lapeto'),
-      18: ('Baba Ki Selfie', '1Y3jcJTF0ew', 'Selfie ke liye kabhi kinaare par mat jao')}
+      18: ('Baba Ki Selfie', '1Y3jcJTF0ew', 'Selfie ke liye kabhi kinaare par mat jao'),
+      19: ('Bakri Le Gayi Copy', '4pPrSamGkxg', 'Janwaron ko pyaar se sambhalo, aur apni cheezein sambhal ke rakho'),
+      20: ('Dhund Mein Cycle', '6I1hwSO7pis', 'Dhund mein chamakne wale kapde pehno, aur dheere chalo'),
+      21: ('Lift Mein Phanse', '4MtL1_HBoiM', 'Lift mein phanso to ghanti dabao, ghabrao mat')}
 # one short danger phrase per episode for the description's 2nd line (episodes in chapter order)
 HOOK = {1: 'Mano billi ped par', 2: 'Moti pilla naale ki taraf', 3: 'kabootar manjhe mein', 4: 'kulfi ka thela dhalaan par', 5: 'Bandar Mama bijli ke khambe par',
         6: 'nanhi Pari mele mein gum', 7: 'injection ka dar', 8: 'gaay ne poora shehar rok diya', 9: 'chidiya garmi mein giri', 10: 'school van apne aap chal padi',
         11: 'Golu pilla patri par', 12: 'Basim toot-te pipe par', 13: 'Dadi toote jangle par', 14: 'madhumakhiyon ne Dada Abu ko ghera', 15: 'Basim bijli ke khambe par',
-        16: 'Basim ki kashti jharne ki taraf', 17: 'Munni gubbaron ke saath hawa mein', 18: 'Baba chhat ke kinaare par'}
+        16: 'Basim ki kashti jharne ki taraf', 17: 'Munni gubbaron ke saath hawa mein', 18: 'Baba chhat ke kinaare par',
+        19: 'bakri homework ki copy le gayi', 20: 'dhund mein khula gaddha', 21: 'Dadi aur Basim lift mein phanse'}
 def ts(s): s = int(s); return f'{s // 60}:{s % 60:02d}'
 n = len(ch['chapters'])
 d = ["Mama ko nahi pata… Qasim hi hai SUUU-SUUU-MAN! 🤫🦸‍♂️",
@@ -34,7 +38,7 @@ d += [f"{ts(c['start'])} {c['chapter']} (Ep {c['ep']})" for c in ch['chapters']]
 d += ["", "▶️ Har episode alag se dekhein:"]
 d += [f"Ep {e} – {EP[e][0]}: https://www.youtube.com/watch?v={EP[e][1]}" for e in sorted(c['ep'] for c in ch['chapters'])]
 d += ["", "📚 Seekh: " + " • ".join(EP[c['ep']][2] for c in ch['chapters']) + " 🙏", "",
-      "👪 Characters: Qasim (Susuman), Mama, Baba, Sakina Baaji, Dadi, Dada Abu, Basim, Zahra Miss, Latifa Baaji, Officer Gill, Dharmender, Ammar, Kulfi Chacha, Bunty, Guddu, Pari, Noor, Driver Chacha, Bandar Mama, Lali gaay + Chhotu, Mano billi, Moti pilla, Golu pilla, Munni, Kabootar, Chidiya",
+      "👪 Characters: Qasim (Susuman), Mama, Baba, Sakina Baaji, Dadi, Dada Abu, Basim, Zahra Miss, Latifa Baaji, Officer Gill, Dharmender, Ammar, Kulfi Chacha, Bunty, Guddu, Pari, Noor, Driver Chacha, Bandar Mama, Lali gaay + Chhotu, Mano billi, Moti pilla, Golu pilla, Munni, Chameli bakri, Kabootar, Chidiya",
       "🔔 LIKE aur SUBSCRIBE karo: https://www.youtube.com/channel/UCcRe0XnHPTeqmZeCMGOW0VQ?sub_confirmation=1", "",
       "Susuman | सुसुमैन | سوسومین — Hindi Urdu cartoon for kids", "",
       "#susuman #hindicartoon #urducartoon"]
