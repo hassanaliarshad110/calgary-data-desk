@@ -15339,5 +15339,32 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 19 (19:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-19 19:41 check; data fetched ~01:53 UTC Dec 20",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 07Z Dec 19 to 01Z Dec 20): high 3.0 C, low -5.6 C; -1.8 C at 01Z (7 p.m.). Top-5 high needs >= 11.6, bottom-5 low needs <= -29.4 (thresholds from the 10:41 history pull)",
+   "chinook_ge_15": false,
+   "gust": "max reported 32.4 km/h (most hours carry no gust value); METAR peak G18KT: < 80",
+   "snow": "pcpn_amt_pst6hrs 0.0 at 12Z, 18Z and 00Z",
+   "alerts": "City of Calgary: still the special weather STATEMENT issued 21:26Z (snow Sunday evening to Monday night, 15 to 25 cm by Tuesday morning); no warning",
+   "traffic_incidents_today_so_far": "11 since local midnight at fetch time (start_dt_utc converted to America/Edmonton); last 365 full days: max 110, top-1% threshold 58, median 21; same-time-of-day rank 310 of 366. Data feed back after the 16:41 outage (503). Ordinary.",
+   "news": "CTV: gas under $1 a litre, 'lowest of 2026'; its text says it happened Friday (Dec 18), no official figure or second independent report read, so not a Dec 19 moment. Possible lead for a Right Now slot."
+  },
+  "next_check": "Dec 20 10:41: if the snow statement becomes a snowfall warning for Calgary it meets section 9",
+  "verdict": "nothing qualified; no moment posted",
+  "evidence": "production/2026-12-19-MOMENT-watch/check-1941/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261219/CYYC/",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://www.ctvnews.ca/calgary/article/happy-holidays-calgary-gas-prices-plunge-below-1-across-city/"
+  ]
  }
 ]
