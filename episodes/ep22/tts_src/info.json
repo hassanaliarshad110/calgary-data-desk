@@ -1,0 +1,152 @@
+{
+ "kokoro": {
+  "q0": {
+   "dur": 2.24,
+   "ph": "bˈaːɟi! ˈʊsmˌẽː tˈoː həmˌaːɾaː ɾˈaːz lˈɪkʰaː hɛː!"
+  },
+  "k1": {
+   "dur": 2.304,
+   "ph": "mˈaːmaː nˈeː pˈʌr.h lˈɪjaː tˈoː sˈʌb xˈʌtmə!"
+  },
+  "da1": {
+   "dur": 2.432,
+   "ph": "hɛ̃? ˌʌxbˈaːɾ mẽː jeː kˈɛːsi xˈʌbəɾ hɛː?"
+  },
+  "da2": {
+   "dur": 1.771,
+   "ph": "mˌeːɾaː cˈʌʃmaː kˈʌhã hɛː?"
+  },
+  "b1": {
+   "dur": 1.152,
+   "ph": "mɛ̃ pˈʌkər.taː hũ!"
+  },
+  "k2": {
+   "dur": 2.603,
+   "ph": "maːmˈaːː... mˌeːɾi ˈaːnkʰ mẽː mˈɪʈʈi cˈʌli ɡəˈiːː..."
+  },
+  "b2": {
+   "dur": 2.133,
+   "ph": "bˈʌs... pˈeːɟ hˈaːtʰ ˈaːneː ʋˈaːlaː hɛː!"
+  },
+  "q1": {
+   "dur": 2.005,
+   "ph": "bˈaːsɪm! bˈoːɾɖ keː nˈiːceː seː hˈʌʈoː!"
+  },
+  "q2": {
+   "dur": 1.621,
+   "ph": "pˈʌkər. lˈɪjaː! bˈaːsɪm, bʰˈaːɡoː!"
+  },
+  "b3": {
+   "dur": 1.536,
+   "ph": "mˌeːɾaː pˈɛːɾ pʰˈʌns ɡˈʌjaː!"
+  },
+  "k3": {
+   "dur": 2.091,
+   "ph": "pˈeːɟ mˈaːmaː keː pˈaːs ɟˈaː ɾˌəhaː hɛː!"
+  },
+  "q3": {
+   "dur": 1.941,
+   "ph": "pˈʌhəlˌeː bˈaːsɪm... ɾˈaːz bˈaːd mˈẽː!"
+  },
+  "k4": {
+   "dur": 2.283,
+   "ph": "mˈaːmaː, ʋoː mˌeːɾi ɖˈaːjɾˌi kaː pˈeːɟ tʰaː..."
+  },
+  "k5": {
+   "dur": 2.859,
+   "ph": "hˈã! lˈɪkʰaː tʰaː... qˈaːsɪm mˌeːɾi ʈˈɔfi kʰˈaː ɡˈʌjaː!"
+  },
+  "b4": {
+   "dur": 2.24,
+   "ph": "bˈaːbaː kaː ʈˈɪfɪn ˈupəɾ ˈʊr. ɡˈʌjaː!"
+  }
+ },
+ "edge": {
+  "a0": "ok0",
+  "z1": "ok0",
+  "l1": "ok0",
+  "a2": "ok0",
+  "a4": "ok0",
+  "l2": "ok0",
+  "bb1": "ok0",
+  "am1": "ok0",
+  "a6": "ok0",
+  "a7": "ok0",
+  "a8": "ok0",
+  "am2": "ok0",
+  "z2": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "a0": {
+   "en": "Hey, whose paper is this?",
+   "ur": "ارے یہ کس کا کاغذ علیفہ رہا ہے",
+   "hi": "औरे, ये किसका कागाज अलिखार रहा है?"
+  },
+  "z1": {
+   "en": "Kasim Barabal Su",
+   "ur": "کاسم برابل سو",
+   "hi": "कासिम बराबल सु"
+  },
+  "l1": {
+   "en": "Basim, look up. The boat is moving.",
+   "ur": "باسم اوپر دیکھو بوڑھ حل رہا ہے",
+   "hi": "बासिम उपर देखो, बोड हल रहा है"
+  },
+  "a2": {
+   "en": "Wait, let me see that paper first.",
+   "ur": "رکھو پہلے میں وہ کاغز دیکھتی ہوں",
+   "hi": "रुको! पहले में वो कागस देखती हूँ"
+  },
+  "a4": {
+   "en": "Acha acha rumat. Udhar dikhaw.",
+   "ur": "اچھا اچھا رومت ودھر دکاؤ",
+   "hi": "अच्छा अच्छा रुमत उदर दिखाओ"
+  },
+  "l2": {
+   "en": "Rassi toot gaye.",
+   "ur": "رسی ٹھوٹکے",
+   "hi": "रसी तुटके"
+  },
+  "bb1": {
+   "en": "Itni Dhul, Mai Paani Chharaktah Hoon.",
+   "ur": "اتنی دھول، میں پانی چھڑکتا ہوں",
+   "hi": "इतनी द्हुल, मैं पानी च्छरकता हूँ"
+  },
+  "am1": {
+   "en": "May be Lulagatahum Latifa Basim Kunikalo",
+   "ur": "میں بیلو لگاتا ہوں لطیفہ باصم کو نکالو",
+   "hi": "मैद बेलु लगाता हु लतीपा बास्म कुनिकाल।"
+  },
+  "a6": {
+   "en": "Pakal liya, dekh ho kya likha hai?",
+   "ur": "پکل لیا دیکھو کیا لکھا ہے",
+   "hi": "पकल लिया, देखु क्या लिखा है?"
+  },
+  "a7": {
+   "en": "What did I do? Everything went wrong.",
+   "ur": "یہ کیا کیا؟ سب کچھ دھول گیا",
+   "hi": "ये क्या क्या? सब कुछ दूल गया"
+  },
+  "a8": {
+   "en": "Okay, forgive me son. I don't have to read anyone's diary.",
+   "ur": "اچھا، معاف کرنا بیٹا، کسی کی دائری بنا پوچھے نہیں پڑھتے۔",
+   "hi": "अच्छा, मुआफ करना बेटा, किसी की दाईरी बना पुचे नहीं पाँते."
+  },
+  "am2": {
+   "en": "Adhi me board ke niche kabhi mat khale ho.",
+   "ur": "آندھی میں بورڈ کے نیچے کبھی مت کھڑے ہو",
+   "hi": "आदी में बोड के निचे कभी मत खडे हो"
+  },
+  "z2": {
+   "en": "Kasim's name was on that page, wasn't it?",
+   "ur": "اس پیج پر تو کاسم کا نام تھا نا؟",
+   "hi": "उस पेज पर तो कासिम का नाम थाना"
+  },
+  "n3": {
+   "en": "Children should not be asked about anyone's diary. If you like the video, then like and subscribe.",
+   "ur": "بچوں کسی کی داری بنا پوچھے مک پڑو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो किसी किसी की डारी बना पुचे मक्पडो वीडियो अच्छी लगी तो लाएक और सबस्क्राइब करो"
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "kokoro": [
+  {
+   "id": "q0",
+   "text": "बाजी! उसमें तो हमारा राज़ लिखा है!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "मामा ने पढ़ लिया तो सब ख़त्म!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "da1",
+   "text": "हैं? अख़बार में ये कैसी ख़बर है?",
+   "voice": "hm_omega",
+   "speed": 0.92
+  },
+  {
+   "id": "da2",
+   "text": "मेरा चश्मा कहाँ है?",
+   "voice": "hm_omega",
+   "speed": 0.92
+  },
+  {
+   "id": "b1",
+   "text": "मैं पकड़ता हूँ!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k2",
+   "text": "मामाऽऽ... मेरी आँख में मिट्टी चली गईऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "b2",
+   "text": "बस... पेज हाथ आने वाला है!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q1",
+   "text": "बासिम! बोर्ड के नीचे से हटो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "पकड़ लिया! बासिम, भागो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b3",
+   "text": "मेरा पैर फँस गया!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k3",
+   "text": "पेज मामा के पास जा रहा है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "पहले बासिम... राज़ बाद में!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k4",
+   "text": "मामा, वो मेरी डायरी का पेज था...",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "k5",
+   "text": "हाँ! लिखा था... क़ासिम मेरी टॉफ़ी खा गया!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "b4",
+   "text": "बाबा का टिफ़िन ऊपर उड़ गया!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "a0",
+   "text": "ارے! یہ کیسا کاغذ ہے؟",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "z1",
+   "text": "क़ासिम... बराबर... सू...",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "l1",
+   "text": "باسم! اوپر دیکھو! بورڈ ہل رہا ہے!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "a2",
+   "text": "رکو! پہلے میں وہ کاغذ دیکھتی ہوں!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a4",
+   "text": "اچھا اچھا، رو مت! ادھر دکھاؤ!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "l2",
+   "text": "رسی ٹوٹ گئی!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "bb1",
+   "text": "اتنی دھول؟ میں پانی چھڑکتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "am1",
+   "text": "میں بانس لگاتا ہوں! لطیفہ، باسم کو نکالو!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "a6",
+   "text": "پکڑ لیا! دیکھوں، کیا لکھا ہے...",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a7",
+   "text": "یہ کیا کیا؟ سب کچھ دھل گیا!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a8",
+   "text": "اچھا؟ معاف کرنا بیٹا! کسی کی ڈائری بنا پوچھے نہیں پڑھتے!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "am2",
+   "text": "آندھی میں بورڈ کے نیچے کبھی مت کھڑے ہو!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "z2",
+   "text": "उस पेज पर तो क़ासिम का नाम था ना?",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، کسی کی ڈائری بنا پوچھے مت پڑھو! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
