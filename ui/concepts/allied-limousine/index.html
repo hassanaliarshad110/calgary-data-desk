@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Allied Limousine · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for Allied Limousine in NE Calgary, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Allied Limousine · unofficial website concept">
+<meta property="og:description" content="A design concept by Hassan Ali of Calgary Insight. Not the official Allied Limousine website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181818'/%3E%3Crect x='5' y='7' width='22' height='12' rx='2' fill='%23fff'/%3E%3Cpath d='M16 19v7' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M9 13h14' stroke='%239E1B2C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#181818;--mut:#565B61;--line:#D5D9DD;--fog:#EDEFF1;--red:#9E1B2C;--red2:#7F1422;--white:#fff;--coal:#181818;--coal2:#272727;--ash:#B9BDC2;--dl:#3D3D3D;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px;-webkit-text-size-adjust:100%}
+body{font:400 16px/24px Geist,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;text-wrap:balance}
+p,li,dd{text-wrap:pretty}a{color:inherit}ul,ol,dl{padding:0;list-style:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}.dark :focus-visible,.redband :focus-visible{outline-color:#fff}
+.i{width:24px;height:24px;fill:currentColor;flex:none}
+.wrap{max-width:1168px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:99;background:#fff;color:var(--ink);padding:8px 12px}
+.notice{position:sticky;top:0;z-index:30;background:#fff;color:var(--ink);font-size:12px;line-height:16px;font-weight:500;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+.h1{font-size:60px;line-height:60px}.h2{font-size:48px;line-height:48px}.h4{font-size:30px;line-height:36px}.h5{font-size:24px;line-height:32px}.h6{font-size:20px;line-height:28px}
+.lead{font-size:18px;line-height:28px;color:var(--mut);max-width:608px}.small{font-size:14px;line-height:20px}.mut{color:var(--mut)}.dark .mut,.dark .lead,.way .mut,.hour .mut{color:var(--ash)}
+.n{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}.btn .i{width:20px;height:20px}
+.b-red{background:var(--red);color:#fff}.b-red:hover{background:var(--red2)}
+.b-white{background:#fff;color:var(--ink)}.b-white:hover{background:#DFE2E5}
+.b-line{border:1px solid var(--line)}.b-line:hover{background:var(--fog)}.dark .b-line{border-color:#6A6A6A}.dark .b-line:hover{background:var(--coal2)}
+section{padding:96px 0}
+.dark{background:var(--coal);color:#fff}.fog{background:var(--fog)}
+
+.hd{position:sticky;top:33px;z-index:29;background:var(--coal);color:#fff}
+.hd .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:18px;line-height:28px;letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
+.brand svg{width:32px;height:32px}
+.hd nav{display:flex;gap:24px}
+.hd nav a{font-size:14px;line-height:20px;font-weight:500;text-decoration:none;color:var(--ash);padding:12px 0;transition:color .3s var(--ease)}
+.hd nav a:hover,.hd nav a[aria-current]{color:#fff}
+.hd .btn{min-height:40px;padding:8px 16px;font-size:14px;line-height:20px}
+.tog{display:none;width:48px;height:48px;position:relative;margin-right:-12px}
+.tog i{position:absolute;left:12px;width:24px;height:2px;border-radius:2px;background:#fff;transition:transform .5s var(--ease)}
+.tog i:first-child{top:19px}.tog i:last-child{top:27px}
+.tog[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}.tog[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+.hero{padding:64px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 448px;gap:64px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#fff,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:8px}
+.hero .lead{margin:16px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:8px;margin-top:32px;color:var(--ash);font-size:14px;line-height:20px}
+.facts li{display:flex;gap:12px;align-items:center}.facts .i{width:20px;height:20px;color:#fff}
+
+.sign{display:block}
+.board{background:#fff;color:var(--ink);border-radius:12px;padding:24px;aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 0 0 8px #000,0 0 0 9px #4A4A4A}
+.board .top{display:flex;justify-content:space-between;font-size:14px;line-height:20px;font-weight:600}
+.board .top span:last-child{color:var(--red)}
+.board output{display:block;font-weight:600;letter-spacing:-.045em;line-height:1;white-space:nowrap;font-size:72px;transform-origin:left center}
+.pole{width:24px;height:48px;background:#000;border:1px solid #4A4A4A;border-top:0;border-radius:0 0 8px 8px;margin:8px auto 0}
+.field{display:grid;gap:8px;margin-top:24px}
+.field label{font-size:14px;line-height:20px;font-weight:500}
+.field input{width:100%;min-height:48px;border-radius:8px;border:1px solid #6A6A6A;background:var(--coal2);color:#fff;padding:12px 16px}
+.field input::placeholder{color:var(--ash)}
+.field small{font-size:12px;line-height:16px;color:var(--ash)}
+
+.fare{display:grid;grid-template-columns:minmax(0,1fr) 416px;gap:64px;margin-top:48px;align-items:start}
+fieldset{border:0;padding:0;min-width:0}legend{font-weight:600;padding:0;margin-bottom:12px}
+fieldset+fieldset{margin-top:32px}
+.opts{display:grid;gap:8px}.two{grid-template-columns:1fr 1fr}.five{grid-template-columns:repeat(5,1fr)}
+.opt{position:relative;display:block}
+.opt input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.opt span{display:flex;align-items:center;gap:8px;justify-content:center;min-height:56px;padding:12px;border-radius:8px;border:1px solid var(--line);font-weight:500;text-align:center;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.opt:hover span{background:var(--fog)}
+.opt input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.opt input:focus-visible+span{outline:3px solid var(--red);outline-offset:3px}
+.step{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step div:last-child{display:flex;align-items:center;gap:4px}
+.step button{width:48px;height:48px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;transition:background-color .3s var(--ease)}
+.step button:hover{background:var(--fog)}.step button:active{transform:scale(.98)}.step .i{width:20px;height:20px}
+.step output{width:40px;text-align:center;font-weight:600}
+.slip{background:var(--fog);border-radius:16px;padding:32px;position:sticky;top:128px}
+.slip .big{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-.045em;margin:8px 0 24px}
+.slip .big.r{font-size:48px}
+.slip dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid #CBD0D5}
+.slip dd{font-weight:500;text-align:right}
+.slip .btn{width:100%;margin-top:12px}.slip .small{margin-top:16px}
+
+.doors{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.way{border-radius:16px;background:var(--coal);color:#fff;padding:32px}
+.way .row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.way .row b{display:flex;flex-direction:column;justify-content:space-between;border-radius:8px;background:#fff;color:var(--ink);padding:12px 16px;min-height:160px;font-size:72px;line-height:72px;letter-spacing:-.05em;font-weight:600}
+.way .row b small{font-size:14px;line-height:20px;letter-spacing:0;font-weight:500}
+.steps{display:grid;margin-top:32px}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:24px 0;border-top:1px solid #CBD0D5}
+.steps .i{width:32px;height:32px;color:var(--red)}
+.steps h3{margin-bottom:4px}
+
+.redband{background:var(--red);color:#fff;padding:96px 0}
+.redband p{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-.035em;max-width:960px;text-wrap:balance}
+.js .redband p span{opacity:.32;transition:opacity .7s var(--ease)}.js .redband p span.on{opacity:1}
+
+.trips{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-top:48px}
+.dest a{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;padding:24px 0;border-top:1px solid var(--line);transition:color .3s var(--ease)}
+.dest li:last-child a{border-bottom:1px solid var(--line)}
+.dest a .i{transition:transform .5s var(--ease)}.dest a:hover{color:var(--red)}.dest a:hover .i{transform:translateX(8px)}
+.hour{background:var(--coal);color:#fff;border-radius:16px;padding:32px}
+.hour .big{font-size:72px;line-height:72px;font-weight:600;letter-spacing:-.05em;margin:24px 0 8px}
+input[type=range]{width:100%;height:48px;accent-color:#fff;margin:8px 0}
+.hour dl{margin:24px 0}.hour dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--dl)}
+.hour .btn{width:100%}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:48px}
+.svc .i{width:40px;height:40px;color:var(--red);margin-bottom:24px}.svc h3{margin-bottom:8px}
+.rev{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;margin-top:48px}
+.rev figure{background:#fff;border-radius:16px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.rev blockquote{font-size:20px;line-height:28px;font-weight:500;letter-spacing:-.01em}.rev figure:first-child blockquote{font-size:30px;line-height:36px;letter-spacing:-.025em;font-weight:600}
+.src{margin-top:24px}
+
+.faq{display:grid;grid-template-columns:352px minmax(0,1fr);gap:64px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:24px;padding:24px 0;font-weight:600;font-size:18px;line-height:28px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}summary .i{color:var(--red);transition:transform .5s var(--ease)}details[open] summary .i{transform:rotate(45deg)}
+details p{padding:0 48px 24px 0;color:var(--mut)}
+
+.end .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:start}
+.tel{display:block;font-size:72px;line-height:72px;font-weight:600;letter-spacing:-.05em;text-decoration:none;margin:24px 0 32px;white-space:nowrap}
+.list div{display:grid;grid-template-columns:128px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--dl)}
+.list div:last-child{border-bottom:1px solid var(--dl)}.list dt{color:var(--ash)}.list dd{overflow-wrap:anywhere}
+.list a{text-underline-offset:4px;text-decoration-color:#7A7A7A}
+footer{background:var(--coal);color:var(--ash);padding:0 0 48px;font-size:14px;line-height:20px}
+footer .wrap>div{border-top:1px solid var(--dl);padding-top:24px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:680px}
+.stick{display:none}
+.js .r{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.js .r.in{opacity:1;transform:none}
+
+@media(max-width:1000px){
+.hd nav{position:fixed;inset:0;z-index:-1;background:#181818;flex-direction:column;gap:0;padding:128px 24px 24px;visibility:hidden;opacity:0;transition:opacity .3s var(--ease),visibility .3s}
+.hd nav.open{visibility:visible;opacity:1}
+.hd nav a{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-.03em;color:#fff;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--k)*60ms)}
+.hd nav.open a{opacity:1;transform:none}
+.tog{display:block}
+.hero .wrap,.fare,.doors,.trips,.faq,.end .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+.slip{position:static}.rev{grid-template-columns:1fr}.svc{grid-template-columns:1fr;gap:40px}
+.faq{gap:32px}
+}
+@media(max-width:640px){
+section,.redband{padding:64px 0}.wrap{padding:0 16px}
+.notice{text-align:left}.hd{top:49px}.hd .wrap{min-height:64px}.hd .btn{display:none}
+.h1{font-size:48px;line-height:48px}.h2{font-size:36px;line-height:40px}
+.hero{padding:32px 0 64px}.hero .lead{margin:12px 0 24px}.cta .btn{flex:1 1 100%}
+.board{padding:16px}.board output{font-size:60px}
+.five{grid-template-columns:1fr 1fr}.five .opt:first-child{grid-column:1/-1}
+.slip,.way,.hour,.rev figure{padding:24px}
+.two .opt span{flex-direction:column;gap:4px}.way .row{gap:8px}.way .row b{min-height:128px;font-size:48px;line-height:48px;padding:12px}
+.redband p{font-size:36px;line-height:40px}
+.rev figure:first-child blockquote{font-size:24px;line-height:32px}
+.tel{font-size:48px;line-height:48px}.list div{grid-template-columns:96px 1fr}
+details p{padding-right:0}
+footer{padding-bottom:112px}
+.stick{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:28;background:var(--coal);border-top:1px solid var(--dl);padding:12px 16px;transform:translateY(110%);visibility:hidden;transition:transform .5s var(--ease),visibility .5s}
+.stick.up{transform:none;visibility:visible}.stick .btn{flex:1;padding:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;transition-delay:0s!important}.js .r{transform:none}.js .redband p span{opacity:1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Allied Limousine website.</div>
+<header class="hd dark"><div class="wrap">
+<a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="3" width="30" height="17" rx="3" fill="#fff"/><path d="M16 20v10" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M7 11.500h18" stroke="#9E1B2C" stroke-width="3.500" stroke-linecap="round"/></svg>Allied Limousine</a>
+<nav id="nav" aria-label="Main"><a href="#fares" style="--k:1">Fares</a><a href="#airport" style="--k:2">Airport pickup</a><a href="#trips" style="--k:3">Out of town</a><a href="#reviews" style="--k:4">Reviews</a><a href="#faq" style="--k:5">Questions</a><a href="#contact" style="--k:6">Contact</a></nav>
+<a class="btn b-white n" href="tel:+14032999555"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>(403) 299-9555</a>
+<button class="tog" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+<main id="main">
+
+<div class="hero dark" id="top"><div class="wrap">
+<div>
+<h1 class="h1">Your driver is at baggage claim, holding your name.</h1>
+<p class="lead">Flat rate sedans to and from Calgary International Airport, day or night. Dispatch tracks your flight, so your driver knows when you really land.</p>
+<div class="cta" id="cta"><a class="btn b-red n" href="tel:+14032999555"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>Call (403) 299-9555</a><a class="btn b-line" href="https://alliedlimousine.webbooker.icabbi.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>Book online</a></div>
+<ul class="facts"><li><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></svg>Live dispatch 24 hours a day, 365 days a year</li><li><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M75.19,198.4a8,8,0,0,0,11.21-1.6,52,52,0,0,1,83.2,0,8,8,0,1,0,12.8-9.6A67.88,67.88,0,0,0,155,165.51a40,40,0,1,0-53.94,0A67.88,67.88,0,0,0,73.6,187.2,8,8,0,0,0,75.19,198.4ZM128,112a24,24,0,1,1-24,24A24,24,0,0,1,128,112Zm72-88H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V40A16,16,0,0,0,200,24Zm0,192H56V40H200ZM88,64a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H96A8,8,0,0,1,88,64Z"/></svg>Official airport sedan service, as listed by Visit Calgary</li><li><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M240,112H211.31L168,68.69A15.86,15.86,0,0,0,156.69,64H44.28A16,16,0,0,0,31,71.12L1.34,115.56A8.07,8.07,0,0,0,0,120v48a16,16,0,0,0,16,16H33a32,32,0,0,0,62,0h66a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V128A16,16,0,0,0,240,112ZM44.28,80H156.69l32,32H23ZM64,192a16,16,0,1,1,16-16A16,16,0,0,1,64,192Zm128,0a16,16,0,1,1,16-16A16,16,0,0,1,192,192Zm48-24H223a32,32,0,0,0-62,0H95a32,32,0,0,0-62,0H16V128H240Z"/></svg>In business since 1988, BBB accredited with an A+ rating</li></ul>
+</div>
+<div class="sign">
+<div class="board" aria-hidden="true"><div class="top"><span>Allied Limousine</span><span>Arrivals</span></div><output id="bn">Your name</output><div class="top"><span>Baggage claim</span><span class="n">YYC</span></div></div>
+<div class="pole" aria-hidden="true"></div>
+<div class="field"><label for="nm">Try it: put your name on the board</label><input id="nm" maxlength="18" autocomplete="off" placeholder="Type a name"><small>This stays on your screen. Nothing is sent or saved.</small></div>
+</div>
+</div></div>
+
+<section id="fares"><div class="wrap">
+<h2 class="h2 r">Know the fare before you land</h2>
+<p class="lead r" style="margin-top:16px">Pick your trip and see the published flat rate, with every extra listed beside it.</p>
+<div class="fare r">
+<form id="f" onsubmit="return false">
+<fieldset><legend>Which way?</legend><div class="opts two"><label class="opt"><input type="radio" name="d" value="from" checked><span><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M256,216a8,8,0,0,1-8,8H104a8,8,0,0,1,0-16H248A8,8,0,0,1,256,216Zm-26.16-24.3L53.21,142.24A40.12,40.12,0,0,1,24,103.72V48A16,16,0,0,1,45.06,32.82l5.47,1.82a8,8,0,0,1,5,4.87L66.13,68.88,96,77.39V48a16,16,0,0,1,21.06-15.18l5.47,1.82a8,8,0,0,1,4.85,4.5l22.5,53.63,60.84,17A40.13,40.13,0,0,1,240,148.32V184a8,8,0,0,1-10.16,7.7ZM224,148.32a24.09,24.09,0,0,0-17.58-23.13l-64.57-18a8,8,0,0,1-5.23-4.61L114,48.67,112,48V88a8,8,0,0,1-10.19,7.7l-44-12.54a8,8,0,0,1-5.33-5L41.79,48.59,40,48v55.72a24.09,24.09,0,0,0,17.53,23.12L224,173.45Z"/></svg>From the airport</span></label><label class="opt"><input type="radio" name="d" value="to"><span><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,216a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16H168A8,8,0,0,1,176,216ZM247.86,93.15a8,8,0,0,1-3.76,5.39l-147.41,88a40.18,40.18,0,0,1-20.26,5.52,39.78,39.78,0,0,1-27.28-10.87l-.12-.12L13,145.8a16,16,0,0,1,4.49-26.21l3-1.47a8,8,0,0,1,6.08-.4l28.26,9.54L75,115.06,53.17,93.87A16,16,0,0,1,57.7,67.4l.32-.13,7.15-2.71a8,8,0,0,1,5.59,0L124.7,84.38,176.27,53.6a39.82,39.82,0,0,1,51.28,9.12l.12.15,18.64,23.89A8,8,0,0,1,247.86,93.15Zm-19.74-3.7-13-16.67a23.88,23.88,0,0,0-30.68-5.42l-54.8,32.72a8.06,8.06,0,0,1-6.87.64L68,80.58l-4,1.53.21.2L93.57,110.8a8,8,0,0,1-1.43,12.58L59.93,142.87a8,8,0,0,1-6.7.73l-28.67-9.67-.19.1-.37.17a.71.71,0,0,1,.13.12l36,35.26a23.85,23.85,0,0,0,28.42,3.18Z"/></svg>To the airport</span></label></div></fieldset>
+<fieldset><legend>Where in Calgary?</legend><div class="opts five"><label class="opt"><input type="radio" name="a" value="dt" checked><span>Downtown</span></label><label class="opt"><input type="radio" name="a" value="ne"><span>Northeast</span></label><label class="opt"><input type="radio" name="a" value="nw"><span>Northwest</span></label><label class="opt"><input type="radio" name="a" value="se"><span>Southeast</span></label><label class="opt"><input type="radio" name="a" value="sw"><span>Southwest</span></label></div></fieldset>
+<fieldset><legend>Anything along the way?</legend>
+<div class="step"><div><b style="font-weight:500">Extra pickup or drop off on route</b><p class="small mut">$12.50 each</p></div><div><button type="button" data-k="on" data-v="-1" aria-label="Fewer on route stops"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></svg></button><output id="on" class="n">0</output><button type="button" data-k="on" data-v="1" aria-label="More on route stops"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button></div></div>
+<div class="step"><div><b style="font-weight:500">Extra pickup or drop off, off route</b><p class="small mut">$25.00 each</p></div><div><button type="button" data-k="off" data-v="-1" aria-label="Fewer off route stops"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></svg></button><output id="off" class="n">0</output><button type="button" data-k="off" data-v="1" aria-label="More off route stops"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button></div></div>
+<div class="step"><div><b style="font-weight:500">Waiting at a stop you ask for</b><p class="small mut">$10.00 for each 10 minutes or part of it</p></div><div><button type="button" data-k="w" data-v="-1" aria-label="Less waiting"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></svg></button><output id="w" class="n">0</output><button type="button" data-k="w" data-v="1" aria-label="More waiting"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button></div></div>
+</fieldset>
+</form>
+<aside class="slip" aria-live="polite"><p class="small" id="sT" style="margin:0;font-weight:600"></p><p class="big n" id="sB"></p><dl id="sL" class="n"></dl><a class="btn b-red" href="https://alliedlimousine.webbooker.icabbi.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>Book this ride</a><a class="btn b-line" style="border-color:#B4BAC0" id="sM" href="mailto:allied-limo@shaw.ca"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>Email this trip to dispatch</a><p class="small mut" id="sN"></p></aside>
+</div></div></section>
+
+<section id="airport" class="fog"><div class="wrap doors">
+<div>
+<h2 class="h2 r">From the plane to the back seat</h2>
+<ol class="steps">
+<li class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M256,216a8,8,0,0,1-8,8H104a8,8,0,0,1,0-16H248A8,8,0,0,1,256,216Zm-26.16-24.3L53.21,142.24A40.12,40.12,0,0,1,24,103.72V48A16,16,0,0,1,45.06,32.82l5.47,1.82a8,8,0,0,1,5,4.87L66.13,68.88,96,77.39V48a16,16,0,0,1,21.06-15.18l5.47,1.82a8,8,0,0,1,4.85,4.5l22.5,53.63,60.84,17A40.13,40.13,0,0,1,240,148.32V184a8,8,0,0,1-10.16,7.7ZM224,148.32a24.09,24.09,0,0,0-17.58-23.13l-64.57-18a8,8,0,0,1-5.23-4.61L114,48.67,112,48V88a8,8,0,0,1-10.19,7.7l-44-12.54a8,8,0,0,1-5.33-5L41.79,48.59,40,48v55.72a24.09,24.09,0,0,0,17.53,23.12L224,173.45Z"/></svg><div><h3 class="h6">Give dispatch your flight number</h3><p class="mut">Book by phone, online or in the app. The dispatch team follows your inbound flight in real time.</p></div></li>
+<li class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M75.19,198.4a8,8,0,0,0,11.21-1.6,52,52,0,0,1,83.2,0,8,8,0,1,0,12.8-9.6A67.88,67.88,0,0,0,155,165.51a40,40,0,1,0-53.94,0A67.88,67.88,0,0,0,73.6,187.2,8,8,0,0,0,75.19,198.4ZM128,112a24,24,0,1,1-24,24A24,24,0,0,1,128,112Zm72-88H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V40A16,16,0,0,0,200,24Zm0,192H56V40H200ZM88,64a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H96A8,8,0,0,1,88,64Z"/></svg><div><h3 class="h6">Look for your name at baggage claim</h3><p class="mut">A professional driver waits inside the terminal on the arrivals level, with your name on a board.</p></div></li>
+<li class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M240,112H211.31L168,68.69A15.86,15.86,0,0,0,156.69,64H44.28A16,16,0,0,0,31,71.12L1.34,115.56A8.07,8.07,0,0,0,0,120v48a16,16,0,0,0,16,16H33a32,32,0,0,0,62,0h66a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V128A16,16,0,0,0,240,112ZM44.28,80H156.69l32,32H23ZM64,192a16,16,0,1,1,16-16A16,16,0,0,1,64,192Zm128,0a16,16,0,1,1,16-16A16,16,0,0,1,192,192Zm48-24H223a32,32,0,0,0-62,0H95a32,32,0,0,0-62,0H16V128H240Z"/></svg><div><h3 class="h6">Ride into the city in a black sedan</h3><p class="mut">Room for four passengers, at a flat rate set before you leave the curb.</p></div></li>
+</ol></div>
+<div class="way r"><h3 class="h5">No booking? Find a sedan at these doors.</h3>
+<div class="row n"><b><small>Door</small>2</b><b><small>Door</small>11</b><b><small>Door</small>15</b></div>
+<p class="mut">Airport sedans wait on the arrivals level beside the taxi stands.</p><p class="small mut" style="margin-top:16px">Door numbers from yyc.com, checked December 20, 2026.</p></div>
+</div></section>
+
+<div class="redband"><div class="wrap"><p id="say">Land late. Land tired. Land at two in the morning. Someone is already there, and you already know the price.</p></div></div>
+
+<section id="trips"><div class="wrap">
+<h2 class="h2 r">Past the city limits</h2>
+<p class="lead r" style="margin-top:16px">Leave the skis, the boots and the highway to a chauffeur. Flat rates, day rates and tour rates run to any point around Calgary.</p>
+<div class="trips">
+<ul class="dest r" id="dest"></ul>
+<div class="hour r"><h3 class="h5">Book a sedan by the hour</h3><p class="mut" style="margin-top:8px">For meetings, events or a day out with your own chauffeur.</p>
+<p class="big n" id="hP"></p><p class="mut" id="hT"></p>
+<label for="hr" class="small" style="display:block;margin-top:24px;font-weight:500">How many hours?</label><input type="range" id="hr" min="1" max="12" value="3">
+<dl class="n"><div><dt>Sedan</dt><dd style="white-space:nowrap">4 seats · $85</dd></div><div><dt>Lincoln MKT Town Car</dt><dd style="white-space:nowrap">4 seats · $85</dd></div></dl>
+<a class="btn b-white" id="hM" href="mailto:allied-limo@shaw.ca"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>Ask for this booking</a></div>
+</div></div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap"><h2 class="h4 r">What people book Allied for</h2><div class="svc">
+<div class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,216a8,8,0,0,1-8,8H24a8,8,0,0,1,0-16H168A8,8,0,0,1,176,216ZM247.86,93.15a8,8,0,0,1-3.76,5.39l-147.41,88a40.18,40.18,0,0,1-20.26,5.52,39.78,39.78,0,0,1-27.28-10.87l-.12-.12L13,145.8a16,16,0,0,1,4.49-26.21l3-1.47a8,8,0,0,1,6.08-.4l28.26,9.54L75,115.06,53.17,93.87A16,16,0,0,1,57.7,67.4l.32-.13,7.15-2.71a8,8,0,0,1,5.59,0L124.7,84.38,176.27,53.6a39.82,39.82,0,0,1,51.28,9.12l.12.15,18.64,23.89A8,8,0,0,1,247.86,93.15Zm-19.74-3.7-13-16.67a23.88,23.88,0,0,0-30.68-5.42l-54.8,32.72a8.06,8.06,0,0,1-6.87.64L68,80.58l-4,1.53.21.2L93.57,110.8a8,8,0,0,1-1.43,12.58L59.93,142.87a8,8,0,0,1-6.7.73l-28.67-9.67-.19.1-.37.17a.71.71,0,0,1,.13.12l36,35.26a23.85,23.85,0,0,0,28.42,3.18Z"/></svg><h3 class="h6">Airport transfers</h3><p class="mut">Business class sedans to and from Calgary International Airport and the private terminals, around the clock.</p></div>
+<div class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M164,80a28,28,0,1,0-28-28A28,28,0,0,0,164,80Zm0-40a12,12,0,1,1-12,12A12,12,0,0,1,164,40Zm90.88,155.92-54.56-92.08A15.87,15.87,0,0,0,186.55,96h0a15.85,15.85,0,0,0-13.76,7.84L146.63,148l-44.84-76.1a16,16,0,0,0-27.58,0L1.11,195.94A8,8,0,0,0,8,208H248a8,8,0,0,0,6.88-12.08ZM88,80l23.57,40H64.43ZM22,192l33-56h66l18.74,31.8,0,0L154,192Zm150.57,0-16.66-28.28L186.55,112,234,192Z"/></svg><h3 class="h6">Mountain and out of town trips</h3><p class="mut">Kananaskis, Banff, Lake Louise and Jasper, for a day or a drop off.</p></div>
+<div class="r"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"/></svg><h3 class="h6">Special occasions</h3><p class="mut">A luxury car there and a safe ride home for the nights that matter.</p></div>
+</div></div></section>
+
+<section id="reviews" class="fog"><div class="wrap"><h2 class="h2 r">What riders say</h2>
+<div class="rev">
+<figure class="r"><blockquote>“The drivers are always punctual and the vehicles are clean and in super condition.”</blockquote><figcaption class="small mut">CalgaryTravellers · Tripadvisor, September 2019</figcaption></figure>
+<figure class="r"><blockquote>“These guys provide excellent reliable service. I would use them again.”</blockquote><figcaption class="small mut">richard a · Tripadvisor, September 2025</figcaption></figure>
+<figure class="r"><blockquote>“Nice smooth and spacious ride to Calgary airport with a very interesting driver.”</blockquote><figcaption class="small mut">Bob J · Tripadvisor, July 2019</figcaption></figure>
+</div><p class="small mut src">Three of the 12 reviews on Allied's public listing. <a href="https://www.tripadvisor.ca/Attraction_Review-g154913-d10756682-Reviews-Allied_Limo_Calgary_AB-Calgary_Alberta.html" target="_blank" rel="noopener">Read all of them on Tripadvisor</a></p></div></section>
+
+<section id="faq"><div class="wrap faq"><h2 class="h2 r">Good to know before you ride</h2><div class="r">
+<details open><summary>What does an airport sedan cost to downtown?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>$68.75 from the airport to downtown and $57.50 from downtown to the airport. Trips to other parts of Calgary have a published minimum and maximum by quadrant.</p></details>
+<details><summary>What is not in the flat rate?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>The airport fee on pickups at the airport, listed by yyc.com at $11, and a gratuity for your chauffeur. Extra stops are charged at the amounts shown in the fare finder.</p></details>
+<details><summary>What if my flight is late?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Dispatch watches your inbound flight in real time, so your driver knows whether you are on schedule.</p></details>
+<details><summary>Where do I meet my driver?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Inside the terminal on the arrivals level, in the baggage claim area. Look for the board with your name.</p></details>
+<details><summary>Can I book in the middle of the night?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Yes. The dispatch office has live operators 24 hours a day, every day of the year. You can also book online or in the Allied Limousine app.</p></details>
+<details><summary>How many people fit in one car?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Each sedan and Lincoln MKT Town Car seats up to four passengers.</p></details>
+<details><summary>Do you drive to Banff and Lake Louise?<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Yes, along with Kananaskis, Jasper and other points around Calgary. Ask for a quote with your date, pickup address and number of passengers.</p></details>
+</div></div></section>
+</main>
+
+<section id="contact" class="dark end"><div class="wrap">
+<div class="r"><h2 class="h4">Someone is answering right now</h2><a class="tel n" href="tel:+14032999555">(403) 299-9555</a>
+<div class="cta"><a class="btn b-red" href="https://alliedlimousine.webbooker.icabbi.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>Book online</a><a class="btn b-line" href="https://apps.apple.com/ca/app/allied-limousine/id1668122262" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z"/></svg>iPhone app</a><a class="btn b-line" href="https://play.google.com/store/apps/details?id=com.alliedlimousine.passengerapp" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z"/></svg>Android app</a></div></div>
+<dl class="list r n"><div><dt>Toll free</dt><dd><a href="tel:+18772999555">1-877-299-9555</a></dd></div><div><dt>Email</dt><dd><a href="mailto:allied-limo@shaw.ca">allied-limo@shaw.ca</a></dd></div><div><dt>Office</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Allied+Limousine+307+41+Ave+NE+Calgary" target="_blank" rel="noopener">307 41 Ave NE, Calgary, AB T2E 2N4</a></dd></div><div><dt>Accounting</dt><dd><a href="tel:+14032991199">(403) 299-1199</a></dd></div><div><dt>Admin</dt><dd><a href="tel:+14032999550">(403) 299-9550</a></dd></div><div><dt>Hours</dt><dd>Open 24 hours, every day</dd></div></dl>
+</div></section>
+<footer><div class="wrap"><div><p>Unofficial design concept by Hassan Ali, <a href="https://calgaryinsight.ca/">Calgary Insight</a>. Fares and facts come from calgarylimo.com, yyc.com, visitcalgary.com and bbb.org as read on December 20, 2026. Confirm any fare with Allied before you travel.</p><p><a href="https://calgarylimo.com/" target="_blank" rel="noopener">Official Allied website</a></p></div></div></footer>
+<div class="stick" id="stick"><a class="btn b-red" href="tel:+14032999555"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>Call</a><a class="btn b-white" href="https://alliedlimousine.webbooker.icabbi.com/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>Book online</a></div>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var $=function(i){return document.getElementById(i)},ARR='<svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>';
+function m(x){return '$'+x.toFixed(2)}
+function mail(s,b){return 'mailto:allied-limo@shaw.ca?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b)}
+
+/* name board */
+var bn=$('bn'),board=bn.parentNode;
+function fit(){bn.textContent=$('nm').value.trim()||'Your name';bn.style.transform='none';var cs=getComputedStyle(board),w=board.clientWidth-parseFloat(cs.paddingLeft)*2;bn.style.width='max-content';var s=Math.min(1.35,w/bn.offsetWidth);bn.style.transform='scale('+s+')'}
+$('nm').addEventListener('input',fit);addEventListener('resize',fit);fit();if(document.fonts)document.fonts.ready.then(fit);
+
+/* fares */
+var A={dt:['downtown'],ne:['northeast Calgary',31,65],nw:['northwest Calgary',39,75],se:['southeast Calgary',50,99],sw:['southwest Calgary',60,99]},X={on:0,off:0,w:0},R={on:12.5,off:25,w:10},L={on:'Extra stops on route',off:'Extra stops off route',w:'Waiting time'};
+function fare(){var f=$('f'),d=f.d.value,a=f.a.value,from=d=='from',lo,hi,x=0,h='',body='';
+ if(a=='dt')lo=hi=from?68.75:57.5;else{lo=A[a][1];hi=A[a][2]}
+ function row(t,v){h+='<div><dt>'+t+'</dt><dd>'+v+'</dd></div>';body+=t+': '+v+'\n'}
+ row('Published flat rate',lo==hi?m(lo):m(lo)+' to '+m(hi));
+ if(from){x+=11;row('Airport fee on pickups',m(11))}
+ ['on','off','w'].forEach(function(k){$(k).textContent=X[k];if(X[k]){x+=X[k]*R[k];row(L[k]+' × '+X[k],m(X[k]*R[k]))}});
+ h+='<div><dt>Gratuity</dt><dd>Up to you</dd></div>';
+ var trip=from?'Airport to '+A[a][0]:(a=='dt'?'Downtown':A[a][0][0].toUpperCase()+A[a][0].slice(1))+' to the airport',tot=lo==hi?m(lo+x):'$'+(x%1||0?(lo+x).toFixed(2):lo+x)+' to $'+(x%1?(hi+x).toFixed(2):hi+x);
+ $('sT').textContent=trip;$('sB').textContent=tot;$('sB').className='big n';$('sL').innerHTML=h;
+ $('sB').style.fontSize=tot.length>13?'36px':lo==hi?'':'48px';$('sB').style.lineHeight=lo==hi?'':'48px';
+ $('sN').textContent=(lo==hi?'':'Your exact flat rate depends on the district, so dispatch confirms it when you book. ')+'Before gratuity. Ask dispatch about GST.';
+ $('sM').href=mail('Sedan request: '+trip,'Hello,\n\nI would like a sedan.\n\nTrip: '+trip+'\n'+body+'Estimate before gratuity: '+tot+'\n\nDate and time:\nFlight number:\nPickup address:\nPassengers:\nName:\nPhone:\n')}
+$('f').addEventListener('change',fare);
+$('f').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.k;X[k]=Math.max(0,Math.min(6,X[k]+ +b.dataset.v));fare()});fare();
+
+/* trips */
+$('dest').innerHTML=['Kananaskis','Banff','Lake Louise','Jasper'].map(function(p){return '<li><a href="'+mail('Quote: Calgary to '+p,'Hello,\n\nPlease send me a quote for a sedan from Calgary to '+p+'.\n\nDate:\nPickup address:\nOne way or round trip:\nPassengers:\nName:\nPhone:\n')+'"><span class="h4" style="font-weight:600;letter-spacing:-.03em">'+p+'</span><span class="small" style="display:flex;align-items:center;gap:12px;font-weight:500">Get a quote'+ARR+'</span></a></li>'}).join('');
+function hour(){var n=+$('hr').value,t=n+(n==1?' hour':' hours');$('hP').textContent='$'+n*85;$('hT').textContent=t+' at $85, 5% tax included';$('hr').setAttribute('aria-valuetext',t);$('hM').href=mail('Sedan by the hour: '+t,'Hello,\n\nI would like to book a sedan for '+t+'.\n\nDate and start time:\nPickup address:\nWhere we are going:\nPassengers:\nName:\nPhone:\n')}
+$('hr').addEventListener('input',hour);hour();
+
+/* tagline and reveals */
+var s=$('say');s.innerHTML=s.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){var w=x.target;setTimeout(function(){w.classList.add('on')},[].indexOf.call(s.children,w)*45);io.unobserve(w)}})},{rootMargin:'0px 0px -25% 0px'});
+[].forEach.call(s.children,function(w){io.observe(w)});
+var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.r').forEach(function(x){ro.observe(x)});
+new IntersectionObserver(function(e){$('stick').classList.toggle('up',!e[0].isIntersecting)}).observe($('cta'));
+var links=[].slice.call(document.querySelectorAll('#nav a'));
+var no=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)links.forEach(function(l){l.hash=='#'+x.target.id?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')})})},{rootMargin:'-40% 0px -55% 0px'});
+links.forEach(function(l){no.observe(document.querySelector(l.hash))});
+var t=document.querySelector('.tog');function menu(o){$('nav').classList.toggle('open',o);t.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+t.onclick=function(){menu(t.getAttribute('aria-expanded')!='true')};links.forEach(function(l){l.addEventListener('click',function(){menu(false)})});
+addEventListener('keydown',function(e){if(e.key=='Escape')menu(false)});
+})();
+</script>
+</body></html>
