@@ -15201,7 +15201,7 @@
    "scores": "no 0s"
   },
   "youtube_24h_count": "8 in the 24 h to 19:45 Dec 19 counting this one, tonight's 18:30 fun fact and last night's 19:45 Short: at the cap, not over",
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-19T19:45",
   "posted": [
    {
@@ -15216,7 +15216,11 @@
     "publish_at": "2026-12-19T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "firstComment": true,
-    "status": "PENDING (scheduled; next run confirms)"
+    "status": "PUBLISHED (confirmed 2026-12-20 15:33 by the RIGHTNOW run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhJwPu_gobq/",
+     "youtube": "https://www.youtube.com/shorts/gVMj8sotNdE"
+    }
    }
   ]
  },
@@ -15509,5 +15513,97 @@
     "status": "PENDING"
    }
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 5,
+  "category": "Calgary Right Now",
+  "title": "Is It Safe to Walk on a Frozen Storm Pond in Calgary? | Calgary Right Now",
+  "topic": "Storm pond ice ('the catch'): City of Calgary news release Dec 17, 2026 + calgary.ca/stormpondsafety: Calgary has more than 350 storm ponds; they collect runoff; under the ice water moves between inlet and outlet pipes, levels change and air gaps weaken the ice; road salt in the water eats away at it; ice can look solid and still be unsafe; The City says stay off and skate at rinks where ice thickness is regularly monitored (calgary.ca/rinks). No weather claim; no incidents.",
+  "hook": "Frozen pond near you, Calgary? Here's the catch. (on screen: FROZEN POND NEAR YOU? + big 350+ + STORM PONDS IN CALGARY)",
+  "why_this_story": "Kind 5 (last RIGHTNOW Dec 19 was kind 4). A MOMENT (snowfall warning) posted today, so no weather story. City release this week (Dec 17) about ponds people walk past in their own communities; a 'you' hook with a real twist (it looks like a pond, but water keeps moving under the ice). No storm pond, stormwater or ice-safety topic in log.json before.",
+  "candidates_considered": [
+   "Calgary Transit Christmas/Boxing Day Sunday service (useful but flat; fares done Dec 16 CIVIC)",
+   "Monday snow detours and Dec 21 winter bus service change (too close to today's snowfall MOMENT)",
+   "Flames at Florida Dec 19 (score recaps fall flat)",
+   "Bearspaw South Feeder Main 'on track for December' (no date to show)"
+  ],
+  "dropped": [],
+  "central_figure": "more than 350 storm ponds in Calgary (City of Calgary news release, Dec 17, 2026)",
+  "sources": [
+   "https://newsroom.calgary.ca/stay-safe-this-winter-stay-off-storm-ponds/",
+   "https://www.calgary.ca/water/stormwater/storm-pond-safety.html",
+   "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures in this reel (350+ is the City's standing count). Sources re-opened live by both auditors Dec 20 (HTTP 200, text unchanged from the 15:16 evidence copies).",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-20-RIGHTNOW.md",
+   "round1": "audits/2026-12-20-RIGHTNOW-round1.md (NOT APPROVED: line 1 had to be conditional, 'It might be one of Calgary's...'; road salt had to be drawn in the pond water via the inlet, not sprinkled on top; 9 of 11 PASS)",
+   "round2": "audits/2026-12-20-RIGHTNOW-round2.md (APPROVED, 11/11 PASS)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [
+    1
+   ],
+   "pauses_closed_note": "line 1: 0.26 s after \"Calgary's\" closed to 0.06 s by the lane; the remaining 0.44 s gap in that line is the sentence pause after 'ponds.' (silencedetect 3.49-3.93 s)",
+   "durs": [
+    3.173,
+    5.028,
+    5.569,
+    4.289,
+    3.799,
+    3.088
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 27.2,
+  "length_note": "over the 15-25 s target, under the 30 s maximum (round 1 fix added words); follow pill shown at the halfway point (video over 25 s)",
+  "identity": "Data Explainer lead: drawn dusk community pond (no map: the City publishes no pond locations), counter, street-to-pond runoff diagram, full-frame cut-away with inlet/outlet pipes, moving water, air gaps and salty runoff, STAY OFF sign, rink; full frame, nothing boxed; no logos or photos",
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5 s: FROZEN at frame 0, 350+ and chip by 0.5 s, full hook by 1.0 s, full bleed (hook_sheet.jpg)",
+   "final": "final_sheet.jpg (16 frames from the MP4): captions = approved narration (script-checked), every label = claims table, closer with Drop your thoughts + calgaryinsight.ca, no end card",
+   "sound": "-14.6 LUFS integrated",
+   "file": "1080x1920 H.264 30 fps + AAC, 27.2 s, 6.0 MB",
+   "thumbnail": "storm-ponds-thumb.jpg 1080x1920, text inside centre 1080x1350, readable at 270 px",
+   "scores": "no 0s"
+  },
+  "package": "packages/2026-12-20-RIGHTNOW-storm-ponds.md",
+  "production": "production/2026-12-20-RIGHTNOW-storm-ponds/",
+  "video_path": "studio-videos/2026-12-20-RIGHTNOW-storm-ponds/storm-ponds.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-20-RIGHTNOW-storm-ponds/storm-ponds.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-20-RIGHTNOW-storm-ponds/storm-ponds-thumb.jpg",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "HTTP 200 Dec 20, 2026 15:17 Calgary time; h1 'Every Calgary community' (re-checked by both auditors)",
+  "youtube_24h_count": "3 YouTube uploads in the 24 h around 19:45 Dec 20 including this one (Dec 19 19:45, Dec 20 10:00 and 12:15 already published); 3rd YouTube upload of Dec 20",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 477539324,
+    "uuid": "-769522499216715887",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-769522499216715887",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL, showReelOnFeed true (Sunday: normal reel)",
+    "publish_at": "2026-12-20T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING (scheduled; next run confirms)"
+   }
+  ],
+  "instagram_skip_rate": null,
+  "instagram_shares": null
  }
 ]

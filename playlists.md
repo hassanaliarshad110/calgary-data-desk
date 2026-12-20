@@ -204,7 +204,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 
-- [ ] 2026-12-19 · Calgary Snow Plow Map: Which Streets Get Cleared First? · YouTube: (scheduled 19:45, not published yet) · Instagram trial reel
+- [ ] 2026-12-19 · Calgary Snow Plow Map: Which Streets Get Cleared First? · YouTube: [Short](https://www.youtube.com/shorts/gVMj8sotNdE) · Instagram: [trial reel](https://www.instagram.com/reel/DhJwPu_gobq/)
+- [ ] 2026-12-20 · Is It Safe to Walk on a Frozen Storm Pond in Calgary? · YouTube: (scheduled 19:45, not published yet) · Instagram reel
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)

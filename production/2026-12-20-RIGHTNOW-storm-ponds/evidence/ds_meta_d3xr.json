@@ -1,0 +1,749 @@
+{
+  "id" : "d3xr-mc4m",
+  "name" : "Parks Water Bodies",
+  "assetType" : "dataset",
+  "attribution" : "The City of Calgary",
+  "averageRating" : 0,
+  "category" : "Environment",
+  "createdAt" : 1604083898,
+  "description" : "This dataset identifies the Natural Water Bodies on lands under Calgary Parks Stewardship. It can be a flowing type of water i.e. STREAM or some type of body of water i.e. NATURAL POND.  Types of WATER BODIES are: CREEK – CONSTRUCTION,  NATURAL CREEK OR STREAM, NATURAL RIVER, OXBOW, NATURAL LAKE, NATURAL POND, SPRING, and WETLAND.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 396,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37397138,
+  "provenance" : "official",
+  "publicationAppendEnabled" : true,
+  "publicationDate" : 1625514950,
+  "publicationGroup" : 17730318,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1625514949,
+  "tableId" : 18375388,
+  "totalTimesRated" : 0,
+  "viewCount" : 2607,
+  "viewLastModified" : 1784151926,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1604611468,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 3789716,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1604611468,
+    "targetAudience" : "public",
+    "workflowId" : 2143,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1604611469,
+      "failureCount" : 0,
+      "startedAt" : 1604611468,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "rtss-j2e7",
+      "displayName" : "RebekahMK"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 543940758,
+    "name" : "ASSET_CD",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "asset_cd",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088508,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "WSP033",
+      "null" : "0",
+      "top" : [ {
+        "item" : "MCI091",
+        "count" : "6"
+      }, {
+        "item" : "ING037",
+        "count" : "6"
+      }, {
+        "item" : "VAR456",
+        "count" : "4"
+      }, {
+        "item" : "WIN800",
+        "count" : "4"
+      }, {
+        "item" : "BRI673",
+        "count" : "4"
+      }, {
+        "item" : "GPK120",
+        "count" : "3"
+      }, {
+        "item" : "ASP516",
+        "count" : "3"
+      }, {
+        "item" : "ABP799",
+        "count" : "3"
+      }, {
+        "item" : "EDG055",
+        "count" : "3"
+      }, {
+        "item" : "SIL245",
+        "count" : "3"
+      }, {
+        "item" : "HID241",
+        "count" : "3"
+      }, {
+        "item" : "WIN092",
+        "count" : "3"
+      }, {
+        "item" : "EVN273",
+        "count" : "3"
+      }, {
+        "item" : "BOW220",
+        "count" : "3"
+      }, {
+        "item" : "PAN043",
+        "count" : "2"
+      }, {
+        "item" : "PAN060",
+        "count" : "2"
+      }, {
+        "item" : "ST2001",
+        "count" : "2"
+      }, {
+        "item" : "NPK454",
+        "count" : "2"
+      }, {
+        "item" : "EVN260",
+        "count" : "2"
+      }, {
+        "item" : "NEB844",
+        "count" : "2"
+      } ],
+      "smallest" : "ABP799",
+      "count" : "154",
+      "cardinality" : "100"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940760,
+    "name" : "ASSET_TYPE",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "asset_type",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088510,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "WETLAND",
+      "null" : "0",
+      "top" : [ {
+        "item" : "WETLAND",
+        "count" : "57"
+      }, {
+        "item" : "NATURAL POND",
+        "count" : "47"
+      }, {
+        "item" : "NATURAL CREEK OR STREAM",
+        "count" : "27"
+      }, {
+        "item" : "CREEK - CONSTRUCTION",
+        "count" : "9"
+      }, {
+        "item" : "NATURAL RIVER",
+        "count" : "5"
+      }, {
+        "item" : "OXBOW",
+        "count" : "4"
+      }, {
+        "item" : "NATURAL LAKE",
+        "count" : "3"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "SPRING",
+        "count" : "1"
+      } ],
+      "smallest" : "18",
+      "count" : "154",
+      "cardinality" : "9"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940761,
+    "name" : "CREATED_DT",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "created_dt",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121429267,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "2020-10-15",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2009-09-09",
+        "count" : "114"
+      }, {
+        "item" : "2020-10-15",
+        "count" : "6"
+      }, {
+        "item" : "2017-01-18",
+        "count" : "3"
+      }, {
+        "item" : "2011-06-21",
+        "count" : "2"
+      }, {
+        "item" : "2011-06-15",
+        "count" : "2"
+      }, {
+        "item" : "2020-08-24",
+        "count" : "2"
+      }, {
+        "item" : "2016-12-07",
+        "count" : "2"
+      }, {
+        "item" : "2020-06-18",
+        "count" : "1"
+      }, {
+        "item" : "2020-01-13",
+        "count" : "1"
+      }, {
+        "item" : "2012-02-21",
+        "count" : "1"
+      }, {
+        "item" : "2011-08-02",
+        "count" : "1"
+      }, {
+        "item" : "2019-10-28",
+        "count" : "1"
+      }, {
+        "item" : "2016-05-03",
+        "count" : "1"
+      }, {
+        "item" : "2010-03-24",
+        "count" : "1"
+      }, {
+        "item" : "2020-01-30",
+        "count" : "1"
+      }, {
+        "item" : "2020-01-10",
+        "count" : "1"
+      }, {
+        "item" : "2013-06-25",
+        "count" : "1"
+      }, {
+        "item" : "2010-02-22",
+        "count" : "1"
+      }, {
+        "item" : "2009-12-04",
+        "count" : "1"
+      }, {
+        "item" : "2013-06-24",
+        "count" : "1"
+      } ],
+      "smallest" : "2009-09-09",
+      "count" : "154",
+      "cardinality" : "30"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940762,
+    "name" : "LIFE_CYCLE_STATUS",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "life_cycle_status",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088511,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "INSTALLED",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ACTIVE",
+        "count" : "136"
+      }, {
+        "item" : "INSTALLED",
+        "count" : "18"
+      } ],
+      "smallest" : "ACTIVE",
+      "count" : "154",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940763,
+    "name" : "LOCATION_DETAIL",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "location_detail",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088512,
+    "cachedContents" : {
+      "non_null" : "76",
+      "largest" : "W SIDE OF DEERFOOT TR; N OF SOUTHLAND DR",
+      "null" : "78",
+      "top" : [ {
+        "item" : "MCCALL LAKE GOLF COURSE",
+        "count" : "6"
+      }, {
+        "item" : "BRIDLEWOOD WETLAND",
+        "count" : "5"
+      }, {
+        "item" : "BETWEEN NOSE CREEK AND CENTRE ST",
+        "count" : "4"
+      }, {
+        "item" : "PEARCE ESTATES",
+        "count" : "4"
+      }, {
+        "item" : "109 EVANSTON WY NW",
+        "count" : "3"
+      }, {
+        "item" : "CALGARY ELKS LODGE AND GOLF COURSE",
+        "count" : "3"
+      }, {
+        "item" : "FOX HOLLOW GOLF COURSE",
+        "count" : "3"
+      }, {
+        "item" : "WEASELHEAD",
+        "count" : "3"
+      }, {
+        "item" : "17 AV AND 85 ST SW",
+        "count" : "3"
+      }, {
+        "item" : "W SIDE OF DEERFOOT TR; N OF SOUTHLAND DR",
+        "count" : "2"
+      }, {
+        "item" : "HIDDEN CREEK GR NW",
+        "count" : "2"
+      }, {
+        "item" : "19 FREEPORT WY NE",
+        "count" : "2"
+      }, {
+        "item" : "CONFEDERATION PARK",
+        "count" : "2"
+      }, {
+        "item" : "CONFEDERATION PARK GOLF COURSE",
+        "count" : "2"
+      }, {
+        "item" : "BETWEEN 64 AV NE AND BEDDINGTON TR",
+        "count" : "1"
+      }, {
+        "item" : "BETWEEN BEAVER DAM RD NE AND RR TRACKS",
+        "count" : "1"
+      }, {
+        "item" : "BETWEEN CENTRE ST AND COUNTRY HILLS BV NW",
+        "count" : "1"
+      }, {
+        "item" : "BETWEEN COUNTRY HILLS BV AND HIDDEN CREEK DR NW",
+        "count" : "1"
+      }, {
+        "item" : "BETWEEN GODDARD AV AND BEAVER DAM RD NE",
+        "count" : "1"
+      }, {
+        "item" : "BETWEEN HIDDEN CREEK DR AND STONEY TR NW",
+        "count" : "1"
+      } ],
+      "smallest" : "10602 ROCKY RIDGE RD NW",
+      "count" : "154",
+      "cardinality" : "46"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940764,
+    "name" : "MAINTAINED_BY",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "maintained_by",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088513,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "OUTSIDE AGENCY",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CALGARY PARKS",
+        "count" : "97"
+      }, {
+        "item" : "CALGARY PARKS SHARED",
+        "count" : "30"
+      }, {
+        "item" : "DEVELOPER CONSTRUCTION",
+        "count" : "19"
+      }, {
+        "item" : "CALGARY PARKS AND OTHER BU",
+        "count" : "3"
+      }, {
+        "item" : "OUTSIDE AGENCY",
+        "count" : "2"
+      }, {
+        "item" : "CALGARY ROADS",
+        "count" : "2"
+      }, {
+        "item" : "CALGARY PARKS - LANDSCAPE SERVICE AGREEMENT",
+        "count" : "1"
+      } ],
+      "smallest" : "CALGARY PARKS",
+      "count" : "154",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940767,
+    "name" : "MODIFIED_DT",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "modified_dt",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121429268,
+    "cachedContents" : {
+      "non_null" : "104",
+      "largest" : "2020-10-21",
+      "null" : "50",
+      "top" : [ {
+        "item" : "2013-12-18",
+        "count" : "8"
+      }, {
+        "item" : "2020-10-15",
+        "count" : "7"
+      }, {
+        "item" : "2012-01-23",
+        "count" : "4"
+      }, {
+        "item" : "2019-01-17",
+        "count" : "3"
+      }, {
+        "item" : "2019-01-14",
+        "count" : "3"
+      }, {
+        "item" : "2012-11-15",
+        "count" : "3"
+      }, {
+        "item" : "2016-11-29",
+        "count" : "3"
+      }, {
+        "item" : "2011-08-22",
+        "count" : "3"
+      }, {
+        "item" : "2012-12-13",
+        "count" : "3"
+      }, {
+        "item" : "2017-01-18",
+        "count" : "3"
+      }, {
+        "item" : "2016-05-30",
+        "count" : "3"
+      }, {
+        "item" : "2018-05-24",
+        "count" : "2"
+      }, {
+        "item" : "2012-01-06",
+        "count" : "2"
+      }, {
+        "item" : "2018-03-14",
+        "count" : "2"
+      }, {
+        "item" : "2016-06-09",
+        "count" : "2"
+      }, {
+        "item" : "2016-12-07",
+        "count" : "2"
+      }, {
+        "item" : "2013-02-14",
+        "count" : "2"
+      }, {
+        "item" : "2011-09-28",
+        "count" : "2"
+      }, {
+        "item" : "2019-04-23",
+        "count" : "2"
+      }, {
+        "item" : "2011-11-23",
+        "count" : "1"
+      } ],
+      "smallest" : "2010-02-26",
+      "count" : "154",
+      "cardinality" : "64"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940768,
+    "name" : "multipolygon",
+    "dataTypeName" : "multipolygon",
+    "description" : "",
+    "fieldName" : "multipolygon",
+    "position" : 11,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 121414976,
+    "format" : { }
+  }, {
+    "id" : 543940769,
+    "name" : "NAME",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "name",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088516,
+    "cachedContents" : {
+      "non_null" : "95",
+      "largest" : "WEST NOSE CREEK",
+      "null" : "59",
+      "top" : [ {
+        "item" : "NOSE CREEK",
+        "count" : "12"
+      }, {
+        "item" : "WEST NOSE CREEK",
+        "count" : "8"
+      }, {
+        "item" : "PEARCE ESTATES",
+        "count" : "4"
+      }, {
+        "item" : "BEDDINGTON CREEK",
+        "count" : "3"
+      }, {
+        "item" : "145WPA",
+        "count" : "3"
+      }, {
+        "item" : "89WPA ASPEN WOODS",
+        "count" : "3"
+      }, {
+        "item" : "BOWNESS LAGOON",
+        "count" : "3"
+      }, {
+        "item" : "18WLA - EDGEMONT",
+        "count" : "3"
+      }, {
+        "item" : "112WPA EVANSTON",
+        "count" : "3"
+      }, {
+        "item" : "CARBURN LAGOON",
+        "count" : "2"
+      }, {
+        "item" : "21WLA BRIDLEWOOD",
+        "count" : "2"
+      }, {
+        "item" : "BRIDLEWOOD WETLAND",
+        "count" : "2"
+      }, {
+        "item" : "56WPA - NEW BRIGHTON",
+        "count" : "2"
+      }, {
+        "item" : "103WPA PANORAMA HILLS LOWER POND",
+        "count" : "1"
+      }, {
+        "item" : "75WPA NORTH TUSCANY",
+        "count" : "1"
+      }, {
+        "item" : "76WPA POND B",
+        "count" : "1"
+      }, {
+        "item" : "187WPA",
+        "count" : "1"
+      }, {
+        "item" : "47WPA - TARADALE",
+        "count" : "1"
+      }, {
+        "item" : "95WPA PANORAMA HILLS UPPER POND",
+        "count" : "1"
+      }, {
+        "item" : "35WL ROYAL OAK",
+        "count" : "1"
+      } ],
+      "smallest" : "100WPA CRANSTON",
+      "count" : "154",
+      "cardinality" : "58"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940770,
+    "name" : "STEWARD",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "steward",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121088505,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "RE&DS",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CALGARY PARKS",
+        "count" : "107"
+      }, {
+        "item" : "CALGARY WATER",
+        "count" : "19"
+      }, {
+        "item" : "CALGARY PARKS SHARED",
+        "count" : "8"
+      }, {
+        "item" : "CALGARY RECREATION",
+        "count" : "8"
+      }, {
+        "item" : "PROVINCE OF ALBERTA",
+        "count" : "6"
+      }, {
+        "item" : "CALGARY ROADS",
+        "count" : "4"
+      }, {
+        "item" : "RE&DS",
+        "count" : "1"
+      }, {
+        "item" : "OUTSIDE AGENCY",
+        "count" : "1"
+      } ],
+      "smallest" : "CALGARY PARKS",
+      "count" : "154",
+      "cardinality" : "8"
+    },
+    "format" : { }
+  }, {
+    "id" : 543940772,
+    "name" : "WAM_ID",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "wam_id",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 121828804,
+    "cachedContents" : {
+      "non_null" : "154",
+      "largest" : "N-51365055",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N-30000103",
+        "count" : "1"
+      }, {
+        "item" : "N-30000079",
+        "count" : "1"
+      }, {
+        "item" : "N-30000126",
+        "count" : "1"
+      }, {
+        "item" : "N-30000030",
+        "count" : "1"
+      }, {
+        "item" : "N-51342734",
+        "count" : "1"
+      }, {
+        "item" : "N-30000115",
+        "count" : "1"
+      }, {
+        "item" : "N-30000066",
+        "count" : "1"
+      }, {
+        "item" : "N-30000105",
+        "count" : "1"
+      }, {
+        "item" : "N-30000076",
+        "count" : "1"
+      }, {
+        "item" : "N-30000054",
+        "count" : "1"
+      }, {
+        "item" : "N-30000112",
+        "count" : "1"
+      }, {
+        "item" : "N-30000122",
+        "count" : "1"
+      }, {
+        "item" : "N-30000004",
+        "count" : "1"
+      }, {
+        "item" : "N-50880402",
+        "count" : "1"
+      }, {
+        "item" : "N-30000017",
+        "count" : "1"
+      }, {
+        "item" : "N-30000121",
+        "count" : "1"
+      }, {
+        "item" : "N-30000020",
+        "count" : "1"
+      }, {
+        "item" : "N-30000019",
+        "count" : "1"
+      }, {
+        "item" : "N-30000114",
+        "count" : "1"
+      }, {
+        "item" : "N-30000102",
+        "count" : "1"
+      } ],
+      "smallest" : "N-30000001",
+      "count" : "154",
+      "cardinality" : "154"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "License/Attribution" : {
+        "License URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier" : {
+        "Organization" : "The City of Calgary",
+        "Business Unit" : "Parks and Open Spaces-PK"
+      },
+      "Time/Date" : {
+        "Update Frequency" : "Irregular"
+      },
+      "Geospatial Information" : {
+        "Map Projection" : "EPSG:4326 WGS84",
+        "Dataset contains geospatial information" : "Yes"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "water", "environmental", "pond", "wetland", "stream", "creek" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
