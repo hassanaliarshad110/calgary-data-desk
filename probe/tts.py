@@ -25,6 +25,50 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
+# --- temporary MOMENT watch fetch (2026-12-21 16:41) ---
+import time, urllib.parse, threading, concurrent.futures as cf
+mw = os.path.join(out, 'moment1641'); os.makedirs(mw, exist_ok=True)
+def _get(u, n=5, pause=15, t=30):
+    err = ''
+    for i in range(n):
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t).read().decode('utf-8', 'replace')
+        except Exception as e:
+            err = 'ERR ' + repr(e); print(u[:90], err, flush=True); time.sleep(pause)
+    return err
+def _wd():
+    time.sleep(330); open(os.path.join(mw, 'WATCHDOG.txt'), 'w').write('timed out'); os._exit(0)
+threading.Thread(target=_wd, daemon=True).start()
+W = urllib.parse.quote
+S = 'https://data.calgary.ca/resource/35ra-9556.json?'
+A = 'https://api.weather.gc.ca/collections/'
+def swob(day):
+    for host in ('https://dd.weather.gc.ca', 'https://hpfx.collab.science.gc.ca'):
+        for base in (host + '/today/observations/swob-ml/%s/CYYC/' % day, host + '/%s/WXO-DD/observations/swob-ml/%s/CYYC/' % (day, day)):
+            idx = _get(base, 1, 1, 25)
+            files = [] if idx.startswith('ERR') else sorted(set(re.findall(r'href="([^"]+\.xml)"', idx)))
+            if not files: continue
+            def one(f):
+                return f, dict(re.findall(r'<element name="([^"]+)"[^>]*?value="([^"]*)"', _get(base + f, 3, 2, 25)))
+            with cf.ThreadPoolExecutor(8) as ex: json.dump(dict(ex.map(one, files)), open(os.path.join(mw, 'swob_%s.json' % day), 'w'), indent=0)
+            return
+J = [('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw'),
+     ('alerts_api.json', A + 'weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'),
+     ('citypage_ab52.json', A + 'citypageweather-realtime/items/ab-52?f=json&lang=en'),
+     ('swob_api.json', A + 'swob-realtime/items?f=json&bbox=-114.05,51.08,-113.95,51.16&datetime=2026-12-20T06:00:00Z/..&limit=500'),
+     ('warnings_page.html', 'https://weather.gc.ca/en/location/index.html?coords=51.046,-114.058'),
+     ('traffic_daily.json', S + '$select=start_dt_utc&$where=' + W("start_dt_utc >= '2025-12-01T00:00:00'") + '&$limit=50000&$order=start_dt_utc'),
+     ('traffic_count.json', S + '$select=' + W('date_trunc_ymd(start_dt_utc) as d,count(*) as n') + '&$group=d&$order=' + W('d DESC') + '&$limit=400'),
+     ('traffic_today.json', S + '$where=' + W("start_dt_utc >= '2026-12-21T06:00:00'") + '&$limit=5000&$order=start_dt_utc')]
+for y in range(1926, 2027):
+    for st in ((2205,) if y < 2012 else (2205, 50430) if y == 2012 else (50430,)):
+        J.append(('hist_%d_%d.csv' % (y, st), 'https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=%d&Year=%d&Month=12&Day=21&timeframe=2&submit=Download+Data' % (st, y)))
+def dl(j): open(os.path.join(mw, j[0]), 'w').write(_get(j[1]))
+with cf.ThreadPoolExecutor(12) as ex:
+    fs = [ex.submit(dl, j) for j in J] + [ex.submit(swob, d) for d in ('20261220', '20261221')]
+    cf.wait(fs)
+for f in fs: print(f.exception())
+sys.stdout.flush(); os._exit(0)
+# --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
 L = json.load(open(os.path.join(HERE, 'tts_lines.json')))
 cfg = L.pop('_cfg', {})
