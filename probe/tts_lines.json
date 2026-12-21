@@ -2,11 +2,11 @@
  "v": [
   "On this day in nineteen twelve, Calgary had a man ready to walk the world.",
   "A hundred and fourteen years ago today, the Edmonton Bulletin said he'd leave in a suit of newspapers.",
-  "The plan? About forty thousand kilometres on foot, without a dollar. He couldn't beg, borrow or steal.",
-  "The prize was a wager: a section of land in northern Alberta.",
+  "He'd walk about forty thousand kilometres without a dollar, and he couldn't beg, borrow or steal.",
+  "The wager? A section of land in northern Alberta.",
   "His route? Ottawa, Europe, India, Australia, Peru, Mexico, and back to Calgary.",
-  "Almost a year later, the same paper said his honeymoon walk around the world was on hold, after about eleven thousand kilometres.",
-  "Today, his goal would mean walking every regional pathway in Calgary, about forty times.",
+  "Almost a year later, the paper said his honeymoon walk around the world was on hold, after about eleven thousand kilometres.",
+  "His full goal, today? Every regional pathway in Calgary, about forty times.",
   "Would you walk it for the land, yes or no?"
  ],
  "_cfg": {
@@ -16,6 +16,5 @@
   "speed": {
    "v": 0.9
   }
- },
- "_note": "voiced as 9 lines; line 4 (tenfold) was cut after voicing for length, not re-voiced"
+ }
 }
