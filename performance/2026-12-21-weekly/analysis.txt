@@ -1,0 +1,64 @@
+TOTAL 365,675 (prev 133,378, +232,297, +174.2%)
+FB 256,945 27 +149.7% median 3222
+IG 107,834 38 +259.1% median 493.0
+YT 896 27 +94.4% median 15
+last week's posts today: FB 176613 26 IG 31612 34
+last week FB >=10k now: [('This road around Calgary took a lifetime to close. 🛣️', 35756), ("Calgary's CTrain runs on the wind. 🌬️🚆", 24568), ("Calgary's airport has the longest runway in Canada.", 14637), ('Those giant white numbers on a Calgary hill were made by sol', 38020)]
+MOMENT share of FB+IG: 154940 FB 100544 IG 54396
+combined top [("Peace Bridge wasn't allowed to stand in the river (flagship)", 80712), ('Moment: did you hear that wind?', 79103), ('Moment: heavy snow expected tonight', 75857), ('Slopes by Canada Olympic Park were a bison trap', 15130), ("Right Now: free New Year's Eve fireworks", 14810), ("Calgary's only river delta started with a dam (Weaselhead)", 9555)]
+without biggest 284963 vs prev 116930
+without top 3 130003
+median reel video 3060 39
+FB>=10k [('Moment: heavy snow expected tonight', 62447), ("Peace Bridge wasn't allowed to stand in the river (flagship)", 59308), ('Moment: did you hear that wind?', 38097), ('Slopes by Canada Olympic Park were a bison trap', 14011), ("Right Now: free New Year's Eve fireworks", 14240)]
+IG median skip 57.599999999999994 shares 1372 per1k 12.7 saves 333
+IG excl On This Day+Heroes skip 50.849999999999994 26
+IG skip<45 6 [('Mount Royal University campus was an airfield', 39.5), ("Peace Bridge wasn't allowed to stand in the river (flagship)", 31.3), ('Moment: did you hear that wind?', 39.5), ("Marda Loop's name: two people and a streetcar", 42.5), ("Calgary's only river delta started with a dam (Weaselhead)", 44.0), ("Alberta's new school flag rules", 38.5)]
+IG 5+/1k 16 [('A brick factory once stood in Edworthy Park', 9.1), ('Moment: heavy snow expected tonight', 27.7), ('Right Now: is your street on the plow map?', 11.2), ('Mount Royal University campus was an airfield', 6.7), ("Peace Bridge wasn't allowed to stand in the river (flagship)", 8.9), ('Moment: did you hear that wind?', 13.4), ('Right Now: Friday carts move', 14.0), ('A million trout grow up in this park', 9.7), ('Cloudy tap water soon', 13.5), ("Marda Loop's name: two people and a streetcar", 10.0), ('Right Now: up before the sun?', 9.2), ('Transit fares go up Jan 1', 19.4), ('Ogden Pt 1: giant rail shop on open prairie', 6.7), ("Right Now: free New Year's Eve fireworks", 33.4), ("Saddledome's last winter (flagship)", 5.2), ("Alberta's new school flag rules", 7.8)]
+views-weighted watch FB 15.2 IG 17.2
+FB slot | MOMENT 50,272.0 (2) · RIGHTNOW 14,240.0 (1) · NOSTALGIA 6,480.0 (1) · FLAGSHIP 5,386.0 (3) · PM 5,255.0 (6) · ORIGINS 2,894.0 (1) · HISTORY 2,430.0 (7) · HEROES 1,160.0 (6)
+FB topic | right-now: weather 50,272.0 (2) · right-now: event 14,240.0 (1) · places 5,925.5 (8) · history 2,449.5 (16)
+FB hook | you / what's coming 38,343.5 (2) · you / today 38,097.0 (1) · place with a twist 7,939.0 (3) · nostalgia / was once 6,480.0 (1) · where the name comes from 6,465.0 (1) · last chance / headline 5,386.0 (1) · hidden past 3,499.0 (5) · date-led 2,430.0 (7) · story 1,160.0 (6)
+FB band | <=25 s 6,465.0 (7) · 26-45 s 4,474.5 (6) · 46-75 s 3,058.0 (8) · unknown 1,160.0 (6)
+FB tb | 12-14 32,347.0 (4) · 20+ 23,018.0 (2) · 14-17 6,480.0 (1) · 17-20 3,485.0 (11) · before 11 2,976.0 (2) · 11-12 2,430.0 (7)
+IG slot | MOMENT 27,198.0 (2) · CIVIC 2,056.0 (3) · RIGHTNOW 1,373.0 (7) · PM 1,368.0 (6) · ORIGINS 430.5 (4) · FLAGSHIP 384.0 (3) · NOSTALGIA 241.0 (1) · HISTORY 236.0 (7) · HEROES 177.0 (5)
+IG topic | right-now: weather 6,851.0 (4) · right-now: map 4,889.0 (1) · news 2,103.0 (2) · right-now: city deadline 1,993.0 (1) · money and bills 1,647.0 (1) · right-now: nature 1,514.0 (1) · right-now: safety 1,373.0 (1) · places 1,368.0 (8) · right-now: event 539.0 (1) · history 238.5 (18)
+IG hook | you / map 4,889.0 (1) · headline 2,056.0 (1) · you / what's coming 1,993.0 (5) · place with a twist 1,685.5 (4) · you / today 1,514.0 (5) · hidden past 1,119.0 (5) · you / place 802.0 (2) · last chance / headline 384.0 (1) · nostalgia / was once 241.0 (1) · date-led 236.0 (7) · story 177.0 (5) · where the name comes from 100.0 (1)
+IG band | 26-45 s 1,510.0 (12) · <=25 s 1,363.5 (10) · 46-75 s 333.0 (11) · unknown 177.0 (5)
+IG tb | 20+ 21,254.5 (2) · 12-14 6,897.0 (4) · 14-17 1,851.5 (4) · 17-20 539.0 (17) · before 11 430.5 (4) · 11-12 236.0 (7)
+YT slot | PM 37.0 (5) · NOSTALGIA 34.0 (1) · FLAGSHIP 25.5 (2) · MOMENT 20.0 (1) · CIVIC 16.0 (3) · HEROES 15.0 (1) · RIGHTNOW 12.5 (6) · FILM 12.5 (4) · ORIGINS 7.0 (3) · YTLONG 4.0 (1)
+YT topic | places 31.0 (9) · right-now: event 31.0 (1) · right-now: weather 20.0 (3) · news 16.0 (2) · money and bills 16.0 (1) · history 13.5 (8) · right-now: nature 12.0 (1) · right-now: city deadline 7.0 (1) · right-now: map 5.0 (1)
+YT hook | place with a twist 62.0 (4) · nostalgia / was once 34.0 (1) · last chance / headline 33.0 (1) · headline 29.0 (1) · you / what's coming 19.0 (4) · hidden past 18.0 (3) · story 15.0 (1) · where the name comes from 15.0 (1) · you / today 14.5 (4) · - 12.5 (4) · you / map 5.0 (1) · you / place 5.0 (1) · list promise 4.0 (1)
+YT band | <=25 s 31.0 (9) · 26-45 s 16.0 (7) · unknown 14.5 (2) · 46-75 s 11.5 (6) · >75 s 4.0 (3)
+YT tb | 20+ 56.5 (2) · 11-12 31.0 (1) · 12-14 25.5 (2) · 14-17 16.0 (5) · 17-20 13.5 (12) · before 11 12.0 (5)
+IG skip slot | HEROES 77.8 (5) · HISTORY 66.8 (7) · FLAGSHIP 59.1 (3) · RIGHTNOW 58.4 (7) · ORIGINS 58.3 (4) · CIVIC 50.8 (3) · NOSTALGIA 49.0 (1) · PM 44.8 (6) · MOMENT 42.5 (2)
+IG skip topic | right-now: event 69.5 (1) · history 66.0 (18) · right-now: nature 59.2 (1) · right-now: safety 58.4 (1) · money and bills 51.2 (1) · right-now: city deadline 50.9 (1) · right-now: weather 49.3 (4) · right-now: map 48.2 (1) · places 44.8 (8) · news 44.6 (2)
+IG skip hook | story 77.8 (5) · date-led 66.8 (7) · last chance / headline 61.4 (1) · hidden past 59.0 (5) · you / today 58.4 (5) · you / place 56.3 (2) · you / what's coming 50.9 (5) · nostalgia / was once 49.0 (1) · you / map 48.2 (1) · place with a twist 45.8 (4) · where the name comes from 42.5 (1) · headline 38.5 (1)
+IG skip band | unknown 77.8 (5) · 46-75 s 59.1 (11) · 26-45 s 51.0 (12) · <=25 s 49.2 (10)
+IG sh/1k slot | MOMENT 20.6 (2) · CIVIC 13.5 (3) · RIGHTNOW 9.2 (7) · PM 7.9 (6) · FLAGSHIP 5.2 (3) · ORIGINS 0.7 (4) · HISTORY 0.0 (7) · HEROES 0.0 (5) · NOSTALGIA 0.0 (1)
+FB TOP [('Moment: heavy snow expected tonight', 62447), ("Peace Bridge wasn't allowed to stand in the river (flagship)", 59308), ('Moment: did you hear that wind?', 38097)] BOTTOM [('Heroes Ep 2 Pt 2: plane beside a school †', 964), ('Heroes Ep 2 Pt 4: the cairn †', 957), ('Heroes Ep 2 Pt 3: George Medal †', 738)]
+IG TOP [('Moment: did you hear that wind?', 40986), ("Peace Bridge wasn't allowed to stand in the river (flagship)", 21404), ('Moment: heavy snow expected tonight', 13410)] BOTTOM [('Heroes Ep 1 Pt 4: Lancaster in Nanton †', 149), ('Heroes Ep 2 Pt 3: George Medal †', 126), ("Marda Loop's name: two people and a streetcar", 100)]
+YT TOP [('A million trout grow up in this park', 368), ("Calgary's only river delta started with a dam (Weaselhead)", 93), ('Right Now: plans for Friday? then snow', 44)] BOTTOM [('Peace Bridge film (YouTube)', 4), ('8 Surprising Stories, Vol. 1 (YouTube long)', 4), ('Cloudy tap water soon', 3)]
+YT long 6 63 wm 73.7 weighted AVD 70 [('8 Surprising Stories, Vol. 1 (YouTube long)', 194, 4), ('Ogden Shops Origins film (YouTube)', 194, 15)]
+YT shorts 21 833 18 YT all videos in period 1383 89 last uploads 2026-12-19 19:46:39
+YT traffic 5679 {'EXT_URL': '1%', 'HASHTAGS': '0%', 'NOTIFICATION': '0%', 'NO_LINK_OTHER': '1%', 'PLAYLIST': '0%', 'RELATED_VIDEO': '2%', 'SHORTS': '49%', 'SUBSCRIBER': '16%', 'YT_CHANNEL': '4%', 'YT_OTHER_PAGE': '2%', 'YT_PLAYLIST_PAGE': '0%', 'YT_SEARCH': '25%'}
+fb Mon [(10, 15247), (12, 14786), (11, 14246), (9, 13034), (17, 13011)]
+fb Tue [(10, 14999), (12, 14646), (11, 13949), (13, 12497), (16, 12454)]
+fb Wed [(12, 15834), (10, 15528), (11, 14677), (13, 13094), (9, 12813)]
+fb Thu [(10, 12351), (12, 11965), (11, 11510), (18, 10561), (9, 10490)]
+fb Fri [(10, 12767), (12, 12237), (11, 11682), (13, 10676), (9, 10439)]
+fb Sat [(10, 8850), (11, 7880), (12, 7871), (9, 7044), (13, 6516)]
+fb Sun [(10, 7653), (12, 6913), (18, 6739), (11, 6609), (9, 6266)]
+ig Mon [(20, 323), (16, 310), (17, 302), (19, 300), (21, 297)]
+ig Tue [(16, 330), (19, 324), (17, 322), (20, 321), (18, 305)]
+ig Wed [(15, 315), (19, 308), (20, 308), (17, 306), (18, 298)]
+ig Thu [(14, 357), (15, 354), (21, 352), (11, 347), (16, 347)]
+ig Fri [(20, 450), (15, 443), (17, 442), (18, 439), (10, 437)]
+ig Sat [(20, 252), (19, 249), (13, 247), (14, 247), (10, 244)]
+ig Sun [(20, 325), (19, 320), (18, 313), (21, 310), (11, 302)]
+yt Mon [(16, 9351), (15, 8608), (14, 7909), (10, 7794), (17, 7715)]
+yt Tue [(16, 10353), (17, 9202), (15, 9036), (14, 8899), (10, 8609)]
+yt Wed [(16, 12033), (15, 11147), (14, 10385), (10, 9951), (17, 9943)]
+yt Thu [(16, 11979), (10, 10723), (15, 10571), (14, 10183), (17, 10004)]
+yt Fri [(16, 10698), (10, 10537), (14, 10485), (13, 10208), (15, 10195)]
+yt Sat [(16, 5880), (10, 5392), (17, 5187), (12, 5108), (15, 4834)]
+yt Sun [(16, 5648), (17, 5417), (18, 5189), (15, 4563), (10, 4402)]

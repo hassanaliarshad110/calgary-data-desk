@@ -4,6 +4,163 @@ Newest week at the top. Written by the Monday weekly review (PLAYBOOK section 0b
 
 ---
 
+## Week of Dec 14-20, 2026 (review run Dec 21, 2026)
+
+**Total: 365,675 views on this week's posts** (Facebook 256,945 on 27 reels · Instagram 107,834 on 38 reels · YouTube 896 on 27 uploads with data). Week before (Dec 7-13, measured the same way): 133,378, so **+232,297 (+174%)**: Facebook +150%, Instagram +259%, YouTube +94%. Three stories made 64% of it: the Peace Bridge (80,712 on all platforms), the wind gust (79,103) and the snowfall warning (75,857). Without the two weather moments, Facebook is still +52% (156,401) and Instagram +78% (53,438); the week before had no weather moment. The typical post did not jump: median Facebook reel **3,222**, median Instagram reel **493**: 16 of the 38 Instagram reels were On This Day, Heroes or Origins parts, and most of those stayed under 600 views. Median Instagram 3-second skip **57.6%** (59.8% the week before; target under 45%). Instagram shares 1,372 (231 the week before), **12.7 per 1,000 views** (target 5+, met; 8.4 without the two moments); saves 333 (88). YouTube: 1,383 views on all videos in the period (789 the week before); subscribers **22** (17 at the last review; target 100 by end of January).
+
+How this was measured: per post from Metricool on Dec 21 ~11:20 (same fields as last week), matched to log.json by caption and post time, worked out in Python (`performance/2026-12-21-weekly/`: raw pulls *.json, analyze.py, analysis.txt, tables.md). Counts are lifetime on Dec 21 for posts published Mon Dec 14 00:00 - Sun Dec 20 23:59 Calgary, so Sunday posts have had under a day. Topic and hook types are our own labels. Facebook gives no reach, shares, saves or skip rate per reel; "Actions" is Metricool's FBRE07. *Instagram comments minus our own first-comment link. † = not in the studio log (Heroes of Calgary). YouTube has no data yet for uploads after Sat Dec 19 19:46 (Peace Bridge, snow-warning, storm-pond and brick-factory Shorts). Instagram retention (IGRE27) came back empty. Metricool shows fewer views than people reached on three Instagram reels (Marda Loop 100 vs 196, Friday-then-snow 292 vs 341, Heroes Part 3 126 vs 161), so those counts are too low. Site visits by campaign are not available to this run, so clicks to calgaryinsight.ca are not measured here.
+
+**Last week's posts kept growing:** the 26 Facebook reels of Dec 7-13 had 102,892 views at the Dec 14 review and have 176,613 today (+72%). Signal Hill went from 14,634 to 38,020, Stoney Trail 13,963 to 35,756, CTrain wind 11,351 to 24,568 and the airport runway part 7,848 to 14,637 (a new 10,000+ winner). The 34 Instagram reels barely moved (30,025 to 31,612).
+
+### Per platform
+
+#### Facebook Reels (27; sorted by views)
+
+| Post | Slot | Topic | Hook | Length | Posted (Calgary) | Views | Avg watch | Actions | Likes |
+|---|---|---|---|---|---|---|---|---|---|
+| Moment: heavy snow expected tonight | MOMENT | right-now: weather | you / what's coming | 30 s | Sun 12:15 | **62,447** | 12 s | 154 | 497 |
+| Peace Bridge wasn't allowed to stand in the river (flagship) | FLAGSHIP | places | place with a twist | 75 s | Sat 12:32 | **59,308** | 26 s | 135 | 586 |
+| Moment: did you hear that wind? | MOMENT | right-now: weather | you / today | 28 s | Fri 20:45 | **38,097** | 14 s | 47 | 278 |
+| Right Now: free New Year's Eve fireworks | RIGHTNOW | right-now: event | you / what's coming | 24 s | Tue 19:45 | **14,240** | 6 s | 23 | 78 |
+| Slopes by Canada Olympic Park were a bison trap | PM | places | hidden past | 20 s | Wed 18:30 | **14,011** | 9 s | 34 | 164 |
+| Calgary's only river delta started with a dam (Weaselhead) | PM | places | place with a twist | 23 s | Mon 20:45 | **7,939** | 10 s | 9 | 67 |
+| Remember This: Calgary Cannons | NOSTALGIA | history | nostalgia / was once | 34 s | Thu 14:03 | **6,480** | 12 s | 26 | 80 |
+| Marda Loop's name: two people and a streetcar | PM | places | where the name comes from | 25 s | Thu 18:30 | **6,465** | 7 s | 6 | 45 |
+| Saddledome's last winter (flagship) | FLAGSHIP | places | last chance / headline | 62 s | Tue 12:32 | **5,386** | 12 s | 16 | 58 |
+| Heroes Ep 2 Pt 1: teacher ran into a fire † | HEROES | history | story | ? | Tue 17:04 | **4,855** | 30 s | 19 | 83 |
+| Mount Royal University campus was an airfield | PM | places | hidden past | 21 s | Sat 18:30 | **4,045** | 8 s | 7 | 26 |
+| Fort Calgary was sold to a railway (flagship) | FLAGSHIP | history | hidden past | 61 s | Thu 12:32 | **3,499** | 14 s | 14 | 57 |
+| A million trout grow up in this park | PM | places | place with a twist | 24 s | Fri 18:30 | **3,485** | 8 s | 7 | 55 |
+| On This Day 1909: one station for three railways | HISTORY | history | date-led | 47 s | Mon 11:04 | **3,222** | 11 s | 6 | 36 |
+| Heroes Ep 2 full film † | HEROES | history | story | ? | Sat 09:07 | **3,058** | 34 s | 14 | 58 |
+| Ogden Pt 3: rail shop built naval guns | ORIGINS | history | hidden past | 66 s | Fri 10:03 | **2,894** | 10 s | 14 | 47 |
+| On This Day 1907: city voted on a big fair | HISTORY | history | date-led | 46 s | Fri 11:12 | **2,753** | 10 s | 7 | 33 |
+| On This Day 1910: railway to Chestermere never finished | HISTORY | history | date-led | 40 s | Wed 11:12 | **2,469** | 9 s | 2 | 22 |
+| On This Day 1900: almost no empty houses | HISTORY | history | date-led | 47 s | Sun 11:04 | **2,430** | 10 s | 6 | 13 |
+| A brick factory once stood in Edworthy Park | PM | places | hidden past | 20 s | Sun 18:30 | **2,187** | 8 s | 5 | 23 |
+| Heroes Ep 1 Pt 4: Lancaster in Nanton † | HEROES | history | story | ? | Mon 18:05 | **1,356** | 7 s | 6 | 13 |
+| On This Day 1906: Alberta Hotel not sold | HISTORY | history | date-led | 50 s | Tue 11:04 | **1,247** | 8 s | 4 | 14 |
+| On This Day 1903: phone line to Edmonton | HISTORY | history | date-led | 44 s | Thu 11:09 | **1,242** | 15 s | 2 | 18 |
+| On This Day 1901: pennies not wanted | HISTORY | history | date-led | 43 s | Sat 11:09 | **1,171** | 7 s | 3 | 8 |
+| Heroes Ep 2 Pt 2: plane beside a school † | HEROES | history | story | ? | Wed 17:05 | **964** | 16 s | 2 | 11 |
+| Heroes Ep 2 Pt 4: the cairn † | HEROES | history | story | ? | Fri 17:04 | **957** | 12 s | 2 | 8 |
+| Heroes Ep 2 Pt 3: George Medal † | HEROES | history | story | ? | Thu 17:03 | **738** | 10 s | 5 | 7 |
+
+#### Instagram Reels (38; sorted by views)
+
+| Post | Slot | Topic | Hook | Posted | Views | Avg watch | 3-s skip | Shares | per 1k views | Saves | Comments* |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Moment: did you hear that wind? | MOMENT | right-now: weather | you / today | Fri 20:46 | **40,986** | 14.1 s | 39.5% | 551 | 13.4 | 106 | 13 |
+| Peace Bridge wasn't allowed to stand in the river (flagship) | FLAGSHIP | places | place with a twist | Sat 12:33 | **21,404** | 35.1 s | 31.3% | 190 | 8.9 | 97 | 19 |
+| Moment: heavy snow expected tonight | MOMENT | right-now: weather | you / what's coming | Sun 12:17 | **13,410** | 13.3 s | 45.5% | 372 | 27.7 | 20 | 3 |
+| Right Now: is your street on the plow map? | RIGHTNOW | right-now: map | you / map | Sat 19:45 | **4,889** | 12.9 s | 48.2% | 55 | 11.2 | 16 | 0 |
+| Mount Royal University campus was an airfield | PM | places | hidden past | Sat 18:31 | **3,002** | 10.2 s | 39.5% | 20 | 6.7 | 21 | 1 |
+| Cloudy tap water soon | CIVIC | news | you / what's coming | Fri 15:03 | **2,150** | 13.5 s | 50.8% | 29 | 13.5 | 12 | 0 |
+| Alberta's new school flag rules | CIVIC | news | headline | Mon 15:05 | **2,056** | 17.2 s | 38.5% | 16 | 7.8 | 5 | 11 |
+| Right Now: Friday carts move | RIGHTNOW | right-now: city deadline | you / what's coming | Fri 19:46 | **1,993** | 9.1 s | 50.9% | 28 | 14.0 | 1 | 0 |
+| A million trout grow up in this park | PM | places | place with a twist | Fri 18:31 | **1,848** | 9.0 s | 47.5% | 18 | 9.7 | 6 | 0 |
+| Transit fares go up Jan 1 | CIVIC | money and bills | you / today | Wed 15:03 | **1,647** | 10.9 s | 51.2% | 32 | 19.4 | 6 | 3 |
+| Calgary's only river delta started with a dam (Weaselhead) | PM | places | place with a twist | Mon 20:45 | **1,523** | 8.3 s | 44.0% | 3 | 2.0 | 5 | 0 |
+| Right Now: up before the sun? | RIGHTNOW | right-now: nature | you / today | Wed 19:45 | **1,514** | 12.8 s | 59.2% | 14 | 9.2 | 3 | 0 |
+| Ogden Pt 4: railway's head office moved there | ORIGINS | history | you / place | Sat 10:05 | **1,384** | 14.6 s | 50.2% | 2 | 1.4 | 4 | 1 |
+| Right Now: stay off the frozen pond | RIGHTNOW | right-now: safety | you / today | Sun 19:46 | **1,373** | 8.0 s | 58.4% | 2 | 1.5 | 0 | 1 |
+| A brick factory once stood in Edworthy Park | PM | places | hidden past | Sun 18:31 | **1,213** | 6.4 s | 59.0% | 11 | 9.1 | 5 | 0 |
+| Slopes by Canada Olympic Park were a bison trap | PM | places | hidden past | Wed 18:31 | **1,119** | 8.6 s | 45.6% | 1 | 0.9 | 2 | 0 |
+| On This Day 1900: almost no empty houses | HISTORY | history | date-led | Sun 11:06 | **630** | 19.4 s | 49.9% | 0 | 0.0 | 1 | 0 |
+| Ogden Pt 1: giant rail shop on open prairie | ORIGINS | history | place with a twist | Wed 10:05 | **595** | 12.3 s | 54.2% | 4 | 6.7 | 5 | 0 |
+| Right Now: free New Year's Eve fireworks | RIGHTNOW | right-now: event | you / what's coming | Tue 19:46 | **539** | 7.0 s | 69.5% | 18 | 33.4 | 4 | 0 |
+| On This Day 1910: railway to Chestermere never finished | HISTORY | history | date-led | Wed 11:14 | **447** | 7.9 s | 66.8% | 2 | 4.5 | 2 | 0 |
+| Saddledome's last winter (flagship) | FLAGSHIP | places | last chance / headline | Tue 12:33 | **384** | 10.0 s | 61.4% | 2 | 5.2 | 1 | 1 |
+| Fort Calgary was sold to a railway (flagship) | FLAGSHIP | history | hidden past | Thu 12:32 | **333** | 9.0 s | 59.1% | 0 | 0.0 | 4 | 0 |
+| On This Day 1907: city voted on a big fair | HISTORY | history | date-led | Fri 11:13 | **313** | 7.7 s | 56.8% | 0 | 0.0 | 0 | 0 |
+| Right Now: plans for Friday? then snow | RIGHTNOW | right-now: weather | you / what's coming | Thu 19:45 | **292** | 7.6 s | 53.1% | 1 | 3.4 | 2 | 0 |
+| Ogden Pt 3: rail shop built naval guns | ORIGINS | history | hidden past | Fri 10:04 | **266** | 7.7 s | 65.7% | 0 | 0.0 | 2 | 0 |
+| Heroes Ep 2 Pt 4: the cairn † | HEROES | history | story | Fri 17:07 | **259** | 9.0 s | 70.1% | 0 | 0.0 | 0 | 0 |
+| Right Now: felt that swing today? | RIGHTNOW | right-now: weather | you / today | Mon 19:45 | **253** | 6.8 s | 60.4% | 0 | 0.0 | 0 | 0 |
+| Remember This: Calgary Cannons | NOSTALGIA | history | nostalgia / was once | Thu 14:05 | **241** | 10.9 s | 49.0% | 0 | 0.0 | 0 | 0 |
+| On This Day 1901: pennies not wanted | HISTORY | history | date-led | Sat 11:11 | **236** | 8.3 s | 68.2% | 0 | 0.0 | 0 | 0 |
+| On This Day 1909: one station for three railways | HISTORY | history | date-led | Mon 11:06 | **226** | 6.7 s | 66.2% | 0 | 0.0 | 0 | 0 |
+| Ogden Pt 2: Ogden's streetcar and hotel | ORIGINS | history | you / place | Thu 10:06 | **220** | 7.7 s | 62.4% | 0 | 0.0 | 2 | 0 |
+| Heroes Ep 2 Pt 2: plane beside a school † | HEROES | history | story | Wed 17:08 | **203** | 7.6 s | 77.8% | 0 | 0.0 | 0 | 0 |
+| Heroes Ep 2 Pt 1: teacher ran into a fire † | HEROES | history | story | Tue 17:07 | **177** | 12.3 s | 62.4% | 0 | 0.0 | 1 | 0 |
+| On This Day 1903: phone line to Edmonton | HISTORY | history | date-led | Thu 11:10 | **167** | 8.4 s | 67.5% | 0 | 0.0 | 0 | 0 |
+| On This Day 1906: Alberta Hotel not sold | HISTORY | history | date-led | Tue 11:06 | **167** | 3.5 s | 77.7% | 0 | 0.0 | 0 | 0 |
+| Heroes Ep 1 Pt 4: Lancaster in Nanton † | HEROES | history | story | Mon 18:08 | **149** | 2.9 s | 80.3% | 0 | 0.0 | 0 | 0 |
+| Heroes Ep 2 Pt 3: George Medal † | HEROES | history | story | Thu 17:06 | **126** | 5.7 s | 80.6% | 0 | 0.0 | 0 | 0 |
+| Marda Loop's name: two people and a streetcar | PM | places | where the name comes from | Thu 18:31 | **100** | 11.5 s | 42.5% | 1 | 10.0 | 0 | 0 |
+
+#### YouTube uploads with data (27; sorted by views)
+
+| Upload | Kind | Posted | Views | Avg view duration | Watch min | Likes | Comments |
+|---|---|---|---|---|---|---|---|
+| A million trout grow up in this park | short | Fri 18:32 | 368 | 7 s | 46.6 | 6 | 1 |
+| Calgary's only river delta started with a dam (Weaselhead) | short | Mon 20:46 | 93 | 5 s | 8.7 | 0 | 1 |
+| Right Now: plans for Friday? then snow | short | Thu 19:46 | 44 | 8 s | 6.1 | 0 | 1 |
+| Mount Royal University campus was an airfield | short | Sat 18:32 | 37 | 2 s | 1.8 | 0 | 1 |
+| Remember This: Calgary Cannons | short | Thu 14:05 | 34 | 9 s | 5.7 | 0 | 1 |
+| Saddledome's last winter (flagship) | short | Tue 12:32 | 33 | 23 s | 12.9 | 0 | 0 |
+| Right Now: free New Year's Eve fireworks | short | Tue 19:46 | 31 | 11 s | 5.7 | 1 | 1 |
+| Signal Hill numbers (deferred Short of Dec 10) | short | Mon 11:04 | 31 | 7 s | 3.9 | 1 | 0 |
+| Alberta's new school flag rules | short | Mon 15:05 | 29 | 15 s | 7.7 | 2 | 2 |
+| Moment: did you hear that wind? | short | Fri 20:47 | 20 | 13 s | 4.5 | 1 | 1 |
+| Fort Calgary was sold to a railway (flagship) | short | Thu 12:33 | 18 | 19 s | 5.9 | 1 | 0 |
+| Transit fares go up Jan 1 | short | Wed 15:04 | 16 | 15 s | 4.1 | 0 | 1 |
+| Heroes Ep 2 full film † | long | Sat 09:03 | 15 | 21 s | 5.3 | 0 | 0 |
+| Marda Loop's name: two people and a streetcar | short | Thu 18:32 | 15 | 10 s | 2.6 | 0 | 1 |
+| Ogden Shops Origins film (YouTube) | long | Wed 09:32 | 15 | 194 s | 48.7 | 0 | 0 |
+| Saddledome film (YouTube) | long | Tue 17:32 | 14 | 13 s | 3.1 | 0 | 0 |
+| Right Now: felt that swing today? | short | Mon 19:46 | 13 | 6 s | 1.5 | 0 | 1 |
+| Ogden Pt 3: rail shop built naval guns | short | Fri 10:05 | 12 | 3 s | 0.6 | 0 | 1 |
+| Right Now: up before the sun? | short | Wed 19:46 | 12 | 10 s | 2.2 | 1 | 1 |
+| Fort Calgary film (YouTube) | long | Thu 17:31 | 11 | 11 s | 2.1 | 0 | 0 |
+| Right Now: Friday carts move | short | Fri 19:47 | 7 | 11 s | 1.3 | 0 | 1 |
+| Ogden Pt 1: giant rail shop on open prairie | short | Wed 10:06 | 7 | 30 s | 3.6 | 0 | 1 |
+| Right Now: is your street on the plow map? | short | Sat 19:46 | 5 | 10 s | 0.8 | 0 | 1 |
+| Ogden Pt 4: railway's head office moved there | short | Sat 10:06 | 5 | 17 s | 1.5 | 0 | 1 |
+| Peace Bridge film (YouTube) | long | Sat 17:31 | 4 | 22 s | 1.5 | 0 | 0 |
+| 8 Surprising Stories, Vol. 1 (YouTube long) | long | Sat 15:04 | 4 | 194 s | 13.0 | 0 | 0 |
+| Cloudy tap water soon | short | Fri 15:03 | 3 | 0 s | 0.0 | 0 | 1 |
+
+### Medians (worked out in analyze.py; number of posts in brackets)
+- **Facebook by slot:** weather moment 50,272 (2) · Right Now 14,240 (1, New Year's Eve exception) · Remember This 6,480 (1) · flagship 5,386 (3) · fun fact 5,255 (6) · Origins part 2,894 (1) · On This Day 2,430 (7) · Heroes 1,160 (6).
+- **Facebook by topic:** weather 50,272 (2) · event 14,240 (1) · places 5,926 (8) · history 2,450 (16). No news or money posts went to Facebook this week.
+- **Facebook by hook:** you / what's coming 38,344 (2) · you / today 38,097 (1) · place with a twist 7,939 (3) · nostalgia 6,480 (1) · where the name comes from 6,465 (1) · last-chance headline 5,386 (1) · hidden past 3,499 (5) · date-led 2,430 (7) · story about a person 1,160 (6).
+- **Facebook by length:** 25 s or less 6,465 (7) · 26-45 s 4,475 (6) · 46-75 s 3,058 (8). **By time:** 12-14 32,347 (4) · 20+ 23,018 (2) · 14-17 6,480 (1) · 17-20 3,485 (11) · before 11 2,976 (2) · 11-12 2,430 (7, all On This Day). The time medians mostly follow the topics that ran then.
+- **Instagram by slot (views / skip / shares per 1,000):** weather moment 27,198 / 42.5% / 20.6 · news 2,056 / 50.8% / 13.5 · Right Now 1,373 / 58.4% / 9.2 · fun fact 1,368 / 44.8% / 7.9 · Origins part 431 / 58.3% / 0.7 · flagship 384 / 59.1% / 5.2 · Remember This 241 / 49.0% / 0 · On This Day 236 / 66.8% / 0 · Heroes 177 / 77.8% / 0. Without On This Day and Heroes: median skip 50.9% (26).
+- **Instagram by hook (skip):** headline 38.5% (1) · where the name comes from 42.5% (1) · place with a twist 45.8% (4) · plow map 48.2% (1) · nostalgia 49.0% (1) · you / what's coming 50.9% (5) · you / place 56.3% (2) · you / today 58.4% (5) · hidden past 59.0% (5) · date-led 66.8% (7) · story about a person 77.8% (5). **By length (views / skip):** 26-45 s 1,510 / 51.0% · 25 s or less 1,364 / 49.2% · 46-75 s 333 / 59.1%. **By time (views):** 20+ 21,255 (2) · 12-14 6,897 (4) · 14-17 1,852 (4) · 17-20 539 (17) · before 11 431 (4) · 11-12 236 (7).
+- **Instagram targets (0d):** skip under 45% on 6 of 38 (Peace Bridge 31.3%, school flags 38.5%, wind 39.5%, campus airfield 39.5%, Marda Loop 42.5%, Weaselhead 44.0%); 5+ shares per 1,000 views on 16 of 38 (10 of 34 the week before), led by New Year's Eve 33.4, snow warning 27.7, transit fares 19.4, Friday carts 14.0, cloudy water 13.5, wind 13.4.
+- **Trial reel vs normal (Right Now):** Saturday's plow map was the only trial: 4,889 views, 48.2% skip, 11.2 shares per 1,000. The six normal Right Now reels: median 956 views, 58.8% skip, 6.3 shares per 1,000. That is two trials so far (the first, Dec 12, had 1,170 views); the plow map was also the better topic, so this is a good sign, not proof.
+- **YouTube:** Shorts feed 49% and search 25% of traffic (59% and 20% at the last review; Metricool's traffic window is longer than this week), subscribers 16%, channel pages 4%. Long videos: 6 uploads, 63 views, 74 watch minutes, view-weighted average view **1:10** (target 2:00+; 1:11 the week before). Two passed 2:00: the Ogden Shops film (3:14, 15 views) and the first long compilation, Vol. 1 (3:14, only 4 views by the last count). Shorts: 21 uploads, 833 views, median 18; the trout hatchery Short made 368 of them. Subscribers 17 to 22: reaching 100 by Jan 31 needs about 13 a week.
+
+### Top and bottom 3
+- **Facebook top:** heavy snow expected tonight 62,447 · Peace Bridge 59,308 · did you hear that wind 38,097. In common: something every Calgarian was living through or walks past, said in one plain sentence, with one thing they did not know.
+- **Facebook bottom:** Heroes Ep 2 Part 2 964 · Part 4 957 · Part 3 738. In common: a "Part n of 4" story about a person, with no place most Calgarians recognize. Part 1 did better (4,855, 30 s average watch) and the full film held people longest (34 s, 3,058 views): the story is good, the splitting is the problem.
+- **Instagram top:** wind 40,986 (551 shares) · Peace Bridge 21,404 (190 shares, 97 saves) · snow warning 13,410 (372 shares). In common: a direct question or "there's a reason..." about something seen or felt that week, and a reason to send it to someone.
+- **Instagram bottom:** Heroes Ep 1 Part 4 149 · Heroes Ep 2 Part 3 126 · Marda Loop 100 (its count is unreliable, see above; its 42.5% skip is good). In common for the Heroes parts: 80% gone within 3 seconds.
+- **YouTube top:** trout hatchery 368 · Weaselhead 93 · Friday, then snow 44. In common: a question-style or place-name title about nature or weather. **Bottom:** Peace Bridge film 4 · Vol. 1 4 · cloudy tap water 3 (the two films had under two days of data).
+
+### Findings in plain words
+1. **The big jump is three stories, not the whole schedule.** Two weather moments and one bridge made 235,672 of 365,675 views. The rest (130,003) is still more than last week's total without its best video (116,930).
+2. **"Why does it look like that?" is a new Facebook winner.** The Peace Bridge is the strongest place story since the Bow (162,384 today): a landmark everybody knows, and a rule nobody knew. Same pattern as the blue ring that is a streetlamp (10,925) and the reservoir built to stay empty (18,518).
+3. **Weather works when people really feel it.** The gust and the snow warning went everywhere; an ordinary temperature swing (253) and "enjoy Friday" (292) did not. The daily Right Now reel does better with practical changes: plows, carts, frozen ponds, sunrise.
+4. **News on Instagram works when it changes the viewer's week.** School flags, transit fares and cloudy water did 1,647-2,150 views with 7.8-19.4 shares per 1,000; last week's news median was 1,097.
+5. **Two flagships were average.** The Saddledome's last winter and Fort Calgary opened with news or history instead of a surprise about the place (59-61% skip on Instagram, 333-384 views).
+6. **On This Day and Heroes (parts and film) take many slots for little:** 13 of 27 Facebook reels, 26,462 views (10%); 12 of 38 Instagram reels, 3,100 views (3%) and 2 of 1,372 shares.
+7. **YouTube moved a little:** five new subscribers and nearly double the views, mostly one Short. Long videos still get too few viewers to judge.
+
+### What to change
+- Calendar: 15 rows added (Jan 7-13), now filled to Jan 13, 2027. Six upcoming rows swapped from people, food, statistics and "oldest" topics to places with a hidden reason: The Bow's curve (Dec 22), Confederation Park (Dec 25), the King Eddy (Dec 27), why the streets curve (Dec 29), an open "why does it look like that" pick (Dec 30), Tom Campbell's Hill (Dec 31).
+- PLAYBOOK 0d replicate list: three new patterns (why it looks like that, how it got its name, the biggest one is here), the bison trap and the two weather moments added, and current counts for last week's winners.
+- Instagram Right Now: choose practical changes (plows, carts, closures, fares) over forecasts unless there is an official warning.
+- Best times have not moved (Facebook weekdays 10:00 and 12:00, Sat/Sun 10:00; Instagram 20:00 on Mon/Fri/Sat/Sun, 14:00-16:00 Tue-Thu; YouTube 16:00 daily), so section 7's table stays as it is.
+
+### For Hassan to decide (nothing changed)
+1. **PLAYBOOK section 1 still says "after 2026-12-31, stop and do nothing".** Any run that follows it will stop on Jan 1, although the calendar is filled to Jan 13. Suggested: remove the end date.
+2. Heroes of Calgary on Facebook: post Part 1 and the full film only, like the one-Reel rule for Origins (0d rule 4).
+3. Free city-wide events on Facebook: New Year's Eve got 14,240 as a one-time exception. Allow them as a rule, or keep them out?
+
+---
+
 ## Week of Dec 7-13, 2026 (review run Dec 14, 2026)
 
 **Total: 133,378 views on this week's posts** (Facebook 102,892 on 26 reels · Instagram 30,025 on 34 reels · YouTube 461 on 25 uploads with data). Week before (Nov 30-Dec 6): 370,382, so **-237,004 (-64.0%)**: Facebook -68%, Instagram -32%, YouTube -14%. Without each week's biggest video: 116,930 vs 266,612 (-56%), so the drop is broad, not only the missing 100k fun fact. Median reel video (all platforms): **2,344** (last week 3,709). Median Instagram 3-second skip: **59.8%** (last week 50.4%; target under 45%). Instagram shares: 231 (last week, Instagram + YouTube: 264), **7.7 per 1,000 views** (target 5+, met); Instagram saves 88 (last week 143). YouTube: 789 views on all videos in the period, subscribers **17, unchanged** (0 gained; target 100 by end of January).
