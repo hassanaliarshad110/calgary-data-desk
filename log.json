@@ -15893,9 +15893,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-21T12:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1739735864532007"
+    },
+    "confirmed_by": "2026-12-21 CIVIC run (getScheduledPosts)"
    },
    {
     "metricool_id": 478981874,
@@ -15905,9 +15909,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-21T12:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhOIS9PiKQ5/"
+    },
+    "confirmed_by": "2026-12-21 CIVIC run (getScheduledPosts)"
    },
    {
     "metricool_id": 478981904,
@@ -15917,8 +15925,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-21T12:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/lCRDP5Kvuas"
+    },
+    "confirmed_by": "2026-12-21 CIVIC run (getScheduledPosts)"
    },
    {
     "metricool_id": 478987920,
@@ -15963,6 +15975,108 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://www.canada.ca/content/dam/eccc/documents/pdf/weather/manobs/manobs-8e-am3-2026-09-e.pdf",
    "https://ca.news.yahoo.com/today-calgary-waking-winter-wonderland-130010460.html"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "The water pipe that broke twice has been replaced: the new Bearspaw South feeder main is in service",
+  "topic_used": "News explained: the City announced Mon Dec 21, 2026 that the new 6.5 km steel Bearspaw South Feeder Main is in service, replacing the original concrete main that had critical breaks in June 2024 and December 2025; built in about 11 months, about 3.9 km of it by microtunnelling; restoration work continues; on Nov 26 the City's COO said they would look at what to do with the old pipe once the new one is commissioned.",
+  "changed_from_calendar": null,
+  "why_this_story": "The day's biggest official Calgary announcement (City newsroom, 08:47) plus CTV News the same morning. Materially new since the Dec 18 CIVIC (pipe only being filled; in-service date was a projection). Passed over: today's snowstorm (Dec 20 MOMENT, and today's moments watch owns the measured snowfall), Fish Creek transit changes, McMahon Stadium committee (process).",
+  "facebook_topic_test": "FAIL (infrastructure story, 0d.1; feeder main already on Facebook Nov 27 and Nov 30, 0d.3): Instagram + YouTube only.",
+  "central_figure": "6.5 km steel replacement main in service (City of Calgary newsroom, Dec 21, 2026)",
+  "sources": [
+   "https://newsroom.calgary.ca/bearspaw-south-feeder-main-replacement-reaches-completion/",
+   "https://www.ctvnews.ca/calgary/article/calgarys-new-bearspaw-south-feeder-main-is-now-in-service/",
+   "https://livewirecalgary.com/2026/11/26/construction-bearspaw-south-replacement-line-complete/",
+   "https://globalnews.ca/news/12187257/calgary-bearspaw-water-restrictions-lifted/"
+  ],
+  "length_s": 41.6,
+  "video_path": "studio-videos/2026-12-21-CIVIC/feeder-main-replaced.mp4",
+  "thumbnail": "studio-videos/2026-12-21-CIVIC/feeder-main-replaced-thumb.jpg",
+  "package": "packages/2026-12-21-CIVIC-feeder-main-replaced.md",
+  "scene": "production/2026-12-21-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (underground cutaways, tunnelling tracking shot, City quote card, real map) + Storyteller fly-through inside the pipe + Data Explainer counter; motif: old concrete pipe vs new steel pipe",
+  "link": "https://calgaryinsight.ca/?view=citynews&utm_source=instagram&utm_medium=social&utm_campaign=feeder-main-replaced",
+  "link_check": "No Calgary News article on the completion yet (news/index.json updated 2026-12-20 23:42Z), so ?view=citynews per 0b.5. WebFetch of calgaryinsight.ca was refused by the unattended permission gate (PROVENANCE_REQUIRED), so no live 200 check this run.",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-21-CIVIC.md",
+   "note": "final on-screen wording re-checked by the same auditor after the render: APPROVED. The City's 'Water restrictions are lifted' page could not be opened; C10 checked against Global News and LiveWire."
+  },
+  "narration": {
+   "lines": 9,
+   "durs": [
+    3.029,
+    3.449,
+    5.226,
+    4.245,
+    4.48,
+    4.061,
+    4.517,
+    4.261,
+    5.323
+   ],
+   "voice": "af_heart, base speed 1.05",
+   "asr_mean_acc": 1.0,
+   "asr_check": [],
+   "pauses_closed": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Bearspaw": "heard correctly",
+    "Bow River": "heard correctly"
+   },
+   "note": "checked by listen-back model, not heard by a person"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "fixed on stills: spray kept showing after the new pipe arrived, Follow pill over the headline, frame edges showing on the shake, map labels near the captions",
+    "41.6 s, 1080x1920, 30 fps, -14.5 LUFS, 9.9 MB, no end card",
+    "ending scores 1: the spoken question line is 5.3 s, so question to last frame is 6.4 s (over the 4 s target)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 479183526,
+    "uuid": "8589312620426120746",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8589312620426120746",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-21T15:00 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 21, with this one: 5 (<= 8)"
+   }
   ]
  }
 ]

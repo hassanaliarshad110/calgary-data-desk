@@ -1,0 +1,351 @@
+{
+ "summary": {
+  "v": {
+   "lines": 9,
+   "check": [],
+   "pauses_closed": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary, the water pipe that broke twice has been replaced.",
+    "said": "Calgary, the water pipe that broke twice has been replaced.",
+    "heard": "Calgary, the water pipe that broke twice, has been replaced.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.103,
+    "takes": [
+     {
+      "speed": 1.103,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.147,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.058,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.029,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The City says the new Bearspaw South feeder main is now in service.",
+    "said": "The City says the new Bearspaw South feeder main is now in service.",
+    "heard": "The city says the new Bearspaw South feeder main is now in service.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.449,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "main",
+      "before": "is",
+      "at": 2.29,
+      "was": 0.28,
+      "words": [
+       [
+        "main",
+        1.96,
+        2.18
+       ],
+       [
+        "is",
+        2.18,
+        2.66
+       ],
+       [
+        "now",
+        2.66,
+        2.9
+       ],
+       [
+        "in",
+        2.9,
+        3.08
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The old concrete pipe had critical breaks in June twenty twenty-four and December twenty twenty-five.",
+    "said": "The old concrete pipe had critical breaks in June twenty twenty-four and December twenty twenty-five.",
+    "heard": "The old concrete pipe had critical breaks in June 2024 and December 2025.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.226,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "pipe",
+      "before": "had",
+      "at": 1.16,
+      "was": 0.24,
+      "words": [
+       [
+        "pipe",
+        0.8,
+        1.1
+       ],
+       [
+        "had",
+        1.1,
+        1.54
+       ],
+       [
+        "critical",
+        1.54,
+        1.9
+       ],
+       [
+        "breaks",
+        1.9,
+        2.26
+       ]
+      ]
+     },
+     {
+      "after": "four",
+      "before": "and",
+      "at": 3.75,
+      "was": 0.35,
+      "words": [
+       [
+        "four",
+        2.8,
+        3.52
+       ],
+       [
+        "and",
+        3.52,
+        4.2
+       ],
+       [
+        "december",
+        4.2,
+        4.52
+       ],
+       [
+        "twenty",
+        4.52,
+        5.26
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The new one is steel, six and a half kilometres long, and took about eleven months.",
+    "said": "The new one is steel, six and a half kilometres long, and took about eleven months.",
+    "heard": "The new one is steel, six and a half kilometers long, and took about 11 months.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.245,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Nearly four kilometres was tunnelled, under roads, a rail line and the Bow River.",
+    "said": "Nearly four kilometres was tunnelled, under roads, a rail line and the Boe River.",
+    "heard": "Nearly four kilometers was tunneled under roads, a rail line, and the Bow River.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.48,
+    "input_lufs": -22.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "The City says it reduces the risk of failures that lead to water restrictions.",
+    "said": "The City says it reduces the risk of failures that lead to water restrictions.",
+    "heard": "The city says it reduces the risk of failures that lead to water restrictions.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.061,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "failures",
+      "before": "that",
+      "at": 2.46,
+      "was": 0.33,
+      "words": [
+       [
+        "failures",
+        1.92,
+        2.38
+       ],
+       [
+        "that",
+        2.38,
+        2.88
+       ],
+       [
+        "lead",
+        2.88,
+        3.08
+       ],
+       [
+        "to",
+        3.08,
+        3.28
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "What's next? Restoration work continues in the affected communities.",
+    "said": "What's next? Restoration work continues in the affected communities.",
+    "heard": "What's next? Restoration work continues in the affected communities.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.517,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "work",
+      "before": "continues",
+      "at": 2.39,
+      "was": 0.21,
+      "words": [
+       [
+        "work",
+        1.78,
+        2.38
+       ],
+       [
+        "continues",
+        2.38,
+        2.92
+       ],
+       [
+        "in",
+        2.92,
+        3.34
+       ],
+       [
+        "the",
+        3.34,
+        3.46
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "And the old pipe? Last month, the City said it would look at what to do with it.",
+    "said": "And the old pipe? Last month, the City said it would look at what to do with it.",
+    "heard": "and the old pipe. Last month, the city said it would look at what to do with it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.261,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Did water restrictions change your habits? Yes or no? Drop your thoughts below.",
+    "said": "Did water restrictions change your habits? Yes or no? Drop your thoughts below.",
+    "heard": "Did water restrictions change your habits? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.018,
+    "takes": [
+     {
+      "speed": 1.018,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.059,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.978,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.323,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
