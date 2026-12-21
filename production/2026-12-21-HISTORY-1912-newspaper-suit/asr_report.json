@@ -1,0 +1,220 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    5
+   ],
+   "mean_acc": 0.979
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen twelve, Calgary had a man ready to walk the world.",
+    "said": "On this day in nineteen twelve, Calgary had a man ready to walk the world.",
+    "heard": "On this day in 1912, Calgary had a man ready to walk the world.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.992,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and fourteen years ago today, the Edmonton Bulletin said he'd leave in a suit of newspapers.",
+    "said": "A hundred and fourteen years ago today, the Edmuntn Bulletin said he'd leave in a suit of newspapers.",
+    "heard": "114 years ago today, the Edmonton Bulletin said he'd leave in a suit of newspapers.",
+    "acc": 0.944,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.891,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "He'd walk about forty thousand kilometres without a dollar, and he couldn't beg, borrow or steal.",
+    "said": "He'd walk about forty thousand kilometres without a dollar, and he couldn't beg, borrow or steal.",
+    "heard": "He'd walk about 40,000 kilometers without a dollar, and he couldn't beg, borrow, or steal.",
+    "acc": 0.938,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.938
+     }
+    ],
+    "dur": 6.741,
+    "input_lufs": -23.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The wager? A section of land in northern Alberta.",
+    "said": "The wager? A section of land in northern Alberta.",
+    "heard": "The Wager, a section of land in northern Alberta.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.133,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "His route? Ottawa, Europe, India, Australia, Peru, Mexico, and back to Calgary.",
+    "said": "His route? Ottawa, Europe, India, Australia, Peru, Mexico, and back to Calgary.",
+    "heard": "His route, Ottawa, Europe, India, Australia, Peru, Mexico, and back to Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.693,
+    "input_lufs": -23.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Almost a year later, the paper said his honeymoon walk around the world was on hold, after about eleven thousand kilometres.",
+    "said": "Almost a year later, the paper said his honeymoon walk around the world was on hold, after about eleven thousand kilometres.",
+    "heard": "Almost a year later, the paper said his honeymoon walk around the world was on hold, after about 11,000 kilometers.",
+    "acc": 0.952,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.952
+     }
+    ],
+    "dur": 9.012,
+    "input_lufs": -23.9,
+    "flow_fixed": [
+     {
+      "after": "about",
+      "before": "eleven",
+      "at": 6.97,
+      "was": 0.2,
+      "words": [
+       [
+        "about",
+        6.58,
+        6.96
+       ],
+       [
+        "eleven",
+        6.96,
+        7.5
+       ],
+       [
+        "zero",
+        7.5,
+        8.24
+       ],
+       [
+        "kilometers",
+        8.24,
+        8.66
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "His full goal, today? Every regional pathway in Calgary, about forty times.",
+    "said": "His full goal, today? Every regional pathway in Calgary, about forty times.",
+    "heard": "his full goal today. Every regional pathway in Calgary, about 40 times.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.245,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Would you walk it for the land, yes or no?",
+    "said": "Would you walk it for the land, yes or no?",
+    "heard": "Would you walk it for the land, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.731,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
