@@ -15801,5 +15801,37 @@
     "videoThumbnailUrl": true
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watching: Dec 21 snowfall, close to the date record (10:41 check)",
+  "status": "watching",
+  "checked_at": "2026-12-21 10:41 check; data fetched 16:44 UTC",
+  "detection": {
+   "snow_today_so_far": "About 11 cm at the Calgary airport from midnight to 10:00 local (06Z-16Z), preliminary and derived: SWOB 12Z 6-hour precipitation 3.2 mm water equivalent (about 3 cm; METAR 11Z /S02/) + METAR 16Z remark /S08/ (8 cm since 12Z, whole cm, rounded). Heavy snow (+SN), 1/4 mile visibility at 16Z; still falling. Never quote 11.2 as measured.",
+   "remark_meaning": "MANOBS 8th ed. Amendment 3, s. 6.6.2.10: /Sss/ = snowfall accumulated since the last main synoptic report (00/06/12/18Z), whole cm, rounded; hourly METARs only",
+   "snow_history_dec21": "ECCC daily Total Snow, Dec 21, 99 of 100 years 1926-2025: record 12.0 (2020), then 8.4 (1955), 5.6 (1966), 5.1 (1960), 3.3 (1969), 2.6 (1982), 2.5 (1946), 2.3 (1945)",
+   "december_day_ranks": "21.6 (1927-12-05), 19.1 (1972-12-01), 17.0 (1975-12-09), 16.3 (1975-12-30), 15.2 (2020-12-22), 14.7 (1972-12-28), 14.0 (2013-12-02 and 1953-12-31), 13.8 (1985-12-12), 13.7 (1949-12-09)",
+   "other_thresholds": "Dec 20 = 0.8 cm (prelim). This season's biggest day to beat: 10.0 cm on Nov 18, 2026. Later days bigger than 12.0 since 2020: see analysis.json",
+   "temp": "-8.0 to -9.1 C today: not top/bottom 5. Chinook: no. Gust: no gusts reported",
+   "alerts": "ECCC snowfall warning for City of Calgary CONTINUED 10:56Z: totals 10 to 20 cm (was 20 to 30), tapering tonight. The warning itself was the Dec 20 moment; do not repeat it.",
+   "traffic_incidents_today_so_far": "21 by 10:33 local; same-time rank 8 of the last 365 days; full-day median 21, max 110, top-1% needs about 62 or more",
+   "news": "Calgary Herald (about 7 a.m.): 19 flights cancelled at YYC, snow detours on transit; no record claim found"
+  },
+  "verdict": "qualifies as a top-10 (already about 2nd) Dec 21 snowfall, but the total is still rising and may pass the 12.0 record; not posted yet",
+  "next_check": "16:41: refetch SWOB, METAR (hours=48) and ECCC daily. Day total = 06Z-06Z (midnight to midnight). Add the 12Z amount + 18Z 6-hour amount + latest /Sss/ remark since 18Z; use the last /Sss/ before each reset as a cross-check. If the conservative total (allow 0.5 cm rounding per remark, water-equivalent is not snow depth) is above 12.0: MAKE the moment 'snowiest December 21 on record since 1926 (99 years with data), so far, preliminary'. If 8.4 to 12.0: '2nd snowiest'. If near 12.0, claim no record. Also check traffic against top 1% and flights/closures. Angle is MEASURED snow, not the forecast. 19:41 finishes it if needed. No website video card (section 9).",
+  "evidence": "production/2026-12-21-MOMENT-watch/check-1041/ (analyse.py one level up)",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261221/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://www.canada.ca/content/dam/eccc/documents/pdf/weather/manobs/manobs-8e-am3-2026-09-e.pdf",
+   "https://ca.news.yahoo.com/today-calgary-waking-winter-wonderland-130010460.html"
+  ]
  }
 ]
