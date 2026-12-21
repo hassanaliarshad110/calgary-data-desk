@@ -15940,8 +15940,12 @@
      "youtube video"
     ],
     "publish_at": "2026-12-21T17:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=E_PcaI4LqAc"
+    },
+    "confirmed_by": "2026-12-21 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -16072,10 +16076,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-21T15:00 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 21, with this one: 5 (<= 8)"
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 21, with this one: 5 (<= 8)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhOZvDJlfSq/",
+     "youtube": "https://www.youtube.com/shorts/4ztNvabXhaU"
+    },
+    "confirmed_by": "2026-12-21 PM run (getScheduledPosts)"
    }
   ]
  },
@@ -16174,5 +16183,114 @@
   "publish_at": "2026-12-21T19:45",
   "instagram_skip_rate": null,
   "instagram_shares": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary dome was modelled on an emperor's temple (Chinese Cultural Centre)",
+  "topic_used": "Calgary Chinese Cultural Centre (197 1st Street SW, Chinatown): its Cultural Hall dome/ceiling is modelled after the Temple of Heaven in Beijing, where emperors prayed for good harvests; 70-foot (21 m, as published) ceiling painted with 561 dragons and 40 phoenixes; blue roof tiles fabricated by the same company that made the Temple of Heaven's original roof tiles, shipped from China (Centre's Cultural Hall page; Wikipedia; Lonely Planet; Clio; Fodor's)",
+  "changed_from_calendar": "Calendar row 'Ralph Klein Park and its wetland' moved: the park's constructed stormwater treatment wetland repeats the Dec 20 Right Now storm-pond subject (7b no-repeat / fits the day; today's flagship and news are also water stories) and the park fails the 0d Facebook topic test. Replaced from the 0d replicate list, 'Why does it look like that?' (Peace Bridge 59,308; blue ring 10,925). Cactus-in-Calgary was considered and cut (no Calgary-specific source).",
+  "central_figure": "561 dragons painted on a 21 m ceiling modelled on Beijing's Temple of Heaven (Calgary Chinese Cultural Centre, Cultural Hall page; Wikipedia)",
+  "sources": [
+   "https://www.culturalcentre.ca/cultural-hall",
+   "https://en.wikipedia.org/wiki/Chinese_Cultural_Centre_(Calgary)",
+   "https://www.lonelyplanet.com/points-of-interest/calgary-chinese-cultural-centre/458193",
+   "https://theclio.com/entry/158467",
+   "https://fodors.fodors.com/world/north-america/canada/alberta/calgary/things-to-do/sights/reviews/calgary-chinese-cultural-centre-101575"
+  ],
+  "length_s": 24.6,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-PM/chinese-cultural-centre-dome.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-PM/chinese-cultural-centre-dome-thumb.jpg",
+  "package": "packages/2026-12-21-PM-chinese-cultural-centre-dome.md",
+  "audit_report": "audits/2026-12-21-PM.md",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED"
+  },
+  "identity": "data-explainer lead + civic real map (CHINATOWN community) + storyteller drawn plates (dome, temple match wipe, ceiling look-up, tiles)",
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "durs": [
+    2.75,
+    7.279,
+    5.461,
+    4.23,
+    2.683
+   ],
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1,
+    3
+   ],
+   "names_heard": "Calgary, Chinatown, Beijing's, Temple of Heaven, Chinese Cultural Centre all heard correctly",
+   "note": "studio-probe tts.py still held the 17:10 moment-watch fetch block (not restored), so the first narration run produced no WAVs; tts.py was restored to the e4cee9f version in the second narration commit"
+  },
+  "qc": {
+   "stills": "PASS (frame 0 dome + hook, push-in moving 0-1.4 s; map at 1.5 s; fixed: dragon counter showed a bare 0 between phases, height bar under the captions)",
+   "final": "PASS (contact sheet + frames from the MP4; no 0 scores)",
+   "scores": {
+    "hook_frame0": 2,
+    "picture_change": 2,
+    "animation_explains": 2,
+    "text_sizes": 2,
+    "safe_areas_full_frame": 2,
+    "facts_match_claims": 2,
+    "captions_match_script": 2,
+    "sound": 2,
+    "ending": 2,
+    "thumbnail": 2
+   },
+   "loudness": "-14.5 LUFS integrated, -3.8 dBFS peak",
+   "size_mb": 4.9,
+   "format": "1080x1920 30 fps H.264 + AAC"
+  },
+  "link": "https://calgaryinsight.ca/visit/downtown/ (HTTP 200 via curl; WebFetch blocked by an unanswered permission prompt)",
+  "facebook_topic_test": "PASS",
+  "youtube_deferred": "YouTube Short moved to Dec 22 14:00: Dec 21 already has 4 YouTube uploads (12:30 Short, 15:00 Short, 17:30 film, 19:45 Right Now), section 0 max 4 a day. 24 h window around Dec 22 14:00 with this one: 4 (<= 8).",
+  "posted": [
+   {
+    "metricool_id": 479534220,
+    "uuid": "6078847276411732365",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6078847276411732365",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-21T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 479534244,
+    "uuid": "7992098993011704756",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7992098993011704756",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-21T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 479534263,
+    "uuid": "-8499496898701933868",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8499496898701933868",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-22T14:00 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]

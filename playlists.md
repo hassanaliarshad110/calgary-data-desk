@@ -44,7 +44,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-15 · The Saddledome's Last Winter · YouTube: [Short](https://www.youtube.com/shorts/VZ3I1_8h6U4) / [film](https://www.youtube.com/watch?v=UR6dl9tPaGk) · Facebook: [reel](https://facebook.com/reel/1137014545610588) · Instagram: [reel](https://www.instagram.com/reel/Dg-rg-MsQQC/)
 - [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
 - [ ] 2026-12-19 · This Bridge Wasn't Allowed to Stand in the River (Peace Bridge) · YouTube: [Short](https://www.youtube.com/shorts/lxgUXoelTBU) / [film](https://www.youtube.com/watch?v=P4rp6mXHdA0) · Facebook: [reel](https://facebook.com/reel/1205103035422340) · Instagram: [reel](https://www.instagram.com/reel/DhI-sogB8B-/)
-- [ ] 2026-12-21 · This Part of Calgary Was the Bottom of a Lake (Glacial Lake Calgary) · YouTube: [Short](https://www.youtube.com/shorts/lCRDP5Kvuas) / film (scheduled 17:30, not published yet) · Facebook: [reel](https://facebook.com/reel/1739735864532007) · Instagram: [reel](https://www.instagram.com/reel/DhOIS9PiKQ5/)
+- [ ] 2026-12-21 · This Part of Calgary Was the Bottom of a Lake (Glacial Lake Calgary) · YouTube: [Short](https://www.youtube.com/shorts/lCRDP5Kvuas) / [film](https://www.youtube.com/watch?v=E_PcaI4LqAc) · Facebook: [reel](https://facebook.com/reel/1739735864532007) · Instagram: [reel](https://www.instagram.com/reel/DhOIS9PiKQ5/)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 
 ## Calgary Fun Facts
@@ -67,6 +67,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-19 · Mount Royal University's Campus Was Once a Wartime Airfield · YouTube: [Short](https://www.youtube.com/shorts/SaNClQ5JEP4) · Facebook: [reel](https://facebook.com/reel/2115792395798766) · Instagram: [reel](https://www.instagram.com/reel/DhJnu6ms3bd/)
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 - [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube: [Short](https://www.youtube.com/shorts/XStBjUOxfec) · Facebook: [reel](https://facebook.com/reel/1851194105929320) · Instagram: [reel](https://www.instagram.com/reel/DhMMgGZBjTs/)
+- [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · (scheduled, not published yet: Facebook Reel 2026-12-21 18:30, Metricool 479534220; Instagram Reel 2026-12-21 18:30, Metricool 479534244; YouTube Short 2026-12-22 14:00, Metricool 479534263)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -126,7 +127,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-11 · Calgary Property Tax 2027: Budget Passes by One Vote · YouTube: [Short](https://www.youtube.com/shorts/ZS2k57Qm35I) · Instagram: [reel](https://www.instagram.com/reel/Dg0pmvABpt1/) · no Facebook (0d topic test)
 - [ ] 2026-12-16 · Calgary Transit Fares 2027: What Changes and When · YouTube: [Short](https://www.youtube.com/shorts/kuaTZKQ11QA) · Instagram: [reel](https://www.instagram.com/reel/DhBhkqtsPPv/) · no Facebook (0d topic test)
 - [ ] 2026-12-18 · Why Calgary Tap Water Could Look Cloudy Soon: New Feeder Main · YouTube: [Short](https://www.youtube.com/shorts/yQrXWqngeFQ) · Instagram: [reel](https://www.instagram.com/reel/DhGrFgtzyiK/) · no Facebook (0d topic test)
-- [ ] 2026-12-21 · The water pipe that broke twice has been replaced (Bearspaw South feeder main) · (scheduled, not published yet: Instagram Reel + YouTube Short 2026-12-21 15:00, Metricool 479183526; not on Facebook, 0d topic test)
+- [ ] 2026-12-21 · The water pipe that broke twice has been replaced (Bearspaw South feeder main) · YouTube: [Short](https://www.youtube.com/shorts/4ztNvabXhaU) · Instagram: [reel](https://www.instagram.com/reel/DhOZvDJlfSq/) (not on Facebook, 0d topic test)
 
 ## Calgary Moments
 
