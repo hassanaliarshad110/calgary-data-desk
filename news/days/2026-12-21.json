@@ -107,7 +107,18 @@
    "id": "2026-12-21-pre-christmas-storm-adds-10-to-20-cm-of-snow-to-calgary-as-crews-focus",
    "date": "2026-12-21",
    "published_at": "2026-12-21T23:41:42Z",
-   "words": 444
+   "words": 444,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Snow_in_British_Columbia_and_Alberta%2C_Canada_%28MODIS_2018-10-07%29.jpg/1280px-Snow_in_British_Columbia_and_Alberta%2C_Canada_%28MODIS_2018-10-07%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Snow_in_British_Columbia_and_Alberta,_Canada_(MODIS_2018-10-07).jpg",
+    "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain",
+    "license_url": "",
+    "alt": "Snow in British Columbia and Alberta, Canada (MODIS 2018-10-07)",
+    "query": "Calgary snow plow winter",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary snow plow winter"
   },
   {
    "title": "More than 20 vehicles stuck on Crowchild Trail as snow closes part of the QEII north of Calgary",
@@ -192,7 +203,18 @@
    "id": "2026-12-21-more-than-20-vehicles-stuck-on-crowchild-trail-as-snow-closes-part-of-",
    "date": "2026-12-21",
    "published_at": "2026-12-21T23:41:42Z",
-   "words": 346
+   "words": 346,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Calgary_AB_Crowchild-Trail-SW_2022-09-21_%282%29.jpg/1280px-Calgary_AB_Crowchild-Trail-SW_2022-09-21_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_AB_Crowchild-Trail-SW_2022-09-21_(2).jpg",
+    "credit": "Milan Suvajac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Calgary AB Crowchild-Trail-SW 2022-09-21 (2)",
+    "query": "Crowchild Trail Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Crowchild Trail Calgary"
   },
   {
    "title": "Alberta's new food safety rules take effect January 1, with training for child-care staff and posted inspection reports",
@@ -250,7 +272,8 @@
    "id": "2026-12-21-alberta-s-new-food-safety-rules-take-effect-january-1-with-training-fo",
    "date": "2026-12-21",
    "published_at": "2026-12-21T23:41:42Z",
-   "words": 300
+   "words": 300,
+   "image_tried": "restaurant kitchen food inspection"
   },
   {
    "title": "Household waste rises 25 per cent in December, city says, as holiday collection days shift",
@@ -284,7 +307,8 @@
    "id": "2026-12-21-household-waste-rises-25-per-cent-in-december-city-says-as-holiday-col",
    "date": "2026-12-21",
    "published_at": "2026-12-21T23:41:42Z",
-   "words": 205
+   "words": 205,
+   "image_tried": "Calgary recycling cart"
   }
  ]
 }
