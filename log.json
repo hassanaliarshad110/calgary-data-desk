@@ -15783,7 +15783,7 @@
    "asr": "mean 0.979 over 8 lines, none flagged; pauses_closed line 5; line-end silence and pauses over 0.42 s trimmed after voicing (trim_silence.py), checked on the waveform; not heard by a person",
    "scores": "all 2 except sound 1 (no human listen) and hook type size 1"
   },
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-21T11:00",
   "schedule_note": "11:00 slot as planned (no other Calgary Insight post scheduled today at the time)",
   "posted": [
@@ -15796,8 +15796,139 @@
      "facebook"
     ],
     "publish_at": "2026-12-21T11:00",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1469379018201085",
+     "instagram": "https://www.instagram.com/reel/DhN-_vYPNih/"
+    },
+    "confirmed_by": "2026-12-21 FLAGSHIP run (getScheduledPosts)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Part of Calgary Was the Bottom of a Lake (Calgary Insight Origins)",
+  "topic_used": "Glacial Lake Calgary: at the end of the Ice Age an ice sheet blocked the Bow Valley in central Calgary like a dam; meltwater backed up at least to Cochrane, nearly as high as today's John Laurie Boulevard (one geologist), Nose Hill just above it; Brentwood, Varsity, Silver Springs, Foothills and Children's hospitals on the old lake bed; the Bow later cut down through it; much of the Bowmont Park escarpment is lake-bed sediment.",
+  "changed_from_calendar": "Calendar topic 'From Bow Glacier to downtown: the journey of the Bow River' repeats the Dec 5 fun fact (Bow to Hudson Bay, on Facebook 16 days earlier: 0d rule 3) and the Dec 9 tap-water reel. Replaced with the Jan 3, 2027 flagship topic brought forward (0b.2b map hook); Jan 3 given a new 0d sibling.",
+  "central_figure": "No number: much of the Bowmont Park escarpment is ancient lakebed sediment from Glacial Lake Calgary (City of Calgary, Bowmont Park Management Plan 2016, p. 11)",
+  "sources": [
+   "https://www.calgary.ca/content/dam/www/programs-services/parks-recreation/parks/history/archaeology-and-calgary-parks1.pdf",
+   "https://www.calgary.ca/content/dam/www/programs-services/city-planning/recreation-facilities-development-projects/older-projects/bowmont-park-management-plan-2016.pdf",
+   "https://calgaryfoundation.org/wp-content/uploads/2025/04/The-Scenic-Geology-of-Calgary.pdf",
+   "https://static.ags.aer.ca/files/document/INF/INF_127.pdf",
+   "https://www.cgenarchive.org/calgary-glaciers.html",
+   "https://www.cgenarchive.org/calgary-slopes.html",
+   "https://www.researchgate.net/publication/237175035_Sedimentology_stratigraphy_and_geomorphology_of_glacial_Lake_Calgary_at_Cochrane_Alberta_Canada",
+   "https://en.wikipedia.org/wiki/Paskapoo_Slopes"
+  ],
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=glacial-lake-calgary",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); the page is built by the site source on main (web/build_site.py, 'Every Calgary community').",
+  "length_s": {
+   "short": 65.03,
+   "youtube": 71.73
+  },
+  "video_path": [
+   "studio-videos/2026-12-21-FLAGSHIP/glacial-lake-calgary-short.mp4",
+   "studio-videos/2026-12-21-FLAGSHIP/glacial-lake-calgary-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-21-FLAGSHIP/glacial-lake-calgary-thumb.jpg",
+   "studio-videos/2026-12-21-FLAGSHIP/glacial-lake-calgary-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-21-FLAGSHIP-glacial-lake-calgary.md",
+  "production": "production/2026-12-21-FLAGSHIP/",
+  "identity": "Storyteller lead (3D relief of the real Bow Valley, lake and ice); Civic Analyst borrowed (real land profile, cutaway, attributed notes); Data Explainer borrowed (kinetic hook, chips)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-21-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 14,
+   "check": 0,
+   "pauses_closed": [
+    0,
+    7
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving lake + hook",
+    "short 65.0 s / wide 71.7 s, no end card, closer 4.0 s",
+    "-14.5 LUFS both; 19.2 MB / 27.2 MB (over the 10 MB aim: moving water detail)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 478981838,
+    "uuid": "7060947165062122626",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7060947165062122626",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-21T12:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 478981874,
+    "uuid": "-2912648704610515628",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2912648704610515628",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-21T12:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 478981904,
+    "uuid": "-3235389292208437412",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3235389292208437412",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-21T12:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 478987920,
+    "uuid": "5492076837571152667",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5492076837571152667",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-21T17:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
     "videoThumbnailUrl": true
    }
   ]

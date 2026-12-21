@@ -1,0 +1,15 @@
+  0.30  L0   This part of Calgary used to be the bottom of a lake.
+  3.31  L1   If you live in Brentwood, Varsity or Silver Springs, your neighbourhood sits on the old lake bed.
+  9.21  L2   So do the Foothills hospital, and the Children's.
+ 12.13  L3   It was called Glacial Lake Calgary. And it was here because of ice.
+ 16.35  L4   Near the end of the Ice Age, the mountain ice that had filled the Bow Valley began to melt.
+ 21.63  L5   But a giant ice sheet still blocked the valley, in the middle of what is now Calgary. It worked like a dam.
+ 28.03  L6   The meltwater couldn't get past it. So it backed up, at least as far west as Cochrane.
+ 33.27  L7   How high did it get? One geologist says it was nearly as high as John Laurie Boulevard is today. The City says Nose Hill stood just above the water.
+ 42.91  L8   Then the ice dam melted, and the lake drained away. But it left its floor behind: fine silt and clay.
+ 49.37  L9   Thousands of years later, the Bow River came back, and cut down through that old lake bed.
+ 54.74  L10  And you can still see it. In Bowmont Park, much of that tall escarpment is ancient lake bottom.
+ 60.75  L11  It's still soft, too. The City says those slopes are very prone to erosion.
+ 65.67  Q    Would your home have been under the lake?
+ 67.76  C    Yes or no? Drop your thoughts below.
+ 71.73  END

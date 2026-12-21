@@ -1,0 +1,423 @@
+{
+ "brief": {
+  "channel": "calgaryinsight",
+  "title": "This Part of Calgary Was the Bottom of a Lake",
+  "script": "Glacial Lake Calgary once filled the Bow Valley behind an ice sheet that worked like a dam. Brentwood, Varsity and Silver Springs sit on the old lake bed. Nose Hill stood just above the water. The Bow River cut down through the silt and clay and you can see it in Bowmont Park today. Map, terrain, water, river, documentary mood."
+ },
+ "channel": "calgaryinsight",
+ "matched_terms": [
+  "3d",
+  "above",
+  "bed",
+  "behind",
+  "bottom",
+  "bow",
+  "bowmont",
+  "brentwood",
+  "calgary",
+  "can",
+  "city",
+  "clay",
+  "cut",
+  "dam",
+  "documentary",
+  "down",
+  "downtown",
+  "filled",
+  "geo",
+  "glacial",
+  "hill",
+  "ice",
+  "lake",
+  "like",
+  "map",
+  "mood",
+  "nose",
+  "office",
+  "old",
+  "once",
+  "park",
+  "part",
+  "pin",
+  "plus15",
+  "provinces",
+  "river",
+  "route",
+  "see",
+  "sheet",
+  "silt",
+  "silver",
+  "sit",
+  "skyline",
+  "springs",
+  "stood",
+  "terrain",
+  "through",
+  "today",
+  "valley",
+  "varsity",
+  "water",
+  "worked",
+  "you"
+ ],
+ "slots": {
+  "characters": [
+   {
+    "id": "CHR-009",
+    "name": "Officer Gill (Police officer; in Susuman: the friendly beat-police uncle)",
+    "score": 7.0,
+    "path": "engine/chars.js#CAST.officer",
+    "usage": "drawChar(CAST.officer, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   },
+   {
+    "id": "CHR-010",
+    "name": "Latifa (University student; in Susuman: Latifa, the college-going neighbour)",
+    "score": 5.0,
+    "path": "engine/chars.js#CAST.latifa",
+    "usage": "drawChar(CAST.latifa, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   },
+   {
+    "id": "CHR-007",
+    "name": "Zahra (Explainer host; in Susuman: Zahra Miss, Qasim's school teacher)",
+    "score": 4.5,
+    "path": "engine/chars.js#CAST.zahra",
+    "usage": "drawChar(CAST.zahra, MOVES.talk(t), x, groundY, scale, {t}); set pose.face.mouth = visemeAt(amp, t) for lip-sync",
+    "attribution": false
+   }
+  ],
+  "motions": [
+   {
+    "id": "MOV-005",
+    "name": "Motion: sit",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.sit",
+    "usage": "MOVES.sit(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-017",
+    "name": "Motion: celebrate",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.celebrate",
+    "usage": "MOVES.celebrate(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-026",
+    "name": "Motion: holdHead",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.holdHead",
+    "usage": "MOVES.holdHead(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-027",
+    "name": "Motion: holdPhone",
+    "score": 5.0,
+    "path": "engine/chars.js#MOVES.holdPhone",
+    "usage": "MOVES.holdPhone(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-002",
+    "name": "Motion: walk",
+    "score": 4.5,
+    "path": "engine/chars.js#MOVES.walk",
+    "usage": "MOVES.walk(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   },
+   {
+    "id": "MOV-008",
+    "name": "Motion: talk",
+    "score": 4.5,
+    "path": "engine/chars.js#MOVES.talk",
+    "usage": "MOVES.talk(t, opts) -> pose; blend with perform([...]) or blendPose()",
+    "attribution": false
+   }
+  ],
+  "environments": [
+   {
+    "id": "3DS-001",
+    "name": "Realistic 3D downtown Calgary (OpenStreetMap buildings, river, parks, LRT, Plus 15 footbridges)",
+    "score": 21.5,
+    "path": "engine/city3d.js",
+    "usage": "await City3D.init(); composite(City3D.render(CAM3D.orbit(t), {p15glow:1}), 0,0,1920,1080)",
+    "attribution": true
+   },
+   {
+    "id": "ENV-012",
+    "name": "Environment: calgary skyline",
+    "score": 18.0,
+    "path": "engine/sets.js#SETS.calgary_skyline",
+    "usage": "drawSet('calgary_skyline', t, cam)",
+    "attribution": false
+   },
+   {
+    "id": "ENV-002",
+    "name": "Environment: office",
+    "score": 10.5,
+    "path": "engine/sets.js#SETS.office",
+    "usage": "drawSet('office', t, cam)",
+    "attribution": false
+   }
+  ],
+  "props": [
+   {
+    "id": "PRP-003",
+    "name": "Prop: officeChair",
+    "score": 7.0,
+    "path": "engine/props.js#PROPS.officeChair",
+    "usage": "PROPS.officeChair(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-006",
+    "name": "Prop: schoolDesk",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.schoolDesk",
+    "usage": "PROPS.schoolDesk(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-007",
+    "name": "Prop: bed",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.bed",
+    "usage": "PROPS.bed(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-008",
+    "name": "Prop: hospitalBed",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.hospitalBed",
+    "usage": "PROPS.hospitalBed(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-011",
+    "name": "Prop: lamp",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.lamp",
+    "usage": "PROPS.lamp(x, y, scale, ...)",
+    "attribution": false
+   },
+   {
+    "id": "PRP-012",
+    "name": "Prop: plant",
+    "score": 5.0,
+    "path": "engine/props.js#PROPS.plant",
+    "usage": "PROPS.plant(x, y, scale, ...)",
+    "attribution": false
+   }
+  ],
+  "vfx": [
+   {
+    "id": "VFX-008",
+    "name": "Effect: sparks",
+    "score": 5.0,
+    "path": "engine/fx.js#FX.sparks",
+    "usage": "FX.sparks(t, {...})",
+    "attribution": false
+   }
+  ],
+  "graphics": [
+   {
+    "id": "GFX-009",
+    "name": "Graphic: pin",
+    "score": 7.0,
+    "path": "engine/graphics.js#GFX.pin",
+    "usage": "GFX.pin(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-010",
+    "name": "Graphic: route",
+    "score": 7.0,
+    "path": "engine/graphics.js#GFX.route",
+    "usage": "GFX.route(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "LOT-010",
+    "name": "Lottie: map_ping",
+    "score": 7.0,
+    "path": "assets/lottie/map_ping.json",
+    "usage": "lottie.loadAnimation({path}); or drop into any Lottie player",
+    "attribution": false
+   },
+   {
+    "id": "SVG-004",
+    "name": "Animated SVG: map_ping",
+    "score": 7.0,
+    "path": "assets/svg/map_ping.svg",
+    "usage": "<img src> or <object>; edit text/colours in the file",
+    "attribution": false
+   },
+   {
+    "id": "GFX-024",
+    "name": "Graphic: endCard",
+    "score": 6.5,
+    "path": "engine/graphics.js#GFX.endCard",
+    "usage": "GFX.endCard(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "GFX-008",
+    "name": "Graphic: map",
+    "score": 5.0,
+    "path": "engine/graphics.js#GFX.map",
+    "usage": "GFX.map(t, t0, { th: THEME.ci|news|cartoon, ... })",
+    "attribution": false
+   },
+   {
+    "id": "LOT-011",
+    "name": "Lottie: pin_drop",
+    "score": 5.0,
+    "path": "assets/lottie/pin_drop.json",
+    "usage": "lottie.loadAnimation({path}); or drop into any Lottie player",
+    "attribution": false
+   },
+   {
+    "id": "LOT-013",
+    "name": "Lottie: spinner_arc",
+    "score": 5.0,
+    "path": "assets/lottie/spinner_arc.json",
+    "usage": "lottie.loadAnimation({path}); or drop into any Lottie player",
+    "attribution": false
+   }
+  ],
+  "maps_data": [
+   {
+    "id": "GEO-014",
+    "name": "downtown_parks_water.json",
+    "score": 16.0,
+    "path": "acquired/geo/osm/downtown_parks_water.json",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": true
+   },
+   {
+    "id": "GEO-010",
+    "name": "downtown_buildings.json",
+    "score": 12.0,
+    "path": "acquired/geo/osm/downtown_buildings.json",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": true
+   },
+   {
+    "id": "GEO-006",
+    "name": "ne_50m_rivers_lake_centerlines.geojson",
+    "score": 11.0,
+    "path": "acquired/geo/naturalearth/ne_50m_rivers_lake_centerlines.geojson",
+    "usage": "fetch(path) -> GFX.map(t, t0, { features, bbox })",
+    "attribution": false
+   }
+  ],
+  "camera": [
+   {
+    "id": "CAM-006",
+    "name": "Camera preset: kenBurns",
+    "score": 4.5,
+    "path": "engine/core.js#CAM.kenBurns",
+    "usage": "const cam = CAM.kenBurns(...); drawSet(name, t, cam)",
+    "attribution": false
+   }
+  ],
+  "transitions": [
+   {
+    "id": "TRN-001",
+    "name": "Transition: cut",
+    "score": 7.0,
+    "path": "engine/core.js#TRANS.cut",
+    "usage": "transition('cut', t, t0, dur, drawA, drawB)",
+    "attribution": false
+   },
+   {
+    "id": "TRN-010",
+    "name": "Transition: zoomThrough",
+    "score": 7.0,
+    "path": "engine/core.js#TRANS.zoomThrough",
+    "usage": "transition('zoomThrough', t, t0, dur, drawA, drawB)",
+    "attribution": false
+   },
+   {
+    "id": "TRN-002",
+    "name": "Transition: dissolve",
+    "score": 6.5,
+    "path": "engine/core.js#TRANS.dissolve",
+    "usage": "transition('dissolve', t, t0, dur, drawA, drawB)",
+    "attribution": false
+   }
+  ],
+  "music": [
+   {
+    "id": "MUS-001",
+    "name": "Music: documentary calm 72bpm",
+    "score": 6.5,
+    "path": "assets/audio/music/documentary_calm_72bpm.wav",
+    "usage": "from audio import *; M.add(documentary_calm_72bpm(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "ACM-004",
+    "name": "Monkeys_Spinning_Monkeys.mp3",
+    "score": 4.5,
+    "path": "acquired/audio/music_ccby/Monkeys_Spinning_Monkeys.mp3",
+    "usage": "Music bed. Credit in description: \"Monkeys Spinning Monkeys Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0\"",
+    "attribution": true
+   }
+  ],
+  "sfx": [
+   {
+    "id": "AMB-005",
+    "name": "Ambience: office",
+    "score": 7.0,
+    "path": "assets/audio/ambience/office.wav",
+    "usage": "from audio import *; M.add(office(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "AMB-003",
+    "name": "Ambience: city",
+    "score": 5.0,
+    "path": "assets/audio/ambience/city.wav",
+    "usage": "from audio import *; M.add(city(), at, gain)  (or the WAV file)",
+    "attribution": false
+   },
+   {
+    "id": "AMB-004",
+    "name": "Ambience: park birds",
+    "score": 5.0,
+    "path": "assets/audio/ambience/park_birds.wav",
+    "usage": "from audio import *; M.add(park_birds(), at, gain)  (or the WAV file)",
+    "attribution": false
+   }
+  ],
+  "fonts": [
+   {
+    "id": "FNT-008",
+    "name": "FiraSans-Bold.ttf",
+    "score": 8.0,
+    "path": "acquired/fonts/firasans/FiraSans-Bold.ttf",
+    "usage": "Add @font-face, use in text()",
+    "attribution": false
+   },
+   {
+    "id": "FNT-009",
+    "name": "FiraSans-ExtraBold.ttf",
+    "score": 8.0,
+    "path": "acquired/fonts/firasans/FiraSans-ExtraBold.ttf",
+    "usage": "Add @font-face, use in text()",
+    "attribution": false
+   }
+  ]
+ },
+ "licence_notes": [
+  "3DS-001 Realistic 3D downtown Calgary (OpenStreetMap buildings, river, parks, LRT, Plus 15 footbridges): Code original; map data ODbL (credit \"\u00a9 OpenStreetMap contributors\")",
+  "GEO-014 downtown_parks_water.json: ODbL 1.0 - credit \"\u00a9 OpenStreetMap contributors\"",
+  "GEO-010 downtown_buildings.json: ODbL 1.0 - credit \"\u00a9 OpenStreetMap contributors\"",
+  "ACM-004 Monkeys_Spinning_Monkeys.mp3: CC BY 4.0 - credit \"Kevin MacLeod (incompetech.com)\""
+ ]
+}

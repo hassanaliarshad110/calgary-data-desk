@@ -1,0 +1,358 @@
+{
+ "summary": {
+  "v": {
+   "lines": 14,
+   "check": [],
+   "pauses_closed": [
+    0,
+    7
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This part of Calgary used to be the bottom of a lake.",
+    "said": "This part of Calgary used to be the bottom of a lake.",
+    "heard": "This part of Calgary used to be the bottom of a lake.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.606,
+    "input_lufs": -21.5,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "used",
+      "at": 1.01,
+      "was": 0.27,
+      "words": [
+       [
+        "calgary",
+        0.52,
+        0.88
+       ],
+       [
+        "used",
+        0.88,
+        1.48
+       ],
+       [
+        "to",
+        1.48,
+        1.66
+       ],
+       [
+        "be",
+        1.66,
+        1.76
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "If you live in Brentwood, Varsity or Silver Springs, your neighbourhood sits on the old lake bed.",
+    "said": "If you live in Brentwood, Varsity or Silver Springs, your neighbourhood sits on the old lake bed.",
+    "heard": "If you live in Brentwood, Varsity, or Silver Springs, your neighborhood sits on the Old Lake bed.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.504,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "So do the Foothills hospital, and the Children's.",
+    "said": "So do the Foothills hospital, and the Children's.",
+    "heard": "So do the Foothills Hospital and the Children's.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.517,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It was called Glacial Lake Calgary. And it was here because of ice.",
+    "said": "It was called Glacial Lake Calgary. And it was here because of ice.",
+    "heard": "It was called Glacial Lake Calgary, and it was here because of ice.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.82,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Near the end of the Ice Age, the mountain ice that had filled the Bow Valley began to melt.",
+    "said": "Near the end of the Ice Age, the mountain ice that had filled the Boe Valley began to melt.",
+    "heard": "Near the end of the Ice Age, the mountain ice that had filled the Bow Valley began to melt.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.885,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "But a giant ice sheet still blocked the valley, in the middle of what is now Calgary. It worked like a dam.",
+    "said": "But a giant ice sheet still blocked the valley, in the middle of what is now Calgary. It worked like a dam.",
+    "heard": "but a giant ice sheet still blocked the valley, in the middle of what is now Calgary. It worked like a dam.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.996,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "The meltwater couldn't get past it. So it backed up, at least as far west as Cochrane.",
+    "said": "The meltwater couldn't get past it. So it backed up, at least as far west as Cockrun.",
+    "heard": "the meltwater couldn't get past it, so it backed up, at least as far west as Cochrane.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.844,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "How high did it get? One geologist says it was nearly as high as John Laurie Boulevard is today. The City says Nose Hill stood just above the water.",
+    "said": "How high did it get? One geologist says it was nearly as high as John Laurie Boulevard is today. The City says Nose Hill stood just above the water.",
+    "heard": "How high did it get? One geologist says it was nearly as high as John Laurie Boulevard is today. The city says Nose Hill stood just above the water.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.233,
+    "input_lufs": -22.7,
+    "flow_fixed": [
+     {
+      "after": "high",
+      "before": "as",
+      "at": 4.06,
+      "was": 0.38,
+      "words": [
+       [
+        "high",
+        3.62,
+        3.96
+       ],
+       [
+        "as",
+        3.96,
+        4.56
+       ],
+       [
+        "john",
+        4.56,
+        4.92
+       ],
+       [
+        "laurie",
+        4.92,
+        5.26
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Then the ice dam melted, and the lake drained away. But it left its floor behind: fine silt and clay.",
+    "said": "Then the ice dam melted, and the lake drained away. But it left its floor behind: fine silt and clay.",
+    "heard": "Then the ice dam melted and the lake drained away, but it left its floor behind, fine silt and clay.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.06,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Thousands of years later, the Bow River came back, and cut down through that old lake bed.",
+    "said": "Thousands of years later, the Boe River came back, and cut down through that old lake bed.",
+    "heard": "Thousands of years later, the Bow River came back and cut down through that old lake bed.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.971,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "And you can still see it. In Bowmont Park, much of that tall escarpment is ancient lake bottom.",
+    "said": "And you can still see it. In Bowmont Park, much of that tall escarpment is ancient lake bottom.",
+    "heard": "and you can still see it. In Beaumont Park, much of that tall escarpment is ancient Lake Bottom.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.612,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "It's still soft, too. The City says those slopes are very prone to erosion.",
+    "said": "It's still soft, too. The City says those slopes are very prone to erosion.",
+    "heard": "It's still soft, too. The city says those slopes are very prone to erosion.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.524,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Would your home have been under the lake?",
+    "said": "Would your home have been under the lake?",
+    "heard": "Would your home have been under the lake?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.835,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "yes or no. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

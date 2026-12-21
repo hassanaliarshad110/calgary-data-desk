@@ -1454,9 +1454,10 @@
   "type": "flagship",
   "skill": "calgary-storyteller",
   "category": "Calgary story",
-  "topic": "From Bow Glacier to downtown: the journey of the Bow River, the river Calgary grew up around",
+  "topic": "This part of Calgary was the bottom of a lake: Glacial Lake Calgary, the Ice Age lake that filled the Bow Valley behind an ice dam (map: the lake over today's northwest Calgary; the old lake bed in Bowmont Park)",
   "length": "60-120 s",
-  "format": "1080x1920 Short + 1920x1080 YouTube + teaser"
+  "format": "1080x1920 Short + 1920x1080 YouTube",
+  "note": "Flagship run Dec 21: replaces 'From Bow Glacier to downtown: the journey of the Bow River', which repeats the Dec 5 fun fact (Bow to Hudson Bay, on Facebook 16 days earlier: 0d rule 3) and the Dec 9 tap-water reel. The Jan 3 topic was brought forward: 0b.2b map hook, passes 7b."
  },
  {
   "date": "2026-12-21",
@@ -1889,10 +1890,10 @@
   "type": "flagship",
   "skill": "calgary-storyteller",
   "category": "Calgary story",
-  "topic": "Calgary's lost Ice Age lake: a giant glacial lake once covered where the city stands (map over today's Calgary; verify with Alberta Geological Survey sources)",
+  "topic": "The Glenmore Reservoir was a river valley: what the Elbow's valley looked like before the dam, and what went under the water (map: today's reservoir over the old valley, north up; verify with City and archive sources)",
   "length": "60-120 s",
-  "format": "1080x1920 Short + 1920x1080 YouTube + teaser",
-  "note": "Weekly review Dec 14: Replicates 'Where it came from' (Big Rock from Jasper 47,640, Bow to Hudson Bay 126,958) with a 0b.2b map at frame 0. Elbow-source fun fact is Dec 25, 9 days earlier. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+  "format": "1080x1920 Short + 1920x1080 YouTube",
+  "note": "Flagship run Dec 21: the lost Ice Age lake was brought forward to Dec 21. Replaced from the 0d list, 'What it used to be'. New angle on the Dec 14 Weaselhead fact (20 days earlier): the valley under the reservoir, not the delta. The run still applies 7b, the no-repeat check and the audit; if it fails, pick another 0d sibling."
  },
  {
   "date": "2027-01-03",

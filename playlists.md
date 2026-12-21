@@ -44,6 +44,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-15 · The Saddledome's Last Winter · YouTube: [Short](https://www.youtube.com/shorts/VZ3I1_8h6U4) / [film](https://www.youtube.com/watch?v=UR6dl9tPaGk) · Facebook: [reel](https://facebook.com/reel/1137014545610588) · Instagram: [reel](https://www.instagram.com/reel/Dg-rg-MsQQC/)
 - [ ] 2026-12-17 · Fort Calgary Was Sold to a Railway · YouTube: [Short](https://www.youtube.com/shorts/J4o91DepYN4) / [film](https://www.youtube.com/watch?v=3B4MXjHdFmU) · Facebook: [reel](https://facebook.com/reel/1145048545101963) · Instagram: [reel](https://www.instagram.com/reel/DhD0_wkh-xd/)
 - [ ] 2026-12-19 · This Bridge Wasn't Allowed to Stand in the River (Peace Bridge) · YouTube: [Short](https://www.youtube.com/shorts/lxgUXoelTBU) / [film](https://www.youtube.com/watch?v=P4rp6mXHdA0) · Facebook: [reel](https://facebook.com/reel/1205103035422340) · Instagram: [reel](https://www.instagram.com/reel/DhI-sogB8B-/)
+- [ ] 2026-12-21 · This Part of Calgary Was the Bottom of a Lake (Glacial Lake Calgary) · YouTube: Short (scheduled 12:30, not published yet) / film (scheduled 17:30, not published yet) · Facebook: reel (scheduled 12:30, not published yet)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 
 ## Calgary Fun Facts
@@ -158,7 +159,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · (scheduled, not published yet: 11:00, Metricool 478606007)
+- [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · Facebook: [reel](https://facebook.com/reel/1469379018201085) · Instagram: [reel](https://www.instagram.com/reel/DhN-_vYPNih/)
 - [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook: [reel](https://facebook.com/reel/2391340501682077) · Instagram: [reel](https://www.instagram.com/reel/DhLZfjHifCU/)
 - [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook: [reel](https://facebook.com/reel/29551724181145933) · Instagram: [reel](https://www.instagram.com/reel/DhI1XFGJxaH/)
 - [ ] 2026-12-18 · On this day in Calgary, 1907: the city had voted on a big fair, and only 11 said no · Facebook: [reel](https://facebook.com/reel/1511858507755231) · Instagram: [reel](https://www.instagram.com/reel/DhGQ0USA5r0/)
@@ -207,7 +208,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 ### To add
 
 - [ ] 2026-12-19 · Calgary Snow Plow Map: Which Streets Get Cleared First? · YouTube: [Short](https://www.youtube.com/shorts/gVMj8sotNdE) · Instagram: [trial reel](https://www.instagram.com/reel/DhJwPu_gobq/)
-- [ ] 2026-12-20 · Is It Safe to Walk on a Frozen Storm Pond in Calgary? · YouTube: (scheduled 19:45, not published yet) · Instagram reel
+- [ ] 2026-12-20 · Is It Safe to Walk on a Frozen Storm Pond in Calgary? · YouTube: [Short](https://www.youtube.com/shorts/YA1_fHMfwcg) · Instagram: [reel](https://www.instagram.com/reel/DhMVErkhW0m/)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
