@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-21",
+ "published_at": "2026-12-21T23:41:42Z",
+ "articles": [
+  {
+   "title": "Pre-Christmas storm adds 10 to 20 cm of snow to Calgary as crews focus on main roads",
+   "dek": "A winter storm that began Sunday night slowed the Monday commute, led to dozens of cancelled flights and put more than 40 Calgary Transit snow detours in place.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-20-snowfall-warning-for-calgary-20-to-30-cm-expected-by-tuesday-morning",
+   "body": [
+    "The snowstorm forecast over the weekend arrived in Calgary on Sunday night and kept falling through Monday, December 21, making for a hard morning commute four days before Christmas [1]. Environment Canada called for another 10 to 20 cm on Monday, followed by about 2 cm overnight [1][2]. The Calgary Airport Authority said it was preparing for 20 to 30 cm in total, with snow falling at 2 to 3 cm an hour at times [2].",
+    "A yellow snowfall warning covered much of southern Alberta, including Calgary, on Monday morning, and warnings were also in effect for Lethbridge and Medicine Hat [3]. Snow was expected to ease around noon, with flurries into the evening that could affect the drive home [3]. LiveWire Calgary reported that the latest warning, issued at 4:56 a.m., said gusty easterly winds and blowing snow were expected east of the QE2 [5].",
+    "In a 6:30 a.m. update, the City of Calgary said snow was falling across the city and the warning remained in place [4]. During snowfall, crews plow and spread material on high-volume roads such as Crowchild Trail, Glenmore Trail, Macleod Trail and Memorial Drive, and watch bridges, hills and key intersections, following the council-approved priority snow plan [4]. The city spends the first 36 hours on its busiest routes [4]. A parking ban had not been declared, and parking on snow routes was still allowed [4]. Property owners are expected to clear sidewalks within 24 hours after snow stops falling [4].",
+    "Calgary Transit switched on more than 40 snow route detours at the start of service on Monday [5]. LiveWire counted 26 in the northwest, 10 in the southwest, four in the southeast and two in the northeast [5]. Some stops are closed while the detours are active, and the city says detours will be lifted city-wide or by quadrant as conditions improve [2][4].",
+    "At Calgary International Airport, 50 flights had been cancelled and 45 delayed as of 9:15 a.m., and the airport authority brought in extra crews to clear runways [2][3]. WestJet issued a travel advisory for Calgary flights on December 20 and 21 that allows one change or cancellation without a fee when made more than two hours before departure, and Air Canada is letting travellers rebook when seats are available [2].",
+    "After the snow, colder but clearer weather is expected. Culture Alberta, citing Environment Canada, reported a Monday temperature falling to -11 C, a high of -8 C on Tuesday as skies clear, -6 C on Wednesday, -4 C on Christmas Eve and -1 C on Christmas Day [2]. These figures come from that report rather than directly from the federal forecast, which could change."
+   ],
+   "key_facts": [
+    "Another 10 to 20 cm forecast for Monday, about 2 cm more overnight",
+    "50 flights cancelled and 45 delayed at YYC by 9:15 a.m.",
+    "More than 40 Calgary Transit snow detours in effect",
+    "No parking ban declared as of Monday morning"
+   ],
+   "topics": [
+    "Weather",
+    "Environment",
+    "Roads and traffic",
+    "Transit"
+   ],
+   "image_query": "Calgary snow plow winter",
+   "charts": [
+    {
+     "title": "Calgary airport flights affected by 9:15 a.m. Monday",
+     "kind": "bar",
+     "labels": [
+      "Cancelled",
+      "Delayed"
+     ],
+     "series": [
+      {
+       "name": "Flights",
+       "values": [
+        50,
+        45
+       ]
+      }
+     ],
+     "unit": "flights",
+     "source": 2
+    },
+    {
+     "title": "Forecast high temperature, Tuesday to Christmas Day",
+     "kind": "line",
+     "labels": [
+      "Tue Dec 22",
+      "Wed Dec 23",
+      "Thu Dec 24",
+      "Fri Dec 25"
+     ],
+     "series": [
+      {
+       "name": "High",
+       "values": [
+        -8,
+        -6,
+        -4,
+        -1
+       ]
+      }
+     ],
+     "unit": "°C",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary expecting another 10 to 20 cm of snow as storm complicates travel",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-expecting-another-10-to-20-cm-of-snow-as-storm-complicates-travel/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Alberta Snowstorm Shuts Down Part of the QEII Near Calgary, Cancels 50 Flights and Prompts RCMP Travel Warning Days Before Christmas",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/alberta-snowstorm-shuts-down-part-of-the-qeii-near-calgary-cancels-50-flights-and-prompts-rcmp-trave",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snowfall causes 20 car collision, prompts temporary road closure in Calgary, flights delayed and more",
+     "outlet": "CJWE Southern Alberta",
+     "url": "https://cjwe.ca/2026/12/21/20-car-collision-prompts-road-closure-in-calgary/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snow and ice clearing update",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/roads/conditions/snow-ice.html",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snow route detours and winter service changes take effect for Calgary Transit",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/21/snow-route-detours-winter-service-changes-calgary-transit/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-21-pre-christmas-storm-adds-10-to-20-cm-of-snow-to-calgary-as-crews-focus",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T23:41:42Z",
+   "words": 444
+  },
+  {
+   "title": "More than 20 vehicles stuck on Crowchild Trail as snow closes part of the QEII north of Calgary",
+   "dek": "Police in Calgary reported 23 collisions overnight, and RCMP advised against travel on Highway 2 between Red Deer and Calgary as the storm hit Monday.",
+   "section": "Transit and roads",
+   "body": [
+    "Heavy snow on Monday, December 21, left more than 20 vehicles stuck on southbound Crowchild Trail S.W., according to the Calgary Police Service [1]. Culture Alberta reported that the vehicles became stuck just after 10 a.m. near Memorial Drive, and that police said none of them hit one another [2].",
+    "Police closed the southbound lanes and access from Bow Trail S.W. while officers and crews worked to move the vehicles, with traffic diverted around Memorial Drive [1][3]. The closure was first expected to last several hours, but police said the road had reopened by 1 p.m. [3].",
+    "Between midnight and 8 a.m., Calgary police recorded 19 collisions without injuries, one collision with an injury and three hit-and-run collisions [2][3]. Police asked people who did not need to drive to stay home [3].",
+    "Outside the city, travel on Highway 2 was also disrupted. At 1:23 p.m., 511 Alberta reported both directions of the QEII closed between Highway 567 at Airdrie and Highway 72 south of Crossfield because of several collisions, according to Culture Alberta [2]. No reopening time had been given in that report [2]. Earlier, around 12:20 p.m., Blackfalds RCMP reported a series of crashes in the southbound lanes between Highway 12 and Highway 597 [2]. RCMP first asked drivers to put off trips that were not essential, then said travel on the QEII from Red Deer to Calgary was not recommended [2]. The Blackfalds crashes were later cleared, though traffic stayed slow [2].",
+    "Inside Calgary, the city says provincial roads such as Deerfoot Trail, Stoney Trail and Tsuut'ina Trail are maintained by the province, with conditions posted through 511 Alberta [4]. City crews are concentrating first on high-volume roads, including Crowchild Trail, Glenmore Trail, Macleod Trail and Memorial Drive [4].",
+    "Transit riders also saw changes. Calgary Transit put more than 40 snow detours into effect from the first trips on Monday, and on the same day began the first phase of its Fish Creek service review, which cancels eight routes, reroutes 10 and adds seven new ones; a second phase follows in March 2027 [5]."
+   ],
+   "key_facts": [
+    "More than 20 vehicles stuck on southbound Crowchild Trail S.W.; road reopened by 1 p.m.",
+    "23 collisions in Calgary between midnight and 8 a.m., one with an injury",
+    "QEII closed both ways between Airdrie and Highway 72 at 1:23 p.m.",
+    "RCMP advised against travel on the QEII from Red Deer to Calgary"
+   ],
+   "topics": [
+    "Roads and traffic",
+    "Public safety",
+    "Weather",
+    "Transit"
+   ],
+   "image_query": "Crowchild Trail Calgary",
+   "charts": [
+    {
+     "title": "Calgary collisions, midnight to 8 a.m. Monday",
+     "kind": "hbar",
+     "labels": [
+      "No injuries",
+      "With injury",
+      "Hit-and-run"
+     ],
+     "series": [
+      {
+       "name": "Collisions",
+       "values": [
+        19,
+        1,
+        3
+       ]
+      }
+     ],
+     "unit": "collisions",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "title": "20 vehicles were stuck on Crowchild Trail on Monday: police",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/crowchild-trail-closed-after-20-vehicles-become-stuck-police/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Alberta Snowstorm Shuts Down Part of the QEII Near Calgary, Cancels 50 Flights and Prompts RCMP Travel Warning Days Before Christmas",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/alberta-snowstorm-shuts-down-part-of-the-qeii-near-calgary-cancels-50-flights-and-prompts-rcmp-trave",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snowfall causes 20 car collision, prompts temporary road closure in Calgary, flights delayed and more",
+     "outlet": "CJWE Southern Alberta",
+     "url": "https://cjwe.ca/2026/12/21/20-car-collision-prompts-road-closure-in-calgary/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snow and ice clearing update",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/roads/conditions/snow-ice.html",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snow route detours and winter service changes take effect for Calgary Transit",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/21/snow-route-detours-winter-service-changes-calgary-transit/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-21-more-than-20-vehicles-stuck-on-crowchild-trail-as-snow-closes-part-of-",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T23:41:42Z",
+   "words": 346
+  },
+  {
+   "title": "Alberta's new food safety rules take effect January 1, with training for child-care staff and posted inspection reports",
+   "dek": "The province's changes follow the review of the 2023 E. coli outbreak at Calgary daycares and add investigators who can issue tickets.",
+   "section": "Alberta and Canada",
+   "body": [
+    "New food safety standards will take effect across Alberta on January 1, 2027, the provincial government announced on Monday, December 21 [1]. The changes follow the 2023 E. coli outbreak in Calgary, after which an independent review panel made 12 recommendations and 27 sub-recommendations [1].",
+    "Under the new rules, workers and volunteers in licensed facility-based child-care programs who handle food must take an annual food safety course, unless they already hold a recognized food safety certificate [1]. The province says the online course will be offered at no cost starting January 1 [1]. Child-care programs will have two years, until January 1, 2029, to meet the new training and certification requirements [1]. Recognized food safety certificates will be valid for no more than five years [1].",
+    "Food establishments will also have to display their most recent public health inspection report on site, with QR codes linking to more information, according to the release [1]. The rules apply to restaurants, grocery stores, schools, facilities that provide accommodation or care such as child-care programs, and other food businesses across the province [1].",
+    "The province is creating a specialized team of public health investigators who can issue violation tickets for serious or repeated food safety breaches [1]. The investigators will be designated peace officers and will work alongside public health inspectors [1]. Public health inspectors are moving from Alberta Health Services to Primary Care Alberta by the end of 2026 [1].",
+    "The release says the legislative and regulatory changes behind the new standards were approved in December 2025 and November 2026 [1]. It names Justin Wright, Minister of Primary and Preventative Health Services, and Demetrios Nicolaides, Minister of Education and Childcare, as the ministers involved [1]. Wright said parents place a lot of trust in the people who care for their children [1]."
+   ],
+   "key_facts": [
+    "New standards start January 1, 2027",
+    "Annual food safety course for child-care staff who handle food, offered at no cost",
+    "Child-care programs have until January 1, 2029 to comply",
+    "Inspection reports must be posted on site; new investigators can issue tickets"
+   ],
+   "topics": [
+    "Health",
+    "Provincial",
+    "Education",
+    "Business"
+   ],
+   "image_query": "restaurant kitchen food inspection",
+   "charts": [
+    {
+     "title": "Review panel recommendations after the 2023 Calgary E. coli outbreak",
+     "kind": "bar",
+     "labels": [
+      "Recommendations",
+      "Sub-recommendations"
+     ],
+     "series": [
+      {
+       "name": "Count",
+       "values": [
+        12,
+        27
+       ]
+      }
+     ],
+     "unit": "",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Protecting Albertans from food-borne illness",
+     "outlet": "Government of Alberta",
+     "url": "https://www.alberta.ca/announcements.cfm?xID=98325008D9195-E6FB-A863-93577927A24AB598",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-21-alberta-s-new-food-safety-rules-take-effect-january-1-with-training-fo",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T23:41:42Z",
+   "words": 300
+  },
+  {
+   "title": "Household waste rises 25 per cent in December, city says, as holiday collection days shift",
+   "dek": "Carts normally collected on Christmas Day and New Year's Day will be picked up three days later, and the City of Calgary is suggesting ways to cut holiday garbage.",
+   "section": "Environment and weather",
+   "body": [
+    "Calgary households throw out 25 per cent more waste on average every December, putting extra strain on the city's landfill, recycling and composting systems, the City of Calgary says [1]. Grace Wark, a waste diversion specialist with the city, outlined holiday collection changes and ways to reduce waste in a report published Monday, December 21 [1].",
+    "Collection that would normally fall on Christmas Day, December 25, will move to Monday, December 28 [1]. Collection that would fall on New Year's Day, January 1, will move to Monday, January 4 [1]. Collection on December 24, December 26 and December 31 will go ahead as usual [1]. Residents can check their schedules on the city's website and set up reminders on their phones [1].",
+    "To cut down on waste, the city suggests giving experiences instead of objects, such as movie tickets, skating, swimming lessons or sports passes [1]. It also suggests buying second-hand or from local businesses, including holiday markets, baking treats as gifts and regifting items that have meaning [1].",
+    "For wrapping, the city recommends reusing gift bags and making wrap from stationery, and decorating with tree cuttings or pinecones rather than single-use materials [1]. Wark said experiences go a long way toward making memories [1]."
+   ],
+   "key_facts": [
+    "Household waste rises 25% on average in December",
+    "Dec. 25 collection moves to Dec. 28; Jan. 1 collection moves to Jan. 4",
+    "Dec. 24, 26 and 31 collection unchanged"
+   ],
+   "topics": [
+    "City services",
+    "Environment",
+    "Community"
+   ],
+   "image_query": "Calgary recycling cart",
+   "sources": [
+    {
+     "title": "Calgary Christmas waste: City shares tips on how to cut holiday garbage",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/21/calgary-christmas-waste-city-shares-tips-on-how-to-cut-holiday-garbage/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-21-household-waste-rises-25-per-cent-in-december-city-says-as-holiday-col",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T23:41:42Z",
+   "words": 205
+  }
+ ]
+}
