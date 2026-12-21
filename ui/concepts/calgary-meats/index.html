@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Calgary Meats · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for Calgary Meats on Edmonton Trail NE, prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Calgary Meats · unofficial website concept">
+<meta property="og:description" content="A design concept by Hassan Ali of Calgary Insight. Not the official Calgary Meats website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cclippath id='c'%3E%3Crect width='32' height='32' rx='8'/%3E%3C/clippath%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M0 0h6v32H0zM13 0h6v32h-6zM26 0h6v32h-6z' fill='%237A1420'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F5CDC1;--pale:#FCEFEA;--ink:#2B0A0E;--ox:#7A1420;--ox2:#5C0C16;--mut:#6A4146;--line:#EBD5CE;--pl:#DFAC9E;--green:#1D6638;--rose:#E9B9AE;--white:#fff;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{font:400 16px/24px Poppins,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+p,li,dd{text-wrap:pretty}a{color:inherit}ul,ol,dl{padding:0;list-style:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--ox);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:#fff}
+.i{width:24px;height:24px;fill:currentColor;flex:none}
+.wrap{max-width:1168px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:99;background:#fff;padding:8px 12px}
+.notice{position:sticky;top:0;z-index:40;background:var(--ink);color:#fff;font-size:12px;line-height:16px;font-weight:500;text-align:center;padding:8px 16px}
+.h1{font-size:60px;line-height:60px}.h2{font-size:48px;line-height:48px}.h4{font-size:30px;line-height:36px}.h5{font-size:24px;line-height:32px}.h6{font-size:20px;line-height:28px;letter-spacing:-.02em}
+.lead{font-size:18px;line-height:28px;color:var(--mut);max-width:592px}.small{font-size:14px;line-height:20px}.mut{color:var(--mut)}
+.dark .mut,.dark .lead{color:var(--rose)}
+.m{font-weight:600;letter-spacing:-.04em}.win .m{font-family:"Geist Mono",ui-monospace,monospace}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.btn:active{transform:scale(.98)}.btn .i{width:20px;height:20px}
+.b-ox{background:var(--ox);color:#fff}.b-ox:hover{background:var(--ox2)}
+.b-white{background:#fff;color:var(--ink)}.b-white:hover{background:var(--pale)}
+.b-line{border:1px solid var(--ox);color:var(--ox)}.b-line:hover{background:#fff}
+.btn[aria-disabled=true]{background:var(--line);color:var(--mut);pointer-events:none}
+section{padding:96px 0}
+.dark{background:var(--ox);color:#fff}
+
+.hd{position:sticky;top:32px;z-index:39;background:#fff}
+.hd .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:20px;line-height:28px;letter-spacing:-.035em;margin-right:auto;white-space:nowrap}
+.brand svg{width:40px;height:40px}
+.hd nav{display:flex;gap:24px}
+.hd nav a{font-size:14px;line-height:20px;font-weight:500;text-decoration:none;color:var(--mut);padding:12px 0;transition:color .3s var(--ease)}
+.hd nav a:hover,.hd nav a[aria-current]{color:var(--ox)}
+.hd .btn{min-height:40px;padding:8px 16px;font-size:14px;line-height:20px}
+.tog{display:none;width:48px;height:48px;position:relative;margin-right:-12px}
+.tog i{position:absolute;left:12px;width:24px;height:2px;border-radius:2px;background:var(--ink);transition:transform .5s var(--ease)}
+.tog i:first-child{top:19px}.tog i:last-child{top:27px}
+.tog[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}.tog[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+.awn{display:block;width:100%;height:32px;margin-top:-1px}
+.hero{background:var(--paper);padding:0 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 512px;gap:64px;align-items:center;padding-top:48px}
+.hero h1{max-width:680px;color:var(--ox2)}
+.hero .lead{margin:24px 0 32px;color:#5A2F34}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:12px;margin-top:32px;font-size:14px;line-height:20px;font-weight:500}
+.facts li{display:flex;gap:12px;align-items:flex-start}.facts .i{width:20px;height:20px;color:var(--ox)}
+
+.scale{background:#fff;border-radius:24px;padding:24px;border:1px solid var(--pl)}
+.win{background:var(--ink);color:#FFE3DA;border-radius:12px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.win div{min-width:0}
+.win span{display:block;font-size:12px;line-height:16px;font-weight:500;color:var(--rose)}
+.win .m{font-size:30px;line-height:36px;display:block;white-space:nowrap}
+.win .tot{grid-column:1/-1;border-top:1px solid #5A3338;padding-top:16px}
+.win .tot .m{font-size:72px;line-height:72px;color:#fff}
+.scale h2{margin-bottom:16px}
+.cuts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}
+.pick{position:relative;display:block}
+.pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.pick span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px;line-height:20px;font-weight:500;text-align:center;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.pick:hover span{background:var(--pale)}
+.pick input:checked+span{background:var(--ox);border-color:var(--ox);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--ox);outline-offset:3px}
+.ppl{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:16px 0}
+.stp{display:flex;align-items:center;gap:4px}
+.sq{width:48px;height:48px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.sq:hover{background:var(--pale)}.sq:active{transform:scale(.98)}.sq .i{width:20px;height:20px}
+.stp output{min-width:48px;text-align:center;font-weight:600}
+.scale .btn{width:100%}.scale .small{margin-top:12px}
+
+.board{display:grid;grid-template-columns:minmax(0,1fr) 352px;gap:48px;margin-top:48px;align-items:start}
+.find{position:relative;max-width:400px}
+.find .i{position:absolute;left:16px;top:14px;width:20px;height:20px;color:var(--mut)}
+.find input{width:100%;min-height:48px;border:1px solid var(--mut);border-radius:8px;padding:12px 16px 12px 48px;background:#fff}
+.find input::placeholder{color:var(--mut)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+.cats .pick span{min-height:40px;padding:8px 16px;white-space:nowrap}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto 48px;gap:16px;align-items:center;border-top:1px solid var(--line);padding:12px 0}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row a{font-weight:500;text-decoration:none}.row a:hover{color:var(--ox);text-decoration:underline;text-underline-offset:4px}
+.row p{font-size:14px;line-height:20px;color:var(--mut)}
+.row .pr{text-align:right;font-size:20px;line-height:28px}
+.row .pr small{display:block;font:400 12px/16px Poppins,sans-serif;letter-spacing:0;color:var(--mut)}
+.row.out .pr{color:var(--mut)}
+.more{margin-top:24px}
+.empty{padding:32px;border:1px solid var(--line);border-radius:12px}
+.empty p{margin:8px 0 16px;color:var(--mut)}
+.slip{background:var(--paper);border-radius:16px;padding:24px;position:sticky;top:128px}
+.slip ul{margin:16px 0}
+.slip li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--pl);font-size:14px;line-height:20px}
+.slip li b{font-weight:500}.slip li .m{text-align:right;font-size:14px}
+.slip li .stp{grid-column:1/-1;gap:8px;color:var(--mut)}
+.slip li .sq{width:40px;height:40px;border-color:var(--pl)}.slip li .sq:hover{background:#fff}
+.slip li .stp output{min-width:56px;color:var(--ink)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--pl);padding-top:16px;font-weight:600}
+.sum .m{font-size:36px;line-height:40px}
+.bar{height:8px;border-radius:8px;background:#fff;overflow:hidden;margin:16px 0 8px}
+.bar i{display:block;height:100%;background:var(--green);transform-origin:left;transform:scaleX(0);transition:transform .5s var(--ease)}
+.slip .btn{width:100%;margin-top:12px}
+
+.house{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-top:48px;align-items:start}
+.jk{border-radius:16px;background:#fff;color:var(--ink);padding:32px}
+.jk .big{display:flex;gap:48px;margin:24px 0}
+.jk .big .m{display:block;font-size:72px;line-height:72px;color:var(--ox)}
+.jk .q{border-top:1px solid var(--line);padding-top:24px;margin-top:24px;font-weight:500}
+.tags{display:grid}
+.tags li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid #9E4650}
+.tags li:last-child{border-bottom:1px solid #9E4650}
+.tags b{font-weight:500;font-size:18px;line-height:28px}.tags p{font-size:14px;line-height:20px;color:var(--rose)}
+.tags .m{font-size:24px;line-height:32px;white-space:nowrap}
+
+.bulk{background:var(--pale)}
+.boxes{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;margin-top:48px}
+.boxes li{background:#fff;border-radius:16px;padding:32px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.boxes .m{font-size:60px;line-height:60px;color:var(--ox);margin-bottom:24px;display:block}
+.boxes li:first-child .m{font-size:96px;line-height:96px}
+.boxes p{color:var(--mut);margin:8px 0 24px}.boxes .btn{margin-top:auto;align-self:flex-start}
+.fund{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:48px}
+.fund>div{display:flex;gap:16px}.fund .i{width:32px;height:32px;color:var(--ox)}.fund p{color:var(--mut);margin-top:4px}
+.fund a{color:var(--ox);font-weight:500;text-underline-offset:4px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:48px}
+.steps .i{width:40px;height:40px;color:var(--ox);margin-bottom:24px}
+.steps h3{margin-bottom:8px}.steps p{color:var(--mut)}
+.pay{margin-top:48px;border-radius:16px;background:var(--paper);padding:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+
+.tag{background:var(--paper)}
+.tag p{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-.04em;max-width:960px;text-wrap:balance;color:var(--ox2)}
+.js .tag p span{opacity:.3;transition:opacity .7s var(--ease)}.js .tag p span.on{opacity:1}
+
+.proof{display:grid;grid-template-columns:352px minmax(0,1fr);gap:64px;align-items:start}
+.proof .m{font-size:128px;line-height:128px;color:var(--ox);letter-spacing:-.08em}
+.proof figure{padding:24px 0;border-top:1px solid var(--line)}
+.proof figure:last-child{border-bottom:1px solid var(--line)}
+.proof blockquote{font-size:24px;line-height:32px;font-weight:500;letter-spacing:-.02em;margin-bottom:8px}
+.proof a{text-underline-offset:4px}
+
+.faq{display:grid;grid-template-columns:352px minmax(0,1fr);gap:64px;padding-top:96px;border-top:1px solid var(--line)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:24px;padding:20px 0;padding:24px 0;font-weight:500;font-size:18px;line-height:28px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}summary .i{color:var(--ox);transition:transform .5s var(--ease)}details[open] summary .i{transform:rotate(45deg)}
+details p{padding:0 48px 24px 0;color:var(--mut)}
+
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:start}
+.tel{display:block;font-size:60px;line-height:60px;font-weight:600;letter-spacing:-.05em;text-decoration:none;margin:24px 0 32px;white-space:nowrap}
+.list div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:16px 0;border-top:1px solid #9E4650}
+.list div:last-child{border-bottom:1px solid #9E4650}.list dt{color:var(--rose)}.list dd{overflow-wrap:anywhere}
+.list .now dt,.list .now dd{color:#fff;font-weight:600}
+.list a{text-underline-offset:4px}
+.visit .b-line{border-color:#fff;color:#fff}.visit .b-line:hover{background:var(--ox2)}
+footer{background:var(--ink);color:var(--rose);padding:32px 0;font-size:14px;line-height:20px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:720px}
+.stick{display:none}
+.js .r{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.js .r.in{opacity:1;transform:none}
+
+@media(max-width:1040px){
+.hd nav{position:fixed;inset:0;z-index:-1;background:#fff;flex-direction:column;gap:0;padding:128px 24px 24px;visibility:hidden;opacity:0;transition:opacity .3s var(--ease),visibility .3s}
+.hd nav.open{visibility:visible;opacity:1}
+.hd nav a{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-.03em;color:var(--ink);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--k)*60ms)}
+.hd nav.open a{opacity:1;transform:none}
+.tog{display:block}
+.hero .wrap,.board,.house,.proof,.faq,.visit .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+.boxes{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:40px}
+.slip{position:static}.faq{gap:32px}.proof{gap:32px}
+}
+@media(max-width:640px){
+.wrap{padding:0 16px}section{padding:64px 0}
+.notice{font-size:12px}.hd{top:48px}
+.hd .btn{display:none}
+.h1{font-size:48px;line-height:48px}.h2{font-size:36px;line-height:40px}
+.hero{padding:0 0 64px}.hero .wrap{padding-top:32px;gap:40px}
+.hero .cta .btn{flex:1}
+.scale{padding:16px}.win .tot .m{font-size:60px;line-height:60px}.win .m{font-size:24px;line-height:32px}
+.cats{flex-wrap:nowrap;overflow-x:auto;margin:16px -16px 24px;padding:4px 16px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.row{gap:12px}
+.jk{padding:24px}.jk .big{gap:24px;justify-content:space-between}.jk .big .m{font-size:60px;line-height:60px}
+.boxes li{padding:24px}.boxes li:first-child .m{font-size:72px;line-height:72px}
+.fund,.pay{grid-template-columns:1fr;gap:32px}.pay{padding:24px}
+.tag p{font-size:36px;line-height:40px}
+.proof .m{font-size:96px;line-height:96px}.proof blockquote{font-size:20px;line-height:28px}
+.faq{padding-top:64px}details p{padding-right:0}
+.tel{font-size:48px;line-height:48px}
+.list div{grid-template-columns:112px 1fr}
+footer{padding-bottom:112px}
+.stick{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:38;background:#fff;padding:12px 16px;border-top:1px solid var(--line)}
+.stick .btn{padding:12px}
+html{scroll-padding-top:136px}
+}
+@media(prefers-reduced-motion:reduce){*,html{scroll-behavior:auto!important;transition-duration:.01ms!important}.js .r{transform:none}.js .tag p span{opacity:1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official Calgary Meats website.</p>
+<header class="hd"><div class="wrap">
+<a class="brand" href="#main" aria-label="Calgary Meats, top of page"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="bc"><rect width="40" height="40" rx="8"/></clipPath></defs><g clip-path="url(#bc)"><rect width="40" height="40" fill="#F5CDC1"/><path d="M0 0h8v40H0zM16 0h8v40h-8zM32 0h8v40h-8z" fill="#7A1420"/><rect y="13" width="40" height="14" fill="#fff"/><text x="20" y="24.5" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="600" font-size="12" fill="#7A1420">CM</text></g></svg>Calgary Meats</a>
+<nav id="nav" aria-label="Main"><a href="#prices" style="--k:0">Price board</a><a href="#house" style="--k:1">Made in house</a><a href="#bulk" style="--k:2">Bulk boxes</a><a href="#delivery" style="--k:3">Delivery</a><a href="#questions" style="--k:4">Questions</a><a href="#visit" style="--k:5">Hours</a></nav>
+<a class="btn b-ox" href="tel:+14032761423"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>403 276 1423</a>
+<button class="tog" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+
+<main id="main">
+<section class="hero">
+<svg class="awn" aria-hidden="true"><defs><pattern id="aw" width="64" height="32" patternUnits="userSpaceOnUse"><rect y="-16" width="32" height="48" rx="16" fill="#7A1420"/><rect x="32" y="-16" width="32" height="48" rx="16" fill="#fff"/></pattern></defs><rect width="100%" height="32" fill="url(#aw)"/></svg>
+<div class="wrap">
+<div>
+<h1 class="h1">Alberta beef, cut for you on Edmonton Trail</h1>
+<p class="lead">Canada AAA steaks and roasts aged 30 days, with sausage and jerky made in house. A neighbourhood butcher for more than 40 years.</p>
+<div class="cta"><a class="btn b-ox" href="#prices">See all prices<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a><a class="btn b-line" href="tel:+14032761423"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>Call the shop</a></div>
+<ul class="facts">
+<li><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></svg><span id="open">Monday to Saturday, closed Sunday</span></li>
+<li><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M255.42,117l-14-35A15.93,15.93,0,0,0,226.58,72H192V64a8,8,0,0,0-8-8H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V120A7.94,7.94,0,0,0,255.42,117ZM192,88h34.58l9.6,24H192ZM32,72H176v64H32ZM80,208a16,16,0,1,1,16-16A16,16,0,0,1,80,208Zm81-24H111a32,32,0,0,0-62,0H32V152H176v12.31A32.11,32.11,0,0,0,161,184Zm31,24a16,16,0,1,1,16-16A16,16,0,0,1,192,208Zm48-24H223a32.06,32.06,0,0,0-31-24V128h48Z"/></svg><span>Free delivery over $100 within 10 km of the shop</span></li>
+<li><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg><span>2, 1204 Edmonton Trail NE</span></li>
+</ul>
+</div>
+<div class="scale" aria-labelledby="sc">
+<h2 class="h5" id="sc">What will dinner cost?</h2>
+<div class="win" aria-live="polite">
+<div><span>Weight</span><b class="m" id="sw">8.0 lb</b></div>
+<div><span>Price per pound</span><b class="m" id="sp">$27.99</b></div>
+<div class="tot"><span>About</span><b class="m" id="st">$223.92</b></div>
+</div>
+<div class="cuts" id="cuts" role="radiogroup" aria-label="Choose a cut"></div>
+<div class="ppl"><b id="pl">People at the table</b><div class="stp"><button class="sq" id="pm" aria-label="Fewer people"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></svg></button><output id="pn">8</output><button class="sq" id="pp" aria-label="More people"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></button></div></div>
+<button class="btn b-ox" id="sadd">Add to my list</button>
+<p class="small mut" id="sn"></p>
+</div>
+</div>
+</section>
+
+<section id="prices"><div class="wrap">
+<h2 class="h2">The whole counter, on one page</h2>
+<p class="lead" style="margin-top:16px">181 items with the price and the unit side by side. Search, tap plus to build a list, then send it to the shop.</p>
+<div class="board">
+<div>
+<div class="find"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></svg><input id="q" type="search" placeholder="Try brisket, bison or smokies" aria-label="Search the price board" autocomplete="off"></div>
+<div class="cats" id="cats" role="radiogroup" aria-label="Category"></div>
+<div id="rows"></div>
+<button class="btn b-line more" id="more"></button>
+<p class="small mut" style="margin-top:24px">Prices, units and stock read from calgarymeats.com on December 21, 2026. Every name links to the real product page.</p>
+</div>
+<aside class="slip" id="slip" aria-label="Your list">
+<h3 class="h5">Your list</h3>
+<div id="se"><p class="mut small" style="margin-top:8px">Nothing here yet. Tap plus beside any item and it lands on this slip with a running total.</p></div>
+<ul id="sl" hidden></ul>
+<div class="sum"><span>Estimate</span><span class="m" id="ss">$0.00</span></div>
+<div class="bar"><i id="sb"></i></div>
+<p class="small" id="sd">Free delivery within 10 km on orders over $100.</p>
+<a class="btn b-ox" id="sm" aria-disabled="true" href="mailto:calgarymeats@yahoo.ca"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>Email this list</a>
+<a class="btn b-line" href="https://www.calgarymeats.com/order/">Order on the current site</a>
+<p class="small mut" style="margin-top:12px">The shop weighs each piece and confirms the final cost.</p>
+</aside>
+</div>
+</div></section>
+
+<section class="dark" id="house"><div class="wrap">
+<h2 class="h2">Smoked, stuffed and dried right here</h2>
+<div class="house">
+<div class="jk r">
+<h3 class="h4">Cowtown beef jerky</h3>
+<p class="mut" style="color:var(--mut);margin-top:8px">Strips of lean Alberta beef, held in the shop's own brine, then smoked over hickory. Sweet and spicy, and the best seller.</p>
+<div class="big"><div><b class="m">$5</b><span class="small">45 g pack</span></div><div><b class="m">$10</b><span class="small">90 g pack</span></div></div>
+<button class="btn b-ox" data-add="cowtown-beef-2"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Add a 90 g pack</button>
+<p class="q">“Their Cowtown Beef Jerky is their claim to fame.”<br><a class="small mut" style="color:var(--mut);text-underline-offset:4px;font-weight:400" href="https://www.avenuecalgary.com/restaurants-food/where-to-get-locally-made-beef-jerky-in-calgary">Avenue Calgary, on local beef jerky</a></p>
+</div>
+<ul class="tags r">
+<li><div><b>Homemade smokies</b><p>Heat and eat pork, pack of 4</p></div><span class="m">$13.49</span></li>
+<li><div><b>Bratwurst</b><p>Mild pork, no fillers, pack of 4</p></div><span class="m">$13.49</span></li>
+<li><div><b>Bob's sausage</b><p>Spicy beef and pork, pack of 4</p></div><span class="m">$13.49</span></li>
+<li><div><b>Buffalo smokies</b><p>Heat and eat, pack of 4</p></div><span class="m">$13.49</span></li>
+<li><div><b>Garlic sausage</b><p>Smoked coil, small or large</p></div><span class="m">$11 or $20</span></li>
+<li><div><b>Smoked back ribs</b><p>Heat and serve, per pound</p></div><span class="m">$17.49</span></li>
+</ul>
+</div>
+</div></section>
+
+<section class="bulk" id="bulk"><div class="wrap">
+<h2 class="h2">Fill the freezer for less</h2>
+<ul class="boxes">
+<li class="r"><b class="m">$170</b><h3 class="h5">Bacon wrapped tenderloin box</h3><p>24 Canada AAA tenderloin steaks, each wrapped in bacon. That is about $7.08 a steak.</p><button class="btn b-ox" data-add="bulk-bacon-wrapped-tenderloin-box"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Add the box</button></li>
+<li class="r"><b class="m">$70</b><h3 class="h5">Chicken breast box</h3><p>9 lb, frozen. About $7.78 a pound, against $13.99 for fresh boneless breast.</p><button class="btn b-line" data-add="bulk-chicken-breast-box"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Add the box</button></li>
+<li class="r"><b class="m">$25</b><h3 class="h5">Split wing pack</h3><p>4 lb of free range wings. $6.25 a pound, against $8.99 by the pound.</p><button class="btn b-line" data-add="bulk-chicken-wings"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Add the pack</button></li>
+</ul>
+<div class="fund">
+<div><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z"/></svg><div><h3 class="h6">Meat packs</h3><p>The shop sells mixed meat packs too. This spot would list what is in each one, with its price. For now, <a href="tel:+14032761423">ask at the counter</a>.</p></div></div>
+<div><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56ZM119.46,48A31.15,31.15,0,0,1,148.6,67a8,8,0,0,0,14.8,0,31.15,31.15,0,0,1,29.14-19C209.59,48,224,62.65,224,80c0,19.51-15.79,41.58-45.66,63.9l-11.09,2.55A28,28,0,0,0,140,112H100.68C92.05,100.36,88,90.12,88,80,88,62.65,102.41,48,119.46,48ZM16,160H40v40H16Zm203.43,8.21-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z"/></svg><div><h3 class="h6">Fundraising for a team or school</h3><p>This spot would explain how a meat fundraiser works, with the order form beside it. To plan one, <a href="mailto:calgarymeats@yahoo.ca">email the shop</a>.</p></div></div>
+</div>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+<h2 class="h2">From your list to your door</h2>
+<ol class="steps">
+<li class="r"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"/></svg><h3 class="h6">Send your list</h3><p>Order online, by email or by phone. The shop takes a day to process it and gets back to you.</p></li>
+<li class="r"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z"/></svg><h3 class="h6">They cut and weigh</h3><p>Each piece is packed and weighed, so a steak a little under a pound is charged for its exact weight.</p></li>
+<li class="r"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M255.42,117l-14-35A15.93,15.93,0,0,0,226.58,72H192V64a8,8,0,0,0-8-8H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V120A7.94,7.94,0,0,0,255.42,117ZM192,88h34.58l9.6,24H192ZM32,72H176v64H32ZM80,208a16,16,0,1,1,16-16A16,16,0,0,1,80,208Zm81-24H111a32,32,0,0,0-62,0H32V152H176v12.31A32.11,32.11,0,0,0,161,184Zm31,24a16,16,0,1,1,16-16A16,16,0,0,1,192,208Zm48-24H223a32.06,32.06,0,0,0-31-24V128h48Z"/></svg><h3 class="h6">Pick up or delivery</h3><p>Collect it on Edmonton Trail, or have it brought to you once you know the final cost.</p></li>
+</ol>
+<div class="pay r">
+<div><h3 class="h5">Free within 10 km</h3><p style="margin-top:8px">Orders over $100 travel free inside 10 km of the shop. City wide delivery is available for a fee.</p></div>
+<div><h3 class="h5">Pay how you like</h3><p style="margin-top:8px">Visa, Mastercard, debit or cash on delivery. Prefer to pay ahead? Ask for an invoice and send an e&#8209;transfer.</p></div>
+</div>
+</div></section>
+
+<section class="tag"><div class="wrap"><p id="tag">Pay for what the scale says. Go home with the cut you asked for.</p></div></section>
+
+<section><div class="wrap">
+<div class="proof">
+<div><b class="m">4.6</b><p class="mut">Google average from 166 reviews, as listed on <a href="https://yably.ca/reviews/calgary/calgary-meats-deli-1204-edmonton-trl-2">yably.ca</a></p></div>
+<div>
+<figure><blockquote>“Great prices with quality meat. A+++”</blockquote><figcaption class="small mut">barn0813, December 2017, on <a href="https://www.yellowpages.ca/bus/Alberta/Calgary/Calgary-Meats-Deli/276164.html">Yellow Pages</a></figcaption></figure>
+<figure><blockquote>“Their jerky is fresh and home-made from strips of 100 per cent lean Alberta beef”</blockquote><figcaption class="small mut"><a href="https://www.avenuecalgary.com/restaurants-food/where-to-get-locally-made-beef-jerky-in-calgary">Avenue Calgary</a></figcaption></figure>
+<p class="small mut" style="margin-top:24px">On the real site, your newest Google reviews would go here.</p>
+</div>
+</div>
+</div></section>
+
+<section id="questions" style="padding-top:0"><div class="wrap"><div class="faq">
+<h2 class="h2">Good questions</h2>
+<div>
+<details open><summary>Why can the final price change?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Most cuts are priced by the pound and no two pieces weigh the same. The shop weighs each one, then tells you the exact cost.</p></details>
+<details><summary>Can I ask for a special cut?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Yes. Custom butchering is part of the job. Call 403 276 1423 and say how thick, how many and when you need it.</p></details>
+<details><summary>How long does an online order take?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Allow a day. The shop processes the order, weighs it, then gets back to you with the final cost.</p></details>
+<details><summary>Where does the beef come from?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>The beef is listed as Canada AAA Alberta beef. Many of the steaks and roasts are aged 30 days.</p></details>
+<details><summary>Do you carry bison, lamb and rabbit?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Yes. There is Alberta bison and Alberta lamb, milk fed veal, whole rabbit, ground elk and venison salami. Some game sells out, so check the board or call.</p></details>
+<details><summary>Do you have gluten free sausage?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>The shop says it carries gluten free sausages. If you have an allergy, ask at the counter which ones are safe for you before you buy.</p></details>
+<details><summary>What is ready to put in the oven?<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary><p>Tourtiere, chicken pot pie and shepherd's pie come in small ($10.99) and large ($28) sizes. Handmade perogies are $11.99 for 12.</p></details>
+</div>
+</div></div></section>
+
+<section class="dark visit" id="visit"><div class="wrap">
+<div>
+<h2 class="h2">Come by the counter</h2>
+<a class="tel" href="tel:+14032761423">403 276 1423</a>
+<div class="cta"><a class="btn b-white" href="https://www.google.com/maps/search/?api=1&query=Calgary+Meats+1204+Edmonton+Trail+NE+Calgary"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg>Get directions</a><a class="btn b-line" href="mailto:calgarymeats@yahoo.ca"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>Email the shop</a></div>
+<p class="mut" style="margin-top:32px">2, 1204 Edmonton Trail NE<br>Calgary, Alberta T2E 3K5</p>
+<p style="margin-top:16px"><a href="https://www.instagram.com/calgary_meats/">Instagram</a> &nbsp; <a href="https://www.facebook.com/Calgarymeats/">Facebook</a></p>
+</div>
+<dl class="list" id="hours">
+<div data-d="1"><dt>Monday</dt><dd>9:30 am to 5:00 pm</dd></div>
+<div data-d="2"><dt>Tuesday</dt><dd>9:00 am to 5:30 pm</dd></div>
+<div data-d="3"><dt>Wednesday</dt><dd>9:00 am to 5:30 pm</dd></div>
+<div data-d="4"><dt>Thursday</dt><dd>9:00 am to 5:30 pm</dd></div>
+<div data-d="5"><dt>Friday</dt><dd>9:00 am to 5:30 pm</dd></div>
+<div data-d="6"><dt>Saturday</dt><dd>9:00 am to 5:00 pm</dd></div>
+<div data-d="0"><dt>Sunday</dt><dd>Closed</dd></div>
+<div><dt>Holidays</dt><dd>Call first, hours may differ</dd></div>
+</dl>
+</div></section>
+</main>
+<footer><div class="wrap"><p>This page is a design concept by Hassan Ali of Calgary Insight. It is not run by or connected to Calgary Meats, and it collects no information. Facts come from the shop's own website and the public listings linked above.</p><p><a href="https://calgaryinsight.ca">calgaryinsight.ca</a></p></div></footer>
+<div class="stick"><a class="btn b-line" href="tel:+14032761423"><svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg>Call</a><a class="btn b-ox" href="#slip" id="sk">List · $0.00</a></div>
+
+<script>
+document.documentElement.classList.add('js');
+const D=[["Beef",[["Prime rib roast",27.99,"lb","Canada AAA, aged 30 days, bone in","prime-rib-roast",1],["Rib eye steak",28.99,"lb","Canada AAA, aged 30 days, boneless","rib-eye-steak",1],["Tenderloin",33.99,"lb","Aged 30 days","tenderloin",1],["New York steak",26.99,"lb","Aged 30 days","ny-steak",1],["T bone steak",26.99,"lb","Aged 30 days","t-bone-steak",1],["Sirloin steak",22.99,"lb","Canada AAA, aged 30 days, top sirloin steak","sirloin-steak",1],["Brisket",15.99,"lb","Aged 30 days, great for smoking","brisket",1],["Short ribs",17.49,"lb","Thick cut 4 bone short ribs","short-ribs",1],["Bacon wrapped tenderloin box",170.0,"box","24 tenderloin steaks wrapped in bacon","bulk-bacon-wrapped-tenderloin-box",1],["Sirloin steak bites",23.99,"lb","","sirloin-steak-bites",1],["Swiss meat rolls",14.99,"pack","Spiced beef pork and bacon wrapped in steak, pack of 2","swiss-meat-rolls",1],["Beef meat balls",15.49,"lb","Mild spiced lean beef meat balls","beef-meat-balls",1],["Jerky meat",15.99,"lb","Inside round lean sliced beef jerky meat","jerky-meat",1],["Fondue meat",15.99,"lb","Lean thin sliced fondue meat","fondue-meat",1],["Rouladen",15.99,"lb","Thinly sliced lean beef rouladen","rouladen",1],["Marrow bones",6.79,"lb","Beef marrow bones great for soup or dogs","marrow-bones",1],["Boneless short ribs",25.99,"lb","Thick cut marbled boneless short ribs","boneless-short-ribs",1],["Flank",22.99,"lb","Aged 30 days","flank",1],["Beef roast",13.99,"lb","Round roast great for slow cooking","beef-roast",1],["Beef stew",14.49,"lb","Round roast cubed stewing beef","beef-stew",1],["Maui steak",26.99,"lb","Aged 30 days, thin cut marbled steak","maui-steak",1],["Bacon wrapped tenderloin",30.99,"lb","Tenderloin steak wrapped in bacon","bacon-wrapped-tenderloin",1],["Rib steak",27.99,"lb","Canada AAA, aged 30 days, bone in rib steak","rib-steak",1],["Sirloin roast",21.99,"lb","Canada AAA, aged 30 days, top sirloin roast","sirloin-roast",1]]],["Pork",[["Bone in ham",9.99,"lb","Smoked bone in pork ham","bone-in-ham",1],["Baby back ribs",11.99,"lb","Fresh meaty baby back ribs","baby-back-ribs",1],["Smoked ribs",17.49,"lb","Heat and serve in house smoked back ribs","smoked-ribs",1],["Pork dry ribs",9.99,"lb","","pork-dry-ribs",1],["Boneless ham",12.49,"lb","Smoked boneless pork leg ham (not processed)","boneless-ham",1],["Pork loin roast",9.49,"lb","Fresh Alberta lean pork roast","pork-loin-roast",1],["Pork belly",9.99,"lb","Alberta pork belly","pork-belly",1],["Smoked pork hock",9.49,"lb","Hickory smoked pork hock","smoked-pork-hock",1],["Pork schnitzel",9.99,"lb","In house breaded pork shoulder","pork-schnitzel",0],["Marinated ribs",12.49,"lb","Fresh back ribs marinated in house","marinated-ribs",1],["Pork butt",8.49,"lb","Fresh Alberta pork butt (shoulder)","pork-butt",1],["Pork tenderloin",10.99,"lb","Lean whole pork tenderloin","tenderloin-2",1],["Smoked chops",11.49,"lb","In house smoked bone in chop","smoked-chops",1],["Boneless pork chop",9.49,"lb","Boneless lean pork chop","boneless-pork-chop",1],["Pork chop",8.99,"lb","Thick cut bone in pork chop","pork-chop",1]]],["Chicken and turkey",[["Farm turkey",5.49,"lb","Grade a fresh farm turkey","farm-turkey",1],["Whole chickens",6.99,"lb","Fresh whole farm chicken","whole-chickens",1],["Boneless chicken breast",13.99,"lb","Boneless skinless chicken breasts","boneless-chicken-breast",1],["Chicken broccoli and cheese",18.49,"lb","Chicken breast with cheddar cheese and broccoli","chicken-broccoli-cheese",1],["Chicken parmesan",18.49,"lb","Chicken breast with parmesan cheese and marinara sauce","chicken-parmesan",1],["Bulk chicken breast box",70.0,"box","9 lb frozen chicken breast","bulk-chicken-breast-box",1],["Turkey drumsticks",4.99,"lb","Bone in skin on turkey drumsticks","turkey-drumsticks",1],["Bulk chicken wings",25.0,"pack","4 lb split chicken wings","bulk-chicken-wings",1],["Smoked chicken wings",13.99,"lb","","smoked-chicken-wings",1],["Turkey breasts",15.49,"lb","Boneless skinless turkey breasts","turkey-breasts",1],["Honey garlic marinated chicken breast",14.49,"lb","","honey-garlic-marinated-chicken-breast",1],["Asian marinated chicken breast",14.49,"lb","Asian style marinated chicken breast","asian-marinated-chicken-breast",1],["Marinated chicken breast",14.49,"lb","Mild spiced marinated chicken breast","marinated-chicken-breast",1],["Chicken feet",6.99,"lb","Chicken feet for broth","chicken-feet",1],["Chicken brie",18.49,"lb","Chicken breast with brie","chicken-brie",1],["Backs and necks",4.79,"lb","Bone in backs and necks for soup","backs-necks",1],["Chicken stir fry",13.99,"lb","","chicken-stir-fry",1],["Chicken cordon bleu",18.49,"lb","Boneless chicken breasts with ham and cheese","chicken-cordon-bleu",1],["Chicken drumsticks",7.49,"lb","Bone in chicken drumsticks","chicken-drumsticks",1],["Chicken legs",7.49,"lb","Bone in chicken legs","chicken-legs",1],["Chicken wings",8.99,"lb","Bone in chicken wings","chicken-wings",1],["Chicken thighs",14.49,"lb","Boneless skinless chicken thighs","chicken-thighs",1],["Bone in chicken breast",10.99,"lb","Bone in skin on chicken breasts","bone-in-chicken-breast",1]]],["Lamb and veal",[["Osso bucco",29.99,"lb","Milk fed veal shank portions","osso-bucco",1],["Veal cutlets",27.99,"lb","Fresh milk fed cutlets","cutlets",1],["Lamb chops",30.99,"lb","Pack of lamb chops","lamb-chops",1],["Lamb rack",45.99,"lb","Whole lamb rack","lamb-rack",1],["Lamb shank",19.99,"lb","Bone in lamb shank","lamb-shank",1],["Lamb stew",20.99,"lb","Cubed lamb leg","lamb-stew",1],["Lamb leg",19.99,"lb","Boneless lamb leg","lamb-leg",1]]],["Bison and rabbit",[["Rabbit",18.99,"lb","Frozen whole rabbit","rabbit",1],["Buffalo stew",36.99,"lb","Bison round cubes","stew",1],["Buffalo roast",24.99,"lb","Bison top sirloin roast","roast",0],["Buffalo sirloin",36.99,"lb","Bison top sirloin steak","sirloin",1],["Buffalo New York",29.99,"lb","Bison New York steak","ny",0],["Buffalo rib eye",49.99,"lb","Boneless bison rib eye","rib-eye",1]]],["Sausage",[["Homemade smokies",13.49,"pack","Heat and eat pork smokie, pack of 4","homemade-smokies",1],["Bratwurst",13.49,"pack","Mild pork sausage, pack of 4","bratwurst",1],["Garlic sausage, large",20.0,"pack","Smoked coil, no fillers","garlic-sausage-2",1],["Garlic sausage, small",11.0,"pack","Smoked coil, no fillers","garlic-sausage",1],["Tuscany sausage",14.99,"lb","Mild pork sausage with a blend of cheese, pack of 4","tuscany",1],["Moroccan lamb sausage",17.99,"lb","Moroccan style lamb sausage, pack of 4","moroccan-lamb",1],["Bison Saskatoon sausage",21.99,"lb","Lean bison and saskatoon, pack of 4","buffalo-whiskey",1],["Turkey honey garlic sausage",14.49,"lb","Heat and eat turkey sausage, pack of 4","turkey-honey-garlic",1],["Chicken apple sausage",13.99,"lb","Lean chicken sausage with apple, pack of 4","chicken-apple",1],["Leek and cabbage sausage",13.49,"lb","Leek and cabbage sausage with pork, pack of 4","leek-cabbage",1],["Spanish chorizo",13.99,"lb","Medium spicy pork sausage, pack of 4","spanish-chorizo",1],["Cheese smokies",13.99,"lb","Heat and eat cheese smokie, pack of 4","cheese-smokies",1],["All beef sausage",13.49,"pack","Mild all beef sausage, pack of 4","all-beef",1],["Bob's sausage",13.49,"pack","Spicy beef and pork sausage, pack of 4","bobs",1],["Italian sausage",13.49,"pack","Medium spicy pork sausage, pack of 4","italian",1],["Cervela",13.99,"pack","Mild pork and beef wiener, pack of 2","cervela",1],["European wieners",13.99,"lb","Mild pork and beef wiener, pack of 4","european-weiners",1],["Buffalo smokies",13.49,"pack","Heat and eat buffalo smokie, pack of 4","buffalo-smokies",1],["Turkey smokies",13.49,"pack","Heat and eat turkey smokie, pack of 4","turkey-smokies",1],["Western bratwurst",13.99,"pack","Mild bratwurst, pack of 4","western-bratwurst",1],["Veal bratwurst",13.99,"pack","Mild veal sausage, pack of 4","veal-bratwurst",1]]],["Jerky and dried",[["Cowtown beef jerky",10.0,"pack","Lean Alberta beef sweet and spicy, 90 g","cowtown-beef-2",1],["Cowtown beef jerky",5.0,"pack","Lean Alberta beef sweet and spicy, 45 g","cowtown-beef",1],["Calgary Meats beef jerky",10.0,"pack","Lean Alberta beef traditional blend, 90 g","calgary-meats-beef-2",1],["Pork jerky",5.0,"pack","Pork roast sliced and smoked, 50 g","pork",1],["Turkey jerky",10.0,"pack","Turkey breasts seasoned and smoked, 90 g","turkey-2",1],["Buffalo jerky",10.0,"pack","Ultra lean high protein buffalo jerky, 90 g","buffalo-2",1],["Buffalo jerky",5.0,"pack","Ultra lean high protein buffalo jerky, 45 g","buffalo",1],["Sriracha beef jerky",10.0,"pack","With Sriracha heat, 90 g","sriracha-beef",1],["Chipotle beef jerky",10.0,"pack","Lean Alberta beef hot and spicy, 90 g","chipotle-beef",1],["Calgary Meats beef jerky",5.0,"pack","Lean Alberta beef traditional blend, 45 g","calgary-meats-beef",1],["Dry honey garlic pepperoni",5.0,"pack","Dried honey garlic pepperoni","dry-honey-garlic",1],["Dry hot pepperoni",5.0,"pack","Dried spicy pork pepperoni","dry-hot",1],["Dry regular pepperoni",5.0,"pack","Dried mild pork pepperoni","dry-regular",1],["Turkey pepperoni",2.5,"pair","Mild turkey pepperoni","turkey",1],["Honey garlic pepperoni",4.99,"pair","Mild honey garlic pepperoni","honey-garlic",1],["Hot pepperoni",4.99,"pair","Spicy pork pepperoni","hot",1],["Regular pepperoni",4.99,"pair","Mild pork pepperoni","regular",1],["Venison landjager",9.99,"pair","Venison and pork blend lightly smoked","venison-landjager",1],["Buffalo landjager",7.49,"pair","Lean buffalo and pork dried and smoked","buffalo-landjager",1],["Beef landjager",7.49,"pair","","beef-landjager",1],["Chimney stick",7.49,"pair","","chimney-stick",1],["Dried Spanish chorizo",7.49,"pair","Coarse cut pork seasoned and smoked","spanish-chorizo-2",1],["Hungarian dried sausage",7.49,"pair","House spice blend, dried and smoked","hungarian",1]]],["Ground",[["Ground veal",13.99,"lb","Milk fed ground veal","ground-veal",1],["Ground chicken",9.99,"lb","Lean ground chicken","ground-chicken",1],["Ground turkey",12.49,"lb","Listed at $10.49 and $12.49, shop to confirm","ground-turkey",1],["Ground lamb",14.49,"lb","Alberta ground lamb","ground-lamb",1],["Italian sausage meat",8.99,"lb","Spiced ground pork","italian-sge-meat-2",1],["Ground pork",7.99,"lb","Ground pork shoulder","ground-pork",1],["Ground elk",26.99,"lb","","ground-elk",1],["Ground buffalo",22.99,"lb","Lean ground buffalo","ground-buffalo",1],["Extra lean ground beef",10.99,"lb","Extra lean ground beef","extra-lean-ground-beef",1],["Lean ground beef",8.99,"lb","","lean-ground-beef",1]]],["Burgers and pies",[["Sausage rolls",14.99,"pack","Valbella mild sausage roll","sausage-rolls",1],["Wild rice and buffalo pie",32.0,"each","Valbella large serving buffalo pie","wild-rice-buffalo-pie",1],["Large pork tourtiere",28.0,"each","Valbella large serving pork tourtiere","large-pork-tourtiere",1],["Small pork tourtiere",10.99,"each","Valbella small serving pork tourtiere","small-pork-tourtiere",1],["Large beef shepherd's pie",28.0,"each","Valbella large serving beef shepherd's pie","large-beef-shepards-pie",1],["Small beef shepherd's pie",10.99,"each","Valbella small serving beef shepherd's pie","small-beef-shepards-pie",1],["Large chicken pot pie",28.0,"each","Valbella large serving chicken pot pie","large-chicken-pot-pie",1],["Small chicken pot pie",10.99,"each","Valbella small serving chicken pot pie","small-chicken-pot-pie",1],["Spiced pork perogies",11.99,"pack","Mild spiced pork filled perogies, pack of 12","spiced-pork",1],["Sauerkraut and meat perogies",11.99,"pack","Sauerkraut and meat filled perogies, pack of 12","sauerkraut-meat",1],["Cottage and potato perogies",11.99,"pack","Cottage and potato filled perogies, pack of 12","cottage-potato",1],["Cheddar and potato perogies",11.99,"pack","Cheddar and potato filled perogies, pack of 12","cheddar-potato",1],["Veggie burger",15.99,"pack","Vegetarian burger, pack of 4","veggie-burger",1],["Mini sirloin beef slider",6.99,"pack","Beef sirloin slider, pack of 5","mini-sirloin-beef-slider",1],["Lamb burger",19.99,"pack","Moroccan style lamb burger, pack of 4","lamb-burger",0],["Halibut burger",12.99,"pack","Wild breaded halibut burger, pack of 2","halibut-burger",1],["Salmon burger",17.99,"pack","Wild salmon burger, pack of 4","salmon-burger",1],["Chicken burger",10.99,"pack","Breaded chicken breast burger, pack of 5","chicken-burger",1],["Elk burger",17.99,"pack","Lean elk burger, pack of 2","elk-burger",0],["Buffalo burger",23.99,"pack","Lean buffalo burger, pack of 4","buffalo-burger",1],["Sirloin beef burger",11.99,"pack","In house made all beef sirloin burger, pack of 5","sirloin-beef-burger",1]]],["Breakfast",[["Beef breakfast sausage",14.99,"lb","Mild lean 100% beef breakfast sausage","beef-breakfast-sausage",1],["Bacon bits",20.38,"lb","Real bacon cut into bacon bits","bacon-bits",1],["Back bacon",20.38,"lb","Homemade pork back bacon","back-bacon",1],["Beef bacon",26.99,"lb","Smoked beef bacon","beef-bacon",1],["Smokehouse bacon",20.38,"lb","Smoked lean pork bacon, best seller","smokehouse-bacon",1],["Breakfast patties",7.25,"pack","Cooked pork patties, pack of 5","breakfast-patties",1],["Veal chipollata",14.49,"lb","Mild mini veal sausage","veal-chipollata",1],["Maple turkey breakfast sausage",13.99,"lb","Lean maple turkey breakfast sausage","maple-turkey",1],["Pork breakfast sausage",12.99,"lb","Mild lean breakfast sausage","pork-breakfast-sausage",1]]],["Deli and pate",[["Wild boar pate",19.99,"lb","Valbella wild boar pate","wild-boar",1],["Duck liver pate",24.99,"lb","Valbella rich flavoured duck liver pate","duck-liver",1],["Gourmet pate",15.49,"lb","Valbella special blend gourmet pate","gourmet",1],["Pepper pate",15.49,"lb","Valbella pepper flavoured pate","pepper",1],["Bundnerfleisch",13.99,"100 g","Extra dried salted thin sliced beef","bundnerfleisch",1],["Cold smoked pork",6.99,"100 g","Double smoked salty pork","cold-smoked-pork",1],["Venison salami",11.49,"100 g","Natural venison salami","venison-salami",1],["Pepper salami",5.49,"100 g","Peppered","pepper-salami",1],["Hot salami",5.49,"100 g","Spicy","hot-salami",1],["All beef salami",5.49,"100 g","All beef sandwich meat","all-beef-salami",1],["Oven baked roast beef",5.99,"100 g","Seasoned and sliced","oven-baked-roast-beef",1],["Montreal smoked meat",5.99,"100 g","Rich flavoured smoked brisket","montreal-smoked-meat",1],["Roasted turkey",6.99,"100 g","Lean roasted sliced turkey","roasted-turkey",1],["Smoked turkey",6.99,"100 g","Lean smokey flavour turkey","smoked-turkey",1],["Maple pepper ham",5.49,"100 g","With a hint of maple","maple-pepper-ham",1],["Black Forest ham",5.49,"100 g","Mild ham with Black Forest flavour","black-forest-ham",1],["Old fashion ham",5.49,"100 g","Traditional flavour sliced ham","old-fashion-ham",1]]],["Seafood",[["Crab cakes",12.99,"pack","Oven ready, real snow crab, pack of 4","crab-cakes",1],["Bacon wrapped scallops",20.49,"lb","","bacon-wrapped-scallops",1],["Wild salmon",31.99,"lb","Wild salmon fillets","wild-salmon",1],["Atlantic cod",14.99,"lb","Wild cod fillets","atlantic-cod",1],["Black tiger shrimp",32.99,"lb","Wild caught","black-tiger-shrimp",1]]]];
+const PLUS='<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>',MINUS='<svg class="i" aria-hidden="true" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></svg>',$=s=>document.getElementById(s),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),money=n=>'$'+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+const A={};D.forEach(([g,l])=>l.forEach(r=>A[r[4]]=r));
+const unit=u=>u=='each'?'each':'per '+(u=='lb'?'pound':u);
+
+/* scale */
+const C=[['Prime rib roast','prime-rib-roast',1,'1 lb a person for a bone in roast'],['Farm turkey','farm-turkey',1.5,'1½ lb a person for a whole bird'],['Bone in ham','bone-in-ham',.75,'¾ lb a person for a bone in ham'],['New York steak','ny-steak',.75,'a ¾ lb steak each'],['Brisket','brisket',.75,'¾ lb a person before it cooks down'],['Lamb leg','lamb-leg',.5,'½ lb a person for a boneless roast']];
+let cut=0,ppl=8,shown=223.92,raf;
+$('cuts').innerHTML=C.map((c,i)=>`<label class="pick"><input type="radio" name="cut" value="${i}"${i?'':' checked'}><span>${c[0]}</span></label>`).join('');
+const lbs=()=>Math.ceil(C[cut][2]*ppl*2)/2;
+function weigh(){const c=C[cut],p=A[c[1]][1],w=lbs(),t=w*p;$('sw').textContent=w.toFixed(1)+' lb';$('sp').textContent=money(p);$('pn').textContent=ppl;
+$('sn').textContent='Based on '+c[3]+', a common kitchen rule of thumb. The shop can advise on your order.';
+$('pm').disabled=ppl<=4;$('pp').disabled=ppl>=24;
+cancelAnimationFrame(raf);const a=shown,s=performance.now(),ms=matchMedia('(prefers-reduced-motion:reduce)').matches?1:500;
+(function f(n){const k=Math.max(0,Math.min(1,(n-s)/ms)),e=1-Math.pow(1-k,4);shown=a+(t-a)*e;$('st').textContent=money(k<1?shown:t);if(k<1)raf=requestAnimationFrame(f);else shown=t})(s)}
+$('cuts').onchange=e=>{cut=+e.target.value;weigh()};
+$('pm').onclick=()=>{ppl=Math.max(4,ppl-1);weigh()};$('pp').onclick=()=>{ppl=Math.min(24,ppl+1);weigh()};
+
+/* board */
+let cat=0,all=false;const LIM=9;
+$('cats').innerHTML=D.map(([g],i)=>`<label class="pick"><input type="radio" name="cat" value="${i}"${i?'':' checked'}><span>${g}</span></label>`).join('');
+function board(){const q=$('q').value.trim().toLowerCase();let L;
+if(q){const t=q.split(/\s+/);L=Object.values(A).filter(r=>t.every(x=>{const h=(r[0]+' '+r[3]).toLowerCase();return h.includes(x)||(x.length>3&&h.includes(x.replace(/s$/,'')))}))}else L=D[cat][1];
+document.querySelectorAll('[name=cat]').forEach((x,i)=>x.checked=!q&&i==cat);
+const V=all?L:L.slice(0,LIM);
+$('rows').innerHTML=V.length?V.map(r=>`<div class="row${r[5]?'':' out'}"><div><a href="https://www.calgarymeats.com/product/${r[4]}/">${esc(r[0])}</a>${r[3]?`<p>${esc(r[3])}</p>`:''}</div><div class="pr m">${money(r[1])}<small>${r[5]?unit(r[2]):'out of stock'}</small></div>${r[5]?`<button class="sq" data-add="${r[4]}" aria-label="Add ${esc(r[0])} to my list">${PLUS}</button>`:'<span></span>'}</div>`).join(''):`<div class="empty"><h3 class="h6">Nothing on the board for “${esc($('q').value)}”</h3><p>The shop does custom orders, so it is worth a call.</p><a class="btn b-ox" href="tel:+14032761423">Call 403 276 1423</a></div>`;
+$('more').hidden=L.length<=LIM;$('more').style.display=L.length<=LIM?'none':'';$('more').textContent=all?'Show fewer':`Show all ${L.length}`}
+$('cats').onchange=e=>{cat=+e.target.value;$('q').value='';all=false;board()};
+$('q').oninput=()=>{all=false;board()};$('more').onclick=()=>{all=!all;board()};
+
+/* list */
+const S=new Map();const step=u=>u=='lb'?.5:1,first=()=>1;
+const qty=(n,u)=>u=='lb'?n+' lb':u=='100 g'?n*100+' g':n+(u=='each'?'':' '+u+(n>1?(u=='box'?'es':'s'):''));
+function add(s,n){const r=A[s];S.set(s,(S.get(s)||0)+(n||first(r[2])));slip()}
+function slip(){let t=0,h='',b='';S.forEach((n,s)=>{const r=A[s],x=n*r[1];t+=x;b+=`${r[0]}${r[2]=='pack'&&/\d+ g$/.test(r[3])?' '+r[3].match(/\d+ g$/)[0]:''}: ${qty(n,r[2])}, about ${money(x)}\n`;
+h+=`<li><b>${esc(r[0])}</b><span class="m">${money(x)}</span><div class="stp"><button class="sq" data-less="${s}" aria-label="Less ${esc(r[0])}">${MINUS}</button><output>${qty(n,r[2])}</output><button class="sq" data-plus="${s}" aria-label="More ${esc(r[0])}">${PLUS}</button></div></li>`});
+$('sl').innerHTML=h;$('sl').hidden=!S.size;$('se').hidden=!!S.size;$('ss').textContent=money(t);$('sk').textContent='List · '+money(t);
+$('sb').style.transform=`scaleX(${Math.min(1,t/100)})`;
+$('sd').textContent=!t?'Free delivery within 10 km on orders over $100.':t>100?'This order would qualify for free delivery within 10 km.':`${money(Math.max(.01,100-t))} more for free delivery within 10 km.`;
+const m=$('sm');if(S.size){m.removeAttribute('aria-disabled');m.href='mailto:calgarymeats@yahoo.ca?subject='+encodeURIComponent('Order request')+'&body='+encodeURIComponent('Hi Calgary Meats,\n\nCould I order:\n'+b+'\nEstimate: '+money(t)+'\n\nPick up or delivery:\nDay needed:\nName and phone:\n')}else{m.setAttribute('aria-disabled','true')}}
+document.addEventListener('click',e=>{const x=e.target.closest('[data-add],[data-less],[data-plus]');if(!x)return;const d=x.dataset;
+if(d.add){add(d.add);const o=x.innerHTML;if(!x.classList.contains('sq')){x.textContent='Added to your list';setTimeout(()=>x.innerHTML=o,1400)}}
+if(d.plus)add(d.plus,step(A[d.plus][2]));
+if(d.less){const n=S.get(d.less)-step(A[d.less][2]);n>0?S.set(d.less,n):S.delete(d.less);slip()}});
+$('sadd').onclick=()=>{const s=C[cut][1];S.set(s,lbs());slip();$('sadd').textContent='Added to your list';setTimeout(()=>$('sadd').textContent='Add to my list',1400)};
+
+/* hours */
+(function(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Edmonton',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()),g=t=>p.find(x=>x.type==t).value,N=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],d=N.indexOf(g('weekday')),t=+g('hour')*60+ +g('minute'),H=[null,[570,1020],[540,1050],[540,1050],[540,1050],[540,1050],[540,1020]],f=m=>{const h=Math.floor(m/60);return(h>12?h-12:h)+':'+String(m%60).padStart(2,'0')+(h>11?' pm':' am')};
+let o;if(H[d]&&t>=H[d][0]&&t<H[d][1])o='Open today until '+f(H[d][1]);else if(H[d]&&t<H[d][0])o='Opens today at '+f(H[d][0]);else{let k=(d+1)%7;while(!H[k])k=(k+1)%7;o='Closed now. Opens '+F[k]+' at '+f(H[k][0])}
+$('open').textContent=o;const r=document.querySelector(`#hours [data-d="${d}"]`);r.classList.add('now')})();
+
+/* menu, reveal, tagline */
+const T=document.querySelector('.tog'),NV=$('nav');T.onclick=()=>{const o=NV.classList.toggle('open');T.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+NV.onclick=e=>{if(e.target.tagName=='A'&&NV.classList.contains('open'))T.click()};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&NV.classList.contains('open')){T.click();T.focus()}});
+const io=new IntersectionObserver(E=>E.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.r').forEach(x=>io.observe(x));
+const tg=$('tag');tg.innerHTML=tg.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const W=[...tg.children];let bz=0;
+function lit(){bz=0;const r=tg.getBoundingClientRect(),h=innerHeight,k=(h*.85-r.top)/(h*.45);W.forEach((w,i)=>{if(k*W.length>i)w.classList.add('on')})}
+addEventListener('scroll',()=>{if(!bz){bz=1;requestAnimationFrame(lit)}},{passive:true});lit();
+const nl=[...NV.children],so=new IntersectionObserver(E=>E.forEach(x=>{if(x.isIntersecting)nl.forEach(a=>a.hash=='#'+x.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-40% 0px -55%'});nl.forEach(a=>so.observe(document.querySelector(a.hash)));
+weigh();board();slip();
+</script>
+</body>
+</html>
