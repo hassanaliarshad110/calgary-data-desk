@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "coverage": "Companies listed on the Toronto Stock Exchange and the TSX Venture Exchange that TMX lists with an Alberta head office (September 2026), excluding funds, exchange-traded products and capital pool companies. Canadian Securities Exchange companies are being added.",
  "groups": {
   "calgary": "Headquartered in Calgary",
@@ -45,7 +45,7 @@
    "group": "calgary",
    "hq_source": "https://www.advantageog.com",
    "hq_how": "Company website",
-   "note": "Agreed on November 16, 2026 to be acquired by Canadian Natural Resources; still listed until the deal closes"
+   "note": "Agreed on November 16, 2026 to be acquired by Canadian Natural Resources; shareholder meeting set for January 7, 2027 and closing expected in January 2027; still listed until the deal closes"
   },
   {
    "ticker": "AUTO",
@@ -407,7 +407,8 @@
    "city": null,
    "group": "unconfirmed",
    "hq_source": null,
-   "hq_how": "Not yet confirmed: TMX lists an Alberta head office"
+   "hq_how": "Not yet confirmed: TMX lists an Alberta head office",
+   "note": "Not in TMX's company directory (December 21, 2026) or its list of issuers at November 30, 2026"
   },
   {
    "ticker": "CNQ",
@@ -890,19 +891,6 @@
    "hq_how": "Company website"
   },
   {
-   "ticker": "EPF",
-   "exchange": "TSXV",
-   "name": "Everyday People Financial Corp.",
-   "industry": "Technology",
-   "sub": "Technology",
-   "industry_from": "exchange sector",
-   "website": null,
-   "city": null,
-   "group": "unconfirmed",
-   "hq_source": null,
-   "hq_how": "Not yet confirmed: TMX lists an Alberta head office"
-  },
-  {
    "ticker": "E",
    "exchange": "TSX",
    "name": "Evolution PowerX Corp.",
@@ -1030,6 +1018,20 @@
    "hq_how": "Not yet confirmed: TMX lists an Alberta head office"
   },
   {
+   "ticker": "GRMI",
+   "exchange": "TSXV",
+   "name": "Global Receivables Management Inc.",
+   "industry": "Technology",
+   "sub": "Technology",
+   "industry_from": "exchange sector",
+   "website": "https://globalreceivablesmanagement.com",
+   "city": "Edmonton",
+   "group": "alberta",
+   "hq_source": "https://globalreceivablesmanagement.com/contact-us",
+   "hq_how": "Company website",
+   "note": "Trading under this name and symbol since October 6, 2026"
+  },
+  {
    "ticker": "GTE",
    "exchange": "TSX",
    "name": "Gran Tierra Energy Inc.",
@@ -1052,7 +1054,7 @@
    "group": "calgary",
    "hq_source": "https://www.greenfireres.com",
    "hq_how": "Company website",
-   "note": "Agreed on November 8, 2026 to be acquired by Strathcona Resources; still listed until the deal closes"
+   "note": "Agreed on November 8, 2026 to be acquired by Strathcona Resources; shareholder meetings of both companies set for January 12, 2027; still listed until the deal closes"
   },
   {
    "ticker": "GZD",
@@ -1130,7 +1132,7 @@
    "group": "calgary",
    "hq_source": "https://haes.ca/",
    "hq_how": "Company website",
-   "note": "Agreed to be taken private by Newport Capital under a plan of arrangement (shareholder meeting December 16, 2026); still listed until the deal closes"
+   "note": "Being taken private by Newport Capital: shareholders approved the arrangement on December 16, 2026 and the court on December 18; the company expected to complete it by December 31, 2026, after which its shares are to be delisted from the TSX"
   },
   {
    "ticker": "HOH",
@@ -1874,7 +1876,8 @@
    "city": "Calgary",
    "group": "calgary",
    "hq_source": "https://www.ppr.ca",
-   "hq_how": "Company website"
+   "hq_how": "Company website",
+   "note": "Trading suspended on the TSX since October 27, 2026, after the company's lenders applied for creditor protection proceedings under the Companies' Creditors Arrangement Act; the TSX announced a delisting review on November 10, 2026"
   },
   {
    "ticker": "PSK",
