@@ -16078,5 +16078,101 @@
     "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 21, with this one: 5 (<= 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 4,
+  "category": "Calgary Right Now",
+  "title": "Where Can You Sled in a Calgary Park? The City's 22 Hills | Calgary Right Now",
+  "topic": "City of Calgary tobogganing page (read Dec 21, 2026): 22 City-maintained toboggan hills (SW 8, NE 7, NW 4, SE 3); the Parks and Pathways Bylaw prohibits tobogganing or sledding downhill in any City-maintained park except the listed ones (not private, provincial or federal land); City safety tips: wear a helmet, don't sled at night. Map reveal of the 22 hills on real geography. No weather claim, no fines.",
+  "hook": "Going sledding, Calgary? Not every City hill is allowed. (on screen: GOING SLEDDING? + big 22 + CITY HILLS FOR TOBOGGANING over the map of the 22 hills)",
+  "why_this_story": "Kind 4 (last RIGHTNOW Dec 20 was kind 5). Snowfall warning and heavy snow today plus the start of winter break: people are looking for a hill now. Snow itself left to the same-day MOMENT watch (status watching at 10:41; may post the measured snowfall today), so this reel makes no weather claim. No sledding/toboggan/parks-bylaw topic in log.json.",
+  "candidates_considered": [
+   "Snow route parking ban (City status 'not declared' on the freshest copy; can't build on a ban that may not come)",
+   "YYC holiday travel peak (sources disagree: one says Dec 21 busiest departure day, PAX says Dec 28; forecast capacity, not counts)",
+   "Flames 4-1 loss in Florida Dec 20 (score recaps fall flat); Wranglers seven straight wins (score style; Dec 19 recap)",
+   "Today's snowfall (weather; reserved for the MOMENT watch)",
+   "Winter solstice today (repeats the Dec 16 sunrise reel, which named Dec 21 as the solstice)"
+  ],
+  "dropped": [],
+  "central_figure": "22 City-maintained toboggan hills (City of Calgary, Tobogganing and sledding page, Dec 21, 2026)",
+  "sources": [
+   "https://www.calgary.ca/parks/activities/tobogganing.html",
+   "https://maps.calgary.ca/tobogganing/",
+   "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Winter%20Activities%20Toboggan%20Hills/FeatureServer/0",
+   "https://nominatim.openstreetmap.org/search?q=223%20Castleridge%20Blvd%20NE%2C%20Calgary&format=json",
+   "https://data.calgary.ca/resource/surr-xmvs.json?name=SCARBORO"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures. Round 2 auditor re-read the live City page after the render: 22 hills (NE 7, NW 4, SE 3, SW 8), bylaw sentence and tips unchanged.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 5,
+   "verdict": "APPROVED (round 1; round 2 re-approved after the title edit and the render)",
+   "report": "audits/2026-12-21-RIGHTNOW.md",
+   "round1": "audits/2026-12-21-RIGHTNOW-round1.md (APPROVED, C1-C5 PASS; optional: tighter YouTube title, add Scarboro boundary source)",
+   "round2": "audits/2026-12-21-RIGHTNOW-round2.md (APPROVED: new title, C5 source, every on-screen string vs scene.js and frames, voiced lines and captions, live page re-check)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "lines": 6,
+   "asr_mean_acc": 1.0,
+   "check_lines": [],
+   "pauses_closed": [
+    1
+   ],
+   "pauses_closed_note": "line 1: 0.20 s after 'hills' closed to 0.06 s by the lane",
+   "durs": [
+    3.408,
+    3.188,
+    5.589,
+    5.504,
+    2.923,
+    4.363
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 27.3,
+  "length_note": "over the 15-25 s target, under the 30 s maximum (measured narration); follow pill at S3 (video over 25 s)",
+  "identity": "Data Explainer lead: City map with the 22 hills (north up, real geography), counter 0->22, drawn dusk slope with a sled, bylaw stamp, quadrant reveal, drawn helmet and crossed-out moon, closer over the map; full frame, nothing boxed; no logos or photos",
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5 s: GOING SLEDDING? at frame 0, 22 by 0.5 s, chip by 0.75 s, full bleed (check2.jpg)",
+   "final": "final_sheet.jpg (16 frames from the MP4): captions = approved narration, labels = claims table, closer with Drop your thoughts + calgaryinsight.ca, no end card",
+   "sound": "-14.7 LUFS integrated, true peak -3.9 dBTP",
+   "file": "1080x1920 H.264 30 fps + AAC, 27.3 s, 7.5 MB",
+   "thumbnail": "sledding-hills-thumb.jpg 1080x1920, text inside centre 1080x1350, readable at 270 px",
+   "scores": "no 0s"
+  },
+  "package": "packages/2026-12-21-RIGHTNOW-sledding-hills.md",
+  "production": "production/2026-12-21-RIGHTNOW-sledding-hills/",
+  "video_path": "studio-videos/2026-12-21-RIGHTNOW-sledding-hills/sledding-hills.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-RIGHTNOW-sledding-hills/sledding-hills.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-RIGHTNOW-sledding-hills/sledding-hills-thumb.jpg",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
+  "link_check": "HTTP 200 Dec 21, 2026 15:18 Calgary time (re-checked by the round 1 auditor)",
+  "youtube_24h_count": "5 YouTube uploads in the 24 h around 19:45 Dec 21 including this one (Dec 20 19:45; Dec 21 12:30, 15:00, 17:30)",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 479357800,
+    "uuid": "-3518395094001038440",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3518395094001038440",
+    "providers": [
+     "instagram",
+     "youtube short"
+    ],
+    "instagram_type": "REEL, showReelOnFeed true (Monday: normal reel)",
+    "publish_at": "2026-12-21T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "firstComment": true,
+    "status": "PENDING"
+   }
+  ],
+  "publish_at": "2026-12-21T19:45",
+  "instagram_skip_rate": null,
+  "instagram_shares": null
  }
 ]
