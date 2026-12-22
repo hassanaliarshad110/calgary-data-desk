@@ -1,0 +1,159 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    2
+   ],
+   "mean_acc": 0.987
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Parking on the street this Friday, Calgary? It's free.",
+    "said": "Parking on the street this Friday, Calgary? It's free.",
+    "heard": "Parking on the street this Friday, Calgary. It's free.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.323,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "On Christmas Day and Boxing Day, street parking costs nothing. Other parking signs still apply.",
+    "said": "On Christmas Day and Boxing Day, street parking costs nothing. Other parking signs still apply.",
+    "heard": "On Christmas Day and Boxing Day, street parking costs nothing. Other parking signs still apply.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.633,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Buses and CTrains run a Sunday level of service both days, at the regular fare.",
+    "said": "Buses and SeeTrains run a Sunday level of service both days, at the regular fare.",
+    "heard": "Buses and sea trains run a Sunday level of service both days at the regular fare.",
+    "acc": 0.933,
+    "mismatches": [
+     "ctrains->sea"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 4.979,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "ctrains",
+      "before": "run",
+      "at": 1.26,
+      "was": 0.18,
+      "words": [
+       [
+        "trains",
+        0.78,
+        1.22
+       ],
+       [
+        "run",
+        1.22,
+        1.6
+       ],
+       [
+        "a",
+        1.6,
+        1.82
+       ],
+       [
+        "sunday",
+        1.82,
+        2.1
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "New Year's Day gets the same: free street parking and Sunday service.",
+    "said": "New Year's Day gets the same: free street parking and Sunday service.",
+    "heard": "New Year's Day gets the same, free street parking and Sunday service.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.947,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Getting around this Christmas: bus or car? Drop your thoughts below.",
+    "said": "Getting around this Christmas: bus or car? Drop your thoughts below.",
+    "heard": "Getting Around This Christmas, Bus or Car? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.475,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

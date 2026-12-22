@@ -16164,7 +16164,7 @@
   "link": "https://calgaryinsight.ca/communities/?utm_source=social&utm_medium=reel&utm_campaign=calgary_right_now",
   "link_check": "HTTP 200 Dec 21, 2026 15:18 Calgary time (re-checked by the round 1 auditor)",
   "youtube_24h_count": "5 YouTube uploads in the 24 h around 19:45 Dec 21 including this one (Dec 20 19:45; Dec 21 12:30, 15:00, 17:30)",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 479357800,
@@ -16178,7 +16178,12 @@
     "publish_at": "2026-12-21T19:45 America/Edmonton",
     "videoThumbnailUrl": true,
     "firstComment": true,
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhO51gcBRyz/",
+     "youtube": "https://www.youtube.com/shorts/XhyeDh3kV24"
+    },
+    "confirmed_by": "2026-12-22 RIGHTNOW run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-21T19:45",
@@ -16505,5 +16510,101 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Is Street Parking Free on Christmas Day in Calgary? Holiday Transit Too | Calgary Right Now",
+  "topic": "Christmas week: Calgary Parking on-street parking free Fri Dec 25 and Sat Dec 26, 2026 (and Fri Jan 1, 2027), other parking restrictions still apply, holiday rates at Calgary Parking parkades/lots; Calgary Transit Holiday Service 2026: buses and CTrains on a Sunday level of service Dec 25, Dec 26 and Jan 1, regular price on Christmas Day and Boxing Day.",
+  "hook": "Parking on the street this Friday, Calgary? It's free. (on screen: STREET PARKING THIS FRIDAY? + FREE + DEC 25)",
+  "why_this_story": "Kind 3 (last RIGHTNOW Dec 21 was kind 4). Christmas is Friday; practical 'what changes for you' (Friday carts and transit fares reels did well on Instagram). No holiday parking or holiday transit service topic in log.json. No MOMENT posted today; not weather anyway.",
+  "candidates_considered": [
+   "Wranglers 'second in the AHL' at the Christmas break (dropped: four teams tied at 42 points, FlamesNation says sixth overall; headline figure not clean)",
+   "Flames four straight losses (score recap; tonight's game in Dallas overlaps the post)",
+   "Fish Creek bus network changes from Dec 21 (our own news page covered it Dec 19; route list too long)"
+  ],
+  "dropped": [],
+  "central_figure": "On-street parking free Dec 25 and Dec 26, 2026 (Calgary Parking); Sunday level of transit service both days (Calgary Transit)",
+  "sources": [
+   "https://www.calgaryparking.com/home.html",
+   "https://www.calgaryparking.com/find-parking/on-street.html",
+   "https://www.calgarytransit.com/news/new-years-eve-2026.html",
+   "https://calgarycitizen.com/p/calgary-whats-open-closed-christmas-new-years-2026",
+   "https://www.culturealberta.com/articles/christmas-and-boxing-day-2026-in-alberta-whats-open-whats-closed-and-whether-you-get-paid"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures. Round 2 auditor re-fetched all sources live at 21:36 UTC, about 10 minutes before scheduling.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-22-RIGHTNOW.md",
+   "round1": "audits/2026-12-22-RIGHTNOW-round1.md (NOT APPROVED: hook, thumbnail and title said 'parking' without 'street'; C2-C9 PASS)",
+   "round2": "audits/2026-12-22-RIGHTNOW-round2.md (APPROVED, 9/9 PASS)"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "commit": "a8cb61c",
+   "voice": "af_heart",
+   "lines": 5,
+   "asr_mean_acc": 0.987,
+   "check_lines": [],
+   "pauses_closed": [
+    2
+   ],
+   "pauses_closed_note": "line 2: 0.18 s after 'CTrains' closed to 0.06 s by the lane",
+   "durs": [
+    3.323,
+    5.633,
+    4.979,
+    3.947,
+    4.475
+   ],
+   "lexicon_added": []
+  },
+  "length_s": 24.4,
+  "identity": "Data Explainer lead: drawn dusk street with a plain P sign ($0), FREE stamps, full-frame calendar strip FRI DEC 25 -> SAT DEC 26, caution sign, plain bus and light-rail train (no logos), New Year's Day checklist, closer; full frame, nothing boxed",
+  "qc": {
+   "stills": "hook_sheet.jpg: STREET + FREE + DEC 25 at frame 0, full hook by 0.5 s",
+   "final": "final_sheet.jpg (16 frames from the MP4): captions = approved narration; no end card",
+   "scores": {
+    "hook": 2,
+    "text_sizes": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 1,
+    "neutrality": 2,
+    "thumbnail": 2
+   },
+   "loudness_lufs": -14.6,
+   "size_mb": 5.5
+  },
+  "video_path": "studio-videos/2026-12-22-RIGHTNOW-christmas-parking-transit/christmas-parking-transit.mp4",
+  "thumbnail": "studio-videos/2026-12-22-RIGHTNOW-christmas-parking-transit/christmas-parking-transit-thumb.jpg",
+  "package": "packages/2026-12-22-RIGHTNOW-christmas-parking-transit.md",
+  "production": "production/2026-12-22-RIGHTNOW-christmas-parking-transit",
+  "posted": [
+   {
+    "metricool_id": 481321523,
+    "uuid": "8609010828447401785",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8609010828447401785",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "TRIAL_REEL (Tuesday)",
+    "publish_at": "2026-12-22T19:45 America/Edmonton",
+    "videoThumbnailUrl": true,
+    "first_comment": "https://calgaryinsight.ca/news/2026-12-19-new-bus-routes-snow-detours-and-holiday-schedules-all-arrive-for-trans/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+    "youtube_count_note": "YouTube posts in the 24 h either side of 19:45 Dec 22: Dec 21 19:45, Dec 22 11:00, Dec 22 14:00 (ERROR, not uploaded), + this; nothing scheduled Dec 23 yet: <= 8",
+    "status": "scheduled"
+   }
+  ],
+  "status": "scheduled"
  }
 ]
