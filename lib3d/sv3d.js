@@ -2760,3 +2760,106 @@ export function citadel({ w = 110, d = 76, h = 17, seed = 79, col = '#c2a478' } 
   side(w, 0, d / 2); side(w, 0, -d / 2); side(d, 1, w / 2); side(d, 1, -w / 2); bx(w * .5, h * .8, d * .4, -w * .1, h * .4, -4); g.add(new THREE.Mesh(mergeGeometries(geo), m)); const sl = [], dk = new THREE.MeshBasicMaterial({ color: '#140c06' }); for (let i = 0; i < 5; i++) for (const y of [.5, .95]) sl.push(new THREE.PlaneGeometry(.7, 2.4).translate(-w / 2 + i * w / 5 + (i ? 0 : 0), h * y, d / 2 + 5.06)); g.add(new THREE.Mesh(mergeGeometries(sl), dk));
   const wn = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,190,90'), blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0 })); wn.scale.setScalar(12); wn.position.set(-w / 2 + w / 5 * 2, h * .95, d / 2 + 5.6); g.add(wn); g.userData = { win: wn, glow: v => { wn.material.opacity = v; } }; return g;
 }
+// ---------- ep80 (the golden dome of Najaf: Nadir Shah's gilding, 1156 AH, and the 2016 re-gilding of the same old plates) ----------
+// plateDome: an onion dome built from ~1,500 separate plates (two InstancedMeshes: glazed tiles and gold), over a dark copper core and a tiled
+// drum with windows; origin at the drum base. Every plate is one instance, so the dome can be told plate by plate:
+//   tiles() / gold()            the Safavid tiled dome (green, turquoise, blue bands, cream lattice) / the gilded dome
+//   flip(u, down=true)          gold -> tiles card-flip, ring by ring (down: from the top; "earlier it was tiled")
+//   strip(u)                    the tiles come off from the top down, fall away and vanish (the copper core stays)
+//   gild(u)                     gold plates press on bottom-up over the copper (unplaced plates are hidden)
+//   lift(u)                     all gold plates drift outward along their normals with a slight tumble (taken down for cleaning; run u back to refit)
+//   pose(f)                     raw: f(plate, i) -> { gold, s, out, drop, spin, flip } for anything else.  plate: { frac (0 base .. 1 top), rnd, k, j }
+// userData.goldMat (dim emissive for "old" gold, raise it for the "washed" shine), tileMat, core, top (anchor), P (plates), height.
+export function plateDome({ r = 11, h = 16, drumH = 6.2, onion = 1.1, pw = 1.2, ph = .82, seed = 80, drumMat = null, windows = 12 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const drum = new THREE.Mesh(new THREE.CylinderGeometry(r * .98, r * .98, drumH, 48, 1, true), drumMat || MAT.tile({ base: '#16508a', line: '#f2e8cc', accent: '#e8b840', repeat: [10, 1] })); drum.position.y = drumH / 2; g.add(drum);
+  const goldMat = MAT.gold(); const lip = new THREE.Mesh(new THREE.TorusGeometry(r * .99, r * .04, 8, 48), goldMat); lip.rotation.x = Math.PI / 2; lip.position.y = drumH; g.add(lip);
+  if (windows) { const wm = new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffb347', emissiveIntensity: 1.2 }); g.userData.winMat = wm;
+    for (let i = 0; i < windows; i++) { const a = i / windows * Math.PI * 2; const w = new THREE.Mesh(new THREE.BoxGeometry(r * .15, drumH * .55, .3), wm); w.position.set(Math.cos(a) * r * .99, drumH * .45, Math.sin(a) * r * .99); w.rotation.y = -a + Math.PI / 2; g.add(w); } }
+  const core = new THREE.Mesh(new THREE.LatheGeometry(onionProfile(r * .975, h * .99, onion), 64), new THREE.MeshStandardMaterial({ color: '#b8703e', metalness: .7, roughness: .42 })); core.position.y = drumH; g.add(core);
+  const prof = onionProfile(r, h, onion); const cum = [0]; for (let i = 1; i < prof.length; i++) cum.push(cum[i - 1] + prof[i].distanceTo(prof[i - 1])); const Ltot = cum[cum.length - 1];
+  const at = s => { let i = 1; while (i < cum.length - 1 && cum[i] < s) i++; const u = (s - cum[i - 1]) / (cum[i] - cum[i - 1]); const p = prof[i - 1].clone().lerp(prof[i], u); const d = prof[i].clone().sub(prof[i - 1]).normalize(); return { p, d }; };
+  const nR = Math.floor(Ltot / ph);
+  const P = [], step = Ltot / nR;
+  const pal = { green: new THREE.Color('#1f8a68'), turq: new THREE.Color('#25a3a6'), blue: new THREE.Color('#1c4f9c'), cream: new THREE.Color('#efe2bf'), yel: new THREE.Color('#e3b23c') };
+  for (let k = 0; k < nR; k++) { const { p, d } = at((k + .5) * step); if (p.x < .45) continue; const n = Math.max(5, Math.round(2 * Math.PI * p.x / pw));
+    for (let j = 0; j < n; j++) { const a = (j + (k % 2) * .5) / n * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+      const N = new THREE.Vector3(d.y * ca, -d.x, d.y * sa).normalize(), Y = new THREE.Vector3(d.x * ca, d.y, d.x * sa).normalize(), X = new THREE.Vector3(sa, 0, -ca);
+      const q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(X, Y, N)); const th = .07 * r / 11;
+      const pos = new THREE.Vector3(ca * p.x, p.y + drumH, sa * p.x).addScaledVector(N, th * .5);
+      const band = k % 7 === 3 || k % 7 === 4, lat = ((j + k) % 5 === 0) || (((j - k) % 5 + 5) % 5 === 0);
+      const col = (band ? pal.blue : lat ? (k % 2 ? pal.cream : pal.yel) : (k / nR < .5 ? pal.green : pal.turq)).clone().multiplyScalar(.86 + R() * .22);
+      P.push({ pos, q, N, X, Y, sx: 2 * Math.PI * p.x / n * .93, sy: step * .9, sz: th, frac: k / (nR - 1), rnd: R(), k, j, col }); } }
+  const box = new THREE.BoxGeometry(1, 1, 1);
+  const tileMat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .3, metalness: .08 });
+  const tIM = new THREE.InstancedMesh(box, tileMat, P.length), gIM = new THREE.InstancedMesh(box, goldMat, P.length);
+  P.forEach((o, i) => { tIM.setColorAt(i, o.col); gIM.setColorAt(i, new THREE.Color().setScalar(.82 + o.rnd * .18)); });
+  [tIM, gIM].forEach(m => { m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.frustumCulled = false; g.add(m); });
+  const fin = new THREE.Group(); { const y0 = drumH + h; [[.12, 0], [.08, .1], [.06, .19]].forEach(([s, dy]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r * s, 16, 12), goldMat); b.position.y = y0 + r * dy + r * s * .5; fin.add(b); });
+    const rod = new THREE.Mesh(new THREE.CylinderGeometry(r * .015, r * .015, r * .5, 6), goldMat); rod.position.y = y0 + r * .45; fin.add(rod); } g.add(fin);
+  const top = new THREE.Object3D(); top.position.y = drumH + h + r * .3; g.add(top);
+  const M = new THREE.Matrix4(), Z = new THREE.Matrix4().makeScale(0, 0, 0), V = new THREE.Vector3(), Qs = new THREE.Quaternion(), Qf = new THREE.Quaternion(), S = new THREE.Vector3(), yAx = new THREE.Vector3(0, 1, 0), xAx = new THREE.Vector3(1, 0, 0);
+  const pose = f => { P.forEach((o, i) => { const st = f(o, i) || {}; const s = st.s === undefined ? 1 : st.s; const isG = !!st.gold;
+      if (s <= .001) { tIM.setMatrixAt(i, Z); gIM.setMatrixAt(i, Z); return; }
+      V.copy(o.pos).addScaledVector(o.N, st.out || 0); V.y -= st.drop || 0;
+      Qs.copy(o.q); if (st.flip) Qs.multiply(Qf.setFromAxisAngle(yAx, st.flip)); if (st.spin) Qs.multiply(Qf.setFromAxisAngle(xAx, st.spin));
+      S.set(o.sx * s, o.sy * s, o.sz); M.compose(V, Qs, S); (isG ? gIM : tIM).setMatrixAt(i, M); (isG ? tIM : gIM).setMatrixAt(i, Z); });
+    tIM.instanceMatrix.needsUpdate = true; gIM.instanceMatrix.needsUpdate = true; };
+  const U = g.userData; Object.assign(U, { P, pose, goldMat, tileMat, core, top, fin, height: drumH + h + r * .8, drumH, h, r });
+  U.tiles = () => pose(() => ({ gold: 0 })); U.gold = () => pose(() => ({ gold: 1 }));
+  U.flip = (u, down = true) => pose(o => { const th = (down ? 1 - o.frac : o.frac) * .78 + o.rnd * .1; const v = clamp((u - th) / .12); return v < .5 ? { gold: 1, flip: v * Math.PI } : { gold: 0, flip: (v - 1) * Math.PI }; });
+  U.strip = u => pose(o => { const th = (1 - o.frac) * .62 + o.rnd * .26; const v = clamp((u - th) / .3); if (v >= 1) return { s: 0 }; return { gold: 0, out: v * 3 + v * v * 5, drop: v * v * 16, spin: v * (2 + o.rnd * 5), s: 1 - v * .35 }; });
+  U.gild = u => pose(o => { const th = o.frac * .84 + o.rnd * .08; const v = clamp((u - th) / .09); if (v <= 0) return { s: 0 }; const e = easeOut(v); return { gold: 1, s: .4 + .6 * e, out: (1 - e) * 1.6 }; });
+  U.lift = u => pose(o => { const e = ease(clamp(u * 1.25 - o.rnd * .25)); return { gold: 1, out: e * (5 + o.rnd * 4) * r / 11, spin: e * (o.rnd - .5) * 1.2 }; });
+  U.gold(); return g;
+}
+// scaffold: a ring of timber scaffolding round a dome or drum (poles, ledger rings, plank decks); origin at the base centre. levels from y0 to y1.
+export function scaffold({ r = 13, y0 = 0, y1 = 14, levels = 4, n = 24, seed = 80 } = {}) {
+  const g = new THREE.Group(); const wood = new THREE.MeshStandardMaterial({ color: '#7a5634', roughness: .85 }); const geo = [], dk = [];
+  for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; for (const rr of [r, r + 1.4]) geo.push(new THREE.CylinderGeometry(.07, .07, y1 - y0, 5).translate(Math.cos(a) * rr, (y0 + y1) / 2, Math.sin(a) * rr)); }
+  for (let l = 0; l <= levels; l++) { const y = lerp(y0, y1, l / levels); for (const rr of [r, r + 1.4]) geo.push(new THREE.TorusGeometry(rr, .05, 4, 64).rotateX(Math.PI / 2).translate(0, y, 0));
+    if (l) dk.push(new THREE.RingGeometry(r - .1, r + 1.5, 64, 1).rotateX(-Math.PI / 2).translate(0, y, 0)); }
+  g.add(new THREE.Mesh(mergeGeometries(geo), wood)); const dm = new THREE.MeshStandardMaterial({ color: '#8a6a44', roughness: .9, side: THREE.DoubleSide }); g.add(new THREE.Mesh(mergeGeometries(dk), dm));
+  g.userData.deckY = l => lerp(y0, y1, l / levels); return g;
+}
+// najafShrine: an ORIGINAL model in the manner of the shrine of Imam Ali (a.s.) in Najaf (not traced from any photo): a square tiled sanctuary
+// with a plateDome on its roof, a tall golden iwan on the east (+z) face flanked by two minarets, a square court with two-storey arcades on
+// all four sides, and a clock-tower gate on the east side. era(k): k < .5 = the Safavid look (tiled iwan and green-tiled minarets; set the dome
+// with dome.userData.tiles()), k >= .5 = the gilded iwan and minarets. glow(v) lights the arcades and the iwan recess for night scenes.
+export function najafShrine({ domeR = 11, minH = 46, court = 124, seed = 80 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold();
+  const tile = MAT.tile({ base: '#14508e', line: '#f2e8cc', accent: '#e8b840', repeat: [5, 3] });
+  const tileGreen = MAT.tile({ base: '#18806a', line: '#f2e8cc', accent: '#e8b840', repeat: [3, 10] });
+  const stone = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d8c098', mortar: '#a88a60', repeat: [8, 3] }), roughness: .9 });
+  const S = domeR * 2.7, HH = domeR * 1.45;
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(S, HH, S), tile); hall.position.y = HH / 2; g.add(hall);
+  const par = new THREE.Mesh(new THREE.BoxGeometry(S + .6, 1.2, S + .6), gold); par.position.y = HH + .2; g.add(par);
+  const cb = calligraphyBand({ w: S * .96, h: 1.6, seed }); cb.position.set(0, HH - 1.6, S / 2 + .06); cb.userData.reveal && cb.userData.reveal(1); g.add(cb);
+  const dm = plateDome({ r: domeR, h: domeR * 1.42, drumH: domeR * .55, onion: 1.1, seed }); dm.position.y = HH + .7; g.add(dm);
+  const iwW = S * .64, iwH = HH * 1.32, zf = S / 2 + 1.4;
+  const iwG = archWall({ w: iwW, h: iwH, aw: iwW * .5, ah: iwH * .8, depth: 2.8, mat: gold }); const iwT = archWall({ w: iwW, h: iwH, aw: iwW * .5, ah: iwH * .8, depth: 2.8, mat: MAT.tile({ base: '#167a74', line: '#f2e8cc', accent: '#e8b840', repeat: [4, 5] }), trim: tile });
+  [iwG, iwT].forEach(w => { w.position.set(0, 0, zf); g.add(w); });
+  const rec = new THREE.MeshStandardMaterial({ color: '#3a2410', emissive: '#ffb860', emissiveIntensity: .25 }); const rp = new THREE.Mesh(new THREE.PlaneGeometry(iwW * .5, iwH * .8), rec); rp.position.set(0, iwH * .4, S / 2 + .05); g.add(rp);
+  const minsG = [], minsT = [];
+  [-1, 1].forEach(s => { const mg = minaret({ h: minH, r: domeR * .16, tile: gold, gold, mat: stone, balconies: 1 }); const mt = minaret({ h: minH, r: domeR * .16, tile: tileGreen, gold, mat: stone, balconies: 1 });
+    [mg, mt].forEach(m => { m.position.set(s * (iwW / 2 + domeR * .2), 0, zf); g.add(m); }); minsG.push(mg); minsT.push(mt); });
+  const C = court / 2, ah = 7.2, geoL = [];
+  const arcMat = stone, band = MAT.tile({ base: '#14508e', line: '#f2e8cc', accent: '#e8b840', repeat: [30, 1] });
+  [[0, -C, 0], [0, C, Math.PI], [-C, 0, Math.PI / 2], [C, 0, -Math.PI / 2]].forEach(([x, z, ry]) => {
+    const n = Math.round(court / 8); const lo = arcade({ n, w: court / n, h: 8, aw: court / n * .62, ah: 6, depth: 1.2, mat: arcMat, trim: band }); const up = arcade({ n, w: court / n, h: 7, aw: court / n * .6, ah: 5.2, depth: 1.2, mat: arcMat, trim: band });
+    up.position.y = 8; [lo, up].forEach(a => { a.position.x = x; a.position.z = z; a.rotation.y = ry; g.add(a); });
+    const back = new THREE.Mesh(new THREE.BoxGeometry(court + 10, 15.4, 1), stone); back.position.set(x === 0 ? 0 : x + Math.sign(x) * 4.5, 7.7, z === 0 ? 0 : z + Math.sign(z) * 4.5); back.rotation.y = ry; g.add(back);
+    const roof = new THREE.Mesh(new THREE.BoxGeometry(court + 10, .6, 5.2), stone); roof.position.set(x === 0 ? 0 : x + Math.sign(x) * 2.3, 15.2, z === 0 ? 0 : z + Math.sign(z) * 2.3); roof.rotation.y = ry; g.add(roof); });
+  const gw = 12, gh = 26; const gt = archWall({ w: gw, h: gh, aw: 6, ah: 11, depth: 7, mat: stone, trim: gold }); gt.position.set(0, 0, C + 2.5); g.add(gt);
+  const face = new THREE.Mesh(new THREE.CircleGeometry(2.6, 40), new THREE.MeshStandardMaterial({ color: '#f4ecd8', emissive: '#fff0c8', emissiveIntensity: .25 })); face.position.set(0, gh - 6, C + 6.1); g.add(face);
+  const rimC = new THREE.Mesh(new THREE.TorusGeometry(2.7, .25, 6, 40), gold); rimC.position.copy(face.position); g.add(rimC);
+  const cap = new THREE.Mesh(new THREE.ConeGeometry(4.2, 5, 4).rotateY(Math.PI / 4), gold); cap.position.set(0, gh + 2.5, C + 2.5); g.add(cap);
+  const fl = tiledFloor({ w: court, d: court, rep: 16, base: '#e2d6bc', line: '#9a8460', accent: '#1d6a8a' }); fl.position.y = .05; g.add(fl);
+  const lamps = []; for (let i = 0; i < 4; i++) { const L = new THREE.PointLight('#ffc070', 0, 80, 1.4); L.position.set([-1, 1, -1, 1][i] * C * .55, 6, [-1, -1, 1, 1][i] * C * .55); g.add(L); lamps.push(L); }
+  const flood = new THREE.PointLight('#ffd890', 0, 160, 1.3); flood.position.set(0, HH + 10, S / 2 + 40); g.add(flood);
+  const top = new THREE.Object3D(); top.position.set(0, HH + .7 + dm.userData.height, 0); g.add(top);
+  const U = g.userData; Object.assign(U, { dome: dm, S, HH, C, zf, iwW, iwH, top, domeY: HH + .7,
+    era: k => { const gg = k >= .5; iwG.visible = gg; iwT.visible = !gg; minsG.forEach(m => m.visible = gg); minsT.forEach(m => m.visible = !gg); },
+    glow: v => { rec.emissiveIntensity = .25 + 1.4 * clamp(v); lamps.forEach(L => L.intensity = 140 * clamp(v)); flood.intensity = 420 * clamp(v); face.material.emissiveIntensity = .25 + 1.2 * clamp(v); } });
+  U.era(1); return g;
+}
