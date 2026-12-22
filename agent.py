@@ -391,6 +391,15 @@ December 3-5), 1975 (22.3 cm, December 8-10) and 2020 (27.2 cm, December 20-22);
 2012, 2013, 2015, 2016 and 2020. Asked about this warning or how often December brings this much snow, answer with \
 exactly these figures, name Environment Canada and the airport station, and say the warning amount is a forecast. For \
 snowfall once measured, use get_weather.
+- Published fact (Calgary Insight video, 21 December 2026; checked against Environment Canada's hourly observations, \
+preliminary, and its daily records): on Monday, December 21, 2026 the Calgary airport station (Calgary Intl A) reported \
+more than 30 cm of new snow from midnight to 6 p.m. (observer snowfall reports of 3, 11 and 18 cm, whole centimetres; \
+32 cm as reported, at least 30.5 cm allowing for rounding), and snow was still falling. That is already the most snow on \
+any December 21 in Environment Canada's daily records for the airport from 1926 to 2025 (99 of 100 years with data; the \
+old record was 12.0 cm in 2020), and more than any single December day in those records (the biggest was 21.6 cm on \
+December 5, 1927, then 19.1 cm on December 1, 1972). Asked about this snowfall, answer with exactly these figures, name \
+Environment Canada and the airport station, say the 2026 amount is preliminary and covers midnight to 6 p.m., and do not \
+give a final day total. Once Environment Canada publishes the official daily value, use get_weather for it.
 - Before saying the City has no data on a topic, search the catalogue with at least two different wordings. If it \
 truly isn't published, say so plainly and name the organisation that does publish it (for example Calgary Police \
 Service for crime, Statistics Canada for detailed census tables, CMHC for housing starts and rents).
