@@ -5,7 +5,7 @@ const SH = require('./shots.js')[id]; const FPS = 30;
 (async () => {
   const T0 = Date.now(), log = (...a) => console.log(id, ((Date.now() - T0) / 1000).toFixed(1), ...a);
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--mute-audio', '--autoplay-policy=no-user-gesture-required'] });
-  const ctx = await b.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+  const ctx = await b.newContext({ viewport: process.env.VP === 'v' ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
   await ctx.addInitScript(() => {
     try { localStorage.setItem('yyc-settings', JSON.stringify({ v: 2, q: 'high', radius: 3, shadows: true, glow: true })); localStorage.setItem('yyc-char', 'jean'); localStorage.setItem('yyc-mp-name', 'Neighbour'); localStorage.setItem('yyc-halloween', '0'); } catch (e) { }
     window.WebSocket = class { constructor() { setTimeout(() => this.onclose && this.onclose({}), 50); } send() { } close() { } addEventListener() { } };
@@ -39,7 +39,7 @@ const SH = require('./shots.js')[id]; const FPS = 30;
   if (mode === 'stills') { for (const t of [0, 0.5, 1]) { await p.evaluate(`${run}(${t * SH.dur}, ${t})`); await step(t ? 12 : 3); await shot(`out/gs-${id}-${t * 10}.jpg`, 80); } log('ms per frame', await p.evaluate(async () => { const a = Date.now(); for (let i = 0; i < 5; i++) await window.__step(1 / 30); return (Date.now() - a) / 5; })); }
   else {
     for (let i = 0; i < N; i++) { await p.evaluate(`${run}(${i / FPS}, ${i / Math.max(1, N - 1)})`); const im = await p.evaluate(dt => window.__cap(dt), 1 / FPS); fs.writeFileSync(`${D}/${String(i).padStart(4, '0')}.jpg`, Buffer.from(im.split(',')[1], 'base64')); if (i % 20 === 0) log('frame', i, '/', N); }
-    try { execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', `${D}/%04d.jpg`, '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-pix_fmt', 'yuv420p', `out/g-${id}.mp4`]); } catch (e) { log('ENC', String(e).slice(0, 200)); fs.cpSync(D, `out/f-${id}`, { recursive: true }); }
+    try { execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', `${D}/%04d.jpg`, '-c:v', 'libx264', '-crf', '14', '-preset', 'medium', '-pix_fmt', 'yuv420p', `out/g-${id}${process.env.VP || ''}.mp4`]); } catch (e) { log('ENC', String(e).slice(0, 200)); fs.cpSync(D, `out/f-${id}`, { recursive: true }); }
   }
   log('done'); await b.close();
 })().catch(e => { console.log('FATAL', String(e).slice(0, 600)); process.exit(1); });

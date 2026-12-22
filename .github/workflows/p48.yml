@@ -1,12 +1,12 @@
-name: Site check 55
-# Read only: opens the public game in a browser and saves pictures of it to fetched-55. Nothing is built or published; no secrets.
-on: {push: {branches: [site-check-55]}}
+name: Site check 56
+# Read only: opens the public site and game in a browser and saves pictures of it to fetched-56. Nothing is built or published; no secrets.
+on: {push: {branches: [site-check-56]}}
 permissions: {contents: write}
 jobs:
   shots:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy: {fail-fast: false, matrix: {id: [heli, night, tower, stampede, drive, skyline]}}
+    strategy: {fail-fast: false, matrix: {id: [genie, home, elect, eldesk, money, pages, views, heli, stampede]}}
     steps:
       - uses: actions/checkout@v4
         with: {path: probe}
@@ -16,7 +16,7 @@ jobs:
       - run: npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
       - run: |
           mkdir -p out
-          node probe/capture/game.js ${{ matrix.id }} clip > out/gl-${{ matrix.id }}.txt 2>&1 || true
+          case "${{ matrix.id }}" in heli|stampede) VP=v node probe/capture/game.js ${{ matrix.id }} clip ;; *) node probe/capture/phone.js ${{ matrix.id }} ;; esac > out/gl-${{ matrix.id }}.txt 2>&1 || true
           cat out/gl-${{ matrix.id }}.txt
         env: {NODE_PATH: "${{ github.workspace }}/node_modules"}
       - uses: actions/upload-artifact@v4
@@ -33,11 +33,11 @@ jobs:
       - run: |
           AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
           cd result
-          git init -q -b fetched-55 .
+          git init -q -b fetched-56 .
           git config user.name "Hassan Ali"
           git config user.email hassanaliarshad110@users.noreply.github.com
           git config http.https://github.com/.extraheader "$AUTH"
           git remote add origin https://github.com/${{ github.repository }}
           git add -f out
-          git commit -qm "Pictures of the live game (check 55)"
-          git push -q -f origin fetched-55
+          git commit -qm "Pictures of the live game (check 56)"
+          git push -q -f origin fetched-56
