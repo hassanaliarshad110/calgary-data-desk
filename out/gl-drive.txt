@@ -1,0 +1,9 @@
+drive 3.5 booted
+drive 25.3 init
+drive 43.6 queue 6
+drive 53.6 queue 6
+drive 61.8 queue 0
+drive 69.2 queue 0
+drive 81.0 settled
+drive 127.2 frame 0 / 51
+FATAL Error: page.evaluate: Execution context was destroyed, most likely because of a navigation.

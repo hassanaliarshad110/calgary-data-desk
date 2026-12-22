@@ -1,0 +1,11 @@
+heli 3.6 booted
+heli 24.5 init
+heli 45.4 queue 6
+heli 55.6 queue 6
+heli 64.1 queue 0
+heli 71.6 queue 0
+heli 85.8 settled
+heli 145.7 frame 0 / 51
+heli 378.5 frame 20 / 51
+heli 623.4 frame 40 / 51
+heli 752.6 done
