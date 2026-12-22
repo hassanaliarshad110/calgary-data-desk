@@ -1,0 +1,522 @@
+{
+ "date": "2026-12-22",
+ "published_at": "2026-12-22T23:38:49Z",
+ "articles": [
+  {
+   "title": "New Bearspaw South feeder main is in service, ending two and a half years of water troubles",
+   "dek": "The City of Calgary says the 6.5-kilometre steel pipe that replaces the line that broke in June 2024 and December 2025 is now carrying water to taps.",
+   "section": "City Hall",
+   "updated_from": "2026-12-16-crews-begin-filling-the-new-bearspaw-feeder-main-on-a-cold-clear-wedne",
+   "body": [
+    "The new Bearspaw South feeder main is in service, the City of Calgary announced on Monday, December 21 [1]. The 6.5-kilometre steel pipe replaces the original concrete feeder main, which broke in June 2024 and again in December 2025 [1]. City officials marked the milestone at the Shaganappi Pumping Station next to Edworthy Park, where the new line began moving its flow over the weekend [2][3].",
+    "Construction began in January 2026 and took about 11 months [1]. About 3.9 kilometres of the pipe were built by microtunnelling beneath Sarcee Trail, the Bow River, 16 Avenue and the CPKC rail line, and the rest was dug in an open trench along 34 Avenue in Bowness [1]. LiveWire Calgary reported that construction finished two weeks earlier and that the line was flushed and tested before it was put into service; at times about 200 workers and 50 trucks were on site [3].",
+    "The Calgary Herald reported that the project came in within a $381-million budget, and that a further $58 million was spent on repairs to keep the old line running [2]. The city has gone through four rationing periods since June 5, 2024, when the pipe beneath 16 Avenue near Home Road N.W. burst, the Herald said [2]. Michael Thompson, the city's chief operating officer for the water utility, said in the city's release that the investment strengthens Calgary's drinking water system for generations [1].",
+    "Restoration work continues in Bowness, Montgomery and Parkdale, the communities most affected by construction, the city said [1][4]. Ward 1 Coun. Kim Tyers thanked residents who lived near the breaks, and Ward 7 Coun. Myke Atkinson recalled the December 30, 2025 break on 16 Avenue N.W. that affected thousands of homes, LiveWire reported [3].",
+    "Mayor Jeromy Farkas said the city's water pipes include a growing share rated in poor or very poor condition, according to LiveWire [3]. Council approved $6.5 billion for water system reliability in the 2027-30 budget, up from the $5.5 billion first proposed [3]. The Herald reported that residential water bills will rise by $87 a month over three years [2]. At the ceremony, Farkas told the crowd, \"Let's never, ever do this again\" [2].",
+    "The Herald also noted the questions that remain over how the old pipe was managed: a provincial inspection report found five of nine recommendations from a 2015-16 review were not passed on to council [2]."
+   ],
+   "key_facts": [
+    "6.5 km of new steel pipe, built in about 11 months",
+    "Herald: $381-million budget, plus $58 million in repairs to the old line",
+    "Council approved $6.5 billion for water system reliability in 2027-30",
+    "Restoration continues in Bowness, Montgomery and Parkdale"
+   ],
+   "topics": [
+    "Water",
+    "City services",
+    "City Council",
+    "Budget and taxes"
+   ],
+   "image_query": "Bow River Bowness Calgary",
+   "communities": [
+    "Bowness",
+    "Montgomery",
+    "Parkdale"
+   ],
+   "wards": [
+    1,
+    7
+   ],
+   "charts": [
+    {
+     "title": "Bearspaw South feeder main: money spent",
+     "kind": "bar",
+     "labels": [
+      "New pipe (budget)",
+      "Repairs to old line"
+     ],
+     "series": [
+      {
+       "name": "Cost",
+       "values": [
+        381,
+        58
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 2
+    },
+    {
+     "title": "Water infrastructure in the 2027-30 budget",
+     "kind": "bar",
+     "labels": [
+      "First proposed",
+      "Approved by council"
+     ],
+     "series": [
+      {
+       "name": "Funding",
+       "values": [
+        5.5,
+        6.5
+       ]
+      }
+     ],
+     "unit": "$B",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bearspaw South Feeder Main replacement reaches completion",
+     "outlet": "City of Calgary",
+     "url": "https://newsroom.calgary.ca/bearspaw-south-feeder-main-replacement-reaches-completion/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "End of water woes celebrated by city",
+     "outlet": "Calgary Herald (via Yahoo News)",
+     "url": "https://ca.news.yahoo.com/end-water-woes-celebrated-city-164300019.html",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Cheers, Calgary: New Bearspaw South feeder main is in service",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/21/cheers-calgary-new-bearspaw-south-feeder-main-is-in-service/",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Calgary Citizen newsletter, Tuesday, Dec. 22, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/tuesday-dec-22-2026",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-new-bearspaw-south-feeder-main-is-in-service-ending-two-and-a-half-yea",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 397
+  },
+  {
+   "title": "Calgary digs out after Monday's storm as transit detours lift and crews move to the busiest roads",
+   "dek": "Snow stopped early Tuesday, and the city says crews are spending the first 18 hours on major routes while a cold, clear night is forecast.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-21-pre-christmas-storm-adds-10-to-20-cm-of-snow-to-calgary-as-crews-focus",
+   "body": [
+    "Calgarians spent Tuesday, December 22 digging out after Monday's snowstorm [2][3]. The City of Calgary marked the official end of snowfall at 6 a.m. Tuesday, which starts the clock on its snow plan [1]. For the first 18 hours after snow stops, crews focus on the busiest routes, such as Crowchild Trail, Memorial Drive and Glenmore Trail, and pedestrian routes get 24 hours of focus [1].",
+    "Calgary Transit's snow detours have been lifted, the city said in its 6:30 a.m. update, and no snow route parking ban had been declared [1]. Under city bylaw, property owners are expected to clear sidewalks within 24 hours after snow stops falling [1]. The Calgary Citizen reported Tuesday morning that many side streets and sidewalks had not yet been cleared [3].",
+    "Monday's storm was hard on travel. CBC News reported that from midnight to 8 a.m. Monday, police received 76 calls about collisions and slippery roads, six of them involving injuries, and that about 50 Calgary Transit buses became stuck, mainly in the northwest [4]. Calgary International Airport put all arrivals and departures on hold at about 9 a.m. Monday and lifted the pause at about 10:25 a.m., CBC reported [4].",
+    "North of the city, RCMP had a tow ban in place on the QEII between Calgary and Leduc at 5 a.m. Tuesday because of ice, the Calgary Citizen reported [3].",
+    "The Calgary Herald's morning forecast called for flurries to end by noon Tuesday, with a high of -8 C and a wind chill of -20 in the morning [2]. Tuesday night was expected to be clear with a low of -14 C, winds from the northwest at 20 km/h and a wind chill near -23 [2]. CTV News reported that although the storm is over, it is still expected to be a cold week in Calgary [5]."
+   ],
+   "key_facts": [
+    "City marked the end of snowfall at 6 a.m. Tuesday",
+    "Transit snow detours lifted; no parking ban declared",
+    "Sidewalks must be cleared within 24 hours of snow stopping",
+    "Tuesday night low of -14 C, wind chill near -23"
+   ],
+   "topics": [
+    "Weather",
+    "Roads and traffic",
+    "Transit",
+    "City services"
+   ],
+   "image_query": "snow plow Calgary",
+   "sources": [
+    {
+     "title": "Snow and ice clearing update",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/roads/conditions/snow-ice.html",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Today in Calgary (Dec. 22, 2026): Calgarians digging out from almost 40 cm of snow",
+     "outlet": "Calgary Herald (via Yahoo News)",
+     "url": "https://ca.news.yahoo.com/today-calgary-calgarians-digging-snow-130535813.html",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Calgary Citizen newsletter, Tuesday, Dec. 22, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/tuesday-dec-22-2026",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Calgary airport resumes operations after pausing flights as snowstorm hits city",
+     "outlet": "CBC News (via Radio Canada International)",
+     "url": "https://ici.radio-canada.ca/rci/en/news/2209478/calgary-airport-resumes-operations-after-pausing-flights-as-snowstorm-hits-city",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "Snow ends but cool temperatures continue into Tuesday in Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/snow-ends-but-cool-temperatures-continue-into-tuesday-in-calgary/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-22-calgary-digs-out-after-monday-s-storm-as-transit-detours-lift-and-crew",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 304
+  },
+  {
+   "title": "Man charged after copper cables are stolen from four LRT stations",
+   "dek": "Police say copper bonding cables were cut and taken on six occasions between late October and late November, causing nearly $25,000 in losses and damage.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police have charged a man after copper bonding cables were cut and stolen from four LRT stations, the Calgary Police Service said on Tuesday, December 22 [1]. Police said the thefts happened on six occasions between Saturday, October 31 and Friday, November 27 [1][2]. Police did not name the stations [1].",
+    "Investigators believe the suspect posed as a construction worker and sold the copper to a metal recycler [1]. Police estimate the value of the copper and the damage at nearly $25,000 [1]. CTV News also reported that the suspect allegedly disguised himself [2].",
+    "On Friday, December 18, officers carried out a search warrant at a home in the 100 block of 44 Avenue N.E. and at a vehicle believed to be connected to the thefts, police said [1]. A construction vest and bolt cutters were seized [1].",
+    "Robert Grant, 46, of Calgary, is charged with theft over $5,000, five counts of theft under $5,000, six counts of mischief to property under $5,000, six counts of trafficking in stolen property and six counts of interfering with critical infrastructure [1]. He is scheduled to appear in court on Wednesday, December 23 [1]. The charges have not been proven in court.",
+    "Police ask anyone with information to call the non-emergency line at 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Six thefts at four LRT stations, Oct. 31 to Nov. 27",
+    "Losses and damage estimated at nearly $25,000",
+    "24 charges, including six of interfering with critical infrastructure",
+    "Court appearance set for December 23"
+   ],
+   "topics": [
+    "Public safety",
+    "Transit",
+    "Courts"
+   ],
+   "image_query": "Calgary CTrain station",
+   "sources": [
+    {
+     "title": "Police lay charges in copper wire theft from LRT stations",
+     "outlet": "Calgary Police Service",
+     "url": "https://newsroom.calgary.ca/police-lay-charges-in-copper-wire-theft-from-lrt-stations/",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Calgary man facing charges for copper thefts at four CTrain stations: police",
+     "outlet": "CTV News (via Beloud)",
+     "url": "https://www.beloud.com/news/153782399/Alberta/Calgary/Calgary-man-facing-charges-for-copper-thefts-at-four-CTrain-stations:-police",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-man-charged-after-copper-cables-are-stolen-from-four-lrt-stations",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 213
+  },
+  {
+   "title": "Police warn of scams that copy officers' voices, including the chief's",
+   "dek": "Calgary police say they have received 61 reports of police impersonation scams this year, with losses of about $1.1 million.",
+   "section": "Public safety",
+   "body": [
+    "The Calgary Police Service is warning residents about impersonation scams that use computer-generated copies of officers' voices, including the voice of Chief Katie McLellan, to persuade people to send money [1].",
+    "In early December, police said, a person received calls that appeared to come from the police non-emergency number [1]. The caller heard a voice imitating the chief and then transferred money into a cryptocurrency account [1].",
+    "Since January 2026, police have received 61 reports of police impersonation scams, with reported losses of about $1.1 million [1]. The warning comes in the same week that the Calgary Herald reported a Calgary tattoo shop whose customers were targeted three times this month by scammers using fake copies of the shop's TikTok accounts [2].",
+    "Police said officers will never ask for money or cryptocurrency transfers [1]. Anyone who gets a call from someone claiming to be an officer should ask for the caller's full name, regimental number and case file number, then hang up and call the non-emergency line at 403-266-1234 to check [1]. Police also note that caller ID can be faked and advise people never to give banking details, passwords or PINs to unknown callers [1].",
+    "People who have lost money can report it to police at 403-266-1234 [1]. Fraud attempts that did not cost money can be reported to the Canadian Anti-Fraud Centre [1]."
+   ],
+   "key_facts": [
+    "61 police impersonation scam reports since January 2026",
+    "Reported losses of about $1.1 million",
+    "Police will never ask for money or cryptocurrency",
+    "Verify by calling 403-266-1234"
+   ],
+   "topics": [
+    "Public safety",
+    "Technology"
+   ],
+   "image_query": "Calgary Police Service headquarters",
+   "sources": [
+    {
+     "title": "Police warn of evolving impersonation scams using AI-generated voices of CPS members",
+     "outlet": "Calgary Police Service",
+     "url": "https://newsroom.calgary.ca/police-warn-of-evolving-impersonation-scams-using-ai-generated-voices-of-cps-members/",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "TikTok scammers repeatedly sting Calgary tattoo shop",
+     "outlet": "Calgary Herald (via Beloud)",
+     "url": "https://www.beloud.com/news/153774463/Alberta/Calgary/TikTok-scammers-repeatedly-sting-Calgary-tattoo-shop",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-police-warn-of-scams-that-copy-officers-voices-including-the-chief-s",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 225
+  },
+  {
+   "title": "Two youths charged in a string of masked liquor store robberies in northwest Calgary",
+   "dek": "Police say employees were threatened with baseball bats and bear spray in four incidents in September.",
+   "section": "Public safety",
+   "body": [
+    "Two youths have been charged after a series of violent robberies at liquor stores in northwest Calgary, the Calgary Police Service said on Tuesday, December 22 [1].",
+    "Between Monday, September 14 and Sunday, September 27, police responded to four incidents at liquor stores in the northwest [1]. Police said the suspects wore Scream-style Ghostface masks in several of them and used weapons including baseball bats and bear spray [1]. Employees were threatened, property was damaged and alcohol was stolen [1].",
+    "Officers from the District 3 General Investigations Unit reviewed evidence including security camera footage, police said [1]. On Tuesday, October 27, they carried out search warrants at two locations linked to one suspect and seized clothing believed to have been worn during the robberies [1].",
+    "One youth is charged with two counts of robbery, two counts of disguise with intent and four counts of failing to comply with a probation order, and is due back in court on Friday, January 15, 2027 [1]. The second youth is charged with one count of robbery and was due in court on December 22 [1]. Neither can be named under the Youth Criminal Justice Act, and the charges have not been proven in court [1].",
+    "Acting Staff Sgt. Shona Brunton of the District 3 unit said the incidents put employees in frightening and potentially dangerous situations [1]. Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Four liquor store robberies in northwest Calgary, Sept. 14-27",
+    "Bats and bear spray used; masks worn",
+    "Two youths charged; they cannot be named",
+    "Next court date for one youth: January 15, 2027"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "police car Calgary",
+   "sources": [
+    {
+     "title": "Two youth charged in series of violent liquor store robberies",
+     "outlet": "Calgary Police Service",
+     "url": "https://newsroom.calgary.ca/two-youth-charged-in-series-of-violent-liquor-store-robberies/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-two-youths-charged-in-a-string-of-masked-liquor-store-robberies-in-nor",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 233
+  },
+  {
+   "title": "Scotia Place arena nears a fall 2027 opening, with seats and sound systems still to arrive",
+   "dek": "The $1.223-billion event centre is on track to open in time for the Flames' 2027-28 season, the project lead says.",
+   "section": "Housing and development",
+   "body": [
+    "Construction of Scotia Place, the new event centre in the Rivers District, is heading toward an opening in fall 2027, in time for the Calgary Flames' 2027-28 NHL season, LiveWire Calgary reported on Tuesday, December 22 [1].",
+    "The project costs $1.223 billion and broke ground in July 2024 [1]. The building covers about 1,155,000 square feet on a 10-acre site and will seat 18,400 people for sports and up to 20,000 for concerts [1]. The seating bowl was built 40 feet below ground so that the main concourse sits at street level [1].",
+    "Outdoor plazas along 14 Avenue S.E. and Stampede Trail are designed to hold 3,000 to 5,000 people for festivals and other gatherings, LiveWire reported [1].",
+    "Bob Hunter, the City of Calgary's project lead for Scotia Place, said the seats, the audio-visual and sound systems and the LED ribbon displays are still to be delivered [1]. Asked about tariffs, he said, \"We have accounted for the worst case in our budget\" [1].",
+    "The building is to be handed over to the Calgary Sports and Entertainment Corporation before the NHL season starts, though no exact public date has been set [1]. Once open, the event centre will be the Flames' home arena, with the bowl, concourse and plazas designed to host hockey games, concerts and outdoor festivals on the same site [1]."
+   ],
+   "key_facts": [
+    "Cost: $1.223 billion; ground broken July 2024",
+    "18,400 seats for sports, up to 20,000 for concerts",
+    "Opening expected fall 2027",
+    "Outdoor plazas for 3,000 to 5,000 people"
+   ],
+   "topics": [
+    "Development",
+    "Sports",
+    "City services",
+    "Budget and taxes"
+   ],
+   "image_query": "Scotia Place Calgary",
+   "location": {
+    "lat": 51.0418,
+    "lon": -114.053,
+    "label": "Scotia Place, 14 Avenue S.E. and Stampede Trail"
+   },
+   "charts": [
+    {
+     "title": "Scotia Place capacity",
+     "kind": "bar",
+     "labels": [
+      "Sports",
+      "Concerts"
+     ],
+     "series": [
+      {
+       "name": "Capacity",
+       "values": [
+        18400,
+        20000
+       ]
+      }
+     ],
+     "unit": "people",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Scotia Place arena construction closes in on a 2027 finish",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/22/scotia-place-arena-construction-closes-in-on-a-2027-finish/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-scotia-place-arena-nears-a-fall-2027-opening-with-seats-and-sound-syst",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 223
+  },
+  {
+   "title": "Former Greyhound terminal in the West Village to be demolished, but the site's future is undecided",
+   "dek": "The city expects demolition at 850 16 Street S.W. to start in 2027 and finish early in 2028, after which the land will be gravelled and fenced.",
+   "section": "Housing and development",
+   "body": [
+    "The City of Calgary plans to demolish the former Greyhound bus terminal at 850 16 Street S.W. in the West Village, but has not decided what will happen to the land afterward, LiveWire Calgary reported on Tuesday, December 22 [1].",
+    "The city issued a request for proposals in mid-November that closed on December 3 [1]. The work covers removal of hazardous materials and demolition of the building and site infrastructure to just below ground level [1]. Demolition is expected to begin in 2027 and be completed early in 2028, and the site will then be gravelled and fenced [1].",
+    "The city took ownership of the property in 2018, after Greyhound ended its bus service in Western Canada, and the building has been closed to the public since October 2025 [1].",
+    "Ward 8 Coun. Nathan Schmidt told LiveWire the demolition is a good first step toward doing more with the site [1].",
+    "Next door is the former Canada Creosote plant, which operated from 1924 to 1962 [1]. The last public estimate for cleaning up that contaminated land was about $300 million, and no updated figure has been made public, LiveWire reported [1]. The city said no decisions have been made about the site's long-term future [1]."
+   ],
+   "key_facts": [
+    "Demolition expected to start in 2027 and finish early 2028",
+    "City has owned the site since 2018",
+    "Building closed to the public since October 2025",
+    "Neighbouring creosote site cleanup last estimated at about $300 million"
+   ],
+   "topics": [
+    "Development",
+    "City services",
+    "Environment"
+   ],
+   "image_query": "West Village Calgary Bow River",
+   "communities": [
+    "West Village"
+   ],
+   "wards": [
+    8
+   ],
+   "location": {
+    "lat": 51.0465,
+    "lon": -114.0955,
+    "label": "Former Greyhound terminal, 850 16 Street S.W."
+   },
+   "sources": [
+    {
+     "title": "Future of former Greyhound terminal site unclear with demolition coming in 2027",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/22/future-greyhound-terminal-demolition-calgary-2027/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-former-greyhound-terminal-in-the-west-village-to-be-demolished-but-the",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 205
+  },
+  {
+   "title": "Longest Night memorial remembers more than 250 people who died while homeless in Calgary this year",
+   "dek": "Names were read aloud on 13 Avenue S.W. on the winter solstice at the 12th annual memorial organized by the Calgary Homeless Foundation.",
+   "section": "Community and events",
+   "body": [
+    "Mourners gathered along 13 Avenue S.W. on Monday, December 21 for the 12th annual Longest Night of the Year Memorial, which remembers people who died in Calgary while experiencing homelessness, LiveWire Calgary reported [1]. The event is held on the winter solstice, which is also National Homeless Persons' Memorial Day [1].",
+    "More than 250 people died in Calgary while homeless in 2026, about the same number as in each of the past couple of years [1]. Their names were read aloud, and Indigenous elders offered a blessing [1].",
+    "Patricia Jones, chief executive of the Calgary Homeless Foundation, noted that homelessness in Calgary has fallen 40 per cent since 2008 [1]. Average life expectancy in Alberta is just over 80 years, but for people experiencing homelessness it is nearly half that, according to the foundation [1]. Jones said, \"None of us should be defined by the hardest chapter in our lives\" [1].",
+    "Mayor Jeromy Farkas and Ward 7 Coun. Myke Atkinson attended with a city proclamation, and Farkas said homelessness should be treated as a social emergency, LiveWire reported [1]. Jones said the foundation has yet to learn how much of the federal money set aside in Budget 2026 for addiction support and affordable housing will come to Calgary [1].",
+    "Bo Masterson, the foundation's vice-president of stakeholder engagement, suggested people who want to help can donate to shelters and the Salvation Army [1]."
+   ],
+   "key_facts": [
+    "More than 250 deaths among people experiencing homelessness in 2026",
+    "12th annual memorial, held on the winter solstice",
+    "Homelessness in Calgary down 40 per cent since 2008",
+    "Life expectancy for people who are homeless is nearly half Alberta's average"
+   ],
+   "topics": [
+    "Community",
+    "Housing",
+    "Health",
+    "Events"
+   ],
+   "image_query": "Calgary Beltline 13 Avenue",
+   "sources": [
+    {
+     "title": "Mourners remember more than 250 who died in Calgary while homeless in 2026",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/21/longest-night-250-died-calgary-homeless-2026/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-22-longest-night-memorial-remembers-more-than-250-people-who-died-while-h",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 232
+  },
+  {
+   "title": "Foothills Creamery, a Calgary dairy since 1969, is sold to Calgary family company Petwin",
+   "dek": "The companies say recipes, products, staff and management will stay the same after the sale.",
+   "section": "Business and economy",
+   "body": [
+    "Foothills Creamery, which was founded in Calgary in 1969, has been sold to Petwin, a family-owned group of companies that has operated in the city since 1967, the Calgary Citizen reported on Tuesday, December 22 [1][2].",
+    "The creamery's previous majority owners were the Western Investment Company of Canada and ATB Private Equity [1]. The companies say the recipes, products, staff and management are staying the same [1]. No sale price was reported [1].",
+    "Foothills has about 100 employees, a head office in Calgary and warehouses in Edmonton and West Kelowna, B.C. [1]. It supplies more than 250 grocery stores and more than 600 independent ice cream shops, and says it serves more than eight million scoops of ice cream and sells more than two million pounds of butter a year [1].",
+    "The creamery becomes the fifth company in the Petwin group, alongside Petwin Properties, AGM Glass Fabricators, Pacific Radiator Mfg. and Waterstone Underground Solutions [1]. Bob Petryk is Petwin's founder and managing director [1].",
+    "This holiday season the creamery is selling Gingerbread Cookie ice cream in 1.4-litre tubs and Arctic Brownie in 500-millilitre containers at grocery chains including Calgary Co-op, Safeway, Sobeys, Loblaws and Walmart [1].",
+    "Foothills chief executive Bill McKenzie said, \"Petwin is local, we're local, and they understand what makes this brand special\" [1]."
+   ],
+   "key_facts": [
+    "Foothills Creamery founded in Calgary in 1969",
+    "Buyer Petwin has operated in Calgary since 1967",
+    "About 100 employees; supplies 250+ grocery stores",
+    "Staff, management and recipes to stay the same"
+   ],
+   "topics": [
+    "Business",
+    "Economy"
+   ],
+   "image_query": "ice cream",
+   "sources": [
+    {
+     "title": "Foothills Creamery sold to Calgary family company Petwin",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/foothills-creamery-sold-petwin",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Calgary Citizen newsletter, Tuesday, Dec. 22, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/tuesday-dec-22-2026",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-foothills-creamery-a-calgary-dairy-since-1969-is-sold-to-calgary-famil",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 216
+  },
+  {
+   "title": "Cavalry FC will host Mexico's Tigres at McMahon Stadium in the Concacaf Champions Cup",
+   "dek": "The February 2027 match will be the club's first Champions Cup game at McMahon and its third Concacaf appearance.",
+   "section": "Community and events",
+   "body": [
+    "Cavalry FC has drawn Tigres UANL of Monterrey, Mexico, in the first round of the 2027 Concacaf Champions Cup, and will host the Mexican club at McMahon Stadium in February, the Calgary Herald reported [1][2].",
+    "It will be the club's first Concacaf Champions Cup match at McMahon Stadium and Cavalry's third appearance in a Concacaf competition [1]. Cavalry qualified after becoming the first Canadian Premier League team to win both the regular-season title and the playoff championship [1].",
+    "The first round is played over two legs in February, and winners advance to the round of 16 in March [1]. Exact dates have not been set [1]. The tournament has 27 teams, 2027 marks the competition's 65th anniversary, and the champion earns a place in the 2029 FIFA Club World Cup [1]. If Cavalry advances, it would meet the winner of Club León and Club Olimpia Deportivo [1].",
+    "Other Canadian Premier League clubs also drew Mexican opponents: Forge FC will face Club América, and Atlético Ottawa will play CF Monterrey [1].",
+    "Tigres has reportedly averaged about 11,000 travelling supporters per Concacaf match, the Herald said [1]. Cavalry commercial director Mason Trafford, a former club captain, said, \"I think we're going there to try to win\" [1]."
+   ],
+   "key_facts": [
+    "Opponent: Tigres UANL of Monterrey, Mexico",
+    "Two-leg first round in February 2027; dates to be set",
+    "First Champions Cup match at McMahon Stadium",
+    "Champion qualifies for the 2029 FIFA Club World Cup"
+   ],
+   "topics": [
+    "Sports",
+    "Events"
+   ],
+   "image_query": "McMahon Stadium Calgary",
+   "sources": [
+    {
+     "title": "Cavalry FC draws Mexican giant Tigres, with history waiting at McMahon Stadium",
+     "outlet": "Calgary Herald (via Yahoo News)",
+     "url": "https://ca.news.yahoo.com/cavalry-fc-draws-mexican-giant-030733263.html",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Today in Calgary (Dec. 22, 2026): Calgarians digging out from almost 40 cm of snow",
+     "outlet": "Calgary Herald (via Yahoo News)",
+     "url": "https://ca.news.yahoo.com/today-calgary-calgarians-digging-snow-130535813.html",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-22-cavalry-fc-will-host-mexico-s-tigres-at-mcmahon-stadium-in-the-concaca",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T23:38:49Z",
+   "words": 205
+  }
+ ]
+}
