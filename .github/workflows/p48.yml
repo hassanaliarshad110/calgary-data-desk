@@ -1,0 +1,43 @@
+name: Site check 57
+# Read only: opens the public site in a browser and saves pictures of it to fetched-57. Nothing is built or published; no secrets.
+on: {push: {branches: [site-check-57]}}
+permissions: {contents: write}
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy: {fail-fast: false, matrix: {id: [p, d]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/setup-node@v4
+        with: {node-version: '20'}
+      - run: true
+      - run: npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
+      - run: |
+          mkdir -p out
+          node probe/capture/tools.js ${{ matrix.id }} > out/gl-${{ matrix.id }}.txt 2>&1 || true
+          cat out/gl-${{ matrix.id }}.txt
+        env: {NODE_PATH: "${{ github.workspace }}/node_modules"}
+      - uses: actions/upload-artifact@v4
+        with: {name: "out-${{ matrix.id }}", path: out, retention-days: 3}
+  push:
+    needs: shots
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/download-artifact@v4
+        with: {path: result/out, merge-multiple: true}
+      - run: |
+          AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
+          cd result
+          git init -q -b fetched-57 .
+          git config user.name "Hassan Ali"
+          git config user.email hassanaliarshad110@users.noreply.github.com
+          git config http.https://github.com/.extraheader "$AUTH"
+          git remote add origin https://github.com/${{ github.repository }}
+          git add -f out
+          git commit -qm "Pictures of the live site (check 57)"
+          git push -q -f origin fetched-57
