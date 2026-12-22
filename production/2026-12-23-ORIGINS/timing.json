@@ -1,0 +1,600 @@
+{
+ "film": [
+  {
+   "i": "S00",
+   "in": "00:00.00",
+   "out": "00:03.88",
+   "dur": 3.88,
+   "scene": "P1 hook",
+   "cap": "L0",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S01",
+   "in": "00:03.88",
+   "out": "00:10.07",
+   "dur": 6.18,
+   "scene": "P1 avenue",
+   "cap": "L1",
+   "sfx": "crowd_murmur, rumble"
+  },
+  {
+   "i": "S02",
+   "in": "00:10.07",
+   "out": "00:15.95",
+   "dur": 5.89,
+   "scene": "P1 citymap",
+   "cap": "L2",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S03",
+   "in": "00:15.95",
+   "out": "00:20.93",
+   "dur": 4.97,
+   "scene": "P1 chapter",
+   "cap": "L3",
+   "sfx": "crowd_murmur, wind"
+  },
+  {
+   "i": "S04",
+   "in": "00:20.93",
+   "out": "00:30.46",
+   "dur": 9.54,
+   "scene": "P1 land",
+   "cap": "L4",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S05",
+   "in": "00:30.46",
+   "out": "00:38.42",
+   "dur": 7.96,
+   "scene": "P1 citymap",
+   "cap": "L5",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S06",
+   "in": "00:38.42",
+   "out": "00:46.31",
+   "dur": 7.89,
+   "scene": "P1 land",
+   "cap": "L6",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S07",
+   "in": "00:46.31",
+   "out": "00:51.86",
+   "dur": 5.55,
+   "scene": "P1 name",
+   "cap": "L7",
+   "sfx": "wind"
+  },
+  {
+   "i": "S08",
+   "in": "00:51.86",
+   "out": "00:56.66",
+   "dur": 4.8,
+   "scene": "P1 name",
+   "cap": "L8",
+   "sfx": "wind"
+  },
+  {
+   "i": "S09",
+   "in": "00:56.66",
+   "out": "01:02.46",
+   "dur": 5.81,
+   "scene": "P1 land",
+   "cap": "L9",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S10",
+   "in": "01:02.46",
+   "out": "01:11.02",
+   "dur": 8.55,
+   "scene": "P1 land",
+   "cap": "L10",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S11",
+   "in": "01:11.02",
+   "out": "01:18.14",
+   "dur": 7.12,
+   "scene": "P1 land",
+   "cap": "L11",
+   "sfx": "click, rumble, steam, wind"
+  },
+  {
+   "i": "S12",
+   "in": "01:18.14",
+   "out": "01:26.64",
+   "dur": 8.5,
+   "scene": "P1 land",
+   "cap": "L12",
+   "sfx": "wind"
+  },
+  {
+   "i": "S13",
+   "in": "01:26.64",
+   "out": "01:36.03",
+   "dur": 9.39,
+   "scene": "P1 doc",
+   "cap": "L13",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S14",
+   "in": "01:36.03",
+   "out": "01:42.60",
+   "dur": 6.57,
+   "scene": "P1 land",
+   "cap": "L14",
+   "sfx": "wind"
+  },
+  {
+   "i": "S15",
+   "in": "01:42.60",
+   "out": "01:51.41",
+   "dur": 8.81,
+   "scene": "P1 land",
+   "cap": "L15",
+   "sfx": "bell, click, wind"
+  },
+  {
+   "i": "S16",
+   "in": "01:51.41",
+   "out": "01:56.47",
+   "dur": 5.06,
+   "scene": "P1 land",
+   "cap": "L16",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S17",
+   "in": "01:56.47",
+   "out": "02:07.78",
+   "dur": 11.31,
+   "scene": "P1 land",
+   "cap": "L17",
+   "sfx": "wind"
+  },
+  {
+   "i": "S18",
+   "in": "02:07.78",
+   "out": "02:13.40",
+   "dur": 5.62,
+   "scene": "P1 question",
+   "cap": "L18",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S20",
+   "in": "02:13.40",
+   "out": "02:22.61",
+   "dur": 9.22,
+   "scene": "P2 land",
+   "cap": "L20",
+   "sfx": "wind"
+  },
+  {
+   "i": "S21",
+   "in": "02:22.61",
+   "out": "02:32.00",
+   "dur": 9.39,
+   "scene": "P2 avenue",
+   "cap": "L21",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S22",
+   "in": "02:32.00",
+   "out": "02:42.71",
+   "dur": 10.71,
+   "scene": "P2 land",
+   "cap": "L22",
+   "sfx": "ticks, wind"
+  },
+  {
+   "i": "S23",
+   "in": "02:42.71",
+   "out": "02:48.36",
+   "dur": 5.65,
+   "scene": "P2 land",
+   "cap": "L23",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S24",
+   "in": "02:48.36",
+   "out": "02:56.40",
+   "dur": 8.04,
+   "scene": "P2 avenue",
+   "cap": "L24",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S25",
+   "in": "02:56.40",
+   "out": "03:04.34",
+   "dur": 7.94,
+   "scene": "P2 land",
+   "cap": "L25",
+   "sfx": "ticks, wind"
+  },
+  {
+   "i": "S26",
+   "in": "03:04.34",
+   "out": "03:11.15",
+   "dur": 6.81,
+   "scene": "P2 land",
+   "cap": "L26",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S27",
+   "in": "03:11.15",
+   "out": "03:20.51",
+   "dur": 9.37,
+   "scene": "P2 land",
+   "cap": "L27",
+   "sfx": "wind"
+  },
+  {
+   "i": "S28",
+   "in": "03:20.51",
+   "out": "03:33.44",
+   "dur": 12.93,
+   "scene": "P2 citymap",
+   "cap": "L28",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S29",
+   "in": "03:33.44",
+   "out": "03:38.50",
+   "dur": 5.06,
+   "scene": "P2 citymap",
+   "cap": "L29",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S30",
+   "in": "03:38.50",
+   "out": "03:44.68",
+   "dur": 6.19,
+   "scene": "P2 avenue",
+   "cap": "L30",
+   "sfx": "click, crowd_murmur, whoosh"
+  },
+  {
+   "i": "S31",
+   "in": "03:44.68",
+   "out": "03:51.14",
+   "dur": 6.46,
+   "scene": "P2 stats",
+   "cap": "L31",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S32",
+   "in": "03:51.14",
+   "out": "03:58.31",
+   "dur": 7.17,
+   "scene": "P2 doc",
+   "cap": "L32",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S33",
+   "in": "03:58.31",
+   "out": "04:03.78",
+   "dur": 5.47,
+   "scene": "P2 question",
+   "cap": "L33",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S35",
+   "in": "04:03.78",
+   "out": "04:08.03",
+   "dur": 4.24,
+   "scene": "P3 avenue",
+   "cap": "L35",
+   "sfx": "click, crowd_murmur, thud"
+  },
+  {
+   "i": "S36",
+   "in": "04:08.03",
+   "out": "04:18.69",
+   "dur": 10.66,
+   "scene": "P3 avenue",
+   "cap": "L36",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S37",
+   "in": "04:18.69",
+   "out": "04:25.70",
+   "dur": 7.01,
+   "scene": "P3 avenue",
+   "cap": "L37",
+   "sfx": "crowd_murmur, pop"
+  },
+  {
+   "i": "S38",
+   "in": "04:25.70",
+   "out": "04:32.33",
+   "dur": 6.63,
+   "scene": "P3 avenue",
+   "cap": "L38",
+   "sfx": "click, crowd_murmur"
+  },
+  {
+   "i": "S39",
+   "in": "04:32.33",
+   "out": "04:42.13",
+   "dur": 9.79,
+   "scene": "P3 citymap",
+   "cap": "L39",
+   "sfx": "ping, pop, whoosh"
+  },
+  {
+   "i": "S40",
+   "in": "04:42.13",
+   "out": "04:47.73",
+   "dur": 5.61,
+   "scene": "P3 avenue",
+   "cap": "L40",
+   "sfx": "click, crowd_murmur, whoosh"
+  },
+  {
+   "i": "S41",
+   "in": "04:47.73",
+   "out": "04:53.62",
+   "dur": 5.88,
+   "scene": "P3 avenue",
+   "cap": "L41",
+   "sfx": "crowd_murmur"
+  },
+  {
+   "i": "S42",
+   "in": "04:53.62",
+   "out": "04:59.96",
+   "dur": 6.34,
+   "scene": "P3 avenue",
+   "cap": "L42",
+   "sfx": "click, crowd_murmur, rumble"
+  },
+  {
+   "i": "S43",
+   "in": "04:59.96",
+   "out": "05:06.40",
+   "dur": 6.44,
+   "scene": "P3 avenue",
+   "cap": "L43",
+   "sfx": "click, crowd_murmur, ping"
+  },
+  {
+   "i": "S44",
+   "in": "05:06.40",
+   "out": "05:13.93",
+   "dur": 7.53,
+   "scene": "P3 doc",
+   "cap": "L44",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S45",
+   "in": "05:13.93",
+   "out": "05:21.48",
+   "dur": 7.55,
+   "scene": "P3 church",
+   "cap": "L45",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S46",
+   "in": "05:21.48",
+   "out": "05:29.43",
+   "dur": 7.94,
+   "scene": "P3 citymap",
+   "cap": "L46",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S47",
+   "in": "05:29.43",
+   "out": "05:39.99",
+   "dur": 10.56,
+   "scene": "P3 church",
+   "cap": "L47",
+   "sfx": "click, swell, wind"
+  },
+  {
+   "i": "S48",
+   "in": "05:39.99",
+   "out": "05:46.10",
+   "dur": 6.11,
+   "scene": "P3 question",
+   "cap": "L48",
+   "sfx": "swell, whoosh, wind"
+  },
+  {
+   "i": "S50",
+   "in": "05:46.10",
+   "out": "06:00.82",
+   "dur": 14.72,
+   "scene": "P4 bars",
+   "cap": "L50",
+   "sfx": "impact, riser"
+  },
+  {
+   "i": "S51",
+   "in": "06:00.82",
+   "out": "06:07.77",
+   "dur": 6.95,
+   "scene": "P4 citymap",
+   "cap": "L51",
+   "sfx": "click, ping, pop, riser, stamp, whoosh"
+  },
+  {
+   "i": "S52",
+   "in": "06:07.77",
+   "out": "06:14.58",
+   "dur": 6.8,
+   "scene": "P4 stats",
+   "cap": "L52",
+   "sfx": "impact, ticks"
+  },
+  {
+   "i": "S53",
+   "in": "06:14.58",
+   "out": "06:24.77",
+   "dur": 10.2,
+   "scene": "P4 key",
+   "cap": "L53",
+   "sfx": "riser, thud"
+  },
+  {
+   "i": "S54",
+   "in": "06:24.77",
+   "out": "06:35.01",
+   "dur": 10.24,
+   "scene": "P4 avenue",
+   "cap": "L54",
+   "sfx": "crowd_murmur, rumble"
+  },
+  {
+   "i": "S55",
+   "in": "06:35.01",
+   "out": "06:42.84",
+   "dur": 7.82,
+   "scene": "P4 land",
+   "cap": "L55",
+   "sfx": "wind"
+  },
+  {
+   "i": "S56",
+   "in": "06:42.84",
+   "out": "06:52.03",
+   "dur": 9.19,
+   "scene": "P4 doc",
+   "cap": "L56",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S57",
+   "in": "06:52.03",
+   "out": "06:56.91",
+   "dur": 4.88,
+   "scene": "P4 avenue",
+   "cap": "L57",
+   "sfx": "city"
+  },
+  {
+   "i": "S58",
+   "in": "06:56.91",
+   "out": "07:07.34",
+   "dur": 10.43,
+   "scene": "P4 avenue",
+   "cap": "L58",
+   "sfx": "city, click, whoosh"
+  },
+  {
+   "i": "S59",
+   "in": "07:07.34",
+   "out": "07:13.83",
+   "dur": 6.49,
+   "scene": "P4 avenue",
+   "cap": "L59",
+   "sfx": "city, click, crowd_murmur"
+  },
+  {
+   "i": "S60",
+   "in": "07:13.83",
+   "out": "07:23.39",
+   "dur": 9.56,
+   "scene": "P4 avenue",
+   "cap": "L60",
+   "sfx": "city, click, rumble"
+  },
+  {
+   "i": "S61",
+   "in": "07:23.39",
+   "out": "07:30.64",
+   "dur": 7.25,
+   "scene": "P4 avenue",
+   "cap": "L61",
+   "sfx": "city"
+  },
+  {
+   "i": "S62",
+   "in": "07:30.64",
+   "out": "07:38.21",
+   "dur": 7.57,
+   "scene": "P4 timeline",
+   "cap": "L62",
+   "sfx": "music bed"
+  },
+  {
+   "i": "S63",
+   "in": "07:38.21",
+   "out": "07:45.04",
+   "dur": 6.82,
+   "scene": "P4 citymap",
+   "cap": "L63",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S64",
+   "in": "07:45.04",
+   "out": "07:54.90",
+   "dur": 9.87,
+   "scene": "P4 question",
+   "cap": "L64",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "END",
+   "in": "07:54.90",
+   "out": "08:07.87",
+   "dur": 12.96,
+   "scene": "end card",
+   "cap": "END",
+   "sfx": "swell, click"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Lots on the Open Prairie",
+   "t": "0:00"
+  },
+  {
+   "n": 2,
+   "title": "A Village of Its Own",
+   "t": "2:13"
+  },
+  {
+   "n": 3,
+   "title": "Main Street, Forest Lawn",
+   "t": "4:03"
+  },
+  {
+   "n": 4,
+   "title": "From Town to International Avenue",
+   "t": "5:46"
+  }
+ ],
+ "total": 487.87,
+ "parts": {
+  "1": 63.447,
+  "2": 65.24,
+  "3": 61.197,
+  "4": 59.996
+ }
+}

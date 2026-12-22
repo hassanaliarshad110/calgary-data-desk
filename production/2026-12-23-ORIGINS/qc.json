@@ -1,0 +1,23 @@
+{
+ "stills": "pass (after fixes)",
+ "final": "pass",
+ "scores": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  2,
+  2,
+  2
+ ],
+ "notes": [
+  "no 0s; item 8 = 1: faint sign ghost behind the Part 3 question backing; vertical hook map lower third plain dark map",
+  "stills fixes: full-bleed sidewalk foreground on vertical streets, enlarged vertical streets, hook map re-centred/brightened, church hook dimmed, mosque pin label moved, Townies bench moved, church question backing darkened",
+  "film -14.4 LUFS; parts -14.4 to -14.5 LUFS; film 75.6 MB (1150 kbps), parts 26-28 MB"
+ ]
+}

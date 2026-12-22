@@ -16606,5 +16606,301 @@
    }
   ],
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "category": "Calgary Origins",
+  "series": "Calgary Insight Origins",
+  "title": "The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue",
+  "topic_used": "Forest Lawn, east Calgary, 1883-2018: 17 Ave SE began as an 1883 section line; Calgary town 1884, city 1894, area outside the limits until 1961; subdivisions 1906-1912 (Albert Park, evidently named for owner Albert J. Smyth; Forest Lawn named by owner C.T. Gilbert, reportedly for the Los Angeles cemetery); Hubalta named 1910 as the Grand Trunk Pacific townsite, line 1913, passenger trains 1914, later a CN station, service into the early 1950s; 1911 Chestermere Calgary Suburban Railway: trolley poles and ties, never built, evidently the source of the investor-trick myth; boom ended 1913, WWI stalled growth, unincorporated hamlets (Albert Park, Forest Lawn, Hubalta) in the MD of Shepard; low taxes, little infrastructure; first settler families from Eastern Canada and Eastern Europe (UCalgary); Bow River School 1904; stores after WWI; horse-and-buggy then motor service early 1920s; a family from India 1930; Depression relief; 1934 two villages; 1935 Village of Forest Lawn under provincial control (official administrator); 1946 elected council of three; 1952 town; 17 Ave part of Highway #1 and main street; annual parade from 1953; 1956 Highway 1 moved north (Trans-Canada), 17 Ave became 1A; street numbers aligned 1956; town power company (BRZ); town police speed patrols 1957; first traffic light at 36 St SE 1959; 1958 city-status application never acted on; 1960 Calgary's first mosque in the former St. Luke's Anglican Church, 3027 17 Ave SE, outside the city limits; Calgary population 114,000 (1950) to 241,675 (1961) (Foran); annexed Dec 30, 1961; about 12,000 people (BRZ); last mayor Harry Akkerman handed the key to Calgary Mayor Harry Hays (BRZ); Forest Lawn Bus Service 1961, then Calgary Transit; first home for newcomers; more diverse after 1967; immigrants from around the world by the 1990s; BRZ new name International Avenue 1993; first International Avenue Parade and Festival Sept 1993; MAX Purple from Nov 19, 2018 on a centre transitway; 'townies' (CBC).",
+  "changed_from_calendar": "Calendar 'Ep 7: A Frontier Christmas: the origins of Calgary's Christmas traditions' replaced by Forest Lawn (the town that became International Avenue): the owner's Dec 8 rule 0(b) / PLAYBOOK 0d rule 1 (Origins must be a place/neighbourhood/landmark story, not an event or process story) and 7b no-repeat/fits-the-day (a Christmas-traditions film would lean on Heritage Park, today's flagship, Fort Calgary, the Dec 17 flagship, and the Dec 25 Christmas-lights flagship; Ep 8 next week is also a holiday-tradition episode). Forest Lawn is a sibling of 'Bowness was a town' (48,856 FB) with a 'this was all of it'-style map hook; it supersedes the Dec 15 PM fun fact on Forest Lawn, which was blocked by audit and never posted.",
+  "central_figure": "Forest Lawn, east of Calgary, was a village from 1934/35 and a town from 1952 (City of Calgary ARP) until Calgary annexed it on Dec 30, 1961 (BRZ history); Calgary's first mosque opened there in 1960 in the former St. Luke's Anglican Church (City ARP)",
+  "sources": [
+   "https://amp.cbc.ca/news/canada/calgary/international-avenue-calgary-eyeopener-1.5148335",
+   "https://arts.ucalgary.ca/calgary-institute-humanities/events-and-community/calgary-atlas-project/forest-lawn-foodways",
+   "https://data.calgary.ca/d/surr-xmvs",
+   "https://en.wikipedia.org/wiki/Forest_Lawn,_Calgary",
+   "https://mycalgary.com/city/historic-calgary/heritage-stories-repurposing-calgarys-historic-places-of-faith",
+   "https://newsroom.calgary.ca/three-new-max-transit-lines-to-open-for-service/",
+   "https://www.aupress.ca/app/uploads/120152_99Z_Foran_2009-Expansive_Discources.pdf",
+   "https://www.calgary.ca/content/dam/www/engage/documents/18-00228199-international-avenue-arp-v-drive-oct-25.pdf",
+   "https://www.calgary.ca/engage/Documents/17AveSE/DRAFT-SE17%20ARP.pdf",
+   "https://www.cbc.ca/lite/story/1.4908826",
+   "https://www.creb.com/News/CREBNow/2014/October/a_city_founded/",
+   "https://www.intlave17se.ca/community-history"
+  ],
+  "package": "packages/2026-12-23-ORIGINS-forest-lawn.md",
+  "production": "production/2026-12-23-ORIGINS/",
+  "identity": "Storyteller lead (painted parallax prairie and the 17 Avenue main street through its eras: survey line, staked lots, palms (name twist), Hubalta station and train, trolley poles and ties with a fading ghost streetcar (the myth), hamlets, school, buggy, village office, 1950s town with police car, parade, traffic light and street-sign flip, former church/mosque, key handover silhouettes, 1960s transit, today's International Avenue with banners and MAX Purple lanes) + Data Explainer counters and a to-scale population bar chart + Civic Analyst document cards and real Calgary maps (Forest Lawn and Albert Park/Radisson Heights outlines, 17 Avenue SE, villages split/merge, 1956 highway move, 1961 annexation sweep); library: MUS-001 documentary bed + timeline/counter/highlight graphics; synthesised effects",
+  "link": "https://calgaryinsight.ca/communities/forest-lawn/?utm_source=<platform>&utm_medium=social&utm_campaign=origins-forest-lawn-part-<n>",
+  "link_check": "HTTP 200 by curl on Dec 22, 2026 (title 'Forest Lawn, Calgary: population, 311 requests and crime | Calgary Insight'); WebFetch of calgaryinsight.ca was refused in this run (PROVENANCE_REQUIRED)",
+  "facebook_part": {
+   "part": 1,
+   "why": "'This part of Calgary was once its own town': a Calgary place people know (Forest Lawn, International Avenue) + one surprise said in one plain sentence over the lit map at frame 0, the 0b.2b formula and a sibling of 'Bowness was a town' (48,856 on Facebook); Parts 2, 3 and 4 go to Instagram and YouTube only (0d rule 4)"
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 61,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-23-ORIGINS.md",
+   "rounds_detail": [
+    "R1 NOT APPROVED: 2 FAIL (relief wording, 1967 wording), 9 UNSUPPORTED (dead BRZ URL, data portal), 12 flags",
+    "R2 NOT APPROVED: all claims PASS; 3 reel-order flags (Parts 2-4)",
+    "R3 APPROVED: 61/61 PASS, advisory notes only"
+   ]
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.985,
+   "lines": 66,
+   "check_lines_note": "4 film lines and the CTA line flagged only for digit formatting by the listen-back model (1950s, 1990s, 3,027) or because it wrote calgaryinsight.ca; every name heard right (Smyth, Gilbert, Hubalta, Shepard as Shepherd, Akkerman as Ackerman, Hays as Hayes: homophones; Chestermere, Anglican, mosque, MAX Purple, CBC); pauses closed by the flow check in 18 lines",
+   "lexicon_added": []
+  },
+  "length_s": 487.9,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "Lots on the Open Prairie",
+    "t": "0:00"
+   },
+   {
+    "n": 2,
+    "title": "A Village of Its Own",
+    "t": "2:13"
+   },
+   {
+    "n": 3,
+    "title": "Main Street, Forest Lawn",
+    "t": "4:03"
+   },
+   {
+    "n": 4,
+    "title": "From Town to International Avenue",
+    "t": "5:46"
+   }
+  ],
+  "video_path": "social-media/social/calgary-origins-forest-lawn/forest-lawn-film.mp4, forest-lawn-part1..4.mp4 (+ thumbnails)",
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "no 0s; item 8 = 1: faint sign ghost behind the Part 3 question backing; vertical hook map lower third plain dark map",
+    "stills fixes: full-bleed sidewalk foreground on vertical streets, enlarged vertical streets, hook map re-centred/brightened, church hook dimmed, mosque pin label moved, Townies bench moved, church question backing darkened",
+    "film -14.4 LUFS; parts -14.4 to -14.5 LUFS; film 75.6 MB (1150 kbps), parts 26-28 MB"
+   ]
+  },
+  "website": "not added: this run's task forbids touching main/the website (playbook section 8 website step skipped)",
+  "status": "done",
+  "blocked_reason": null,
+  "posted": [
+   {
+    "metricool_id": 481337368,
+    "uuid": "-4816713107692109222",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4816713107692109222",
+    "providers": [
+     "youtube-video"
+    ],
+    "file": "forest-lawn-film.mp4",
+    "publish_at": "2026-12-23T09:30",
+    "status": "scheduled",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-thumb-yt.jpg"
+   }
+  ],
+  "pending_link": [
+   {
+    "part": 1,
+    "file": "forest-lawn-part1.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part1.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part1-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL",
+      "own_post": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Forest Lawn Calgary Was Once Its Own Town | Part 1 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Forest Lawn",
+       "Forest Lawn Calgary",
+       "International Avenue",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "This part of Calgary was once its own town.\nCalgary Insight Origins, Part 1 of 4: Forest Lawn began as lots on the open prairie, and its name was reportedly borrowed from a cemetery in Los Angeles.\nDid you know Forest Lawn was once its own town? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Ever been to Forest Lawn? It was once its own town.\nCalgary Insight Origins, Part 1 of 4: Forest Lawn began as lots on the open prairie, and its name was reportedly borrowed from a cemetery in Los Angeles.\nDid you know Forest Lawn was once its own town? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #ForestLawn #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #ForestLawn #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=facebook&utm_medium=social&utm_campaign=origins-forest-lawn-part-one",
+    "first_comment_instagram": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=instagram&utm_medium=social&utm_campaign=origins-forest-lawn-part-one",
+    "first_comment_youtube": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=youtube&utm_medium=social&utm_campaign=origins-forest-lawn-part-one",
+    "post_at": "2026-12-23T10:00",
+    "link_to": 481337368,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 63.4,
+    "status": "pending_link",
+    "facebook_note": "Facebook: this is the episode's ONE Reel (PLAYBOOK 0d rule 4): 'This part of Calgary was once its own town' is a Calgary place people know (Forest Lawn / International Avenue) + one surprise in one plain sentence over the lit map (0b.2b, sibling of 'Bowness was a town'). Own Metricool post, provider facebook only, same caption with '▶ Full film on our YouTube channel: Calgary Insight' (no URL); firstCommentText = '▶ Full film: https://youtu.be/<id>' then first_comment."
+   },
+   {
+    "part": 2,
+    "file": "forest-lawn-part2.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part2.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part2-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Forest Lawn Calgary Was Run by the Province | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Forest Lawn",
+       "Forest Lawn Calgary",
+       "International Avenue",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "For years, this part of Calgary was run by a provincial administrator, not an elected council.\nCalgary Insight Origins, Part 2 of 4: cheap living drew families to the hamlets east of Calgary. In the Depression the province made them villages, and later the village elected its own council.\nWould you have moved out here for cheaper living? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Ever been to Forest Lawn? For years it was run by a provincial administrator, not an elected council.\nCalgary Insight Origins, Part 2 of 4: cheap living drew families to the hamlets east of Calgary. In the Depression the province made them villages, and later the village elected its own council.\nWould you have moved out here for cheaper living? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #ForestLawn #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #ForestLawn #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=facebook&utm_medium=social&utm_campaign=origins-forest-lawn-part-two",
+    "first_comment_instagram": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=instagram&utm_medium=social&utm_campaign=origins-forest-lawn-part-two",
+    "first_comment_youtube": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=youtube&utm_medium=social&utm_campaign=origins-forest-lawn-part-two",
+    "post_at": "2026-12-24T10:00",
+    "link_to": 481337368,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 65.2,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 3,
+    "file": "forest-lawn-part3.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part3.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part3-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Calgary's First Mosque Was in Forest Lawn | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Forest Lawn",
+       "Forest Lawn Calgary",
+       "International Avenue",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Calgary's first mosque opened in an old church, in a town that wasn't part of Calgary yet.\nCalgary Insight Origins, Part 3 of 4: the Town of Forest Lawn had its own main street, its own police and its own first traffic light, on what is now International Avenue.\nDid you know Calgary's first mosque was in Forest Lawn? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Walked International Avenue? Calgary's first mosque opened there, in an old church, before Forest Lawn was part of Calgary.\nCalgary Insight Origins, Part 3 of 4: the Town of Forest Lawn had its own main street, its own police and its own first traffic light, on what is now International Avenue.\nDid you know Calgary's first mosque was in Forest Lawn? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #ForestLawn #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #ForestLawn #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=facebook&utm_medium=social&utm_campaign=origins-forest-lawn-part-three",
+    "first_comment_instagram": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=instagram&utm_medium=social&utm_campaign=origins-forest-lawn-part-three",
+    "first_comment_youtube": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=youtube&utm_medium=social&utm_campaign=origins-forest-lawn-part-three",
+    "post_at": "2026-12-25T10:00",
+    "link_to": 481337368,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 61.2,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 4,
+    "file": "forest-lawn-part4.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part4.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-part4-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Forest Lawn Calgary Had Its Own Mayor | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Forest Lawn",
+       "Forest Lawn Calgary",
+       "International Avenue",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "This part of Calgary once had its own mayor.\nCalgary Insight Origins, Part 4 of 4: Calgary annexed the Town of Forest Lawn, the area's business association says its last mayor handed over the key, and its old main street became International Avenue.\nHave you been to International Avenue? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Next time you're on International Avenue: this was once a town with its own mayor.\nCalgary Insight Origins, Part 4 of 4: Calgary annexed the Town of Forest Lawn, the area's business association says its last mayor handed over the key, and its old main street became International Avenue.\nHave you been to International Avenue? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #ForestLawn #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yycnow #ForestLawn #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=facebook&utm_medium=social&utm_campaign=origins-forest-lawn-part-four",
+    "first_comment_instagram": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=instagram&utm_medium=social&utm_campaign=origins-forest-lawn-part-four",
+    "first_comment_youtube": "🔗 See Forest Lawn today: https://calgaryinsight.ca/communities/forest-lawn/?utm_source=youtube&utm_medium=social&utm_campaign=origins-forest-lawn-part-four",
+    "post_at": "2026-12-26T10:00",
+    "link_to": 481337368,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
+    "length_s": 60.0,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   }
+  ]
  }
 ]
