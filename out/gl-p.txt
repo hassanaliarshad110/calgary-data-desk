@@ -1,0 +1,16 @@
+17.2 families https://calgaryinsight.ca/?view=families Families and schools
+29.1 help https://calgaryinsight.ca/?view=help Find help near me | What do you need? | More help lines
+40.7 invest https://calgaryinsight.ca/?view=invest Invest in Calgary | Where Calgary needs more business | The biggest gaps | Kinds of business with the most room | Where new businesses are opening | Communities with the most gaps
+52.5 capmkt https://calgaryinsight.ca/?view=capmkt Calgary Capital Markets | Calgary's public companies | Calgary companies by industry | Calgary companies by size
+64.4 issues https://calgaryinsight.ca/?view=issues Open issues | Track a request | Open requests in each ward | How quickly departments close requests
+76.2 citynews https://calgaryinsight.ca/?view=citynews Calgary News | Calgary News | Transit and roads | Environment and weather | Alberta and Canada | Earlier
+88.0 fedbudget https://calgaryinsight.ca/?view=fedbudget Federal Budget 2026 | Budget 2026: Masters of our destiny | Deficit path | Two lines the budget is judged on | Where the money comes from | Where it goes
+99.9 budget https://calgaryinsight.ca/?view=budget City budget | 2027–2030 budget, approved by Council on December 10, 2026 | Operating budget by department, 2026 | Capital budget by department, 2026 | Year by year | Where the money comes from, 2026
+111.8 compare https://calgaryinsight.ca/?view=compare Compare wards | Side by side | Homes within 400 m of a playground (any community) | Map of wards
+123.6 infra https://calgaryinsight.ca/?view=infra Infrastructure condition | Where roads and pipes are wearing out | Ward by ward | Ageing water mains, by ward | Road and pothole requests, by ward | Wearing out, and complaints rising
+135.5 cameras https://calgaryinsight.ca/?view=cameras Traffic cameras
+147.3 scientist https://calgaryinsight.ca/?view=scientist Data Scientist | Calgary in figures | Topics for today | Your own analysis | Your reports
+159.4 reports https://calgaryinsight.ca/?view=reports City of Calgary at a glance | Latest study | Calgary map | Ranked by open requests per 1,000 residents | 311 requests each month | Newest 311 reports
+172.4 visit/explore/
+182.1 visit/mountains/
+192.8 visit/
