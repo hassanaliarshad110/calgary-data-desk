@@ -1,0 +1,9 @@
+11.3 p-bi-tall 3600
+18.0 p-bi-decision-tall 3000
+24.6 p-bi-cases-tall 3000
+31.1 p-bi-simulator-tall 1573
+37.7 p-bi-actual-tall 3000
+43.5 p-pay-tall 2208
+43.5 pay [-15,15,1,-2.5496]
+51.8 p-pol-tall 2600
+51.8 pol [0,40,1,19.3133674214755]

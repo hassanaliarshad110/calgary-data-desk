@@ -1,0 +1,11 @@
+stampede 4.7 booted
+stampede 25.7 init
+stampede 38.6 queue 6
+stampede 49.3 queue 6
+stampede 58.0 queue 0
+stampede 65.4 queue 0
+stampede 77.1 settled
+stampede 109.7 frame 0 / 51
+stampede 262.8 frame 20 / 51
+stampede 421.5 frame 40 / 51
+stampede 506.1 done

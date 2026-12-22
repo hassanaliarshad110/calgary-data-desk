@@ -1,0 +1,9 @@
+14.0 p-livemap-tall 2600
+26.3 p-cameras-tall 2600
+39.4 p-growth-tall 2600
+52.0 p-compare-tall 2600
+64.7 p-videos-tall 2600
+77.2 p-visit-tall 2600
+90.1 p-dashboard-tall 2600
+102.8 p-safety-tall 2600
+115.3 p-infra-tall 2600

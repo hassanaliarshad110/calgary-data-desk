@@ -1,0 +1,14 @@
+6.2 p-studies-tall 2400
+11.9 p-studies_alberta-electoral-map-tall 2400
+17.5 p-studies_growth-or-spending-tall 2400
+23.2 p-studies_what-calgarians-pay-tall 2400
+28.8 p-studies_calgary-police-tall 2400
+34.5 p-studies_calgary-sewers-tall 2400
+40.1 p-studies_who-calgarys-311-hears-tall 2400
+45.8 p-communities-tall 2400
+51.3 p-wards-tall 1597
+57.0 p-wards_7-tall 2400
+62.7 p-visit_explore-tall 1703
+68.5 p-visit_mountains-tall 2400
+74.3 p-visit_stampede-tall 2400
+80.0 p-visit_river-tall 2400
