@@ -31,7 +31,7 @@ const SH = require('./shots.js')[id]; const FPS = 30;
   for (let i = 0; i < (SH.settle || 26); i++) { await step(3, SH.settleDt || 0.02); await p.waitForTimeout(1200); if (i % 6 === 5) log('queue', await p.evaluate(() => window.game && game.tiles ? game.tiles.queue.length : -1)); }
   if (SH.nohud) await p.evaluate(() => { document.querySelector('#hud').style.visibility = 'hidden'; });
   if (SH.ready) { await p.evaluate(SH.ready); await step(2); }
-  const N = Math.round(SH.dur * FPS), run = `(${SH.frame ? SH.frame.toString() : '() => {}'})`;
+  SH.dur = 2.5; const N = Math.round(SH.dur * FPS), run = `(${SH.frame ? SH.frame.toString() : '() => {}'})`;
   const D = 'frames-' + id; fs.mkdirSync(D, { recursive: true }); const stills = [0, Math.floor(N / 2), N - 1]; let t1 = Date.now();
   if (mode === 'stills') { for (const t of [0, 0.5, 1]) { await p.evaluate(`${run}(${t * SH.dur}, ${t})`); await step(t ? 12 : 3); await shot(`out/gs-${id}-${t * 10}.jpg`, 80); } log('ms per frame', await p.evaluate(async () => { const a = Date.now(); for (let i = 0; i < 5; i++) await window.__step(1 / 30); return (Date.now() - a) / 5; })); }
   else {
