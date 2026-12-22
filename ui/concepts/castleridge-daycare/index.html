@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Castleridge Daycare · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for Castleridge Daycare, a licensed daycare for children 12 months to 6 years at 55 Castleridge Blvd NE, Calgary. Prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Castleridge Daycare · unofficial website concept">
+<meta property="og:description" content="A design concept by Calgary Insight. Not the official Castleridge Daycare website.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23302F5B'/%3E%3Cpath d='M14 34 L32 18 L50 34' fill='none' stroke='%23F2648F' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='42' r='6' fill='%23FFD36E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF7F2; --surface:#FFFFFF; --blush:#FDE7EE; --mint:#DDF1EC; --sun:#FFF1CC; --lilac:#ECEBF7;
+  --ink:#1D1C38; --navy:#302F5B; --navy2:#424180; --muted:#5A5A72; --faint:#7D7D92; --line:#ECE4DA;
+  --pink:#E2457A; --pink2:#F2648F; --teal:#1E7A6C; --gold:#E7A928;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.heading-1{font-size:3.75rem;line-height:1;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:3rem;line-height:1;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:2.25rem;line-height:2.5rem;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:1.875rem;line-height:2.25rem;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:1.5rem;line-height:2rem;font-weight:600}
+.heading-6{font-size:1.25rem;line-height:1.75rem;font-weight:600}
+.title-1{font-size:1.25rem;line-height:1.75rem;font-weight:500}
+.title-2{font-size:1.125rem;line-height:1.75rem;font-weight:500}
+.title-3{font-size:1rem;line-height:1.5rem;font-weight:500}
+.title-4{font-size:.875rem;line-height:1.25rem;font-weight:500}
+.body-1{font-size:1rem;line-height:1.5rem;font-weight:600}
+.body-3{font-size:1rem;line-height:1.5rem;font-weight:400}
+.body-5{font-size:.875rem;line-height:1.25rem;font-weight:500}
+.body-6{font-size:.875rem;line-height:1.25rem;font-weight:400}
+.button-md{font-size:1rem;line-height:1.5rem;font-weight:600}
+.button-sm{font-size:.875rem;line-height:1.25rem;font-weight:600}
+.caption-3{font-size:.75rem;line-height:1rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.caption-4{font-size:.75rem;line-height:1rem;font-weight:500}
+.caption-5{font-size:.75rem;line-height:1rem;font-weight:400}
+.muted{color:var(--muted)} .faint{color:var(--faint)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--pink)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:9999px;background:currentColor}
+.skip{position:absolute;left:16px;top:-64px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:48px}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--navy);color:#fff;text-align:center;padding:8px 16px}
+.concept strong{font-weight:600;color:#FFD36E}
+
+/* nav */
+.nav{position:sticky;top:44px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0;pointer-events:none}
+.nav-inner{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;background:rgba(255,255,255,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(48,47,91,.08);border-radius:9999px;box-shadow:0 8px 32px rgba(48,47,91,.08)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.mark{width:32px;height:32px;flex:none}
+.brand-name{font-weight:600;font-size:1rem;line-height:1.5rem;color:var(--navy)}
+.links{display:flex;gap:4px;list-style:none}
+.links a{display:block;padding:8px 12px;border-radius:9999px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.links a:hover{background:var(--lilac);color:var(--navy)}
+.links a[aria-current="true"]{color:var(--navy);background:var(--lilac)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:9999px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--pink);color:#fff}
+.btn-primary:hover{background:#C93468;transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--navy);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--navy);transform:translateY(-2px)}
+.btn-lg{padding:12px 24px}
+.btn svg{width:20px;height:20px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:9999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;width:16px;height:2px;border-radius:2px;background:var(--navy);transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(251,247,242,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:160px 24px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;color:var(--navy);padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:transform .5s var(--ease),opacity .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+.panel .btn{margin-top:24px;border-bottom:0;color:#fff}
+
+/* hero */
+.hero{padding:64px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.grad{background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{max-width:680px;margin:24px 0}
+.hero .sub{max-width:680px;font-size:1.125rem;line-height:1.75rem;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:32px;color:var(--muted)}
+.proof .seal{width:40px;height:40px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none;color:var(--teal)}
+.proof .seal svg{width:24px;height:24px}
+
+/* hero card */
+.today{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:24px;box-shadow:0 24px 64px rgba(48,47,91,.10)}
+.today-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.status{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:9999px;background:var(--mint);color:var(--teal)}
+.status.closed{background:var(--blush);color:var(--pink)}
+.status i{width:8px;height:8px;border-radius:9999px;background:currentColor;display:block}
+.timeline{list-style:none;display:flex;flex-direction:column;gap:8px}
+.timeline li{display:grid;grid-template-columns:80px 1fr;gap:12px;align-items:center;padding:12px;border-radius:16px;background:var(--bg);transition:background-color .3s var(--ease)}
+.timeline li.now{background:var(--sun)}
+.timeline time{font-variant-numeric:tabular-nums;color:var(--navy);font-weight:600;font-size:.875rem;line-height:1.25rem}
+.timeline .what{display:flex;align-items:center;gap:8px}
+.timeline .ic{width:32px;height:32px;border-radius:8px;background:var(--surface);display:grid;place-items:center;flex:none;color:var(--navy)}
+.timeline .ic svg{width:20px;height:20px}
+.today-foot{margin-top:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+
+/* facts strip */
+.facts{padding:0 0 96px}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px}
+.fact b{display:block;font-size:1.875rem;line-height:2.25rem;font-weight:600;color:var(--navy);letter-spacing:-0.01em}
+.fact span{display:block;margin-top:8px}
+
+/* programs */
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{margin:16px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(48,47,91,.08)}
+.card .icn{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;color:var(--navy)}
+.card .icn svg{width:24px;height:24px}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.card li{display:flex;gap:8px;align-items:flex-start}
+.card li svg{width:20px;height:20px;flex:none;color:var(--teal);margin-top:2px}
+.rooms{margin-top:16px;background:var(--navy);color:#fff;border-radius:32px;padding:48px;display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+.rooms p{color:#D6D5EE}
+.steps-rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.room{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.room .n{width:32px;height:32px;border-radius:9999px;display:grid;place-items:center;font-weight:600;font-size:.875rem;color:var(--navy)}
+.rooms .note{color:#B9B8DA}
+
+/* fees */
+.fees{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fee-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.checker{background:var(--bg);border:1px solid var(--line);border-radius:32px;padding:32px}
+.seg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:9999px;padding:4px;margin:16px 0 24px}
+.seg button{font:inherit;border:0;background:transparent;border-radius:9999px;padding:8px 12px;cursor:pointer;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.seg button:hover:not([aria-pressed="true"]){background:var(--lilac)}
+.result{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;min-height:184px}
+.price{font-size:3rem;line-height:1;font-weight:600;color:var(--navy);letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+.price small{font-size:1rem;line-height:1.5rem;font-weight:500;color:var(--muted);letter-spacing:0}
+.fee-list{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.fee-list li{display:flex;gap:12px}
+.fee-list .dot{width:32px;height:32px;border-radius:12px;background:var(--blush);color:var(--pink);display:grid;place-items:center;flex:none}
+.fee-list .dot svg{width:20px;height:20px}
+.src{margin-top:16px}
+.src a{color:var(--navy)}
+
+/* day */
+.day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.moment{border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px;min-height:240px}
+.moment .icn{width:48px;height:48px;border-radius:16px;background:rgba(255,255,255,.7);display:grid;place-items:center;color:var(--navy)}
+.moment .icn svg{width:24px;height:24px}
+
+/* tagline */
+.tagline{padding:128px 0}
+.tagline p{max-width:880px;margin:0 auto;text-align:center;color:var(--navy)}
+.tagline .w{color:rgba(48,47,91,.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--navy)}
+.tagline .w.pk.on{color:var(--pink)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.step .num{width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:600}
+.step .btn{align-self:flex-start;margin-top:auto}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panelc{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:32px}
+.hours{width:100%;border-collapse:collapse;margin-top:16px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--navy);font-weight:600}
+.hours tr.today-row td{color:var(--pink)}
+.hours tr:last-child td{border-bottom:0}
+.mapcard{background:var(--mint);border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden}
+.mapart{border-radius:24px;background:var(--surface);height:208px;position:relative;overflow:hidden}
+.contact-list{list-style:none;display:flex;flex-direction:column;gap:12px}
+.contact-list a{display:flex;gap:12px;align-items:center;text-decoration:none;padding:12px;border-radius:16px;background:rgba(255,255,255,.7);transition:background-color .3s var(--ease)}
+.contact-list a:hover{background:#fff}
+.contact-list svg{width:20px;height:20px;color:var(--navy);flex:none}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:8px;transition:border-color .3s var(--ease)}
+details[open]{border-color:#D9CCE0}
+summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:24px;height:24px;flex:none;position:relative}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:5px;top:11px;width:14px;height:2px;border-radius:2px;background:var(--navy);transition:transform .5s var(--ease)}
+summary .pm::after{transform:rotate(90deg)}
+details[open] summary .pm::after{transform:rotate(0)}
+details .a{padding:0 24px 24px;color:var(--muted)}
+details .a a{color:var(--navy)}
+
+/* final cta */
+.final{background:var(--pink);color:#fff;border-radius:40px;padding:64px;text-align:center}
+.final h2{max-width:680px;margin:0 auto 16px}
+.final p{max-width:560px;margin:0 auto;color:#FFE3EC}
+.final .cta-row{justify-content:center}
+.final .btn-primary{background:#fff;color:var(--pink)}
+.final .btn-primary:hover{background:var(--sun)}
+.final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.final .btn-ghost:hover{border-color:#fff}
+
+footer{padding:64px 0 48px}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+.foot a{color:var(--navy)}
+.foot-links{display:flex;gap:16px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{transform:none;transition:opacity .3s linear}
+  .btn,.card,.panel a{transition:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:1024px){
+  .links{display:none}
+  .menu-btn{display:block}
+  .nav-inner{gap:12px}
+  .hero-grid,.fee-grid,.rooms,.visit{grid-template-columns:1fr}
+  .facts-grid,.day-grid{grid-template-columns:1fr 1fr}
+  .cards,.steps{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .concept{padding:8px 12px}
+  .nav{top:60px}
+  html{scroll-padding-top:144px}
+  .heading-1{font-size:2.25rem;line-height:2.5rem}
+  .heading-2{font-size:1.875rem;line-height:2.25rem}
+  .heading-3{font-size:1.5rem;line-height:2rem}
+  .hero{padding:48px 0 64px}
+  .hero .sub{font-size:1rem;line-height:1.5rem}
+  section{padding:64px 0}
+  .tagline{padding:80px 0}
+  .facts{padding:0 0 64px}
+  .facts-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .fact{padding:16px}
+  .fact b{font-size:1.5rem;line-height:2rem}
+  .day-grid{grid-template-columns:1fr}
+  .moment{min-height:0}
+  .rooms{padding:32px 24px;border-radius:24px}
+  .steps-rooms{grid-template-columns:1fr 1fr}
+  .checker,.panelc,.mapcard{padding:24px;border-radius:24px}
+  .final{padding:48px 24px;border-radius:32px}
+  .price{font-size:2.25rem;line-height:2.5rem}
+  .nav-cta .lbl{display:none}
+  .today{padding:16px;border-radius:24px}
+  .timeline li{grid-template-columns:72px 1fr;padding:8px 12px}
+  .cta-row .btn{flex:1 1 100%}
+  .seg button{padding:8px 4px}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept caption-5" role="note"><strong>Unofficial design concept by Hassan Ali · Calgary Insight.</strong> Not the official Castleridge Daycare website.</div>
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Castleridge Daycare concept, back to top">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#302F5B"/><path d="M14 34 L32 18 L50 34" fill="none" stroke="#F2648F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="42" r="6" fill="#FFD36E"/></svg>
+      <span class="brand-name">Castleridge Daycare</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="links title-4">
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#fees">Fees</a></li>
+        <li><a href="#day">Our day</a></li>
+        <li><a href="#enrol">Enrol</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary button-sm nav-cta" href="tel:+14036679969" aria-label="Call Castleridge Daycare at 403 667 9969">
+      <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M159.4 145.6a8 8 0 0 1 7.6-.7l47.2 21.1a8 8 0 0 1 4.8 8.3A48.3 48.3 0 0 1 171 216 135 135 0 0 1 40 85a48.3 48.3 0 0 1 41.7-48 8 8 0 0 1 8.3 4.8l21.1 47.2a8 8 0 0 1-.7 7.6L89 121.9a8 8 0 0 0-.5 7.9c8.1 16.5 25.2 33.4 41.8 41.5a8 8 0 0 0 7.9-.6Z"/></svg>
+      <span class="lbl">(403) 667 9969</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="panel heading-5" id="panel" aria-hidden="true">
+  <a href="#programs">Programs</a>
+  <a href="#fees">Fees</a>
+  <a href="#day">Our day</a>
+  <a href="#enrol">Enrol</a>
+  <a href="#visit">Visit</a>
+  <a href="#faq">FAQ</a>
+  <a class="btn btn-primary btn-lg button-md" href="tel:+14036679969">Call to book a tour</a>
+</div>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="eyebrow caption-3">Licensed daycare · Castleridge, NE Calgary</span>
+      <h1 class="heading-1"><span class="grad">Daycare that grows<br>with your child.</span></h1>
+      <p class="sub">Licensed care for children 12&nbsp;months to 6&nbsp;years in Castleridge Plaza, full time or part time, with three meals a day included. Open weekdays from 6:30&nbsp;AM to 6&nbsp;PM, so drop off fits a working day.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14036679969">
+          <svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M159.4 145.6a8 8 0 0 1 7.6-.7l47.2 21.1a8 8 0 0 1 4.8 8.3A48.3 48.3 0 0 1 171 216 135 135 0 0 1 40 85a48.3 48.3 0 0 1 41.7-48 8 8 0 0 1 8.3 4.8l21.1 47.2a8 8 0 0 1-.7 7.6L89 121.9a8 8 0 0 0-.5 7.9c8.1 16.5 25.2 33.4 41.8 41.5a8 8 0 0 0 7.9-.6Z"/></svg>
+          Call to book a tour
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="#fees">See what you would pay</a>
+      </div>
+      <div class="proof body-6">
+        <span class="seal"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M40 114.7V56a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8v58.7c0 84-71.3 111.8-85.5 116.5a7.5 7.5 0 0 1-5 0C111.3 226.5 40 198.7 40 114.7Z"/><path fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="m88 136 24 24 56-56"/></svg></span>
+        <span>Licensed by the Government of Alberta for up to 60 children, and part of Castleridge since January 2020.</span>
+      </div>
+    </div>
+
+    <aside class="today rv" aria-label="A weekday at Castleridge Daycare">
+      <div class="today-head">
+        <div>
+          <div class="caption-3 faint">A weekday here</div>
+          <div class="heading-6" id="todayName">Weekdays</div>
+        </div>
+        <span class="status caption-4" id="status"><i></i><span id="statusText">Open 6:30 AM to 6 PM</span></span>
+      </div>
+      <ol class="timeline">
+        <li data-from="390" data-to="540"><time>6:30 AM</time><span class="what body-5"><span class="ic"><svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="48" fill="none" stroke="currentColor" stroke-width="16"/><path d="M128 32v16M128 208v16M60 60l12 12M184 184l12 12M32 128h16M208 128h16M60 196l12-12M184 72l12-12" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg></span>Doors open, drop off and morning meal</span></li>
+        <li data-from="540" data-to="690"><time>Morning</time><span class="what body-5"><span class="ic"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="40" y="40" width="72" height="72" rx="12" fill="none" stroke="currentColor" stroke-width="16"/><rect x="144" y="40" width="72" height="72" rx="36" fill="none" stroke="currentColor" stroke-width="16"/><path d="M76 144l36 64H40Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><rect x="144" y="144" width="72" height="72" rx="12" fill="none" stroke="currentColor" stroke-width="16"/></svg></span>Play, crafts and activity stations</span></li>
+        <li data-from="690" data-to="810"><time>Midday</time><span class="what body-5"><span class="ic"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M72 32v72a24 24 0 0 0 48 0V32M96 32v192M184 224V32c-24 8-40 40-40 88h40" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Lunch, then a quiet rest</span></li>
+        <li data-from="810" data-to="960"><time>Afternoon</time><span class="what body-5"><span class="ic"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128 216c-48 0-88-32-88-80 0-40 32-72 88-104 56 32 88 64 88 104 0 48-40 80-88 80Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><path d="M128 216V104" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg></span>Outdoor play and afternoon meal</span></li>
+        <li data-from="960" data-to="1080"><time>6:00 PM</time><span class="what body-5"><span class="ic"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M40 216h176M64 216V112l64-56 64 56v104" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 216v-56h40v56" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/></svg></span>Pick up by closing time</span></li>
+      </ol>
+      <div class="today-foot">
+        <span class="caption-5 faint">Order of the day is a guide. Ask the centre for its daily schedule.</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap facts-grid">
+    <div class="fact rv"><b>12 mo to 6</b><span class="body-6 muted">Ages cared for, infants to school starters</span></div>
+    <div class="fact rv"><b>4</b><span class="body-6 muted">Home rooms, grouped by age and development</span></div>
+    <div class="fact rv"><b>3 meals</b><span class="body-6 muted">Morning, lunch and afternoon, included in fees</span></div>
+    <div class="fact rv"><b>6:30 AM</b><span class="body-6 muted">Doors open Monday to Friday, until 6 PM</span></div>
+  </div>
+</div>
+
+<section id="programs" aria-labelledby="programs-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow caption-3">Programs</span>
+      <h2 class="heading-2" id="programs-h">Full days, short weeks, and help with the paperwork</h2>
+      <p class="body-3 muted">Pick the care that fits your week. Every plan includes meals and the full day of activities.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <span class="icn" style="background:var(--blush)"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="40" y="40" width="176" height="176" rx="12" fill="none" stroke="currentColor" stroke-width="16"/><path d="M176 24v32M80 24v32M40 88h176M88 128h16M120 128h16M152 128h16M88 168h16M120 168h16M152 168h16" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg></span>
+        <h3 class="heading-6">Full time care</h3>
+        <p class="body-6 muted">Five days a week of complete, all round care for your child.</p>
+        <ul class="body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Morning, lunch and afternoon meals</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>All activities, games and crafts</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Certified, licensed childcare staff</li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <span class="icn" style="background:var(--sun)"><svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="88" fill="none" stroke="currentColor" stroke-width="16"/><path d="M128 72v56h56" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3 class="heading-6">Part time and drop in</h3>
+        <p class="body-6 muted">Flexible part time or drop in care that works around your schedule.</p>
+        <ul class="body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Meals included on the days you attend</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Same home room and caregivers</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Ask which days are open now</li>
+        </ul>
+      </article>
+      <article class="card rv">
+        <span class="icn" style="background:var(--mint)"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><path d="M152 32v56h56M96 136h64M96 168h64" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3 class="heading-6">Help with fees and forms</h3>
+        <p class="body-6 muted">Not sure what you qualify for? The team can walk you through Alberta's childcare fee rules and the registration forms.</p>
+        <ul class="body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Fully licensed program in Alberta</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Fee checker further down this page</li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>Registration and medication forms ready</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="rooms rv">
+      <div>
+        <span class="caption-3" style="color:#FFD36E">Home rooms</span>
+        <h3 class="heading-4" style="margin:12px 0">Four home rooms, one step at a time</h3>
+        <p class="body-3">Children of a similar age and stage share a home room, so they play and learn with peers. As your child grows, they move up to the next room, set up for what comes next.</p>
+      </div>
+      <div>
+        <div class="steps-rooms">
+          <div class="room"><span class="n" style="background:#FDE7EE">1</span><span class="title-4">Youngest</span><span class="caption-5 note">From 12 months</span></div>
+          <div class="room"><span class="n" style="background:#FFF1CC">2</span><span class="title-4">Toddlers</span><span class="caption-5 note">Growing steps</span></div>
+          <div class="room"><span class="n" style="background:#DDF1EC">3</span><span class="title-4">Preschool</span><span class="caption-5 note">Bigger play</span></div>
+          <div class="room"><span class="n" style="background:#ECEBF7">4</span><span class="title-4">Oldest</span><span class="caption-5 note">Up to 6 years</span></div>
+        </div>
+        <p class="caption-5 note" style="margin-top:12px">Room names here are placeholders. The centre sets each room's exact ages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fees" class="fees" aria-labelledby="fees-h">
+  <div class="wrap fee-grid">
+    <div class="rv">
+      <span class="eyebrow caption-3">Fees in Alberta</span>
+      <h2 class="heading-2" id="fees-h" style="margin:16px 0">Know your monthly fee before you call</h2>
+      <p class="body-3 muted">Alberta changed how daycare fees work. The income tested Child Care Subsidy ended for infants to kindergarten age on March 31, 2025. Licensed daycares that receive provincial affordability funding now charge families a flat parent fee instead.</p>
+      <ul class="fee-list">
+        <li><span class="dot"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b class="body-1">One flat fee, set by the province.</b><br><span class="body-6 muted">The same monthly amount at every funded program, whatever your income.</span></span></li>
+        <li><span class="dot"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b class="body-1">Based on hours per month.</b><br><span class="body-6 muted">100 hours or more is full time. 50 to 99 hours is part time.</span></span></li>
+        <li><span class="dot"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="m40 136 56 56L216 72" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b class="body-1">Meals stay included.</b><br><span class="body-6 muted">Morning, lunch and afternoon meals are part of every Castleridge plan.</span></span></li>
+      </ul>
+      <p class="caption-5 faint src">Source: Government of Alberta, <a href="https://www.alberta.ca/childcare-fees" rel="noopener">Childcare fees</a>. Fee amounts are the province's published flat parent fee, shown for illustration. Confirm your fee and eligibility with the centre.</p>
+    </div>
+
+    <div class="checker rv" aria-labelledby="checker-h">
+      <h3 class="heading-5" id="checker-h">Fee checker</h3>
+      <p class="body-6 muted">How many hours a month will your child attend?</p>
+      <div class="seg button-sm" role="group" aria-label="Hours per month">
+        <button type="button" data-band="full" aria-pressed="true">100+ hours</button>
+        <button type="button" data-band="part" aria-pressed="false">50 to 99</button>
+        <button type="button" data-band="low" aria-pressed="false">Under 50</button>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="caption-3 faint" id="rLabel">Full time</div>
+        <div class="price" id="rPrice">$326.25 <small>a month</small></div>
+        <p class="body-6 muted" id="rText" style="margin-top:12px">Alberta's flat parent fee for full time care, for children up to kindergarten age at a program that receives affordability funding. A full weekday schedule at Castleridge lands here.</p>
+      </div>
+      <div class="cta-row" style="margin-top:24px">
+        <a class="btn btn-primary button-md" href="tel:+14036679969">Call to confirm your fee</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="day" aria-labelledby="day-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow caption-3">Our day</span>
+      <h2 class="heading-2" id="day-h">Play first, because that is how children learn</h2>
+      <p class="body-3 muted">Castleridge Daycare believes play is an essential part of how children develop. Bright classrooms, toys, crafts and activity stations support social, emotional, language, literacy, thinking, creative and physical skills.</p>
+    </div>
+    <div class="day-grid">
+      <article class="moment rv" style="background:var(--blush)">
+        <span class="icn"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="40" y="40" width="72" height="72" rx="12" fill="none" stroke="currentColor" stroke-width="16"/><rect x="144" y="40" width="72" height="72" rx="36" fill="none" stroke="currentColor" stroke-width="16"/><path d="M76 144l36 64H40Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><rect x="144" y="144" width="72" height="72" rx="12" fill="none" stroke="currentColor" stroke-width="16"/></svg></span>
+        <h3 class="heading-6">Activity stations</h3>
+        <p class="body-6 muted">Interactive toys, crafts and stations where children discover and practise new skills.</p>
+      </article>
+      <article class="moment rv" style="background:var(--sun)">
+        <span class="icn"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M72 32v72a24 24 0 0 0 48 0V32M96 32v192M184 224V32c-24 8-40 40-40 88h40" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3 class="heading-6">Three meals a day</h3>
+        <p class="body-6 muted">Menus use organic produce where possible, no artificial sweeteners, and recipes from many food heritages.</p>
+      </article>
+      <article class="moment rv" style="background:var(--mint)">
+        <span class="icn"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128 216c-48 0-88-32-88-80 0-40 32-72 88-104 56 32 88 64 88 104 0 48-40 80-88 80Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><path d="M128 216V104" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg></span>
+        <h3 class="heading-6">Outdoor play</h3>
+        <p class="body-6 muted">A big, safe outdoor play area so every day has time to run, climb and explore.</p>
+      </article>
+      <article class="moment rv" style="background:var(--lilac)">
+        <span class="icn"><svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="88" cy="96" r="32" fill="none" stroke="currentColor" stroke-width="16"/><circle cx="176" cy="104" r="24" fill="none" stroke="currentColor" stroke-width="16"/><path d="M32 200c8-32 32-48 56-48s48 16 56 48M144 192c6-20 18-32 32-32 20 0 36 16 40 40" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg></span>
+        <h3 class="heading-6">Families involved</h3>
+        <p class="body-6 muted">Strong links between children, staff and parents are part of the program, from the first tour onward.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="What Castleridge Daycare offers">
+  <div class="wrap">
+    <p class="heading-2" id="tagline">Room to play, three meals a day, and a home room that <span class="pk">grows</span> with <span class="pk">your</span> <span class="pk">child.</span></p>
+  </div>
+</section>
+
+<section id="enrol" aria-labelledby="enrol-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow caption-3">Enrol</span>
+      <h2 class="heading-2" id="enrol-h">From first call to first day in three steps</h2>
+    </div>
+    <div class="steps">
+      <article class="step rv">
+        <span class="num">1</span>
+        <h3 class="heading-6">Call or email</h3>
+        <p class="body-6 muted">Tell the team your child's age and the days you need. Ask about current openings.</p>
+        <a class="btn btn-ghost button-sm" href="tel:+14036679969">(403) 667 9969</a>
+      </article>
+      <article class="step rv">
+        <span class="num">2</span>
+        <h3 class="heading-6">Visit for a meet and greet</h3>
+        <p class="body-6 muted">Tour the rooms, see the outdoor play area and meet the caregivers. Visitors are welcome to come and have a tour.</p>
+        <a class="btn btn-ghost button-sm" href="#visit">Hours and directions</a>
+      </article>
+      <article class="step rv">
+        <span class="num">3</span>
+        <h3 class="heading-6">Complete the forms</h3>
+        <p class="body-6 muted">Fill in the child registration form, plus the medication record if your child needs one, and bring them in.</p>
+        <a class="btn btn-ghost button-sm" href="https://www.castleridgedaycare.ca/wp-content/uploads/2020/02/Child-Registration.pdf" rel="noopener">Registration form (PDF)</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="visit" aria-labelledby="visit-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow caption-3">Visit</span>
+      <h2 class="heading-2" id="visit-h">In Castleridge Plaza, with parking saved for you</h2>
+      <p class="body-3 muted">Find us in the middle of Castleridge Plaza. Look for the sign on top and the daycare parking reserved for families.</p>
+    </div>
+    <div class="visit">
+      <div class="panelc rv">
+        <h3 class="heading-5">Hours</h3>
+        <table class="hours body-5" aria-label="Opening hours">
+          <tbody id="hoursBody">
+            <tr data-d="1"><td>Monday</td><td>6:30 AM to 6 PM</td></tr>
+            <tr data-d="2"><td>Tuesday</td><td>6:30 AM to 6 PM</td></tr>
+            <tr data-d="3"><td>Wednesday</td><td>6:30 AM to 6 PM</td></tr>
+            <tr data-d="4"><td>Thursday</td><td>6:30 AM to 6 PM</td></tr>
+            <tr data-d="5"><td>Friday</td><td>6:30 AM to 6 PM</td></tr>
+            <tr data-d="6"><td>Saturday and Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="caption-5 faint" style="margin-top:16px">Holiday hours may differ. Call ahead around statutory holidays.</p>
+      </div>
+      <div class="mapcard rv">
+        <div class="mapart" aria-hidden="true">
+          <svg viewBox="0 0 520 208" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+            <rect width="520" height="208" fill="#F5F1EA"/>
+            <path d="M0 150 H520" stroke="#fff" stroke-width="18"/>
+            <path d="M120 0 V208" stroke="#fff" stroke-width="14"/>
+            <path d="M400 0 C380 70 420 140 400 208" stroke="#fff" stroke-width="14" fill="none"/>
+            <rect x="170" y="40" width="190" height="86" rx="12" fill="#ECE4DA"/>
+            <rect x="186" y="54" width="48" height="24" rx="6" fill="#DDD3C6"/><rect x="242" y="54" width="48" height="24" rx="6" fill="#DDD3C6"/><rect x="298" y="54" width="48" height="24" rx="6" fill="#DDD3C6"/>
+            <path d="M24 40 h64 v64 h-64z" fill="#DDF1EC"/>
+            <text x="176" y="118" font-family="Manrope, sans-serif" font-size="12" fill="#7D7D92">Castleridge Plaza</text>
+            <text x="8" y="170" font-family="Manrope, sans-serif" font-size="12" fill="#7D7D92">Castleridge Blvd NE</text>
+            <g transform="translate(266 20)"><path d="M0 0c-14 0-24 10-24 24 0 18 24 40 24 40s24-22 24-40C24 10 14 0 0 0Z" fill="#E2457A"/><circle cx="0" cy="24" r="8" fill="#fff"/></g>
+          </svg>
+        </div>
+        <ul class="contact-list body-5">
+          <li><a href="https://www.google.com/maps/search/?api=1&query=55+Castleridge+Blvd+NE+%2388+Calgary+AB" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M128 232s80-56 80-128a80 80 0 0 0-160 0c0 72 80 128 80 128Z" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/><circle cx="128" cy="104" r="28" fill="none" stroke="currentColor" stroke-width="16"/></svg>#88, 55 Castleridge Blvd NE, Calgary</a></li>
+          <li><a href="tel:+14036679969"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M159.4 145.6a8 8 0 0 1 7.6-.7l47.2 21.1a8 8 0 0 1 4.8 8.3A48.3 48.3 0 0 1 171 216 135 135 0 0 1 40 85a48.3 48.3 0 0 1 41.7-48 8 8 0 0 1 8.3 4.8l21.1 47.2a8 8 0 0 1-.7 7.6L89 121.9a8 8 0 0 0-.5 7.9c8.1 16.5 25.2 33.4 41.8 41.5a8 8 0 0 0 7.9-.6Z"/></svg>(403) 667 9969</a></li>
+          <li><a href="mailto:admin@castleridgedaycare.ca"><svg viewBox="0 0 256 256" aria-hidden="true"><rect x="32" y="56" width="192" height="144" rx="8" fill="none" stroke="currentColor" stroke-width="16"/><path d="m32 64 96 80 96-80" fill="none" stroke="currentColor" stroke-width="16" stroke-linejoin="round"/></svg>admin@castleridgedaycare.ca</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv" style="margin-left:auto;margin-right:auto;text-align:center">
+      <span class="eyebrow caption-3">FAQ</span>
+      <h2 class="heading-2" id="faq-h" style="margin-top:16px">Questions parents ask first</h2>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary class="title-2">What ages do you care for?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Children from 12 months to 6 years of age, in four home rooms grouped by age and development.</div></details>
+      <details class="rv"><summary class="title-2">What are your hours?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Monday to Friday, 6:30 AM to 6 PM. We are closed on weekends.</div></details>
+      <details class="rv"><summary class="title-2">Is Castleridge Daycare licensed?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Yes. It is a facility based day care licensed by the Government of Alberta, listed in the province's child care data for up to 60 children.</div></details>
+      <details class="rv"><summary class="title-2">How much does it cost?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">At licensed programs that receive Alberta affordability funding, families of children up to kindergarten age pay the province's flat parent fee: $326.25 a month for full time care (100 hours or more) and $230 a month for part time care (50 to 99 hours). Call the centre to confirm the fee for your child. Details are on <a href="https://www.alberta.ca/childcare-fees" rel="noopener">alberta.ca</a>.</div></details>
+      <details class="rv"><summary class="title-2">Can I still apply for the Child Care Subsidy?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">For infants to kindergarten age, Alberta ended the Child Care Subsidy Program on March 31, 2025 and moved to the flat parent fee above. The subsidy still applies to some families with children in kindergarten to Grade 6 who use out of school care. Ask the team if you are unsure.</div></details>
+      <details class="rv"><summary class="title-2">Are meals included?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Yes. Every plan includes morning, lunch and afternoon meals. Menus use organic produce where possible and no artificial sweeteners.</div></details>
+      <details class="rv"><summary class="title-2">Do you offer part time or drop in care?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Yes, flexible part time and drop in care are available. Call to check which days are open.</div></details>
+      <details class="rv"><summary class="title-2">How do I register?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">Call or email to book a tour, visit for a meet and greet, then complete the <a href="https://www.castleridgedaycare.ca/wp-content/uploads/2020/02/Child-Registration.pdf" rel="noopener">child registration form</a> and, if needed, the <a href="https://www.castleridgedaycare.ca/wp-content/uploads/2020/02/Medication-Record.pdf" rel="noopener">medication record</a>.</div></details>
+      <details class="rv"><summary class="title-2">Where do I park?<span class="pm" aria-hidden="true"></span></summary><div class="a body-3">The daycare is in the middle of Castleridge Plaza at 55 Castleridge Blvd NE, unit 88. Look for the sign on top and the parking reserved for daycare families.</div></details>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Book a tour" style="padding-top:0">
+  <div class="wrap">
+    <div class="final rv">
+      <h2 class="heading-2">Come and see the rooms for yourself</h2>
+      <p class="body-3">Book a tour, ask about openings for your child's age, and leave with the registration form in hand.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14036679969">Call to book a tour</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:admin@castleridgedaycare.ca?subject=Tour%20request">Email the centre</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div style="max-width:560px">
+      <a class="brand" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#302F5B"/><path d="M14 34 L32 18 L50 34" fill="none" stroke="#F2648F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="42" r="6" fill="#FFD36E"/></svg><span class="brand-name">Castleridge Daycare</span></a>
+      <p class="caption-5 faint" style="margin-top:16px">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official Castleridge Daycare website. Facts come from the centre's public pages, the Government of Alberta's child care data and <a href="https://www.alberta.ca/childcare-fees" rel="noopener">alberta.ca</a>. The mark shown is a concept mark, not the centre's logo, and no photos of the centre are used. The official site is <a href="https://www.castleridgedaycare.ca/" rel="noopener">castleridgedaycare.ca</a>.</p>
+    </div>
+    <div class="foot-links caption-4">
+      <a href="#programs">Programs</a><a href="#fees">Fees</a><a href="#enrol">Enrol</a><a href="#visit">Visit</a><a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.querySelector('.menu-btn'), panel=document.getElementById('panel');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function setMenu(open){
+    document.body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',open?'false':'true');
+    var links=panel.querySelectorAll('a');
+    for(var i=0;i<links.length;i++){links[i].style.transitionDelay=open&&!reduce?Math.min(i*60,400)+'ms':'0ms';}
+  }
+  btn.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'));});
+  panel.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+  // reveal
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else els.forEach(function(el){el.classList.add('in');});
+
+  // tagline words
+  var tg=document.getElementById('tagline');
+  var parts=[];
+  tg.childNodes.forEach(function(n){
+    if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(function(t){if(t.trim())parts.push({t:t,pk:false});else if(t)parts.push({sp:t});});}
+    else parts.push({t:n.textContent,pk:true});
+  });
+  tg.innerHTML='';
+  parts.forEach(function(p){
+    if(p.sp){tg.appendChild(document.createTextNode(' '));return;}
+    var s=document.createElement('span');s.className='w'+(p.pk?' pk':'');s.textContent=p.t;tg.appendChild(s);
+  });
+  var words=tg.querySelectorAll('.w');
+  if(reduce){words.forEach(function(w){w.classList.add('on');});}
+  else{
+    var ticking=false;
+    function upd(){
+      ticking=false;
+      var line=window.innerHeight*0.72;
+      words.forEach(function(w,i){var r=w.getBoundingClientRect();if(r.top+ (i%6)*4 < line)w.classList.add('on');});
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});
+    upd();
+  }
+
+  // live status in Calgary time
+  try{
+    var fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Edmonton',weekday:'long',hour:'numeric',minute:'numeric',hour12:false});
+    var parts2=fmt.formatToParts(new Date()), wd='',h=0,m=0;
+    parts2.forEach(function(p){if(p.type==='weekday')wd=p.value;if(p.type==='hour')h=+p.value%24;if(p.type==='minute')m=+p.value;});
+    var mins=h*60+m, days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], di=days.indexOf(wd);
+    var weekday=di>=1&&di<=5, open=weekday&&mins>=390&&mins<1080;
+    document.getElementById('todayName').textContent=weekday?('Today, '+wd):wd;
+    var st=document.getElementById('status'), stt=document.getElementById('statusText');
+    if(open){stt.textContent='Open now until 6 PM';}
+    else{st.classList.add('closed');stt.textContent=weekday&&mins<390?'Opens at 6:30 AM':(di===5||di===6?'Opens Monday 6:30 AM':(di===0?'Opens Monday 6:30 AM':'Opens tomorrow 6:30 AM'));}
+    if(open){document.querySelectorAll('.timeline li').forEach(function(li){if(mins>=+li.dataset.from&&mins<+li.dataset.to)li.classList.add('now');});}
+    var row=document.querySelector('#hoursBody tr[data-d="'+(di===0?6:di)+'"]'); if(row)row.classList.add('today-row');
+  }catch(e){}
+
+  // fee checker
+  var data={
+    full:['Full time','$326.25','Alberta\u2019s flat parent fee for full time care, for children up to kindergarten age at a program that receives affordability funding. A full weekday schedule at Castleridge lands here.'],
+    part:['Part time','$230','Alberta\u2019s flat parent fee for part time care, 50 to 99 hours a month, for children up to kindergarten age at a program that receives affordability funding.'],
+    low:['Under 50 hours','Ask us','Care under 50 hours a month is not eligible for the flat parent fee. Call the centre for its drop in rate.']
+  };
+  var seg=document.querySelectorAll('.seg button');
+  seg.forEach(function(b){b.addEventListener('click',function(){
+    seg.forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');
+    var d=data[b.dataset.band];
+    document.getElementById('rLabel').textContent=d[0];
+    document.getElementById('rPrice').innerHTML=d[1]+(b.dataset.band==='low'?'':' <small>a month</small>');
+    document.getElementById('rText').textContent=d[2];
+  });});
+
+  // nav current
+  var secs=['programs','fees','day','enrol','visit','faq'].map(function(id){return document.getElementById(id);});
+  var navLinks=document.querySelectorAll('.links a');
+  if('IntersectionObserver' in window){
+    var nio=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){navLinks.forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+x.target.id?'true':'false');});}});},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){if(s)nio.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
