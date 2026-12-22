@@ -1,0 +1,21 @@
+19.6 booted
+49.6 TimeoutError: page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#btn-start')
+
+node:internal/process/promises:391
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+    at shot (/home/runner/work/calgary-data-desk/calgary-data-desk/probe/capture/explore.js:11:31)
+    at /home/runner/work/calgary-data-desk/calgary-data-desk/probe/capture/explore.js:31:110 {
+  name: 'TimeoutError'
+}
+
+Node.js v20.20.2
