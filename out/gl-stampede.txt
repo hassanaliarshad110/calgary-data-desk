@@ -1,0 +1,8 @@
+stampede 3.5 booted
+stampede 30.1 init
+stampede 111.1 queue 6
+stampede 235.5 queue 0
+stampede 290.0 frame 0 / 51
+stampede 431.6 frame 20 / 51
+stampede 567.7 frame 40 / 51
+FATAL Error: spawnSync ffmpeg ENOENT

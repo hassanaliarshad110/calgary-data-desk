@@ -1,0 +1,8 @@
+heli 6.2 booted
+heli 29.0 init
+heli 171.8 queue 6
+heli 361.8 queue 0
+heli 456.8 frame 0 / 51
+heli 673.5 frame 20 / 51
+heli 893.0 frame 40 / 51
+FATAL Error: spawnSync ffmpeg ENOENT

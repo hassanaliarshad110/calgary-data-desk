@@ -1,0 +1,8 @@
+tower 4.1 booted
+tower 25.8 init
+tower 145.6 queue 6
+tower 340.5 queue 0
+tower 428.3 frame 0 / 51
+tower 655.3 frame 20 / 51
+tower 874.3 frame 40 / 51
+FATAL Error: spawnSync ffmpeg ENOENT
