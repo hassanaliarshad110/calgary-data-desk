@@ -1,12 +1,12 @@
-name: Site check 53
-# Read only: opens the public game in a browser and saves pictures of it to fetched-53. Nothing is built or published; no secrets.
-on: {push: {branches: [site-check-53]}}
+name: Site check 54
+# Read only: opens the public game in a browser and saves pictures of it to fetched-54. Nothing is built or published; no secrets.
+on: {push: {branches: [site-check-54]}}
 permissions: {contents: write}
 jobs:
   shots:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy: {fail-fast: false, matrix: {id: [skyline, night, walkpeace, ctrain, drive, heli]}}
+    strategy: {fail-fast: false, matrix: {id: [heli, night, tower, stampede, drive, skyline]}}
     steps:
       - uses: actions/checkout@v4
         with: {path: probe}
@@ -32,11 +32,11 @@ jobs:
       - run: |
           AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
           cd result
-          git init -q -b fetched-53 .
+          git init -q -b fetched-54 .
           git config user.name "Hassan Ali"
           git config user.email hassanaliarshad110@users.noreply.github.com
           git config http.https://github.com/.extraheader "$AUTH"
           git remote add origin https://github.com/${{ github.repository }}
           git add -f out
-          git commit -qm "Pictures of the live game (check 53)"
-          git push -q -f origin fetched-53
+          git commit -qm "Pictures of the live game (check 54)"
+          git push -q -f origin fetched-54

@@ -5,9 +5,9 @@ const SH = require('./shots.js')[id]; const FPS = 30;
 (async () => {
   const T0 = Date.now(), log = (...a) => console.log(id, ((Date.now() - T0) / 1000).toFixed(1), ...a);
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--mute-audio', '--autoplay-policy=no-user-gesture-required'] });
-  const ctx = await b.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
+  const ctx = await b.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
   await ctx.addInitScript(() => {
-    try { localStorage.setItem('yyc-settings', JSON.stringify({ v: 2, q: 'high', radius: 3, shadows: true, glow: true })); localStorage.setItem('yyc-char', 'jean'); } catch (e) { }
+    try { localStorage.setItem('yyc-settings', JSON.stringify({ v: 2, q: 'high', radius: 3, shadows: true, glow: true })); localStorage.setItem('yyc-char', 'jean'); localStorage.setItem('yyc-mp-name', 'Neighbour'); localStorage.setItem('yyc-halloween', '0'); } catch (e) { }
     window.WebSocket = class { constructor() { setTimeout(() => this.onclose && this.onclose({}), 50); } send() { } close() { } addEventListener() { } };
     const rAF = window.requestAnimationFrame.bind(window), pn = performance.now.bind(performance);
     let q = [], manual = false, vt = 0;
@@ -28,10 +28,10 @@ const SH = require('./shots.js')[id]; const FPS = 30;
     await p.evaluate(() => { const s = document.createElement('style'); s.textContent = '#toast{display:none!important}'; document.head.appendChild(s); });
   }
   await p.evaluate(SH.init); await step(4); log('init');
-  for (let i = 0; i < (SH.settle || 26); i++) { await step(3, SH.settleDt || 0.02); await p.waitForTimeout(1200); if (i % 6 === 5) log('queue', await p.evaluate(() => window.game && game.tiles ? game.tiles.queue.length : -1)); }
+  for (let i = 0; i < (SH.settle || 13); i++) { await step(3, SH.settleDt || 0.02); await p.waitForTimeout(1200); if (i % 6 === 5) log('queue', await p.evaluate(() => window.game && game.tiles ? game.tiles.queue.length : -1)); }
   if (SH.nohud) await p.evaluate(() => { document.querySelector('#hud').style.visibility = 'hidden'; });
   if (SH.ready) { await p.evaluate(SH.ready); await step(2); }
-  SH.dur = 2.5; const N = Math.round(SH.dur * FPS), run = `(${SH.frame ? SH.frame.toString() : '() => {}'})`;
+  SH.dur = 1.7; const N = Math.round(SH.dur * FPS), run = `(${SH.frame ? SH.frame.toString() : '() => {}'})`;
   const D = 'frames-' + id; fs.mkdirSync(D, { recursive: true }); const stills = [0, Math.floor(N / 2), N - 1]; let t1 = Date.now();
   if (mode === 'stills') { for (const t of [0, 0.5, 1]) { await p.evaluate(`${run}(${t * SH.dur}, ${t})`); await step(t ? 12 : 3); await shot(`out/gs-${id}-${t * 10}.jpg`, 80); } log('ms per frame', await p.evaluate(async () => { const a = Date.now(); for (let i = 0; i < 5; i++) await window.__step(1 / 30); return (Date.now() - a) / 5; })); }
   else {
