@@ -16476,5 +16476,34 @@
   ],
   "publish_at": "2026-12-22T11:00",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 22 (nothing rare so far, 10:41 check)",
+  "status": "none",
+  "checked_at": "2026-12-22 10:41 Calgary (16:41 UTC); data fetched via studio-probe 3a25cfc (tts.py restored 060694b)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (06Z-16Z): high -8.8 C (max_air_temp_pst1hr 07Z/08Z hours ~-8.9), low -12.1 C (16Z), falling; ECCC forecast high -8, low -14 tonight. Dec 22 history 1926-2025 (100 years): coldest highs -28.4 (1996), -22.9 (2022), -21.1 (1964), -20.8 (1983), -20.0 (1933); coldest lows -32.7 (1996), -31.6 (2022), -27.6 (1983), -27.2 (1971), -26.7 (1933, 1945); warmest highs 12.8 (1963, 1928), 12.5 (2005). Not near any top/bottom 5.",
+   "snow": "No new snow after local midnight (METAR 06Z /S05/ belongs to Dec 21; since then drifting/blowing snow only, SWOB 12Z 6-h precip 0.1 mm). Dec 22 snow record 15.2 cm (2020), not in play.",
+   "chinook": false,
+   "gust": "peak 38.2 km/h (07Z), far below 80",
+   "alerts": "api.weather.gc.ca weather-alerts for Calgary bbox: 0 features; citypage ab-52 warnings: none",
+   "traffic": "13 incidents by 10:02 local; same-time rank 22 of last 365 days; full-day median 21.5, top 1% about 58+, max 110",
+   "news": "WebSearch Dec 22: no Calgary record, closure, outage or AQHI story for today found"
+  },
+  "note_dec21_final": "ECCC daily data now lists Dec 21, 2026 Total Snow 37.6 cm at YYC (station 50430), above the 'more than 30 cm by 6 p.m. (preliminary)' posted Dec 21; consistent with what was published. Not a new moment (no repeats).",
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds; no watching item; later checks (16:41, 19:41) look again",
+  "evidence": "production/2026-12-22-MOMENT-watch/check-1041/ (an.py, tr.py one level up; full 1926-2025 CSVs left on studio-probe-out moment1041)",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261222/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
