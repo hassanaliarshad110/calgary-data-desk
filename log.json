@@ -16377,5 +16377,104 @@
   "timing_note": "20:45 = first time 60+ minutes from 17:30 (YouTube film), 18:30 (fun fact) and 19:45 (Right Now). Figures waited for the 6 p.m. synoptic report.",
   "site": "agent.py published fact added (main 145b8bc); no video card (PLAYBOOK section 9 / Hassan Nov 25)",
   "notes": "The 17:10 fetch block on studio-probe was not restored by this run before the PM fun-fact narration pushed; that run restored tts.py itself (a5517fd). Later fetch restored (363effb)."
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1909: City Hall's architect let go before it was finished",
+  "topic_used": "Edmonton Daily Bulletin, Wed Dec 22, 1909, p. 2, 'Calgary Dispenses With Dodd / Will Again Submit Money Bylaw to Finish City Hall' (Calgary, Dec. 21): council 'last night voted to dispense with the services of Architect Dodd'; 'A bylaw will be submitted to the ratepayers authorizing more debentures to finish the building.' Background (City of Calgary, Wikipedia): cost overruns, the contractor walked off the job, April 1909 money bylaw voted down; opened June 26, 1911 at about $300,000, about double the budget. Today beat: National Historic Site (1984), still the mayor's office.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta., daily), 5 P.M. Edition",
+  "page": 2,
+  "year": 1909,
+  "issue_date": "1909-12-22",
+  "archive_id": "EDH_1909122201",
+  "scan_shown": "real page-image crops only: p. 2 running head (date) and the article (heading, subhead, text). The page's 'Victims of London Fire' and 'Verdict Against Dr. Cook' items never shown.",
+  "central_figure": "about double the first budget ($300,000 final cost)",
+  "sources": [
+   "https://archive.org/details/EDH_1909122201",
+   "https://archive.org/metadata/EDH_1909122201",
+   "https://archive.org/download/EDH_1909122201/page/n1.jpg",
+   "https://www.calgary.ca/arts-culture/heritage-sites/city-hall-architect.html",
+   "https://www.calgary.ca/arts-culture/heritage-sites/city-hall-construction.html",
+   "https://en.wikipedia.org/wiki/Calgary_City_Hall",
+   "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=12",
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=7562",
+   "https://calgaryinsight.ca/visit/downtown/"
+  ],
+  "package": "packages/2026-12-22-HISTORY-1909-city-hall-architect.md",
+  "production": "production/2026-12-22-HISTORY-1909-city-hall-architect/",
+  "identity": "storyteller (B&W hook on a drawn sandstone hall in scaffolding, sepia desk with torn clippings and highlighted words, rising cost line, growing budget bars, night map of downtown with the Historic City Hall footprint lit)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 17,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-22-HISTORY.md",
+   "note": "R1 NOT APPROVED (dismissal framed as happening on Dec 22; the vote was Dec 20, reported Dec 22): fixed with an IN THE NEWS kicker and 'reported council's vote'. R2 NOT APPROVED ('news broke' on Dec 22 contradicted by the Dec 21 dispatch): fixed to 'had just let'. R3 APPROVED, 17/17, no must-fix. A third round was used instead of a backup article because both failures were the wording of one claim; every fact passed in all rounds."
+  },
+  "link_check": "https://calgaryinsight.ca/visit/downtown/ opened in this run (200, 'Downtown Calgary: a visitor's guide')",
+  "stories_dropped": [
+   "1902 Edmonton Bulletin: curling with Calgary visitors; a Calgary priest's transfer (thin, person-led)",
+   "1904 Edmonton Bulletin: lumbermen's meeting in Calgary, weather table (no story)",
+   "1905 Edmonton Bulletin p. 1: a Calgary couple died in a fire (excluded, tragedy); 'Dominion fair for 1907' (too close to the Dec 18 fair-vote reel)",
+   "1908 Edmonton Bulletin: Christmas Day road race runner's amateur status; boxing return match (thin sport notes)"
+  ],
+  "backups": [
+   "1908 Edmonton Daily Bulletin: Calgary's Christmas Day road race and the Claresholm runner's affidavit",
+   "1909 Western Globe (Lacombe): Calgary preparing $1,500,000 of debentures for the London market",
+   "1911 Edmonton Daily Bulletin: Kingston hockey players say they will stay in Calgary"
+  ],
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean": 0.992,
+   "lines_checked": 7,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "pauses_closed_note": "line 1, 0.19 s after 'Bulletin' closed to 0.06 s; checked on word timings and waveform, not heard by a person"
+  },
+  "length_s": 39.7,
+  "video_path": "studio-videos/2026-12-22-HISTORY-1909-city-hall-architect/calgary-on-this-day-2026-12-22.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-22-HISTORY-1909-city-hall-architect/calgary-on-this-day-2026-12-22.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-22-HISTORY-1909-city-hall-architect/calgary-on-this-day-2026-12-22-thumb.jpg",
+  "qc": {
+   "stills": "hook_frames.jpg (0, 0.5, 1.0, 1.5 s) and 10 scene stills checked",
+   "final": "final_sheet.jpg checked; full frame on every scene; 39.7 s; -14.1 LUFS; peak -4.9 dBFS; 10.0 MB",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 1,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 480443627,
+    "uuid": "6948956690496506608",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6948956690496506608",
+    "providers": [
+     "instagram (REEL, showReelOnFeed)",
+     "facebook (REEL)"
+    ],
+    "publish_at": "2026-12-22T11:00",
+    "thumbnail": true
+   }
+  ],
+  "publish_at": "2026-12-22T11:00",
+  "status": "scheduled"
  }
 ]

@@ -1,0 +1,197 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    1
+   ],
+   "mean_acc": 0.992
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh nine, Calgary had just let its City Hall architect go.",
+    "said": "On this day in nineteen oh nine, Calgary had just let its City Hall architect go.",
+    "heard": "On this day in 1909, Calgary had just let its City Hall architect go.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.632,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and seventeen years ago today, the Edmonton Bulletin reported council's vote to dispense with Architect Dodd.",
+    "said": "A hundred and seventeen years ago today, the Edmuntn Bulletin reported council's vote to dispense with Architect Dodd.",
+    "heard": "117 years ago today, the Edmonton Bulletin reported councils vote to dispense with architect Dodd.",
+    "acc": 0.944,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 8.083,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "bulletin",
+      "before": "reported",
+      "at": 4.5,
+      "was": 0.19,
+      "words": [
+       [
+        "bulletin",
+        3.68,
+        4.34
+       ],
+       [
+        "reported",
+        4.34,
+        5.12
+       ],
+       [
+        "councils",
+        5.12,
+        5.6
+       ],
+       [
+        "vote",
+        5.6,
+        5.98
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The sandstone hall was still unfinished. Costs had run over, and the builder had walked off the job.",
+    "said": "The sandstone hall was still unfinished. Costs had run over, and the builder had walked off the job.",
+    "heard": "The sandstone hall was still unfinished, costs had run over, and the builder had walked off the job.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.169,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Ratepayers had voted down more money that April. Now council would ask them again.",
+    "said": "Ratepayers had voted down more money that April. Now council would ask them again.",
+    "heard": "Ratepayers had voted down more money that April. Now Council would ask them again.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.039,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "It finally opened in nineteen eleven, at about double the first budget.",
+    "said": "It finally opened in nineteen eleven, at about double the first budget.",
+    "heard": "It finally opened in 1911, at about double the first budget.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.056,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, it's a National Historic Site, and the mayor still works there.",
+    "said": "Today, it's a National Historic Site, and the mayor still works there.",
+    "heard": "Today, it's a National Historic Site, and the Mayor still works there.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.48,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Was it worth double, yes or no?",
+    "said": "Was it worth double, yes or no?",
+    "heard": "Was it worth double, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.517,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
