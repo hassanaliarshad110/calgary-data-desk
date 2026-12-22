@@ -1,0 +1,136 @@
+{
+ "kokoro": {
+  "k1": {
+   "dur": 2.112,
+   "ph": "ˈʊsmˌẽː tˈoː mˈaːmaː ki bˌɪɾjˈaːni hɛː!"
+  },
+  "b1": {
+   "dur": 1.728,
+   "ph": "mɛ̃ nˈiːceː seː pˈʌkər. lˈũnɡaː!"
+  },
+  "k2": {
+   "dur": 2.624,
+   "ph": "maːmˈaːː... mˌeːɾeː pˈɛːɾ mẽː kˈãnʈaː cˈʊbʰ ɡəjˈaːː..."
+  },
+  "q1": {
+   "dur": 1.472,
+   "ph": "bˈaːsɪm! ʋˈʌhã seː hˈʌʈoː!"
+  },
+  "b2": {
+   "dur": 2.325,
+   "ph": "bˈʌs ˈeːk seːkˈʌɳɖ... ˈaː ɡˈʌjaː, ˈaː ɡˈʌjaː!"
+  },
+  "q2": {
+   "dur": 1.024,
+   "ph": "dˈaːl bˈʌc ɡˈʌi!"
+  },
+  "k3": {
+   "dur": 1.963,
+   "ph": "ˈiːɳʈẽː ɡˈɪɾ ɾˌəhi hɛ̃! bˈaːsɪm!"
+  },
+  "q3": {
+   "dur": 1.877,
+   "ph": "pˈʌhəlˌeː bˈaːsɪm... ʈˈɪfɪn bˈaːd mˈẽː!"
+  },
+  "b3": {
+   "dur": 1.536,
+   "ph": "sˈɔɾi, ʌmmˈaːɾ cˈaːcaː!"
+  },
+  "b5": {
+   "dur": 2.005,
+   "ph": "qˈaːsɪm, tˈʊmnˌeː sˌʊpəɾhˈiːɾoː dˈeːkʰaː?"
+  },
+  "ks": {
+   "dur": 2.773,
+   "ph": "dˈaːdaː ˈʌbuː kaː kˈʌmɾˌaː dʰˈʊẽː seː bʰˈʌɾ ɡˈʌjaː!"
+  }
+ },
+ "edge": {
+  "og1": "ok0",
+  "bb1": "ok0",
+  "am1": "ok0",
+  "am2": "ok0",
+  "og2": "ok1",
+  "a2": "ok0",
+  "a4": "ok0",
+  "am3": "ok0",
+  "og4": "ok1",
+  "bb2": "ok0",
+  "og5": "ok0",
+  "am4": "ok0",
+  "bb3": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "og1": {
+   "en": "Oh! Where did this lentil come from on my cap?",
+   "ur": "پرے میری توپی پر یہ دال کہاں سے آئی؟",
+   "hi": "औरे, मेरी तोपी पर ये दाल कहासे आई आई?"
+  },
+  "bb1": {
+   "en": "My Tiffin will come in just 2 minutes.",
+   "ur": "میرا ٹیفن، میری بس دو منت میں آجائے گی",
+   "hi": "मेरा तिफन, मेरी बस दो मिनेत में आजाएगी"
+  },
+  "am1": {
+   "en": "The motor of the house did not stop at all.",
+   "ur": "گھرنی کی موٹر اٹک گئی رسی رکتی ہی نہیں",
+   "hi": "गरनी की मोटर अटगगग, रस्सी रुकती ही नहीं"
+  },
+  "am2": {
+   "en": "Basim is not below the Bunti building.",
+   "ur": "باسم، بونتی امارت کے نیچے نہیں",
+   "hi": "बासिम बूंती इमारत के नीचे नहीं"
+  },
+  "og2": {
+   "en": "Sub tiche hattu, aint gir sakti hai.",
+   "ur": "سب پیچھے ہٹو انٹ گر سکتی ہے",
+   "hi": "सब पीछे हटो इंट गिर सकती है"
+  },
+  "a2": {
+   "en": "Abhi nahi. Pehle baba ka tiffan.",
+   "ur": "ابھی نہیں پہلے بابا کا ٹیفن",
+   "hi": "अभी नहीं, पहले बाभा का टिफन."
+  },
+  "a4": {
+   "en": "Hi, Roomat Roomat, Dikhao Jaldi.",
+   "ur": "ہای رومت رومت دیکھاؤ جلدی",
+   "hi": "है, रूमत, रूमत, दिखाओ जल्दी"
+  },
+  "am3": {
+   "en": "I close the motor.",
+   "ur": "میں موتر بند کرتا ہوں",
+   "hi": "मैं मोटर बंद करता हूँ"
+  },
+  "og4": {
+   "en": "Tiffin mera. Pakar liya.",
+   "ur": "تیفن میرا پکر لیا",
+   "hi": "तिफिन मेरा पखर लिया"
+  },
+  "bb2": {
+   "en": "Mera Tiffan bus aagai",
+   "ur": "میرہ اٹفن بس آگئی",
+   "hi": "मेरा टिफन बस आगेई"
+  },
+  "og5": {
+   "en": "Hazir hai, Baba Ji. Thori daal meri kopi me hai.",
+   "ur": "حاضر ہے بابا جی تھوڑی دال میری کوپی میں ہے",
+   "hi": "हाजर है, बाभाजी. तोरी डाल मेरी कोपी में है."
+  },
+  "am4": {
+   "en": "bunti hui imarat ke niche kabhi mat khale ho. baun ko bula.",
+   "ur": "بنتی ہوئی امارت کے نیچے کبھی مت کھڑے ہو بڑوں کو بلا",
+   "hi": "बुन्ती हुई इमारत के नीचे कभी मत खड़े हो. बुरों को बुला।"
+  },
+  "bb3": {
+   "en": "There was a golden snake, but the hero saved my Tiffin.",
+   "ur": "کوئی سنہرا سپر ہیرو میرا ٹیفن بچا گیا",
+   "hi": "कोई सुनेहरा सपर हीरो मेरा तिफन बचागया"
+  },
+  "n3": {
+   "en": "Children should never stand under the demolished building and call out to adults. If you like the video, then like and subscribe.",
+   "ur": "بچوں بنتی ہوئی امارت کے نیچے کبھی مت کھڑے ہو بڑوں کو بلاعو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो बून्ती हुई इमारत के निचे कभी मत खड़े हो बवावों को बलाओ. वीडियो अच्छी लगी तो लाएक और स्व्स्क्राइब करो."
+  }
+ }
+}

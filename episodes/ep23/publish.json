@@ -1,0 +1,8 @@
+{"episode": 23, "title_roman": "Baba Ka Tiffin", "build": "2.5D (Dec 22 run)",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep23/",
+ "metricool": {"youtube_full": {"when": "2026-12-23 18:30 PKT", "uuid": "-6994875999730972207"}, "instagram_reel": {"when": "2026-12-23 19:35 PKT", "uuid": "2327928477961244155"},
+  "facebook_reel": {"when": "2026-12-23 19:35 PKT", "uuid": "-6842630387970916305"}, "youtube_short": {"when": "2026-12-24 18:30 PKT", "uuid": "-5593368754500384300"},
+  "instagram_short_reel": {"when": "2026-12-24 19:35 PKT", "uuid": "645349888704859654"}, "facebook_short_reel": {"when": "2026-12-24 19:35 PKT", "uuid": "2366013003964891968"}},
+ "youtube_title": "बाबा का टिफ़िन उड़ गया! Tiffin Wala Cartoon | Susuman Ep 23 | Hindi Urdu Cartoon for Kids",
+ "short_title": "बासिम पर ईंटें गिरने लगीं! | Susuman | Hindi Urdu Cartoon #shorts",
+ "notes": "Recurring clips reused from Ep 22 (b4 qs pf jj n2 qp a5 kn q6); new edge lines ASR-checked (tts_src/info.json). Officer Gill (hi-IN-MadhurNeural) and Baba (ur-IN-SalmanNeural) voices as in earlier episodes."}
