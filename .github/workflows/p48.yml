@@ -1,6 +1,6 @@
-name: Site check 54
-# Read only: opens the public game in a browser and saves pictures of it to fetched-54. Nothing is built or published; no secrets.
-on: {push: {branches: [site-check-54]}}
+name: Site check 55
+# Read only: opens the public game in a browser and saves pictures of it to fetched-55. Nothing is built or published; no secrets.
+on: {push: {branches: [site-check-55]}}
 permissions: {contents: write}
 jobs:
   shots:
@@ -12,6 +12,7 @@ jobs:
         with: {path: probe}
       - uses: actions/setup-node@v4
         with: {node-version: '20'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
       - run: npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
       - run: |
           mkdir -p out
@@ -32,11 +33,11 @@ jobs:
       - run: |
           AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
           cd result
-          git init -q -b fetched-54 .
+          git init -q -b fetched-55 .
           git config user.name "Hassan Ali"
           git config user.email hassanaliarshad110@users.noreply.github.com
           git config http.https://github.com/.extraheader "$AUTH"
           git remote add origin https://github.com/${{ github.repository }}
           git add -f out
-          git commit -qm "Pictures of the live game (check 54)"
-          git push -q -f origin fetched-54
+          git commit -qm "Pictures of the live game (check 55)"
+          git push -q -f origin fetched-55
