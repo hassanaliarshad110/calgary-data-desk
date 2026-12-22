@@ -1,0 +1,43 @@
+name: Christmas line voice
+# Free voice lane test: open text-to-speech model on the runner, listened back by an open speech recogniser. Output goes to xmas-voice-1-out.
+on: {push: {branches: [xmas-voice-1]}}
+permissions: {contents: write}
+jobs:
+  say:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {i: [0,1,2]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "setuptools<81" chatterbox-tts faster-whisper soundfile
+      - run: |
+          mkdir -p out
+          python probe/capture/say.py ${{ matrix.i }} 3 8 > out/log-${{ matrix.i }}.txt 2>&1 || true
+          tail -30 out/log-${{ matrix.i }}.txt | cut -c1-300
+      - uses: actions/upload-artifact@v4
+        with: {name: "say-${{ matrix.i }}", path: out, retention-days: 2}
+  push:
+    needs: say
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: probe}
+      - uses: actions/download-artifact@v4
+        with: {path: result/out, merge-multiple: true}
+      - run: |
+          AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
+          cd result
+          git init -q -b xmas-voice-1-out .
+          git config user.name "Hassan Ali"
+          git config user.email hassanaliarshad110@users.noreply.github.com
+          git config http.https://github.com/.extraheader "$AUTH"
+          git remote add origin https://github.com/${{ github.repository }}
+          git add -f out
+          git commit -qm "Christmas line voice"
+          git push -q -f origin xmas-voice-1-out
