@@ -1,0 +1,181 @@
+{
+ "kokoro": [
+  {
+   "id": "k1",
+   "text": "उसमें तो मामा की बिरयानी है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "b1",
+   "text": "मैं नीचे से पकड़ लूँगा!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k2",
+   "text": "मामाऽऽ... मेरे पैर में काँटा चुभ गयाऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "q1",
+   "text": "बासिम! वहाँ से हटो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b2",
+   "text": "बस एक सेकंड... आ गया, आ गया!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "दाल बच गई!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k3",
+   "text": "ईंटें गिर रही हैं! बासिम!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "पहले बासिम... टिफ़िन बाद में!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b3",
+   "text": "सॉरी, अम्मार चाचा!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "b5",
+   "text": "क़ासिम, तुमने सुपरहीरो देखा?",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "ks",
+   "text": "दादा अबू का कमरा धुएँ से भर गया!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "og1",
+   "text": "अरे! मेरी टोपी पर ये दाल कहाँ से आई?",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb1",
+   "text": "میرا ٹفن! میری بس دو منٹ میں آ جائے گی!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "am1",
+   "text": "گھرنی کی موٹر اٹک گئی! رسی رکتی ہی نہیں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "am2",
+   "text": "باسم! بنتی عمارت کے نیچے نہیں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "og2",
+   "text": "सब पीछे हटो! ईंट गिर सकती है!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "a2",
+   "text": "ابھی نہیں! پہلے بابا کا ٹفن!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a4",
+   "text": "ہائے! رو مت، رو مت! دکھاؤ جلدی!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "am3",
+   "text": "میں موٹر بند کرتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "og4",
+   "text": "टिफ़िन मेरा! पकड़ लिया!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb2",
+   "text": "میرا ٹفن؟ بس آ گئی!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "og5",
+   "text": "हाज़िर है, बाबा जी! थोड़ी दाल मेरी टोपी में है!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "am4",
+   "text": "بنتی ہوئی عمارت کے نیچے کبھی مت کھڑے ہو! بڑوں کو بلاؤ!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "bb3",
+   "text": "کوئی سنہرا سپر ہیرو میرا ٹفن بچا گیا!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، بنتی ہوئی عمارت کے نیچے کبھی مت کھڑے ہو، بڑوں کو بلاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
