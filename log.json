@@ -15955,7 +15955,7 @@
   "type": "moment",
   "category": "Same-day moment (watch)",
   "title": "Watching: Dec 21 snowfall, close to the date record (10:41 check)",
-  "status": "watching",
+  "status": "watching-resolved",
   "checked_at": "2026-12-21 10:41 check; data fetched 16:44 UTC",
   "detection": {
    "snow_today_so_far": "About 11 cm at the Calgary airport from midnight to 10:00 local (06Z-16Z), preliminary and derived: SWOB 12Z 6-hour precipitation 3.2 mm water equivalent (about 3 cm; METAR 11Z /S02/) + METAR 16Z remark /S08/ (8 cm since 12Z, whole cm, rounded). Heavy snow (+SN), 1/4 mile visibility at 16Z; still falling. Never quote 11.2 as measured.",
@@ -15979,7 +15979,8 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://www.canada.ca/content/dam/eccc/documents/pdf/weather/manobs/manobs-8e-am3-2026-09-e.pdf",
    "https://ca.news.yahoo.com/today-calgary-waking-winter-wonderland-130010460.html"
-  ]
+  ],
+  "resolved_by": "2026-12-21 MOMENT snowiest-dec21 (done, 16:41 check)"
  },
  {
   "date": "2026-12-21",
@@ -16292,5 +16293,89 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment",
+  "series": "Calgary Moments",
+  "title": "Calgary's snowiest December 21 on record (preliminary): more than 30 cm by 6 p.m.",
+  "slug": "snowiest-dec21",
+  "status": "done",
+  "checked_at": "16:41 check; re-fetched 18:03 and 00Z (6 p.m.) report; pre-post recheck 00:25Z",
+  "topic_used": "Measured snowfall at CYYC Dec 21, 2026: observer /Sss/ remarks 12Z /S03/ + 18Z /S11/ + 00Z /S18/ = 32 cm (whole cm), conservative floor 30.5 cm, stated 'more than 30 cm', midnight to 6 p.m., preliminary; still snowing (+SN 00Z, -SN 00:09Z). Water equivalent 32.2 mm. Record for Dec 21 in ECCC daily records 1926-2025 (99 of 100 years; old record 12.0 cm, 2020) and above every December day 1926-2025 (max 21.6 cm, Dec 5, 1927; 19.1 Dec 1, 1972; 17.0 Dec 9, 1975; 16.3 Dec 30, 1975; 3,073 December days). Pre-1926 note: 21.8 cm on Dec 11, 1889 (also beaten).",
+  "central_figure": "more than 30 cm (preliminary, midnight to 6 p.m.) vs Dec 21 record 12.0 cm (2020) and December-day record 21.6 cm (1927)",
+  "other_checks": {
+   "temperature": "-7.6 to -9.1 C, not rare",
+   "gusts": "none near 80 km/h",
+   "traffic": "39 incidents by 4:09 p.m., same-time rank 4 of 365; not top 1%",
+   "alerts": "ECCC snowfall warning continued (23:27Z: totals 20 to 40 cm, another 2 to 5 cm tonight); the warning itself was the Dec 20 moment"
+  },
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261221/CYYC/",
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261222/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html",
+   "https://data.calgary.ca/resource/35ra-9556.json",
+   "https://www.canada.ca/content/dam/eccc/documents/pdf/weather/manobs/manobs-8e-am3-2026-09-e.pdf"
+  ],
+  "package": "packages/2026-12-21-MOMENT-snowiest-dec21.md",
+  "evidence": "production/2026-12-21-MOMENT-snowiest-dec21/evidence/",
+  "scene": "production/2026-12-21-MOMENT-snowiest-dec21/scene.js",
+  "length_s": 25.8,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-MOMENT-snowiest-dec21/snowiest-december-21.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-21-MOMENT-snowiest-dec21/snowiest-december-21-thumb.jpg",
+  "identity": "data-explainer lead; motion engine; Kokoro af_heart",
+  "narration_qc": {
+   "mean_acc": 0.989,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ]
+  },
+  "loudness_lufs": -14.8,
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5 s, busiest scenes, closer checked; caption/chip overlap and follow-pill/title overlap fixed",
+   "final": "contact sheet checked; 1080x1920, 25.8 s, 8.2 MB",
+   "full_frame": "yes"
+  },
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-21-MOMENT.md"
+  },
+  "posted": [
+   {
+    "metricool_id": 479572525,
+    "uuid": "-1792208513527364442",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1792208513527364442",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-21T20:45:00 America/Edmonton",
+    "thumbnail": "set (accepted)",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 479572686,
+    "uuid": "3635432037933075488",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3635432037933075488",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-22T11:00:00 America/Edmonton",
+    "thumbnail": "set (accepted)",
+    "status": "scheduled"
+   }
+  ],
+  "youtube_deferred": "YouTube already had 4 uploads on Dec 21 (12:30, 15:00, 17:30, 19:45); PLAYBOOK section 0 caps YouTube at 4 a day, so the Short is a separate post on Dec 22 at 11:00",
+  "timing_note": "20:45 = first time 60+ minutes from 17:30 (YouTube film), 18:30 (fun fact) and 19:45 (Right Now). Figures waited for the 6 p.m. synoptic report.",
+  "site": "agent.py published fact added (main 145b8bc); no video card (PLAYBOOK section 9 / Hassan Nov 25)",
+  "notes": "The 17:10 fetch block on studio-probe was not restored by this run before the PM fun-fact narration pushed; that run restored tts.py itself (a5517fd). Later fetch restored (363effb)."
  }
 ]

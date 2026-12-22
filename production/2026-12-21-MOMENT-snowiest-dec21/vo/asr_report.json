@@ -1,0 +1,170 @@
+{
+ "summary": {
+  "v": {
+   "lines": 4,
+   "check": [],
+   "pauses_closed": [
+    0,
+    1
+   ],
+   "mean_acc": 0.989
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "More than thirty centimetres of snow at the Calgary airport today. And it's still coming down.",
+    "said": "More than thirty centimetres of snow at the Calgary airport today. And it's still coming down.",
+    "heard": "more than 30 centimeters of snow at the Calgary airport today, and it's still coming down.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.963,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "snow",
+      "before": "at",
+      "at": 1.74,
+      "was": 0.24,
+      "words": [
+       [
+        "snow",
+        1.32,
+        1.62
+       ],
+       [
+        "at",
+        1.62,
+        2.06
+       ],
+       [
+        "the",
+        2.06,
+        2.18
+       ],
+       [
+        "calgary",
+        2.18,
+        2.5
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "That's already the most snow on any December twenty-first in records back to nineteen twenty-six. The old record was twelve centimetres, in twenty twenty.",
+    "said": "That's already the most snow on any December twenty-first in records back to nineteen twenty-six. The old record was twelve centimetres, in twenty twenty.",
+    "heard": "That's already the most snow on any December 21st in records back to 1926. The old record was 12 centimeters in 2020.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.559,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "twenty",
+      "before": "first",
+      "at": 3.06,
+      "was": 0.27,
+      "words": [
+       [
+        "twenty",
+        2.18,
+        3.22
+       ],
+       [
+        "first",
+        2.18,
+        3.22
+       ],
+       [
+        "in",
+        3.22,
+        3.42
+       ],
+       [
+        "records",
+        3.42,
+        3.72
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It's even more than any single December day in those records. The biggest was twenty-one point six, in nineteen twenty-seven.",
+    "said": "It's even more than any single December day in those records. The biggest was twenty-one point six, in nineteen twenty-seven.",
+    "heard": "It's even more than any single December day in those records. The biggest was 21.6 in 1927.",
+    "acc": 0.955,
+    "mismatches": [
+     "point->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 7.063,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Did you shovel today? Yes or no?",
+    "said": "Did you shovel today? Yes or no?",
+    "heard": "Did you shovel today? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.747,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
