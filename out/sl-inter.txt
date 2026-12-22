@@ -1,0 +1,9 @@
+17.6 find https://calgaryinsight.ca/communities/bowness/
+30.4 ward 1
+36.4 ward 4
+42.4 ward 7
+48.3 ward 8
+54.2 ward 11
+60.1 ward 14
+78.5 pay [-15,15,1,-2.5496]
+84.5 pol [0,40,1,19.3133674214755]

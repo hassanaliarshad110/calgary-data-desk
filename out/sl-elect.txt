@@ -1,0 +1,6 @@
+20.1 Know your leaders 2669 ["Election Data Centre: Calgary","Know your leaders: Calgary"]
+28.3 Know your constituency 1782 ["Election Data Centre: Calgary","Know your constituency: every ward","Council turnout by ward, 2025 (estimate)","How close each council race was"]
+37.0 Election Analytics 2733 ["Election Data Centre: Calgary","Calgary","Calgary's 26 electoral divisions: a field guide for the 2027","Ask the election analyst","The election analyst needs its passcode","Age and sex","Households and work","Most common occupations","Community by community"]
+45.8 Election Battleground 3600 ["Election Data Centre: Calgary","The 2023 votes on three maps","Who reaches 46 first?","Every seat, in order","Adopted map (91 seats, Bill 40): every division","Seat strategy: Calgary-Acadia","The election analyst needs its passcode"]
+54.2 Civic Accountability 1726 ["Election Data Centre: Calgary","Promises, records and results","Promise vs Reality"]
+62.7 Full results 3600 ["Election Data Centre: Calgary","City of Calgary: 2025 general election","Mayor","Mayor, by ward","Councillors, every ward","Public school board trustees (CBE)","Separate school board trustees (CCSD)","Alberta: provincial elections in Calgary","By-election, Calgary-Shaw, 14 Sep 2026","Provincial referendum, 19 Oct 2026","Canada: federal election in Calgary"]
