@@ -1,27 +1,28 @@
-name: Site check 49
-# Read only: opens the public game in a browser and saves pictures of it to fetched-49. Nothing is built or published; no secrets.
-on: {push: {branches: [site-check-49]}}
+name: Voice check 50
+# Free voice lane test: open text-to-speech model on the runner, listened back by an open speech recogniser. Output goes to fetched-50.
+on: {push: {branches: [site-check-50]}}
 permissions: {contents: write}
 jobs:
-  shots:
+  say:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy: {fail-fast: false, matrix: {id: [title, who, lang, skyline, night, bow, tower, peace, cityhall, sadd, stampede, ctrain, walkpeace, walksteph, drive, heli, r311, mission]}}
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}}
     steps:
       - uses: actions/checkout@v4
         with: {path: probe}
-      - uses: actions/setup-node@v4
-        with: {node-version: '20'}
-      - run: npm init -y > /dev/null && npm i playwright@1.48.2 > /dev/null 2>&1 && npx playwright install --with-deps chromium > /dev/null 2>&1
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "setuptools<81" chatterbox-tts faster-whisper soundfile
       - run: |
           mkdir -p out
-          node probe/capture/game.js ${{ matrix.id }} stills > out/gl-${{ matrix.id }}.txt 2>&1 || true
-          cat out/gl-${{ matrix.id }}.txt
-        env: {NODE_PATH: "${{ github.workspace }}/node_modules"}
+          python probe/capture/say.py ${{ matrix.i }} 16 4 > out/log-${{ matrix.i }}.txt 2>&1 || true
+          tail -30 out/log-${{ matrix.i }}.txt | cut -c1-300
       - uses: actions/upload-artifact@v4
-        with: {name: "out-${{ matrix.id }}", path: out, retention-days: 3}
+        with: {name: "say-${{ matrix.i }}", path: out, retention-days: 2}
   push:
-    needs: shots
+    needs: say
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -32,11 +33,11 @@ jobs:
       - run: |
           AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
           cd result
-          git init -q -b fetched-49 .
+          git init -q -b fetched-50 .
           git config user.name "Hassan Ali"
           git config user.email hassanaliarshad110@users.noreply.github.com
           git config http.https://github.com/.extraheader "$AUTH"
           git remote add origin https://github.com/${{ github.repository }}
           git add -f out
-          git commit -qm "Pictures of the live game (check 49)"
-          git push -q -f origin fetched-49
+          git commit -qm "Voice check 50"
+          git push -q -f origin fetched-50
