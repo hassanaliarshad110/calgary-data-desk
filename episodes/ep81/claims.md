@@ -1,0 +1,21 @@
+# ep81 — Wiladat Imam Ali (a.s.): born inside the Ka'ba (Topic 1, Dec 22 2026 / 13 Rajab 1448)
+
+Scope: occasion day (wiladat of Imam Ali, a.s.), Topic 1 is about him. Twist: the birth inside the Ka'ba is not only a Shia narration — the Sunni hadith master al-Hakim al-Nishaburi wrote that the reports of it are mutawatir.
+
+| Claim (script) | Source |
+|---|---|
+| Line 1: a child was born inside the Ka'ba (Imam Ali) | https://www.al-khoei.org/the-birth-and-birthplace-of-imam-ali-as/ ("the wall of the Holy Kaaba split as if by a miracle, to admit her within"); https://en.wikipedia.org/wiki/Birthplace_of_Ali ("Shia sources are unanimous in this belief") |
+| Line 2: 13 Rajab, Makkah | al-Khoei: born "on the 13 th of Rajab (30th Amul Feel / Year of the Elephant) about 600 AD i.e. 23 years before Hijra"; https://forums.alkafeel.net/node/90147?p=725603 (al-Kanji, Kifayat al-talib, citing al-Hakim via Ibn al-Najjar: «لثلث عشرة ليلة خلت من رجب سنة ثلثين من عام الفيل»; Shah Waliullah, Izalat al-khafa: «ثالث عشر من شهر رجب بعد عام الفيل بثلثين سنة في الكعبة») |
+| Line 2: Fatima bint Asad came to the Ka'ba and prayed to Allah to make it easy for her | al-Khoei: she prayed "O Allah! I believe in You and in the messengers and the scriptures You have sent … I implore You to make my labor easy." |
+| Line 3: Shia narrations: the wall of the Ka'ba split, she went in, the wall closed again | al-Khoei: "the wall of the Holy Kaaba split … to admit her within … the portion of the wall returned to its normal position"; Wikipedia Birthplace of Ali: "slivered open as Fatima prayed there and shut close after she entered"; the narration of Yazid ibn Qa'nab (al-Saduq, 'Ilal al-shara'i' / al-Amali / Ma'ani al-akhbar): «فرأينا البيت قد انشق عن ظهره، ودخلت فاطمة فيه وغابت عن أبصارنا والتزق الحائط» |
+| Line 4: the keys were brought, the door would not open | al-Khoei: "The keys of the Holy Kaaba were brought to unlock the door, but all efforts ended in failure."; Yazid ibn Qa'nab: «فرمنا أن ينفتح لنا قفل الباب فلم ينفتح» |
+| Line 4: after three days she came out with Ali in her arms | al-Khoei: "For a period of three days, she remained in this holy sanctuary … On the fourth day … Fatima bint Asad emerged … holding her newborn babe"; https://www.wikiwand.com/en/articles/Fatima_bint_Asad ("After three days, according to both Shia and Sunni accounts, she walked out of the Kaaba, with the child in her arms") |
+| Line 5 TWIST: the Sunni hadith scholar al-Hakim al-Nishaburi wrote that the reports are mutawatir | al-Mustadrak 'ala al-Sahihayn, in the entry on Hakim ibn Hizam: «فقد تواترت الأخبار أن فاطمة بنت أسد ولدت أمير المؤمنين علي بن أبي طالب كرم الله وجهه في جوف الكعبة» — quoted at https://forums.alkafeel.net/node/90147?p=725603 and, by a Sunni page that disputes its meaning, at https://islamqa.info/ar/answers/128699; https://al-islam.org/node/68505 (Mustadrak no. 6098: "the narrations are too many") |
+| Line 6: Mubarak on the wiladat; tomorrow: Ibn Fahd al-Hilli (Urdu adds "a scholar of Karbala") | calendar (Dec 23 row: "Ibn Fahd al-Hilli: the scholar buried in Karbala") |
+
+Contested, kept out or attributed: the wall-splitting miracle is told as "Shia narrations say"; that no one else was ever born in the Ka'ba is a Shia claim (Sunni sources name Hakim ibn Hizam; Mus'ab al-Zubayri) — the script does not say "the only one". The meaning of al-Hakim's "tawatur" is disputed by some Sunni writers (islamqa): the script quotes only his words. Left out: the crack "still visible today" (al-Khoei only), the naming voice ("name him Ali"), the side of the wall.
+
+Fact check: independent reviewer, round 1: two must-fix points, both in line 5 — the question and the quote must cover ONLY the birth inside the Ka'ba (al-Hakim says nothing of the wall, the keys or the days), and the Arabic
+quote must be his own words («تواترت الأخبار أنّ فاطمة بنت أسد ولدت أمير المؤمنين في جوف الكعبة»), not a paraphrase («بذلك»); both applied. Round 2: APPROVED (one optional comma removed in Urdu line 5).
+Later wording-only changes for the voice and length: Arabic «من محدثي السنة» unvowelled (clipped otherwise), the Arabic close without «عالمٌ في كربلاء».
+Posted: Facebook Reels, Dec 22 2026, 19:00 Urdu / 21:00 Arabic (Asia/Dubai).

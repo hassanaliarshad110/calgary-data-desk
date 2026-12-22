@@ -2863,3 +2863,70 @@ export function najafShrine({ domeR = 11, minH = 46, court = 124, seed = 80 } = 
     glow: v => { rec.emissiveIntensity = .25 + 1.4 * clamp(v); lamps.forEach(L => L.intensity = 140 * clamp(v)); flood.intensity = 420 * clamp(v); face.material.emissiveIntensity = .25 + 1.2 * clamp(v); } });
   U.era(1); return g;
 }
+
+// ---------- ep81 (Wiladat Imam Ali: born inside the Ka'ba) ----------
+// kaabaSplit: an original model of the Ka'ba as it might have stood around 600 CE — a tall cube of dark stone courses under a dark draped cloth
+// (subtle folds, an abstract embroidered band), a stone plinth, a raised wooden door on the +z face. Its BACK wall (-z, «عن ظهره») is two
+// separate halves along a jagged vertical seam so the wall can split: open(u) parts them (0 = shut, 1 = open about 1.6 m) and pours light out of the
+// gap; seam(v) = a line of light along the seam (the trace left after it closes); glow(v) = the light inside; door(a) rattles the door shut
+// (it never opens). Origin = ground centre; userData.top, back (anchor at the seam), front (anchor at the door), inner (inside centre).
+export function kaabaSplit({ s = 11, h = 1.15, seed = 81, band = true } = {}) {
+  const g = new THREE.Group(), W = s, D = s * .86, H = h * s, T = .7, r = rng(seed);
+  const clothTex = canvasTex(512, 512, (c, w, hh) => { c.fillStyle = '#121014'; c.fillRect(0, 0, w, hh); for (let i = 0; i < 70; i++) { const x = r() * w, a = .05 + r() * .09; const gr = c.createLinearGradient(x - 14, 0, x + 14, 0); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.5, `rgba(${r() < .5 ? '255,250,240' : '0,0,0'},${a})`); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = gr; c.fillRect(x - 14, 0, 28, hh); }
+    for (let y = 0; y < hh; y += 3) { c.fillStyle = `rgba(255,255,255,${.012 + r() * .012})`; c.fillRect(0, y, w, 1); } });
+  const cloth = new THREE.MeshStandardMaterial({ map: clothTex, color: '#ffffff', roughness: .62, metalness: .05 });
+  const bandTex = canvasTex(1024, 96, (c, w, hh) => { c.fillStyle = '#16120e'; c.fillRect(0, 0, w, hh); c.strokeStyle = '#b8894a'; c.lineWidth = 3; c.strokeRect(4, 8, w - 8, hh - 16);
+    c.strokeStyle = '#d8aa5a'; c.lineCap = 'round'; c.lineWidth = 5; let x = 24; while (x < w - 30) { const k = r(); c.beginPath(); if (k < .4) { c.moveTo(x, 70); c.lineTo(x, 26 + r() * 10); } else if (k < .7) { c.moveTo(x, 66); c.quadraticCurveTo(x + 14, 40, x + 26, 66); } else { c.moveTo(x, 62); c.lineTo(x + 22, 62); c.moveTo(x + 8, 56); c.arc(x + 8, 52, 4, 0, 6.3); } c.stroke(); x += 14 + r() * 22; } });
+  const bandMat = new THREE.MeshStandardMaterial({ map: bandTex, roughness: .5, metalness: .4, emissive: '#5a3c12', emissiveIntensity: .25 });
+  const stone = new THREE.MeshStandardMaterial({ color: '#cfc2a8', roughness: .85 });
+  const add = (geo, m, x, y, z) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); g.add(o); return o; };
+  add(new THREE.BoxGeometry(W + 1.1, .55, D + 1.1), stone, 0, .275, 0);
+  add(new THREE.BoxGeometry(W, H, T), cloth, 0, .55 + H / 2, D / 2 - T / 2);            // front
+  add(new THREE.BoxGeometry(T, H, D - 2 * T), cloth, -W / 2 + T / 2, .55 + H / 2, 0);  // sides
+  add(new THREE.BoxGeometry(T, H, D - 2 * T), cloth, W / 2 - T / 2, .55 + H / 2, 0);
+  add(new THREE.BoxGeometry(W, .4, D), cloth, 0, .55 + H - .2, 0);                       // roof
+  const inner = new THREE.Mesh(new THREE.BoxGeometry(W - 2 * T - .05, H - .5, D - 2 * T - .05), new THREE.MeshBasicMaterial({ color: '#ffe8b8', side: THREE.BackSide, transparent: true, opacity: 0 })); inner.position.y = .55 + H / 2 - .2; g.add(inner);
+  // back wall: two halves along a jagged seam (shape in the XY plane, extruded T, placed at z = -D/2)
+  const seamPts = []; const n = 9; for (let i = 0; i <= n; i++) { const y = i / n * H; seamPts.push(new THREE.Vector2((i % 2 ? .55 : -.45) * (i === 0 || i === n ? .3 : 1) + (r() - .5) * .4 + W * .06, y)); }
+  const half = side => { const sh = new THREE.Shape(); const ex = side < 0 ? -W / 2 : W / 2; sh.moveTo(ex, 0); seamPts.forEach(p => sh.lineTo(p.x, p.y)); sh.lineTo(ex, H); sh.closePath();
+    const geo = new THREE.ExtrudeGeometry(sh, { depth: T, bevelEnabled: false }); const uv = geo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / W + .5, uv.getY(i) / H); const m = new THREE.Mesh(geo, cloth); const p = new THREE.Group(); p.add(m); m.position.z = -T; p.position.set(0, .55, -D / 2 + T); g.add(p); return p; };
+  const L = half(-1), R = half(1);
+  // seam of light (a thin tube) just outside the back face, and the light that pours from the gap
+  const curve = new THREE.CurvePath(); for (let i = 0; i < seamPts.length - 1; i++) curve.add(new THREE.LineCurve3(new THREE.Vector3(seamPts[i].x, seamPts[i].y + .55, -D / 2 - .04), new THREE.Vector3(seamPts[i + 1].x, seamPts[i + 1].y + .55, -D / 2 - .04)));   // a jagged crack, not a smooth wave
+  const seamM = new THREE.MeshBasicMaterial({ color: '#ffe6a8', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false });
+  g.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 160, .06, 6, false), seamM));
+  const gapM = new THREE.MeshBasicMaterial({ color: '#fff1cc', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide });
+  const gap = new THREE.Mesh(new THREE.PlaneGeometry(1, H), gapM); gap.position.set(W * .06, .55 + H / 2, -D / 2 + .2); g.add(gap);
+  const spill = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,232,176'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0, fog: false })); spill.scale.set(H * .9, H * 1.3, 1); spill.position.set(W * .06, .55 + H * .45, -D / 2 - 1.2); g.add(spill);
+  const rays = lightShaft({ rTop: .6, rBottom: 5.5, len: 22, color: '#ffe2a0', opacity: 0 }); rays.rotation.x = -Math.PI / 2 - .25; rays.position.set(W * .06, .55 + H * .45, -D / 2 - .3); g.add(rays);
+  const PL = new THREE.PointLight('#ffe0a8', 0, 40, 1.4); PL.position.set(W * .06, .55 + H * .4, -D / 2 - 2.2); g.add(PL);
+  const inL = new THREE.PointLight('#ffe6b8', 0, 16, 1.2); inL.position.set(0, .55 + H * .45, 0); g.add(inL);
+  if (band) { [[0, D / 2 + .01, 0, W], [0, -D / 2 - .01, Math.PI, W], [W / 2 + .01, 0, Math.PI / 2, D], [-W / 2 - .01, 0, -Math.PI / 2, D]].forEach(([x, z, ry, w], i) => { const b = new THREE.Mesh(new THREE.PlaneGeometry(w, H * .075), bandMat); b.position.set(x, .55 + H * .74, z); b.rotation.y = ry; if (i === 1) { b.userData.back = 1; } g.add(b); }); }
+  // the back band is split with the wall: hide it while open
+  const backBand = g.children.find(o => o.userData.back);
+  // door (raised, wooden with metal studs) on the front face
+  const doorG = new THREE.Group(); const dw = W * .16, dh = H * .3; const wood = new THREE.MeshStandardMaterial({ color: '#4a2c16', roughness: .6 }), stud = new THREE.MeshStandardMaterial({ color: '#b8904a', metalness: .8, roughness: .35 });
+  const dr = new THREE.Mesh(new THREE.BoxGeometry(dw, dh, .2), wood); dr.position.y = dh / 2; doorG.add(dr); const fr = new THREE.Mesh(new THREE.BoxGeometry(dw + .5, dh + .4, .12), stud); fr.position.set(0, dh / 2 + .1, -.06); doorG.add(fr);
+  const sg = []; for (let i = 0; i < 4; i++) for (let j = 0; j < 7; j++) sg.push(new THREE.SphereGeometry(.07, 6, 4).translate(-dw * .36 + i * dw * .24, .3 + j * (dh - .6) / 6, .12)); doorG.add(new THREE.Mesh(mergeGeometries(sg), stud));
+  const lock = new THREE.Mesh(new THREE.BoxGeometry(.32, .42, .14), stud); lock.position.set(0, dh * .45, .16); doorG.add(lock);
+  doorG.position.set(W * .2, .55 + H * .07, D / 2 + .01); g.add(doorG);
+  const an = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+  g.userData = { top: .55 + H, H, W, D, back: an(W * .06, .55 + H * .45, -D / 2 - .3), front: an(W * .2, .55 + H * .07 + dh * .5, D / 2 + .3), inner: an(0, .55 + H * .4, 0), doorY: .55 + H * .07,
+    open: u => { u = clamp(u); const e = Math.sin(Math.PI / 2 * u); L.position.x = -e * .85; R.position.x = e * .85; L.rotation.y = e * .05; R.rotation.y = -e * .05; gap.scale.x = .1 + e * 1.7; gapM.opacity = Math.min(.85, e * 2);
+      spill.material.opacity = .45 * e; rays.material.uniforms.opacity.value = .2 * e; PL.intensity = 60 * e; if (backBand) backBand.visible = e < .02; },
+    seam: (v, t = 0) => { seamM.opacity = clamp(v) * (.85 + .15 * Math.sin(t * 3)); },
+    glow: v => { inL.intensity = 40 * clamp(v); inner.material.opacity = 0; },
+    door: (a, t = 0) => { doorG.position.z = D / 2 + .01 + Math.abs(Math.sin(t * 38)) * .03 * a; doorG.rotation.z = Math.sin(t * 31) * .006 * a; } };
+  g.userData.open(0); return g;
+}
+// tawafRing: pilgrims circling round a centre (ONE InstancedMesh of featureless dark figures in a ring band r0..r1); update(t) turns them
+// anticlockwise seen from above at their own speeds; count(u) shows a fraction (a gathering crowd). Origin = the ring's centre.
+export function tawafRing({ n = 900, r0 = 10, r1 = 26, h = 1.72, seed = 81, speed = .07, mat = null } = {}) {
+  const prof = [[0, 0], [.34, 0], [.3, .35], [.24, .62], [.22, .78], [.12, .84], [0, .86]].map(([x, y]) => new THREE.Vector2(x * h, y * h));
+  const geo = mergeGeometries([new THREE.LatheGeometry(prof, 10).toNonIndexed(), new THREE.SphereGeometry(h * .085, 8, 6).translate(0, h * .93, 0).toNonIndexed()]);
+  const im = new THREE.InstancedMesh(geo, mat || MAT.dark(), n), r = rng(seed), P = [];
+  for (let i = 0; i < n; i++) { const q = Math.sqrt(lerp(r0 * r0, r1 * r1, r())); P.push({ a: r() * Math.PI * 2, q, w: speed * (r1 / q) * (.8 + r() * .4), s: .9 + r() * .22, ph: r() * 6.3 }); }
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0);
+  im.userData.update = t => { P.forEach((p, i) => { const a = p.a + p.w * t; V.set(Math.cos(a) * p.q, Math.abs(Math.sin(t * 5 + p.ph)) * .04, -Math.sin(a) * p.q); Q.setFromAxisAngle(Y, a); S.setScalar(p.s); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
+  im.userData.count = u => { im.count = Math.max(0, Math.round(n * clamp(u))); }; im.userData.update(0); im.frustumCulled = false; return im;
+}
