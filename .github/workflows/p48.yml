@@ -1,12 +1,12 @@
-name: Voice check 50
-# Free voice lane test: open text-to-speech model on the runner, listened back by an open speech recogniser. Output goes to fetched-50.
-on: {push: {branches: [site-check-50]}}
+name: Voice check 52
+# Free voice lane test: open text-to-speech model on the runner, listened back by an open speech recogniser. Output goes to fetched-52.
+on: {push: {branches: [site-check-52]}}
 permissions: {contents: write}
 jobs:
   say:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    strategy: {fail-fast: false, matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}}
+    strategy: {fail-fast: false, matrix: {i: [0,1,2,3,4,5,6,7,8,9]}}
     steps:
       - uses: actions/checkout@v4
         with: {path: probe}
@@ -17,7 +17,7 @@ jobs:
           pip install -q "setuptools<81" chatterbox-tts faster-whisper soundfile
       - run: |
           mkdir -p out
-          python probe/capture/say.py ${{ matrix.i }} 16 4 > out/log-${{ matrix.i }}.txt 2>&1 || true
+          python probe/capture/say.py ${{ matrix.i }} 10 8 > out/log-${{ matrix.i }}.txt 2>&1 || true
           tail -30 out/log-${{ matrix.i }}.txt | cut -c1-300
       - uses: actions/upload-artifact@v4
         with: {name: "say-${{ matrix.i }}", path: out, retention-days: 2}
@@ -33,11 +33,11 @@ jobs:
       - run: |
           AUTH=$(git -C probe config --get http.https://github.com/.extraheader)
           cd result
-          git init -q -b fetched-50 .
+          git init -q -b fetched-52 .
           git config user.name "Hassan Ali"
           git config user.email hassanaliarshad110@users.noreply.github.com
           git config http.https://github.com/.extraheader "$AUTH"
           git remote add origin https://github.com/${{ github.repository }}
           git add -f out
-          git commit -qm "Voice check 50"
-          git push -q -f origin fetched-50
+          git commit -qm "Voice check 52"
+          git push -q -f origin fetched-52
