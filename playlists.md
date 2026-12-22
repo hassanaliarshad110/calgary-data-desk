@@ -68,7 +68,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-19 · Mount Royal University's Campus Was Once a Wartime Airfield · YouTube: [Short](https://www.youtube.com/shorts/SaNClQ5JEP4) · Facebook: [reel](https://facebook.com/reel/2115792395798766) · Instagram: [reel](https://www.instagram.com/reel/DhJnu6ms3bd/)
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 - [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube: [Short](https://www.youtube.com/shorts/XStBjUOxfec) · Facebook: [reel](https://facebook.com/reel/1851194105929320) · Instagram: [reel](https://www.instagram.com/reel/DhMMgGZBjTs/)
-- [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · (scheduled, not published yet: Facebook Reel 2026-12-21 18:30, Metricool 479534220; Instagram Reel 2026-12-21 18:30, Metricool 479534244; YouTube Short 2026-12-22 14:00, Metricool 479534263)
+- [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · Facebook: [reel](https://facebook.com/reel/1188891733534163) · Instagram: [reel](https://www.instagram.com/reel/DhOxY98xniJ/) · YouTube: failed (title over 100 characters), not published
+- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · (scheduled, not published yet: Facebook Reel 2026-12-22 18:30, Metricool 481465865; Instagram Reel + YouTube Short 2026-12-22 18:30, Metricool 481465907)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -143,7 +144,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-11-17 · Fourteen degrees on Sunday, a snowfall warning today · YouTube: [Short](https://www.youtube.com/shorts/iTd5hr4UyA4) · Facebook: [reel](https://facebook.com/reel/1954397502202468)
 - [ ] 2026-12-06 · Calgary airport jumped 15.6°C by 9 a.m.: a chinook · Instagram: [reel](https://www.instagram.com/reel/DgndPDdB--D/) · Facebook: [reel](https://facebook.com/reel/2151695095465365) · YouTube: [Short](https://www.youtube.com/shorts/XpjqpLF8SYA)
 - [ ] 2026-12-20 · Snowfall warning: 20 to 30 cm expected by Tuesday morning · YouTube: [Short](https://www.youtube.com/shorts/tk0C8RwcQ-E) · Facebook: [reel](https://facebook.com/reel/1797203501350643) · Instagram: [reel](https://www.instagram.com/reel/DhLhoxMN0as/)
-- [ ] 2026-12-21 · Calgary's snowiest December 21 on record (preliminary) · (scheduled, not published yet: Instagram/Facebook Dec 21 20:45, YouTube Short Dec 22 11:00)
+- [ ] 2026-12-21 · Calgary's snowiest December 21 on record (preliminary) · YouTube: [Short](https://www.youtube.com/shorts/SPHmEc0jPyw) · Facebook: [reel](https://facebook.com/reel/1056013104207993) · Instagram: [reel](https://www.instagram.com/reel/DhPAyD1hevY/)
 
 ## Not in a series (your call)
 
@@ -163,7 +164,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-22 11:00, Metricool 480443627)
+- [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)
 - [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · Facebook: [reel](https://facebook.com/reel/1469379018201085) · Instagram: [reel](https://www.instagram.com/reel/DhN-_vYPNih/)
 - [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook: [reel](https://facebook.com/reel/2391340501682077) · Instagram: [reel](https://www.instagram.com/reel/DhLZfjHifCU/)
 - [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook: [reel](https://facebook.com/reel/29551724181145933) · Instagram: [reel](https://www.instagram.com/reel/DhI1XFGJxaH/)

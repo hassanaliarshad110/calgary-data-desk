@@ -1,0 +1,126 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary tower is curved on purpose.",
+    "said": "This Calgary tower is curved on purpose.",
+    "heard": "This Calgary Tower is curved on purpose.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.155,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Bow's inner curve faces south, toward the sun, to take in daylight and heat.",
+    "said": "The Bow's inner curve faces south, toward the sun, to take in daylight and heat.",
+    "heard": "The bow's inner curve faces south, toward the sun, to take in daylight and heat.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.544,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Its rounded back turns into the prevailing wind, so the tower needed less steel.",
+    "said": "Its rounded back turns into the prevailing wind, so the tower needed less steel.",
+    "heard": "Its rounded back turns into the prevailing wind, so the tower needed less steel.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.459,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Even its name comes from that crescent shape, and the view of the Bow River.",
+    "said": "Even its name comes from that crescent shape, and the view of the Boe River.",
+    "heard": "Even its name comes from that crescent shape and the view of the Bow River.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.968,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know why it bends? Yes or no?",
+    "said": "Did you know why it bends? Yes or no?",
+    "heard": "Did you know why it bends? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.832,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

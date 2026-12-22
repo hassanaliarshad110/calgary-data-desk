@@ -16269,9 +16269,11 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-21T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrl": "https://facebook.com/reel/1188891733534163",
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 479534244,
@@ -16281,9 +16283,11 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-21T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrl": "https://www.instagram.com/reel/DhOxY98xniJ/",
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 479534263,
@@ -16293,8 +16297,11 @@
      "youtube short"
     ],
     "publish_at": "2026-12-22T14:00 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "ERROR",
+    "videoThumbnailUrl": true,
+    "detailedStatus": "The request metadata specifies an invalid or empty video title.",
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)",
+    "note": "YouTube copy did not publish; title was 101 characters (over the 100 limit). Facebook and Instagram are live."
    }
   ],
   "status": "done"
@@ -16364,7 +16371,12 @@
     ],
     "publish_at": "2026-12-21T20:45:00 America/Edmonton",
     "thumbnail": "set (accepted)",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1056013104207993",
+     "instagram": "https://www.instagram.com/reel/DhPAyD1hevY/"
+    },
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 479572686,
@@ -16375,7 +16387,11 @@
     ],
     "publish_at": "2026-12-22T11:00:00 America/Edmonton",
     "thumbnail": "set (accepted)",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/SPHmEc0jPyw"
+    },
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)"
    }
   ],
   "youtube_deferred": "YouTube already had 4 uploads on Dec 21 (12:30, 15:00, 17:30, 19:45); PLAYBOOK section 0 caps YouTube at 4 a day, so the Short is a separate post on Dec 22 at 11:00",
@@ -16476,11 +16492,17 @@
      "facebook (REEL)"
     ],
     "publish_at": "2026-12-22T11:00",
-    "thumbnail": true
+    "thumbnail": true,
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2253703068824587",
+     "instagram": "https://www.instagram.com/reel/DhQkAyTwI0E/"
+    },
+    "confirmed_by": "2026-12-22 PM run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-22T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-22",
@@ -16913,5 +16935,97 @@
     "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary tower is curved on purpose (The Bow)",
+  "topic_used": "The Bow (downtown Calgary, Foster + Partners): its concave (inner) facade is on the south side, curving toward the sun for daylight and heat; its convex (rounded) facade is turned into the prevailing wind, minimising structural loading and reducing the steel required; named The Bow for its crescent shape and the view of the Bow River (Dezeen / Foster + Partners text; Zeidler; AISC Modern Steel Construction; Wikipedia)",
+  "changed_from_calendar": null,
+  "central_figure": "No number: the inner curve faces the sun, the rounded back faces the prevailing wind, so less steel was needed (Dezeen; Zeidler)",
+  "sources": [
+   "https://www.dezeen.com/2013/06/07/the-bow-by-foster-partners/",
+   "https://zeidler.com/projects/the-bow/",
+   "https://www.aisc.org/globalassets/modern-steel/archives/2012/04/2012v04_bow_tower.pdf",
+   "https://en.wikipedia.org/wiki/The_Bow_(skyscraper)",
+   "https://www.architectmagazine.com/technology/a-natural-stance_o"
+  ],
+  "length_s": 20.1,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-22-PM/the-bow-curved-on-purpose.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-22-PM/the-bow-curved-on-purpose-thumb.jpg",
+  "package": "packages/2026-12-22-PM-the-bow-curved-on-purpose.md",
+  "audit_report": "audits/2026-12-22-PM.md",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 7,
+   "verdict": "APPROVED"
+  },
+  "identity": "data-explainer lead (kinetic hook, stamps, plan-view sun and wind diagrams) + civic real map (The Bow's real OSM footprint, Bow River) + storyteller drawn plate (the tower at dusk)",
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "durs": [
+    2.155,
+    4.544,
+    4.459,
+    3.968,
+    2.832
+   ],
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [],
+   "names_heard": "Calgary, The Bow's (bˈoʊz), Bow River (lexicon) heard correctly"
+  },
+  "qc": {
+   "stills": "PASS (fixed: map label and footprint moved out of the caption band, sun arc raised above captions, BOW RIVER label no longer clipped at the left edge)",
+   "final": "PASS (contact sheet + frames from the MP4; no 0 scores)",
+   "scores": {
+    "hook_frame0": 2,
+    "picture_change": 2,
+    "animation_explains": 2,
+    "text_sizes": 2,
+    "safe_areas_full_frame": 2,
+    "facts_match_claims": 2,
+    "captions_match_script": 2,
+    "sound": 2,
+    "ending": 2,
+    "thumbnail": 2
+   },
+   "loudness": "-14.6 LUFS integrated, -3.9 dBFS peak",
+   "size_mb": 5.2
+  },
+  "link": "https://calgaryinsight.ca/visit/downtown/ (HTTP 200 this run, title 'Downtown Calgary: a visitor's guide · Calgary Insight')",
+  "facebook_topic_test": "PASS (downtown landmark everyone knows + one plain surprise)",
+  "posted": [
+   {
+    "metricool_id": 481465865,
+    "uuid": "8251680516515907080",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8251680516515907080",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-22T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 481465907,
+    "uuid": "3805713947929036698",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3805713947929036698",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-22T18:30 America/Edmonton",
+    "status": "PENDING (scheduled; next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "status": "done"
  }
 ]
