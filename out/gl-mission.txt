@@ -1,0 +1,9 @@
+mission 4.1 booted
+mission 27.3 init
+mission 127.3 queue 6
+mission 236.1 queue 0
+mission 366.2 queue 0
+mission 495.4 queue 0
+mission 625.1 queue 0
+mission 864.9 ms per frame 24.4
+mission 864.9 done

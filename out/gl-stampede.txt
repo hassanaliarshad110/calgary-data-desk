@@ -1,0 +1,8 @@
+stampede 3.6 booted
+stampede 36.3 init
+stampede 152.2 queue 6
+stampede 299.0 queue 0
+stampede 467.5 queue 0
+stampede 625.8 queue 0
+stampede 997.4 ms per frame 1851.8
+stampede 997.4 done

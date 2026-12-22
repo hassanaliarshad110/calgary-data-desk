@@ -1,0 +1,8 @@
+heli 3.5 booted
+heli 29.6 init
+heli 187.0 queue 6
+heli 394.9 queue 0
+heli 595.3 queue 0
+heli 807.4 queue 0
+heli 1283.3 ms per frame 2452.2
+heli 1283.3 done

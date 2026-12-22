@@ -1,0 +1,8 @@
+sadd 3.3 booted
+sadd 26.1 init
+sadd 161.3 queue 6
+sadd 359.0 queue 0
+sadd 559.4 queue 0
+sadd 781.0 queue 0
+sadd 1214.7 ms per frame 2257.8
+sadd 1214.7 done

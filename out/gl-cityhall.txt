@@ -1,0 +1,8 @@
+cityhall 3.9 booted
+cityhall 23.8 init
+cityhall 128.5 queue 6
+cityhall 268.1 queue 6
+cityhall 442.1 queue 0
+cityhall 615.4 queue 0
+cityhall 1051.8 ms per frame 30
+cityhall 1051.8 done

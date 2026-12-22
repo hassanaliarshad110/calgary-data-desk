@@ -1,0 +1,8 @@
+walksteph 3.4 booted
+walksteph 22.3 init
+walksteph 107.9 queue 6
+walksteph 319.3 queue 6
+walksteph 465.6 queue 0
+walksteph 647.7 queue 0
+walksteph 1119.8 ms per frame 33.8
+walksteph 1119.8 done

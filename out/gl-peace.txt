@@ -1,0 +1,8 @@
+peace 4.5 booted
+peace 27.4 init
+peace 142.5 queue 6
+peace 353.9 queue 0
+peace 585.2 queue 0
+peace 814.1 queue 0
+peace 1348.3 ms per frame 33.8
+peace 1348.3 done

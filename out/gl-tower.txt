@@ -1,0 +1,8 @@
+tower 3.7 booted
+tower 22.1 init
+tower 139.7 queue 6
+tower 294.2 queue 0
+tower 434.8 queue 0
+tower 598.6 queue 0
+tower 915.2 ms per frame 1640.6
+tower 915.2 done

@@ -1,0 +1,8 @@
+walkpeace 5.9 booted
+walkpeace 34.1 init
+walkpeace 159.0 queue 6
+walkpeace 358.0 queue 0
+walkpeace 568.3 queue 0
+walkpeace 768.8 queue 0
+walkpeace 1292.7 ms per frame 31.4
+walkpeace 1292.7 done

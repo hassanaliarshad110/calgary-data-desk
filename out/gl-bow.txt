@@ -1,0 +1,8 @@
+bow 3.4 booted
+bow 22.4 init
+bow 129.8 queue 6
+bow 239.2 queue 0
+bow 375.5 queue 0
+bow 523.9 queue 0
+bow 822.7 ms per frame 43.6
+bow 822.7 done

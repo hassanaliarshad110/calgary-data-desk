@@ -1,0 +1,8 @@
+ctrain 3.5 booted
+ctrain 29.0 init
+ctrain 118.2 queue 6
+ctrain 217.9 queue 0
+ctrain 340.4 queue 0
+ctrain 462.9 queue 0
+ctrain 769.2 ms per frame 38.4
+ctrain 769.2 done

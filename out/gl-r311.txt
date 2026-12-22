@@ -1,0 +1,8 @@
+r311 4.1 booted
+r311 23.1 init
+r311 90.4 queue 6
+r311 226.4 queue 5
+r311 379.5 queue 0
+r311 519.7 queue 0
+r311 845.5 ms per frame 31.6
+r311 845.5 done

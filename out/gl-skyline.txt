@@ -1,0 +1,8 @@
+skyline 4.1 booted
+skyline 30.5 init
+skyline 204.2 queue 6
+skyline 422.4 queue 0
+skyline 650.7 queue 0
+skyline 889.5 queue 0
+skyline 1320.5 ms per frame 2205.4
+skyline 1320.5 done
