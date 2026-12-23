@@ -16763,8 +16763,10 @@
     ],
     "file": "forest-lawn-film.mp4",
     "publish_at": "2026-12-23T09:30",
-    "status": "scheduled",
-    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-thumb-yt.jpg"
+    "status": "PUBLISHED",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-forest-lawn/forest-lawn-thumb-yt.jpg",
+    "publicUrl": "https://www.youtube.com/watch?v=k2edkAHzWdw",
+    "confirmed_by": "link-up task 2026-12-23 09:41 run (getScheduledPosts)"
    }
   ],
   "pending_link": [
@@ -16813,8 +16815,37 @@
     "link_to": 481337368,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 63.4,
-    "status": "pending_link",
-    "facebook_note": "Facebook: this is the episode's ONE Reel (PLAYBOOK 0d rule 4): 'This part of Calgary was once its own town' is a Calgary place people know (Forest Lawn / International Avenue) + one surprise in one plain sentence over the lit map (0b.2b, sibling of 'Bowness was a town'). Own Metricool post, provider facebook only, same caption with '▶ Full film on our YouTube channel: Calgary Insight' (no URL); firstCommentText = '▶ Full film: https://youtu.be/<id>' then first_comment."
+    "status": "scheduled",
+    "facebook_note": "Facebook: this is the episode's ONE Reel (PLAYBOOK 0d rule 4): 'This part of Calgary was once its own town' is a Calgary place people know (Forest Lawn / International Avenue) + one surprise in one plain sentence over the lit map (0b.2b, sibling of 'Bowness was a town'). Own Metricool post, provider facebook only, same caption with '▶ Full film on our YouTube channel: Calgary Insight' (no URL); firstCommentText = '▶ Full film: https://youtu.be/<id>' then first_comment.",
+    "scheduled": true,
+    "film_link": "https://youtu.be/k2edkAHzWdw",
+    "scheduled_by": "link-up task, 2026-12-23 09:45 MST",
+    "scheduled_posts": [
+     {
+      "metricool_id": 482634027,
+      "uuid": "5932216782532397614",
+      "providers": [
+       "instagram-reel",
+       "youtube-short"
+      ],
+      "publish_at": "2026-12-23T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5932216782532397614"
+     },
+     {
+      "metricool_id": 482634068,
+      "uuid": "6011201252863919957",
+      "providers": [
+       "facebook-reel"
+      ],
+      "publish_at": "2026-12-23T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6011201252863919957"
+     }
+    ],
+    "metricool_ids": {
+     "instagram_youtube": 482634027,
+     "facebook": 482634068
+    },
+    "link_placement": "Instagram/YouTube caption has ▶ Full film link; Facebook-only post has no YouTube URL in caption, link in firstCommentText (PLAYBOOK 7b)"
    },
    {
     "part": 2,
@@ -16856,8 +16887,27 @@
     "link_to": 481337368,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 65.2,
-    "status": "pending_link",
-    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+    "status": "scheduled",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only",
+    "scheduled": true,
+    "film_link": "https://youtu.be/k2edkAHzWdw",
+    "scheduled_by": "link-up task, 2026-12-23 09:45 MST",
+    "scheduled_posts": [
+     {
+      "metricool_id": 482634901,
+      "uuid": "-5452313673691804537",
+      "providers": [
+       "instagram-reel",
+       "youtube-short"
+      ],
+      "publish_at": "2026-12-24T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-5452313673691804537"
+     }
+    ],
+    "metricool_ids": {
+     "instagram_youtube": 482634901
+    },
+    "timing_note": "Shares the Dec 24 10:00 slot with the Christmas message Short (480413321, IG/FB/YT); kept at post_at as listed, flagged to Hassan."
    },
    {
     "part": 3,
@@ -16899,8 +16949,26 @@
     "link_to": 481337368,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 61.2,
-    "status": "pending_link",
-    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+    "status": "scheduled",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only",
+    "scheduled": true,
+    "film_link": "https://youtu.be/k2edkAHzWdw",
+    "scheduled_by": "link-up task, 2026-12-23 09:45 MST",
+    "scheduled_posts": [
+     {
+      "metricool_id": 482634981,
+      "uuid": "-4735459756240974240",
+      "providers": [
+       "instagram-reel",
+       "youtube-short"
+      ],
+      "publish_at": "2026-12-25T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4735459756240974240"
+     }
+    ],
+    "metricool_ids": {
+     "instagram_youtube": 482634981
+    }
    },
    {
     "part": 4,
@@ -16942,8 +17010,26 @@
     "link_to": 481337368,
     "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url.",
     "length_s": 60.0,
-    "status": "pending_link",
-    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+    "status": "scheduled",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only",
+    "scheduled": true,
+    "film_link": "https://youtu.be/k2edkAHzWdw",
+    "scheduled_by": "link-up task, 2026-12-23 09:45 MST",
+    "scheduled_posts": [
+     {
+      "metricool_id": 482635067,
+      "uuid": "-8057133495955140850",
+      "providers": [
+       "instagram-reel",
+       "youtube-short"
+      ],
+      "publish_at": "2026-12-26T10:00",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8057133495955140850"
+     }
+    ],
+    "metricool_ids": {
+     "instagram_youtube": 482635067
+    }
    }
   ]
  },
