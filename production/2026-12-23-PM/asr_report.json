@@ -1,0 +1,165 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This wild cat lives in Calgary's neighbourhoods.",
+    "said": "This wild cat lives in Calgary's neighbourhoods.",
+    "heard": "This wild cat lives in Calgary's neighbourhoods.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.571,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "cat",
+      "before": "lives",
+      "at": 0.88,
+      "was": 0.22,
+      "words": [
+       [
+        "cat",
+        0.52,
+        0.84
+       ],
+       [
+        "lives",
+        0.84,
+        1.32
+       ],
+       [
+        "in",
+        1.32,
+        1.54
+       ],
+       [
+        "calgarys",
+        1.54,
+        2.08
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's a bobcat, about twice the size of a house cat, with a bobbed tail and tufted ears.",
+    "said": "It's a bobcat, about twice the size of a house cat, with a bobd tail and tufted ears.",
+    "heard": "It's a bobcat, about twice the size of a house cat, with a bobbed tail and tufted ears.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.882
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 5.355,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Sightings shot up several years ago and stayed high. They're seen from Fish Creek Park to Nose Hill.",
+    "said": "Sightings shot up several years ago and stayed high. They're seen from Fish Creek Park to Nose Hill.",
+    "heard": "Sightings shot up several years ago and stayed high. They're seen from Fish Creek Park to Nose Hill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.249,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "They hunt hares, rabbits and squirrels, so keep your cat indoors.",
+    "said": "They hunt hares, rabbits and squirrels, so keep your cat indoors.",
+    "heard": "They hunt hares, rabbits, and squirrels, so keep your cat indoors.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.605,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Have you seen one? Yes or no?",
+    "said": "Have you seen one? Yes or no?",
+    "heard": "Have you seen one? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.533,
+    "input_lufs": -20.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

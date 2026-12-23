@@ -17136,6 +17136,17 @@
     },
     "confirmed_by": "2026-12-23 FLAGSHIP run (getScheduledPosts)",
     "youtube_retry": "Not re-scheduled by the Dec 23 FLAGSHIP run: Dec 23-26 already reach the section 0 cap of 4 public YouTube uploads a day with higher-priority posts (Origins film and parts, flagships, Right Now); fun-fact Shorts are last in priority (0d YouTube rule 3). Left for the weekly review / a day with space."
+   },
+   {
+    "metricool_id": 483389310,
+    "uuid": "2955885068001034909",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2955885068001034909",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-24T11:00 America/Edmonton",
+    "status": "scheduled (re-upload of the YouTube copy that failed on the daily upload quota Dec 22 18:30; section 7 rule; next run confirms)",
+    "videoThumbnailUrl": true
    }
   ],
   "status": "done"
@@ -17418,8 +17429,12 @@
      "youtube video"
     ],
     "publish_at": "2026-12-23T17:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED (as Metricool post 482971654 at 16:00; 482817503 no longer listed)",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=56U8cwedg-0"
+    },
+    "confirmed_by": "2026-12-23 PM run (getScheduledPosts 17:25)"
    }
   ]
  },
@@ -17517,10 +17532,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-23T15:00 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 23, with this one: 8 (<= 8; the Dec 22 18:30 ERROR not counted)"
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 23, with this one: 8 (<= 8; the Dec 22 18:30 ERROR not counted)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhTjWHup-zN/",
+     "youtube": "https://www.youtube.com/shorts/Cu4UkR-fsSI"
+    },
+    "confirmed_by": "2026-12-23 PM run (getScheduledPosts 17:25)"
    }
   ]
  },
@@ -17628,5 +17648,101 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This wild cat lives in Calgary's neighbourhoods (bobcats)",
+  "topic_used": "Bobcats in Calgary: common in Calgary's neighbourhoods (City of Calgary Ward 2); smallest of Alberta's wild cats, about twice the size of a domestic cat, bobbed tail, black-tufted ears, feed mostly on rabbits, hares and small mammals like squirrels; keep cats indoors (Alberta.ca, Ward 14); sightings shot up between 2018 and 2020 and stayed high, common around Fish Creek Park and recently near Nose Hill (City of Calgary via CBC)",
+  "changed_from_calendar": null,
+  "central_figure": "No number: bobcats, about twice the size of a house cat, live in Calgary's neighbourhoods (Alberta.ca; City of Calgary)",
+  "sources": [
+   "https://www.alberta.ca/bobcats",
+   "https://www.calgary.ca/council/ward-2/articles/wildlife-safety.html",
+   "https://www.calgary.ca/council/ward-14/articles/living-with-bobcats.html",
+   "https://amp.cbc.ca/news/canada/calgary/calgary-bobcats-expanding-range-1.7073312",
+   "https://www.cbc.ca/lite/story/1.6023743",
+   "https://calgary.ctvnews.ca/officials-say-western-parts-of-calgary-are-prime-territory-for-bobcats-1.3873351"
+  ],
+  "length_s": 21.5,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-23-PM/bobcats-in-calgary.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-23-PM/bobcats-in-calgary-thumb.jpg",
+  "package": "packages/2026-12-23-PM-bobcats-in-calgary.md",
+  "audit_report": "audits/2026-12-23-PM.md",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED"
+  },
+  "identity": "data-explainer lead (kinetic hook, size comparison with callouts, stamps, prey icon cutaway) + civic real map (city boundary, Fish Creek and Nose Hill Park, cumulative reveal) + storyteller drawn plate (bobcat on a backyard fence at dusk)",
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "durs": [
+    2.571,
+    5.355,
+    5.249,
+    3.605,
+    2.533
+   ],
+   "asr_mean_acc": 1.0,
+   "lines_checked": 5,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "names_heard": "Calgary's, Fish Creek Park, Nose Hill heard correctly; 'bobbed' added to the voice list after the first voicing heard 'bobtail'"
+  },
+  "qc": {
+   "stills": "PASS (fixed: empty map from the boundary format, framed window scene replaced by a full-bleed indoor room, lamp behind the stamp removed, land tone around the map, thumbnail logo off the hook)",
+   "final": "PASS (contact sheet + frames from the MP4; no 0 scores)",
+   "scores": {
+    "hook_frame0": 2,
+    "picture_change": 2,
+    "animation_explains": 2,
+    "text_sizes": 2,
+    "safe_areas_full_frame": 2,
+    "facts_match_claims": 2,
+    "captions_match_script": 2,
+    "sound": 2,
+    "ending": 2,
+    "thumbnail": 2
+   },
+   "loudness": "-14.5 LUFS integrated, -3.9 dBFS peak",
+   "size_mb": 3.1
+  },
+  "link": "https://calgaryinsight.ca/visit/river/ (HTTP 200 this run, title 'River & pathways: a visitor's guide · Calgary Insight'; names Fish Creek and Nose Hill)",
+  "facebook_topic_test": "PASS (nature subject Calgarians know, one-sentence twist; replicates 'Nature that doesn't belong here')",
+  "posted": [
+   {
+    "metricool_id": 483388525,
+    "uuid": "-1155058473086335827",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1155058473086335827",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-23T18:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 483388546,
+    "uuid": "2250585895638089969",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2250585895638089969",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-23T18:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "YouTube uploads on Dec 23 (Pacific quota day) with this one: 8, at the cap"
+   }
+  ],
+  "status": "done"
  }
 ]

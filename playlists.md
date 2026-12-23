@@ -70,7 +70,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 - [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube: [Short](https://www.youtube.com/shorts/XStBjUOxfec) · Facebook: [reel](https://facebook.com/reel/1851194105929320) · Instagram: [reel](https://www.instagram.com/reel/DhMMgGZBjTs/)
 - [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · Facebook: [reel](https://facebook.com/reel/1188891733534163) · Instagram: [reel](https://www.instagram.com/reel/DhOxY98xniJ/) · YouTube: failed (title over 100 characters), not published
-- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · YouTube: (Short failed: upload quota; not yet re-uploaded) · Facebook: [reel](https://facebook.com/reel/1177520408101299) · Instagram: [reel](https://www.instagram.com/reel/DhRWIjwxzel/)
+- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · YouTube: (Short failed: upload quota; re-upload scheduled Dec 24 11:00) · Facebook: [reel](https://facebook.com/reel/1177520408101299) · Instagram: [reel](https://www.instagram.com/reel/DhRWIjwxzel/)
+- [ ] 2026-12-23 · Are There Bobcats in Calgary? Yes, in the Neighbourhoods · (scheduled 18:30, not published yet)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
