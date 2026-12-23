@@ -16646,10 +16646,15 @@
     "videoThumbnailUrl": true,
     "first_comment": "https://calgaryinsight.ca/news/2026-12-19-new-bus-routes-snow-detours-and-holiday-schedules-all-arrive-for-trans/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
     "youtube_count_note": "YouTube posts in the 24 h either side of 19:45 Dec 22: Dec 21 19:45, Dec 22 11:00, Dec 22 14:00 (ERROR, not uploaded), + this; nothing scheduled Dec 23 yet: <= 8",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhReqtdv6L9/",
+     "youtube": "https://www.youtube.com/shorts/jCXKlBMG6uM"
+    },
+    "confirmed_by": "2026-12-23 FLAGSHIP run (getScheduledPosts)"
    }
   ],
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-23",
@@ -17105,9 +17110,11 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-22T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrl": "https://facebook.com/reel/1177520408101299",
+    "confirmed_by": "2026-12-23 FLAGSHIP run (getScheduledPosts)"
    },
    {
     "metricool_id": 481465907,
@@ -17118,9 +17125,17 @@
      "youtube short"
     ],
     "publish_at": "2026-12-22T18:30 America/Edmonton",
-    "status": "PENDING (scheduled; next run confirms)",
+    "status": "instagram PUBLISHED; youtube ERROR",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhRWIjwxzel/"
+    },
+    "detailedStatus": {
+     "youtube": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com'"
+    },
+    "confirmed_by": "2026-12-23 FLAGSHIP run (getScheduledPosts)",
+    "youtube_retry": "Not re-scheduled by the Dec 23 FLAGSHIP run: Dec 23-26 already reach the section 0 cap of 4 public YouTube uploads a day with higher-priority posts (Origins film and parts, flagships, Right Now); fun-fact Shorts are last in priority (0d YouTube rule 3). Left for the weekly review / a day with space."
    }
   ],
   "status": "done"

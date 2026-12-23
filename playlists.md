@@ -69,7 +69,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 - [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube: [Short](https://www.youtube.com/shorts/XStBjUOxfec) · Facebook: [reel](https://facebook.com/reel/1851194105929320) · Instagram: [reel](https://www.instagram.com/reel/DhMMgGZBjTs/)
 - [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · Facebook: [reel](https://facebook.com/reel/1188891733534163) · Instagram: [reel](https://www.instagram.com/reel/DhOxY98xniJ/) · YouTube: failed (title over 100 characters), not published
-- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · (scheduled, not published yet: Facebook Reel 2026-12-22 18:30, Metricool 481465865; Instagram Reel + YouTube Short 2026-12-22 18:30, Metricool 481465907)
+- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · YouTube: (Short failed: upload quota; not yet re-uploaded) · Facebook: [reel](https://facebook.com/reel/1177520408101299) · Instagram: [reel](https://www.instagram.com/reel/DhRWIjwxzel/)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -217,7 +217,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-19 · Calgary Snow Plow Map: Which Streets Get Cleared First? · YouTube: [Short](https://www.youtube.com/shorts/gVMj8sotNdE) · Instagram: [trial reel](https://www.instagram.com/reel/DhJwPu_gobq/)
 - [ ] 2026-12-20 · Is It Safe to Walk on a Frozen Storm Pond in Calgary? · YouTube: [Short](https://www.youtube.com/shorts/YA1_fHMfwcg) · Instagram: [reel](https://www.instagram.com/reel/DhMVErkhW0m/)
 - [ ] 2026-12-21 · Where Can You Sled in a Calgary Park? The City's 22 Hills · YouTube: [Short](https://www.youtube.com/shorts/XhyeDh3kV24) · Instagram: [reel](https://www.instagram.com/reel/DhO51gcBRyz/)
-- [ ] 2026-12-22 · Is Street Parking Free on Christmas Day in Calgary? Holiday Transit Too · (scheduled 19:45, not published yet)
+- [ ] 2026-12-22 · Is Street Parking Free on Christmas Day in Calgary? Holiday Transit Too · YouTube: [Short](https://www.youtube.com/shorts/jCXKlBMG6uM) · Instagram: [reel](https://www.instagram.com/reel/DhReqtdv6L9/)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
