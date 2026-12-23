@@ -1,0 +1,338 @@
+{
+ "summary": {
+  "v": {
+   "lines": 9,
+   "check": [],
+   "pauses_closed": [
+    1,
+    2,
+    5
+   ],
+   "mean_acc": 0.99
+  },
+  "speed": {
+   "lines": 1,
+   "check": [
+    0
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.0
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Calgary, this call sounds like the police chief. It isn't her.",
+    "said": "Calgary, this call sounds like the police chief. It isn't her.",
+    "heard": "Calgary, this call sounds like the police chief. It isn't her.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.649,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Police say scammers are using an AI voice that imitates Chief Katie McLellan.",
+    "said": "Police say scammers are using an AI voice that imitates Chief Katie McLellan.",
+    "heard": "Police say scammers are using an AI voice that imitates Chief Katie McLellan.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.664,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "scammers",
+      "before": "are",
+      "at": 1.15,
+      "was": 0.26,
+      "words": [
+       [
+        "scammers",
+        0.56,
+        1.12
+       ],
+       [
+        "are",
+        1.12,
+        1.48
+       ],
+       [
+        "using",
+        1.48,
+        1.74
+       ],
+       [
+        "an",
+        1.74,
+        1.9
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The calls appeared to come from the police non-emergency number.",
+    "said": "The calls appeared to come from the police non-emergency number.",
+    "heard": "The calls appeared to come from the police non-emergency number.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.357,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "come",
+      "before": "from",
+      "at": 1.35,
+      "was": 0.18,
+      "words": [
+       [
+        "come",
+        1.0,
+        1.28
+       ],
+       [
+        "from",
+        1.28,
+        1.66
+       ],
+       [
+        "the",
+        1.66,
+        1.78
+       ],
+       [
+        "police",
+        1.78,
+        2.1
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "One person was persuaded to move money into a cryptocurrency account, police say.",
+    "said": "One person was persuaded to move money into a cryptocurrency account, police say.",
+    "heard": "One person was persuaded to move money into a cryptocurrency account, police say.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.757,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "So far this year, police have had sixty-one reports of police impersonation scams, with about one point one million dollars lost.",
+    "said": "So far this year, police have had sixty-one reports of police impersonation scams, with about one point one million dollars lost.",
+    "heard": "So far this year, police have had 61 reports of police impersonation scams, with about $1.1 million lost.",
+    "acc": 0.909,
+    "mismatches": [
+     "point->(missing)",
+     "dollars->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 8.043,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Police say officers will never ask for money or cryptocurrency.",
+    "said": "Police say officers will never ask for money or cryptocurrency.",
+    "heard": "Police say officers will never ask for money or cryptocurrency.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.654,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "money",
+      "before": "or",
+      "at": 2.53,
+      "was": 0.31,
+      "words": [
+       [
+        "money",
+        2.2,
+        2.46
+       ],
+       [
+        "or",
+        2.46,
+        2.96
+       ],
+       [
+        "cryptocurrency",
+        2.96,
+        3.4
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Got a call like this? Ask for the officer's full name, regimental number and case file number.",
+    "said": "Got a call like this? Ask for the officer's full name, regimental number and case file number.",
+    "heard": "Got a call like this? Ask for the officer's full name, regimental number, and case file number.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.797,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Then hang up, and call the non-emergency line yourself to check.",
+    "said": "Then hang up, and call the non-emergency line yourself to check.",
+    "heard": "Then hang up and call the non-emergency line yourself to check.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.477,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Have you had a call like this? Yes or no? Drop your thoughts below.",
+    "said": "Have you had a call like this? Yes or no? Drop your thoughts below.",
+    "heard": "Have you had a call like this? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.768,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ],
+  "speed": [
+   {
+    "i": 0,
+    "text": "v",
+    "said": "v",
+    "heard": "vie",
+    "acc": 0.0,
+    "mismatches": [
+     "v->vie"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.04,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.96,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.0
+     }
+    ],
+    "dur": 0.704,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "check"
+   }
+  ]
+ }
+}

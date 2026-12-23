@@ -17371,9 +17371,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-23T12:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1831386028791573"
+    },
+    "confirmed_by": "2026-12-23 CIVIC run (getScheduledPosts 13:13)"
    },
    {
     "metricool_id": 482817382,
@@ -17383,9 +17387,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-23T12:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhTRtbmhO5E/"
+    },
+    "confirmed_by": "2026-12-23 CIVIC run (getScheduledPosts 13:13)"
    },
    {
     "metricool_id": 482817422,
@@ -17395,8 +17403,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-23T12:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/34tsl5OZ_DY"
+    },
+    "confirmed_by": "2026-12-23 CIVIC run (getScheduledPosts 13:13)"
    },
    {
     "metricool_id": 482817503,
@@ -17408,6 +17420,107 @@
     "publish_at": "2026-12-23T17:30 America/Edmonton",
     "status": "scheduled (next run confirms)",
     "videoThumbnailUrl": true
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Calgary police warn of a scam call that sounds like the chief: what to do",
+  "topic_used": "News explained: on Tue Dec 22, 2026 the Calgary Police Service warned that scammers used an AI-generated voice imitating Chief Katie McLellan on calls that appeared to come from the CPS non-emergency number; one person was persuaded to transfer money into a cryptocurrency account; 61 reports of police impersonation scams in 2026 so far with roughly $1.1 million lost; police will never ask for money or cryptocurrency transfers; ask for full name, regimental number and case file number, hang up and call 403-266-1234.",
+  "changed_from_calendar": null,
+  "why_this_story": "Most practical, widely reported Calgary story of the past 48 hours (Calgary Herald, LiveWire Calgary, CTV News Dec 22; The Canadian Press Dec 23; all citing a CPS release) and published in our Calgary News on Dec 22. Not in log.json. Passed over: the Dec 21 snowstorm ranking (same event as the Dec 20 and Dec 21 moments), the Bearspaw feeder main (Dec 21 CIVIC), Calgary Transit's Dec 21 route changes and Scotia Place construction (process updates).",
+  "facebook_topic_test": "FAIL (public-safety process story, not a place): Instagram + YouTube only.",
+  "central_figure": "61 reports of police impersonation scams in 2026 so far, roughly $1.1 million lost (CPS via LiveWire Calgary, Calgary Herald, The Canadian Press, Dec 22-23, 2026)",
+  "sources": [
+   "https://livewirecalgary.com/2026/12/22/scammers-alleged-to-be-using-calgary-police-chiefs-voice-in-ai-telephone-fraud/",
+   "https://ca.news.yahoo.com/ai-generated-voice-impersonations-calgary-215414818.html",
+   "https://ca.news.yahoo.com/calgary-police-warning-ai-scam-163823761.html",
+   "https://www.ctvnews.ca/calgary/article/calgary-police-warn-of-ai-scam-using-officers-voices-to-defraud-victims/"
+  ],
+  "length_s": 44.9,
+  "video_path": "studio-videos/2026-12-23-CIVIC/police-chief-ai-voice-scam.mp4",
+  "thumbnail": "studio-videos/2026-12-23-CIVIC/police-chief-ai-voice-scam-thumb.jpg",
+  "package": "packages/2026-12-23-CIVIC-police-chief-ai-voice-scam.md",
+  "scene": "production/2026-12-23-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (evidence chips, police-warning card, checklist) + Data Explainer counter and 61-icon grid + Storyteller full-frame ringing call screen; motif: the phone screen (red fake call, green call back)",
+  "link": "https://calgaryinsight.ca/news/2026-12-22-police-warn-of-scams-that-copy-officers-voices-including-the-chief-s/?utm_source=instagram&utm_medium=social&utm_campaign=police-chief-ai-voice-scam",
+  "link_check": "HTTP 200 by direct request, title 'Police warn of scams that copy officers' voices, including the chief's | Calgary News' (WebFetch was refused by the unattended permission gate).",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-23-CIVIC.md",
+   "note": "Round 1: quote card showed a paraphrase as a quote (fixed to 'POLICE SAY:' paraphrase). Round 2: L4 'impersonation scam reports' too broad (fixed to 'reports of police impersonation scams'). Round 3 APPROVED, no flags."
+  },
+  "narration": {
+   "lines": 9,
+   "durs": [
+    3.649,
+    4.664,
+    3.357,
+    4.757,
+    8.043,
+    3.654,
+    5.797,
+    3.477,
+    4.768
+   ],
+   "voice": "af_heart, base speed 1.05",
+   "asr_mean_acc": 0.99,
+   "asr_check": [],
+   "pauses_closed": [
+    1,
+    2,
+    5
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Katie McLellan": "heard correctly ('Chief Katie McLellan')",
+    "AI": "heard correctly"
+   },
+   "note": "line 4 mismatches are only the listen-back writing '$1.1 million' as digits; checked by listen-back model, not heard by a person"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "fixed on stills: caption over the caller name (moved up), '61' overlapping 'REPORTS', grid running into the $1.1 million line, thumbnail logo pill over 'non-emergency'",
+    "44.9 s, 1080x1920, 30 fps, -14.5 LUFS, peak -3.9 dBFS, 9.5 MB, no end card, no black frames; captions identical to the approved narration (checked by script)",
+    "ending scores 1: spoken question line is 4.8 s, so question to last frame is 6.1 s (over the 4 s target)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 483033606,
+    "uuid": "7154699578610630930",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7154699578610630930",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-23T15:00 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 23, with this one: 8 (<= 8; the Dec 22 18:30 ERROR not counted)"
    }
   ]
  }

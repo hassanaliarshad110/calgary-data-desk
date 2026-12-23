@@ -47,7 +47,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-21 · This Part of Calgary Was the Bottom of a Lake (Glacial Lake Calgary) · YouTube: [Short](https://www.youtube.com/shorts/lCRDP5Kvuas) / [film](https://www.youtube.com/watch?v=E_PcaI4LqAc) · Facebook: [reel](https://facebook.com/reel/1739735864532007) · Instagram: [reel](https://www.instagram.com/reel/DhOIS9PiKQ5/)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 - [ ] 2026-12-23 · The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue · (scheduled, not published yet: YouTube film 2026-12-23 09:30, Metricool 481337368; Parts 1-4 as Instagram Reel + YouTube Short Dec 23-26 10:00 via the link-up task, Part 1 also on Facebook)
-- [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · (scheduled, not published yet: Short to Facebook Reel, Instagram Reel and YouTube Short 2026-12-23 12:30, Metricool 482817364 / 482817382 / 482817422; YouTube film 17:30, Metricool 482817503)
+- [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
 
 ## Calgary Fun Facts
 
@@ -131,6 +131,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · Calgary Transit Fares 2027: What Changes and When · YouTube: [Short](https://www.youtube.com/shorts/kuaTZKQ11QA) · Instagram: [reel](https://www.instagram.com/reel/DhBhkqtsPPv/) · no Facebook (0d topic test)
 - [ ] 2026-12-18 · Why Calgary Tap Water Could Look Cloudy Soon: New Feeder Main · YouTube: [Short](https://www.youtube.com/shorts/yQrXWqngeFQ) · Instagram: [reel](https://www.instagram.com/reel/DhGrFgtzyiK/) · no Facebook (0d topic test)
 - [ ] 2026-12-21 · The water pipe that broke twice has been replaced (Bearspaw South feeder main) · YouTube: [Short](https://www.youtube.com/shorts/4ztNvabXhaU) · Instagram: [reel](https://www.instagram.com/reel/DhOZvDJlfSq/) (not on Facebook, 0d topic test)
+- [ ] 2026-12-23 · Calgary Police Chief AI Voice Scam: What to Do If You Get the Call · (scheduled, not published yet: Instagram Reel + YouTube Short 2026-12-23 15:00, Metricool 483033606; not on Facebook, 0d topic test)
 
 ## Calgary Moments
 
