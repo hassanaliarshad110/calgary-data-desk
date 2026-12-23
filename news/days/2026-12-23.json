@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-23",
+ "published_at": "2026-12-23T23:37:53Z",
+ "articles": [
+  {
+   "title": "Albertans hit by the government data breach will be contacted soon, officials say, as about 100 systems go offline",
+   "dek": "Senior civil servants say people whose information was posted online will hear from the province in the coming days or early January, while rolling outages of online services may continue.",
+   "section": "Alberta and Canada",
+   "updated_from": "2026-12-19-about-350-000-albertans-may-be-affected-by-government-data-breach-prov",
+   "body": [
+    "The Alberta government says it will contact residents whose personal information was posted online after the Dec. 12 cyberattack on provincial systems, and it warned on Wednesday that more online services could go offline as it tightens security [1][2][3].",
+    "Two senior civil servants briefed reporters on Dec. 23. Ron Anderson, deputy minister of executive council, said the full scope of the breach is still being determined and that the government would keep Albertans informed over the coming weeks [1]. The province has estimated that about 350,000 Albertans were affected [1][2][3][4].",
+    "Reports of the briefing differ on timing. The Canadian Press reported that affected people will be notified early next month [1], while CBC reported Anderson as saying the government would contact them directly in the coming days [4]. A shorter Canadian Press version said contact would come soon [2]. Anderson said affected people will receive information on credit protection and identity theft insurance [3], and Premier Danielle Smith has said they will be offered credit monitoring and identity theft protection [1][4].",
+    "The government has said the stolen data includes social insurance numbers, health-care numbers, names and home addresses, and that a criminal group posted it online [1]. Not every person affected had every type of information exposed [1]. About 500 gigabytes of records are involved, and officials said the files mix real and fake data [1][4]. Janak Alford, deputy minister of technology and innovation, said staff are working seven days a week to check the information and identify exactly who was affected, and that the many fake identities make that harder [1]. He said the government knows people have been downloading the posted data, but does not know how many [3].",
+    "Officials said the attackers got into an Alberta Wildfire training program [3]. Anderson said that apart from the wildfire application, the government has no indication that other systems or ministries were affected [3].",
+    "About 100 government services and platforms were taken offline earlier this week for security upgrades, including land registries, some court services and the administrative system that handles vehicle seizures and impaired-driving penalties [1][2]. Anderson said close to 20 of them were back online by Wednesday morning, and that restoring the rest would take hours to days rather than months [4]. He said a system being offline does not mean it was compromised [3]. Alford said Albertans should expect further disruptions if more vulnerabilities are found, and that the government will try to keep the impact small and be open about any interruptions [4].",
+    "Opposition NDP Leader Naheed Nenshi said waiting until the new year to contact people is not good enough, and said he wants to know why personal data was in a test environment that was not secure [3][4]. He also said neither the premier nor Technology and Innovation Minister Nate Glubish had held a news conference on the breach [4]."
+   ],
+   "key_facts": [
+    "Breach on Dec. 12; about 350,000 Albertans estimated affected",
+    "About 100 provincial systems taken offline; close to 20 back by Dec. 23",
+    "Stolen files total about 500 GB and mix real and fake records",
+    "Timing of notices reported as 'coming days' (CBC) and 'early January' (CP)"
+   ],
+   "topics": [
+    "Provincial",
+    "Technology",
+    "Public safety"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "sources": [
+    {
+     "title": "Officials say Albertans affected by major cyberattack to be contacted early January",
+     "outlet": "The Canadian Press via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/officials-albertans-affected-major-cyberattack-211844377.html",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Officials say Albertans affected by massive cyberattack to be contacted soon",
+     "outlet": "EverythingGP (The Canadian Press)",
+     "url": "https://everythinggp.com/2026/12/23/officials-say-albertans-affected-by-massive-cyberattack-to-be-contacted-soon/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Alberta government works to enhance security for online systems",
+     "outlet": "Red Deer Advocate via Today in BC",
+     "url": "https://todayinbc.com/2026/12/23/alberta-government-works-to-enhance-security-for-online-systems/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Alberta gov't says more system outages possible; NDP calls for more accountability from province",
+     "outlet": "CBC News via Yahoo News Canada",
+     "url": "https://ca.news.yahoo.com/alberta-govt-says-more-system-232048186.html",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-albertans-hit-by-the-government-data-breach-will-be-contacted-soon-off",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 476
+  },
+  {
+   "title": "Coun. Kim Tyers asks for an urgent briefing on the city's cybersecurity after attacks on the province and Rocky View County",
+   "dek": "City officials will report to the executive committee on Jan. 12, ahead of a planned audit report in February, according to the Ward 1 councillor.",
+   "section": "City Hall",
+   "wards": [
+    1
+   ],
+   "body": [
+    "Ward 1 Coun. Kim Tyers called on Wednesday for urgent action on the City of Calgary's cybersecurity, pointing to recent attacks on the Government of Alberta and Rocky View County [1].",
+    "In a media release, Tyers said she had heard concerns from residents, business owners and industry executives about how prepared the city is [1]. She asked city administration for a full briefing on security measures, weak points, protection of infrastructure and the city's emergency response plan [1]. According to her release, city officials will bring a report to the executive committee on Jan. 12 instead of waiting for an audit report expected in February [1].",
+    "The request follows a breach of provincial systems earlier this month that the province says may have affected about 350,000 people [1]. The province has said social insurance numbers, health-care numbers, names and home addresses were among the data taken, and it took registry services, some court services and other systems offline for security upgrades [1]. Rocky View County, which borders Calgary, was also hit by a cyberattack and is still investigating whether residents' data was exposed [1].",
+    "The city has already flagged the issue internally. In its mid-year risk report in July, the city listed cyber risk separately for the first time and rated it almost certain, with significant impact [1]. In the 2027-2030 budget, the city plans a separate cyber security business unit within its law, legislative services and security department, with $38 million in operating funding, $11 million in capital and five new positions over the four years [1]. Chief Cyber Security Officer Steve Biswanger said the money was needed to keep up with a growing threat, and warned that cuts would mean more incidents [1].",
+    "LiveWire Calgary reported that when it asked the city about threat levels and monitoring, the city replied on Dec. 22 that it does not publicly disclose details of its cybersecurity [1]."
+   ],
+   "key_facts": [
+    "Report to executive committee expected Jan. 12",
+    "City rated cyber risk 'almost certain' in its July risk report",
+    "2027-2030 budget: $38M operating, $11M capital, five new cyber positions"
+   ],
+   "charts": [
+    {
+     "title": "City cyber security funding in the 2027-2030 budget",
+     "kind": "bar",
+     "labels": [
+      "Operating",
+      "Capital"
+     ],
+     "series": [
+      {
+       "name": "Funding",
+       "values": [
+        38,
+        11
+       ]
+      }
+     ],
+     "unit": "$M",
+     "source": 1
+    }
+   ],
+   "topics": [
+    "City Council",
+    "Technology",
+    "Budget and taxes",
+    "City services"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "sources": [
+    {
+     "title": "Tyers calls for Calgary cybersecurity review in the wake of attacks against the province, Rocky View",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/23/calgary-cybersecurity-review-attack-alberta-rocky-view/",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-coun-kim-tyers-asks-for-an-urgent-briefing-on-the-city-s-cybersecurity",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 316
+  },
+  {
+   "title": "Seven guns seized and man charged after hit-and-run investigation in northeast Calgary",
+   "dek": "Police say a driver whose firearms licence was revoked after a November crash never surrendered his guns; officers found pistols, rifles, shotguns and muskets at his home.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police have charged a 64-year-old man after an investigation that began with a rear-end collision and ended with the seizure of seven firearms and about 300 rounds of ammunition from a northeast Calgary home [1][2].",
+    "Police said that at about 10:10 a.m. on Monday, Nov. 2, a driver stopped at a red light at 68 Street and McKnight Boulevard N.E. was hit from behind [1]. The other driver got out, showed possible signs of impairment and drove away, and the victim called police [1]. District 5 patrol officers found the vehicle outside a northeast home [1]. Police said the man refused to give a breath sample, is believed to have assaulted an officer, and told officers he had several firearms inside [1].",
+    "His possession and acquisition licence was revoked on Nov. 6 and he was ordered to surrender his firearms, police said [1]. On Nov. 18, the Alberta Chief Firearms Office told police it had no record that he had done so [1].",
+    "On Tuesday, Nov. 24, officers arrested him and searched his home in the 6800 block of 43 Avenue N.E. [1]. Police said they seized a Glock pistol, two muskets, two shotguns, two rifles, about 300 rounds of .22-calibre blank ammunition, a double-edged dagger and a karambit-style knife [1].",
+    "Gurgen Sargsyan, 64, of Calgary, faces 17 charges, including refusing to provide a breath sample, assaulting a police officer, resisting arrest, possessing firearms without a valid licence, possessing firearms while prohibited, failing to comply with probation and release orders, and failing to surrender firearms [1]. The charges have not been proven in court. He is next due in court on Jan. 12, 2027 [1].",
+    "Acting Staff Sgt. Ryan Self of District 5 credited the officers' follow-up work in the case [1]. Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Crash at 68 Street and McKnight Boulevard N.E. on Nov. 2",
+    "Licence revoked Nov. 6; no record of surrender by Nov. 18",
+    "Seven firearms and about 300 rounds seized Nov. 24",
+    "Accused next in court Jan. 12, 2027"
+   ],
+   "charts": [
+    {
+     "title": "Firearms seized",
+     "kind": "hbar",
+     "labels": [
+      "Pistol",
+      "Muskets",
+      "Shotguns",
+      "Rifles"
+     ],
+     "series": [
+      {
+       "name": "Seized",
+       "values": [
+        1,
+        2,
+        2,
+        2
+       ]
+      }
+     ],
+     "unit": "firearms",
+     "source": 1
+    }
+   ],
+   "topics": [
+    "Public safety",
+    "Courts",
+    "Roads and traffic"
+   ],
+   "image_query": "Calgary Police Service car",
+   "sources": [
+    {
+     "title": "Multiple firearms seized and charges laid following hit-and-run investigation",
+     "outlet": "Calgary Police Service (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/multiple-firearms-seized-and-charges-laid-following-hit-and-run-investigation/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Hit-and-run investigation leads to seizure of seven firearms in northeast Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/hit-and-run-investigation-leads-to-seizure-of-seven-firearms-in-northeast-calgary/",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-seven-guns-seized-and-man-charged-after-hit-and-run-investigation-in-n",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 302
+  },
+  {
+   "title": "Early-morning fire guts a Marda Loop business; police treat it as suspicious",
+   "dek": "Fifty firefighters fought the two-alarm blaze at a single-storey commercial building, and neighbours to the south were briefly moved out.",
+   "section": "Public safety",
+   "communities": [
+    "Marda Loop"
+   ],
+   "body": [
+    "A fire that destroyed a single-storey commercial building in the southwest community of Marda Loop early Wednesday is being investigated by police as suspicious, CTV News reported [1]. CTV identified the business as a barber shop [1].",
+    "Calgary Fire said crews were called to a structure fire in the 1900 block of 33 St. S.W. at 4:36 a.m. on Dec. 23 [2]. The building was fully involved in fire when crews arrived, and a second alarm was called [2]. Firefighters went inside and quickly knocked the fire down, the department said [2].",
+    "Residents of a home just south of the building were moved out for a time as a precaution [2]. In all, 17 fire apparatus and 50 firefighters responded, and no injuries were reported [2]. Crews stayed on scene to check for hot spots [2].",
+    "The fire department's release said the cause had not been determined and did not describe the fire as suspicious [2]; that description comes from police, as reported by CTV [1]. No arrests or further details had been announced by Wednesday afternoon."
+   ],
+   "key_facts": [
+    "Call came in at 4:36 a.m. Dec. 23",
+    "Two alarms; 17 apparatus and 50 firefighters",
+    "No injuries; cause not determined",
+    "Police investigating the fire as suspicious, CTV reports"
+   ],
+   "topics": [
+    "Public safety",
+    "Business"
+   ],
+   "image_query": "Calgary fire truck",
+   "sources": [
+    {
+     "title": "Fire at barber shop in Marda Loop being investigated as suspicious: police",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/fire-at-barber-shop-in-marda-loop-being-investigated-as-suspicious-police/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Marda Loop Fire",
+     "outlet": "Calgary Fire Department (City of Calgary Newsroom)",
+     "url": "https://newsroom.calgary.ca/marda-loop-fire/",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-early-morning-fire-guts-a-marda-loop-business-police-treat-it-as-suspi",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 177
+  },
+  {
+   "title": "Roads improve as crews move into communities, and Calgary looks set for a white Christmas",
+   "dek": "Main and secondary routes are in better shape after Monday's storm, side streets are still being cleared, and the forecast calls for mild, mostly sunny days with no new snow.",
+   "section": "Transit and roads",
+   "body": [
+    "Calgary's snow crews have moved from the busiest roads to community and transit routes after Monday's storm, and the city's forecast points to milder, mostly sunny days through the holidays [1][2].",
+    "By 6 a.m. Wednesday, many secondary routes were in better shape, while side streets, parking lots and sidewalks and pathways were still being cleared, CTV reported [2]. On- and off-ramps, bridge decks and some intersections were still slick or had a thin layer of snow and ice that morning [2].",
+    "The city says crews spend the first 36 hours after a storm on the busiest routes, then move to priority 2 routes [1]. Those include community and transit roads that carry more than 5,000 vehicles a day, such as Kensington Road and Acadia Drive, as well as signalized intersections and crosswalks, emergency routes near hospitals and fire stations, bus routes, roads with on-street bike lanes and known trouble spots [1]. Crews plow driving lanes, not curb or parking lanes [1]. The city does not clear most residential streets or back lanes and only levels ruts there when needed [1].",
+    "As of the city's Wednesday morning update, no parking ban was declared, parking was allowed on snow routes and Calgary Transit snow detours were not in effect [1]. The city reminds property owners that sidewalks next to homes and businesses must be cleared within 24 hours after snow stops falling, and it offers a salt-sand mix for sidewalks [1]. Deerfoot Trail, Stoney Trail and Tsuut'ina Trail are provincial highways maintained by contractors, not the city [1].",
+    "The forecast calls for a high near 1 C on Thursday and highs between -2 C and 1 C through at least New Year's Eve, with no new snow expected in Calgary for at least a week [2]. Even with some melting, enough snow from Monday's storm is expected to remain for a white Christmas, defined as at least two centimetres of snow on the ground at 7 a.m. on Dec. 25 [2]."
+   ],
+   "key_facts": [
+    "Crews now on priority 2 routes such as Kensington Road and Acadia Drive",
+    "No parking ban; no transit snow detours as of Wednesday morning",
+    "Highs of -2 C to 1 C expected through New Year's Eve, no new snow for a week",
+    "White Christmas expected: at least 2 cm of snow on the ground at 7 a.m. Dec. 25"
+   ],
+   "topics": [
+    "Roads and traffic",
+    "Weather",
+    "City services",
+    "Transit"
+   ],
+   "image_query": "snow plow Calgary",
+   "sources": [
+    {
+     "title": "Snow and ice clearing update",
+     "outlet": "City of Calgary",
+     "url": "https://www.calgary.ca/roads/conditions/snow-ice.html",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Calgary Snow Cleanup Continues as White Christmas Forecast Confirmed for December 25",
+     "outlet": "CTV News via Head Topics",
+     "url": "https://ca.headtopics.com/news/calgary-snow-cleanup-continues-as-white-christmas-forecast-90994726",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-roads-improve-as-crews-move-into-communities-and-calgary-looks-set-for",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 329
+  },
+  {
+   "title": "City urges Calgarians to check the new blue-bin rules and keep batteries out of the trash over the holidays",
+   "dek": "Snack bags, aerosols and cosmetic tubes now go in the blue bin, while lights and lithium-ion batteries need special drop-offs, the city says.",
+   "section": "Environment and weather",
+   "body": [
+    "With holiday packaging piling up, the City of Calgary is reminding residents that the list of what goes in the blue bin changed this fall [1].",
+    "Aidan Fernandes, a waste division specialist with the city, gave a sorting demonstration at a recycling facility on Dec. 22 [1]. He said that since Oct. 1, flexible snack bags, cosmetic tubes, foam packaging and aerosol cans have been accepted in blue bins [1]. Examples include chip bags, hairspray cans, meat containers, deodorant sticks and toothpaste tubes [1]. All items must be empty, clean and loose rather than bagged [1].",
+    "Christmas trees can be cut up and put in the green compost bin or taken to a city drop-off site, but lights must be removed first [1]. Strings of lights at the end of their life go to a special drop-off, not the black or blue bin, because they tangle the machinery at the recycling facility, Fernandes said [1].",
+    "Fernandes also warned against putting rechargeable electronics, such as laptops, vapes and portable chargers, in any household bin [1]. He said an item likely holds a battery if it lights up, makes noise, connects wirelessly or needs charging [1]. The city has had about 100 landfill fires linked to lithium-ion batteries so far this year, he said [1].",
+    "Drop-off locations and the city's holiday collection guide are listed at calgary.ca/holidays [1]."
+   ],
+   "key_facts": [
+    "Since Oct. 1: snack bags, aerosols, cosmetic tubes and foam packaging accepted in blue bins",
+    "Items must be empty, clean and loose",
+    "About 100 landfill fires linked to lithium-ion batteries this year",
+    "Lights and batteries go to special drop-offs"
+   ],
+   "topics": [
+    "Environment",
+    "City services"
+   ],
+   "image_query": "recycling bin",
+   "sources": [
+    {
+     "title": "Sort before you toss: Calgary flags new recycling rules ahead of the holidays",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/22/sort-calgary-recycling-rules-holidays-epr/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-23-city-urges-calgarians-to-check-the-new-blue-bin-rules-and-keep-batteri",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 226
+  },
+  {
+   "title": "Petition against Alberta's new high school graduation rules nears 3,800 signatures",
+   "dek": "The online petition, believed to have been started by a Calgary high school student, objects to fewer required humanities, math and science classes in grades 11 and 12.",
+   "section": "Alberta and Canada",
+   "updated_from": "2026-11-18-educators-raise-literacy-and-university-entry-concerns-over-alberta-s-",
+   "body": [
+    "An online petition opposing Alberta's new high school graduation requirements had nearly 3,800 signatures as of this week, LiveWire Calgary reported [1]. The petition was launched on Nov. 15, two days after the province announced the changes, and is believed to have been started by an anonymous Calgary high school student [1]. LiveWire said it could not reach the creator, listed only by initials [1].",
+    "The new rules let students earn a diploma with fewer core classes and more electives, and add a revised, mandatory physical education course [1]. Required credits in English language arts, social studies, math and science fall by 15 [1]. The 100-credit minimum for a diploma stays, and students must still write at least one 30-level diploma exam [1]. Students entering Grade 10 in 2028 will be the first group affected, with the changes reaching Grade 11 in fall 2029 and Grade 12 in fall 2030 [1].",
+    "Under the current rules, students take four humanities classes and two math and science classes across grades 11 and 12; under the new rules they would take two humanities classes and one math or science class [1]. The petition argues that less emphasis on the humanities will hurt literacy [1].",
+    "Alberta Teachers' Association president Jason Schilling said in a statement that removing the requirements risks leaving students less prepared [1]. Education and Childcare Minister Demetrios Nicolaides has said student advisory council members helped inform the decision, and a Dec. 18 statement from his ministry said student feedback shaped the changes [1]. The ministry says humanities remain mandatory in Grade 10 and that students must still take at least 10 more humanities credits across grades 11 and 12 [1].",
+    "For context, LiveWire noted that Alberta scored 499 in reading in the 2025 PISA assessment, the highest of any province, while Canada's reading score fell 17 points from 2022 [1]."
+   ],
+   "key_facts": [
+    "Petition launched Nov. 15; nearly 3,800 signatures",
+    "Required core credits drop by 15; 100-credit minimum stays",
+    "First affected: students entering Grade 10 in 2028",
+    "Grades 11-12: from 4 humanities and 2 math/science classes to 2 and 1"
+   ],
+   "charts": [
+    {
+     "title": "Core classes required across grades 11 and 12",
+     "kind": "bar",
+     "labels": [
+      "Humanities",
+      "Math or science"
+     ],
+     "series": [
+      {
+       "name": "Current rules",
+       "values": [
+        4,
+        2
+       ]
+      },
+      {
+       "name": "New rules",
+       "values": [
+        2,
+        1
+       ]
+      }
+     ],
+     "unit": "classes",
+     "source": 1
+    }
+   ],
+   "topics": [
+    "Education",
+    "Provincial"
+   ],
+   "image_query": "high school classroom",
+   "sources": [
+    {
+     "title": "Local petition against Alberta's new graduation requirements garners nearly 3,800 signatures",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/23/petition-alberta-new-graduation-requirements-signatures/",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-23-petition-against-alberta-s-new-high-school-graduation-rules-nears-3-80",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T23:37:53Z",
+   "words": 309
+  }
+ ]
+}
