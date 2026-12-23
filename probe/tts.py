@@ -25,10 +25,10 @@ _cfg (all optional):
 import json, os, re, sys, subprocess, urllib.request, difflib, unicodedata
 
 out = sys.argv[1]; os.makedirs(os.path.join(out, 'raw'), exist_ok=True)
-# --- temporary RIGHTNOW fetch (2026-12-23) ---
+# --- temporary RIGHTNOW fetch 2 (2026-12-23) ---
 import time, threading, concurrent.futures as cf
-mw = os.path.join(out, 'rightnow1223'); os.makedirs(mw, exist_ok=True)
-def _get(u, n=4, pause=10, t=30):
+mw = os.path.join(out, 'rightnow1223b'); os.makedirs(mw, exist_ok=True)
+def _get(u, n=3, pause=5, t=60):
     err = ''
     for i in range(n):
         try: return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=t).read().decode('utf-8', 'replace')
@@ -36,30 +36,22 @@ def _get(u, n=4, pause=10, t=30):
             err = 'ERR ' + repr(e); print(u[:90], err, flush=True); time.sleep(pause)
     return err
 def _wd():
-    time.sleep(330); open(os.path.join(mw, 'WATCHDOG.txt'), 'w').write('timed out'); os._exit(0)
+    time.sleep(280); open(os.path.join(mw, 'WATCHDOG.txt'), 'w').write('timed out'); os._exit(0)
 threading.Thread(target=_wd, daemon=True).start()
 A = 'https://api.weather.gc.ca/collections/'
-def swob(day):
-    for host in ('https://dd.weather.gc.ca', 'https://hpfx.collab.science.gc.ca'):
-        for base in (host + '/today/observations/swob-ml/%s/CYYC/' % day, host + '/%s/WXO-DD/observations/swob-ml/%s/CYYC/' % (day, day)):
-            idx = _get(base, 1, 1, 25)
-            files = [] if idx.startswith('ERR') else sorted(set(re.findall(r'href="([^"]+\.xml)"', idx)))
-            if not files: continue
-            def one(f):
-                return f, dict(re.findall(r'<element name="([^"]+)"[^>]*?value="([^"]*)"', _get(base + f, 3, 2, 25)))
-            with cf.ThreadPoolExecutor(8) as ex: json.dump(dict(ex.map(one, files)), open(os.path.join(mw, 'swob_%s.json' % day), 'w'), indent=0)
-            return
-J = [('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw'),
+J = [('citypage_ab52.json', A + 'citypageweather-realtime/items/ab-52?f=json&lang=en'),
      ('alerts_api.json', A + 'weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50'),
-     ('citypage_ab52.json', A + 'citypageweather-realtime/items/ab-52?f=json&lang=en')]
-for y in range(1955, 2026):
-    for st in ((2205,) if y < 2012 else (2205, 50430) if y <= 2013 else (50430,)):
-        J.append(('dec_%d_%d.csv' % (y, st), 'https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=%d&Year=%d&Month=12&Day=25&timeframe=2&submit=Download+Data' % (st, y)))
-J.append(('dec_2026_50430.csv', 'https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2026&Month=12&Day=23&timeframe=2&submit=Download+Data'))
+     ('metar.txt', 'https://aviationweather.gov/api/data/metar?ids=CYYC&hours=36&format=raw'),
+     ('climate_daily_3031092.json', A + 'climate-daily/items?f=json&CLIMATE_IDENTIFIER=3031092&LOCAL_DATE=2026-12-15/2026-12-23&limit=50'),
+     ('climate_daily_3031093.json', A + 'climate-daily/items?f=json&CLIMATE_IDENTIFIER=3031093&LOCAL_DATE=2026-12-15/2026-12-23&limit=50')]
+for day in ('20261223', '20261222', '20261221'):
+    fn = '%s-%s-%s-1200-CYYC-MAN-swob.xml' % (day[:4], day[4:6], day[6:])
+    J.append(('swob_%s_1200_dd.xml' % day, 'https://dd.weather.gc.ca/today/observations/swob-ml/%s/CYYC/%s' % (day, fn)))
+    J.append(('swob_%s_1200_hpfx.xml' % day, 'https://hpfx.collab.science.gc.ca/%s/WXO-DD/observations/swob-ml/%s/CYYC/%s' % (day, day, fn)))
+json.dump(J, open(os.path.join(mw, 'urls.json'), 'w'), indent=0)
 def dl(j): open(os.path.join(mw, j[0]), 'w').write(_get(j[1]))
-with cf.ThreadPoolExecutor(12) as ex:
-    fs = [ex.submit(dl, j) for j in J] + [ex.submit(swob, d) for d in ('20261222', '20261223')]
-    cf.wait(fs)
+with cf.ThreadPoolExecutor(8) as ex:
+    fs = [ex.submit(dl, j) for j in J]; cf.wait(fs)
 sys.stdout.flush(); os._exit(0)
 # --- end block ---
 HERE = os.path.dirname(os.path.abspath(__file__))
