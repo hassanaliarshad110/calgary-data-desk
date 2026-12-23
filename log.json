@@ -17232,7 +17232,7 @@
     "ending": 2
    }
   },
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 482391251,
@@ -17241,7 +17241,13 @@
      "instagram",
      "facebook"
     ],
-    "publish_at": "2026-12-23T11:00"
+    "publish_at": "2026-12-23T11:00",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1428173525846081",
+     "instagram": "https://www.instagram.com/reel/DhTH4l7h7j_/"
+    },
+    "confirmed_by": "2026-12-23 FLAGSHIP run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-23T11:00"
