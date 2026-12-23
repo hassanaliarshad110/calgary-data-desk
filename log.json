@@ -17273,5 +17273,136 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Half of This Calgary Village Was Built Somewhere Else: Heritage Park (Calgary Insight Origins)",
+  "topic_used": "Heritage Park Historical Village: the park says 50% of its over 180 exhibits and service structures are relocated and restored originals; three journeys: the Canmore Opera House (1898 band hall, last show 1960, slated for demolition, donated by Canmore Mines 1964), Prince House (Peter Prince, 1894, west end, moved 1967), the Montefiore Institute / Little Synagogue on the Prairie (near Sibbald, opened 1916, grain storage, a family home in Hanna from 1940 for almost 70 years, lifted June 2008, restored near Strathmore, arrived 4:00 a.m. Nov 26, 2008).",
+  "changed_from_calendar": null,
+  "central_figure": "Half: 50% of Heritage Park's over 180 exhibits and service structures are relocated and restored originals (heritagepark.ca, What We're All About)",
+  "sources": [
+   "https://heritagepark.ca/what-were-all-about/",
+   "https://heritagepark.ca/our-story/",
+   "https://heritagepark.ca/exhibits/canmore-opera-house/",
+   "https://heritagepark.ca/exhibits/prince-house/",
+   "https://heritagepark.ca/exhibits/montefiore-institute/",
+   "https://stories.canmoremuseum.com/?p=1442",
+   "https://www.rmotoday.com/canmore/canmores-history-was-built-on-coal-1578712",
+   "https://www.calgary.ca/parks/princes-island-park",
+   "https://en.wikipedia.org/wiki/Little_Synagogue_on_the_Prairie",
+   "https://thebaronhirschcommunity.org/the-little-synagogue-on-the-canadian-prairie/",
+   "https://jewishcalgary.org/the-little-synagogue-on-the-prairie-project",
+   "https://en.wikipedia.org/wiki/Sibbald",
+   "https://en.wikipedia.org/wiki/Hanna,_Alberta",
+   "https://en.wikipedia.org/wiki/Heritage_Park_Historical_Village"
+  ],
+  "link": "https://calgaryinsight.ca/visit/explore/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=heritage-park-moved",
+  "link_check": "WebFetch of calgaryinsight.ca refused by the unattended run's permission gate (PROVENANCE_REQUIRED); the page is built from main (web/explore.py, visit/explore/), and visit.py lists 'Heritage Park Historical Village' (id 'heritage').",
+  "facebook_topic_test": "PASS (a place most Calgarians know + one surprise; sibling of 'where it came from' and 'what it used to be')",
+  "length_s": {
+   "short": 65.1,
+   "youtube": 72.67
+  },
+  "video_path": [
+   "studio-videos/2026-12-23-FLAGSHIP/heritage-park-moved-short.mp4",
+   "studio-videos/2026-12-23-FLAGSHIP/heritage-park-moved-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-23-FLAGSHIP/heritage-park-moved-thumb.jpg",
+   "studio-videos/2026-12-23-FLAGSHIP/heritage-park-moved-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-23-FLAGSHIP-heritage-park-moved.md",
+  "production": "production/2026-12-23-FLAGSHIP/",
+  "identity": "Storyteller lead (dusk drone over the real Glenmore Reservoir and peninsula, OSM); Data Explainer borrowed (waffle 50/25/25, stamps); Civic Analyst borrowed (attributed sources, route maps on Natural Earth Alberta outline)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-23-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.993,
+   "lines": 14,
+   "check": 0,
+   "pauses_closed": []
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving drone + falling buildings + hook word",
+    "short 65.1 s / wide 72.7 s, no end card",
+    "-14.4 LUFS both; 27.0 MB / 28.0 MB"
+   ]
+  },
+  "youtube_count_note": "Dec 23 YouTube uploads: Origins film 09:30, Origins Part 1 10:00, this Short 12:30, this film 17:30 = 4 public (section 0 cap); plus an unlisted Heroes of Calgary review copy at 07:47 posted by another task.",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 482817364,
+    "uuid": "4528141678004161141",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4528141678004161141",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-23T12:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 482817382,
+    "uuid": "-7438728537415200964",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-7438728537415200964",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-23T12:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 482817422,
+    "uuid": "7269651585102596622",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7269651585102596622",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-23T12:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 482817503,
+    "uuid": "-3187768764203118789",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3187768764203118789",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-23T17:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "videoThumbnailUrl": true
+   }
+  ]
  }
 ]

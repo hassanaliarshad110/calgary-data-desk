@@ -1,0 +1,301 @@
+{
+ "summary": {
+  "v": {
+   "lines": 14,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.993
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "About half of this Calgary village was built somewhere else.",
+    "said": "About half of this Calgary village was built somewhere else.",
+    "heard": "About half of this Calgary village was built somewhere else.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.795,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Heritage Park, on the Glenmore Reservoir, opened in nineteen sixty-four.",
+    "said": "Heritage Park, on the Glenmore Reservoir, opened in nineteen sixty-four.",
+    "heard": "Heritage Park on the Glenmore Reservoir opened in 1964.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.459,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Today, the park says half of its exhibits and structures are originals, moved here and restored.",
+    "said": "Today, the park says half of its exhibits and structures are originals, moved here and restored.",
+    "heard": "Today the park says half of its exhibits and structures are originals, moved here and restored.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.525,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "This log hall was built in Canmore in eighteen ninety-eight, by members of the coal company's brass band.",
+    "said": "This log hall was built in Canmore in eighteen ninety-eight, by members of the coal company's brass band.",
+    "heard": "This log haul was built in Canmore in 1898 by members of the coal company's brass band.",
+    "acc": 0.947,
+    "mismatches": [
+     "hall->haul"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.947
+     }
+    ],
+    "dur": 6.144,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "It became the Canmore Opera House. After its last show, it was set to be torn down.",
+    "said": "It became the Canmore Opera House. After its last show, it was set to be torn down.",
+    "heard": "it became the Canmore Opera House. After its last show, it was set to be torn down.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.887,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Instead, its owner, Canmore Mines, gave it to Heritage Park in nineteen sixty-four.",
+    "said": "Instead, its owner, Canmore Mines, gave it to Heritage Park in nineteen sixty-four.",
+    "heard": "Instead, its owner, Canmore Mines, gave it to Heritage Park in 1964.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.227,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "This house stood in Calgary's west end. Peter Prince, the lumberman Prince's Island is named after, built it in eighteen ninety-four.",
+    "said": "This house stood in Calgary's west end. Peter Prince, the lumberman Prince's Island is named after, built it in eighteen ninety-four.",
+    "heard": "This house stood in Calgary's West End. Peter Prince, the Lumberman Prince's Island, is named after, built it in 1894.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.66,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "It was moved here in nineteen sixty-seven.",
+    "said": "It was moved here in nineteen sixty-seven.",
+    "heard": "It was moved here in 1967.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.411,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "And this little building was a synagogue, school and meeting hall for Jewish families near Sibbald, by the Saskatchewan border.",
+    "said": "And this little building was a synagogue, school and meeting hall for Jewish families near Sibbald, by the Saskatchewan border.",
+    "heard": "And this little building was a synagogue, school, and meeting hall for Jewish families near Sibald by the Saskatchewan border.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.019,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Later it stored grain, then became a family home in Hanna for almost seventy years.",
+    "said": "Later it stored grain, then became a family home in Hanna for almost seventy years.",
+    "heard": "Later it stored grain, then became a family home in Hanna for almost 70 years.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.8,
+    "input_lufs": -22.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "In two thousand eight, building movers lifted it off its foundation. Months later, it reached Heritage Park at four in the morning.",
+    "said": "In two thousand eight, building movers lifted it off its foundation. Months later, it reached Heritage Park at four in the morning.",
+    "heard": "In 2008, building movers lifted it off its foundation. Months later, it reached Heritage Park at 4 in the morning.",
+    "acc": 0.955,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.955
+     }
+    ],
+    "dur": 7.233,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "Today, all three stand in one Calgary village.",
+    "said": "Today, all three stand in one Calgary village.",
+    "heard": "Today, all three stand in one Calgary village.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.773,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "Is moving an old building the best way to save it?",
+    "said": "Is moving an old building the best way to save it?",
+    "heard": "Is moving an old building the best way to save it?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.475,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "yes or no. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -47,6 +47,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-21 · This Part of Calgary Was the Bottom of a Lake (Glacial Lake Calgary) · YouTube: [Short](https://www.youtube.com/shorts/lCRDP5Kvuas) / [film](https://www.youtube.com/watch?v=E_PcaI4LqAc) · Facebook: [reel](https://facebook.com/reel/1739735864532007) · Instagram: [reel](https://www.instagram.com/reel/DhOIS9PiKQ5/)
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 - [ ] 2026-12-23 · The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue · (scheduled, not published yet: YouTube film 2026-12-23 09:30, Metricool 481337368; Parts 1-4 as Instagram Reel + YouTube Short Dec 23-26 10:00 via the link-up task, Part 1 also on Facebook)
+- [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · (scheduled, not published yet: Short to Facebook Reel, Instagram Reel and YouTube Short 2026-12-23 12:30, Metricool 482817364 / 482817382 / 482817422; YouTube film 17:30, Metricool 482817503)
 
 ## Calgary Fun Facts
 
