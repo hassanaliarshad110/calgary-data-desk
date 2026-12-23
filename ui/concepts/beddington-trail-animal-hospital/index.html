@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Beddington Trail Animal Hospital · unofficial website concept</title>
+<meta name="description" content="Unofficial website concept for Beddington Trail Animal Hospital, a veterinary clinic for dogs, cats and rabbits at 176 Bedford Drive NE, Calgary. Prepared by Hassan Ali of Calgary Insight.">
+<meta property="og:title" content="Beddington Trail Animal Hospital · unofficial website concept">
+<meta property="og:description" content="A design concept by Calgary Insight. Not the official Beddington Trail Animal Hospital website.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F7F4EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233B2A4F'/%3E%3Ccircle cx='22' cy='24' r='5' fill='%23F7F4EF'/%3E%3Ccircle cx='42' cy='24' r='5' fill='%23F7F4EF'/%3E%3Ccircle cx='14' cy='35' r='4.5' fill='%23F7F4EF'/%3E%3Ccircle cx='50' cy='35' r='4.5' fill='%23F7F4EF'/%3E%3Cpath d='M32 33c-7 0-13 8-13 13 0 4 3 6 7 6 2 0 4-1 6-1s4 1 6 1c4 0 7-2 7-6 0-5-6-13-13-13z' fill='%239CC5A8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F4EF; --surface:#FFFFFF; --sage:#E3EFE6; --sage2:#9CC5A8; --sageInk:#2F6A45; --lav:#EEE9F4; --cream:#FBF1DD;
+  --ink:#1E1827; --plum:#3B2A4F; --plum2:#5A4275; --muted:#5C5668; --faint:#7A7484; --line:#E7E1D8;
+  --amber:#C77D1A;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.heading-1{font-size:3.75rem;line-height:1;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:3rem;line-height:1;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:2.25rem;line-height:2.5rem;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:1.875rem;line-height:2.25rem;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:1.5rem;line-height:2rem;font-weight:600}
+.heading-6{font-size:1.25rem;line-height:1.75rem;font-weight:600}
+.title-2{font-size:1.125rem;line-height:1.75rem;font-weight:500}
+.title-3{font-size:1rem;line-height:1.5rem;font-weight:500}
+.title-4{font-size:.875rem;line-height:1.25rem;font-weight:500}
+.body-1{font-size:1rem;line-height:1.5rem;font-weight:600}
+.body-3{font-size:1rem;line-height:1.5rem;font-weight:400}
+.body-4{font-size:.875rem;line-height:1.25rem;font-weight:600}
+.body-6{font-size:.875rem;line-height:1.25rem;font-weight:400}
+.button-md{font-size:1rem;line-height:1.5rem;font-weight:600}
+.button-sm{font-size:.875rem;line-height:1.25rem;font-weight:600}
+.caption-3{font-size:.75rem;line-height:1rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.caption-4{font-size:.75rem;line-height:1rem;font-weight:500}
+.caption-5{font-size:.75rem;line-height:1rem;font-weight:400}
+.muted{color:var(--muted)} .faint{color:var(--faint)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--plum);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--sage2);outline-offset:3px;border-radius:8px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--plum);color:#F4EEF8;text-align:center;padding:8px 16px}
+.concept strong{font-weight:600}
+
+/* nav */
+.navwrap{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0;pointer-events:none}
+nav.bar{pointer-events:auto;display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(59,42,79,.10);border-radius:9999px;padding:8px 8px 8px 16px;box-shadow:0 8px 24px rgba(30,24,39,.06)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+.brand span{font-weight:600;font-size:.875rem;line-height:1.25rem;letter-spacing:-.01em}
+.links{display:flex;gap:4px;list-style:none}
+.links a{display:block;padding:8px 12px;border-radius:9999px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.links a:hover{background:var(--lav);color:var(--ink)}
+.links a[aria-current="true"]{background:var(--lav);color:var(--plum)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),box-shadow .3s var(--ease)}
+.btn svg{width:20px;height:20px}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--plum);color:#fff;box-shadow:0 6px 16px rgba(59,42,79,.22)}
+.btn-primary:hover{background:var(--plum2)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--lav)}
+.btn-pill{border-radius:9999px}
+.btn-lg{padding:12px 16px}
+.menu-toggle{display:none;width:40px;height:40px;border-radius:9999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;position:relative}
+.menu-toggle i{position:absolute;left:12px;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-toggle i:nth-child(1){top:14px}.menu-toggle i:nth-child(2){top:19px}.menu-toggle i:nth-child(3){top:24px}
+.menu-open .menu-toggle i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-toggle i:nth-child(2){opacity:0}
+.menu-open .menu-toggle i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(247,244,239,.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 48px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease);padding:12px 0;border-bottom:1px solid var(--line)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:80px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--sage);color:var(--sageInk);border-radius:9999px;padding:4px 12px}
+.eyebrow svg{width:16px;height:16px}
+.hero h1{margin-top:24px;max-width:680px;padding-bottom:8px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{margin-top:24px;max-width:680px;font-size:1.125rem;line-height:1.75rem;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.proof div{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.proof svg{width:20px;height:20px;color:var(--sageInk)}
+
+.today{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 48px rgba(30,24,39,.07)}
+.today-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.status{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none;border-radius:9999px;padding:4px 12px;background:var(--sage);color:var(--sageInk)}
+.status.closed{background:#F6E7E2;color:#9A3B22}
+.status.lunch{background:var(--cream);color:#8A5A12}
+.status i{width:8px;height:8px;border-radius:9999px;background:currentColor}
+.hours{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hours div{display:flex;justify-content:space-between;padding:8px 16px;border-bottom:1px solid var(--line)}
+.hours div:last-child{border-bottom:0}
+.hours .is-today{background:var(--lav);font-weight:600}
+.note{display:flex;gap:12px;margin-top:16px;background:var(--cream);border-radius:16px;padding:12px 16px}
+.note svg{width:20px;height:20px;flex:none;color:var(--amber);margin-top:2px}
+.today .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:680px}
+.sec-head p{margin-top:16px}
+.kicker{color:var(--plum2);margin-bottom:12px}
+
+.species{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.sp{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.sp .ic{width:48px;height:48px;border-radius:16px;background:var(--lav);display:grid;place-items:center;flex:none}
+.sp .ic svg{width:28px;height:28px;color:var(--plum)}
+
+.reveal-sec{padding:128px 0;background:var(--plum)}
+.reveal-sec p{max-width:880px;color:#fff}
+.reveal-sec .w{opacity:.3;transition:opacity .6s var(--ease)}
+.reveal-sec .w.on{opacity:1}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;transition:transform .5s var(--ease),box-shadow .3s var(--ease)}
+.svc:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(30,24,39,.07)}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--sage);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px;color:var(--sageInk)}
+.svc h3{margin-top:16px}
+.svc p{margin-top:8px}
+.svc.wide{grid-column:span 3;display:flex;gap:24px;align-items:center;background:var(--lav);border-color:transparent}
+.svc.wide .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:9999px;padding:4px 12px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px 24px;position:relative}
+.step .num{width:40px;height:40px;border-radius:9999px;background:var(--plum);color:#fff;display:grid;place-items:center;font-weight:600}
+.step h3{margin-top:16px}
+.step p{margin-top:8px}
+
+.season{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.season-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px}
+.months{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:16px}
+.months span{text-align:center;padding:8px 0;border-radius:8px;background:var(--bg);color:var(--faint);font-size:.75rem;line-height:1rem;font-weight:500}
+.months span.on{background:var(--sage2);color:#123521}
+
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.person{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;gap:16px;align-items:center}
+.avatar{width:56px;height:56px;border-radius:9999px;display:grid;place-items:center;font-weight:600;color:var(--plum);background:var(--lav);flex:none}
+.person.owner{background:var(--plum);border-color:var(--plum);color:#fff}
+.person.owner .avatar{background:rgba(255,255,255,.14);color:#fff}
+.person.owner .muted{color:#D9CFE6}
+.support{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px}
+.support ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;margin-top:16px}
+.dl dt{color:var(--faint)}
+.dl dd a{text-decoration:none;border-bottom:1px solid var(--sage2)}
+.mapcard{background:var(--sage);border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;position:relative;overflow:hidden}
+.mapcard svg.grid{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.mapcard > *{position:relative}
+.pin{display:flex;align-items:center;gap:12px}
+.pin .dot{width:48px;height:48px;border-radius:9999px;background:var(--plum);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(59,42,79,.14)}
+.pin .dot svg{width:24px;height:24px;color:#fff}
+
+.faq{margin-top:48px;display:grid;gap:12px;max-width:880px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 24px}
+summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary svg{width:20px;height:20px;flex:none;transition:transform .5s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--muted)}
+
+.final{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:64px 48px;text-align:center}
+.final h2{max-width:680px;margin:0 auto}
+.final p{max-width:560px;margin:16px auto 0}
+.final .cta-row{justify-content:center}
+
+footer{padding:64px 0 96px;border-top:1px solid var(--line)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.foot ul{list-style:none;display:grid;gap:8px;margin-top:12px}
+.foot a{text-decoration:none;color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+
+.callbar{display:none}
+
+[data-reveal]{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  [data-reveal]{transform:none;transition:opacity .4s linear}
+  .reveal-sec .w{opacity:1}
+  .btn:hover,.svc:hover{transform:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .svc-grid,.team-grid{grid-template-columns:1fr 1fr}
+  .svc.wide{grid-column:span 2}
+}
+@media (max-width:860px){
+  .links,.nav-call{display:none}
+  .menu-toggle{display:block}
+  nav.bar{width:100%;justify-content:space-between}
+  .heading-1{font-size:2.25rem;line-height:2.5rem}
+  .heading-2{font-size:1.875rem;line-height:2.25rem}
+  .heading-3{font-size:1.5rem;line-height:2rem}
+  .hero{padding:48px 0 48px}
+  section{padding:64px 0}
+  .reveal-sec{padding:80px 0}
+  .species,.steps,.season,.visit-grid,.foot{grid-template-columns:1fr}
+  .svc-grid,.team-grid{grid-template-columns:1fr}
+  .svc.wide{grid-column:auto;flex-direction:column;align-items:flex-start}
+  .final{padding:48px 24px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;padding:8px}
+  .callbar .btn{border-radius:12px}
+  footer{padding-bottom:128px}
+  .concept{padding:8px 12px}
+  .navwrap{top:56px}
+  html{scroll-padding-top:136px}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept caption-5" role="note"><strong>Unofficial design concept by Hassan Ali · Calgary Insight.</strong> Not the official Beddington Trail Animal Hospital website.</div>
+
+<div class="navwrap" id="top">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Beddington Trail Animal Hospital, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#3B2A4F"/><circle cx="22" cy="24" r="5" fill="#F7F4EF"/><circle cx="42" cy="24" r="5" fill="#F7F4EF"/><circle cx="14" cy="35" r="4.5" fill="#F7F4EF"/><circle cx="50" cy="35" r="4.5" fill="#F7F4EF"/><path d="M32 33c-7 0-13 8-13 13 0 4 3 6 7 6 2 0 4-1 6-1s4 1 6 1c4 0 7-2 7-6 0-5-6-13-13-13z" fill="#9CC5A8"/></svg>
+      <span>Beddington Trail<br>Animal Hospital</span>
+    </a>
+    <ul class="links title-4">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#visit-steps">Your visit</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#find">Hours and location</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-primary btn-pill button-sm nav-call" href="tel:+14032638101">
+      <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg>
+      403 263 8101
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><i></i><i></i><i></i></button>
+  </nav>
+</div>
+<div class="panel heading-5" id="panel" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#visit-steps">Your visit</a>
+  <a href="#team">Team</a>
+  <a href="#find">Hours and location</a>
+  <a href="#faq">FAQ</a>
+  <a href="tel:+14032638101">Call 403 263 8101</a>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div data-reveal>
+      <span class="eyebrow caption-4"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg>Bedford Drive NE · Beddington, Calgary</span>
+      <h1 class="heading-1">Thorough vet care for<br>dogs, cats and rabbits<br>in North Calgary</h1>
+      <p class="sub">Checkups, vaccines, dentistry, spay and neuter surgery and in&nbsp;house digital X&nbsp;ray, under one roof on Bedford Drive NE. Open Monday to Saturday.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg button-md" href="https://beddingtonvet.com/request_appointment.html" rel="noopener">
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 32h-24v-8a8 8 0 0 0-16 0v8H88v-8a8 8 0 0 0-16 0v8H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16zm0 48H48V48h24v8a8 8 0 0 0 16 0v-8h80v8a8 8 0 0 0 16 0v-8h24z"/></svg>
+          Request an appointment
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="tel:+14032638101">Call 403 263 8101</a>
+      </div>
+      <div class="proof body-6">
+        <div><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Six veterinarians on the team</div>
+        <div><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>X&nbsp;rays taken and read on site</div>
+      </div>
+    </div>
+
+    <aside class="today" aria-label="Today at the hospital" data-reveal>
+      <div class="today-head">
+        <p class="title-2">Today at the hospital</p>
+        <span class="status caption-4" id="status"><i></i><span id="statusText">Hours</span></span>
+      </div>
+      <div class="hours body-6" id="hours">
+        <div data-d="1"><span>Monday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="2"><span>Tuesday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="3"><span>Wednesday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="4"><span>Thursday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="5"><span>Friday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="6"><span>Saturday</span><span>9:00 am to 5:00 pm</span></div>
+        <div data-d="0"><span>Sunday</span><span>Closed</span></div>
+      </div>
+      <div class="note body-6">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24zm56 112h-56a8 8 0 0 1-8-8V72a8 8 0 0 1 16 0v48h48a8 8 0 0 1 0 16z"/></svg>
+        <span>Closed for lunch every day from 12:30 to 1:00 pm.</span>
+      </div>
+      <div class="btns">
+        <a class="btn btn-primary button-sm" href="tel:+14032638101">Call now</a>
+        <a class="btn btn-ghost button-sm" href="https://www.google.com/maps/search/?api=1&query=Beddington+Trail+Animal+Hospital+176+Bedford+Drive+NE+Calgary" rel="noopener">Directions</a>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<!-- WHO WE SEE -->
+<section id="who" style="padding-top:32px">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">Who we see</p>
+      <h2 class="heading-3">Small animals, and the rabbits too</h2>
+    </div>
+    <div class="species">
+      <div class="sp" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M239.71 125l-16.42-88a16 16 0 0 0-19.61-12.58l-.31.09L150.85 40h-45.7L52.63 24.56l-.31-.09A16 16 0 0 0 32.71 37.05L16.29 125a15.77 15.77 0 0 0 9.12 17.52A16.26 16.26 0 0 0 32.12 144 15.48 15.48 0 0 0 40 141.84V184a40 40 0 0 0 40 40h96a40 40 0 0 0 40-40v-42.2a15.5 15.5 0 0 0 7.88 2.16 16.31 16.31 0 0 0 6.69-1.46 15.77 15.77 0 0 0 9.14-17.5zM96 140a12 12 0 1 1 12-12 12 12 0 0 1-12 12zm40 41.66V192a8 8 0 0 1-16 0v-10.34l-13.66-13.65a8 8 0 0 1 11.32-11.32L128 167l10.34-10.35a8 8 0 0 1 11.32 11.32zM160 140a12 12 0 1 1 12-12 12 12 0 0 1-12 12z"/></svg></div>
+        <div><h3 class="title-2">Dogs</h3><p class="body-6 muted">Puppy visits, yearly exams, vaccines chosen for your dog's risk, dental cleanings and surgery.</p></div>
+      </div>
+      <div class="sp" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 40v80c0 53-39.4 96-88 96s-88-43-88-96V40a8 8 0 0 1 13.66-5.66L80.79 61.5A110.6 110.6 0 0 1 128 51a110.6 110.6 0 0 1 47.21 10.5l27.13-27.16A8 8 0 0 1 216 40zM96 140a12 12 0 1 0-12-12 12 12 0 0 0 12 12zm64 0a12 12 0 1 0-12-12 12 12 0 0 0 12 12zm-18.34 26.34L128 180l-13.66-13.66a8 8 0 0 0-11.32 11.32l14.34 14.34-.36 2.12a8 8 0 0 0 15.78 2.64l.22-1.29.22 1.29a8 8 0 0 0 15.78-2.64l-.36-2.12 14.34-14.34a8 8 0 0 0-11.32-11.32z"/></svg></div>
+        <div><h3 class="title-2">Cats</h3><p class="body-6 muted">Kitten care, vaccines, skin problems, spay and neuter, and day boarding when your cat needs watching after surgery.</p></div>
+      </div>
+      <div class="sp" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M104 112C92 80 88 40 100 28s28 28 28 64c0-36 16-76 28-64s8 52-4 84"/><ellipse cx="128" cy="164" rx="60" ry="52"/><circle cx="108" cy="156" r="2" fill="currentColor"/><circle cx="148" cy="156" r="2" fill="currentColor"/></svg></div>
+        <div><h3 class="title-2">Rabbits</h3><p class="body-6 muted">Exotic care for rabbits, from checkups to diagnostics. Call ahead so the right vet is booked.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE REVEAL -->
+<section class="reveal-sec" aria-label="Our approach">
+  <div class="wrap">
+    <p class="heading-2" id="tagline">Find it early at a yearly exam,<br>treat it here with our own X&nbsp;ray,<br>and keep them healthy for years.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">Services</p>
+      <h2 class="heading-3">Everything a family pet needs, from first shots to senior years</h2>
+      <p class="body-3 muted">Prevention comes first: regular exams, good food, parasite control and vaccines planned around your pet's own risk.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16zm-34.32 69.66l-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32z"/></svg></div>
+        <h3 class="title-2">Wellness and prevention</h3>
+        <p class="body-6 muted">Yearly physical exams, parasite control and a vaccine plan based on how your pet lives.</p>
+      </article>
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M220 160a12 12 0 1 1-12-12 12 12 0 0 1 12 12zm-4.55 39.29A48.08 48.08 0 0 1 168 240h-24a48.05 48.05 0 0 1-48-48v-40.4A64 64 0 0 1 40 88V40a8 8 0 0 1 8-8h24a8 8 0 0 1 0 16H56v40a48 48 0 0 0 48.64 48c26.11-.34 47.36-22.25 47.36-48.83V48h-16a8 8 0 0 1 0-16h24a8 8 0 0 1 8 8v47.17c0 32.84-24.53 60.29-56 64.31V192a32 32 0 0 0 32 32h24a32.06 32.06 0 0 0 31.22-25 40 40 0 1 1 16.23.27z"/></svg></div>
+        <h3 class="title-2">Physical examinations</h3>
+        <p class="body-6 muted">A head to tail exam by touch, plus yearly bloodwork we recommend for the same reasons your own doctor does.</p>
+      </article>
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M171 71.42C154.53 60.73 137.5 64 128 66.6 118.5 64 101.47 60.73 85 71.42 60.89 87.07 64 124.69 69.29 154c5.26 29.12 15.1 61.07 30.71 66.17a12.29 12.29 0 0 0 3.83.6c11.14 0 15.84-15.3 19.73-27.92 1.37-4.44 3.53-11.45 4.44-12.85.91 1.4 3.07 8.41 4.44 12.85 4.25 13.79 9.48 30.81 23.56 27.32 15.61-5.1 25.45-37.05 30.71-66.17 5.29-29.31 8.4-66.93-15.71-82.58z"/></svg></div>
+        <h3 class="title-2">Dentistry</h3>
+        <p class="body-6 muted">Cleanings and extractions by appointment, after a pre dental exam that checks your pet is fit for the procedure.</p>
+      </article>
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16zm-40 144h-80a8 8 0 0 1 0-16h80a8 8 0 0 1 0 16zm0-40h-80a8 8 0 0 1 0-16h80a8 8 0 0 1 0 16zm0-40h-80a8 8 0 0 1 0-16h80a8 8 0 0 1 0 16z"/></svg></div>
+        <h3 class="title-2">Digital X&nbsp;ray</h3>
+        <p class="body-6 muted">In house radiology, so injuries are assessed quickly and the next step, medical or surgical, is decided the same visit.</p>
+      </article>
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 64h-40v-8a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v8H40a16 16 0 0 0-16 16v128a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V80a16 16 0 0 0-16-16zM96 56a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v8H96zm64 96h-24v24a8 8 0 0 1-16 0v-24H96a8 8 0 0 1 0-16h24v-24a8 8 0 0 1 16 0v24h24a8 8 0 0 1 0 16z"/></svg></div>
+        <h3 class="title-2">Surgery</h3>
+        <p class="body-6 muted">Spay and neuter and other surgery by our own veterinarians. Ask the team what your pet's procedure involves.</p>
+      </article>
+      <article class="svc" data-reveal>
+        <div class="ic"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240 208h-16V120a16 16 0 0 0-5.17-11.78l-80-75.48-.11-.11a16 16 0 0 0-21.53 0l-.11.11-80 75.48A16 16 0 0 0 32 120v88H16a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16zm-88 0h-48v-48a8 8 0 0 1 8-8h32a8 8 0 0 1 8 8z"/></svg></div>
+        <h3 class="title-2">Diagnostics and hospital care</h3>
+        <p class="body-6 muted">Medical diagnostics and hospitalized treatment, with day boarding when a pet needs to be watched after surgery.</p>
+      </article>
+      <article class="svc wide" data-reveal>
+        <div>
+          <h3 class="title-2">Also at the hospital</h3>
+          <div class="chips body-6">
+            <span class="chip">Behaviour consultations</span>
+            <span class="chip">Nutrition consultations</span>
+            <span class="chip">Veterinary diets and treats</span>
+            <span class="chip">Special order foods</span>
+            <span class="chip">Small animal day boarding</span>
+            <span class="chip">Cremation services</span>
+            <span class="chip">House calls</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW A VISIT WORKS -->
+<section id="visit-steps" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">Your visit</p>
+      <h2 class="heading-3">Three steps from request to a clear plan</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="num">1</div>
+        <h3 class="title-2">Request a time</h3>
+        <p class="body-6 muted">Send a request online or call. The team confirms by phone within 24 to 48 hours. For an emergency, always call.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="num">2</div>
+        <h3 class="title-2">Meet the vet</h3>
+        <p class="body-6 muted">A full physical exam, questions answered, and X&nbsp;rays or tests on site if something needs a closer look.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="num">3</div>
+        <h3 class="title-2">Leave with a plan</h3>
+        <p class="body-6 muted">Vaccines, food and parasite control set for your pet, and a date for the next checkup.</p>
+      </div>
+    </div>
+    <div class="season">
+      <div class="season-card" data-reveal>
+        <p class="caption-3 kicker">Seasonal reminder</p>
+        <h3 class="title-2">Heartworm season in Alberta runs April through September</h3>
+        <div class="months" aria-label="Heartworm season: April to September">
+          <span>J</span><span>F</span><span>M</span><span class="on">A</span><span class="on">M</span><span class="on">J</span><span class="on">J</span><span class="on">A</span><span class="on">S</span><span>O</span><span>N</span><span>D</span>
+        </div>
+        <p class="body-6 muted" style="margin-top:16px">Call the hospital for tips on protecting your dog before the season starts.</p>
+      </div>
+      <div class="season-card" data-reveal>
+        <p class="caption-3 kicker">Start of the year</p>
+        <h3 class="title-2">Spay and neuter focus</h3>
+        <p class="body-6 muted" style="margin-top:12px">Each new year the team puts extra focus on spaying and neutering and explains the benefits to owners. Ask at your next visit if your pet is due.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">Team</p>
+      <h2 class="heading-3">Six veterinarians and the people who keep the day running</h2>
+    </div>
+    <div class="team-grid">
+      <div class="person owner" data-reveal><div class="avatar">AB</div><div><p class="title-2">Dr. Atal Bahadur</p><p class="body-6 muted">Owner and veterinarian</p></div></div>
+      <div class="person" data-reveal><div class="avatar">WS</div><div><p class="title-2">Dr. W. Sam</p><p class="body-6 muted">Veterinarian</p></div></div>
+      <div class="person" data-reveal><div class="avatar">GS</div><div><p class="title-2">Dr. G. Singla</p><p class="body-6 muted">Veterinarian</p></div></div>
+      <div class="person" data-reveal><div class="avatar">HS</div><div><p class="title-2">Dr. H. Sandhu</p><p class="body-6 muted">Veterinarian</p></div></div>
+      <div class="person" data-reveal><div class="avatar">RB</div><div><p class="title-2">Dr. Rohini Bahrdwaj</p><p class="body-6 muted">Veterinarian</p></div></div>
+      <div class="person" data-reveal><div class="avatar">GS</div><div><p class="title-2">Dr. Gagandeep Sekhon</p><p class="body-6 muted">Veterinarian</p></div></div>
+    </div>
+    <div class="support" data-reveal>
+      <p class="title-3">Technicians and front desk</p>
+      <ul class="body-6">
+        <li class="chip">Taylor Power · Practice Manager, R.V.T.</li>
+        <li class="chip">Kareena Johansen · R.V.T.</li>
+        <li class="chip">Eight reception and tech support staff</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS + LOCATION -->
+<section id="find" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">Hours and location</p>
+      <h2 class="heading-3">On Bedford Drive NE, open six days a week</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="card" data-reveal>
+        <h3 class="title-2">Beddington Trail Animal Hospital</h3>
+        <dl class="dl body-6">
+          <dt>Address</dt><dd>Bay #5, 176 Bedford Drive NE<br>Calgary, Alberta T3K 2M9</dd>
+          <dt>Phone</dt><dd><a href="tel:+14032638101">403 263 8101</a></dd>
+          <dt>Fax</dt><dd>403 263 8108</dd>
+          <dt>Email</dt><dd><a href="mailto:beddingtonvet@gmail.com">beddingtonvet@gmail.com</a></dd>
+          <dt>Hours</dt><dd>Monday to Saturday, 9:00 am to 5:00 pm<br>Closed 12:30 to 1:00 pm for lunch<br>Sunday closed</dd>
+        </dl>
+      </div>
+      <div class="mapcard" data-reveal>
+        <svg class="grid" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-20 90 C 90 70, 170 130, 420 100"/><path d="M60 -20 L 120 320"/><path d="M260 -20 C 240 120, 300 200, 280 320"/></g><g stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".7"><path d="M-20 200 L 420 230"/><path d="M180 -20 L 200 320"/></g></svg>
+        <div class="pin"><div class="dot"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.17 83.41 134.55a8 8 0 0 0 9.18 0C136 236.17 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg></div><p class="title-3">176 Bedford Drive NE</p></div>
+        <div class="cta-row" style="margin-top:0">
+          <a class="btn btn-primary button-md" href="https://www.google.com/maps/search/?api=1&query=Beddington+Trail+Animal+Hospital+176+Bedford+Drive+NE+Calgary" rel="noopener">Get directions</a>
+          <a class="btn btn-ghost button-md" href="https://www.facebook.com/pages/Beddington-Trail-Animal-Hospital/274792522581829" rel="noopener">Facebook page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="caption-3 kicker">FAQ</p>
+      <h2 class="heading-3">Questions owners ask before booking</h2>
+    </div>
+    <div class="faq">
+      <details data-reveal><summary class="title-3">Which animals do you treat?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Dogs and cats, plus rabbits as exotics.</p></details>
+      <details data-reveal><summary class="title-3">How do I book an appointment?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Call 403 263 8101, or send a request online. A team member confirms your time by phone, usually within 24 to 48 hours.</p></details>
+      <details data-reveal><summary class="title-3">What if it is an emergency?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Please phone the hospital right away instead of sending a request online.</p></details>
+      <details data-reveal><summary class="title-3">Does my pet need an exam before a dental cleaning?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Yes. A pre dental exam shows what needs to be done and checks that your pet is healthy enough for the procedure.</p></details>
+      <details data-reveal><summary class="title-3">Can you take X&nbsp;rays on site?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Yes. The hospital has in house digital X&nbsp;ray, so injuries can be assessed without a referral elsewhere.</p></details>
+      <details data-reveal><summary class="title-3">Can you order a food you do not stock?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Often, yes. The hospital carries veterinary diets for cats and dogs, including hypoallergenic and kidney formulas, and can usually special order a brand it does not carry.</p></details>
+      <details data-reveal><summary class="title-3">Are you open over lunch or on Sunday?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">The hospital closes from 12:30 to 1:00 pm each day and is closed on Sunday.</p></details>
+      <details data-reveal><summary class="title-3">Do you offer house calls and cremation?<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="body-6">Both are listed among the hospital's services. Call the front desk for details and availability.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final" data-reveal>
+      <h2 class="heading-3">Book your pet's next checkup</h2>
+      <p class="body-3 muted">Request a time online or call the front desk. Monday to Saturday, 9:00&nbsp;am to 5:00&nbsp;pm.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg button-md" href="https://beddingtonvet.com/request_appointment.html" rel="noopener">Request an appointment</a>
+        <a class="btn btn-ghost btn-lg button-md" href="tel:+14032638101">Call 403 263 8101</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p class="title-3">Beddington Trail Animal Hospital</p>
+      <p class="body-6 muted" style="margin-top:8px">Bay #5, 176 Bedford Drive NE, Calgary, Alberta T3K 2M9</p>
+      <p class="caption-5 faint" style="margin-top:16px">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official Beddington Trail Animal Hospital website. Every fact on this page comes from the hospital's own public pages. The paw mark is a concept mark, not the hospital's logo, and no photos of the hospital are used. The official site is <a href="https://beddingtonvet.com/" rel="noopener">beddingtonvet.com</a>.</p>
+    </div>
+    <div>
+      <p class="title-4">On this page</p>
+      <ul class="body-6"><li><a href="#services">Services</a></li><li><a href="#visit-steps">Your visit</a></li><li><a href="#team">Team</a></li><li><a href="#find">Hours and location</a></li><li><a href="#faq">FAQ</a></li></ul>
+    </div>
+    <div>
+      <p class="title-4">Contact</p>
+      <ul class="body-6"><li><a href="tel:+14032638101">403 263 8101</a></li><li><a href="mailto:beddingtonvet@gmail.com">beddingtonvet@gmail.com</a></li><li><a href="https://beddingtonvet.com/request_appointment.html" rel="noopener">Appointment request</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary button-sm" href="tel:+14032638101">Call 403 263 8101</a>
+  <a class="btn btn-ghost button-sm" href="https://beddingtonvet.com/request_appointment.html" rel="noopener">Request a visit</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // section reveals
+  var els = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else { els.forEach(function(el){el.classList.add('in');}); }
+
+  // tagline word reveal
+  var tag = document.getElementById('tagline');
+  var html = tag.innerHTML.split('<br>').map(function(line){
+    return line.trim().split(/\s+/).map(function(w){return '<span class="w">'+w+'</span>';}).join(' ');
+  }).join('<br>');
+  tag.innerHTML = html;
+  var words = tag.querySelectorAll('.w');
+  if (reduce) { words.forEach(function(w){w.classList.add('on');}); }
+  else {
+    var ticking=false;
+    function update(){
+      var line = window.innerHeight*0.62;
+      words.forEach(function(w){ if (w.getBoundingClientRect().top < line) w.classList.add('on'); });
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
+    update();
+  }
+
+  // today status (Calgary time)
+  try {
+    var parts = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Edmonton',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){var p=parts.find(function(x){return x.type===t;});return p?p.value:'';};
+    var dayMap={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var d=dayMap[get('weekday').slice(0,3)], h=parseInt(get('hour'),10)%24, m=parseInt(get('minute'),10), t=h*60+m;
+    var row=document.querySelector('#hours [data-d="'+d+'"]'); if(row) row.classList.add('is-today');
+    var st=document.getElementById('status'), tx=document.getElementById('statusText');
+    if (d===0 || t<540 || t>=1020) { st.classList.add('closed'); tx.textContent='Closed now'; }
+    else if (t>=750 && t<780) { st.classList.add('lunch'); tx.textContent='Lunch until 1:00 pm'; }
+    else { tx.textContent='Open now'; }
+  } catch(e) {}
+
+  // mobile menu
+  var body=document.body, btn=document.querySelector('.menu-toggle'), panel=document.getElementById('panel');
+  var links=panel.querySelectorAll('a');
+  links.forEach(function(a,i){a.style.transitionDelay=Math.min(i*60,400)+'ms';});
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',open?'false':'true');
+  }
+  btn.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'));});
+  links.forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+  // current section in nav
+  var navLinks=document.querySelectorAll('.links a');
+  if ('IntersectionObserver' in window) {
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ navLinks.forEach(function(a){a.setAttribute('aria-current', a.getAttribute('href')==='#'+e.target.id ? 'true':'false');}); } });},{rootMargin:'-40% 0px -55% 0px'});
+    ['services','visit-steps','team','find','faq'].forEach(function(id){var s=document.getElementById(id); if(s) so.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
