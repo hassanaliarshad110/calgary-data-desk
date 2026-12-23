@@ -3000,3 +3000,55 @@ export function daralImara({ w = 60, d = 60, h = 12, seed = 82, col = '#b89a72' 
     RB.forEach((b, i) => { const k = clamp(u * 1.6 - .3 - (i % 5) * .05); S.set(b[2] * 1.4 * k + .001, b[2] * .55 * k + .001, b[2] * k + .001); E.set(b[3] * .2, b[3], 0); Q.setFromEuler(E); V.set(b[0], b[2] * .2 * k, b[1]); M.compose(V, Q, S); rub.setMatrixAt(i, M); }); rub.instanceMatrix.needsUpdate = true; } };
   g.userData.ruin(0); return g;
 }
+
+// ---------- ep83 (Ibn Fahd al-Hilli, Karbala): fahdShrine ----------
+// fahdShrine: an ORIGINAL model of a scholar's house in Karbala that became his shrine and a seminary: a brick courtyard block on a street (+z),
+// the ground floor an arcade (mosque and pilgrims' lodging, lamp-lit arches), an upper storey of small arched windows (the seminary), and over the
+// back room a small tiled (kashani) dome with a script band and a gold finial above his grave. grow(u): 0 = only the plain one-storey house,
+// .3-.7 the upper storey rises, .6-1 the dome rises; glow(v) lights the arches, windows and the dome band at night (keep ≤ .9);
+// userData.domeTop / door / grave anchors. Origin ground centre, street side +z.
+export function fahdShrine({ w = 22, d = 20, seed = 83 } = {}) {
+  const g = new THREE.Group(); const r = rng(seed);
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c09a6c', mortar: '#8c6a46', repeat: [6, 2] }), roughness: .95 });
+  const brick2 = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#b88f62', mortar: '#8c6a46', repeat: [6, 2] }), roughness: .95 });
+  const trim = MAT.tile({ base: '#1b6d82', line: '#f2e6c6', accent: '#e0b040', repeat: [10, 1] });
+  const H1 = 5, H2 = 4.2, t = .6;
+  const box = (grp, sx, sy, sz, x, y, z, m = brick) => { const b = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), m); b.position.set(x, y, z); grp.add(b); return b; };
+  // ground floor: arcade on the street, plain walls round a court
+  const ground = new THREE.Group(); g.add(ground);
+  const arc = arcade({ n: 5, w: w / 5, h: H1, aw: 2.9, ah: 3.9, depth: .9, mat: brick, trim }); arc.position.set(0, 0, d / 2); ground.add(arc);
+  box(ground, t, H1, d, -w / 2, H1 / 2, 0); box(ground, t, H1, d, w / 2, H1 / 2, 0); box(ground, w, H1, t, 0, H1 / 2, -d / 2);
+  const slab = box(ground, w + .4, .35, d + .4, 0, H1 + .17, 0, brick2); slab.scale.set(1, 1, 1);
+  const lit = []; // emissive panels: the lamp-lit backs of the arches, the windows
+  const em = (col, k0 = 0) => { const m = new THREE.MeshStandardMaterial({ color: '#1a1006', emissive: col, emissiveIntensity: k0, roughness: 1 }); lit.push(m); return m; };
+  const archBack = em('#ffb45a'); for (let i = 0; i < 5; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(2.7, 3.7), archBack); p.position.set(-w / 2 + w / 10 + i * w / 5, 1.85, d / 2 - .8); ground.add(p); }
+  const floor = tiledFloor({ w: w - 1, d: d - 1, base: '#cdb48c', line: '#8a6b45', accent: '#1b6d82', rep: 6 }); floor.position.y = .03; ground.add(floor);
+  // upper storey (the seminary): a ring of rooms with small arched windows on every side
+  const upper = new THREE.Group(); upper.position.y = H1 + .35; g.add(upper);
+  box(upper, w, H2, t, 0, H2 / 2, d / 2 - .3, brick2); box(upper, w, H2, t, 0, H2 / 2, -d / 2 + .3, brick2); box(upper, t, H2, d, -w / 2 + .3, H2 / 2, 0, brick2); box(upper, t, H2, d, w / 2 - .3, H2 / 2, 0, brick2);
+  const band = box(upper, w + .3, .45, d + .3, 0, H2 + .2, 0, trim); band.scale.set(1, 1, 1);
+  const winM = em('#ffc070');
+  const winGeo = (() => { const s = new THREE.Shape(); const ww = .5, hh = 1.0; s.moveTo(-ww, 0); s.lineTo(-ww, hh); s.absarc(0, hh, ww, Math.PI, 0, true); s.lineTo(ww, 0); s.lineTo(-ww, 0); return new THREE.ShapeGeometry(s, 8); })();
+  const addWins = (n, len, place) => { for (let i = 0; i < n; i++) { const m = new THREE.Mesh(winGeo, winM); place(m, -len / 2 + len / n * (i + .5)); upper.add(m); } };
+  addWins(7, w - 2, (m, x) => { m.position.set(x, 1.3, d / 2 + .02); });
+  addWins(6, d - 2, (m, z) => { m.position.set(w / 2 + .02, 1.3, z); m.rotation.y = Math.PI / 2; });
+  addWins(6, d - 2, (m, z) => { m.position.set(-w / 2 - .02, 1.3, z); m.rotation.y = -Math.PI / 2; });
+  // the tomb room's dome over the back of the court, on a square base and an octagonal drum, tiled turquoise with a yellow pattern, gold finial
+  const tomb = new THREE.Group(); tomb.position.set(0, H1 + .35, -d / 4 + .5); g.add(tomb);
+  box(tomb, 8, 3.2, 8, 0, 1.6, 0, brick);
+  const drum = new THREE.Mesh(new THREE.CylinderGeometry(3.6, 3.8, 2.2, 8), brick2); drum.position.y = 3.2 + 1.1; tomb.add(drum);
+  const bandM = new THREE.MeshStandardMaterial({ map: tileTex({ base: '#0f3f7a', line: '#f2e6c6', accent: '#f0c040', repeat: [8, 1] }), emissive: '#f0c060', emissiveIntensity: 0, roughness: .5 }); lit.push(bandM);
+  const ring = new THREE.Mesh(new THREE.CylinderGeometry(3.66, 3.66, .7, 32, 1, true), bandM); ring.position.y = 3.2 + 1.6; tomb.add(ring);
+  const kashi = new THREE.MeshStandardMaterial({ map: tileTex({ base: '#1e8a9a', line: '#f6efd8', accent: '#e8c040', repeat: [10, 3] }), roughness: .45, metalness: .05 });
+  const dm = dome({ r: 3.4, h: 4.8, drumH: .01, onion: 1.08, ribs: 12, windows: 0, mat: kashi, finial: true }); dm.position.y = 5.4; tomb.add(dm);
+  const glowS = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex('rgba(255,214,140,1)'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); glowS.scale.set(14, 10, 1); glowS.position.y = 6; tomb.add(glowS);
+  // the grave inside (seen through the arches): green cloth inside a copper enclosure
+  const grave = plainGrave({ l: 2, w: .8, cloth: '#1d5a3a', seed }); grave.position.set(0, 0, -d / 4 + .5); g.add(grave);
+  const A = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+  const anchors = { domeTop: A(0, H1 + .35 + 5.4 + 9, -d / 4 + .5), door: A(0, H1 + 1, d / 2 + 1), grave: A(0, 1.6, -d / 4 + .5) };
+  let G = 1, V = 0;
+  const apply = () => { const u2 = clamp((G - .3) / .4), u3 = clamp((G - .6) / .4); upper.scale.y = Math.max(.001, u2); upper.visible = u2 > .01; tomb.scale.set(1, Math.max(.001, u3), 1); tomb.visible = u3 > .01;
+    lit.forEach(m => m.emissiveIntensity = (m === winM ? 1.4 * u2 : m === bandM ? .5 * u3 : 1.3) * V); glowS.material.opacity = .22 * V * u3; };
+  g.userData = { ...anchors, anchors, grave, upper, tomb, dome: dm, grow: u => { G = clamp(u); apply(); }, glow: v => { V = clamp(v); apply(); } };
+  apply(); return g;
+}
