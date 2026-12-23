@@ -17523,5 +17523,84 @@
     "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 23, with this one: 8 (<= 8; the Dec 22 18:30 ERROR not counted)"
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 1,
+  "category": "Calgary Right Now",
+  "title": "Will Calgary Have a White Christmas? 18 cm on the Ground | Calgary Right Now",
+  "topic": "White Christmas check two days out: ECCC defines a white Christmas as 2 cm or more of snow on the ground on Christmas morning (7 a.m. EST = 6 AM ABT); Calgary International reported 18 cm of snow on the ground at 6 AM ABT Wed Dec 23, 2026 (SWOB 12:00Z); about six in ten Calgary Christmases have been white (ECCC 61%, 1955-2024); ECCC forecast issued 4:00 PM ABT Dec 23: Thursday high plus 2, Christmas Day sunny, high minus 1; it only counts if the snow is still there Christmas morning.",
+  "hook": "Christmas needs two centimetres. Calgary has eighteen. (on screen: CHRISTMAS NEEDS 2. CALGARY HAS 18. + 18 CM + SNOW ON THE GROUND · CALGARY AIRPORT · THIS MORNING)",
+  "why_this_story": "Kind 1 (last RIGHTNOW Dec 22 was kind 3). Same-day weather people feel is the strongest kind (What's working, Dec 21); everyone is digging out two days before Christmas. No MOMENT posted today (10:41 watch: nothing rare), no ECCC warning. New subject vs the Dec 20/21 snowfall moments (how much fell) and the Dec 17 forecast reel: whether Christmas counts as white.",
+  "candidates_considered": [
+   "Flames lost 5-2 in Dallas Tue Dec 22 (score recap; kind 2 fallback)",
+   "holiday events (kind 3 again, not allowed after Dec 22)"
+  ],
+  "dropped": [
+   "Historical Christmas-morning snow-depth count from ECCC daily data (climate.weather.gc.ca timed out on the probe lane; used ECCC's published 61% instead)",
+   "'Recent Christmas mornings averaged six' line and bars (round 2: compared a Dec 23 reading with a Christmas-morning average)"
+  ],
+  "central_figure": "18 cm of snow on the ground at Calgary International, 6 AM ABT Dec 23, 2026 (ECCC/NAV CANADA SWOB) against ECCC's 2 cm white-Christmas rule",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261223/CYYC/2026-12-23-1200-CYYC-MAN-swob.xml",
+   "https://www.canada.ca/en/environment-climate-change/services/weather-general-tools-resources/historical-christmas-snowfall-data.html",
+   "https://www.theweathernetwork.com/en/news/weather/seasonal/canadas-magic-number-what-exactly-makes-for-a-white-christmas-snow",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://weather.gc.ca/en/location/index.html?coords=51.046%2C-114.057"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "ECCC Calgary citypage re-read at 15:53 ABT just before scheduling: still the 4:00 PM ABT issue (Thursday high plus 2, Friday sunny high minus 1), no warnings, alerts API 0. Snow depth is reported once a day (next 6 AM ABT Dec 24), so the 18 cm reading cannot change before posting.",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 3)",
+   "report": "audits/2026-12-23-RIGHTNOW.md",
+   "round1": "audits/2026-12-23-RIGHTNOW-round1.md (NOT APPROVED: ECCC's 4 PM issue changed Thursday +1 -> +2 and Christmas Day -2 -> -1; Alberta time is UTC-6 so the observation was 6 AM, not 5 AM MST; 'typical' -> 'average')",
+   "round2": "audits/2026-12-23-RIGHTNOW-round2.md (NOT APPROVED: read as if Christmas were already officially white; Dec 23 vs Christmas-morning-average comparison; sun icon not in claims)"
+  },
+  "length_s": 29.36,
+  "video_path": "studio-videos/2026-12-23-RIGHTNOW-white-christmas/white-christmas.mp4",
+  "thumbnail": "studio-videos/2026-12-23-RIGHTNOW-white-christmas/white-christmas-thumb.jpg",
+  "identity": "data-explainer lead + civic map",
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "check_lines": 0,
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "hook_sheet.jpg, mid_sheet.jpg, fix_sheet.jpg (S0b re-laid out: snow covered the hook; house roofs made visibly snowy; day-card labels reordered; S5 stick raised)",
+   "final": "final_sheet.jpg (16 frames); closer caption moved below the question so calgaryinsight.ca stays clear",
+   "loudness_lufs": -14.7,
+   "true_peak_dbtp": -3.9,
+   "size_mb": 5.7,
+   "captions_match_audited_lines": true,
+   "follow_pill": "yes (over 25 s)",
+   "end_card": "none",
+   "scores": "no 0s"
+  },
+  "instagram_type": "REEL (Wednesday)",
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 483237692,
+    "uuid": "-112919418861368224",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-112919418861368224",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "publish_at": "2026-12-23T19:45"
+   }
+  ],
+  "publish_at": "2026-12-23T19:45",
+  "youtube_24h_count": "7 in the rolling 24 h window including this one (19:45 Dec 22 sits exactly on the window edge)"
  }
 ]

@@ -1,0 +1,300 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "mean_acc": 1.0
+  },
+  "speed": {
+   "lines": 1,
+   "check": [
+    0
+   ],
+   "pauses_closed": [],
+   "mean_acc": 0.0
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Christmas needs two centimetres. Calgary has eighteen.",
+    "said": "Christmas needs two centimetres. Calgary has eighteen.",
+    "heard": "Christmas needs two centimeters. Calgary has 18.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.223,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Environment Canada counts a white Christmas when at least two centimetres of snow is on the ground on Christmas morning.",
+    "said": "Environment Canada counts a white Christmas when at least two centimetres of snow is on the ground on Christmas morning.",
+    "heard": "Environment Canada counts a white Christmas when at least two centimeters of snow is on the ground on Christmas morning.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.073,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "canada",
+      "before": "counts",
+      "at": 1.15,
+      "was": 0.3,
+      "words": [
+       [
+        "canada",
+        0.52,
+        1.08
+       ],
+       [
+        "counts",
+        1.08,
+        1.64
+       ],
+       [
+        "a",
+        1.64,
+        1.84
+       ],
+       [
+        "white",
+        1.84,
+        2.08
+       ]
+      ]
+     },
+     {
+      "after": "christmas",
+      "before": "when",
+      "at": 2.75,
+      "was": 0.36,
+      "words": [
+       [
+        "christmas",
+        2.08,
+        2.56
+       ],
+       [
+        "when",
+        2.56,
+        3.18
+       ],
+       [
+        "at",
+        3.18,
+        3.28
+       ],
+       [
+        "least",
+        3.28,
+        3.42
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "At the airport early this morning, there were eighteen.",
+    "said": "At the airport early this morning, there were eighteen.",
+    "heard": "At the airport early this morning, there were 18.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.688,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "About six in ten Calgary Christmases have been white.",
+    "said": "About six in ten Calgary Christmases have been white.",
+    "heard": "About 6 in 10, Calgary Christmases have been white.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.973,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "ten",
+      "before": "calgary",
+      "at": 1.15,
+      "was": 0.18,
+      "words": [
+       [
+        "in",
+        0.5,
+        0.7
+       ],
+       [
+        "ten",
+        0.7,
+        1.08
+       ],
+       [
+        "calgary",
+        1.44,
+        1.62
+       ],
+       [
+        "christmases",
+        1.62,
+        2.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The forecast: plus two on Thursday, then a sunny Christmas Day at minus one.",
+    "said": "The forecast: plus two on Thursday, then a sunny Christmas Day at minus one.",
+    "heard": "the forecast, plus two on Thursday, then a sunny Christmas day at minus one.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.416,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It only counts if the snow is still there on Christmas morning.",
+    "said": "It only counts if the snow is still there on Christmas morning.",
+    "heard": "It only counts if the snow is still there on Christmas morning.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.264,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Snow for Christmas: love it or hate it? Drop your thoughts below.",
+    "said": "Snow for Christmas: love it or hate it? Drop your thoughts below.",
+    "heard": "Snow for Christmas. Love it or hate it. Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.325,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ],
+  "speed": [
+   {
+    "i": 0,
+    "text": "v",
+    "said": "v",
+    "heard": "Vier",
+    "acc": 0.0,
+    "mismatches": [
+     "v->vier"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.04,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.96,
+      "acc": 0.0
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.0
+     }
+    ],
+    "dur": 0.704,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "check"
+   }
+  ]
+ }
+}
