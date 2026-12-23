@@ -2930,3 +2930,73 @@ export function tawafRing({ n = 900, r0 = 10, r1 = 26, h = 1.72, seed = 81, spee
   im.userData.update = t => { P.forEach((p, i) => { const a = p.a + p.w * t; V.set(Math.cos(a) * p.q, Math.abs(Math.sin(t * 5 + p.ph)) * .04, -Math.sin(a) * p.q); Q.setFromAxisAngle(Y, a); S.setScalar(p.s); M.compose(V, Q, S); im.setMatrixAt(i, M); }); im.instanceMatrix.needsUpdate = true; };
   im.userData.count = u => { im.count = Math.max(0, Math.round(n * clamp(u))); }; im.userData.update(0); im.frustumCulled = false; return im;
 }
+
+// ---------- ep82 (The shrine of Muslim ibn Aqil, Kufa): kufaMosque, muslimShrine, daralImara ----------
+// kufaMosque: an ORIGINAL model in the manner of the Great Mosque of Kufa: a square enclosure (side S) of tall buff walls with round buttress towers,
+// a crenellated parapet, an arched main gate in the +z wall (gold trim unless old), inner arcades round a paved court and one minaret at the +x/+z corner.
+// old:true = the 1st-century-AH look (plain mud brick, no minaret, no tiles). Origin = court centre. userData: S, h, gate (anchor), glow(v) = lit arcades at night.
+export function kufaMosque({ S = 110, h = 14, seed = 82, old = false } = {}) {
+  const g = new THREE.Group(), r = rng(seed), H2 = S / 2;
+  const wm = new THREE.MeshStandardMaterial({ color: old ? '#a88a64' : '#c4aa82', roughness: .96 }), geo = [], bx = (a, b, c, x, y, z) => geo.push(new THREE.BoxGeometry(a, b, c).translate(x, y, z)), cy = (rr, hh, x, z) => geo.push(new THREE.CylinderGeometry(rr, rr * 1.08, hh, 16).translate(x, hh / 2, z));
+  const gw = 9;   // gate gap in the +z wall
+  bx(S, h, 2.6, 0, h / 2, -H2); bx(2.6, h, S, H2, h / 2, 0); bx(2.6, h, S, -H2, h / 2, 0); bx(H2 - gw / 2, h, 2.6, -(H2 + gw / 2) / 2, h / 2, H2); bx(H2 - gw / 2, h, 2.6, (H2 + gw / 2) / 2, h / 2, H2);
+  const nT = Math.round(S / 11); for (let i = 0; i <= nT; i++) { const p = -H2 + i * S / nT; for (const [x, z] of [[p, -H2], [p, H2], [-H2, p], [H2, p]]) { if (Math.abs(z - H2) < .1 && Math.abs(x) < gw) continue; cy(2.3, h + 1.2, x, z); } }
+  const nM = Math.round(S / 2.2); for (let i = 0; i < nM; i++) { const p = -H2 + (i + .5) * S / nM; for (const [x, z, a] of [[p, -H2 - 1, 0], [p, H2 + 1, 0], [-H2 - 1, p, 1], [H2 + 1, p, 1]]) { if (Math.abs(z - H2 - 1) < .1 && Math.abs(x) < gw / 2 + 1) continue; a ? bx(.7, 1.3, 1.1, x, h + .65, z) : bx(1.1, 1.3, .7, x, h + .65, z); } }
+  g.add(new THREE.Mesh(mergeGeometries(geo), wm));
+  const gold = MAT.gold(), tl = old ? null : MAT.tile({ base: '#16707c', line: '#f2e8cc', accent: '#e2b448', repeat: [3, 2] });
+  const gt = archWall({ w: gw + 6, h: h * 1.45, aw: gw - 1.4, ah: h * 1.05, depth: 3.4, mat: old ? wm : tl, trim: old ? null : gold }); gt.position.set(0, 0, H2 + .2); g.add(gt);
+  [-1, 1].forEach(s => { const t = new THREE.Mesh(new THREE.CylinderGeometry(2.9, 3.1, h * 1.6, 16), wm); t.position.set(s * (gw / 2 + 4.4), h * .8, H2 + .4); g.add(t); });
+  const gm = new THREE.MeshStandardMaterial({ color: '#1a1008', emissive: '#ffbe62', emissiveIntensity: .08 }), dg = new THREE.Mesh(new THREE.PlaneGeometry(gw - 1.4, h), gm); dg.position.set(0, h / 2, H2 - 1.4); g.add(dg);
+  const am = new THREE.MeshStandardMaterial({ color: old ? '#a88a64' : '#e6d4b0', roughness: .9 }), n = Math.round((S - 12) / 7.5), aw = (S - 12) / n, glowM = new THREE.MeshStandardMaterial({ color: '#20140a', emissive: '#ffbe62', emissiveIntensity: .05 });
+  [[0, -H2 + 6, 0], [H2 - 6, 0, -Math.PI / 2], [-H2 + 6, 0, Math.PI / 2], [0, H2 - 6, Math.PI]].forEach(([x, z, ry]) => { const a = arcade({ n, w: aw, h: 8.4, aw: aw * .72, ah: 6.6, depth: .9, mat: am, trim: old ? am : tl }); a.rotation.y = ry; a.position.set(x, 0, z); g.add(a);
+    const bk = new THREE.Mesh(new THREE.PlaneGeometry(n * aw, 6.4), glowM); bk.rotation.y = ry; bk.position.set(x * (1 + 1.6 / (H2 - 6)), 3.2, z * (1 + 1.6 / (H2 - 6))); g.add(bk);
+    const rf = new THREE.Mesh(new THREE.BoxGeometry(n * aw, .5, 6), am); rf.rotation.y = ry; rf.position.set(x * (1 + 2.6 / (H2 - 6)), 8.4, z * (1 + 2.6 / (H2 - 6))); g.add(rf); });
+  const fl = tiledFloor({ w: S - 12, d: S - 12, base: old ? '#c4aa80' : '#e8dcc4', line: old ? '#a08a64' : '#b8a684', accent: old ? '#a08a64' : '#7a9a90', rep: 14 }); fl.position.y = .04; g.add(fl);
+  if (!old) { const mn = minaret({ h: 38, r: 1.9, mat: wm, tile: MAT.tile({ base: '#d8c49c', line: '#8a7050', accent: '#1a7a84', repeat: [3, 9] }), gold, balconies: 1 }); mn.position.set(H2 - 3, 0, H2 - 3); g.add(mn); }
+  const a0 = new THREE.Object3D(); a0.position.set(0, h, H2 + 2); g.add(a0); const L = new THREE.PointLight('#ffc47a', 0, S * 1.2, 1.4); L.position.set(0, 10, 0); g.add(L);
+  g.userData = { S, h, gate: a0, glow: v => { glowM.emissiveIntensity = .05 + .85 * clamp(v); gm.emissiveIntensity = .08 + .7 * clamp(v); L.intensity = 400 * clamp(v); } }; return g;
+}
+// muslimShrine: an ORIGINAL small shrine in the manner of the shrine of Muslim ibn Aqil beside the Kufa mosque: a square tiled sanctuary, a gold onion dome on a tiled drum
+// with an inscription band, a gold-framed iwan on +z and two slender gold-capped minarets. grow(u) raises it from the ground over a grave (body → dome → minarets),
+// glow(v) for night. Origin = the grave (floor centre). userData: dome, domeAnchor, glow, grow.
+export function muslimShrine({ w = 15, h = 9, domeR = 5.6, minH = 26, seed = 82 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold(), tl = MAT.tile({ base: '#11697a', line: '#f4ecd2', accent: '#e8b84a', repeat: [4, 2] }), tl2 = MAT.tile({ base: '#1a5a8a', line: '#f2ead2', accent: '#e8c050', repeat: [12, 2] });
+  const body = new THREE.Group(), top = new THREE.Group(), mins = new THREE.Group(); g.add(body, top, mins);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), tl); hall.position.y = h / 2; body.add(hall); const cb = calligraphyBand({ w: w * .96, h: .9, seed }); cb.position.set(0, h - .7, w / 2 + .06); body.add(cb);
+  const iw = archWall({ w: 7.6, h: h * 1.3, aw: 4.6, ah: h * .98, depth: 1.6, mat: tl, trim: gold }); iw.position.set(0, 0, w / 2 + .6); body.add(iw);
+  const wm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .15 }), dw = new THREE.Mesh(new THREE.PlaneGeometry(4.4, h * .9), wm); dw.position.set(0, h * .45, w / 2 + .1); body.add(dw);
+  const fr = new THREE.Mesh(new THREE.BoxGeometry(8, .3, 1.8), gold); fr.position.set(0, h * 1.3, w / 2 + .6); body.add(fr);
+  const dm = dome({ r: domeR, h: domeR * 1.5, drumH: domeR * .8, onion: 1.1, mat: gold, drumMat: tl2, ribs: 0, windows: 12 }); dm.position.y = h; top.add(dm);
+  const bd = domeBand({ r: domeR * 1.01, h: 1.1, seed, base: '#0b3a5c', glow: .7 }); bd.position.y = h + domeR * .5; bd.userData.reveal(1); top.add(bd);
+  [-1, 1].forEach(s => { const m = minaret({ h: minH, r: .9, mat: tl, tile: tl2, gold, balconies: 1 }); m.position.set(s * (w / 2 - .4), 0, w / 2 - .4); mins.add(m); });
+  const an = new THREE.Object3D(); an.position.set(0, h + domeR * 2.6, 0); g.add(an); const L = new THREE.PointLight('#ffc47a', 0, 50, 1.3); L.position.set(0, 6, w); g.add(L);
+  g.userData = { dome: dm, domeAnchor: an, glow: v => { wm.emissiveIntensity = .15 + .6 * clamp(v); L.intensity = 40 * clamp(v); },
+    grow: u => { const b = easeOut(clamp(u / .5)), d = easeOut(clamp((u - .4) / .45)), m = easeOut(clamp((u - .6) / .4)); body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, d)); mins.scale.set(1, Math.max(.001, m), 1); g.visible = u > .002; } };
+  return g;
+}
+// daralImara: an ORIGINAL model of an early-Islamic governor's palace (Dar al-Imara): a square fortified enclosure of mud-brick wall segments with round towers,
+// a towered gate on +z and an inner hall with an iwan, all as InstancedMeshes so ruin(u) can bring every piece down to jagged low foundations
+// (each segment to its own height, a little sunk, darker, with rubble and dust) — u 0 = the palace in use, u 1 = today's ruins. Origin = ground centre.
+// userData: ruin(u), gate (anchor), top (anchor over the gate), dust (particles: userData.k), segs.
+export function daralImara({ w = 60, d = 60, h = 12, seed = 82, col = '#b89a72' } = {}) {
+  const g = new THREE.Group(), r = rng(seed), P = [];   // P: [x, z, sx, sy, sz, ry, cyl, ruinH]
+  const wall = (x0, z0, x1, z1, H, gap = 0) => { const L = Math.hypot(x1 - x0, z1 - z0), n = Math.ceil(L / 3.2), a = Math.atan2(z1 - z0, x1 - x0); for (let i = 0; i < n; i++) { const t = (i + .5) / n, x = lerp(x0, x1, t), z = lerp(z0, z1, t); if (gap && Math.abs(x) < gap && Math.abs(z - z0) < .1) continue; P.push([x, z, L / n + .02, H * (.96 + r() * .08), 2.2, -a, 0, H * (.06 + r() * .3) * (r() < .2 ? .2 : 1)]); } };
+  const W2 = w / 2, D2 = d / 2; wall(-W2, -D2, W2, -D2, h); wall(W2, -D2, W2, D2, h); wall(W2, D2, -W2, D2, h, 4.2); wall(-W2, D2, -W2, -D2, h);
+  const nt = 5; for (let i = 0; i <= nt; i++) { const p = i / nt; for (const [x, z] of [[lerp(-W2, W2, p), -D2], [lerp(-W2, W2, p), D2], [-W2, lerp(-D2, D2, p)], [W2, lerp(-D2, D2, p)]]) { if (Math.abs(z - D2) < .1 && Math.abs(x) < 6) continue; P.push([x, z, 2.4, h * 1.12, 2.4, 0, 1, h * (.1 + r() * .32)]); } }
+  [-1, 1].forEach(s => P.push([s * 4.6, D2 + .4, 3.2, h * 1.5, 3.2, 0, 1, h * (.15 + r() * .2)]));   // gate towers
+  const hw = w * .42, hd = d * .38, hz = -d * .12; wall(-hw / 2, hz - hd / 2, hw / 2, hz - hd / 2, h * .9); wall(hw / 2, hz - hd / 2, hw / 2, hz + hd / 2, h * .9); wall(hw / 2, hz + hd / 2, -hw / 2, hz + hd / 2, h * .9, 2.6); wall(-hw / 2, hz + hd / 2, -hw / 2, hz - hd / 2, h * .9);
+  for (let i = 0; i < 26; i++) { const x = (r() - .5) * hw * .8, z = hz + (r() - .5) * hd * .7; P.push([x, z, .9, h * .8, .9, 0, 1, h * (.04 + r() * .12)]); }   // columns of the inner hall
+  const box = P.filter(p => !p[6]), cyl = P.filter(p => p[6]); const mat = new THREE.MeshStandardMaterial({ color: '#fff', roughness: 1 });
+  const ib = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, box.length), ic = new THREE.InstancedMesh(new THREE.CylinderGeometry(.5, .54, 1, 14), mat, cyl.length); g.add(ib, ic);
+  const C0 = new THREE.Color(col), C1 = new THREE.Color('#8a7458'), C = new THREE.Color(), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), V = new THREE.Vector3(), S = new THREE.Vector3();
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(hw, .6, hd), mat.clone()); roof.material.color.set('#9c8060'); roof.position.set(0, h * .9 + .3, hz); g.add(roof);
+  const rub = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshStandardMaterial({ color: '#9a8262', roughness: 1 }), 220), RB = [];
+  for (let i = 0; i < 220; i++) { const p = P[Math.floor(r() * P.length)]; RB.push([p[0] + (r() - .5) * 7, p[1] + (r() - .5) * 7, .4 + r() * 1.3, r() * 6.3]); } g.add(rub);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w + 30, d + 30).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#a48a66', roughness: 1 })); fl.position.y = .02; g.add(fl);
+  const dust = particles({ n: 600, box: [w * 1.3, h * 1.2, d * 1.3], center: [0, h * .4, 0], color: '#d8c4a0', size: 5, speed: .5, opacity: 0, seed }); g.add(dust); dust.userData.k = v => { dust.material.uniforms ? (dust.material.uniforms.opacity ? dust.material.uniforms.opacity.value = .6 * v : 0) : 0; dust.visible = v > .01; };
+  const put = (im, L, u) => { L.forEach((p, i) => { const k = ease(clamp(u * 1.25 - (i % 7) * .035)), H = lerp(p[3], p[7], k), sink = k * .25; S.set(p[2] * (p[6] ? 1 : 1), Math.max(.05, H), p[4]); E.set(0, p[5], 0); Q.setFromEuler(E); V.set(p[0], H / 2 - sink, p[1]); M.compose(V, Q, S); im.setMatrixAt(i, M); im.setColorAt(i, C.copy(C0).lerp(C1, k).offsetHSL(0, 0, ((i * 37) % 11 - 5) * .006)); }); im.instanceMatrix.needsUpdate = true; im.instanceColor.needsUpdate = true; };
+  const a0 = new THREE.Object3D(); a0.position.set(0, h * .6, D2 + 2); g.add(a0); const a1 = new THREE.Object3D(); a1.position.set(0, h * 1.6, D2); g.add(a1);
+  g.userData = { gate: a0, top: a1, dust, ruin: u => { u = clamp(u); put(ib, box, u); put(ic, cyl, u); roof.visible = u < .25; roof.position.y = h * .9 + .3 - u * 8;
+    RB.forEach((b, i) => { const k = clamp(u * 1.6 - .3 - (i % 5) * .05); S.set(b[2] * 1.4 * k + .001, b[2] * .55 * k + .001, b[2] * k + .001); E.set(b[3] * .2, b[3], 0); Q.setFromEuler(E); V.set(b[0], b[2] * .2 * k, b[1]); M.compose(V, Q, S); rub.setMatrixAt(i, M); }); rub.instanceMatrix.needsUpdate = true; } };
+  g.userData.ruin(0); return g;
+}
