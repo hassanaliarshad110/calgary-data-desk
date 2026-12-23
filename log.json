@@ -16509,7 +16509,7 @@
   "slot": "MOMENT",
   "type": "moment",
   "category": "Same-day moment (watch)",
-  "title": "Watched: Dec 22 (nothing rare, 10:41 and 16:41 checks)",
+  "title": "Watched: Dec 22 (nothing rare, 10:41, 16:41 and 19:41 checks)",
   "status": "none",
   "checked_at": "2026-12-22 10:41 Calgary (16:41 UTC); data fetched via studio-probe 3a25cfc (tts.py restored 060694b)",
   "detection": {
@@ -16523,7 +16523,7 @@
   },
   "note_dec21_final": "ECCC daily data now lists Dec 21, 2026 Total Snow 37.6 cm at YYC (station 50430), above the 'more than 30 cm by 6 p.m. (preliminary)' posted Dec 21; consistent with what was published. Not a new moment (no repeats).",
   "verdict": "nothing meets PLAYBOOK section 9 thresholds; no watching item; later checks (16:41, 19:41) look again",
-  "evidence": "production/2026-12-22-MOMENT-watch/check-1041/ (an.py, tr.py one level up; full 1926-2025 CSVs left on studio-probe-out moment1041); production/2026-12-22-MOMENT-watch/check-1641/",
+  "evidence": "production/2026-12-22-MOMENT-watch/check-1041/ (an.py, tr.py one level up; full 1926-2025 CSVs left on studio-probe-out moment1041); production/2026-12-22-MOMENT-watch/check-1641/; production/2026-12-22-MOMENT-watch/check-1941/",
   "sources": [
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261222/CYYC/",
    "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
@@ -16542,6 +16542,17 @@
    "traffic": "30 incidents by 15:52 local (28 unique timestamps); same-time rank 12 of last 365 days; p99 58, max 110, median 21.5",
    "news": "WebSearch Dec 22: no Calgary record, closure, outage or AQHI story for today",
    "verdict": "nothing meets PLAYBOOK section 9; 19:41 check looks again"
+  },
+  "check_1941": {
+   "checked_at": "2026-12-22 19:41 Calgary (01:41 UTC Dec 23); data fetched via studio-probe ed3a3ac (tts.py restored 5b6c5cc)",
+   "temp": "CYYC SWOB local day 07Z Dec 22-01Z Dec 23: high so far -8.0 C (max_air_temp_pst1hr 22Z), low -12.4 C (18Z and 01Z min_air_temp_pst1hr); not near Dec 22 top/bottom 5",
+   "chinook": "no: about 4 C rise, light winds",
+   "gust": "no gusts reported",
+   "snow": "none today",
+   "alerts": "api.weather.gc.ca weather-alerts Calgary bbox: 0 features; citypage ab-52 warnings: []",
+   "traffic": "35 incidents by about 17:56 local; last 364 days p99 58, max 110: not rare",
+   "news": "WebSearch Dec 22: no Calgary record, closure, outage or AQHI story for today",
+   "verdict": "nothing meets PLAYBOOK section 9; day closed with no moment"
   }
  },
  {
