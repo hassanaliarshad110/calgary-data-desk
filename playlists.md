@@ -165,6 +165,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)
+- [ ] 2026-12-23 · On this day in Calgary, 1911: the paper reported a Calgary firm had placed the world's largest steel pipe order (the Bow Island gas line) · (scheduled for 11:00, not published yet) · Metricool 482391251
 - [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · Facebook: [reel](https://facebook.com/reel/1469379018201085) · Instagram: [reel](https://www.instagram.com/reel/DhN-_vYPNih/)
 - [ ] 2026-12-20 · On this day in Calgary, 1900: almost no empty houses · Facebook: [reel](https://facebook.com/reel/2391340501682077) · Instagram: [reel](https://www.instagram.com/reel/DhLZfjHifCU/)
 - [ ] 2026-12-19 · On this day in Calgary, 1901: a Calgary paper wanted pennies gone · Facebook: [reel](https://facebook.com/reel/29551724181145933) · Instagram: [reel](https://www.instagram.com/reel/DhI1XFGJxaH/)

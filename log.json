@@ -17038,5 +17038,111 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1911: the paper reported a Calgary firm had placed the world's largest steel pipe order (for the Bow Island gas line)",
+  "topic_used": "Strathmore & Bow Valley Standard, Sat Dec 23, 1911, p. 3, 'World's Record Steel Pipe Order' (Calgary dispatch): 'The largest order for steel pipe ever placed by any firm in the world has been let by a Calgary firm'; Canadian Equipment and Supply Co. ordered from U.S. Steel pipe 'to carry natural gas from Bow Island to Calgary'; 2500 cars of pipe; about $3,000,000 with couplings; Canadian Western Natural Gas, Light, Heat & Power to lay it. Background (AER, Wikipedia, Fort Macleod Gazette): built in 1912 by hand in 86 days; gas reached Calgary in July 1912; 12,000+ Calgarians at the opening flare lighting. Today beat: the company became ATCO Gas (ATCO 2012, Calgary Heritage Initiative, The Canadian Encyclopedia). The same syndicated item ran Dec 20-21 in other papers; framed as the day this paper reported it.",
+  "changed_from_calendar": null,
+  "paper": "The Strathmore & Bow Valley Standard (Strathmore, Alta., weekly)",
+  "page": 3,
+  "year": 1911,
+  "issue_date": "1911-12-23",
+  "archive_id": "SBS_1911122301",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line; p. 3 column 3, the article from heading to last line. The page's '$700,000 Mill Fire', '36 Killed in Mexican Quake', 'Dynamite Outrages in Kansas' and 'Turks Will Fight Russians' items never shown.",
+  "central_figure": "2,500 cars of pipe, about $3,000,000 (as reported)",
+  "sources": [
+   "https://archive.org/details/SBS_1911122301",
+   "https://archive.org/metadata/SBS_1911122301",
+   "https://archive.org/download/SBS_1911122301/page/n2.jpg",
+   "https://archive.org/download/SBS_1911122301/page/n0.jpg",
+   "https://www.aer.ca/providing-information/news-and-resources/news-and-announcements/stories/building-it-old-school-albertas-first-pipeline",
+   "https://en.wikipedia.org/wiki/History_of_the_petroleum_industry_in_Canada_(natural_gas)",
+   "https://en.wikipedia.org/wiki/Bow_Island,_Alberta",
+   "https://fortmacleodgazette.com/2012/atco-marks-milestone-with-community-event",
+   "https://www.globenewswire.com/news-release/2012/08/31/1354671/0/en/ATCO-Gas-Commemorates-100th-Anniversary-With-Historic-Gift.html",
+   "https://calgaryheritage.org/wp/celebrating-calgary-150-oil-town-part-one/",
+   "https://www.thecanadianencyclopedia.ca/en/article/natural-gas-in-canada",
+   "https://calgaryinsight.ca/city-stories/"
+  ],
+  "package": "packages/2026-12-23-HISTORY-1911-gas-pipe-order.md",
+  "production": "production/2026-12-23-HISTORY-1911-gas-pipe-order/",
+  "identity": "storyteller (B&W hook with a steam train of pipe-laden flat cars, sepia desk with torn clippings and highlighted words, 2,500 counter over a stream of pipe cars, drawn route map Bow Island to Calgary, trench with tripod winches and a day counter, night gas flare with a crowd, the map at night for the ATCO beat)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 17,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-23-HISTORY.md",
+   "note": "R1 NOT APPROVED (line 0 'Calgary's record pipe order' stated the record in our voice): fixed to 'what it called a world-record pipe order'. R2 NOT APPROVED (caption line 1 dated the order to Dec 23; the same dispatch ran Dec 20-21 in the Didsbury Pioneer, Bassano News and Bow Valley Call): fixed to 'the paper reported that a Calgary firm had placed...'. R3 APPROVED, 17/17, no must-fix. Third round used because both failures were framing of the same claim; every fact passed in all rounds."
+  },
+  "link_check": "https://calgaryinsight.ca/city-stories/ opened in this run (200, 'YYC City Stories · Calgary Insight'), with and without the utm parameters",
+  "stories_dropped": [
+   "1904 Ponoka Herald / Edmonton Bulletin: one-line Calgary notes and ads (no story)",
+   "1905 Saturday News 'The Week in Calgary': grab-bag column (libel arrest, election, school, loan company), no single event",
+   "1908 Edmonton Daily Bulletin: bowlers challenge 'the cow town' (sport taunt); Glenbow Quarry cut-stone tender for the Parliament Building (an advertisement, quarry outside Calgary); Red Deer News: seed fair date, a merchant's dropped Calgary store (thin)",
+   "1911 others: Calgary college degree-powers fight (too close to the Dec 1 episode); tuberculosis sanitarium grant (thin as a Calgary event); bank clearings 'nip and tuck' with Ottawa (statistic, kept as backup)"
+  ],
+  "backups": [
+   "1911 Saturday News: Calgary and Ottawa 'nip and tuck' for fifth in Canada's bank clearings",
+   "1908 Edmonton Daily Bulletin: Edmonton bowlers challenge 'the cow town' for the Alberta championship",
+   "1908 Edmonton Daily Bulletin: Glenbow Quarry cut-stone tender for the Parliament Building"
+  ],
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean": 0.978,
+   "lines_checked": 8,
+   "check": [
+    2
+   ],
+   "check_note": "line 2 flagged only for number formatting (heard '2,500', '$3 million'); words correct",
+   "pauses_closed": [
+    1,
+    6
+   ],
+   "pauses_closed_note": "line 1 after 'it' (0.18 s) and 'pipe' (0.26 s), line 6 after 'built' (0.18 s), closed to 0.06 s; checked on word timings and the trimmed waveform, not heard by a person",
+   "names": "ATCO phonemes ˈætkoʊ (AT-co); Calgarians, Bow Island, Strathmore heard correctly",
+   "lane_note": "a stuck run (ffmpeg install hung 13 min) was cancelled; the next run completed"
+  },
+  "length_s": 48.8,
+  "video_path": "studio-videos/2026-12-23-HISTORY-1911-gas-pipe-order/calgary-on-this-day-2026-12-23.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-23-HISTORY-1911-gas-pipe-order/calgary-on-this-day-2026-12-23.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-23-HISTORY-1911-gas-pipe-order/calgary-on-this-day-2026-12-23-thumb.jpg",
+  "qc": {
+   "stills": "hook_frames.jpg (0, 0.5, 1.0, 1.5 s) and 14 frames checked",
+   "final": "final_sheet.jpg checked; full frame on every scene; 48.8 s; -13.9 LUFS; peak -5.3 dBFS; 12.7 MB",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 1,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 1,
+    "ending": 2
+   }
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 482391251,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3751555992324556591",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-23T11:00"
+   }
+  ],
+  "publish_at": "2026-12-23T11:00"
  }
 ]

@@ -1,0 +1,287 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [
+    2
+   ],
+   "pauses_closed": [
+    1,
+    6
+   ],
+   "mean_acc": 0.978
+  }
+ },
+ "lexicon_entries": 103,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen eleven, Calgary made the paper with what it called a world-record pipe order.",
+    "said": "On this day in nineteen eleven, Calgary made the paper with what it called a world-record pipe order.",
+    "heard": "On this day in 1911, Calgary made the paper with what it called a World Record Pipe Order.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.699,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and fifteen years ago today, the Strathmore Standard reported it as the largest order for steel pipe ever placed by any firm in the world.",
+    "said": "A hundred and fifteen years ago today, the Strathmore Standard reported it as the largest order for steel pipe ever placed by any firm in the world.",
+    "heard": "A hundred and fifteen years ago today, the Strathmore Standard reported it as the largest order for steel pipe ever placed by any firm in the world.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 10.219,
+    "input_lufs": -23.8,
+    "flow_fixed": [
+     {
+      "after": "it",
+      "before": "as",
+      "at": 5.0,
+      "was": 0.18,
+      "words": [
+       [
+        "reported",
+        4.06,
+        4.74
+       ],
+       [
+        "it",
+        4.74,
+        5.0
+       ],
+       [
+        "as",
+        5.0,
+        5.3
+       ],
+       [
+        "the",
+        5.3,
+        5.48
+       ]
+      ]
+     },
+     {
+      "after": "pipe",
+      "before": "ever",
+      "at": 7.75,
+      "was": 0.26,
+      "words": [
+       [
+        "pipe",
+        7.24,
+        7.68
+       ],
+       [
+        "ever",
+        7.68,
+        8.3
+       ],
+       [
+        "placed",
+        8.3,
+        8.68
+       ],
+       [
+        "by",
+        8.68,
+        8.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A Calgary firm had ordered twenty-five hundred cars of pipe, about three million dollars with the couplings.",
+    "said": "A Calgary firm had ordered twenty-five hundred cars of pipe, about three million dollars with the couplings.",
+    "heard": "A Calgary firm had ordered 2,500 cars of pipe, about $3 million with the couplings.",
+    "acc": 0.889,
+    "mismatches": [
+     "twenty->two",
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.889
+     }
+    ],
+    "dur": 7.317,
+    "input_lufs": -24.6,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 3,
+    "text": "The job: carry natural gas from Bow Island to Calgary.",
+    "said": "The job: carry natural gas from Boe Island to Calgary.",
+    "heard": "The job carry natural gas from Bow Island to Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.16,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The next year, crews laid the line by hand, in just eighty-six days.",
+    "said": "The next year, crews laid the line by hand, in just eighty-six days.",
+    "heard": "The next year, crews laid the line by hand in just 86 days.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.821,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "That July, more than twelve thousand Calgarians came to watch the line's first flare lit.",
+    "said": "That July, more than twelve thousand Calgarians came to watch the line's first flare lit.",
+    "heard": "That July, more than 12,000 Calgarians came to watch the line's first flare lit.",
+    "acc": 0.933,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 6.059,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "The company that built it became today's ATCO Gas.",
+    "said": "The company that built it became today's ATCO Gas.",
+    "heard": "The company that built it became today's Atco Gas.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.293,
+    "input_lufs": -23.2,
+    "flow_fixed": [
+     {
+      "after": "built",
+      "before": "it",
+      "at": 1.31,
+      "was": 0.18,
+      "words": [
+       [
+        "built",
+        0.8,
+        1.1
+       ],
+       [
+        "it",
+        1.1,
+        1.36
+       ],
+       [
+        "became",
+        1.36,
+        1.76
+       ],
+       [
+        "todays",
+        1.76,
+        2.38
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Did you know Calgary's gas once came all the way from Bow Island, yes or no?",
+    "said": "Did you know Calgary's gas once came all the way from Boe Island, yes or no?",
+    "heard": "Did you know Calgary's gas once came all the way from Bow Island? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.824,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
