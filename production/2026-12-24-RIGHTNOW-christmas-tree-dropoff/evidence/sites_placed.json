@@ -1,0 +1,98 @@
+[
+ {
+  "n": "Auburn Bay Off-Leash Area",
+  "k": "temp",
+  "x": 8806,
+  "y": -16039
+ },
+ {
+  "n": "Bottomlands Park",
+  "k": "temp",
+  "x": 3104,
+  "y": 1503
+ },
+ {
+  "n": "Bowness",
+  "k": "temp",
+  "x": -9080,
+  "y": 5120
+ },
+ {
+  "n": "Braeside Park",
+  "k": "temp",
+  "x": -2972,
+  "y": -9782
+ },
+ {
+  "n": "Confederation Park",
+  "k": "temp",
+  "x": -519,
+  "y": 3878
+ },
+ {
+  "n": "Huntington Hills Athletic Park",
+  "k": "temp",
+  "x": 1343,
+  "y": 8446
+ },
+ {
+  "n": "IKEA",
+  "k": "temp",
+  "x": 2157,
+  "y": -6966
+ },
+ {
+  "n": "Marda Loop Communities Association",
+  "k": "temp",
+  "x": -1915,
+  "y": -2080
+ },
+ {
+  "n": "North Glenmore Weaselhead Depot",
+  "k": "temp",
+  "x": -4864,
+  "y": -5491
+ },
+ {
+  "n": "Park 96",
+  "k": "temp",
+  "x": 3392,
+  "y": -13944
+ },
+ {
+  "n": "Pop Davies/ Ogden Athletic Park",
+  "k": "temp",
+  "x": 4430,
+  "y": -5146
+ },
+ {
+  "n": "Prairie Winds Park",
+  "k": "temp",
+  "x": 7113,
+  "y": 6370
+ },
+ {
+  "n": "Sacramento Parks Depot",
+  "k": "temp",
+  "x": -360,
+  "y": -9177
+ },
+ {
+  "n": "Spyhill Landfill and Eco Centre",
+  "k": "eco",
+  "x": -8102,
+  "y": 12162
+ },
+ {
+  "n": "East Calgary Landfill and Eco Centre",
+  "k": "eco",
+  "x": 9504,
+  "y": -2399
+ },
+ {
+  "n": "Shepard Landfill and Eco Centre",
+  "k": "eco",
+  "x": 9287,
+  "y": -10688
+ }
+]

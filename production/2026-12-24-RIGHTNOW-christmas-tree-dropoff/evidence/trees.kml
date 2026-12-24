@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>The City of Calgary - Christmas Tree Drop-off Locations</name>
+    <description><![CDATA[The Christmas tree drop-off locations are in operation from Dec. 26, 2025 until Jan. 31, 2026.<br><br>City Eco Centres follow their regular hours. Please check their schedule before visiting. Most other drop-off sites are accessible 24 hours a day. <br>]]></description>
+    <Style id="icon-22-normal">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-22-highlight">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/22-blue-dot.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-22">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-22-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-22-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>City of Calgary Christmas Tree Drop-off Locations</name>
+      <Placemark>
+        <name>Auburn Bay Off-Leash Area - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>Auburn Bay Off-Leash Area<br>52 Street and Auburn Bay Drive S.E.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -113.9460781,50.899648,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bottomlands Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>Bottomlands Park - St. George's Drive and 7 Avenue N.E. (soccer field parking lot)<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0275501,51.0582963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bowness - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>7937 43 Avenue N.W. (in lot behind building)<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.2016367,51.0909996,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Braeside Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>256 Brookpark Drive S.W.<br>Calgary, Alberta]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.114371,50.9562348,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Confederation Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>905 30 Avenue N.W. (East parking lot)<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0793189,51.0797695,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Huntington Hills Athletic Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>7920 4 Street N.E. (lot located off of Huntstrom Drive)<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0527094,51.1210848,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>IKEA - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>8000 11 Street S.E. (Beside north entrance of parking lot).<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0410793,50.9816986,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Marda Loop Communities Association - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>3130 16 Street S.W.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.099262,51.025888,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North Glenmore Weaselhead Depot - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br> 6615 37 Street S.W. (Weaselhead parking lot)<br>Calgary, Alberta]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.1413976,50.9950409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Park 96 - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>14660 Parkland Blvd S.E.<br>Calgary. AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0234411,50.9185988,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pop Davies/ Ogden Athletic Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>Ogden Road and Millican Road S.E.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0085977,50.9981632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Prairie Winds Park - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>44 Street and 54 Avenue N.E. (south parking lot)<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -113.9702676,51.102305,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sacramento Parks Depot - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Drop off dates: Dec. 26 - Jan. 31; Open 24/7<br>10400 Sacramento Drive S.W.<br>Calgary, Alberta]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.0770436,50.9617045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spyhill Landfill and Eco Centre - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Free residential drop off dates: Dec. 26 - Jan. 31. City Eco Centres follow their regular hours. Please check their schedule before visiting. <br>If you bring any garbage along with your tree then your load will be subject to regular landfill fees.<br>69 Street and 112 Avenue N.W.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -114.187667,51.154693,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>East Calgary Landfill and Eco Centre - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Free residential drop off dates: Dec. 26 - Jan. 31. City Eco Centres follow their regular hours. Please check their schedule before visiting.<br>If you bring any garbage along with your tree then your load will be subject to regular landfill fees.<br>17 Avenue and 68 Street S.E.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -113.936108,51.023008,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shepard Landfill and Eco Centre - Christmas Tree Drop-off Location</name>
+        <description><![CDATA[Free residential drop off dates: Dec. 26 - Jan. 31. City Eco Centres follow their regular hours. Please check their schedule before visiting.<br>If you bring any garbage along with your tree then your load will be subject to regular landfill fees.<br>114 Avenue and 68 Street S.E.<br>Calgary, AB]]></description>
+        <styleUrl>#icon-22</styleUrl>
+        <Point>
+          <coordinates>
+            -113.939209,50.948045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

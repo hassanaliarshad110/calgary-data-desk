@@ -1,0 +1,145 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Real tree this year, Calgary? There are sixteen free places to drop it off.",
+    "said": "Real tree this year, Calgary? There are sixteen free places to drop it off.",
+    "heard": "real tree this year, Calgary. There are 16 free places to drop it off.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.517,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "They open on Boxing Day, and stay open until January thirty-first.",
+    "said": "They open on Boxing Day, and stay open until January thirty-first.",
+    "heard": "They open on Boxing Day and stay open until January 31st.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.203,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "The catch: strip off the lights, ornaments and stand, and don't bag it.",
+    "said": "The catch: strip off the lights, ornaments and stand, and don't bag it.",
+    "heard": "The catch, strip off the lights, ornaments and stand, and don't bag it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.797,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Or cut it up to fit your green cart. Never the black cart.",
+    "said": "Or cut it up to fit your green cart. Never the black cart.",
+    "heard": "or cut it up to fit your green cart. Never the black cart.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.564,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Either way, your tree becomes compost.",
+    "said": "Either way, your tree becomes compost.",
+    "heard": "Either way, your tree becomes compost.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.155,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Drop-off or green cart? Drop your thoughts below.",
+    "said": "Drop-off or green cart? Drop your thoughts below.",
+    "heard": "Drop-off or green cart? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.451,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

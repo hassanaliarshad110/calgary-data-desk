@@ -18039,5 +18039,80 @@
   "timing_note": "13:00 = earliest time 15+ min ahead and 60+ min from every Calgary Insight post today (11:00, 12:00, 14:00, 16:00)",
   "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00) and Dec 25-26 are at the PLAYBOOK section 0 cap with higher-priority posts; the Short can be added later if a day has room",
   "next_check": "16:41 and 19:41 checks: a second moment only for an unrelated, truly exceptional event"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Where to Drop Off Your Christmas Tree in Calgary for Free | Calgary Right Now",
+  "topic": "City of Calgary Christmas tree composting program (2026-27): 16 free drop-off locations (13 temporary sites + Spyhill, East Calgary and Shepard Landfill and Eco Centres), open Dec 26, 2026 (Boxing Day) to Jan 31, 2027, most open 24 hours (Eco Centres regular hours), residential only; remove lights, ornaments, tinsel and stand; don't wrap or bag (not even compostable bags); or cut up to fit the green cart with the lid closed; black carts with trees are not collected; trees become compost. Map of the 16 sites from the City's own drop-off map (positions only).",
+  "hook": "Real tree this year, Calgary? There are sixteen free places to drop it off. (on screen: REAL TREE THIS YEAR? + big 16 + FREE TREE DROP-OFFS over the map of the 16 sites)",
+  "why_this_story": "Kind 3 (happening this week: drop-offs open Boxing Day); last RIGHTNOW (Dec 23) was kind 1. Christmas Eve, every real tree is up. Not weather (today's MOMENT was the Christmas Eve chinook). No Christmas tree disposal/composting topic in log.json in the last 14 days (Nov 30 EXTRA was the Alberta tree-cutting permit; Dec 18 RIGHTNOW was cart pickup days).",
+  "candidates_considered": [
+   "Flames 5-2 loss in Dallas Dec 22 (stale; holiday break; score recaps fall flat)",
+   "Christmas Bird Count results (Dec 13 RIGHTNOW covered the count, within 14 days)",
+   "more holiday weather (MOMENT posted today)"
+  ],
+  "dropped": [],
+  "central_figure": "16 free Christmas tree drop-off locations, Dec 26, 2026 - Jan 31, 2027 (City of Calgary)",
+  "sources": [
+   "https://www.calgary.ca/waste/residential/christmas-tree-composting.html",
+   "https://newsroom.calgary.ca/put-holiday-waste-in-the-right-place-recycle-more-this-season/",
+   "https://calgarycitizen.com/p/calgary-whats-open-closed-christmas-new-years-2026",
+   "https://www.google.com/maps/d/kml?mid=19S-Pvq9Klycek50JG07SuVMsbnw&forcekml=1",
+   "https://calgaryinsight.ca/news/2026-12-23-city-urges-calgarians-to-check-the-new-blue-bin-rules-and-keep-batteri/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures (fixed program dates and rules); the City page, newsroom release and Citizen article were re-read by the round 2 auditor minutes before scheduling.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-24-RIGHTNOW.md",
+   "round1": "audits/2026-12-24-RIGHTNOW-round1.md (APPROVED with optional notes; caption wording tightened per N1: 'landfill Eco Centres', 'don't bag it for drop-off'; so a second round audited the changed caption)",
+   "round2": "audits/2026-12-24-RIGHTNOW-round2.md (APPROVED, 11/11 PASS)"
+  },
+  "length_s": 23.97,
+  "video_path": "studio-videos/2026-12-24-RIGHTNOW-christmas-tree-dropoff/christmas-tree-dropoff.mp4",
+  "thumbnail": "studio-videos/2026-12-24-RIGHTNOW-christmas-tree-dropoff/christmas-tree-dropoff-thumb.jpg",
+  "identity": "data-explainer lead + civic map + drawn objects",
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "check_lines": 0,
+   "pauses_closed": [],
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "hook_sheet.jpg (frame-0 '16' moved to show at 0.0 s; bag redrawn and S2b timing pulled earlier so DON'T BAG IT and the chip are on screen 1.2 s+)",
+   "final": "final_sheet.jpg (18 frames from the MP4)",
+   "loudness_lufs": -14.6,
+   "size_mb": 7.0,
+   "captions_match_audited_lines": true,
+   "follow_pill": "no (under 25 s)",
+   "end_card": "none",
+   "scores": "hook 2, text 2, explains 2, captions 2, safe areas 2, sound 2, ending 1, neutrality 2, thumbnail 2: no 0s"
+  },
+  "instagram_type": "REEL (Thursday)",
+  "status": "scheduled",
+  "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00), PLAYBOOK section 0 max 4 a day (same call as today's MOMENT). The 24 h count would have been 8 (within the section 7 cap) but the daily cap wins. The Short (same file, title 'Where to Drop Off Your Christmas Tree in Calgary for Free | Calgary Right Now #shorts', tags in the package) stays relevant until Jan 31 and can go up any day with room.",
+  "posted": [
+   {
+    "metricool_id": 484835770,
+    "uuid": "2126987350437218335",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2126987350437218335",
+    "providers": [
+     "instagram"
+    ],
+    "publish_at": "2026-12-24T19:45",
+    "status": "PENDING",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "first_comment": "set"
+   }
+  ],
+  "publish_at": "2026-12-24T19:45"
  }
 ]

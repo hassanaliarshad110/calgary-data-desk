@@ -1,0 +1,53 @@
+# Fact audit, round 1: 2026-12-24 RIGHTNOW, Christmas tree drop-off
+Auditor: independent (did not write the package). Audited: Narration, On-screen text, Instagram caption, YouTube, First comment, Thumbnail, Claims table, plus the Storyboard paragraph "Visual hook (0-2 s)".
+Date of audit: Thu Dec 24, 2026 (Calgary).
+
+## Sources re-opened fresh today (curl)
+| Source | Result |
+|---|---|
+| https://www.calgary.ca/waste/residential/christmas-tree-composting.html | HTTP 200. Text extract is identical to the saved evidence copy. Page embeds Google My Map mid=19S-Pvq9Klycek50JG07SuVMsbnw. calgary.ca/christmastree redirects here (200). |
+| https://newsroom.calgary.ca/put-holiday-waste-in-the-right-place-recycle-more-this-season/ | HTTP 200. Dated "Calgary, 22 December 2026 \| 11:00 America/Edmonton" (datePublished 2026-12-22). Text identical to the saved evidence. |
+| https://calgarycitizen.com/p/calgary-whats-open-closed-christmas-new-years-2026 | Plain curl got Cloudflare 403. Loaded with a browser User-Agent: HTTP 200, "By Calgary Citizen Team · Dec 22, 2026" (datePublished 2026-12-22T11:20Z). There is NO saved copy of this page in evidence/ (see flag N4). |
+| https://www.google.com/maps/d/kml?mid=19S-Pvq9Klycek50JG07SuVMsbnw&forcekml=1 | HTTP 200. Byte-identical to evidence/trees.kml. 16 placemarks. |
+| https://calgaryinsight.ca/news/2026-12-23-...-batteri/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now | HTTP 200, with and without the UTM string. |
+
+## Claims
+| # | Verdict | Source text checked (exact) | Notes |
+|---|---|---|---|
+| C1 "sixteen free places" / 16 / FREE TREE DROP-OFFS / thumbnail / title "...for Free" / caption "for free at drop-off sites, landfills and Eco Centres" | PASS | City: "Christmas tree drop-off locations · Open Dec. 26 to Jan. 31 · Take your Christmas tree to a temporary drop-off location or Eco Centre for free. This program is for residential use only." Then 16 locations listed (counted myself). Citizen, Dec 22, 2026: "You can drop off a real tree for free at 16 sites around the city from Dec. 26 to Jan. 31, and most of them are open 24 hours." | The list is for this season: the City page says "Open Dec. 26 to Jan. 31", the Citizen's Dec 22, 2026 story gives the same 16 sites and dates, and the newsroom's Dec 22, 2026 release says Dec. 26, 2026 to Jan. 31, 2027. The page doesn't say "residential use only"; leaving that out is OK for a Short. Caption wording nit N1. |
+| C2 13 TEMPORARY SITES / + 3 LANDFILLS & ECO CENTRES | PASS | City list, counted: 1 Auburn Bay Off-Leash Area, 2 Bottomlands Park, 3 Bowness, 4 Braeside Park, 5 Confederation Park, 6 Huntington Hills Athletic Park, 7 IKEA, 8 Marda Loop Communities Association, 9 North Glenmore Park, 10 Park 96, 11 Pop Davies/ Ogden Athletic Park, 12 Prairie Winds Park, 13 Sacramento Parks Depot; plus 14 "Spyhill landfill and Eco Centre", 15 "East Calgary Landfill and Eco Centre", 16 "Shepard Landfill and Eco Centre". | 13 + 3 = 16 is correct. |
+| C3 map pins (16 dots) | PASS (positions only) | KML Document "The City of Calgary - Christmas Tree Drop-off Locations", 16 Placemarks "<site> - Christmas Tree Drop-off Location" with coordinates; the City page embeds the same map (mid=19S-Pvq9Klycek50JG07SuVMsbnw). KML description: "The Christmas tree drop-off locations are in operation from Dec. 26, 2025 until Jan. 31, 2026." | Last season's dates are only in the KML description, and the package uses the KML for positions only. No date, name or hours on screen comes from the KML. 15 of the 16 names match the City list exactly. The one that doesn't: the KML says "North Glenmore Weaselhead Depot", the City says "North Glenmore Park: 6615 37 St. S.W. (Weaselhead parking lot)". It is the same place (pin at -114.1414, 50.9950), but the claims table's "same 16 names" is slightly wrong (nit N2). sites.js/scene.js aren't built yet (the production folder only has evidence/), so the build output couldn't be checked (N3). |
+| C4 Boxing Day to January thirty-first / SAT DEC 26 · BOXING DAY / SUN JAN 31 / OPEN DEC 26 – JAN 31 / caption "From Boxing Day" | PASS | Newsroom (Dec 22, 2026): "Drop-off: Take your undecorated tree to a designated site from Dec. 26, 2026, to Jan. 31, 2027 ." City: "Open Dec. 26 to Jan. 31". Citizen: "from Dec. 26 to Jan. 31"; also "Boxing Day is on a Saturday." | Python datetime check: Dec 26, 2026 = Saturday; Jan 31, 2027 = Sunday. Boxing Day = Dec 26. Words match figures. |
+| C5 MOST SITES OPEN 24 HOURS A DAY / Eco Centres keep their regular hours | PASS | City: "Most drop-off sites are accessible 24 hours a day. City Eco Centres follow their regular hours. Please check their schedule before visiting." | |
+| C6 "strip off the lights, ornaments and stand, and don't bag it" / LIGHTS ORNAMENTS TINSEL STAND / DON'T BAG IT / NOT EVEN A COMPOSTABLE BAG / caption "Take every decoration and the stand off first, and don't bag it." | PASS | City: "Remove all ornaments, lights, garland, tinsel and tree stands. Do not wrap, tie or bag your tree, even if the bag is labelled as compostable or biodegradable." Green cart steps: "1. Remove all decorations · Take off all lights, ornaments, tinsel and the tree stand." | The no-bag rule is in the City's drop-off instructions. In the narration it comes before "Or cut it up..." so it attaches to drop-off, which is correct. Caption nit N1. |
+| C7 "cut it up to fit your green cart" / CUT IT TO FIT / LID CLOSED / caption "or cut up in your green cart" | PASS | City: "Cut the tree into smaller pieces so they can fit inside your green bin." "Make sure the cart lid can close." Newsroom: "Green cart: Cut the tree into pieces small enough to fit in the cart with the lid closed." | |
+| C8 "Never the black cart." / BLACK CART: NOT COLLECTED | PASS | City FAQ: "Can I put my tree in my black cart? No. Food and yard waste must be put in your green cart. Black carts containing real Christmas trees will not be collected." | The City's "No." has no exceptions, so "Never" is not stronger than the source. |
+| C9 "Either way, your tree becomes compost." / IT BECOMES COMPOST | PASS | City: "Christmas tree composting program · Help keep real Christmas trees out of the landfill by composting them instead. There are two options available..."; "turn your tree into nutrient-rich compost". Newsroom: "give your real Christmas tree a second life as compost. Take off the stand, lights and decorations first, then choose the option that works for you: Green cart ... Drop-off ..." | The newsroom ties compost to both options explicitly. The City's caveat ("Trees that are not prepared properly will not be collected") is covered by the preparation lines just before this one. |
+| C10 "Drop-off or green cart? Drop your thoughts below." | PASS | n/a (viewer question) | Neutral: two City-endorsed options, not leading. Has "Drop your thoughts below". |
+| C11 First comment "Holiday recycling, battery and Christmas tree rules" → calgaryinsight.ca Dec 23 news page | PASS | HTTP 200 (with UTM). Headline: "City urges Calgarians to check the new blue-bin rules and keep batteries out of the trash over the holidays". Body: "Christmas trees can be cut up and put in the green compost bin or taken to a city drop-off site, but lights must be removed first [1] ." | The description matches the page's content (recycling, batteries, tree rules). |
+
+## Flags
+Blocking: none.
+
+Non-blocking nits (optional fixes):
+- N1 (caption, slightly broader than the source). "The City takes real trees for free at drop-off sites, landfills and Eco Centres" could read as free dumping at landfills in general. The City says "temporary drop-off location or Eco Centre for free", and the three landfill sites are listed as "Landfill and Eco Centre". Also, "Take every decoration and the stand off first, and don't bag it" comes after both options, but the no-bag rule is a drop-off rule: the City allows paper yard waste bags for green-cart overflow ("If your green cart is full, use paper yard waste bags"). Optional rewording: "From Boxing Day, The City takes real trees for free at drop-off sites and landfill Eco Centres, or cut up in your green cart. Take every decoration and the stand off first, and don't bag it for drop-off." (No numbers, so the caption rule still holds.)
+- N2 (claims table wording, C3). "same 16 names" should read "the same 16 sites (KML names 'North Glenmore Weaselhead Depot' for the City's 'North Glenmore Park (Weaselhead parking lot)')". Nothing on screen changes.
+- N3 (build check). sites.js/scene.js aren't built yet. When build_data.py runs, sites.js should carry only names, coordinates and category (13 temporary / 3 landfill-Eco Centre) from trees.kml, and never the KML <description> with its 2025-26 dates.
+- N4 (evidence). The Calgary Citizen article is cited in C1 and C4 but has no saved copy in evidence/. Plain curl gets a Cloudflare 403; a browser User-Agent loads it (200). Suggest saving it as evidence/calgary-whats-open-closed-christmas-new-years-2026.html(.txt). The claims also stand on the City sources alone.
+
+Checklist results:
+- Every factual sentence in the narration, on-screen text, caption, title, first comment and thumbnail is in the claims table. The S0b, S1b and source lines map to C2, C5 and C1–C9. Caption line 1 ("Real tree in your living room tonight, Calgary? ... Here's where it goes after Christmas.") is framing, not a factual claim.
+- Words match figures: sixteen = 16; Boxing Day = Dec 26; January thirty-first = Jan 31. No digits in the voiced lines.
+- Strength: "never" (C8), "becomes compost" (C9) and "free" (C1) are all within the sources. N1 is the only mild broadening.
+- Hook "Real tree this year, Calgary? There are sixteen free places to drop it off." is paid off by the map, the 16 count, the dates and the how-to.
+- The closing question is neutral and balanced and includes "Drop your thoughts below".
+- Visual hook (0-2 s) is present: map with 16 lit sites, "REAL" at 0.0 s, the "16" slam at 0.2 s, chip at 0.45 s. The thumbnail repeats frame 0.
+- Caption: no numbers (checked by regex); has "🔗 Link in bio", the "More Calgary stories, studies and analysis: calgaryinsight.ca" line, and #yyc #calgary #yycnow (now-tag) #CalgaryRightNow.
+- YouTube title (85 chars) ends " | Calgary Right Now #shorts".
+- No mention of anyone named Hassan.
+- No "a.m."/"p.m." in the voiced narration lines. The only occurrence is the section heading's "no a.m./p.m.".
+- Tone is neutral and practical: no crime, tragedy or politics.
+- First-comment page loads with HTTP 200 and supports its description.
+
+VERDICT: APPROVED
+(All 11 claims pass and nothing blocking was found. N1–N4 are optional improvements; N1 is the only one that touches published text.)
