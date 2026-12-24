@@ -17607,7 +17607,7 @@
    "scores": "no 0s"
   },
   "instagram_type": "REEL (Wednesday)",
-  "status": "scheduled",
+  "status": "done",
   "posted": [
    {
     "metricool_id": 483237692,
@@ -17617,7 +17617,13 @@
      "instagram",
      "youtube"
     ],
-    "publish_at": "2026-12-23T19:45"
+    "publish_at": "2026-12-23T19:45",
+    "status": "PUBLISHED",
+    "confirmed_by": "2026-12-24 NOSTALGIA run",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhUDbhvpvpb/",
+     "youtube": "https://www.youtube.com/shorts/g2BDtaT4e5s"
+    }
    }
   ],
   "publish_at": "2026-12-23T19:45",
@@ -17873,5 +17879,93 @@
   ],
   "publish_at": "2026-12-24T11:00",
   "publish_note": "11:00 slot kept. A YouTube-only Calgary Insight post (The Bow fun fact) is also at 11:00 on another platform; the Christmas reel is at 12:00 and Origins Part 2 at 16:00."
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "NOSTALGIA",
+  "type": "nostalgia",
+  "series": "Remember This, Calgary?",
+  "category": "nostalgia",
+  "episode": 4,
+  "title": "Shaw Millennium Park: This Skatepark Was a Football Stadium | Remember This, Calgary?",
+  "topic": "Shaw Millennium Park (opened Sept 30, 2000) in the west end of downtown, beside the Mewata Armoury: free concrete skatepark with bowls, rails and a full pipe, built on the site of Mewata Stadium, the Stampeders' home field until the move to McMahon Stadium in 1960; renamed in 2024 (sponsored name not said), skatepark still there (City page, fall 2026)",
+  "topic_used": "Shaw Millennium Park / Mewata Stadium",
+  "decade": "2000s",
+  "years": "2000 (opened); stadium background 1906-1960; THEN -> NOW today",
+  "hook": "This Calgary skatepark used to be a football stadium.",
+  "changed_from_calendar": null,
+  "central_figure": "opened 2000; Stampeders left Mewata in 1960",
+  "sources": [
+   "https://www.canadianarchitect.com/skateboards-and-laser-beams/",
+   "https://en.wikipedia.org/wiki/Mewata_Stadium",
+   "https://www.stampeders.com/mewata/",
+   "https://globalnews.ca/news/10607308/millennium-park-cowboys-park-calgary-west",
+   "https://www.skateboarding.com/news/calgary-home-to-worlds-largest-skatepark",
+   "https://newsroom.calgary.ca/cowboys-park-a-destination-for-year-round-festivals-and-events-starting-in-2025/",
+   "https://en.wikipedia.org/wiki/Cowboys_Park",
+   "https://calgaryjournal.ca/2024/07/12/downtowns-millennium-park-name-now-changed-to-cowboys-park/",
+   "https://www.calgary.ca/parks/cowboys-park.html"
+  ],
+  "image_rights": "all engine-drawn; park, stadium and team names as plain text only (no Shaw, sponsor or Stampeders logos); map OSM + City of Calgary Open Data (credited); no photos or people",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-24-NOSTALGIA.md",
+   "note": "R1: all PASS; present-tense name claim needed a current source, title implied Calgary has one skatepark, chip list mismatch; sponsored name dropped for tone (2024 naming deal disputed in 2026 news). R2: all PASS; title 101 chars -> 93. R3: APPROVED."
+  },
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "lines": 7,
+   "mean_acc": 1.0,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "durs": [
+    2.687,
+    4.139,
+    4.117,
+    4.267,
+    5.419,
+    3.221,
+    4.512
+   ],
+   "note": "all names heard right; no lexicon change; output was overwritten once by a moment-watch run, re-voiced by the lane's restore run and re-verified"
+  },
+  "length_s": 32.0,
+  "loudness_lufs": -14.2,
+  "size_mb": 7.8,
+  "video_path": "studio-videos/2026-12-24-NOSTALGIA-shaw-millennium-park/shaw-millennium-park.mp4",
+  "thumbnail": "studio-videos/2026-12-24-NOSTALGIA-shaw-millennium-park/shaw-millennium-park-thumb.jpg",
+  "file_urls": {
+   "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-NOSTALGIA-shaw-millennium-park/shaw-millennium-park.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-NOSTALGIA-shaw-millennium-park/shaw-millennium-park-thumb.jpg"
+  },
+  "identity": "explainer lead + before/after flash at frame 0 + storyteller map pins by the Mewata Armoury and arc to McMahon + three-step THEN->NOW wipe; retro VHS finish; original synth bed",
+  "qc": {
+   "stills": "pass (0.0/0.5/1.0/1.5 s hook frames; overlaps fixed before final)",
+   "final": "pass (15-frame contact sheet)",
+   "scores": "no zeros; full-frame; no end card; close voice + 1.6 s hold"
+  },
+  "first_comment_link_check": "WebFetch of calgaryinsight.ca refused (permission not answered in unattended run); curl -L https://calgaryinsight.ca/visit/explore/ -> HTTP 200, title 'Explore Calgary: trip planner, map and ideas · Calgary Insight'",
+  "youtube_24h_count": "Dec 24: 3 others + this = 4 (daily cap 4); 6 others in the 24 h before 14:00, 1 in the 24 h after (cap 8)",
+  "posted": [
+   {
+    "metricool_id": 484504730,
+    "uuid": "6017776234747085206",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6017776234747085206",
+    "providers": [
+     "instagram",
+     "facebook",
+     "youtube"
+    ],
+    "publish_at": "2026-12-24T14:00 America/Edmonton",
+    "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
+    "videoThumbnailUrl": "accepted"
+   }
+  ],
+  "status": "scheduled"
  }
 ]
