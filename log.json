@@ -17145,8 +17145,10 @@
      "youtube short"
     ],
     "publish_at": "2026-12-24T11:00 America/Edmonton",
-    "status": "scheduled (re-upload of the YouTube copy that failed on the daily upload quota Dec 22 18:30; section 7 rule; next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrl": "https://www.youtube.com/shorts/NFTKlyW53zQ",
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -17730,9 +17732,11 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-23T18:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrl": "https://facebook.com/reel/2104280590277618",
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    },
    {
     "metricool_id": 483388546,
@@ -17743,10 +17747,15 @@
      "youtube short"
     ],
     "publish_at": "2026-12-23T18:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "YouTube uploads on Dec 23 (Pacific quota day) with this one: 8, at the cap"
+    "youtube_count_note": "YouTube uploads on Dec 23 (Pacific quota day) with this one: 8, at the cap",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhT67aco4OA/",
+     "youtube": "https://www.youtube.com/shorts/CWBPr1hiKc4"
+    },
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
   "status": "done"
@@ -17874,7 +17883,12 @@
      "facebook"
     ],
     "publish_at": "2026-12-24T11:00",
-    "status": "PENDING"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1818481169377575",
+     "instagram": "https://www.instagram.com/reel/DhVtgIZCMYk/"
+    },
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
   "publish_at": "2026-12-24T11:00",
@@ -17963,7 +17977,14 @@
     ],
     "publish_at": "2026-12-24T14:00 America/Edmonton",
     "firstCommentText": "🔗 Find more Calgary places to visit: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=remember_this_calgary",
-    "videoThumbnailUrl": "accepted"
+    "videoThumbnailUrl": "accepted",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2186333025582981",
+     "instagram": "https://www.instagram.com/reel/DhWBLW2g8ij/",
+     "youtube": "https://www.youtube.com/shorts/RuFsbHR6ORs"
+    },
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
   "status": "scheduled"
@@ -18033,7 +18054,12 @@
     ],
     "publish_at": "2026-12-24T13:00:00 America/Edmonton",
     "thumbnail": "set (accepted)",
-    "status": "scheduled"
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/28928942063445268",
+     "instagram": "https://www.instagram.com/reel/DhV6wEmhUec/"
+    },
+    "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
   "timing_note": "13:00 = earliest time 15+ min ahead and 60+ min from every Calgary Insight post today (11:00, 12:00, 14:00, 16:00)",
@@ -18114,5 +18140,96 @@
    }
   ],
   "publish_at": "2026-12-24T19:45"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "This Calgary neighbourhood's name came from Wisconsin (Eau Claire)",
+  "topic_used": "Eau Claire's name: the lumber company set up in Calgary in 1886 by lumber interests from Eau Claire, Wisconsin, built its sawmill on the Bow and gave the area its name; 'Eau Claire' is French for 'clear water'",
+  "changed_from_calendar": "Calendar 'Calgary's odds of a white Christmas' repeats the Dec 23 Right Now 'Will Calgary Have a White Christmas?' (7b no-repeat), sits beside today's chinook moment and tomorrow's Christmas Day weather fun fact (7b fits-the-day) and is a statistic, not a twist. Replaced from the 0d replicate list 'How a place got its name' (Red Mile 12,062).",
+  "central_figure": "1886 (company established in Calgary by lumber interests from Eau Claire, Wisconsin; City of Calgary Newsroom)",
+  "sources": [
+   "https://newsroom.calgary.ca/historic-eau-claire--bow-river-lumber-co-building-moving-to-temporary-location/",
+   "https://www.calgary.ca/parks/eau-claire-plaza.html",
+   "https://volumeone.org/articles/2021/04/27/275424-other-eau-claire-five-places-that-share-a-name",
+   "https://www.heritageinspiresyyc.org/?p=906"
+  ],
+  "length_s": 18.4,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-PM/eau-claire-wisconsin.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-PM/eau-claire-wisconsin-thumb.jpg",
+  "package": "packages/2026-12-24-PM-eau-claire-wisconsin.md",
+  "production": "production/2026-12-24-PM/",
+  "identity": "Data Explainer lead + Civic real map + Storyteller drawn plate",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 6,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-24-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 5,
+   "check": 0,
+   "pauses_closed": [
+    0
+   ]
+  },
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "hook reworded to fit the frame at 124 px (round 3 audit)",
+    "labels kept clear of the right edge and the caption band"
+   ],
+   "loudness_lufs": -14.5
+  },
+  "link": "https://calgaryinsight.ca/communities/eau-claire/ (curl 200 this run; WebFetch refused by a permission timeout)",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 484949671,
+    "uuid": "7186509677397691500",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7186509677397691500",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-24T18:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 484950046,
+    "uuid": "-1711177026113353207",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1711177026113353207",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-24T18:30 America/Edmonton",
+    "status": "scheduled (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
+  ],
+  "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00), PLAYBOOK section 0 max 4 a day (same call as today's MOMENT and RIGHTNOW). The Short (same file, title 'How Calgary's Eau Claire Got Its Name From Wisconsin | Calgary Fun Facts #shorts', tags and description in the package) can go up any day with room."
  }
 ]

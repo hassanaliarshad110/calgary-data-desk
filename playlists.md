@@ -70,8 +70,9 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-18 · Calgary's Indoor Fish Hatchery: A Million Trout a Year · YouTube: [Short](https://www.youtube.com/shorts/aRCk4QWy2aY) · Facebook: [reel](https://facebook.com/reel/1696225815482817) · Instagram: [reel](https://www.instagram.com/reel/DhHC9b9Btzt/)
 - [ ] 2026-12-20 · Edworthy Park History: A Brick Factory Once Stood Here · YouTube: [Short](https://www.youtube.com/shorts/XStBjUOxfec) · Facebook: [reel](https://facebook.com/reel/1851194105929320) · Instagram: [reel](https://www.instagram.com/reel/DhMMgGZBjTs/)
 - [ ] 2026-12-21 · Calgary's Chinese Cultural Centre: Modelled on Beijing's Temple of Heaven · Facebook: [reel](https://facebook.com/reel/1188891733534163) · Instagram: [reel](https://www.instagram.com/reel/DhOxY98xniJ/) · YouTube: failed (title over 100 characters), not published
-- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · YouTube: (Short failed: upload quota; re-upload scheduled Dec 24 11:00) · Facebook: [reel](https://facebook.com/reel/1177520408101299) · Instagram: [reel](https://www.instagram.com/reel/DhRWIjwxzel/)
+- [ ] 2026-12-22 · Why Is The Bow Tower in Calgary Curved? · YouTube: [Short](https://www.youtube.com/shorts/NFTKlyW53zQ) (re-uploaded Dec 24 11:00) · Facebook: [reel](https://facebook.com/reel/1177520408101299) · Instagram: [reel](https://www.instagram.com/reel/DhRWIjwxzel/)
 - [ ] 2026-12-23 · Are There Bobcats in Calgary? Yes, in the Neighbourhoods · YouTube: [Short](https://www.youtube.com/shorts/CWBPr1hiKc4) · Facebook: [reel](https://facebook.com/reel/2104280590277618) · Instagram: [reel](https://www.instagram.com/reel/DhT67aco4OA/)
+- [ ] 2026-12-24 · How Calgary's Eau Claire Got Its Name From Wisconsin · (scheduled, not published yet: Facebook Reel + Instagram Reel 2026-12-24 18:30, Metricool 484949671 / 484950046; YouTube Short not uploaded yet: daily cap)
 
 - [ ] 2026-11-09 · A one-bedroom in the Calgary area: 2020 vs 2025 · YouTube: [Short](https://www.youtube.com/shorts/jchtz_NsYEU) · Facebook: [reel](https://facebook.com/reel/1427285882397205)
 - [ ] 2026-11-10 · Who was Deerfoot? The runner behind Deerfoot Trail · YouTube: [Short](https://www.youtube.com/shorts/O77c5pwYTqU) · Facebook: [reel](https://facebook.com/reel/1648173506987511)
@@ -148,6 +149,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-06 · Calgary airport jumped 15.6°C by 9 a.m.: a chinook · Instagram: [reel](https://www.instagram.com/reel/DgndPDdB--D/) · Facebook: [reel](https://facebook.com/reel/2151695095465365) · YouTube: [Short](https://www.youtube.com/shorts/XpjqpLF8SYA)
 - [ ] 2026-12-20 · Snowfall warning: 20 to 30 cm expected by Tuesday morning · YouTube: [Short](https://www.youtube.com/shorts/tk0C8RwcQ-E) · Facebook: [reel](https://facebook.com/reel/1797203501350643) · Instagram: [reel](https://www.instagram.com/reel/DhLhoxMN0as/)
 - [ ] 2026-12-21 · Calgary's snowiest December 21 on record (preliminary) · YouTube: [Short](https://www.youtube.com/shorts/SPHmEc0jPyw) · Facebook: [reel](https://facebook.com/reel/1056013104207993) · Instagram: [reel](https://www.instagram.com/reel/DhPAyD1hevY/)
+- [ ] 2026-12-24 · Minus 16.7 yesterday morning, plus 5.4 this morning: a Christmas Eve chinook at the Calgary airport · Facebook: [reel](https://facebook.com/reel/28928942063445268) · Instagram: [reel](https://www.instagram.com/reel/DhV6wEmhUec/)
 
 ## Not in a series (your call)
 
@@ -167,7 +169,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-24 · On this day in Calgary, 1910: a former MLA gave away land for an athletic ground · (scheduled 11:00, not published yet; Metricool 484230211)
+- [ ] 2026-12-24 · On this day in Calgary, 1910: a former MLA gave away land for an athletic ground · Facebook: [reel](https://facebook.com/reel/1818481169377575) · Instagram: [reel](https://www.instagram.com/reel/DhVtgIZCMYk/)
 - [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)
 - [ ] 2026-12-23 · On this day in Calgary, 1911: the paper reported a Calgary firm had placed the world's largest steel pipe order (the Bow Island gas line) · Facebook: [reel](https://facebook.com/reel/1428173525846081) · Instagram: [reel](https://www.instagram.com/reel/DhTH4l7h7j_/)
 - [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · Facebook: [reel](https://facebook.com/reel/1469379018201085) · Instagram: [reel](https://www.instagram.com/reel/DhN-_vYPNih/)
@@ -207,7 +209,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-03 · Calgary Had a Garden on Top of a Mall (Devonian Gardens) · YouTube: [Short](https://www.youtube.com/shorts/F04DRR6pLRM) · Facebook: [reel](https://facebook.com/reel/1635362615007756) · Instagram: [reel](https://www.instagram.com/reel/Dgf84tcJIPI/)
 - [ ] 2026-12-10 · Calgary's Old Science Centre Is Now an Art Gallery (Centennial Planetarium) · YouTube: [Short](https://www.youtube.com/shorts/_y3JmbrEP6I) · Facebook: [reel](https://facebook.com/reel/1148885157743002) · Instagram: [reel](https://www.instagram.com/reel/Dgx-Dzcs4RE/)
 - [ ] 2026-12-17 · Calgary Cannons: When Calgary Had Triple-A Baseball · YouTube: [Short](https://www.youtube.com/shorts/HN2g1NzBbZ8) · Facebook: [reel](https://facebook.com/reel/1948972486481630) · Instagram: [reel](https://www.instagram.com/reel/DhD_qAnsEk9/)
-- [ ] 2026-12-24 · Shaw Millennium Park: This Skatepark Was a Football Stadium · (scheduled, not published yet: 14:00 Dec 24, Metricool 484504730)
+- [ ] 2026-12-24 · Shaw Millennium Park: This Skatepark Was a Football Stadium · YouTube: [Short](https://www.youtube.com/shorts/RuFsbHR6ORs) · Facebook: [reel](https://facebook.com/reel/2186333025582981) · Instagram: [reel](https://www.instagram.com/reel/DhWBLW2g8ij/)
 
 
 ## Calgary Right Now

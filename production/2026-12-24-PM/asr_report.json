@@ -1,0 +1,157 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary neighbourhood's name came from Wisconsin.",
+    "said": "This Calgary neighbourhood's name came from Wisconsin.",
+    "heard": "This Calgary neighborhood's name came from Wisconsin.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.635,
+    "input_lufs": -21.8,
+    "flow_fixed": [
+     {
+      "after": "name",
+      "before": "came",
+      "at": 1.43,
+      "was": 0.22,
+      "words": [
+       [
+        "name",
+        1.14,
+        1.38
+       ],
+       [
+        "came",
+        1.38,
+        1.82
+       ],
+       [
+        "from",
+        1.82,
+        2.06
+       ],
+       [
+        "wisconsin",
+        2.06,
+        2.4
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "In eighteen eighty-six, lumber businessmen from Eau Claire, Wisconsin, built a sawmill on the Bow.",
+    "said": "In eighteen eighty-six, lumber businessmen from Eau Claire, Wisconsin, built a sawmill on the Boe.",
+    "heard": "In 1886, lumber businessmen from Eau Claire, Wisconsin, built a sawmill on the bow.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.845,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Their company gave this part of town its name: Eau Claire.",
+    "said": "Their company gave this part of town its name: Eau Claire.",
+    "heard": "Their company gave this part of town its name, Eau Claire.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.157,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "In French, Eau Claire means clear water.",
+    "said": "In French, Eau Claire means clear water.",
+    "heard": "In French, Eau Claire means clear water.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.133,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know that? Yes or no?",
+    "said": "Did you know that? Yes or no?",
+    "heard": "Did you know that? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.448,
+    "input_lufs": -21.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
