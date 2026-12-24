@@ -167,6 +167,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-24 · On this day in Calgary, 1910: a former MLA gave away land for an athletic ground · (scheduled 11:00, not published yet; Metricool 484230211)
 - [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)
 - [ ] 2026-12-23 · On this day in Calgary, 1911: the paper reported a Calgary firm had placed the world's largest steel pipe order (the Bow Island gas line) · Facebook: [reel](https://facebook.com/reel/1428173525846081) · Instagram: [reel](https://www.instagram.com/reel/DhTH4l7h7j_/)
 - [ ] 2026-12-21 · On this day in Calgary, 1912: off to walk the world in a suit of newspapers · Facebook: [reel](https://facebook.com/reel/1469379018201085) · Instagram: [reel](https://www.instagram.com/reel/DhN-_vYPNih/)

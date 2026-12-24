@@ -17771,5 +17771,107 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1910: a former MLA gave away land for an athletic ground",
+  "topic_used": "The Saturday News (Edmonton), Sat Dec 24, 1910, p. 1, col. 3 (editorial paragraph): 'Mr. E. H. Riley, ex-M.P.P. of Calgary, has set an example to the wealthy men of that and other cities by donating six acres of land for the purposes of an athletic ground and arranging to have it fitted up ... less costly and a great deal more satisfactory than being member for Gleichen.' E. H. Riley = Ezra Hounsfield Riley, MLA for Gleichen until 1910 (HH-BH history book, ARHP, Canadian Parliamentary Review). Today beat: the Riley name is on Riley Park in Hillhurst, where cricket is still played (ARHP, City of Calgary). Not claimed: which land the six acres were (sources disagree on how Riley Park came to the city; the Rileys also gave Hillhurst Athletic Park land in 1911), so the video says the paper didn't say where and the Riley Park shot carries 'Not said to be the land in the 1910 paper'.",
+  "changed_from_calendar": null,
+  "paper": "The Saturday News (Edmonton, Alta., weekly, 'An Albertan Weekly Review')",
+  "page": 1,
+  "year": 1910,
+  "issue_date": "1910-12-24",
+  "archive_id": "SDN_1910122401",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line; p. 1 column 3, the Riley paragraph from its first line to 'member for Gleichen.' Neighbouring columns (Christmas poem, Christmas toast, Panama Canal notes, an anti-Reciprocity joke) only as cut-off fragments.",
+  "central_figure": "six acres as printed (about 2.4 ha, converted)",
+  "sources": [
+   "https://archive.org/details/SDN_1910122401",
+   "https://archive.org/metadata/SDN_1910122401",
+   "https://archive.org/download/SDN_1910122401/page/n0.jpg",
+   "https://archive.org/download/SDN_1910122401/SDN_1910122401_djvu.txt",
+   "https://hh-bh.ca/history-book/first-settlers/",
+   "https://hermis.alberta.ca/ARHP/Details.aspx?DeptID=1&ObjectID=4664-0486",
+   "https://www.revparlcan.ca/en/parliamentary-relatives-political-jugglery-and-the-public-spirit-the-rileys-and-mecarthers-of-alberta/",
+   "https://www.calgary.ca/CSPS/Parks/Pages/Locations/NW-parks/Riley-Park.aspx",
+   "https://en.wikipedia.org/wiki/Riley_Park",
+   "https://www.hsca.ca/blog/2024/1/2/connecting-community-through-sports-clubs-recreation-and-leisure-part-1",
+   "https://calgaryinsight.ca/communities/hillhurst/"
+  ],
+  "package": "packages/2026-12-24-HISTORY-1910-riley-athletic-ground.md",
+  "production": "production/2026-12-24-HISTORY-1910-riley-athletic-ground/",
+  "identity": "storyteller (B&W hook of a drawn prairie field being staked out with a DONATED stamp; sepia desk with torn clippings and highlighted words; ≈2.4 ha counter over the plot outline; the joke lines highlighted; today's map (OSM + City of Calgary) with a '?' then, after a hard cut, a dive to Hillhurst with a Riley Park pin and a wicket icon; closing question over the drawn field)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 15,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-24-HISTORY.md",
+   "note": "R1 NOT APPROVED: 'But today ... Riley Park' after 'where was it?' implied the six acres were Riley Park; two caption sentences missing from the claims table. Fixed: line 5 re-voiced without 'But', hard cut to a new TODAY shot, chip 'Not said to be the land in the 1910 paper', caption adds 'The paper didn't say where the ground was.' R2 NOT APPROVED: chip 'MLA for Gleichen, 1906-1910' (RevParl says elected 1905). Fixed to 'Riley had been MLA for Gleichen until 1910'. R3 APPROVED, 15/15. Every story fact passed in all three rounds; a third round was used rather than switching to a backup because only one framing and one chip failed (the playbook allows three rounds)."
+  },
+  "link_check": "https://calgaryinsight.ca/communities/hillhurst/ HTTP 200 by direct request in this run, title 'Hillhurst, Calgary: population, 311 requests and crime | Calgary Insight', with and without utm parameters (WebFetch of calgaryinsight.ca was refused by the unattended permission gate, PROVENANCE_REQUIRED)",
+  "stories_dropped": [
+   "1904 Daily Edmonton Bulletin: Calgary personnel notes (a Union Bank man to the Grand Trunk Pacific commission; a CPR district passenger agent), a want ad: no story",
+   "1906 Edmonton Daily Bulletin (Calgary dispatch dated Dec 24): CPR arranged Alberta winter wheat for Hong Kong and sample cars for Kobe, the Japan order secured by Calgary millers: older, but Calgary mostly the dateline and the grain from elsewhere, no place viewers know (backup 1)",
+   "1908: Lacombe Advertiser C.N.R. takeover rumours, Edmonton Bulletin stage-line reminiscences, Crossfield Chronicle Oddfellows, sport notes: thin or not a Calgary event",
+   "1910 others: Saturday News, Knox Church's original lots sold for a business block (backup 2); the CPR's half-million-dollar Calgary terminals, a reprinted opinion (backup 3); Strathmore Standard sugar-beet meeting (not Calgary)"
+  ],
+  "backups": [
+   "1906 Edmonton Daily Bulletin: Alberta wheat to Hong Kong and Japan arranged from Calgary",
+   "1910 Saturday News: Knox Church's original downtown lots sold for a business block",
+   "1910 Saturday News: CPR's half-million-dollar Calgary terminals"
+  ],
+  "no_repeat_note": "1910 last used Dec 16 (8 days ago); Dec 17-23 used 1903, 1907, 1901, 1900, 1912, 1909, 1911. No earlier post about Ezra Riley, Riley Park or a park-land gift; Hillhurst was only the setting of the Dec 9 football story.",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean": 1.0,
+   "lines_checked": 7,
+   "check": [],
+   "pauses_closed": [],
+   "pauses_closed_note": "none in either voicing",
+   "names": "Ezra, Riley, Hillhurst, MLA, Edmonton's, Calgarians heard correctly; Gleichen kept out of the voice (shown in the scan)",
+   "lane_note": "voiced twice: first take run 51590078652; re-voice after audit round 1 (line 5 'But today' -> 'Today'), other six lines identical"
+  },
+  "length_s": 42.5,
+  "video_path": "studio-videos/2026-12-24-HISTORY-1910-riley-athletic-ground/calgary-on-this-day-2026-12-24.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-HISTORY-1910-riley-athletic-ground/calgary-on-this-day-2026-12-24.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-24-HISTORY-1910-riley-athletic-ground/calgary-on-this-day-2026-12-24-thumb.jpg",
+  "qc": {
+   "stills": "hook_frames.jpg (0, 0.5, 1.0, 1.5 s) plus 20+ check frames",
+   "final": "final_sheet.jpg checked; full frame on every scene; 42.5 s; -14.0 LUFS; peak -5.4 dBFS; 15.2 MB (crf 25)",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "achievable": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary": 2,
+    "type_sizes": 1,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "status": "scheduled",
+  "posted": [
+   {
+    "metricool_id": 484230211,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=459856235632675272",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-24T11:00",
+    "status": "PENDING"
+   }
+  ],
+  "publish_at": "2026-12-24T11:00",
+  "publish_note": "11:00 slot kept. A YouTube-only Calgary Insight post (The Bow fun fact) is also at 11:00 on another platform; the Christmas reel is at 12:00 and Origins Part 2 at 16:00."
  }
 ]

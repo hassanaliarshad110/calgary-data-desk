@@ -1,0 +1,164 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen ten, Calgary's Ezra Riley made the paper for giving away land for sport.",
+    "said": "On this day in nineteen ten, Calgary's Ezra Riley made the paper for giving away land for sport.",
+    "heard": "On this day in 1910, Calgary's Ezra Riley made the paper for giving away land for sport.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.677,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Riley, a former member of the legislature, gave almost two and a half hectares for an athletic ground.",
+    "said": "Riley, a former member of the legislature, gave almost two and a half hectares for an athletic ground.",
+    "heard": "Riley, a former member of the legislature, gave almost two and a half hectares for an athletic ground.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.848,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A hundred and sixteen years ago today, Edmonton's Saturday News called it an example to the wealthy men of Calgary and other cities.",
+    "said": "A hundred and sixteen years ago today, Edmonton's Saturday News called it an example to the wealthy men of Calgary and other cities.",
+    "heard": "A hundred and sixteen years ago today, Edmontons Saturday News called it an example to the wealthy men of Calgary and other cities.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.003,
+    "input_lufs": -24.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Then it joked that this was less costly, and a great deal more satisfying, than being an MLA.",
+    "said": "Then it joked that this was less costly, and a great deal more satisfying, than being an MLA.",
+    "heard": "Then it joked that this was less costly and a great deal more satisfying than being an MLA.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.656,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The paper didn't say where the ground was.",
+    "said": "The paper didn't say where the ground was.",
+    "heard": "The paper didn't say where the ground was.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.581,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, the Riley name is on Riley Park in Hillhurst, where cricket is still played.",
+    "said": "Today, the Riley name is on Riley Park in Hillhurst, where cricket is still played.",
+    "heard": "Today the Riley name is on Riley Park in Hillhurst, where Cricket is still played.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.717,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Should wealthy Calgarians give more land for parks, yes or no?",
+    "said": "Should wealthy Calgarians give more land for parks, yes or no?",
+    "heard": "Should wealthy Calgarians give more land for parks, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.565,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
