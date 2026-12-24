@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-24",
+ "published_at": "2026-12-24T23:38:50Z",
+ "articles": [
+  {
+   "title": "Chinook brings a mild, windy Christmas Eve to Calgary days after a record December snowfall",
+   "dek": "Westerly winds pushed Calgary above 0 C on Christmas Eve, three days after the city's snowiest December day on record, and forecasters expect above-seasonal temperatures to last through New Year's Day.",
+   "section": "Environment and weather",
+   "body": [
+    "A chinook pushed Calgary's temperature above 0 C on Christmas Eve, reaching a daytime high of 5 C on Thursday afternoon, according to CTV News [1]. The warm westerly winds came in stronger than forecast; CTV reported that the chinook \"overdelivered\" on Thursday [1].",
+    "The day before, the forecast called for a ridge of high pressure to move over southern Alberta overnight, with westerly winds bringing an unusual warm-up while most people slept and a Christmas Eve high near 2 C [2]. The actual high ended up several degrees warmer than that forecast [1][2].",
+    "CTV News said temperatures in Calgary should stay above seasonal through New Year's Day [1].",
+    "The mild spell follows a storm that buried the city earlier in the week. Calgary received 37.6 cm of snow on Monday, Dec. 21, the most ever recorded in the city on a single December day, a figure Environment and Climate Change Canada confirmed to Global News, according to a roundup of reports by Canada News Media [3]. That is more than three times the previous one-day December record of 12 cm, set on Dec. 22, 2020 [3].",
+    "By Tuesday, the month's total stood at 38.4 cm, about 5.4 cm short of the December record of 43.8 cm set in 2013 [3]. December has averaged about 16 cm of snow since 1991 [3].",
+    "The storm caused widespread problems on the roads. Police counted 108 collisions without injuries and 12 with injuries between midnight and 4 p.m. on Monday, as well as 23 hit-and-runs, and more than 20 vehicles were stuck on Crowchild Trail S.W. [3]. Calgary's airport had 52 cancelled flights by 2 p.m. that day [3].",
+    "Much of the snow is still on the ground, and the Environment and Climate Change Canada forecast issued during the storm called for a white Christmas [3]."
+   ],
+   "key_facts": [
+    "Christmas Eve high reached 5 C as a chinook arrived, above the 2 C forecast",
+    "Calgary got 37.6 cm of snow on Dec. 21, a one-day December record",
+    "December total of 38.4 cm is 5.4 cm short of the 2013 record",
+    "Temperatures expected to stay above seasonal through New Year's Day"
+   ],
+   "topics": [
+    "Weather",
+    "Environment",
+    "Roads and traffic"
+   ],
+   "image_query": "Calgary skyline chinook arch",
+   "charts": [
+    {
+     "title": "Calgary December snowfall: this month compared with records",
+     "kind": "bar",
+     "labels": [
+      "Dec. 21, 2026 (one day)",
+      "Previous one-day record (2020)",
+      "December 2026 total so far",
+      "December record (2013)",
+      "December average since 1991"
+     ],
+     "series": [
+      {
+       "name": "Snowfall",
+       "values": [
+        37.6,
+        12,
+        38.4,
+        43.8,
+        16
+       ]
+      }
+     ],
+     "unit": "cm",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "title": "A warm and windy Christmas weekend for Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/a-warm-and-windy-christmas-weekend-for-calgary/",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Calgary Weather: Christmas Eve Chinook brings 2 C high to Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgary-weather-christmas-eve-chinook-brings-2-c-high-to-calgary/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Calgary sets December snowfall record as storm turns deadly",
+     "outlet": "Canada News Media",
+     "url": "https://canadanewsmedia.ca/calgary-december-snowfall-record-storm/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-24-chinook-brings-a-mild-windy-christmas-eve-to-calgary-days-after-a-reco",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 303
+  },
+  {
+   "title": "Special avalanche warning covers Kananaskis Country and the Rocky Mountain parks through Dec. 28",
+   "dek": "Avalanche Canada says the holiday snowpack in the mountains west of Calgary is unusually reactive and is urging backcountry users to choose low-angle terrain.",
+   "section": "Environment and weather",
+   "body": [
+    "Avalanche Canada issued a special public avalanche warning on Wednesday, Dec. 23, covering Kananaskis Country, all of the Rocky Mountain national parks and many areas beyond, the Calgary Herald reported [1]. The warning took effect immediately and runs through Monday, Dec. 28 [1][2].",
+    "The warning area stretches across much of the B.C. Interior and the Rockies, from the U.S. border to the northern Rockies, and on the Alberta side includes Kananaskis Country and the mountain national parks, among them Waterton and Jasper [2].",
+    "Forecasters say new snow has piled onto older layers that formed in November and early December during a slow start to the season [1]. The result is a reactive avalanche problem that can involve most or all of the snowpack [1]. A cohesive slab up to 100 cm thick sits on buried weak layers in parts of the region, according to the warning as reported by the Stettler Independent [2].",
+    "The holidays are among the busiest times of year in the backcountry, the warning notes [2]. Avalanche Canada said careful terrain choices are critical to avoid being caught in a deadly avalanche [1].",
+    "Advice in the warning includes choosing slopes of less than 30 degrees, avoiding thin and rocky areas, crossing risky terrain one person at a time and regrouping in places that are not exposed, and staying out of runout zones below steep slopes [1][2]. People at ski resorts are reminded that there is no avalanche control once they leave the marked boundaries, and that they should not go past the ropes without training and rescue gear [1].",
+    "The warning follows recent serious incidents and close calls [1]. A 14-year-old Calgary boy died after a snowmobile-triggered avalanche in the Quartz Creek area of the Purcell Mountains, about 29 km northwest of Golden, B.C., the Herald reported, citing Golden-Field RCMP [1]."
+   ],
+   "key_facts": [
+    "Warning in effect Dec. 23 to Dec. 28",
+    "Covers Kananaskis Country and the Rocky Mountain national parks",
+    "New snow sits on weak layers from November and early December",
+    "Advice: keep to slopes under 30 degrees and avoid runout zones"
+   ],
+   "topics": [
+    "Environment",
+    "Weather",
+    "Parks and recreation",
+    "Public safety"
+   ],
+   "image_query": "Kananaskis Country mountains winter",
+   "sources": [
+    {
+     "title": "Special avalanche warning issued for Kananaskis Country, Rocky Mountain national parks",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/special-avalanche-warning-issued-kananaskis-235748049.html",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "Special Public Avalanche Warning for Western Alberta backcountry",
+     "outlet": "Stettler Independent",
+     "url": "https://stettlerindependent.com/2026/12/23/special-public-avalanche-warning-for-western-alberta-backcountry/",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-24-special-avalanche-warning-covers-kananaskis-country-and-the-rocky-moun",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 304
+  },
+  {
+   "title": "What's open and closed: city services, transit and parking over Christmas and New Year's",
+   "dek": "Calgary Transit runs a Sunday schedule on the statutory holidays, Friday cart pickups move to Mondays, and on-street parking costs nothing on three holiday dates.",
+   "section": "City Hall",
+   "body": [
+    "The City of Calgary has set its schedules for the Christmas and New Year's holidays, with changes to transit, waste collection, parking and recreation, LiveWire Calgary reported, using information from the city [1].",
+    "Calgary Transit buses, CTrains and On Demand service run on a Sunday level of service on Christmas Day, Friday, Dec. 25, Boxing Day, Saturday, Dec. 26, and New Year's Day, Friday, Jan. 1 [2]. Regular fares apply [2]. On New Year's Eve, the Red and Blue lines run every 10 minutes until about 9:30 p.m. and every 15 minutes after that, with the last trains leaving downtown at about 3 a.m. [2]. Routes 1, 3, 4, 5, 7, 22, 302 and 503 and the MAX Orange, Yellow, Teal, Purple and Green lines also run late that night, every 30 to 35 minutes [2]. Calgary Transit Access has cancelled recurring bookings from Dec. 21 to Jan. 3; they resume Jan. 4 [2][3].",
+    "Garbage and recycling carts normally emptied on Fridays will be collected on Monday, Dec. 28, and Monday, Jan. 4 [1][3]. Thursday collection is not affected [1]. City landfills and eco centres are closed on Christmas Day and New Year's Day [1], and the East Calgary, Shepard and Spyhill landfills are also closed on Sundays as usual [3]. Christmas trees can be dropped off at no charge at 16 sites from Dec. 26 to Jan. 31, once all decorations and the stand are removed [3].",
+    "On-street ParkPlus parking costs nothing on Dec. 25, Dec. 26 and Jan. 1, and LiveWire reports the same after 6 p.m. on New Year's Eve; parkades and surface lots still charge [1][3].",
+    "City arenas, indoor pools and fitness centres are closed on Dec. 25, Dec. 26 and Jan. 1, apart from public skates at no cost on Boxing Day and New Year's Day, from 1 to 2:15 p.m. and 2:30 to 3:45 p.m. [1]. Boxing Day skates are at the George Blundun, Rose Kohn and Henry Viney arenas, and New Year's Day skates at the Optimist and Murray Copot arenas; LiveWire also lists Ernie Starr arena for New Year's Day, while the Calgary Citizen does not [1][3]. Skaters must bring their own gear [1].",
+    "All Calgary Public Library locations close at 5 p.m. on Christmas Eve and stay closed on Dec. 25 and 26; on New Year's Day only the Rocky Ridge library is open [3].",
+    "The city's New Year's Eve party at Eau Claire Plaza and Prince's Island Park starts at 7 p.m. with fireworks at midnight [1]. Memorial Drive N.W. will be closed in both directions between 10 Street N.W. and 4 Street N.E. from 9 p.m. to 1 a.m. [1]."
+   ],
+   "key_facts": [
+    "Sunday transit service on Dec. 25, Dec. 26 and Jan. 1",
+    "Last CTrains leave downtown about 3 a.m. on New Year's Eve",
+    "Friday cart collection moves to Dec. 28 and Jan. 4",
+    "On-street ParkPlus parking at no cost on Dec. 25, Dec. 26 and Jan. 1"
+   ],
+   "topics": [
+    "City services",
+    "Transit",
+    "Parks and recreation",
+    "Events"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "sources": [
+    {
+     "title": "Christmas 2026: City of Calgary services over the holidays",
+     "outlet": "LiveWire Calgary",
+     "url": "https://livewirecalgary.com/2026/12/24/christmas-2026-city-of-calgary-services-over-the-holidays/",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Holiday Service 2026",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/new-years-eve-2026.html",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "What's open and closed in Calgary over Christmas and New Year's",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-whats-open-closed-christmas-new-years-2026",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-24-what-s-open-and-closed-city-services-transit-and-parking-over-christma",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 441
+  },
+  {
+   "title": "Man and woman charged after police seize a loaded handgun and cocaine in northeast Calgary",
+   "dek": "A search at a home on Aberdare Road N.E. and of two vehicles turned up a loaded Glock, ammunition, cocaine and cash, police say.",
+   "section": "Public safety",
+   "body": [
+    "Calgary police have charged a man and a woman with drug trafficking and firearms offences after searches in northeast Calgary, the Calgary Police Service said on Tuesday, Dec. 22 [1]. CTV News also reported the charges [2].",
+    "Police say officers received information in November about a man believed to be trafficking drugs and illegally possessing firearms [1]. Investigators identified a home and two vehicles linked to him [1].",
+    "Officers executed search warrants on Thursday, Dec. 10, at a home in the 0-100 block of Aberdare Road N.E. and on a 2016 Ford Edge and a 2013 Mercedes-Benz C300 [1].",
+    "Police say they seized a loaded .40-calibre Glock handgun with seven rounds, 26 more rounds of .40-calibre ammunition, a combined taser and brass-knuckle device, about 19.4 grams of cocaine worth roughly $1,900, and $1,235 in cash [1].",
+    "Ruach Bang, 28, of Calgary faces 10 charges, including trafficking cocaine, possession of cocaine for the purpose of trafficking, unsafe storage of a firearm, possession of a prohibited device, possession of proceeds of crime under $5,000 and three counts of breaching a firearms prohibition order [1].",
+    "Faye Angela Sanchev Castronuevo, 26, of Calgary faces six charges, including possession of cocaine for the purpose of trafficking, unsafe storage of a firearm, possession of a prohibited or restricted firearm with ammunition and possession of proceeds of crime under $5,000 [1].",
+    "Both are scheduled to appear in court in January, according to the police release, though the court dates it lists do not match the days of the week given [1]. The charges have not been proven in court.",
+    "Police ask anyone with information to call 403-266-1234 [1]."
+   ],
+   "key_facts": [
+    "Searches on Dec. 10 at an Aberdare Road N.E. home and two vehicles",
+    "Loaded .40-calibre Glock, 33 rounds in total, about 19.4 g of cocaine and $1,235 seized",
+    "A man, 28, faces 10 charges; a woman, 26, faces six"
+   ],
+   "topics": [
+    "Public safety",
+    "Courts"
+   ],
+   "image_query": "Calgary Police Service vehicle",
+   "sources": [
+    {
+     "title": "Police charge man and woman with drug trafficking and firearms offences",
+     "outlet": "Calgary Police Service",
+     "url": "https://newsroom.calgary.ca/police-charge-man-and-woman-with-drug-trafficking-and-firearms-offences/",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Man, woman charged after Calgary drug and firearm investigation",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/man-woman-charged-after-calgary-drug-and-firearm-investigation/",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-24-man-and-woman-charged-after-police-seize-a-loaded-handgun-and-cocaine-",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 271
+  },
+  {
+   "title": "Calgary shelters report more people seeking help than they can move into housing as the holidays arrive",
+   "dek": "The Calgary Drop-In Centre, the Mustard Seed and a Rocky Ridge warming centre describe rising demand after a week of heavy snow.",
+   "section": "Community and events",
+   "body": [
+    "Calgary's shelters and warming centres are seeing more new people than they can help into homes as the holidays arrive, the Calgary Herald reported on Wednesday, Dec. 23 [1].",
+    "The Calgary Drop-In Centre houses 50 to 60 people a month, but 100 to 125 new people a month are coming to it for services, the Herald reported [1]. President Sandra Clarkson said \"the outflow is not keeping pace with the inflow\" [1]. The centre hopes to raise $1.5 million in its holiday fundraising campaign [1].",
+    "The Mustard Seed's shelter in Foothills Industrial Park is full every night, the Herald reported [1]. New clients there used to number about 70 a month and now regularly approach or exceed 100, according to Eric McComish, a supervisor at the organization's Community Impact Centre [1]. Staff are also seeing more cases of frostbite and hypothermia [1].",
+    "Journey Church in Rocky Ridge, which runs as a warming centre, sees 80 to 90 people without homes a day [1].",
+    "The demand comes after nearly 40 cm of snow fell on Calgary over the week [1]. Earlier in the week, the 12th annual Longest Night of the Year memorial in the Beltline remembered people who died while homeless in Calgary this year; Mayor Jeromy Farkas spoke at the ceremony [1]."
+   ],
+   "key_facts": [
+    "Drop-In Centre sees 100 to 125 new people a month but houses 50 to 60",
+    "Mustard Seed's Foothills shelter is full every night",
+    "Rocky Ridge warming centre sees 80 to 90 people a day"
+   ],
+   "topics": [
+    "Community",
+    "Housing",
+    "Health"
+   ],
+   "image_query": "Calgary Drop-In Centre",
+   "charts": [
+    {
+     "title": "New people seeking help each month compared with people housed, Calgary Drop-In Centre",
+     "kind": "hbar",
+     "labels": [
+      "New people seeking services (low)",
+      "New people seeking services (high)",
+      "People housed (low)",
+      "People housed (high)"
+     ],
+     "series": [
+      {
+       "name": "People per month",
+       "values": [
+        100,
+        125,
+        50,
+        60
+       ]
+      }
+     ],
+     "unit": "people",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary's unhoused hunker down for the holidays",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/calgary-unhoused-hunker-down-holidays-220542174.html",
+     "published": "2026-12-23"
+    }
+   ],
+   "id": "2026-12-24-calgary-shelters-report-more-people-seeking-help-than-they-can-move-in",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 213
+  },
+  {
+   "title": "Esso and Mobil gift cards still out of service after a cyberattack on Imperial's card provider",
+   "dek": "Imperial suspended activations, redemptions and balance checks on Dec. 16 and has not said when the cards will work again.",
+   "section": "Business and economy",
+   "body": [
+    "As of Dec. 22, Esso and Mobil gift cards still could not be used, after Imperial took its gift card services offline following a cybersecurity incident at the company that runs them [1][4].",
+    "In a statement on Wednesday, Dec. 16, Imperial said a cyberattack on its third-party gift card service provider had compromised certain activated Esso and Mobil gift cards [1]. The company did not name the provider [1].",
+    "Consumer gift card services, including new card activations, redemptions and online balance checks, are temporarily unavailable, Imperial said [1]. The company said it would restore the services as quickly as it safely can, but gave no date [1]. \"We take this incident seriously,\" the statement said [1].",
+    "Imperial said its initial investigation found no evidence that personal payment information or customer contact information had been compromised [1][3]. It said it would post more information in the coming days for consumers whose cards may have been affected [1][3].",
+    "When CBC asked about the scope of the problem the next day, Imperial did not provide further details and repeated its statement [2]. Loblaw confirmed to CBC that it had temporarily pulled Esso and Mobil gift cards from its store shelves [2].",
+    "The Calgary Citizen noted on Dec. 22 that the cards were still not working [4]. Imperial has not said whether balances on compromised cards will be protected [1]."
+   ],
+   "key_facts": [
+    "Imperial disclosed the incident on Dec. 16",
+    "Activations, redemptions and online balance checks are suspended",
+    "No personal payment or contact data found compromised so far, Imperial says",
+    "No restoration date given"
+   ],
+   "topics": [
+    "Business",
+    "Economy",
+    "Technology",
+    "Energy"
+   ],
+   "image_query": "gas station pump",
+   "sources": [
+    {
+     "title": "Important update regarding Esso and Mobil gift cards",
+     "outlet": "Imperial",
+     "url": "https://news.imperialoil.ca/news-releases/news-releases/2026/Important-update-regarding-Esso-and-Mobil-gift-cards/default.aspx",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident",
+     "outlet": "CBC News (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/imperial-takes-esso-mobil-gift-192622138.html",
+     "published": "2026-12-17"
+    },
+    {
+     "title": "Do you have an Esso or Mobil gift card? Here's why you can't use it at this time",
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/local/toronto/2026/12/17/do-you-have-an-esso-or-mobil-gift-card-heres-why-you-cant-use-it-at-this-time/",
+     "published": "2026-12-17"
+    },
+    {
+     "title": "Calgary Citizen newsletter, Tuesday, Dec. 22, 2026",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/tuesday-dec-22-2026",
+     "published": "2026-12-22"
+    }
+   ],
+   "id": "2026-12-24-esso-and-mobil-gift-cards-still-out-of-service-after-a-cyberattack-on-",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 226
+  },
+  {
+   "title": "Premier Danielle Smith ends 2026 with 39 per cent approval in Alberta, Angus Reid poll finds",
+   "dek": "Smith's rating is statistically unchanged since June and near the lowest of her time as premier, as Alberta heads toward a scheduled 2027 election.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Alberta Premier Danielle Smith ends 2026 with the approval of 39 per cent of Albertans, according to the Angus Reid Institute's year-end survey of premiers, released on Dec. 21 [1].",
+    "The institute said Smith's approval is statistically unchanged since June and near its lowest level since she became premier [1]. Alberta's next provincial election is scheduled for 2027 [1].",
+    "Manitoba Premier Wab Kinew had the highest rating in the country at 69 per cent, a personal best and up 11 points over the year [1]. He is the only premier with majority approval, the institute said [1]. Saskatchewan's Scott Moe was second at 47 per cent, down six points from a year earlier [1].",
+    "Among other premiers, British Columbia's new premier was at 46 per cent, Quebec's at 42 per cent, Nova Scotia's at 33 per cent and New Brunswick's at 32 per cent [1]. Ontario's Doug Ford and Newfoundland and Labrador's premier were tied for the lowest rating, at 30 per cent [1].",
+    "The online survey was conducted from Dec. 8 to 16 among a randomized sample of 4,187 Canadian adults who are members of the Angus Reid Forum [1]. The results are weighted to census data, and the margin of error for the Alberta results is plus or minus five percentage points [1]. The institute paid for the survey itself [1].",
+    "The poll measures opinion at the time it was taken, from Dec. 8 to 16, and is not a forecast of election results [1]."
+   ],
+   "key_facts": [
+    "Smith's approval: 39 per cent, statistically unchanged since June",
+    "Manitoba's Kinew leads at 69 per cent",
+    "Survey of 4,187 adults, Dec. 8 to 16; Alberta margin of error plus or minus 5 points"
+   ],
+   "topics": [
+    "Provincial",
+    "Elections"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "charts": [
+    {
+     "title": "Premiers' approval ratings, December 2026",
+     "kind": "hbar",
+     "labels": [
+      "Manitoba",
+      "Saskatchewan",
+      "British Columbia",
+      "Quebec",
+      "Alberta",
+      "Nova Scotia",
+      "New Brunswick",
+      "Ontario",
+      "Newfoundland and Labrador"
+     ],
+     "series": [
+      {
+       "name": "Approve",
+       "values": [
+        69,
+        47,
+        46,
+        42,
+        39,
+        33,
+        32,
+        30,
+        30
+       ]
+      }
+     ],
+     "unit": "%",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Premiers' Performance: 2026 is the year of Kinew, scoring no less than 60% approval in the last 12 months",
+     "outlet": "Angus Reid Institute",
+     "url": "https://angusreid.org/premiers-performance-dec-2026/",
+     "published": "2026-12-21"
+    }
+   ],
+   "id": "2026-12-24-premier-danielle-smith-ends-2026-with-39-per-cent-approval-in-alberta-",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T23:38:50Z",
+   "words": 247
+  }
+ ]
+}
