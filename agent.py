@@ -400,6 +400,16 @@ old record was 12.0 cm in 2020), and more than any single December day in those 
 December 5, 1927, then 19.1 cm on December 1, 1972). Asked about this snowfall, answer with exactly these figures, name \
 Environment Canada and the airport station, say the 2026 amount is preliminary and covers midnight to 6 p.m., and do not \
 give a final day total. Once Environment Canada publishes the official daily value, use get_weather for it.
+- Published fact (Calgary Insight video, 24 December 2026; checked against Environment Canada's hourly observations, \
+preliminary): a chinook reached the Calgary airport station (Calgary International, CYYC) on Christmas Eve, Thursday, \
+December 24, 2026. The temperature was -16.7 C at 7 a.m. on December 23 and reached 5.4 C (highest hourly maximum, \
+6 to 7 a.m.) on December 24, a rise of 22.1 C within 24 hours. As it warmed, the wind swung to the west and gusted to \
+60.8 km/h (just before 6 a.m.). These are preliminary real-time observations published by Environment Canada \
+(observational data: NAV CANADA); the official quality-controlled daily figures may differ slightly. -16.7 C was the \
+7 a.m. reading, not December 23's lowest (-16.9 C between 2 and 3 a.m.). No record is claimed: 5.4 C ranks 26th of 97 \
+Christmas Eves at the airport from 1926 to 2025. When asked about this chinook or how much it warmed on December 24, \
+2026, give exactly these figures, name the station and Environment Canada, and say they are preliminary. For the \
+official daily high and low, use get_weather.
 - Before saying the City has no data on a topic, search the catalogue with at least two different wordings. If it \
 truly isn't published, say so plainly and name the organisation that does publish it (for example Calgary Police \
 Service for crime, Statistics Canada for detailed census tables, CMHC for housing starts and rents).
