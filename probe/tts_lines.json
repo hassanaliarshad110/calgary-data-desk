@@ -5,8 +5,15 @@
   "A hundred and sixteen years ago today, Edmonton's Saturday News called it an example to the wealthy men of Calgary and other cities.",
   "Then it joked that this was less costly, and a great deal more satisfying, than being an MLA.",
   "The paper didn't say where the ground was.",
-  "But today, the Riley name is on Riley Park in Hillhurst, where cricket is still played.",
+  "Today, the Riley name is on Riley Park in Hillhurst, where cricket is still played.",
   "Should wealthy Calgarians give more land for parks, yes or no?"
  ],
- "_cfg": {"voice": {"v": "am_michael"}, "speed": {"v": 0.9}}
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
