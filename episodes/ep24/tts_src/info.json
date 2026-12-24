@@ -1,0 +1,136 @@
+{
+ "kokoro": {
+  "k1": {
+   "dur": 2.048,
+   "ph": "dˈaːdaː ˈʌbuː ɟˈaːɡ hˈi nˈʌhĩ ɾˌəheː!"
+  },
+  "k2": {
+   "dur": 3.008,
+   "ph": "maːmˈaːː... dʰˈʊẽː seː mˌeːɾi ˈaːnkʰẽː ɟˈʌl ɾˌəhi hˈɛ̃ː..."
+  },
+  "q1": {
+   "dur": 1.451,
+   "ph": "dˈaːdaː ˈʌbuː! mɛ̃ ˈaː ɡˈʌjaː!"
+  },
+  "q2": {
+   "dur": 1.365,
+   "ph": "dʰʊˈaːn, bˈaːhəɾ nˈɪklˌoː!"
+  },
+  "k3": {
+   "dur": 2.069,
+   "ph": "cĩɡˈaːɾi! ɾəzˈaːi ɟˈʌl ɾˌəhi hɛː!"
+  },
+  "q3": {
+   "dur": 2.24,
+   "ph": "pˈʌhəlˌeː dˈaːdaː ˈʌbuː... ɾəzˈaːi bˈaːd mˈẽː!"
+  },
+  "da1": {
+   "dur": 3.605,
+   "ph": "hɛ̃? mɛ̃ tˈoː bˈʌs tʰˈoːr.i dˈeːɾ ˈaːnkʰ bˈʌnd kˈʌɾ ɾˌəhaː tʰaː!"
+  },
+  "da2": {
+   "dur": 3.691,
+   "ph": "ˈeːk cʰˈoːʈaː sˈaː sˈʊnəhˌəɾaː hˈiːɾoː dʰʊˈaːn ˈʊr.aː lˈeː ɡˈʌjaː!"
+  }
+ },
+ "edge": {
+  "bb1": "ok0",
+  "a1": "ok0",
+  "bb2": "ok0",
+  "og1": "ok0",
+  "og2": "ok2",
+  "bb3": "ok0",
+  "a2": "ok0",
+  "a4": "ok0",
+  "og3": "ok0",
+  "bb4": "ok0",
+  "lt1": "ok0",
+  "og4": "ok0",
+  "og5": "ok0",
+  "bb5": "ok0",
+  "m6": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "bb1": {
+   "en": "Abu, Darwaza khulye.",
+   "ur": "ابو دروازہ کھولیے",
+   "hi": "अबु, दर्वाजा कुलिए"
+  },
+  "a1": {
+   "en": "Hi! Angeethee Jalakar Soghae.",
+   "ur": "ہای انگیٹی جلا کر سو گئے",
+   "hi": "है, अंगीटी जलाकर सोगे."
+  },
+  "bb2": {
+   "en": "There is a button inside.",
+   "ur": "اندر سے کنڈی لگی ہے",
+   "hi": "अंदर से कुन्दी लगी है"
+  },
+  "og1": {
+   "en": "Bhand kamre ka dhwaaz harila hota hai.",
+   "ur": "بند کمرے کا دواز حریلا ہوتا ہے",
+   "hi": "बन्द कम्रे का द्वास हरीला होता है"
+  },
+  "og2": {
+   "en": "Bacche piche kheer kiya kholo.",
+   "ur": "بچے پیچھے کھرکیاں کھولو",
+   "hi": "बच्चे पीछे किरकिया खोलो"
+  },
+  "bb3": {
+   "en": "Let's look at the back window.",
+   "ur": "میں پیچھے کی کھلکی دیکھتا ہوں",
+   "hi": "मैं पीचे की कहल की देकता हूँ"
+  },
+  "a2": {
+   "en": "Abhi nahi. Dada Abu Andar Hai.",
+   "ur": "ابھی نہیں دادہ ابو اندر ہے",
+   "hi": "अभी नहीं, दादा अबु अन्दर हैं"
+  },
+  "a4": {
+   "en": "Hi. Chuloo, add cold water.",
+   "ur": "ہائی چلو ٹھنڈا پانی دالو",
+   "hi": "आई, चुलु तन्दा पानी डालो."
+  },
+  "og3": {
+   "en": "RET DALO! JALDI!",
+   "ur": "ریت دالو جلدی",
+   "hi": "रेत डालो जल्दी"
+  },
+  "bb4": {
+   "en": "Abu, the music in the closed room is very dangerous.",
+   "ur": "ابو، بند کمرے میں انگیتی بہت خطرناک ہے",
+   "hi": "अबव, बन्द कम्रे में अंगेती बहुत खतरनाक है"
+  },
+  "lt1": {
+   "en": "Here you go, garam kambal. No need to worry.",
+   "ur": "یہلی جی ہے گرم کمبل انی تھی کی ضرورت نہیں",
+   "hi": "ये लिजे ए, गर्म्कंबल अनी ती की ज़ोगत नहीं"
+  },
+  "og4": {
+   "en": "Don't light the ring in the locked room. Keep the window open.",
+   "ur": "بند کمرے میں انگیت ہی کبھی مک جلاؤ کھڑ کی کھولی رکھو",
+   "hi": "बन्द कम्रे में अंगीटी कभी मक्जलाओ, खिडकी खुली रख हो."
+  },
+  "og5": {
+   "en": "Let me see the rest of the houses as well.",
+   "ur": "میں باقی گھروں میں بھی دیکھتا ہوں",
+   "hi": "मैं बाकी गरो में भी देक्ता हूँ"
+  },
+  "bb5": {
+   "en": "Qasim, did you see anything?",
+   "ur": "قاسم، تم نے کچھ دیکھا",
+   "hi": "कासिम, तुम ने कुछ दिखा."
+  },
+  "m6": {
+   "en": "Who owns this red dress?",
+   "ur": "یہ لال کپلا کس کا ہے؟",
+   "hi": "ये लाल कपला किसका है?"
+  },
+  "n3": {
+   "en": "Don't light the light in the children's room and keep the window open. If you like the video, then like and subscribe.",
+   "ur": "بچوں بند کمرے میں کبھی انگیٹی جلا کر مصونہ کھر کی کھلی رکھو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो बन्द कम्रे में कभी अंगीटी जलाकर मच्सुना क्यर की किली रखो. वीडियो अच्छी लगी तो लाएक और स्व्स्क्राइब करो."
+  }
+ }
+}

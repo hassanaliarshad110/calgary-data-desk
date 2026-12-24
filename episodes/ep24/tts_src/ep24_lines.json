@@ -1,0 +1,177 @@
+{
+ "kokoro": [
+  {
+   "id": "k1",
+   "text": "दादा अबू जाग ही नहीं रहे!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "k2",
+   "text": "मामाऽऽ... धुएँ से मेरी आँखें जल रही हैंऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "q1",
+   "text": "दादा अबू! मैं आ गया!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "धुआँ, बाहर निकलो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k3",
+   "text": "चिंगारी! रज़ाई जल रही है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "पहले दादा अबू... रज़ाई बाद में!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "da1",
+   "text": "हैं? मैं तो बस थोड़ी देर आँख बंद कर रहा था!",
+   "voice": "hm_omega",
+   "speed": 0.92
+  },
+  {
+   "id": "da2",
+   "text": "एक छोटा सा सुनहरा हीरो धुआँ उड़ा ले गया!",
+   "voice": "hm_omega",
+   "speed": 0.92
+  }
+ ],
+ "edge": [
+  {
+   "id": "bb1",
+   "text": "ابو! دروازہ کھولیے!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "a1",
+   "text": "ہائے! انگیٹھی جلا کر سو گئے!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "bb2",
+   "text": "اندر سے کنڈی لگی ہے!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "og1",
+   "text": "बंद कमरे का धुआँ ज़हरीला होता है!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "og2",
+   "text": "बच्चे पीछे! खिड़कियाँ खोलो!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb3",
+   "text": "میں پیچھے کی کھڑکی دیکھتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "a2",
+   "text": "ابھی نہیں! دادا ابو اندر ہیں!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a4",
+   "text": "ہائے! چلو، ٹھنڈا پانی ڈالو!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "og3",
+   "text": "रेत डालो! जल्दी!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb4",
+   "text": "ابو، بند کمرے میں انگیٹھی بہت خطرناک ہے!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "lt1",
+   "text": "یہ لیجیے، گرم کمبل! انگیٹھی کی ضرورت نہیں!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "og4",
+   "text": "बंद कमरे में अँगीठी कभी मत जलाओ! खिड़की खुली रखो!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "og5",
+   "text": "मैं बाक़ी घरों में भी देखता हूँ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb5",
+   "text": "قاسم، تم نے کچھ دیکھا؟",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "m6",
+   "text": "یہ لال کپڑا کس کا ہے؟!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، بند کمرے میں کبھی انگیٹھی جلا کر مت سونا، کھڑکی کھلی رکھو! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
