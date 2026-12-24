@@ -3052,3 +3052,87 @@ export function fahdShrine({ w = 22, d = 20, seed = 83 } = {}) {
   g.userData = { ...anchors, anchors, grave, upper, tomb, dome: dm, grow: u => { G = clamp(u); apply(); }, glow: v => { V = clamp(v); apply(); } };
   apply(); return g;
 }
+
+// ---------- ep84 (the shrine of Sayyida Zainab, south of Damascus: the village of Rawiya that became a town in her name) ----------
+// zainabShrine: an ORIGINAL model in the manner of the Sayyida Zainab shrine (not traced from any photo): a square sanctuary in the middle of a
+// square court ringed by arcades (gate iwan on +z), the sanctuary clad in blue-and-turquoise tile with a gold-framed iwan on +z, a gold onion dome
+// on a tall tiled drum with a script band, and two tall tiled minarets with gold balconies at the front corners. Origin = ground centre of the
+// sanctuary; KEEP the group at y = 0 (tile() clips in world y).
+// userData: grow(u) court → hall → dome → minarets; tile(u) the tiles climb over plain stone from the ground up (Iranian tile work); gild(u) the
+// gold climbs the dome over a plain plaster shell (needs ST.R.localClippingEnabled = true); glow(v) lights the arcades and iwans for dusk/night;
+// domeTop / iwan / court anchors; C = court half-size.
+export function zainabShrine({ w = 20, h = 11, domeR = 6.4, minH = 40, C = 46, seed = 84 } = {}) {
+  const g = new THREE.Group(); const gold = MAT.gold();
+  const pTile = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0), pStone = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+  const tl = MAT.tile({ base: '#1b5f96', line: '#f4ecd2', accent: '#e8c050', repeat: [5, 3] }), tl2 = MAT.tile({ base: '#14808c', line: '#f6efd8', accent: '#e8b84a', repeat: [3, 12] }), tlD = MAT.tile({ base: '#123f78', line: '#f2ead2', accent: '#f0c040', repeat: [14, 2] });
+  const stone = () => new THREE.MeshStandardMaterial({ color: '#cbbd9e', roughness: .9 });
+  const sH = stone(), sM = stone(), sD = stone(); [tl, tl2, tlD].forEach(m => m.clippingPlanes = [pTile]); [sH, sM, sD].forEach(m => m.clippingPlanes = [pStone]);
+  const ws = new THREE.MeshStandardMaterial({ color: '#d6c9b2', roughness: .75 });
+  const court = new THREE.Group(), body = new THREE.Group(), top = new THREE.Group(), mins = new THREE.Group(); g.add(court, body, top, mins);
+  // court: tiled floor + arcades on four sides (front split round a gate iwan)
+  const fl = tiledFloor({ w: C * 2, d: C * 2, base: '#cfc2a8', line: '#9a8a6c', accent: '#1b5f96', rep: 14 }); fl.position.y = .04; court.add(fl);
+  const lit = []; const em = c => { const m = new THREE.MeshStandardMaterial({ color: '#1a1006', emissive: c, emissiveIntensity: 0, roughness: 1 }); lit.push(m); return m; };
+  const backM = em('#ffc070'); const atr = MAT.tile({ base: '#1b5f96', repeat: [12, 1] });
+  const side = (len, x, z, ry) => { const n = Math.max(2, Math.round(len / 5.2)); const a = arcade({ n, w: len / n, h: 7, aw: (len / n) * .66, ah: 5.2, depth: 1.2, mat: ws, trim: atr }); a.position.set(x, 0, z); a.rotation.y = ry; court.add(a);
+    const bk = new THREE.Mesh(new THREE.PlaneGeometry(len, 5), backM); bk.position.set(x - Math.sin(ry) * 1.0, 2.5, z - Math.cos(ry) * 1.0); bk.rotation.y = ry + Math.PI; court.add(bk);
+    const roof = new THREE.Mesh(new THREE.BoxGeometry(len, .5, 6), ws); roof.position.set(x - Math.sin(ry) * 3, 7.1, z - Math.cos(ry) * 3); roof.rotation.y = ry; court.add(roof); };
+  side(C * 2, 0, -C, 0); side(C * 2, -C, 0, Math.PI / 2); side(C * 2, C, 0, -Math.PI / 2);
+  const half = C - 6; side(half, -C + half / 2, C, Math.PI); side(half, C - half / 2, C, Math.PI);
+  const gate = archWall({ w: 12, h: 13, aw: 6.4, ah: 10.4, depth: 2, mat: tl, trim: gold }); gate.position.set(0, 0, C); court.add(gate);
+  const gateS = archWall({ w: 12, h: 13, aw: 6.4, ah: 10.4, depth: 2, mat: sH }); gateS.position.set(0, 0, C); court.add(gateS);
+  // sanctuary: tile shell + stone shell (tile() moves the line between them), script band, gold iwan with a lit recess
+  const dual = (geo, mt, ms, x, y, z, grp = body) => { const a = new THREE.Mesh(geo, mt), b = new THREE.Mesh(geo, ms); a.position.set(x, y, z); b.position.set(x, y, z); grp.add(a, b); return [a, b]; };
+  dual(new THREE.BoxGeometry(w, h, w), tl, sH, 0, h / 2, 0);
+  const cb = calligraphyBand({ w: w * .96, h: 1, seed }); cb.position.set(0, h - .8, w / 2 + .06); body.add(cb);
+  const iw = archWall({ w: 9, h: h * 1.32, aw: 5.4, ah: h, depth: 1.8, mat: tl, trim: gold }); iw.position.set(0, 0, w / 2 + .7); body.add(iw);
+  const iwS = archWall({ w: 9, h: h * 1.32, aw: 5.4, ah: h, depth: 1.8, mat: sH }); iwS.position.set(0, 0, w / 2 + .7); body.add(iwS);
+  const fr = new THREE.Mesh(new THREE.BoxGeometry(9.4, .35, 2.1), gold); fr.position.set(0, h * 1.32, w / 2 + .7); body.add(fr);
+  const recess = em('#ffc878'); const rp = new THREE.Mesh(new THREE.PlaneGeometry(5.2, h * .95), recess); rp.position.set(0, h * .47, w / 2 + .05); body.add(rp);
+  // dome: tiled drum (dual) + gold onion shell + band; gildDome over it for the gilding
+  const drumH = domeR * .85; dual(new THREE.CylinderGeometry(domeR * .98, domeR * .98, drumH, 48, 1, true), tlD, sD, 0, h + drumH / 2, 0, top);
+  const dm = dome({ r: domeR, h: domeR * 1.45, drumH, onion: 1.1, mat: gold, drumMat: tlD, ribs: 0, windows: 12 }); dm.position.y = h; dm.children[0].visible = false; top.add(dm);
+  const bd = domeBand({ r: domeR * 1.01, h: 1, seed, base: '#0b3a5c', glow: .6 }); bd.position.y = h + drumH + domeR * .3; bd.userData.reveal(1); top.add(bd);
+  const gd = gildDome({ r: domeR, h: domeR * 1.45, drumH, onion: 1.1, mat: new THREE.MeshStandardMaterial({ color: '#d8cdb6', roughness: .85 }) }); gd.position.y = h; top.add(gd);
+  // minarets: tiled + stone copies (tile() reveals), gold balconies
+  [-1, 1].forEach(s => { const a = minaret({ h: minH, r: 1.1, mat: ws, tile: tl2, gold, balconies: 2 }), b = minaret({ h: minH, r: 1.1, mat: ws, tile: sM, gold, balconies: 2 });
+    for (const m of [a, b]) { m.position.set(s * (w / 2 + 2.2), 0, w / 2 + 2.2); mins.add(m); } });
+  const A = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+  const domeTop = h + drumH + domeR * 1.45 + domeR * .8; const anchors = { domeTop: A(0, domeTop, 0), iwan: A(0, h * .7, w / 2 + 1.5), court: A(0, 1.5, C * .55) };
+  const L = new THREE.PointLight('#ffc47a', 0, 70, 1.3); L.position.set(0, 8, w + 6); g.add(L);
+  let GR = 1, V = 0, TU = 1;
+  const apply = () => { const c = easeOut(clamp(GR / .35)), b = easeOut(clamp((GR - .25) / .35)), d = easeOut(clamp((GR - .5) / .3)), m = easeOut(clamp((GR - .65) / .35));
+    court.scale.set(1, Math.max(.001, c), 1); court.visible = c > .002; body.scale.set(1, Math.max(.001, b), 1); body.visible = b > .002; top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, d)); top.visible = d > .002;
+    mins.scale.set(1, Math.max(.001, m), 1); mins.visible = m > .002; lit.forEach(x => x.emissiveIntensity = (x === recess ? 1.1 : 1.0) * V); L.intensity = 50 * V;
+    const y = lerp(-.5, minH * 1.15, TU); pTile.constant = y; pStone.constant = -y; };
+  g.userData = { ...anchors, anchors, dome: dm, gildDome: gd, C, h, domeR, drumH,
+    grow: u => { GR = clamp(u); apply(); }, glow: v => { V = clamp(v); apply(); }, tile: u => { TU = clamp(u); apply(); }, gild: u => { gd.userData.gild(u); } };
+  gd.userData.gild(1); apply(); return g;
+}
+// townGrow: a town of flat-roofed concrete/stone blocks (2–5 storeys, roof boxes and water tanks, a few older one-storey mud houses near the centre)
+// as InstancedMeshes that rise out of the ground in a ring running outward from `from` — "houses rose round it". grow(rad): houses closer than rad
+// stand (each eases up over `soft` metres of the front); village(k) keeps only the `nVillage` houses nearest the centre visible at full height when
+// k = 1 (the old village). lots = [[x, z, sx, sz, h, dist]] for windowLamps (pts at facade heights). clear = [[x, z, r]].
+export function townGrow({ n = 900, w = 900, d = 900, from = [0, 0], clear = [], seed = 84, soft = 60, nVillage = 36, col = '#d6c7a8' } = {}) {
+  const g = new THREE.Group(), r = rng(seed); const lots = [];
+  for (let i = 0; i < n * 5 && lots.length < n; i++) { const x = (r() - .5) * w, z = (r() - .5) * d; if (clear.some(([cx, cz, cr]) => Math.hypot(x - cx, z - cz) < cr)) continue;
+    const dist = Math.hypot(x - from[0], z - from[1]); if (lots.some(l => Math.abs(x - l[0]) < (l[2] + 9) / 2 + 3 && Math.abs(z - l[1]) < (l[3] + 9) / 2 + 3)) continue;
+    const sx = 9 + r() * 9, sz = 9 + r() * 9, fl = 1 + Math.floor(r() * r() * 5 + (dist < 260 ? r() * 2 : 0)); lots.push([x, z, sx, sz, 3.3 * fl + .6, dist]); }
+  lots.sort((a, b) => a[5] - b[5]);
+  const mat = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .95 }), roofM = new THREE.MeshStandardMaterial({ color: '#8f8676', roughness: 1 }), tankM = new THREE.MeshStandardMaterial({ color: '#f0efe8', roughness: .5 });
+  const blocks = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0), mat, lots.length), roofs = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0), roofM, lots.length), tanks = new THREE.InstancedMesh(new THREE.CylinderGeometry(.6, .6, 1.2, 8).translate(0, .6, 0), tankM, lots.length * 2);
+  const C = new THREE.Color(); const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), V3 = new THREE.Vector3(), S3 = new THREE.Vector3();
+  const base = lots.map((l, i) => { const ry = (r() - .5) * .2, old = i < nVillage; const h = old ? 3.2 + r() * .8 : l[4];
+    C.set(old ? '#b8936a' : col).offsetHSL((r() - .5) * .03, (r() - .5) * .08, (r() - .5) * .12); blocks.setColorAt(i, C); return { x: l[0], z: l[1], sx: old ? l[2] * .7 : l[2], sz: old ? l[3] * .7 : l[3], h, ry, dist: l[5], old, rx: (r() - .5) * .5, rz: (r() - .5) * .5, tk: r() < .7 && !old }; });
+  let RAD = 1e9, VIL = 0;
+  const apply = () => { let kt = 0; base.forEach((b, i) => { let k = clamp((RAD - b.dist) / soft); k = k * k * (3 - 2 * k); if (VIL > 0 && i < nVillage) k = Math.max(k, VIL); if (VIL > 0 && i >= nVillage) k *= 1 - VIL;
+      const hh = Math.max(.01, b.h * k); Q.setFromEuler(new THREE.Euler(0, b.ry, 0));
+      M.compose(V3.set(b.x, k > .001 ? 0 : -50, b.z), Q, S3.set(b.sx, hh, b.sz)); blocks.setMatrixAt(i, M);
+      M.compose(V3.set(b.x + b.rx * b.sx * .5, k > .001 ? hh : -50, b.z + b.rz * b.sz * .5), Q, S3.set(b.sx * .3, b.old ? .01 : 2.4 * k, b.sz * .3)); roofs.setMatrixAt(i, M);
+      if (b.tk) { for (const o of [-1, 1]) { M.compose(V3.set(b.x + o * b.sx * .3, k > .98 ? hh : -50, b.z - b.sz * .3), Q, S3.set(1, 1, 1)); tanks.setMatrixAt(kt++, M); } } });
+    tanks.count = kt; blocks.instanceMatrix.needsUpdate = roofs.instanceMatrix.needsUpdate = tanks.instanceMatrix.needsUpdate = true; };
+  g.add(blocks, roofs, tanks);
+  g.userData = { lots: base, grow: rad => { RAD = rad; apply(); }, village: k => { VIL = clamp(k); apply(); },
+    windowPts: (per = 3, seed2 = 85) => { const q = rng(seed2), P = []; base.forEach(b => { if (b.old) return; for (let j = 0; j < per; j++) { const sd = Math.floor(q() * 4), a = b.ry + sd * Math.PI / 2, hw = (sd % 2 ? b.sx : b.sz) / 2 + .1, along = (q() - .5) * (sd % 2 ? b.sz : b.sx) * .8;
+        P.push([b.x + Math.sin(a) * hw + Math.cos(a) * along, 1.6 + q() * Math.max(.5, b.h - 3), b.z + Math.cos(a) * hw - Math.sin(a) * along]); } }); return P; } };
+  apply(); return g;
+}
