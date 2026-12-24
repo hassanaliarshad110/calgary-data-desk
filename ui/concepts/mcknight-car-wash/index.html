@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>McKnight Car Wash · Design concept by Calgary Insight</title>
+<meta name="description" content="Unofficial design concept for McKnight Car Wash, a 12 bay self serve car wash at 5509 Falsbridge Drive NE, Calgary. Made by Hassan Ali, Calgary Insight.">
+<meta property="og:title" content="McKnight Car Wash · Unofficial design concept">
+<meta property="og:description" content="12 self serve bays in NE Calgary. Coins or tap your card. Design concept by Calgary Insight.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B2A4A'/%3E%3Cpath d='M16 6c4 5 7 8.6 7 12.2A7 7 0 0 1 9 18.2C9 14.6 12 11 16 6z' fill='%2338BDF8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2A4A; --navy-2:#0F3560; --ink:#0B1626; --muted:#4A5B70; --line:#D9E3EE;
+  --sky:#1E73BE; --aqua:#38BDF8; --mist:#F2F7FB; --white:#FFFFFF; --sun:#F5B83D;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+a{color:inherit}
+h1,h2,h3,h4{text-wrap:balance}
+p{text-wrap:pretty}
+/* text styles */
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.02em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.01em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.skip{position:absolute;left:16px;top:-64px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:56px}
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--sun);color:var(--ink);text-align:center;padding:8px 16px}
+.concept a{font-weight:600}
+/* nav */
+.navwrap{position:sticky;top:40px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0}
+nav.bar{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(255,255,255,0.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(11,42,74,0.10);box-shadow:0 8px 24px rgba(11,42,74,0.08)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand b{font-weight:700}
+.links{display:flex;gap:4px;list-style:none}
+.links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.links a:hover,.links a[aria-current="true"]{background:var(--mist);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;text-decoration:none;border:1px solid transparent;transition:transform .5s var(--ease),background-color .3s var(--ease),opacity .3s var(--ease);cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(0.98)}
+.btn:focus-visible,.links a:focus-visible,.faq summary:focus-visible,.menu-toggle:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2)}
+.btn-ghost{background:var(--white);color:var(--ink);border-color:var(--line)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-outline-light{color:#fff;border-color:rgba(255,255,255,0.35)}
+.btn-lg{padding:12px 16px}
+.menu-toggle{display:none;width:40px;height:40px;border:0;background:var(--mist);border-radius:8px;position:relative;cursor:pointer}
+.menu-toggle span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-toggle span:nth-child(1){top:14px}.menu-toggle span:nth-child(2){top:19px}.menu-toggle span:nth-child(3){top:24px}
+.menu-open .menu-toggle span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-toggle span:nth-child(2){opacity:0}
+.menu-open .menu-toggle span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.mpanel{position:fixed;inset:0;z-index:45;background:rgba(255,255,255,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 32px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .mpanel{opacity:1;pointer-events:auto}
+.mpanel a{display:block;padding:12px 0;text-decoration:none;opacity:0;transform:translateY(24px);transition:transform .5s var(--ease),opacity .5s var(--ease);border-bottom:1px solid var(--line)}
+.menu-open .mpanel a{opacity:1;transform:none}
+/* layout */
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--sky);margin-bottom:12px}
+.section-head{max-width:680px;margin-bottom:48px}
+.section-head p{margin-top:16px}
+/* hero */
+.hero{padding:80px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:9999px;background:var(--mist);border:1px solid var(--line);color:var(--muted)}
+.chip svg{color:var(--sky)}
+/* selector panel visual */
+.panel{background:var(--navy);color:#fff;border-radius:24px;padding:24px;box-shadow:0 24px 48px rgba(11,42,74,0.22)}
+.panel-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.screen{background:#061A2E;border-radius:16px;padding:16px;display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:16px;border:1px solid rgba(255,255,255,0.08)}
+.screen .now{color:var(--aqua)}
+.screen .timer{font-size:48px;line-height:48px;font-weight:600;font-variant-numeric:tabular-nums}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.key{border-radius:8px;padding:12px 8px;text-align:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.08);transition:background-color .3s var(--ease),transform .5s var(--ease)}
+.key.on{background:var(--aqua);color:var(--navy);transform:translateY(-2px)}
+.key.stop{background:#C2410C;color:#fff;grid-column:span 3}
+.panel-foot{display:flex;gap:8px;margin-top:16px}
+.panel-foot .pay{flex:1;border-radius:8px;padding:8px 12px;background:rgba(255,255,255,0.06);display:flex;align-items:center;gap:8px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none}
+.step{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.step .num{width:40px;height:40px;border-radius:12px;background:var(--mist);display:grid;place-items:center;color:var(--sky);margin-bottom:16px}
+.step h3{margin-bottom:8px}
+/* menu */
+.bg-mist{background:var(--mist)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;gap:16px;align-items:flex-start}
+.feat .ico{flex:none;width:48px;height:48px;border-radius:12px;background:var(--navy);color:var(--aqua);display:grid;place-items:center}
+.feat .order{color:var(--sky)}
+.feat h3{margin:4px 0}
+.note{margin-top:24px;display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:16px;border:1px dashed #9DB3C9;background:#fff}
+/* tagline */
+.tagline{padding:128px 0;background:var(--navy);color:#fff}
+.tagline p{max-width:860px;font-size:48px;line-height:56px;font-weight:600;letter-spacing:-0.02em}
+.tagline .w{opacity:.3;transition:opacity .6s var(--ease)}
+.tagline .w.lit{opacity:1}
+/* bays */
+.bays-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.baymap{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:24px;border-radius:24px;background:var(--navy)}
+.bay{aspect-ratio:1/2;border-radius:8px;border:1px solid rgba(255,255,255,0.14);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:8px 0;color:rgba(255,255,255,0.7)}
+.bay i{width:8px;height:8px;border-radius:9999px;background:#34D399;display:block}
+.bay.busy i{background:var(--sun)}
+.baymap .lane{grid-column:span 6;text-align:center;color:rgba(255,255,255,0.6);padding:8px 0;border-top:1px dashed rgba(255,255,255,0.2);border-bottom:1px dashed rgba(255,255,255,0.2)}
+.facts{display:grid;gap:16px;margin-top:32px;list-style:none}
+.facts li{display:flex;gap:12px;align-items:flex-start}
+.facts svg{flex:none;color:var(--sky);margin-top:2px}
+/* store + detail */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border:1px solid var(--line);border-radius:24px;padding:32px;background:#fff}
+.card.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card.dark .muted{color:#B7C7D8}
+.card h3{margin:16px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tag{padding:4px 12px;border-radius:9999px;background:var(--mist);color:var(--ink)}
+.card.dark .tag{background:rgba(255,255,255,0.1);color:#fff}
+.card .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+/* winter */
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none}
+.tip{padding:24px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.tip h3{margin:12px 0 8px}
+/* faq */
+.faq{max-width:780px}
+.faq details{border:1px solid var(--line);border-radius:16px;background:#fff;margin-bottom:8px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center;border-radius:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;transition:transform .5s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq .a{padding:0 24px 16px}
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:16px}
+.vcard{border-radius:24px;padding:32px;background:var(--navy);color:#fff}
+.vrow{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.12)}
+.vrow:last-of-type{border-bottom:0}
+.vrow svg{flex:none;color:var(--aqua)}
+.vrow a{text-decoration:none}
+.vrow a:hover{text-decoration:underline}
+.hours{border-radius:24px;padding:32px;border:1px solid var(--line);background:#fff}
+.hours .big{font-size:36px;line-height:40px;font-weight:600;margin:12px 0 8px}
+.ownernote{margin-top:16px;padding:12px;border-radius:12px;background:#FFF6E0;border:1px solid #F1D48A}
+/* final cta */
+.final{text-align:center}
+.final .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:32px}
+footer{padding:48px 0;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.foot ul{list-style:none;display:flex;gap:16px;flex-wrap:wrap}
+.foot a{text-decoration:none;color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+/* mobile call bar */
+.callbar{display:none}
+@media (max-width:980px){
+  .hero-grid,.bays-grid,.visit-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .menu-grid,.tips{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .links,.nav-cta{display:none}
+  .menu-toggle{display:block}
+  nav.bar{width:100%;justify-content:space-between}
+  section{padding:64px 0}
+  .hero{padding:48px 0 64px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .tagline{padding:80px 0}
+  .tagline p{font-size:30px;line-height:36px}
+  .steps,.menu-grid,.tips,.two{grid-template-columns:1fr}
+  .screen .timer{font-size:36px;line-height:40px}
+  .callbar{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:40;gap:8px}
+  .callbar .btn{flex:1;justify-content:center;padding:12px 16px;box-shadow:0 8px 24px rgba(11,42,74,0.25)}
+  footer{padding-bottom:112px}
+  .concept{font-size:12px;line-height:16px}
+  .navwrap{top:48px}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal{transform:none;transition:opacity .3s linear}
+  .btn,.key,.mpanel a{transition:none}
+  .tagline .w{opacity:1;transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept body-6" role="note">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official McKnight Car Wash website.</div>
+
+<div class="navwrap">
+<nav class="bar" aria-label="Main">
+  <a class="brand" href="#top" aria-label="McKnight Car Wash, back to top">
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0B2A4A"/><path d="M16 6c4 5 7 8.6 7 12.2A7 7 0 0 1 9 18.2C9 14.6 12 11 16 6z" fill="#38BDF8"/><path d="M12.5 19.5a3.6 3.6 0 0 0 3.5 3" stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+    <span class="title-3"><b>McKnight</b> Car Wash</span>
+  </a>
+  <ul class="links body-5">
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#menu">Wash menu</a></li>
+    <li><a href="#bays">Bays</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a class="btn btn-primary button-sm nav-cta" href="tel:+14032858225">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.9l-47.1-21.1-.1-.1a16 16 0 0 0-15.2 1.4 8.1 8.1 0 0 0-.8.6L134.9 160c-15.4-7.5-31.3-23.3-38.8-38.5l20.8-24.7a5.4 5.4 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1v-.1L97.1 33.6a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 32 80c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 55.9-48.5 16 16 0 0 0-9.5-16.6z"/></svg>
+    Call</a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mpanel"><span></span><span></span><span></span></button>
+</nav>
+</div>
+<div class="mpanel heading-5" id="mpanel" aria-hidden="true">
+  <a href="#how">How it works</a><a href="#menu">Wash menu</a><a href="#bays">Bays</a><a href="#faq">FAQ</a><a href="#visit">Visit</a><a href="tel:+14032858225">Call (403) 285 8225</a>
+</div>
+
+<main id="main">
+<span id="top"></span>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="caption-3 eyebrow">Self serve car wash · NE Calgary</p>
+      <h1 class="heading-1">Twelve bays.<br>Your car, washed<br>your way.</h1>
+      <p class="sub body-3 muted">Drive into any open bay on Falsbridge Drive NE, pay with coins or tap your Mastercard or Visa, and pick from ten wash features, from pre soak to spot free rinse. Open from 5:30 in the morning to 10 at night.</p>
+      <div class="ctas">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14032858225">
+          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.9l-47.1-21.1-.1-.1a16 16 0 0 0-15.2 1.4 8.1 8.1 0 0 0-.8.6L134.9 160c-15.4-7.5-31.3-23.3-38.8-38.5l20.8-24.7a5.4 5.4 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1v-.1L97.1 33.6a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 32 80c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 55.9-48.5 16 16 0 0 0-9.5-16.6z"/></svg>
+          Call (403) 285 8225</a>
+        <a class="btn btn-ghost btn-lg button-md" href="https://www.google.com/maps/search/?api=1&amp;query=5509+Falsbridge+Drive+NE+Calgary+AB+T3J+3E8" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg>
+          Get directions</a>
+      </div>
+      <div class="proof">
+        <span class="chip caption-5"><svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg>12 self serve bays</span>
+        <span class="chip caption-5"><svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg>Coins or tap your card</span>
+        <span class="chip caption-5"><svg width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg>Vacuums on site</span>
+      </div>
+    </div>
+    <div class="reveal" aria-label="Illustration of a wash bay selector panel">
+      <div class="panel" role="img" aria-label="Wash bay control panel showing the ten wash features">
+        <div class="panel-top"><span class="caption-3" style="color:#9FB6CC">Bay 07</span><span class="caption-3" style="color:#34D399">● Ready</span></div>
+        <div class="screen"><div><div class="caption-3" style="color:#9FB6CC">Now running</div><div class="title-2 now" id="nowRunning">Pre soak</div></div><div class="timer" id="timer">4:00</div></div>
+        <div class="keys body-6" id="keys">
+          <div class="key">Pre soak</div><div class="key">Tri foam wax</div><div class="key">Soap</div>
+          <div class="key">Tire cleaner</div><div class="key">Rinse</div><div class="key">Clear coat</div>
+          <div class="key">High pressure wax</div><div class="key">Spot free rinse</div><div class="key">Vacuum</div>
+          <div class="key stop button-sm">Press STOP when you are done</div>
+        </div>
+        <div class="panel-foot caption-5">
+          <span class="pay"><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.2 104.2 0 0 0 128 24zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88zm16-104h-8V96h16a8 8 0 0 0 0-16h-8a8 8 0 0 0-16 0 24 24 0 0 0 0 48h8v16h-16a8 8 0 0 0 0 16h8a8 8 0 0 0 16 0 24 24 0 0 0 0-48z"/></svg>Coins</span>
+          <span class="pay"><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a16 16 0 0 0-16 16v128a16 16 0 0 0 16 16h192a16 16 0 0 0 16-16V64a16 16 0 0 0-16-16zm0 16v24H32V64zm0 128H32v-88h192zm-16-24a8 8 0 0 1-8 8h-32a8 8 0 0 1 0-16h32a8 8 0 0 1 8 8z"/></svg>Mastercard · Visa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="bg-mist">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="caption-3 eyebrow">How it works</p>
+      <h2 class="heading-2">Four steps from dusty to done</h2>
+      <p class="body-3 muted">No appointment and no waiting for an attendant. You run the wand, you set the pace.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><div class="num title-3">1</div><h3 class="heading-6">Find an open bay</h3><p class="body-6 muted">Drive straight up to the next free bay. There are 12 of them.</p></li>
+      <li class="step reveal"><div class="num title-3">2</div><h3 class="heading-6">Pay your way</h3><p class="body-6 muted">Drop in coins or tap or swipe your Mastercard or Visa to start the timer.</p></li>
+      <li class="step reveal"><div class="num title-3">3</div><h3 class="heading-6">Pick your features</h3><p class="body-6 muted">Switch between ten wash features as you go, then press STOP when you are finished.</p></li>
+      <li class="step reveal"><div class="num title-3">4</div><h3 class="heading-6">Grab the extras</h3><p class="body-6 muted">Exit through the tunnel and stop at the store up front for air fresheners, towels and leather wipes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="caption-3 eyebrow">Wash menu</p>
+      <h2 class="heading-2">Ten features, one wand</h2>
+      <p class="body-3 muted">Here is what each setting on the dial does, in the order most drivers use them.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M174 47.8a259.5 259.5 0 0 0-41.4-38.4 8 8 0 0 0-9.2 0A259.5 259.5 0 0 0 82 47.8C54.5 79.3 40 112.6 40 144a88 88 0 0 0 176 0c0-31.4-14.5-64.7-42-96.2zM128 216a72.1 72.1 0 0 1-72-72c0-57.2 55.5-105 72-118 16.5 13 72 60.8 72 118a72.1 72.1 0 0 1-72 72z"/></svg></div><div><p class="caption-3 order">Step 1</p><h3 class="title-2">Pre soak</h3><p class="body-6 muted">Loosens road film, bugs and grime so the rest of the wash works less hard.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M176 112a48 48 0 1 0-48-48 48 48 0 0 0 48 48zm0-80a32 32 0 1 1-32 32 32 32 0 0 1 32-32zM80 136a40 40 0 1 0 40 40 40 40 0 0 0-40-40zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24zm112-32a24 24 0 1 0 24 24 24 24 0 0 0-24-24z"/></svg></div><div><p class="caption-3 order">Step 2</p><h3 class="title-2">Tri foam wax</h3><p class="body-6 muted">A thick foam that clings to the paint and adds a layer of shine.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216 64h-48V48a16 16 0 0 0-16-16h-48a16 16 0 0 0-16 16v16H40a8 8 0 0 0 0 16h8v128a16 16 0 0 0 16 16h128a16 16 0 0 0 16-16V80h8a8 8 0 0 0 0-16zM104 48h48v16h-48zm88 160H64V80h128z"/></svg></div><div><p class="caption-3 order">Step 3</p><h3 class="title-2">Soap</h3><p class="body-6 muted">The main high pressure soap pass. Work from the roof down.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.2 104.2 0 0 0 128 24zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88zm0-152a64 64 0 1 0 64 64 64.1 64.1 0 0 0-64-64zm0 112a48 48 0 1 1 48-48 48 48 0 0 1-48 48zm0-64a16 16 0 1 0 16 16 16 16 0 0 0-16-16z"/></svg></div><div><p class="caption-3 order">Step 4</p><h3 class="title-2">Tire cleaner</h3><p class="body-6 muted">Cuts brake dust and the grey salt crust that builds up on rims in winter.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240 120h-24.4A88.1 88.1 0 0 0 136 40.4V16a8 8 0 0 0-16 0v24.4A88.1 88.1 0 0 0 40.4 120H16a8 8 0 0 0 0 16h24.4a88.1 88.1 0 0 0 79.6 79.6V240a8 8 0 0 0 16 0v-24.4a88.1 88.1 0 0 0 79.6-79.6H240a8 8 0 0 0 0-16zM128 200a72 72 0 1 1 72-72 72.1 72.1 0 0 1-72 72z"/></svg></div><div><p class="caption-3 order">Step 5</p><h3 class="title-2">Rinse</h3><p class="body-6 muted">Clean water at pressure to carry all the soap and dirt away.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v58.8c0 89.6 75.8 119.3 91 124.3a15.4 15.4 0 0 0 10 0c15.2-5 91-34.7 91-124.3V56a16 16 0 0 0-16-16zm0 74.8c0 78.4-66.4 104.6-80 109.1-13.5-4.5-80-30.6-80-109.1V56h160z"/></svg></div><div><p class="caption-3 order">Step 6</p><h3 class="title-2">Clear coat</h3><p class="body-6 muted">A protectant layer that helps water bead off and keeps the finish looking fresh.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 144a15.8 15.8 0 0 1-10.5 15l-52.2 19.2L126 230.5a16 16 0 0 1-30 0l-19.3-52.3L24.5 159a16 16 0 0 1 0-30l52.2-19.2L96 57.5a16 16 0 0 1 30 0l19.2 52.2 52.3 19.3a15.8 15.8 0 0 1 10.5 15z"/></svg></div><div><p class="caption-3 order">Step 7</p><h3 class="title-2">High pressure wax</h3><p class="body-6 muted">A sprayed wax coat for extra gloss on the way out.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg></div><div><p class="caption-3 order">Step 8</p><h3 class="title-2">Spot free rinse</h3><p class="body-6 muted">Filtered water as the last pass, so the car dries without water spots.</p></div></div>
+      <div class="feat reveal"><div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M232 64h-40V48a24 24 0 0 0-24-24H88a24 24 0 0 0-24 24v16H24a8 8 0 0 0-8 8v112a8 8 0 0 0 8 8h40v16a24 24 0 0 0 24 24h80a24 24 0 0 0 24-24v-16h40a8 8 0 0 0 8-8V72a8 8 0 0 0-8-8zM80 48a8 8 0 0 1 8-8h80a8 8 0 0 1 8 8v16H80zm96 160a8 8 0 0 1-8 8H88a8 8 0 0 1-8-8v-48h96zm48-32h-32v-24a8 8 0 0 0-8-8H72a8 8 0 0 0-8 8v24H32V80h192z"/></svg></div><div><p class="caption-3 order">Inside</p><h3 class="title-2">Vacuum</h3><p class="body-6 muted">Finish the job inside: floor mats, seats and the gravel everyone tracks in.</p></div></div>
+    </div>
+    <div class="note reveal">
+      <svg width="20" height="20" viewBox="0 0 256 256" fill="#1E73BE" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.2 104.2 0 0 0 128 24zm-4 48a12 12 0 1 1-12 12 12 12 0 0 1 12-12zm12 112a16 16 0 0 1-16-16v-40a8 8 0 0 1 0-16 16 16 0 0 1 16 16v40a8 8 0 0 1 0 16z"/></svg>
+      <p class="body-6 muted"><strong class="body-5" style="color:var(--ink)">Concept note for the owner:</strong> drivers search for the price before they drive over. On the live site this card would show your starting price and the time it buys, plus the vacuum price. We left it blank because those prices are not published anywhere today.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p id="tagline">Wash at 5:30 in the morning before your shift, or at 9:30 at night after it. The bay is ready when you are.</p>
+  </div>
+</section>
+
+<section id="bays">
+  <div class="wrap bays-grid">
+    <div class="reveal">
+      <p class="caption-3 eyebrow">The bays</p>
+      <h2 class="heading-2">Twelve bays, side by side</h2>
+      <p class="body-3 muted" style="margin-top:16px">Pull into any open bay and take your time. Every bay takes coins or cards, and every bay has the full menu of wash features.</p>
+      <ul class="facts body-3">
+        <li><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg><span>Drive in, wash, and exit through the tunnel</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg><span>Coins or tap and swipe for Mastercard and Visa in every bay</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8.2 8.2 0 0 1-11.4 0l-56-56a8.1 8.1 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8.1 8.1 0 0 1 11.4 11.4z"/></svg><span>Vacuums and a small store on site</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="baymap body-6" role="img" aria-label="Diagram of twelve wash bays in two rows with an exit lane">
+        <div class="bay"><i></i>01</div><div class="bay busy"><i></i>02</div><div class="bay"><i></i>03</div><div class="bay"><i></i>04</div><div class="bay busy"><i></i>05</div><div class="bay"><i></i>06</div>
+        <div class="lane caption-3">Exit through the tunnel · store up front</div>
+        <div class="bay"><i></i>07</div><div class="bay"><i></i>08</div><div class="bay busy"><i></i>09</div><div class="bay"><i></i>10</div><div class="bay"><i></i>11</div><div class="bay"><i></i>12</div>
+      </div>
+      <p class="caption-5 muted" style="margin-top:8px">Diagram for illustration only, not a live bay status.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-mist" aria-label="Store and detailing">
+  <div class="wrap two">
+    <div class="card reveal">
+      <svg width="32" height="32" viewBox="0 0 256 256" fill="#1E73BE" aria-hidden="true"><path d="M230.1 70.9A8 8 0 0 0 224 68H59.4L52.6 30.6A16 16 0 0 0 36.9 17H16a8 8 0 0 0 0 16h20.9l25.6 140.7a24 24 0 1 0 37.2 14.3h56.6a24 24 0 1 0 23.7-20H79.9l-2.9-16h119.5a24 24 0 0 0 23.6-19.7l12.1-66.9a8 8 0 0 0-2.1-6.5zM88 200a8 8 0 1 1-8-8 8 8 0 0 1 8 8zm96 8a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm20.3-63.1a8 8 0 0 1-7.8 6.6H74.1L62.3 84h152.1z"/></svg>
+      <h3 class="heading-5">The store up front</h3>
+      <p class="body-3 muted">Forgot a towel? Pick up what you need as you leave the tunnel.</p>
+      <div class="tags body-5"><span class="tag">Air fresheners</span><span class="tag">Towels</span><span class="tag">Leather wipes</span><span class="tag">And more</span></div>
+    </div>
+    <div class="card dark reveal">
+      <svg width="32" height="32" viewBox="0 0 256 256" fill="#38BDF8" aria-hidden="true"><path d="M208 144a15.8 15.8 0 0 1-10.5 15l-52.2 19.2L126 230.5a16 16 0 0 1-30 0l-19.3-52.3L24.5 159a16 16 0 0 1 0-30l52.2-19.2L96 57.5a16 16 0 0 1 30 0l19.2 52.2 52.3 19.3a15.8 15.8 0 0 1 10.5 15z"/></svg>
+      <h3 class="heading-5">Need more than a quick wash?</h3>
+      <p class="body-3 muted">Ask us about deep cleaning, interior cleaning and wax polishing. Call or email and tell us what the car needs.</p>
+      <div class="ctas">
+        <a class="btn btn-light button-md" href="tel:+14032858225">Call (403) 285 8225</a>
+        <a class="btn btn-outline-light button-md" href="mailto:hsingh@mcknightcarwash.ca?subject=Cleaning%20question">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-label="Winter tips">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="caption-3 eyebrow">Calgary winter tips</p>
+      <h2 class="heading-2">Salt season is wash season</h2>
+      <p class="body-3 muted">A few habits that help your car get through to spring.</p>
+    </div>
+    <ul class="tips">
+      <li class="tip reveal"><svg width="28" height="28" viewBox="0 0 256 256" fill="#1E73BE" aria-hidden="true"><path d="M220 168.8l-24.4-14.1 19.6-5.3a8 8 0 1 0-4.1-15.4l-35.1 9.4L144 128l32-15.4 35.1 9.4a8 8 0 0 0 4.1-15.4l-19.6-5.3 24.4-14.1a8 8 0 1 0-8-13.9l-24.4 14.1 5.3-19.6a8 8 0 1 0-15.5-4.1l-9.4 35.1L136 114.1V77.3l25.7-25.7a8 8 0 0 0-11.3-11.3L136 54.6V24a8 8 0 0 0-16 0v30.6l-14.3-14.3a8 8 0 0 0-11.3 11.3L120 77.3v36.8L88 98.7l-9.4-35.1a8 8 0 1 0-15.5 4.1l5.3 19.6-24.4-14.1a8 8 0 0 0-8 13.9l24.4 14.1-19.6 5.3a8 8 0 1 0 4.1 15.4l35.1-9.4L112 128l-32 15.4-35.1-9.4a8 8 0 0 0-4.1 15.4l19.6 5.3L36 168.8a8 8 0 0 0 8 13.9l24.4-14.1-5.3 19.6a8 8 0 0 0 15.5 4.1l9.4-35.1L120 141.9v36.8l-25.7 25.7a8 8 0 0 0 11.3 11.3l14.4-14.3V232a8 8 0 0 0 16 0v-30.6l14.3 14.3a8 8 0 0 0 11.3-11.3L136 178.7v-36.8l32 15.4 9.4 35.1a8 8 0 1 0 15.5-4.1l-5.3-19.6 24.4 14.1a8 8 0 0 0 8-13.9z"/></svg><h3 class="title-2">Rinse the underside</h3><p class="body-6 muted">Run the wand along the wheel wells and rocker panels, where salty slush packs in.</p></li>
+      <li class="tip reveal"><svg width="28" height="28" viewBox="0 0 256 256" fill="#1E73BE" aria-hidden="true"><path d="M128 40a96 96 0 1 0 96 96 96.1 96.1 0 0 0-96-96zm0 176a80 80 0 1 1 80-80 80.1 80.1 0 0 1-80 80zm45.7-125.7a8.1 8.1 0 0 1 0 11.4l-40 40a8.1 8.1 0 0 1-11.4-11.4l40-40a8.1 8.1 0 0 1 11.4 0zM96 16a8 8 0 0 1 8-8h48a8 8 0 0 1 0 16h-48a8 8 0 0 1-8-8z"/></svg><h3 class="title-2">Wash on the milder days</h3><p class="body-6 muted">A warmer afternoon gives doors and locks time to dry before the next cold snap.</p></li>
+      <li class="tip reveal"><svg width="28" height="28" viewBox="0 0 256 256" fill="#1E73BE" aria-hidden="true"><path d="M240 112H211.3L168 68.7A15.9 15.9 0 0 0 156.7 64H44.3a16 16 0 0 0-13.3 7.1L1.4 115.6A8.1 8.1 0 0 0 0 120v48a16 16 0 0 0 16 16h17a32 32 0 0 0 62 0h66a32 32 0 0 0 62 0h17a16 16 0 0 0 16-16v-40a16 16 0 0 0-16-16zM64 192a16 16 0 1 1 16-16 16 16 0 0 1-16 16zm128 0a16 16 0 1 1 16-16 16 16 0 0 1-16 16z"/></svg><h3 class="title-2">Dry the door seals</h3><p class="body-6 muted">Wipe the rubber seals with a towel after the spot free rinse so doors do not freeze shut.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq" class="bg-mist">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="caption-3 eyebrow">FAQ</p>
+      <h2 class="heading-2">Before you drive over</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary class="title-3">How do I pay?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">Use coins, or tap or swipe a Mastercard or Visa at the bay to start the timer. When you finish, press STOP.</div></details>
+      <details><summary class="title-3">Do I need an appointment?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">No. Drive up to the next open bay. There are 12 bays.</div></details>
+      <details><summary class="title-3">What wash features are there?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">Ten in all, including pre soak, tri foam wax, soap, tire cleaner, rinse, clear coat, high pressure wax, spot free rinse and vacuum.</div></details>
+      <details><summary class="title-3">Is there a vacuum?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">Yes, vacuum is one of the wash features on site.</div></details>
+      <details><summary class="title-3">Can I buy towels or air fresheners?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">Yes. After you exit the tunnel, the store up front sells air fresheners, towels, leather wipes and more.</div></details>
+      <details><summary class="title-3">Do you offer interior or deep cleaning?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">Ask us about deep cleaning, interior cleaning and wax polishing. Call (403) 285 8225 or email hsingh@mcknightcarwash.ca.</div></details>
+      <details><summary class="title-3">What are your hours?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">5:30 am to 10:00 pm. See the Visit section below for details.</div></details>
+      <details><summary class="title-3">Where are you?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><div class="a body-3 muted">5509 Falsbridge Drive NE, Calgary, AB T3J 3E8.</div></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="caption-3 eyebrow">Visit</p>
+      <h2 class="heading-2">Find us on Falsbridge Drive NE</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard reveal">
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg><div><p class="caption-3" style="color:#9FB6CC">Address</p><a class="title-2" href="https://www.google.com/maps/search/?api=1&amp;query=5509+Falsbridge+Drive+NE+Calgary+AB+T3J+3E8" target="_blank" rel="noopener">5509 Falsbridge Drive NE<br>Calgary, AB T3J 3E8</a></div></div>
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.9l-47.1-21.1-.1-.1a16 16 0 0 0-15.2 1.4 8.1 8.1 0 0 0-.8.6L134.9 160c-15.4-7.5-31.3-23.3-38.8-38.5l20.8-24.7a5.4 5.4 0 0 0 .6-.8 16 16 0 0 0 1.3-15.1v-.1L97.1 33.6a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 32 80c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 55.9-48.5 16 16 0 0 0-9.5-16.6z"/></svg><div><p class="caption-3" style="color:#9FB6CC">Phone</p><a class="title-2" href="tel:+14032858225">(403) 285 8225</a></div></div>
+        <div class="vrow"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.6 16L128 133.1 52.6 64zM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2z"/></svg><div><p class="caption-3" style="color:#9FB6CC">Email</p><a class="title-2" href="mailto:hsingh@mcknightcarwash.ca">hsingh@mcknightcarwash.ca</a></div></div>
+        <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+          <a class="btn btn-light button-md" href="https://www.google.com/maps/search/?api=1&amp;query=5509+Falsbridge+Drive+NE+Calgary+AB+T3J+3E8" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-outline-light button-md" href="tel:+14032858225">Call now</a>
+        </div>
+      </div>
+      <div class="hours reveal">
+        <p class="caption-3 eyebrow">Hours</p>
+        <p class="big">5:30 am to 10:00 pm</p>
+        <p class="body-3 muted">Early enough for the morning commute, late enough for after work.</p>
+        <div class="ownernote body-6"><strong class="body-5">Concept note:</strong> your current site lists these hours as “Sunday – Monday”. We would confirm the days with you before launch so drivers know exactly when you are open.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final bg-mist">
+  <div class="wrap reveal">
+    <h2 class="heading-2">Your bay is waiting</h2>
+    <p class="body-3 muted" style="max-width:560px;margin:16px auto 0">Twelve self serve bays, ten wash features, coins or card. 5509 Falsbridge Drive NE.</p>
+    <div class="ctas">
+      <a class="btn btn-primary btn-lg button-md" href="tel:+14032858225">Call (403) 285 8225</a>
+      <a class="btn btn-ghost btn-lg button-md" href="https://www.google.com/maps/search/?api=1&amp;query=5509+Falsbridge+Drive+NE+Calgary+AB+T3J+3E8" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p class="title-3"><b>McKnight</b> Car Wash</p>
+      <p class="body-6 muted" style="margin-top:8px">5509 Falsbridge Drive NE, Calgary, AB T3J 3E8 · (403) 285 8225</p>
+      <p class="caption-5 muted" style="margin-top:16px;max-width:560px">Unofficial design concept by Hassan Ali · Calgary Insight. Not the official McKnight Car Wash website. Written from the business's own public information; the mark is our own drawing, not the business's logo.</p>
+    </div>
+    <ul class="body-6">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#menu">Wash menu</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://calgaryinsight.ca">Calgary Insight</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-primary button-md" href="tel:+14032858225">Call</a>
+  <a class="btn btn-ghost button-md" href="https://www.google.com/maps/search/?api=1&amp;query=5509+Falsbridge+Drive+NE+Calgary+AB+T3J+3E8" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // reveals
+  var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  // menu
+  var t=document.querySelector('.menu-toggle'), panel=document.getElementById('mpanel');
+  function setMenu(open){document.body.classList.toggle('menu-open',open);t.setAttribute('aria-expanded',open);t.setAttribute('aria-label',open?'Close menu':'Open menu');panel.setAttribute('aria-hidden',!open);
+    panel.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});}
+  t.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'));});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  // current nav item
+  var links=[].slice.call(document.querySelectorAll('.links a'));
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.setAttribute('aria-current',l.getAttribute('href')==='#'+e.target.id?'true':'false');});}});},{rootMargin:'-45% 0px -50% 0px'});
+  ['how','menu','bays','faq','visit'].forEach(function(id){var s=document.getElementById(id);if(s)so.observe(s);});
+  // tagline words
+  var tg=document.getElementById('tagline');
+  tg.innerHTML=tg.textContent.trim().split(/\s+/).map(function(w){return '<span class="w">'+w+'</span>';}).join(' ');
+  var words=[].slice.call(tg.querySelectorAll('.w'));
+  if(reduce){words.forEach(function(w){w.classList.add('lit');});}
+  else{var ticking=false;function upd(){var line=window.innerHeight*0.7;words.forEach(function(w){if(w.getBoundingClientRect().top<line)w.classList.add('lit');});ticking=false;}
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});upd();}
+  // selector panel
+  var keys=[].slice.call(document.querySelectorAll('#keys .key:not(.stop)')), now=document.getElementById('nowRunning'), timer=document.getElementById('timer');
+  var i=0, secs=240;
+  function show(){keys.forEach(function(k,j){k.classList.toggle('on',j===i);});now.textContent=keys[i].textContent;}
+  show();
+  if(!reduce){
+    setInterval(function(){i=(i+1)%keys.length;show();},2200);
+    setInterval(function(){secs=secs>0?secs-1:240;timer.textContent=Math.floor(secs/60)+':'+('0'+secs%60).slice(-2);},1000);
+  }
+})();
+</script>
+</body>
+</html>
