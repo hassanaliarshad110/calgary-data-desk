@@ -17967,5 +17967,77 @@
    }
   ],
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment",
+  "title": "Minus 16.7 yesterday morning, plus 5.4 this morning: a Christmas Eve chinook at the Calgary airport",
+  "status": "done",
+  "checked_at": "2026-12-24 10:41 Calgary (16:41 UTC); data fetched via studio-probe 2d4550d (tts.py restored 1834e27)",
+  "trigger": "chinook rise >= 15 C within 24 h (PLAYBOOK s9): CYYC air_temp -16.7 C at 07:00 MST Dec 23 (14Z file) to max_air_temp_pst1hr 5.4 C in hour 06:00-07:00 MST Dec 24 (14Z file) = 22.1 C within 24 h; wind S (157-195 deg) -> W (262-270 deg); 10-min gust 60.8 km/h at 13Z (06:00 MST); RH 69-79% -> 46%",
+  "not_claimed": "no record/rarity: Dec 24 high 5.4 so far ranks 26th of 97 Dec 24s 1926-2025 (top 5 >= 9.8); a December day's max >= 22.1 above previous day's min on 231 of 3,069 December days 1926-2025",
+  "other_checks": {
+   "alerts": "0 (api.weather.gc.ca Calgary bbox; citypage ab-52 warnings none)",
+   "traffic_incidents_today_so_far": "7 by 10:26 (365-day max 110, p99 58): not rare",
+   "news": "web search 10:45: nothing else rare confirmed"
+  },
+  "central_figure": "+22.1 C within 24 hours (-16.7 at 7 a.m. Dec 23 -> 5.4 in the hour 6-7 a.m. Dec 24), CYYC, preliminary SWOB",
+  "sources": [
+   "https://dd.weather.gc.ca/20261223/WXO-DD/observations/swob-ml/20261223/CYYC/",
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261224/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://thecanadianencyclopedia.ca/en/article/chinook",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ],
+  "length_s": 30.44,
+  "video_path": "studio-videos/2026-12-24-MOMENT-christmas-eve-chinook/christmas-eve-chinook-dec24.mp4",
+  "thumbnail": "studio-videos/2026-12-24-MOMENT-christmas-eve-chinook/christmas-eve-chinook-dec24-thumb.jpg",
+  "identity": "Data Explainer lead (night drone hook over the drawn 3D downtown, 24 hourly range bars with bracket, compass + gust counter, chinook cross-section cutaway, closer)",
+  "narration_qc": {
+   "voice": "af_heart",
+   "mean_acc": 0.959,
+   "check": [
+    0
+   ],
+   "check_note": "line 0 'check' only because the listen-back model wrote 16.7 / 5.4 as digits (heard 'minus 16.7 yesterday morning, plus 5.4 this morning'): words correct",
+   "pauses_closed": [
+    1,
+    2
+   ],
+   "names_heard": "Calgary, Environment Canada, chinook, Rockies, Christmas Eve all correct"
+  },
+  "qc": {
+   "stills": "0/0.5/1.0/1.5/2.8/3.6 s hook + busiest scenes + closer checked; hook darkened to night after audit (both readings before sunrise); closer sun glow removed",
+   "final": "contact sheet checked; 1080x1920 h264; -14.5 LUFS; 4.1 MB; 30.4 s; no end card; captions = approved narration"
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "file": "audits/2026-12-24-MOMENT.md"
+  },
+  "prepost_recheck": "11:11 Calgary: live 2026-12-24-1300/1400 and 2026-12-23-1400 files unchanged (5.4, 60.8, 270, -16.7); latest 17Z -0.9 C, max_pst6hrs 5.4 (production/.../prepost_recheck/)",
+  "evidence": "production/2026-12-24-MOMENT-christmas-eve-chinook/",
+  "package": "packages/2026-12-24-MOMENT-christmas-eve-chinook.md",
+  "site": "agent.py published fact added on main (commit 3966bf3); no video card (PLAYBOOK s9 / Hassan Nov 25: moments are social-only on the site's video page)",
+  "posted": [
+   {
+    "metricool_id": 484519038,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8676782514406734165",
+    "providers": [
+     "instagram REEL",
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-24T13:00:00 America/Edmonton",
+    "thumbnail": "set (accepted)",
+    "status": "scheduled"
+   }
+  ],
+  "timing_note": "13:00 = earliest time 15+ min ahead and 60+ min from every Calgary Insight post today (11:00, 12:00, 14:00, 16:00)",
+  "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00) and Dec 25-26 are at the PLAYBOOK section 0 cap with higher-priority posts; the Short can be added later if a day has room",
+  "next_check": "16:41 and 19:41 checks: a second moment only for an unrelated, truly exceptional event"
  }
 ]
