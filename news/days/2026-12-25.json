@@ -45,7 +45,8 @@
    "id": "2026-12-25-student-aid-payments-land-titles-and-marriage-licences-on-hold-as-albe",
    "date": "2026-12-25",
    "published_at": "2026-12-25T23:38:11Z",
-   "words": 446
+   "words": 446,
+   "image_tried": "Alberta Legislature Building"
   },
   {
    "title": "Mild, windy weather set to last into next week, with highs near 6 C and no snow in the forecast",
@@ -120,7 +121,8 @@
    "id": "2026-12-25-mild-windy-weather-set-to-last-into-next-week-with-highs-near-6-c-and-",
    "date": "2026-12-25",
    "published_at": "2026-12-25T23:38:11Z",
-   "words": 250
+   "words": 250,
+   "image_tried": "Calgary skyline winter"
   },
   {
    "title": "World Junior hockey championship opens on Boxing Day in Edmonton and Red Deer, with Canada facing Switzerland",
@@ -196,7 +198,8 @@
    "id": "2026-12-25-world-junior-hockey-championship-opens-on-boxing-day-in-edmonton-and-r",
    "date": "2026-12-25",
    "published_at": "2026-12-25T23:38:11Z",
-   "words": 314
+   "words": 314,
+   "image_tried": "Rogers Place Edmonton"
   },
   {
    "title": "Light displays, last shows of A Christmas Carol and a Flames game fill the Boxing Day weekend",
@@ -241,7 +244,18 @@
    "id": "2026-12-25-light-displays-last-shows-of-a-christmas-carol-and-a-flames-game-fill-",
    "date": "2026-12-25",
    "published_at": "2026-12-25T23:38:11Z",
-   "words": 426
+   "words": 426,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Confederation Park Calgary"
   }
  ]
 }
