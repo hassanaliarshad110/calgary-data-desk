@@ -18231,5 +18231,117 @@
    }
   ],
   "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00), PLAYBOOK section 0 max 4 a day (same call as today's MOMENT and RIGHTNOW). The Short (same file, title 'How Calgary's Eau Claire Got Its Name From Wisconsin | Calgary Fun Facts #shorts', tags and description in the package) can go up any day with room."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1913: the city eyed four power plants of its own",
+  "topic_used": "The Wetaskiwin Times (Wetaskiwin, Alta.), Thu Dec 25, 1913, p. 8, item datelined 'Calgary, Dec. 20.': 'The feasibility of developing 40,000 continuous horse power within fifty miles of Calgary was reported on at the annual meeting of the industrial bureau last night. The government engineers have passed upon the power possibilities favorably and the municipal authorities contemplate the acquisition of the power rights and the construction of four generating plants within the next 18 months.' Context: Calgary Power's Horseshoe Falls plant on the Bow (finished May 21, 1911) was already supplying Calgary (Alberta Energy Heritage; Wikipedia Seebe). Today beat: the City of Calgary is ENMAX's sole shareholder (ENMAX, CBC, Wikipedia). Not claimed: whether the four plants were ever built, where the sites were, any link between the 1913 plan and Horseshoe Falls or ENMAX.",
+  "changed_from_calendar": null,
+  "paper": "The Wetaskiwin Times (Wetaskiwin, Alta.), Vol. XIII No. 40",
+  "page": 8,
+  "year": 1913,
+  "issue_date": "1913-12-25",
+  "archive_id": "WKT_1913122501",
+  "scan_shown": "real page-image crops only: p. 1 nameplate, date line and 'Merry Christmas' banner; p. 8 the Calgary item from 'Calgary, Dec. 20.' to 'months.' The obituary column to its left and the P. Burns ad to its right are cropped out entirely.",
+  "scan_credit": "The Wetaskiwin Times, Dec 25, 1913, p. 8 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "four generating plants within 18 months; 40,000 horsepower within fifty miles (about 80 km, converted)",
+  "sources": [
+   "https://archive.org/details/WKT_1913122501",
+   "https://archive.org/metadata/WKT_1913122501",
+   "https://archive.org/download/WKT_1913122501/page/n0.jpg",
+   "https://archive.org/download/WKT_1913122501/page/n7.jpg",
+   "https://archive.org/download/WKT_1913122501/WKT_1913122501_djvu.txt",
+   "https://www.history.alberta.ca/energyheritage/energy/hydro-power/early-alberta-hydro-history/default.aspx",
+   "https://www.history.alberta.ca/energyheritage/energy/hydro-power/early-alberta-hydro-history/horseshoe-dam-hydroelectric-plant.aspx",
+   "https://en.wikipedia.org/wiki/Seebe,_Alberta",
+   "https://www.enmax.com/about-us/direction-and-leadership/shareholder-relationship",
+   "https://amp.cbc.ca/news/canada/calgary/enmax-calgary-financial-report-1.7171476",
+   "https://en.wikipedia.org/wiki/Enmax",
+   "https://calgaryinsight.ca/?view=infra"
+  ],
+  "package": "packages/2026-12-25-HISTORY-1913-power-plants.md",
+  "production": "production/2026-12-25-HISTORY-1913-power-plants/",
+  "identity": "storyteller (B&W hook of a drawn river valley where four powerhouses pop up and switch on, '4 PLANTS?' stamp; sepia desk with torn clippings and highlighted words incl. the Christmas banner; 40,000 HORSEPOWER counter and a ≈80 km ring; 'FAVORABLY' stamp; plants lighting one by one; drawn Bow map (not to scale) with a Horseshoe Falls 1911 pin; today's map (OSM + City of Calgary) with ENMAX / sole shareholder; kinetic closing question)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (run 51790473795)",
+   "lines": 8,
+   "mean_acc": 0.984,
+   "check": [],
+   "pauses_closed": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "pauses_closed_note": "lines 2,3,4,6 had pauses closed (after 'bureau', 'horsepower', 'engineers', 'rights', 'Calgary'); checked by waveform in this unattended run (no silent run over 0.07 s and no click above each line's normal peak range) and the listen-back text reads correctly; 'Wetaskiwin' kept out of the voice"
+  },
+  "length_s": 44.4,
+  "video_path": "studio-videos/2026-12-25-HISTORY-1913-power-plants/calgary-on-this-day-2026-12-25.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-HISTORY-1913-power-plants/calgary-on-this-day-2026-12-25.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-HISTORY-1913-power-plants/calgary-on-this-day-2026-12-25-thumb.jpg",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-25-HISTORY.md",
+   "round_notes": [
+    "round 1: caption 'printed on Christmas Day' unsupported (only the issue date is proven) -> 'dated'; closing question premise 'make more of its own power' -> 'Should a city own its own power company?'",
+    "round 2: C7 'buying' the power rights vs the paper's 'acquisition' -> 'acquiring'",
+    "round 3: APPROVED (all 13 claims pass)"
+   ],
+   "rounds_note": "The task allows 2 rounds before switching stories; both failed rounds were one-word wording fixes while every story fact passed, so the story was kept and a third round (allowed by PLAYBOOK 3b) approved it."
+  },
+  "qc": {
+   "stills": "hook_frames.jpg (0/0.5/1/1.5 s) checked; busiest scenes and closing frame checked as stills before the full render",
+   "final": "final_sheet.jpg (12 frames) checked; full frame edge to edge, nothing boxed; captions match narration word for word",
+   "loudness": "-14.0 LUFS, peak -5.2 dBFS",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 1,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "stories_dropped": [
+   "1902 The Outcrop (Dec 25): no Calgary item",
+   "1906 Red Deer News (Dec 25): Calgary court trial and an obituary (crime/death, out)",
+   "1908 Claresholm Review / Strathcona Chronicle / Wainwright Star (Dec 25): only a reprinted C.N.R. rumour and ads",
+   "1913 Bow Valley Call: 'oil fever' one-liner (not a Calgary event); an overcoat stolen in Calgary (crime, out)",
+   "1900, 1901, 1907, 1909, 1910, 1911, 1912: used in the last 7 days"
+  ],
+  "backups": [
+   "1913 Wetaskiwin Times p. 5 (from the Albertan): Calgary Grain Exchange set a Calgary wheat price two cents over Fort William",
+   "1914 Edmonton Daily Bulletin Dec 25: two hundred Edmonton soldiers in camp at Calgary go home for Christmas",
+   "1914 Edmonton Daily Bulletin Dec 25: Calgary papers 'very hostile' over the provincial bonspiel"
+  ],
+  "first_comment": "🔗 Calgary's pipes, roads and power, in plain words: https://calgaryinsight.ca/?view=infra&utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "posted": [
+   {
+    "metricool_id": 485536144,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=895346370110705551",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-25T11:00",
+    "thumbnail": "set (accepted)"
+   }
+  ],
+  "publish_at": "2026-12-25T11:00",
+  "status": "scheduled"
  }
 ]

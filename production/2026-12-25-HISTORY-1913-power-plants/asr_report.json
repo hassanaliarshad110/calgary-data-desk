@@ -1,0 +1,344 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "mean_acc": 0.984
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen thirteen, Calgary eyed four power plants of its own.",
+    "said": "On this day in nineteen thirteen, Calgary eyed four power plants of its own.",
+    "heard": "On this day in 1913, Calgary eyed four power plants of its own.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.12,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and thirteen years ago today, a Christmas Day paper in Alberta carried the news.",
+    "said": "A hundred and thirteen years ago today, a Christmas Day paper in Alberta carried the news.",
+    "heard": "113 years ago today, a Christmas Day paper in Alberta carried the news.",
+    "acc": 0.938,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.938
+     }
+    ],
+    "dur": 6.123,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Calgary's industrial bureau heard a report on developing forty thousand horsepower within about eighty kilometres.",
+    "said": "Calgary's industrial bureau heard a report on developing forty thousand horsepower within about eighty kilometres.",
+    "heard": "Calgary's Industrial Bureau heard a report on developing 40,000 horsepower within about 80 kilometers.",
+    "acc": 0.933,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 7.626,
+    "input_lufs": -24.0,
+    "flow_fixed": [
+     {
+      "after": "bureau",
+      "before": "heard",
+      "at": 2.03,
+      "was": 0.25,
+      "words": [
+       [
+        "bureau",
+        1.44,
+        1.92
+       ],
+       [
+        "heard",
+        1.92,
+        2.46
+       ],
+       [
+        "a",
+        2.46,
+        2.6
+       ],
+       [
+        "report",
+        2.6,
+        3.04
+       ]
+      ]
+     },
+     {
+      "after": "horsepower",
+      "before": "within",
+      "at": 5.79,
+      "was": 0.5,
+      "words": [
+       [
+        "horsepower",
+        5.02,
+        5.62
+       ],
+       [
+        "within",
+        5.62,
+        6.48
+       ],
+       [
+        "about",
+        6.48,
+        6.82
+       ],
+       [
+        "eighty",
+        6.82,
+        7.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Government engineers gave it a favourable report.",
+    "said": "Government engineers gave it a favourable report.",
+    "heard": "Government engineers gave it a favorable report.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.197,
+    "input_lufs": -22.6,
+    "flow_fixed": [
+     {
+      "after": "engineers",
+      "before": "gave",
+      "at": 1.34,
+      "was": 0.34,
+      "words": [
+       [
+        "engineers",
+        0.48,
+        1.12
+       ],
+       [
+        "gave",
+        1.12,
+        1.84
+       ],
+       [
+        "it",
+        1.84,
+        2.0
+       ],
+       [
+        "a",
+        2.0,
+        2.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "City officials were thinking of acquiring the power rights and building four plants within eighteen months.",
+    "said": "City officials were thinking of acquiring the power rights and building four plants within eighteen months.",
+    "heard": "City officials were thinking of acquiring the power rights and building four plants within 18 months.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.277,
+    "input_lufs": -24.0,
+    "flow_fixed": [
+     {
+      "after": "rights",
+      "before": "and",
+      "at": 3.41,
+      "was": 0.46,
+      "words": [
+       [
+        "rights",
+        2.86,
+        3.3
+       ],
+       [
+        "and",
+        3.3,
+        3.98
+       ],
+       [
+        "building",
+        3.98,
+        4.28
+       ],
+       [
+        "four",
+        4.28,
+        4.68
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "By then, a dam at Horseshoe Falls, up the Bow River, was already making power for Calgary.",
+    "said": "By then, a dam at Horseshoe Falls, up the Boe River, was already making power for Calgary.",
+    "heard": "By then, a dam at Horseshoe Falls, up the Bow River, was already making power for Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.954,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.647
+     },
+     {
+      "speed": 0.846,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.954,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.251,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Today, the City of Calgary is the sole owner of the power company ENMAX.",
+    "said": "Today, the City of Calgary is the sole owner of the power company Enmax.",
+    "heard": "Today, the city of Calgary is the sole owner of the power company Enmax.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.891,
+    "input_lufs": -23.4,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "is",
+      "at": 1.81,
+      "was": 0.31,
+      "words": [
+       [
+        "calgary",
+        1.22,
+        1.68
+       ],
+       [
+        "is",
+        1.68,
+        2.2
+       ],
+       [
+        "the",
+        2.2,
+        2.4
+       ],
+       [
+        "sole",
+        2.4,
+        2.68
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Should a city own its own power company, yes or no?",
+    "said": "Should a city own its own power company, yes or no?",
+    "heard": "Should a city own its own power company, yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.648,
+    "input_lufs": -23.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

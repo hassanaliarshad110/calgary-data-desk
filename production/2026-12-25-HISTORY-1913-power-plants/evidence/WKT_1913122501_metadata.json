@@ -1,0 +1,65 @@
+{"alternate_locations":{"servers":[{"server":"dn760005.eu.archive.org","dir":"/0/items/WKT_1913122501"},{"server":"dn790006.ca.archive.org","dir":"/0/items/WKT_1913122501"}],"workable":[{"server":"dn760005.eu.archive.org","dir":"/0/items/WKT_1913122501"},{"server":"dn790006.ca.archive.org","dir":"/0/items/WKT_1913122501"}]},"created":1798203255,"d1":"ia601501.us.archive.org","d2":"ia801501.us.archive.org","dir":"/6/items/WKT_1913122501","files":[{"name":"1913122501.xml","source":"original","mtime":"1663322298","size":"22230","md5":"9f0f76ca55d21c70f4e98185aa1975ee","crc32":"e4198fbc","sha1":"7f0196e84d348c668899ab59be6dee4340476335","format":"Metadata"},{"name":"WKT.xml","source":"original","mtime":"1663322301","size":"3468","md5":"777fefa7b16e4b6c6d4120bba72c9bc0","crc32":"9fde8fa2","sha1":"e31f63f55b5cc7941cbc4a254baaeab922dfb44d","format":"Metadata"},{"name":"WKT_1913122501.pdf","source":"derivative","pdf_module_version":"0.0.19","format":"Text PDF","original":"WKT_1913122501_page_numbers.json","mtime":"1663325831","size":"28571536","md5":"b23b1e6dc2ad15c11256bf4f5d7a76e4","crc32":"a2485dec","sha1":"6a46ec6db104bdfd625f6144df2be5f879e943c6"},{"name":"WKT_1913122501_archive.torrent","source":"metadata","btih":"531821cbe6e5cc480d1b858389df770a834adc5d","mtime":"1715548711","size":"8273","md5":"64e3a8201d77c479bd0fd616dc4d35b1","crc32":"a7be7671","sha1":"e48f5dad8b3d726875962b65e5b1d4e8fb13ece6","format":"Archive BitTorrent"},{"name":"WKT_1913122501_chocr.html.gz","source":"derivative","ocr":"tesseract 5.2.0-1-gc42a","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"1.0000","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","ocr_degraded":"tesseract-crash","format":"chOCR","original":"WKT_1913122501_jp2.zip","mtime":"1663323784","size":"2168131","md5":"cb3162299fdaaa3abc56afcbf968fbcf","crc32":"881fceb5","sha1":"e596e39a322662664ffc9e5d1201c7a9beaf464d"},{"name":"WKT_1913122501_djvu.txt","source":"derivative","format":"DjVuTXT","original":"WKT_1913122501_djvu.xml","mtime":"1663325552","size":"149669","md5":"9a50dc2295c8e0be88bb61083c377918","crc32":"b005927b","sha1":"0ed88501bb91e54a2c05850befcdacab41e28eaf"},{"name":"WKT_1913122501_djvu.xml","source":"derivative","format":"Djvu XML","original":"WKT_1913122501_hocr.html","mtime":"1663324749","size":"2134332","md5":"e1f4206d858820d035a72b5523f6ba0c","crc32":"ad738d3f","sha1":"89c41bc58171359e892879e1da61c8795eb0ede0"},{"name":"WKT_1913122501_files.xml","source":"original","format":"Metadata","md5":"7ba7c37dff2fc2dc0d21059af3f8d96b","summation":"md5"},{"name":"WKT_1913122501_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.1.0","hocr_char_to_word_hocr_version":"1.1.15","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"1.0000","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","ocr_degraded":"tesseract-crash","format":"hOCR","original":"WKT_1913122501_chocr.html.gz","mtime":"1663324661","size":"4243228","md5":"e4618a51b24456a595adf4a46d1c3db7","crc32":"01d27b96","sha1":"1b17cacf299ece436eb2f7123531020a40414969"},{"name":"WKT_1913122501_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"WKT_1913122501_hocr.html","mtime":"1663325086","size":"133","md5":"8512d19718f3c1851645a23b53a8a993","crc32":"25f19143","sha1":"6101ddf60198f5d6fc1170a23b742d823aa33eda"},{"name":"WKT_1913122501_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"1199","word_conf_11_20":"551","word_conf_21_30":"636","word_conf_31_40":"787","word_conf_41_50":"870","word_conf_51_60":"1054","word_conf_61_70":"1264","word_conf_71_80":"1936","word_conf_81_90":"3764","word_conf_91_100":"12990","format":"OCR Search Text","original":"WKT_1913122501_hocr.html","mtime":"1663325358","size":"69963","md5":"66d15fa24f78dc2f0b804839db3fd049","crc32":"bb882f51","sha1":"8588f7e4b544861ed492c2d1c6d33e137abb4964"},{"name":"WKT_1913122501_images.zip","source":"original","mtime":"1663322317","size":"35113967","md5":"09ea2f43be85bc8861b363bb98f286da","crc32":"e2602f72","sha1":"c2c645e39d39247eea0ed509a9cd3f2b3ba7dc83","format":"Generic Raw Book Zip","filecount":"8"},{"name":"WKT_1913122501_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"WKT_1913122501_images.zip","mtime":"1663323093","size":"35126444","md5":"28ca70e9aa494d9dfd3faeb11c9df3bc","crc32":"b813bb1d","sha1":"3bec42ea73b1896881ce904c71e2151ede9ad2da","filecount":"8"},{"name":"WKT_1913122501_meta.sqlite","source":"original","mtime":"1663322319","size":"57344","md5":"5352839a41ed11dfdf2cfa262cef304c","crc32":"5ac9ec8c","sha1":"d0544c034404714ae86d7679d6dfe6504faecd0d","format":"Metadata"},{"name":"WKT_1913122501_meta.xml","source":"original","mtime":"1715548708","size":"4640","md5":"bf40c8da816681863aa6062f36725784","crc32":"705ed238","sha1":"40a025e740d65851f1b718a641ef904f110356d0","format":"Metadata"},{"name":"WKT_1913122501_page_numbers.json","source":"derivative","format":"Page Numbers JSON","original":"WKT_1913122501_djvu.xml","mtime":"1663325573","size":"1385","md5":"df0d4f53027bcdaf81266e72b2bf9a67","crc32":"dfe387e4","sha1":"739e256f4352f96546c97d1444570ade2b32d586"},{"name":"WKT_1913122501_scandata.xml","source":"derivative","format":"Scandata","original":"WKT_1913122501_djvu.xml","mtime":"1663325568","size":"2590","md5":"ac9fe284c87ee94645ff40537802f4a8","crc32":"12f3bdea","sha1":"9e46c828fadc6d4d4958006cd8049c036c648d87"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1663326730","size":"22244","md5":"ae7a46791d1d5104d90b5376759f042e","crc32":"a26f960d","sha1":"697b867fd1c8989277f23ba7ed41c396cc743a5f","format":"Item Tile","rotation":"0"},{"name":"articles_1913122501.xml","source":"original","mtime":"1663322287","size":"146246","md5":"3f20be9dbb971efb880d624811e948ba","crc32":"74f7f91e","sha1":"fbda2a041b80cbb8e01b61b2cbfb054a50890cb6","format":"Metadata"}],"files_count":19,"item_last_updated":1715548711,"item_size":107845823,"metadata":{"identifier":"WKT_1913122501","adaptive_ocr":"true","collection":["peel_newspapers","peel","university_of_alberta_libraries","toronto"],"collective_title":"The Wetaskiwin times","coverage":"Canada;Alberta;Wetaskiwin","date":"1913-12-25","description":"Page 1: \n \n - Hockey League Organized \n \n - Public Spirit \n \n - Share Your Fortune \n \n - Government Gives No Aid to Sufferers \n \n - Jackson Competition Almost Concluded \n \n - Town Topics \n \n - The Real Christmas Spirit \n \n - Local News \n \nPage 2: \n \n - Study for Health \n \n - Resting a Razor \n \n - What Roses Are \n \n - An Author Who Hated Water \n \n - Still Matchless \n \n - Still Cool \n \n - Parliament to Assemble January 15, is Decision \n \n - Christening of Canada \n \n - Alberta's Finances in Good Condition \n \n - Local News \n \n - Local News \n \n - Newspaper Law \n \nPage 3: \n \n - Local News \n \n - Local News \n \n - Local News \n \n - Local News \n \n - A Bit of Human Nature \n \n - Expatriated by Mal De Mer \n \n - A Tiny Death Dealer \n \n - A Proper End \n \n - Great Yarmouth's Rows \n \n - Penetrating a Disguise \n \n - Almost an Insult \n \n - The S. A. Band Agoes to Crooked Lake School House \n \nPage 4: \n \n - Baboons at Home \n \n - Lister's Bold Experiment \n \n - Knew His Patient \n \n - Onion Corn Remedy \n \n - Cause for His Love \n \n - Just So \n \n - Local News \n \n - Household Science Course from Jan. 6th to Feb. 26th \n \n - Fodder and Pasture Plants \n \n - Candles Cause of Tragedies at Christmas Time \n \n - But Few Alberta Cattle Now Sent to Chicago \n \n - Local News \n \nPage 5: \n \n - Victoria's New Head \n \n - Inland Revenue Grows \n \n - Don't Dope with Alcoholic \"Tonios\" \n \n - Good News for the Girl with Ugly Hair \n \n - Calgary to Pay Two Cents More for Wheat than Fort William, Local Millers Short \n \n - \"Some Cows from Glengarry\" \n \n - A Holiday Harbinger \n \nPage 6: \n \n - The Little Fellers \n \n - Local News \n \n - Dies and Plates \n \n - The Modern Polonius \n \n - Local News \n \n - Local News \n \n - No Encouragement \n \n - The Churches \n \n - Knox Church \n \n - Local News \n \n - December Baseball Game \n \n - Malmo \n \n - Methodist \n \n - Town Topics \n \n - The Song of the Bells \n \n - \"The Rosary\" \n \n - Go Home for Christmas \n \n - Local News \n \nPage 7: \n \n - Be a Foe to Fear \n \n - Wife Deserter Gets Year in Jail and Fine of $500 \n \n - Local News \n \n - Camrose \n \n - Farmers Will Control 100 Elevators in 1914 \n \n - Local News \n \nPage 8: \n \n - Santa Claus' Deputy \n \n - Local News \n \n - Horse Thieves in Stettler District \n \n - Market Reports \n \n - Tribute to a Faithful Watch Dog \n \n - Camrose Gas Strike \n \n - Local News \n \n - An Art \n \n - On the Brink of Niagara \n \n - Down in the Depths \n \n - Serious Harm from Noise \n \n - Easily Recognized \n \n - The New and the Old \n \n - The other Way \n \n - Heroic \n \n - Local News \n \n - A Christmas Legend \n \n - Moose Season Closed \n \n - Local News \n \n - Local News \n \n \n","extent":"v. : ill.","genre":"Newspaper","issuance":"continuing","language":"English","mediatype":"texts","notes":"[public]: Continued by &lt;i&gt;Times&lt;/i&gt; from 23 April 1958 to 17 August 1966, and from 17 April 1968 to 15 August 1979. In July 1983, &lt;i&gt;Times&lt;/i&gt; merged with the &lt;i&gt;News-advertiser&lt;/i&gt; to form the &lt;i&gt;Wetaskiwin times advertiser&lt;/i&gt;.  [public]: The issue for 3 January 1906 seems to be misprinted; it is likely from January 1907.  ","publisher":"[Wetaskiwin Times]","scanner":"Internet Archive Python library 2.1.0","title":"The Wetaskiwin times (1913-12-25)","uploader":"digitization.IAscript@ualberta.ca","publicdate":"2022-09-16 09:58:17","addeddate":"2022-09-16 09:58:17","identifier-access":"http://archive.org/details/WKT_1913122501","identifier-ark":"ark:/13960/s2dtp6n9zzz","imagecount":"8","ocr":"tesseract 5.2.0-1-gc42a","ocr_parameters":"-l eng","ocr_module_version":"0.0.18","ocr_detected_script":"Latin","ocr_detected_script_conf":"1.0000","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","ocr_degraded":"tesseract-crash","pdf_module_version":"0.0.19","subject":"Wetaskiwin times [1901]"},"page_numbers":{
+    "identifier": "/var/tmp/autoclean/derive/wkt_1913122501/wkt_1913122501",
+    "confidence": 0,
+    "pages": [
+        {
+            "leafNum": 1,
+            "ocr_value": [],
+            "confidence": 0,
+            "pageNumber": ""
+        },
+        {
+            "leafNum": 2,
+            "ocr_value": [],
+            "confidence": 0,
+            "pageNumber": ""
+        },
+        {
+            "leafNum": 3,
+            "ocr_value": [
+                "4",
+                "43",
+                "1"
+            ],
+            "confidence": 0,
+            "pageNumber": "1"
+        },
+        {
+            "leafNum": 4,
+            "ocr_value": [
+                "d",
+                "159"
+            ],
+            "confidence": 0,
+            "pageNumber": "2"
+        },
+        {
+            "leafNum": 5,
+            "ocr_value": [
+                "3",
+                "25"
+            ],
+            "confidence": 0,
+            "pageNumber": "3"
+        },
+        {
+            "leafNum": 6,
+            "ocr_value": [
+                "2",
+                "x"
+            ],
+            "confidence": 0,
+            "pageNumber": "4"
+        },
+        {
+            "leafNum": 7,
+            "ocr_value": [
+                "123",
+                "191",
+                "18"
+            ],
+            "confidence": 0,
+            "pageNumber": "5"
+        }
+    ]
+},"server":"ia601501.us.archive.org","uniq":446611409,"workable_servers":["ia601501.us.archive.org","ia801501.us.archive.org"]}

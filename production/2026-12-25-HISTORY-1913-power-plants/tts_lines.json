@@ -1,0 +1,20 @@
+{
+ "v": [
+  "On this day in nineteen thirteen, Calgary eyed four power plants of its own.",
+  "A hundred and thirteen years ago today, a Christmas Day paper in Alberta carried the news.",
+  "Calgary's industrial bureau heard a report on developing forty thousand horsepower within about eighty kilometres.",
+  "Government engineers gave it a favourable report.",
+  "City officials were thinking of acquiring the power rights and building four plants within eighteen months.",
+  "By then, a dam at Horseshoe Falls, up the Bow River, was already making power for Calgary.",
+  "Today, the City of Calgary is the sole owner of the power company ENMAX.",
+  "Should a city own its own power company, yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}
