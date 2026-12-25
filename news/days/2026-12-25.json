@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-25",
+ "published_at": "2026-12-25T23:38:11Z",
+ "articles": [
+  {
+   "title": "Student aid payments, land titles and marriage licences on hold as Alberta keeps systems offline after data breach",
+   "dek": "Albertans caught in the Dec. 12 breach will hear from the province through January, while student loans and several other online services wait for security upgrades to finish.",
+   "section": "Alberta and Canada",
+   "updated_from": "2026-12-23-albertans-hit-by-the-government-data-breach-will-be-contacted-soon-off",
+   "body": [
+    "Alberta's student aid system and a range of other provincial online services remained offline over Christmas as the province continued security work after the Dec. 12 cyberattack, with loan and grant payments on hold until the systems return [2]. The government has not given a date for that [2].",
+    "Alberta Student Aid and the Student Financial System were both unavailable, and a provincial bulletin dated Dec. 23 said the Ministry of Technology and Innovation had taken systems and websites offline for security upgrades in response to cyber threats [2]. The Ministry of Advanced Education has asked post-secondary schools to waive late fees for affected students; this is a request, not a requirement [1][2].",
+    "That matters for Calgary students heading into the winter term. The University of Calgary's winter 2027 fee deadline is Jan. 29, 2027, and the university charges interest on late payments [2]. Culture Alberta reported that fee payments made to the University of Calgary between Dec. 22 and Jan. 4 will not show on student accounts until Jan. 6 [2].",
+    "Other services were also affected. Land titles systems were down, and the province said forms can be mailed, couriered or dropped off [2]. Vital statistics certificates and the online marriage licence system were unavailable, although registry agents can still issue marriage licences by hand [2]. Several online services of the Court of King's Bench and the Alberta Court of Justice were down, with urgent filings accepted by email, and the medical examiner's case system was handling new cases manually [2]. Drivers who want a review of an Immediate Roadside Sanction must ask within seven days by email, because the SafeRoads Alberta online system was offline [2].",
+    "The province has not said that the systems taken offline were themselves breached [2]. Ron Anderson, deputy minister of executive council, told reporters on Dec. 23 that those services were not necessarily involved in the attack, and that some had already been restored, with further rolling outages expected [1].",
+    "The Canadian Press reported that people whose information was posted online will be notified starting early in the new year and updated through January [1]. The province estimates about 350,000 Albertans were affected [1][2]. Social insurance numbers, health-care numbers, names and home addresses were among the information posted by a criminal group, though not everyone had every type of information taken [1]. Premier Danielle Smith has said credit monitoring and identity theft protection will be offered, and Culture Alberta reported that monitoring will be provided through Equifax [1][2].",
+    "Opposition NDP Leader Naheed Nenshi said early-month notice was not good enough [1]. Non-urgent provincial government offices are closed from Dec. 24 to Jan. 1 and reopen on Jan. 4 [2]."
+   ],
+   "key_facts": [
+    "Student aid loan and grant payments wait until systems return; no date given",
+    "Province asked colleges and universities to waive late fees",
+    "University of Calgary winter fee deadline is Jan. 29, 2027",
+    "About 350,000 Albertans affected; notices come through January"
+   ],
+   "topics": [
+    "Provincial",
+    "Technology",
+    "Education"
+   ],
+   "image_query": "Alberta Legislature Building",
+   "sources": [
+    {
+     "title": "Albertans affected by cyberattack will be updated throughout January",
+     "outlet": "Calgary Journal (The Canadian Press)",
+     "url": "https://calgaryjournal.ca/2026/12/24/albertans-affected-by-cyberattack-will-be-updated-throughout-january/",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Alberta Student Aid Payments Delayed as Government Takes Multiple Services Offline Following Data Breach",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/alberta-student-aid-payments-delayed-as-government-takes-multiple-services-offline-following-data-br",
+     "published": "2026-12-24"
+    }
+   ],
+   "id": "2026-12-25-student-aid-payments-land-titles-and-marriage-licences-on-hold-as-albe",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T23:38:11Z",
+   "words": 446
+  },
+  {
+   "title": "Mild, windy weather set to last into next week, with highs near 6 C and no snow in the forecast",
+   "dek": "After a 5 C Christmas Eve, two more ridges of warm air are expected to keep Calgary above seasonal into the final days of 2026.",
+   "section": "Environment and weather",
+   "updated_from": "2026-12-24-chinook-brings-a-mild-windy-christmas-eve-to-calgary-days-after-a-reco",
+   "body": [
+    "Calgary's mild spell is expected to carry through the holiday weekend and into next week, according to a CTV News forecast, with more westerly winds and no major cool-down or snow in the current outlook through the end of the year [1][2][3].",
+    "A chinook pushed the city's daytime high to 5 C on Christmas Eve, with westerly gusts of 20 to 40 km/h [1][2][3]. Those winds were expected to ease overnight in Calgary heading into Christmas Day [2][3]. Much of southern Alberta was under a yellow-level wind warning for most of Thursday, and the province's extreme southwest corner was forecast to stay gusty through the weekend [2][3].",
+    "Forecasters described the pattern as a series of three ridges of high pressure. The second is expected on Saturday, Dec. 26, bringing southwesterly winds of 30 to 50 km/h [2][3]. The third and strongest is forecast to reach the province on Monday evening, Dec. 28, and could lift Calgary's high to 6 C by Tuesday, Dec. 29 [2][3]. CTV News said temperatures should remain above seasonal through New Year's Day [1].",
+    "The forecast summary noted that the snowpack is thin across much of the region, which raises concern about fire hazards despite the season [2]. These details come from summaries of the CTV News forecast published by two news aggregation sites; the full CTV article could only be partly read [1][2][3].",
+    "For Boxing Day, Calgary Transit is running a Sunday level of service at regular fares, the same as on Christmas Day [4]."
+   ],
+   "key_facts": [
+    "Christmas Eve high reached 5 C with gusts of 20 to 40 km/h",
+    "Second ridge Saturday: southwest winds of 30 to 50 km/h",
+    "Third ridge Monday could bring 6 C by Tuesday",
+    "No snow or major cool-down forecast through year's end"
+   ],
+   "topics": [
+    "Weather",
+    "Environment"
+   ],
+   "image_query": "Calgary skyline winter",
+   "charts": [
+    {
+     "title": "Forecast wind speeds by ridge (upper end, km/h)",
+     "kind": "bar",
+     "labels": [
+      "Christmas Eve (Dec. 24)",
+      "Second ridge (Dec. 26)"
+     ],
+     "series": [
+      {
+       "name": "Upper wind speed",
+       "values": [
+        40,
+        50
+       ]
+      }
+     ],
+     "unit": "km/h",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "title": "A warm and windy Christmas weekend for Calgary",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/a-warm-and-windy-christmas-weekend-for-calgary/",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Chinook Winds Push Calgary to 5°C on Christmas Eve Amid Three-Ridge Weather Pattern",
+     "outlet": "Head Topics (summary of CTV News)",
+     "url": "https://ca.headtopics.com/news/chinook-winds-push-calgary-to-5-c-on-christmas-eve-amid-91024263",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Calgary enjoys warm, windy Christmas weekend with highs near 5C",
+     "outlet": "News Minimalist (summary of CTV News)",
+     "url": "https://www.newsminimalist.com/articles/calgary-enjoys-warm-windy-christmas-weekend-with-highs-near-5c-02801ca8",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Holiday Service 2026",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/new-years-eve-2026.html",
+     "published": "2026-12-15"
+    }
+   ],
+   "id": "2026-12-25-mild-windy-weather-set-to-last-into-next-week-with-highs-near-6-c-and-",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T23:38:11Z",
+   "words": 250
+  },
+  {
+   "title": "World Junior hockey championship opens on Boxing Day in Edmonton and Red Deer, with Canada facing Switzerland",
+   "dek": "Ten countries play 11 days of games at Rogers Place and Red Deer's Marchant Crane Centrium, with the gold medal game on Jan. 5.",
+   "section": "Community and events",
+   "body": [
+    "The 2027 IIHF World Junior Championship begins on Saturday, Dec. 26, in Edmonton and Red Deer, and runs until the gold medal game on Jan. 5, 2027 [1][2][3]. It is the first time the tournament has been in Alberta since Edmonton hosted a rescheduled event in August 2022 [1].",
+    "Rogers Place in Edmonton, which seats 18,500, is the main venue and will host both semifinals and the medal games [1]. The Marchant Crane Centrium in Red Deer, home of the WHL's Red Deer Rebels, seats 7,050 [1]. Red Deer first hosted the tournament in 1995 [1].",
+    "Ten countries are taking part. Group A in Red Deer includes the United States, Sweden, Finland, Slovakia and Germany; Group B in Edmonton includes Canada, Czechia, Latvia, Norway and Switzerland [2][3]. Norway was promoted in place of Denmark [4].",
+    "Canada plays all four of its preliminary games at Rogers Place: Switzerland on Dec. 26, Latvia on Dec. 28, Norway on Dec. 29 and Czechia on Dec. 31 [2][3]. Both published schedules list the opener at 5 p.m. Mountain time [2][3]. Quarterfinals and a relegation game are set for Jan. 2, and the semifinals for Jan. 4 in Edmonton [2][3]. Sources differ slightly on the exact start times of the medal games on Jan. 5, so fans should check the official schedule [2][3].",
+    "Hockey Canada named a 22-player roster on Dec. 7, and the team is coached by Misha Donskov [2]. TSN and RDS are carrying the games in Canada [2][3].",
+    "According to The Canadian Wire, ticket packages for Red Deer have sold out, while single-game tickets for Edmonton games remained available through Hockey Canada [2]. Explore Edmonton has projected more than $90 million in total economic impact from the tournament [1]. Andrew Boitchenko, Alberta's minister of tourism and sport, and Edmonton Mayor Andrew Knack were among the officials who welcomed the event when the hosts were announced [1]."
+   ],
+   "key_facts": [
+    "Tournament runs Dec. 26, 2026 to Jan. 5, 2027",
+    "Canada opens against Switzerland at Rogers Place on Boxing Day",
+    "Rogers Place seats 18,500; Red Deer's arena seats 7,050",
+    "Economic impact projected at more than $90 million"
+   ],
+   "topics": [
+    "Sports",
+    "Events",
+    "Provincial"
+   ],
+   "image_query": "Rogers Place Edmonton",
+   "charts": [
+    {
+     "title": "Arena capacity at the two host venues",
+     "kind": "hbar",
+     "labels": [
+      "Rogers Place, Edmonton",
+      "Marchant Crane Centrium, Red Deer"
+     ],
+     "series": [
+      {
+       "name": "Seats",
+       "values": [
+        18500,
+        7050
+       ]
+      }
+     ],
+     "unit": "seats",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Edmonton and Red Deer to host 2027 IIHF World Junior Championship",
+     "outlet": "IIHF",
+     "url": "https://www.iihf.com/en/news/70834/edmonton_and_red_deer_to_host_2027_iihf_world_juni",
+     "published": ""
+    },
+    {
+     "title": "2027 World Juniors in Edmonton and Red Deer: Canada's Roster and Full Schedule",
+     "outlet": "The Canadian Wire",
+     "url": "https://www.thecanadianwire.com/news/2027-world-juniors-in-edmonton-and-red-deer-canadas-roster-and-full-schedule",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "World Juniors 2027 in Edmonton: Canada Opens Against Switzerland on Boxing Day at Rogers Place",
+     "outlet": "StupidDope",
+     "url": "https://stupiddope.com/2026/12/world-juniors-2027-in-edmonton-canada-opens-against-switzerland-on-boxing-day-at-rogers-place/",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "2027 World Junior Ice Hockey Championships",
+     "outlet": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2027_World_Junior_Ice_Hockey_Championships",
+     "published": ""
+    }
+   ],
+   "id": "2026-12-25-world-junior-hockey-championship-opens-on-boxing-day-in-edmonton-and-r",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T23:38:11Z",
+   "words": 314
+  },
+  {
+   "title": "Light displays, last shows of A Christmas Carol and a Flames game fill the Boxing Day weekend",
+   "dek": "Most attractions reopen on Dec. 26 after closing for Christmas Day, and Calgary Transit runs a Sunday schedule on both holidays.",
+   "section": "Community and events",
+   "body": [
+    "Calgary's holiday attractions return on Saturday, Dec. 26, after a quiet Christmas Day, with light displays, theatre, skating and sports on the weekend calendar [1].",
+    "Several light displays charge no admission. The Lions Festival of Lights in Confederation Park runs nightly from 5:30 p.m. to midnight, including Christmas Day, until Jan. 8, 2027 [1]. Holiday Lights at Stampede Park, 650 25 Avenue S.E., is open all December, with parking in the 11th Avenue lot at $12 a day [1]. North of the city, the Airdrie Festival of Lights in Nose Creek Park is open from 6 to 9 p.m. until Dec. 31, with donations welcome [1].",
+    "ZOOLIGHTS at the Calgary Zoo, closed on Christmas Day, reopens on Dec. 26 and 27 from 5:30 to 9:30 p.m. and runs until Jan. 3 [1]. Visitors enter through the North Gate only, and parking is $14 [1]. Holiday Wonder at the BMO Centre is open from noon to 8 p.m. on the weekend and runs until Dec. 31 [1].",
+    "Theatre Calgary's A Christmas Carol at the Max Bell Theatre closes this weekend, with a 7:30 p.m. show on Dec. 26 and two performances on Dec. 27, at 11 a.m. and 4 p.m. [1]. The production runs about two hours with an intermission and is recommended for ages six and up [1].",
+    "On the ice, the Flames host the Vancouver Canucks at the Scotiabank Saddledome on Saturday at 9 p.m., and the Hitmen play the Lethbridge Hurricanes on Sunday at 2 p.m.; tickets for both are mobile only [1]. The Olympic Oval at the University of Calgary has public skating from 2 to 7 p.m. on both days, and the City of Calgary is offering public skates at no charge on Boxing Day [1].",
+    "Indoor options include TELUS Spark, open 9 a.m. to 4 p.m. Saturday and 9 a.m. to 6 p.m. Sunday, drop-in PlayLab sessions at Studio Bell, Holiday Tea at Heritage Park on Sunday, and Contemporary Calgary, which is open by donation for visitors 24 and under [1].",
+    "Getting around: Calgary Transit buses, CTrains and On Demand run a Sunday level of service at regular fares on both Christmas Day and Boxing Day [2]. Adult fare is $4.00, youth fare is $2.65, and children 12 and under ride at no cost [2]. The Calgary Transit customer service centre is closed on Dec. 26, while the call centre is open from 7 a.m. to 5:30 p.m. [2]. On New Year's Eve, CTrains will run until about 4 a.m., with the last trains leaving downtown at about 3 a.m. [2]."
+   ],
+   "key_facts": [
+    "Lions Festival of Lights runs nightly until Jan. 8",
+    "ZOOLIGHTS reopens Dec. 26 after closing for Christmas Day",
+    "A Christmas Carol's final shows are Dec. 26 and 27",
+    "Transit runs a Sunday schedule on Dec. 25 and 26"
+   ],
+   "topics": [
+    "Events",
+    "Arts and culture",
+    "Transit",
+    "Parks and recreation"
+   ],
+   "image_query": "Confederation Park Calgary",
+   "sources": [
+    {
+     "title": "12 Things to Do in Calgary This Weekend: December 25–27, 2026 (ZOOLIGHTS, A Christmas Carol's Final Shows & More)",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/12-things-to-do-in-calgary-this-weekend-december-2527-2026-zoolights-a-christmas-carols-final-shows",
+     "published": "2026-12-25"
+    },
+    {
+     "title": "Holiday Service 2026",
+     "outlet": "Calgary Transit",
+     "url": "https://www.calgarytransit.com/news/new-years-eve-2026.html",
+     "published": "2026-12-15"
+    }
+   ],
+   "id": "2026-12-25-light-displays-last-shows-of-a-christmas-carol-and-a-flames-game-fill-",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T23:38:11Z",
+   "words": 426
+  }
+ ]
+}
