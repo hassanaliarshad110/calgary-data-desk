@@ -3169,3 +3169,87 @@ export function haniShrine({ w = 11, h = 7.2, domeR = 4.2, seed = 86 } = {}) {
       top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); g.visible = u > .002; } };
   return g;
 }
+
+// ---------- ep87 (Shahid Thani: teacher of the five schools by day, firewood at night): firewood, axe, woodcutter, donkey, bareTree, templeColumns ----------
+// firewood: a bundle of cut sticks bound with two cords, lying along local x (length len). Original modelling.
+export function firewood({ len = 1.1, n = 14, r = .2, seed = 87 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const bark = new THREE.MeshStandardMaterial({ color: '#4a3222', roughness: 1 }), cut = new THREE.MeshStandardMaterial({ color: '#8a6a48', roughness: .95 });
+  for (let i = 0; i < n; i++) { const a = R() * Math.PI * 2, rr = Math.sqrt(R()) * r, sr = .022 + R() * .03, l = len * (.85 + R() * .3);
+    const st = new THREE.Mesh(new THREE.CylinderGeometry(sr, sr * 1.1, l, 6), [bark, cut, cut]); st.rotation.z = Math.PI / 2 + (R() - .5) * .12; st.rotation.y = (R() - .5) * .1;
+    st.position.set((R() - .5) * .08, Math.sin(a) * rr, Math.cos(a) * rr); g.add(st); }
+  const cord = new THREE.MeshStandardMaterial({ color: '#4a3826', roughness: 1 });
+  [-.28, .28].forEach(x => { const c = new THREE.Mesh(new THREE.TorusGeometry(r * .92, .008, 6, 18), cord); c.rotation.y = Math.PI / 2; c.position.x = x * len; g.add(c); });
+  return g;
+}
+// axe: wooden haft with an iron head; origin at the grip end, haft along +y.
+export function axe({ l = .85 } = {}) {
+  const g = new THREE.Group(); const h = new THREE.Mesh(new THREE.CylinderGeometry(.018, .024, l, 8).translate(0, l / 2, 0), new THREE.MeshStandardMaterial({ color: '#6a4a2a', roughness: .8 })); g.add(h);
+  const sh = new THREE.Shape(); sh.moveTo(0, -.05); sh.lineTo(.16, -.09); sh.quadraticCurveTo(.2, 0, .16, .09); sh.lineTo(0, .05); sh.closePath();
+  const hd = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: .03, bevelEnabled: false }).translate(0, 0, -.015), new THREE.MeshStandardMaterial({ color: '#5a5a60', metalness: .8, roughness: .35 })); hd.position.y = l - .06; g.add(hd);
+  return g;
+}
+// woodcutter: a featureless dark figure (silhouette) with one arm holding an axe; userData.chop(ph) swings it overhead and down (ph in radians, one stroke per 2π),
+// userData.hit(ph) = 1 at the moment the blade lands. Faces -z (the blade lands in front of him at about z -.75, y .35).
+export function woodcutter({ h = 1.78, stoop = .12 } = {}) {
+  const g = silhouette({ pose: 'stand', h, stoop }); const m = MAT.dark();
+  const sh = new THREE.Group(); sh.position.set(h * .14, h * .76, -h * .02); g.add(sh);
+  const arm = new THREE.Mesh(new THREE.CylinderGeometry(h * .035, h * .03, h * .36, 8).translate(0, -h * .18, 0), m); sh.add(arm);
+  const hand = new THREE.Group(); hand.position.y = -h * .36; sh.add(hand); const ax = axe({ l: h * .48 }); ax.rotation.x = Math.PI; ax.position.y = h * .02; hand.add(ax);
+  const sh2 = new THREE.Group(); sh2.position.set(-h * .14, h * .76, -h * .02); g.add(sh2); sh2.add(new THREE.Mesh(new THREE.CylinderGeometry(h * .035, h * .03, h * .36, 8).translate(0, -h * .18, 0), m)); sh2.rotation.x = -.5;
+  const pose = ph => { const p = ((ph % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2) / (Math.PI * 2); // 0..1: raise (0-.6), strike (.6-.75), recover
+    const a = p < .6 ? lerp(-.3, 3.0, ease(p / .6)) : p < .75 ? lerp(3.0, -1.35, easeIn((p - .6) / .15)) : lerp(-1.35, -.3, ease((p - .75) / .25)); sh.rotation.x = -a; sh2.rotation.x = -a * .85; sh2.position.x = lerp(-h * .14, -h * .02, clamp(a / 3)); return p; };
+  g.userData.chop = ph => pose(ph); g.userData.hit = ph => { const p = ((ph % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2) / (Math.PI * 2); return Math.max(0, 1 - Math.abs(p - .75) / .04); };
+  g.userData.lantern = null; pose(0); return g;
+}
+// donkey: stylised featureless donkey (quadruped) with long ears, a pack saddle and (load) two bundles of firewood across it; head to -z.
+// userData.walk(ph, amp) = an amble (legs in diagonal pairs, gentle nod), userData.load (group) can be hidden.
+export function donkey({ h = .95, col = '#6e6258', load = true, seed = 87 } = {}) {
+  const g = quadruped({ h, col, len: 1.15, girth: .34, neck: [.24, .36], neckR: .11, head: [.095, .105, .25], ears: 'up', tail: 'long', legR: .062, belly: '#b8ab9a' });
+  const m = new THREE.MeshStandardMaterial({ color: col, roughness: .9 }); const torso = g.children[0]; const nk = torso.children.find(c => c.isGroup);
+  if (nk) [-1, 1].forEach(s => { const e = new THREE.Mesh(new THREE.ConeGeometry(h * .035, h * .26, 7), m); e.position.set(s * h * .05, h * .36 + h * .2, -h * .24 + h * .02); e.rotation.z = s * -.28; e.rotation.x = .25; nk.add(e); });
+  const mane = new THREE.Mesh(new THREE.BoxGeometry(h * .03, h * .3, h * .07), new THREE.MeshStandardMaterial({ color: '#2a2420', roughness: 1 })); mane.position.set(0, h * .26, -h * .13); mane.rotation.x = -.75; if (nk) nk.add(mane);
+  const ld = new THREE.Group(); ld.position.y = h * 1.0 + h * .25 * .9; torso.add(ld); g.userData.load = ld;
+  const pad = new THREE.Mesh(new THREE.BoxGeometry(h * .78, h * .05, h * .62), new THREE.MeshStandardMaterial({ color: '#7a2a20', roughness: .9 })); pad.position.y = -h * 1.0 + h * .02; ld.add(pad);
+  ld.position.y = h * .25 * .95; // relative to torso centre (torso.position.y = h)
+  if (load) { [-1, 1].forEach((s, i) => { const b = firewood({ len: h * 1.05, n: 12, r: h * .14, seed: seed + i }); b.rotation.y = Math.PI / 2; b.position.set(s * h * .4, -h * .06, 0); ld.add(b); });
+    const top = firewood({ len: h * 1.1, n: 10, r: h * .12, seed: seed + 5 }); top.rotation.y = Math.PI / 2; top.position.set(0, h * .2, 0); ld.add(top); }
+  pad.position.y = -h * .02;
+  const legs = []; g.children.forEach(c => { if (c.isGroup && c !== torso) legs.push(c); });
+  g.userData.walk = (ph, amp = 1) => { g.userData.run(0, 0); legs.forEach((L, i) => { const diag = (i === 0 || i === 3) ? 0 : Math.PI; const a = Math.sin(ph + diag); L.rotation.x = a * .38 * amp; if (L.children[1]) L.children[1].rotation.x = Math.max(0, -Math.cos(ph + diag)) * .5 * amp; });
+    torso.position.y = h * 1.0 + Math.abs(Math.sin(ph)) * h * .025 * amp; if (nk) nk.rotation.x = Math.sin(ph * 2) * .06 * amp; };
+  g.userData.walk(0, 0); return g;
+}
+// bareTree: a leafless, gnarled tree (trunk + forking branches as tubes) for a night wood; userData.trunkTop.
+export function bareTree({ h = 6, seed = 87, col = '#2e241c' } = {}) {
+  const g = new THREE.Group(); const R = rng(seed); const m = new THREE.MeshStandardMaterial({ color: col, roughness: 1 });
+  const grow = (p0, dir, len, r, d) => { const p1 = p0.clone().add(dir.clone().multiplyScalar(len)); const mid = p0.clone().lerp(p1, .5).add(new THREE.Vector3((R() - .5) * len * .2, 0, (R() - .5) * len * .2));
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([p0, mid, p1]), 6, r, 6, false), m));
+    if (d <= 0 || r < .02) return; const k = 2 + (R() < .4 ? 1 : 0);
+    for (let i = 0; i < k; i++) { const nd = dir.clone().add(new THREE.Vector3((R() - .5) * 1.4, .35 + R() * .5, (R() - .5) * 1.4)).normalize(); grow(p1, nd, len * (.62 + R() * .18), r * .62, d - 1); } };
+  grow(new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, 1, 0), h * .42, h * .045, 4); g.userData.trunkTop = new THREE.Vector3(0, h * .42, 0); return g;
+}
+// templeColumns: an ORIGINAL model of a ruined Roman-era temple colonnade on a high podium (in the manner of the great columns of Baalbek): n tall columns
+// with an abstract fluting texture, flared capitals, a surviving stretch of entablature with a cornice over them, a stepped stone podium and fallen drums.
+export function templeColumns({ n = 6, h = 20, r = 1.1, gap = 4.6, podH = 6, seed = 87, tint = '#d8b88c' } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const flute = canvasTex(256, 64, c => { c.fillStyle = '#e6d2b0'; c.fillRect(0, 0, 256, 64); for (let i = 0; i < 24; i++) { const x = i * 256 / 24; const gr = c.createLinearGradient(x, 0, x + 256 / 24, 0); gr.addColorStop(0, '#b89c74'); gr.addColorStop(.5, '#efe0c4'); gr.addColorStop(1, '#a88c66'); c.fillStyle = gr; c.fillRect(x, 0, 256 / 24, 64); }
+    for (let k = 0; k < 6; k++) { c.fillStyle = 'rgba(90,70,40,.35)'; c.fillRect(0, k * 64 / 6, 256, 1.2); } });
+  flute.wrapS = flute.wrapT = THREE.RepeatWrapping; flute.repeat.set(1, 4);
+  const cm = new THREE.MeshStandardMaterial({ map: flute, color: tint, roughness: .85 }); const sm = stoneMat(tint, .9);
+  const W = (n - 1) * gap + r * 4;
+  const pod = new THREE.Mesh(new THREE.BoxGeometry(W + 4, podH, r * 6), sm); pod.position.y = podH / 2; g.add(pod);
+  for (let k = 0; k < 4; k++) { const st = new THREE.Mesh(new THREE.BoxGeometry(W + 4 - k * .01, .6, 1.2), sm); st.position.set(0, podH - k * .6 - .3, r * 3 + .6 + k * 1.2); st.scale.y = 1; if (k) { st.position.y = podH - k * 1.5; } }
+  for (let i = 0; i < n; i++) { const x = -((n - 1) * gap) / 2 + i * gap; const col = new THREE.Group(); col.position.set(x, podH, 0); g.add(col);
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.3, r * 1.4, r * .7, 24), sm); base.position.y = r * .35; col.add(base);
+    const sh = new THREE.Mesh(new THREE.CylinderGeometry(r * .9, r, h, 24, 1, true), cm); sh.position.y = r * .7 + h / 2; col.add(sh);
+    const cap = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.55, r * .92, r * 1.6, 16), sm); cap.position.y = r * .7 + h + r * .8; col.add(cap);
+    for (let k = 0; k < 8; k++) { const lf = new THREE.Mesh(new THREE.ConeGeometry(r * .3, r * 1.1, 5), sm); const a = k * Math.PI / 4; lf.position.set(Math.cos(a) * r * 1.15, r * .7 + h + r * .55, Math.sin(a) * r * 1.15); lf.rotation.z = -Math.cos(a) * .5; lf.rotation.x = Math.sin(a) * .5; col.add(lf); }
+    const ab = new THREE.Mesh(new THREE.BoxGeometry(r * 3.2, r * .5, r * 3.2), sm); ab.position.y = r * .7 + h + r * 1.85; col.add(ab); }
+  const top = podH + r * .7 + h + r * 2.1; const en = new THREE.Group(); en.position.y = top; g.add(en);
+  const arch = new THREE.Mesh(new THREE.BoxGeometry(W - r, r * 1.6, r * 3), sm); arch.position.y = r * .8; en.add(arch);
+  const frieze = new THREE.Mesh(new THREE.BoxGeometry(W - r, r * 1.5, r * 2.9), stoneMat('#c8a87c', .9)); frieze.position.y = r * 2.35; en.add(frieze);
+  const corn = new THREE.Mesh(new THREE.BoxGeometry(W + r * .6, r * .7, r * 3.8), sm); corn.position.y = r * 3.45; en.add(corn);
+  for (let i = 0; i < 26; i++) { const d = new THREE.Mesh(new THREE.BoxGeometry(r * .3, r * .3, r * .4), sm); d.position.set(-W / 2 + (i + .5) * W / 26, r * 3.0, r * 1.7); en.add(d); }
+  for (let i = 0; i < 5; i++) { const dr = new THREE.Mesh(new THREE.CylinderGeometry(r * .95, r * .95, r * (1.4 + R() * 1.4), 20), cm); dr.rotation.z = Math.PI / 2; dr.rotation.y = R() * 3; dr.position.set((R() - .5) * W * 1.2, r * .95, r * 5 + R() * 8); g.add(dr); }
+  g.userData.top = top + r * 3.8; g.userData.W = W; return g;
+}
