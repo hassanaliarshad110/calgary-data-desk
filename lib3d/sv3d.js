@@ -3136,3 +3136,36 @@ export function townGrow({ n = 900, w = 900, d = 900, from = [0, 0], clear = [],
         P.push([b.x + Math.sin(a) * hw + Math.cos(a) * along, 1.6 + q() * Math.max(.5, b.h - 3), b.z + Math.cos(a) * hw - Math.sin(a) * along]); } }); return P; } };
   apply(); return g;
 }
+
+// ---------- added ep86 (The shrine of Hani ibn Urwa, Kufa: the host who would not hand over his guest) ----------
+// haniShrine: an ORIGINAL small shrine in the manner of the tomb of Hani ibn Urwa in the precinct of Muslim ibn Aqil's shrine at Kufa: a square sanctuary in buff brick with a
+// tiled skirt and an inscription band, a three-arch portico on +z, and a ribbed dome of green-and-turquoise kashani tile on a tiled drum with windows (no minarets: it sits
+// beside a larger shrine). grow(u) raises it over a grave (hall → portico → dome), glow(v) for dusk/night (≤ .9). Origin = the grave (floor centre).
+// userData: domeAnchor, porchAnchor, grow, glow.
+export function haniShrine({ w = 11, h = 7.2, domeR = 4.2, seed = 86 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold();
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c9a878', mortar: '#9a7a52', repeat: [4, 2] }), color: '#ffffff', roughness: .9 });
+  const skirt = MAT.tile({ base: '#1d6e78', line: '#f2ead2', accent: '#d8b04a', repeat: [5, 1] });
+  const kash = MAT.tile({ base: '#2f7f5a', line: '#e8f0dc', accent: '#2a9aa8', repeat: [14, 4] }), drumT = MAT.tile({ base: '#16627a', line: '#f2ead2', accent: '#e0b850', repeat: [10, 1] });
+  const body = new THREE.Group(), porch = new THREE.Group(), top = new THREE.Group(); g.add(body, porch, top);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), brick); hall.position.y = h / 2; body.add(hall);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .12, 1.4, w + .12), skirt); sk.position.y = .7; body.add(sk);
+  const cb = calligraphyBand({ w: w * .94, h: .8, seed }); cb.position.set(0, h - .65, w / 2 + .07); body.add(cb);
+  const cor = new THREE.Mesh(new THREE.BoxGeometry(w + .5, .35, w + .5), brick); cor.position.y = h + .17; body.add(cor);
+  // portico: three arches on +z, a flat roof, a lit doorway behind
+  const pd = 3.4, pa = arcade({ n: 3, w: w / 3, h: h * .72, aw: w / 3 * .7, ah: h * .56, depth: .7, mat: brick, trim: skirt }); pa.position.set(0, 0, w / 2 + pd); porch.add(pa);
+  const pr = new THREE.Mesh(new THREE.BoxGeometry(w, .4, pd + .6), brick); pr.position.set(0, h * .72 + .2, w / 2 + pd / 2); porch.add(pr);
+  [-1, 1].forEach(s => { const sw = new THREE.Mesh(new THREE.BoxGeometry(.6, h * .72, pd), brick); sw.position.set(s * (w / 2 - .3), h * .36, w / 2 + pd / 2); porch.add(sw); });
+  const pf = tiledFloor({ w: w - 1, d: pd, base: '#d8c8a8', line: '#9a8460', accent: '#2a7a7a', rep: 4 }); pf.position.set(0, .03, w / 2 + pd / 2); porch.add(pf);
+  const dm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .12 }), dr = new THREE.Mesh(new THREE.PlaneGeometry(2.4, h * .6), dm); dr.position.set(0, h * .3, w / 2 + .06); body.add(dr);
+  // dome: tiled drum + ribbed kashani dome + small gold finial
+  const d = dome({ r: domeR, h: domeR * 1.25, drumH: domeR * .7, onion: 1.04, mat: kash, drumMat: drumT, ribs: 12, windows: 10 }); d.position.y = h + .35; top.add(d);
+  const bd = domeBand({ r: domeR * 1.0, h: .7, seed, base: '#0b3a5c', glow: .6 }); bd.position.y = h + .35 + domeR * .35; bd.userData.reveal(1); top.add(bd);
+  const an = new THREE.Object3D(); an.position.set(0, h + domeR * 2.3, 0); g.add(an); const pa2 = new THREE.Object3D(); pa2.position.set(0, h * .8, w / 2 + pd + .5); g.add(pa2);
+  const L = new THREE.PointLight('#ffc47a', 0, 34, 1.4); L.position.set(0, 3.5, w / 2 + pd + 2); g.add(L);
+  g.userData = { domeAnchor: an, porchAnchor: pa2, dome: d,
+    glow: v => { const k = clamp(v); dm.emissiveIntensity = .12 + .7 * k; L.intensity = 30 * k; },
+    grow: u => { const b = easeOut(clamp(u / .45)), p = easeOut(clamp((u - .3) / .35)), t = easeOut(clamp((u - .5) / .5)); body.scale.set(1, Math.max(.001, b), 1); porch.scale.set(1, Math.max(.001, p), 1);
+      top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); g.visible = u > .002; } };
+  return g;
+}
