@@ -519,5 +519,15 @@
   "ipa": "bˈɑːbd",
   "say": "bobd",
   "why": "'bobbed tail' (bobcats): long vowel and a clear d so it isn't heard as 'bobtail' (QC Dec 23, 2026)"
+ },
+ "Reschny": {
+  "say": "Reshnee",
+  "why": "Cole Reschny (Flames prospect, Canada's 2027 world junior captain), said RESH-nee; Kokoro default 'rih-SHNIGH' (phonemes.json, Dec 25, 2026)",
+  "ipa": "ɹˈɛʃni"
+ },
+ "Carels": {
+  "say": "Kairuls",
+  "why": "Carson Carels (Flames prospect), two syllables CARE-ulz; Kokoro default one syllable 'kerlz' (phonemes.json, Dec 25, 2026)",
+  "ipa": "kˈɛɹəlz"
  }
 }
