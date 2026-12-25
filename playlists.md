@@ -106,6 +106,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: [Short](https://www.youtube.com/shorts/WFk4T_uQmKQ)
 - [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · YouTube: [Short](https://www.youtube.com/shorts/84UCpoEuN5g) · Facebook: [reel](https://facebook.com/reel/1698924431640378) · Instagram: [reel](https://www.instagram.com/reel/DgoJecEBx8_/)
 - [ ] 2026-12-16 · The Slopes Beside Canada Olympic Park Were a Bison Trap Long Before the Ski Jumps · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 2026-12-16 18:30, Metricool 472024599 / 472024622)
+- [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · (scheduled, not published yet: Facebook Reel 2026-12-25 18:30, Metricool 486151047; Instagram Reel 2026-12-25 18:30, Metricool 486151055; YouTube Short deferred, daily cap)
+
 
 ## Calgary News Explained
 

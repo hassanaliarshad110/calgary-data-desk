@@ -18629,10 +18629,15 @@
           "youtube short"
         ],
         "publish_at": "2026-12-25T15:00 America/Edmonton",
-        "status": "scheduled for 15:00 (next run confirms)",
+        "status": "PUBLISHED",
         "firstCommentText": true,
         "videoThumbnailUrl": true,
-        "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 25, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
+        "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 25, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)",
+        "publicUrls": {
+          "instagram": "https://www.instagram.com/reel/DhYsoEkBNB5/",
+          "youtube": "https://www.youtube.com/shorts/KkcFbjM5uz4"
+        },
+        "confirmed_by": "2026-12-25 PM run (getScheduledPosts 17:22)"
       }
     ]
   },
@@ -18761,5 +18766,95 @@
       "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
       "https://data.calgary.ca/resource/35ra-9556.json"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "PM",
+    "type": "quick-insight",
+    "category": "Fun fact",
+    "title": "The river beside the Stampede grounds starts at this mountain lake (Elbow Lake)",
+    "topic_used": "Where the Elbow River starts: Elbow Lake at Elbow Pass, high in Kananaskis Country (over 2,000 m); flows past Bragg Creek into the Glenmore Reservoir, then meets the Bow in the centre of Calgary; 120 km in all; it runs beside the Stampede grounds (ENMAX Park 'along the Elbow River').",
+    "changed_from_calendar": null,
+    "central_figure": "120 km in all, Elbow Lake to the Bow (City of Calgary, Calgary's water supply / Watershed Guide)",
+    "sources": [
+      "https://www.calgary.ca/water/drinking-water/water-supply.html",
+      "https://www.calgary.ca/UEP/Water/Documents/Water-Documents/Homeowner%20Water%20Guides/Watershed_Guide.pdf",
+      "https://corporate.calgarystampede.com/about-us/park-development/enmax-park",
+      "https://braggcreek.ca/kananaskis/elbowriver/",
+      "https://en.wikipedia.org/wiki/Elbow_Lake_(Alberta)",
+      "https://en.wikipedia.org/wiki/Elbow_River"
+    ],
+    "length_s": 20.0,
+    "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-PM/elbow-river-starts.mp4",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-PM/elbow-river-starts-thumb.jpg",
+    "package": "packages/2026-12-25-PM-elbow-river-starts.md",
+    "production": "production/2026-12-25-PM/",
+    "identity": "Data Explainer lead + Civic real map with cumulative river trace + Storyteller drawn lake plate",
+    "audit": {
+      "rounds": 3,
+      "claims_checked": 9,
+      "verdict": "APPROVED",
+      "report": "audits/2026-12-25-PM.md"
+    },
+    "narration": {
+      "lane": "studio-probe",
+      "voice": "af_heart",
+      "asr_mean_acc": 0.988,
+      "lines": 5,
+      "check": 0,
+      "pauses_closed": [
+        0,
+        2
+      ],
+      "note": "L4 trimmed after 'Yes or no?' (round 3 audit)"
+    },
+    "qc": {
+      "stills": "pass (after fixes: camera framing, lake plate, ending length)",
+      "final": "pass",
+      "scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "loudness_lufs": -14.6
+    },
+    "link": "https://calgaryinsight.ca/visit/river/ (curl 200 this run; WebFetch refused by a permission timeout)",
+    "status": "done",
+    "posted": [
+      {
+        "metricool_id": 486151047,
+        "uuid": "2586716604864876321",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2586716604864876321",
+        "providers": [
+          "facebook REEL"
+        ],
+        "publish_at": "2026-12-25T18:30 America/Edmonton",
+        "status": "scheduled for 18:30 (next run confirms)",
+        "firstCommentText": true,
+        "videoThumbnailUrl": true
+      },
+      {
+        "metricool_id": 486151055,
+        "uuid": "7435832015240971082",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7435832015240971082",
+        "providers": [
+          "instagram REEL"
+        ],
+        "publish_at": "2026-12-25T18:30 America/Edmonton",
+        "status": "scheduled for 18:30 (next run confirms)",
+        "firstCommentText": true,
+        "videoThumbnailUrl": true
+      }
+    ],
+    "youtube_deferred": "Not posted to YouTube: Dec 25 already has 6 YouTube uploads (09:00, 12:30, 15:00, 16:00, 17:30, 19:45), over the PLAYBOOK section 0 max of 4 a day. The Short (same file, title 'Where Does the Elbow River Start? A Lake in Kananaskis | Calgary Fun Facts #shorts', tags and description in the package) can go up any day with room."
   }
 ]

@@ -1,0 +1,189 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    0,
+    2
+   ],
+   "mean_acc": 0.988
+  }
+ },
+ "lexicon_entries": 106,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "The river beside the Stampede grounds starts at this lake in the mountains.",
+    "said": "The river beside the Stampede grounds starts at this lake in the mountains.",
+    "heard": "The river beside the stampede grounds starts at this lake in the mountains.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.684,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "grounds",
+      "before": "starts",
+      "at": 1.9,
+      "was": 0.28,
+      "words": [
+       [
+        "grounds",
+        1.5,
+        1.84
+       ],
+       [
+        "starts",
+        1.84,
+        2.44
+       ],
+       [
+        "at",
+        2.44,
+        2.64
+       ],
+       [
+        "this",
+        2.64,
+        2.8
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's Elbow Lake, high up in Kananaskis Country.",
+    "said": "It's Elbow Lake, high up in Canuhnasskiss Country.",
+    "heard": "It's Elbow Lake, high up in Kananaskis Country.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.816,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "From there, it flows past Bragg Creek and into the Glenmore Reservoir.",
+    "said": "From there, it flows past Bragg Creek and into the Glenmore Reservoir.",
+    "heard": "From there, it flows past Bragg Creek and into the Glenmore Reservoir.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.792,
+    "input_lufs": -21.8,
+    "flow_fixed": [
+     {
+      "after": "creek",
+      "before": "and",
+      "at": 2.27,
+      "was": 0.3,
+      "words": [
+       [
+        "creek",
+        1.94,
+        2.14
+       ],
+       [
+        "and",
+        2.14,
+        2.66
+       ],
+       [
+        "into",
+        2.66,
+        2.84
+       ],
+       [
+        "the",
+        2.84,
+        2.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Then it meets the Bow in the centre of Calgary: a hundred and twenty kilometres in all.",
+    "said": "Then it meets the Boe in the centre of Calgary: a hundred and twenty kilometres in all.",
+    "heard": "Then it meets the bow in the center of Calgary, 120 kilometers in all.",
+    "acc": 0.941,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.941
+     }
+    ],
+    "dur": 4.821,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know where it starts? Yes or no? Drop your thoughts below.",
+    "said": "Did you know where it starts? Yes or no? Drop your thoughts below.",
+    "heard": "Did you know where it starts? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.704,
+    "input_lufs": -21.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
