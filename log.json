@@ -18123,7 +18123,7 @@
    "scores": "hook 2, text 2, explains 2, captions 2, safe areas 2, sound 2, ending 1, neutrality 2, thumbnail 2: no 0s"
   },
   "instagram_type": "REEL (Thursday)",
-  "status": "scheduled",
+  "status": "done",
   "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00), PLAYBOOK section 0 max 4 a day (same call as today's MOMENT). The 24 h count would have been 8 (within the section 7 cap) but the daily cap wins. The Short (same file, title 'Where to Drop Off Your Christmas Tree in Calgary for Free | Calgary Right Now #shorts', tags in the package) stays relevant until Jan 31 and can go up any day with room.",
   "posted": [
    {
@@ -18635,5 +18635,104 @@
     "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 25, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "World Juniors 2027: Team Canada's Captain Is a Calgary Flames Pick | Calgary Right Now",
+  "topic": "Calgary sport milestone: Flames prospect Cole Reschny (18th overall, 2025) is Canada's captain at the 2027 IIHF World Junior Championship (named Dec 17); Flames pick Carson Carels (6th overall, 2026) and 17-year-old Calgary defenceman Landon DuPont are on the 22-player roster; camp in Calgary Dec 13-20; tournament in Edmonton and Red Deer Dec 26 - Jan 5; Canada opens Sat Dec 26 vs Switzerland, 5 p.m. MT, Rogers Place.",
+  "hook": "Team Canada's world junior captain is a Calgary Flames pick. (on screen: CANADA'S CAPTAIN: A FLAMES PICK over a giant red-and-white stitched C + WORLD JUNIORS START DEC 26)",
+  "why_this_story": "Kind 2 (last RIGHTNOW Dec 24 was kind 3). Christmas night, the World Juniors open tomorrow in Alberta with two Flames picks (one the captain) and a Calgary-raised player; no Flames/Hitmen games over the holiday break. No World Juniors topic in log.json. Not weather.",
+  "candidates_considered": [
+   "Flames 5-2 loss in Dallas Dec 22 (stale)",
+   "'It was a white Christmas' (follow-up to Dec 23 RIGHTNOW, within 14 days)",
+   "weekend warm-up forecast (weather 3 times in 12 days; Dec 24 chinook MOMENT)"
+  ],
+  "dropped": [],
+  "central_figure": "Cole Reschny, Flames' 18th overall pick (2025), is Canada's 2027 world junior captain (NHL.com, TSN, Dec 17, 2026)",
+  "sources": [
+   "https://www.hockeycanada.ca/en-ca/news/roster-set-for-world-juniors-2027-wjc",
+   "https://www.hockeycanada.ca/en-ca/team-canada/men/junior/2026-27/world-championship/stats/team-rosters/175",
+   "https://www.nhl.com/news/calgary-flames-prospect-cole-reschny-named-canada-wjc-captain",
+   "https://www.tsn.ca/hockey-canada/article/reschny-named-team-canada-captain-for-2027-world-juniors/",
+   "https://www.ctvnews.ca/calgary/article/flames-prospect-cole-reschny-named-captain-of-canadas-world-junior-team/",
+   "https://www.nhl.com/news/topic/world-junior-championship/canada-2027-world-junior-championship-roster",
+   "https://www.nhl.com/flames/news/2026-draft-rundown",
+   "https://mgoblue.com/sports/mens-ice-hockey/roster/landon-dupont/28335",
+   "https://www.tsn.ca/world-juniors/article/canadas-dupont-among-players-to-watch-at-world-juniors/",
+   "https://www.rogersplace.com/2027-iihf-world-junior-championship/",
+   "https://chl.ca/article/21-chl-developed-players-named-to-canadas-2027-world-juniors-roster/",
+   "https://calgaryinsight.ca/news/2026-12-10-canada-s-world-junior-camp-comes-to-calgary-as-the-holiday-events-cale/"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures (fixed roster, draft and schedule facts); round 2 auditor re-read every source minutes before scheduling.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 11,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-25-RIGHTNOW.md",
+   "round1": "audits/2026-12-25-RIGHTNOW-round1.md (APPROVED 11/11; optional notes applied)",
+   "round2": "audits/2026-12-25-RIGHTNOW-round2.md (APPROVED 11/11 after three narration lines were shortened)"
+  },
+  "length_s": 24.46,
+  "video_path": "studio-videos/2026-12-25-RIGHTNOW-world-juniors-captain/world-juniors-captain.mp4",
+  "thumbnail": "studio-videos/2026-12-25-RIGHTNOW-world-juniors-captain/world-juniors-captain-thumb.jpg",
+  "identity": "data-explainer lead (letter slam, counters, stamp) + schematic Alberta pins + game card; no logos or player images",
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "check_lines": 0,
+   "pauses_closed": [
+    0,
+    3
+   ],
+   "lines_used_match": true,
+   "lexicon_added": [
+    "Reschny",
+    "Carels"
+   ]
+  },
+  "qc": {
+   "stills": "mp4_hook_sheet.jpg (chips moved clear of captions; C solid at frame 0)",
+   "final": "final_sheet.jpg",
+   "lufs": -14.6,
+   "size_mb": 6.3,
+   "scores": {
+    "hook": 2,
+    "text": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 2,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "instagram_type": "REEL (Friday)",
+  "posted": [
+   {
+    "metricool_id": 486055559,
+    "uuid": "-3623894823687860646",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3623894823687860646",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "publish_at": "2026-12-25T19:45",
+    "status": "scheduled",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "first_comment": "set",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-RIGHTNOW-world-juniors-captain/world-juniors-captain.mp4"
+   }
+  ],
+  "youtube_cap": "7 YouTube uploads in Dec 24 19:45 - Dec 26 19:45 including this one (cap 8, section 0d.3/7)",
+  "instagram_skip_rate": null,
+  "shares": null,
+  "status": "scheduled"
  }
 ]
