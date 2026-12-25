@@ -1,0 +1,394 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [],
+   "pauses_closed": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "mean_acc": 0.983
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Was your information in Alberta's government data breach?",
+    "said": "Was your information in Alberta's government data breach?",
+    "heard": "was your information in Alberta's government data breach.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.092,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 0.875
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 0.875
+     }
+    ],
+    "dur": 2.815,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "information",
+      "before": "in",
+      "at": 0.96,
+      "was": 0.21,
+      "words": [
+       [
+        "information",
+        0.26,
+        0.82
+       ],
+       [
+        "in",
+        0.82,
+        1.26
+       ],
+       [
+        "albertas",
+        1.26,
+        1.82
+       ],
+       [
+        "government",
+        1.82,
+        2.08
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The province says someone broke into its systems, stole information and posted some online.",
+    "said": "The province says someone broke into its systems, stole information and posted some online.",
+    "heard": "The province says someone broke into its systems, stole information and posted some online.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.227,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Up to about three hundred and fifty thousand people could be affected.",
+    "said": "Up to about three hundred and fifty thousand people could be affected.",
+    "heard": "up to about 350,000 people could be affected.",
+    "acc": 0.917,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.917
+     }
+    ],
+    "dur": 3.703,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "people",
+      "before": "could",
+      "at": 2.82,
+      "was": 0.24,
+      "words": [
+       [
+        "people",
+        2.4,
+        2.74
+       ],
+       [
+        "could",
+        2.74,
+        3.16
+       ],
+       [
+        "be",
+        3.16,
+        3.28
+       ],
+       [
+        "affected",
+        3.28,
+        3.62
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It may include names, birth dates, addresses, health care numbers and social insurance numbers.",
+    "said": "It may include names, birth dates, addresses, health care numbers and social insurance numbers.",
+    "heard": "It may include names, birth dates, addresses, health care numbers and social insurance numbers.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.333,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "If it confirms you're affected, the province says it will contact you directly and offer credit monitoring.",
+    "said": "If it confirms you're affected, the province says it will contact you directly and offer credit monitoring.",
+    "heard": "If it confirms you're affected, the province says it will contact you directly and offer credit monitoring.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.533,
+    "input_lufs": -21.6,
+    "flow_fixed": [
+     {
+      "after": "directly",
+      "before": "and",
+      "at": 4.07,
+      "was": 0.33,
+      "words": [
+       [
+        "directly",
+        3.48,
+        3.86
+       ],
+       [
+        "and",
+        3.86,
+        4.48
+       ],
+       [
+        "offer",
+        4.48,
+        4.8
+       ],
+       [
+        "credit",
+        4.8,
+        5.1
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It says it won't call, text or email about the breach for your social insurance number or banking information.",
+    "said": "It says it won't call, text or email about the breach for your social insurance number or banking information.",
+    "heard": "It says it won't call, text or email about the breach for your social insurance number or banking information.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.164,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "number",
+      "before": "or",
+      "at": 4.84,
+      "was": 0.36,
+      "words": [
+       [
+        "number",
+        4.4,
+        4.78
+       ],
+       [
+        "or",
+        4.78,
+        5.32
+       ],
+       [
+        "banking",
+        5.32,
+        5.6
+       ],
+       [
+        "information",
+        5.6,
+        6.06
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "In Calgary, a councillor says city officials were asked to report on the City's own cybersecurity on January twelfth.",
+    "said": "In Calgary, a councillor says city officials were asked to report on the City's own cybersecurity on January twelfth.",
+    "heard": "In Calgary, a counsellor says city officials were asked to report on the city's own cybersecurity on January 12.",
+    "acc": 0.947,
+    "mismatches": [
+     "twelfth->twelve"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.947
+     }
+    ],
+    "dur": 6.716,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "officials",
+      "before": "were",
+      "at": 2.7,
+      "was": 0.23,
+      "words": [
+       [
+        "officials",
+        2.06,
+        2.52
+       ],
+       [
+        "were",
+        2.52,
+        3.02
+       ],
+       [
+        "asked",
+        3.02,
+        3.3
+       ],
+       [
+        "to",
+        3.3,
+        3.52
+       ]
+      ]
+     },
+     {
+      "after": "report",
+      "before": "on",
+      "at": 3.96,
+      "was": 0.17,
+      "words": [
+       [
+        "report",
+        3.52,
+        3.9
+       ],
+       [
+        "on",
+        3.9,
+        4.24
+       ],
+       [
+        "the",
+        4.24,
+        4.34
+       ],
+       [
+        "citys",
+        4.34,
+        4.66
+       ]
+      ]
+     },
+     {
+      "after": "cybersecurity",
+      "before": "on",
+      "at": 5.84,
+      "was": 0.36,
+      "words": [
+       [
+        "own",
+        4.66,
+        4.84
+       ],
+       [
+        "cybersecurity",
+        4.84,
+        5.54
+       ],
+       [
+        "on",
+        6.0,
+        6.32
+       ],
+       [
+        "january",
+        6.32,
+        6.58
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Have you checked your accounts? Yes or no? Drop your thoughts below.",
+    "said": "Have you checked your accounts? Yes or no? Drop your thoughts below.",
+    "heard": "Have you checked your accounts? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.725,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

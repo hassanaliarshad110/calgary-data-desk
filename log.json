@@ -18350,11 +18350,17 @@
      "facebook"
     ],
     "publish_at": "2026-12-25T11:00",
-    "thumbnail": "set (accepted)"
+    "thumbnail": "set (accepted)",
+    "status": "PUBLISHED",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1866348238348384",
+     "instagram": "https://www.instagram.com/reel/DhYRYfVtg6o/"
+    },
+    "confirmed_by": "2026-12-25 CIVIC run (getScheduledPosts 13:13)"
    }
   ],
   "publish_at": "2026-12-25T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-25",
@@ -18526,6 +18532,107 @@
     "publish_at": "2026-12-25T17:30 America/Edmonton",
     "status": "scheduled for 17:30 (next run confirms)",
     "videoThumbnailUrl": true
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Alberta government data breach: what to know if you're affected",
+  "topic_used": "News explained: the province says someone got into Government of Alberta computer systems without permission, stole information and published some online (reported Dec 12, 2026); up to about 350,000 people could be affected (estimate); data may include names, dates of birth, addresses, Alberta health care numbers and SINs; confirmed people will be contacted directly and offered credit monitoring and identity protection through Equifax; the province won't call, text or email about the breach for SIN, banking information or passwords; in Calgary, per Ward 1 Coun. Kim Tyers's media release, city officials were asked to report on the City's cybersecurity to Executive Committee on Jan 12.",
+  "changed_from_calendar": null,
+  "why_this_story": "Most widely reported story of the past ~48 hours that reaches Calgarians directly (province's Dec 23 briefing reported by The Canadian Press, CBC and the Red Deer Advocate; official page updated Dec 22-23; LiveWire Calgary Dec 23 on the City's own cyber report) and published in our Calgary News on Dec 23 (4 sources). Not in log.json. Passed over: the Christmas Eve chinook (Dec 24 MOMENT), holiday City services (Dec 22 Right Now), Esso/Mobil gift cards (began Dec 16, not Calgary-specific), shelters report (one source), crime items.",
+  "facebook_topic_test": "FAIL (process/news story, not a place): Instagram + YouTube only.",
+  "central_figure": "up to about 350,000 people could be affected (Government of Alberta estimate, alberta.ca/cybersecurity-incident, updated Dec 22, 2026)",
+  "sources": [
+   "https://www.alberta.ca/cybersecurity-incident",
+   "https://livewirecalgary.com/2026/12/23/calgary-cybersecurity-review-attack-alberta-rocky-view/"
+  ],
+  "length_s": 42.6,
+  "video_path": "studio-videos/2026-12-25-CIVIC/alberta-data-breach.mp4",
+  "thumbnail": "studio-videos/2026-12-25-CIVIC/alberta-data-breach-thumb.jpg",
+  "package": "packages/2026-12-25-CIVIC-alberta-data-breach.md",
+  "scene": "production/2026-12-25-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (evidence chain, document/record card, City Hall map dive from City boundaries) + Data Explainer counter and icon field + Storyteller full-bleed push through a wall of record cards; motif: the blank record card (red = exposed, teal = official/safe)",
+  "link": "https://calgaryinsight.ca/news/2026-12-23-albertans-hit-by-the-government-data-breach-will-be-contacted-soon-off/?utm_source=instagram&utm_medium=social&utm_campaign=alberta-data-breach",
+  "link_check": "HTTP 200 by direct request, title 'Albertans hit by the government data breach will be contacted soon, officials say, as about 100 systems go offline | Calgary News' (WebFetch of news pages was refused by the unattended permission gate).",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-25-CIVIC.md",
+   "note": "Round 1: S5 heading dropped the source's 'because of this incident' scope (fixed to 'ABOUT THIS BREACH, IT WON'T ASK FOR:'); optional S6 attribution chip reworded. Round 2 APPROVED, no flags."
+  },
+  "narration": {
+   "lines": 8,
+   "durs": [
+    2.815,
+    5.227,
+    3.703,
+    5.333,
+    5.533,
+    6.164,
+    6.716,
+    4.725
+   ],
+   "voice": "af_heart, lane v2",
+   "asr_mean_acc": 0.983,
+   "asr_check": [],
+   "pauses_closed": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "Alberta's": "heard correctly",
+    "Calgary": "heard correctly",
+    "City's": "heard correctly"
+   },
+   "note": "L2/L6 mismatches are only the listen-back writing 350,000 and 12 as digits; checked by listen-back model, not heard by a person"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "fixed on stills: hook words overlapping, S1 third step wrapping and touching the caption band, S2 counter off-centre and clipped, S3/S4/S5/S6 items under the caption band, S5 chips overlapping",
+    "42.6 s, 1080x1920, 30 fps, -14.5 LUFS, peak -3.9 dBFS, 7.3 MB, no end card; counter lands on 350,000; captions identical to the approved narration (checked by script); thumbnail checked at 270 px, full frame",
+    "ending scores 1: question to last frame 6.0 s (over the 4 s target)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 485922800,
+    "uuid": "7758742729878226552",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7758742729878226552",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-25T15:00 America/Edmonton",
+    "status": "scheduled for 15:00 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 25, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
    }
   ]
  }
