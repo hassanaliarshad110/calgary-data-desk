@@ -18477,9 +18477,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-25T12:30 America/Edmonton",
-    "status": "scheduled (confirm after publish time)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1927340891970526"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 12:33)"
    },
    {
     "metricool_id": 485811306,
@@ -18489,9 +18493,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-25T12:30 America/Edmonton",
-    "status": "scheduled (confirm after publish time)",
+    "status": "PUBLISHED",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhYbSMhhJL8/"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 12:33)"
    },
    {
     "metricool_id": 485811328,
@@ -18501,8 +18509,12 @@
      "youtube short"
     ],
     "publish_at": "2026-12-25T12:30 America/Edmonton",
-    "status": "scheduled (confirm after publish time)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/2OV-Snnh0EM"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 12:33)"
    },
    {
     "metricool_id": 485823944,
@@ -18512,7 +18524,7 @@
      "youtube video"
     ],
     "publish_at": "2026-12-25T17:30 America/Edmonton",
-    "status": "scheduled (confirm after publish time)",
+    "status": "scheduled for 17:30 (next run confirms)",
     "videoThumbnailUrl": true
    }
   ]
