@@ -48,6 +48,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 - [ ] 2026-12-23 · The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue · YouTube: [film](https://www.youtube.com/watch?v=k2edkAHzWdw)
 - [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
+- [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: Short (scheduled 12:30, not published yet) / film (scheduled 17:30, not published yet) · Instagram: reel (scheduled 12:30) · Facebook: reel (scheduled 12:30)
 
 ## Calgary Fun Facts
 

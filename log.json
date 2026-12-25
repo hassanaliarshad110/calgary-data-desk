@@ -18134,9 +18134,13 @@
      "instagram"
     ],
     "publish_at": "2026-12-24T19:45",
-    "status": "PENDING",
+    "status": "PUBLISHED",
     "thumbnail": "videoThumbnailUrl accepted",
-    "first_comment": "set"
+    "first_comment": "set",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhWoOILgYXT/"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 10:50)"
    }
   ],
   "publish_at": "2026-12-24T19:45"
@@ -18213,9 +18217,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-24T18:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4712608612391265"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 10:50)"
    },
    {
     "metricool_id": 484950046,
@@ -18225,9 +18233,13 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-24T18:30 America/Edmonton",
-    "status": "scheduled (next run confirms)",
+    "status": "PUBLISHED",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhWfrQdC8pc/"
+    },
+    "confirmed_by": "2026-12-25 FLAGSHIP run (getScheduledPosts 10:50)"
    }
   ],
   "youtube_deferred": "Not posted to YouTube: Dec 24 already has 4 YouTube uploads (11:00, 12:00, 14:00, 16:00), PLAYBOOK section 0 max 4 a day (same call as today's MOMENT and RIGHTNOW). The Short (same file, title 'How Calgary's Eau Claire Got Its Name From Wisconsin | Calgary Fun Facts #shorts', tags and description in the package) can go up any day with room."
@@ -18369,6 +18381,140 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Calgary Park Was Once an Informal Dump: Confederation Park (Calgary Insight Origins)",
+  "topic_used": "Confederation Park was the North Hill Coulee: a rough, steep ravine used as a water source, an informal refuse dump and for cattle grazing (City management plan 2011; 1965 Albertan headline 'Ravine dump to be beautified'); Capitol Hill (late 1940s), Cambrian Heights and Rosemont (late 1950s) grew around it; by 1961 planners recommended a regional park; neighbours (Centennial Ravine Park Society, 1965) pushed for it for Canada's centennial; walls reshaped into gentle hills; 938 trees for 100 years of Confederation; creek and ponds part of the storm water system; opened Aug. 7, 1967; 50-year time capsule opened Canada Day 2017; the Lions Festival of Lights at its golf course this Christmas.",
+  "changed_from_calendar": null,
+  "central_figure": "Before 1967 the coulee was used as an informal refuse dump (City of Calgary, Confederation Park Management Plan 2011, p.3); 938 trees planted in 1967 (Parks Annual Report 1967, p.28)",
+  "sources": [
+   "https://www.calgary.ca/parks/confederation-park.html",
+   "http://web.archive.org/web/20200412013635/https://www.calgary.ca/CSPS/Parks/Documents/Management-Plans/Confederation-Park.pdf",
+   "https://www.calgary.ca/CA/city-clerks/Documents/Archives/Parks-Annual-Reports/Annual-Report-1967.pdf",
+   "https://www.visitcalgary.com/things-to-do/stories-from-calgary/where-to-see-christmas-lights-in-calgary",
+   "https://globalnews.ca/news/3570784/thousands-gather-at-calgarys-confederation-park-for-time-capsule-reveal-saturday",
+   "https://amp.cbc.ca/lite/story/1.4187917",
+   "https://en.wikipedia.org/wiki/Confederation_Park,_Calgary",
+   "https://newsroom.calgary.ca/festival-of-lights-to-shine-at-confederation-park-golf-course/"
+  ],
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=confederation-park-dump",
+  "link_check": "curl 200 on Dec 25, 2026 (WebFetch to calgaryinsight.ca refused by the unattended permission gate)",
+  "facebook_topic_test": "PASS (a park most north-side Calgarians know + one surprise; sibling of 'what it used to be' and 'it was almost something else')",
+  "length_s": {
+   "short": 62.85,
+   "youtube": 80.37
+  },
+  "video_path": [
+   "studio-videos/2026-12-25-FLAGSHIP/confederation-park-dump-short.mp4",
+   "studio-videos/2026-12-25-FLAGSHIP/confederation-park-dump-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-25-FLAGSHIP/confederation-park-dump-thumb.jpg",
+   "studio-videos/2026-12-25-FLAGSHIP/confederation-park-dump-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-25-FLAGSHIP-confederation-park-dump.md",
+  "production": "production/2026-12-25-FLAGSHIP/",
+  "identity": "Storyteller lead (night/dusk drone over a real 3D relief of the coulee, Terrain Tiles z15, City street centrelines and park/community boundaries); Data Explainer borrowed (kinetic hook, 938 and 100 counters, stamps); Civic Analyst borrowed (1965 headline card, plan stamp, schematic cross-section, source lines)",
+  "library": "animation-studio select_assets.py run (brief in production/library_brief.json); used the three.js vendor build and Calgary community boundaries; motion engine furniture, sfx story bed",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 18,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-25-FLAGSHIP.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.985,
+   "lines": 16,
+   "check": [
+    4,
+    6
+   ],
+   "check_note": "digits in the listen-back only (1940s, 50s, 100th); names heard right",
+   "pauses_closed": [
+    4,
+    13
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving night relief + park outline + hook word",
+    "short 62.9 s / wide 80.4 s, no end card",
+    "-14.5 LUFS both; 16.2 MB / 23.9 MB",
+    "safe areas 1: small credit lines near the bottom; wide credit wraps to a second line"
+   ]
+  },
+  "youtube_count_note": "Dec 25 YouTube uploads: Heroes Short 09:00, this Short 12:30, Origins Part 3 16:00, this film 17:30 = 4 public (section 0 cap).",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 485811284,
+    "uuid": "-919676780286230325",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-919676780286230325",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-25T12:30 America/Edmonton",
+    "status": "scheduled (confirm after publish time)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 485811306,
+    "uuid": "6975366360811782234",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6975366360811782234",
+    "providers": [
+     "instagram REEL"
+    ],
+    "publish_at": "2026-12-25T12:30 America/Edmonton",
+    "status": "scheduled (confirm after publish time)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 485811328,
+    "uuid": "2762522031606222526",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2762522031606222526",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2026-12-25T12:30 America/Edmonton",
+    "status": "scheduled (confirm after publish time)",
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 485823944,
+    "uuid": "-8957768103025096301",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8957768103025096301",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-25T17:30 America/Edmonton",
+    "status": "scheduled (confirm after publish time)",
+    "videoThumbnailUrl": true
+   }
   ]
  }
 ]

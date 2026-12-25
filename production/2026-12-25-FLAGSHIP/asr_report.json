@@ -1,0 +1,421 @@
+{
+ "summary": {
+  "v": {
+   "lines": 16,
+   "check": [
+    4,
+    6
+   ],
+   "pauses_closed": [
+    4,
+    13
+   ],
+   "mean_acc": 0.985
+  }
+ },
+ "lexicon_entries": 104,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary park was once an informal dump.",
+    "said": "This Calgary park was once an informal dump.",
+    "heard": "This Calgary Park was once an informal dump.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.645,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Today it's Confederation Park. And this Christmas, the Lions Festival of Lights is glowing at its golf course.",
+    "said": "Today it's Confederation Park. And this Christmas, the Lions Festival of Lights is glowing at its golf course.",
+    "heard": "Today it's Confederation Park. And this Christmas, the Lions Festival of Lights is glowing at its golf course.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.359,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "But before nineteen sixty-seven, this was the North Hill Coulee.",
+    "said": "But before nineteen sixty-seven, this was the North Hill Coulee.",
+    "heard": "But before 1967, this was the North Hill Cooley.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.392,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "A rough, steep ravine. People used it as an informal dump, for grazing cattle, and as a water source.",
+    "said": "A rough, steep ravine. People used it as an informal dump, for grazing cattle, and as a water source.",
+    "heard": "A rough, steep ravine. People used it as an informal dump for grazing cattle and as a water source.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.295,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Around it, new neighbourhoods filled in: Capitol Hill in the late nineteen forties, then Cambrian Heights and Rosemont in the late fifties.",
+    "said": "Around it, new neighbourhoods filled in: Capitol Hill in the late nineteen forties, then Cambrian Heights and Rosemont in the late fifties.",
+    "heard": "Around it, new neighborhoods filled in. Capitol Hill in the late 1940s, then Cambrian Heights and Rosemont in the late 50s.",
+    "acc": 0.864,
+    "mismatches": [
+     "nineteen->1940s",
+     "forties->(missing)",
+     "fifties->50s"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.864
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.864
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.864
+     }
+    ],
+    "dur": 7.561,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "nineteen",
+      "before": "forties",
+      "at": 4.48,
+      "was": 0.35,
+      "words": [
+       [
+        "late",
+        3.34,
+        3.54
+       ],
+       [
+        "1940s",
+        3.54,
+        4.5
+       ],
+       [
+        "then",
+        4.84,
+        4.96
+       ],
+       [
+        "cambrian",
+        4.96,
+        5.48
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 5,
+    "text": "By nineteen sixty-one, City planners had recommended turning the coulee into a regional park.",
+    "said": "By nineteen sixty-one, City planners had recommended turning the coulee into a regional park.",
+    "heard": "By 1961, city planners had recommended turning the Coulee into a regional park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.312,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "And neighbours saw a deadline coming: Canada's hundredth birthday.",
+    "said": "And neighbours saw a deadline coming: Canada's hundredth birthday.",
+    "heard": "and neighbors saw a deadline coming, Canada's 100th birthday.",
+    "acc": 0.889,
+    "mismatches": [
+     "(extra)->one"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.889
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 3.605,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 7,
+    "text": "They formed a society to push for the park, and raised money to build it.",
+    "said": "They formed a society to push for the park, and raised money to build it.",
+    "heard": "They formed a society to push for the park and raised money to build it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.861,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Crews smoothed the jagged coulee walls into gentle, rolling hills.",
+    "said": "Crews smoothed the jagged coulee walls into gentle, rolling hills.",
+    "heard": "Crews smooth the jagged coulee walls into gentle, rolling hills.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.947,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Nine hundred and thirty-eight trees were planted, for a hundred years of Confederation.",
+    "said": "Nine hundred and thirty-eight trees were planted, for a hundred years of Confederation.",
+    "heard": "938 trees were planted for a hundred years of confederation.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.779,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "And the creek was reshaped, with ponds, to work as part of the area's storm water system.",
+    "said": "And the creek was reshaped, with ponds, to work as part of the area's storm water system.",
+    "heard": "and the creek was reshaped, with ponds, to work as part of the area's storm water system.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "On August seventh, nineteen sixty-seven, the old coulee opened as Confederation Park.",
+    "said": "On August seventh, nineteen sixty-seven, the old coulee opened as Confederation Park.",
+    "heard": "On August 7, 1967, the old Cooley opened as Confederation Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.333,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "A fifty-year time capsule was sealed there that year. It was opened on Canada Day, twenty seventeen.",
+    "said": "A fifty-year time capsule was sealed there that year. It was opened on Canada Day, twenty seventeen.",
+    "heard": "A 50-year time capsule was sealed there that year. It was opened on Canada Day, 2017.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.761,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "A ravine where people dumped their junk became Calgary's birthday present to Canada.",
+    "said": "A ravine where people dumped their junk became Calgary's birthday present to Canada.",
+    "heard": "A ravine where people dump their junk became Calgary's birthday present to Canada.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.436,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "junk",
+      "before": "became",
+      "at": 1.95,
+      "was": 0.36,
+      "words": [
+       [
+        "junk",
+        1.54,
+        1.9
+       ],
+       [
+        "became",
+        1.9,
+        2.52
+       ],
+       [
+        "calgarys",
+        2.52,
+        3.12
+       ],
+       [
+        "birthday",
+        3.12,
+        3.52
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Did you know people once dumped junk here?",
+    "said": "Did you know people once dumped junk here?",
+    "heard": "Did you know people once dumped junk here?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.048,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 15,
+    "text": "Yes or no? Drop your thoughts below.",
+    "said": "Yes or no? Drop your thoughts below.",
+    "heard": "Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.875,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
