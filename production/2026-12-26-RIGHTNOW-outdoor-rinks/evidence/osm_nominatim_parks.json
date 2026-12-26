@@ -1,0 +1,170 @@
+{
+ "Big Marlborough Park": {
+  "place_id": 375693848,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 19442406,
+  "lat": "51.0599945",
+  "lon": "-113.9434665",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.08007414892805369,
+  "addresstype": "park",
+  "name": "Big Marlborough Park",
+  "display_name": "Big Marlborough Park, 6033, Marlborough Park, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "51.0567935",
+   "51.0632254",
+   "-113.9483055",
+   "-113.9405991"
+  ]
+ },
+ "Bowness Park": {
+  "place_id": 377483629,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 10584788,
+  "lat": "51.0971078",
+  "lon": "-114.2186231",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.32363080181052895,
+  "addresstype": "park",
+  "name": "Bowness Park",
+  "display_name": "Bowness Park, Bowness, Calgary, Alberta, T3B 2B2, Canada",
+  "boundingbox": [
+   "51.0952813",
+   "51.0989556",
+   "-114.2331705",
+   "-114.2036058"
+  ]
+ },
+ "Carburn Park": {
+  "place_id": 377762259,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 541582604,
+  "lat": "50.9758005",
+  "lon": "-114.0313997",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.08007414892805369,
+  "addresstype": "park",
+  "name": "Carburn Park",
+  "display_name": "Carburn Park, Riverbend, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "50.9708180",
+   "50.9809471",
+   "-114.0360216",
+   "-114.0249986"
+  ]
+ },
+ "North Glenmore Park": {
+  "place_id": 377648981,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "relation",
+  "osm_id": 18210705,
+  "lat": "51.0025334",
+  "lon": "-114.1129030",
+  "class": "boundary",
+  "type": "administrative",
+  "place_rank": 20,
+  "importance": 0.3498723237425788,
+  "addresstype": "suburb",
+  "name": "North Glenmore",
+  "display_name": "North Glenmore, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "50.9940799",
+   "51.0087308",
+   "-114.1180722",
+   "-114.1064728"
+  ]
+ },
+ "Prairie Winds Park": {
+  "place_id": 376151913,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 16680133,
+  "lat": "51.1039335",
+  "lon": "-113.9728476",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.08007414892805369,
+  "addresstype": "park",
+  "name": "Prairie Winds Park",
+  "display_name": "Prairie Winds Park, 223, Westwinds, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "51.1022885",
+   "51.1055162",
+   "-113.9760678",
+   "-113.9678152"
+  ]
+ },
+ "Prince's Island Park": {
+  "place_id": 377580814,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 127289241,
+  "lat": "51.0551846",
+  "lon": "-114.0706486",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.3469896344052328,
+  "addresstype": "park",
+  "name": "Prince's Island Park",
+  "display_name": "Prince's Island Park, Eau Claire, Calgary, Alberta, T2P 0R1, Canada",
+  "boundingbox": [
+   "51.0535201",
+   "51.0567739",
+   "-114.0777739",
+   "-114.0643517"
+  ]
+ },
+ "Thomson Family Park": {
+  "place_id": 375948093,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 465545013,
+  "lat": "51.0386655",
+  "lon": "-114.0904200",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.08007414892805369,
+  "addresstype": "park",
+  "name": "Thomson Family Park",
+  "display_name": "Thomson Family Park, 1236, Beltline, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "51.0384535",
+   "51.0388638",
+   "-114.0914969",
+   "-114.0893413"
+  ]
+ },
+ "West Confederation Park": {
+  "place_id": 376379842,
+  "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 4721876,
+  "lat": "51.0798245",
+  "lon": "-114.1091026",
+  "class": "leisure",
+  "type": "park",
+  "place_rank": 24,
+  "importance": 0.08007414892805369,
+  "addresstype": "park",
+  "name": "West Confederation Park",
+  "display_name": "West Confederation Park, Charleswood, Calgary, Alberta, Canada",
+  "boundingbox": [
+   "51.0772238",
+   "51.0823694",
+   "-114.1152279",
+   "-114.1063793"
+  ]
+ }
+}

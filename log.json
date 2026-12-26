@@ -18729,16 +18729,21 @@
      "youtube"
     ],
     "publish_at": "2026-12-25T19:45",
-    "status": "scheduled",
+    "status": "published",
     "thumbnail": "videoThumbnailUrl accepted",
     "first_comment": "set",
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-RIGHTNOW-world-juniors-captain/world-juniors-captain.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-25-RIGHTNOW-world-juniors-captain/world-juniors-captain.mp4",
+    "public_urls": {
+     "instagram": "https://www.instagram.com/reel/DhZNA56hEzy/",
+     "youtube": "https://www.youtube.com/shorts/5ynbeDP1P98"
+    },
+    "confirmed": "2026-12-26 (RIGHTNOW run, getScheduledPosts: both PUBLISHED)"
    }
   ],
   "youtube_cap": "7 YouTube uploads in Dec 24 19:45 - Dec 26 19:45 including this one (cap 8, section 0d.3/7)",
   "instagram_skip_rate": null,
   "shares": null,
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-25",
@@ -19099,5 +19104,94 @@
    "https://data.calgary.ca/resource/35ra-9556.json",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2025&Month=12&Day=26&timeframe=2&submit=Download+Data"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Are Calgary's Outdoor Skating Rinks Open? 6 of 8 City Rinks Still Closed | Calgary Right Now",
+  "topic": "City of Calgary outdoor skating rinks page (read Sat Dec 26, 2026): of the eight City-run rink sites, Bowness Park rink Open, Prince's Island Park Partially Open, six Closed (Big Marlborough, Carburn, North Glenmore shinny rink, Prairie Winds, Thomson Family, West Confederation); North Glenmore Ice Trail Open. City: 'Unusually mild weather and water restrictions have delayed openings'; water restrictions (Nov 4 - Dec 10) lifted Dec 10 (CTV, Calgary Herald); Herald Dec 21: warm weather made it hard for most rinks to build ice.",
+  "hook": "Skating outside this week? Six of eight City rinks are still closed. (on screen: SKATING OUTSIDE THIS WEEK? + 6 OF 8 + CITY RINKS STILL CLOSED over a map of the eight rink sites by status)",
+  "why_this_story": "Kind 3 (last RIGHTNOW Dec 25 was kind 2). Boxing Day week, people heading out to skate; the City's page shows most of its outdoor rinks still closed after the water restrictions and mild weather. No MOMENT today (10:41 watch: nothing rare); weather itself ordinary (ECCC high zero). No rink topic in log.json in the last 14 days.",
+  "candidates_considered": [
+   "today's weather (ECCC Calgary high zero, mix of sun and cloud: ordinary)",
+   "Flames vs Canucks Boxing Day / Canada's World Juniors opener (kind 2, same kind as Dec 25)",
+   "New Year's Eve plans (Dec 15 RIGHTNOW, within 14 days)"
+  ],
+  "dropped": [],
+  "central_figure": "6 of the City's 8 outdoor rink sites show Closed (City of Calgary outdoor skating rinks page, read Dec 26, 2026)",
+  "sources": [
+   "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+   "https://www.calgary.ca/parks/bowness-park-winter-activities.html",
+   "https://www.ctvnews.ca/calgary/article/calgary-lifts-stage-4-water-restrictions-after-more-than-a-month/",
+   "https://ca.news.yahoo.com/water-restrictions-lifted-calgary-feeder-162243870.html",
+   "https://ca.news.yahoo.com/calgary-outdoor-rinks-struggle-open-212513381.html",
+   "https://nominatim.openstreetmap.org/ (positions of Prairie Winds and Prince's Island)"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "City status table re-read at 21:40 UTC (15:40 Calgary) right before scheduling: unchanged. A send_later check at 19:25 Calgary (trig_01Qg1KbfUvzMPkTbDepuafZt) re-reads it and moves the post to draft if any status changed.",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED (round 2)",
+   "report": "audits/2026-12-26-RIGHTNOW.md",
+   "round1": "audits/2026-12-26-RIGHTNOW-round1.md (APPROVED 12/12; optional notes applied)",
+   "round2": "audits/2026-12-26-RIGHTNOW-round2.md (APPROVED 14/14 after narration line 3, caption and chips changed; statuses re-read live)"
+  },
+  "length_s": 24.55,
+  "video_path": "studio-videos/2026-12-26-RIGHTNOW-outdoor-rinks/outdoor-rinks.mp4",
+  "thumbnail": "studio-videos/2026-12-26-RIGHTNOW-outdoor-rinks/outdoor-rinks-thumb.jpg",
+  "identity": "data-explainer lead (kinetic hook, 6 OF 8 slam, status chips) + civic real map with the eight rink sites by status + drawn hockey rink, hose, sun and thermometer",
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 1.0,
+   "check_lines": 0,
+   "pauses_closed": [
+    1,
+    2
+   ],
+   "lines_used_match": true,
+   "lexicon_added": [],
+   "note": "line 3 reworded after the first voicing ('the rink at' heard as 'Rinkit')"
+  },
+  "qc": {
+   "stills": "hook_sheet.jpg (hook resized to two lines, chip moved off the Bowness pin)",
+   "final": "final_sheet.jpg",
+   "lufs": -14.6,
+   "size_mb": 8.6,
+   "scores": {
+    "hook": 2,
+    "text": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 2,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 487359867,
+    "uuid": "4210889459897288054",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4210889459897288054",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "TRIAL_REEL (Saturday)",
+    "publish_at": "2026-12-26T19:45",
+    "status": "scheduled",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "first_comment": "set",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-RIGHTNOW-outdoor-rinks/outdoor-rinks.mp4"
+   }
+  ],
+  "youtube_cap_check": "YouTube uploads Dec 26: Origins Part 4 (16:00) + this (19:45); under both the 4-a-day and 8-in-24h limits",
+  "status": "scheduled"
  }
 ]
