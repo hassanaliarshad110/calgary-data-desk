@@ -56,7 +56,18 @@
    "id": "2026-12-26-boxing-day-lineups-form-at-calgary-electronics-stores-while-malls-stay",
    "date": "2026-12-26",
    "published_at": "2026-12-26T23:43:44Z",
-   "words": 413
+   "words": 413,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chinook_Centre_6.jpg/1280px-Chinook_Centre_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinook_Centre_6.jpg",
+    "credit": "User:Thivierr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Chinook Centre 6",
+    "query": "CF Chinook Centre Calgary",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "CF Chinook Centre Calgary"
   },
   {
    "title": "Shelters hand out gift kits and turkey dinners as Calgary marks Christmas Day",
@@ -108,7 +119,18 @@
    "id": "2026-12-26-shelters-hand-out-gift-kits-and-turkey-dinners-as-calgary-marks-christ",
    "date": "2026-12-26",
    "published_at": "2026-12-26T23:43:44Z",
-   "words": 310
+   "words": 310,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Calgary_Drop-In_%26_Rehab_Centre_Society_from_Calgary_Tower%2C_Calgary%2C_Alberta%2C_2025-07-14.jpg/1280px-Calgary_Drop-In_%26_Rehab_Centre_Society_from_Calgary_Tower%2C_Calgary%2C_Alberta%2C_2025-07-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Drop-In_%26_Rehab_Centre_Society_from_Calgary_Tower,_Calgary,_Alberta,_2025-07-14.jpg",
+    "credit": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Calgary Drop-In & Rehab Centre Society from Calgary Tower, Calgary, Alberta, 2025-07-14",
+    "query": "Calgary Drop-In Centre",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Drop-In Centre"
   },
   {
    "title": "Christmas tree drop-off opens at 16 sites across Calgary, running to Jan. 31",
@@ -155,7 +177,8 @@
    "id": "2026-12-26-christmas-tree-drop-off-opens-at-16-sites-across-calgary-running-to-ja",
    "date": "2026-12-26",
    "published_at": "2026-12-26T23:43:44Z",
-   "words": 328
+   "words": 328,
+   "image_tried": "Christmas tree recycling mulch"
   },
   {
    "title": "Flames host Canucks on Boxing Day night, looking to end a five-game losing streak",
@@ -235,7 +258,8 @@
    "id": "2026-12-26-flames-host-canucks-on-boxing-day-night-looking-to-end-a-five-game-los",
    "date": "2026-12-26",
    "published_at": "2026-12-26T23:43:44Z",
-   "words": 278
+   "words": 278,
+   "image_tried": "Scotiabank Saddledome Calgary"
   }
  ]
 }
