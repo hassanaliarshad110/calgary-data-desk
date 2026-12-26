@@ -3301,3 +3301,99 @@ export function leafBook({ w = 1.1, h = 1.5, kinds = null, seed = 88, cover = '#
   g.userData.angles = angles; g.userData.blanks = blanks; g.userData.anchor = i => leaves[i].an; g.userData.N = N;
   g.userData.turn(0); return g;
 }
+
+// ---------- ep89 (The shrine of Salman al-Farsi, Mada'in: Kisra's city now carries his name): taqKasra, chaharTaq, salmanShrine, basket, trench ----------
+// taqKasra: an ORIGINAL model in the manner of the great Sasanian vaulted hall at Ctesiphon (Taq Kasra / Iwan Kisra): one huge parabolic barrel vault of plain brick
+// (span ~26 m, ~37 m high, ~50 m deep, open to +z) set in a tall facade wall faced with tiers of blind arcades between engaged columns. wings: 'both' = the palace
+// as it stood (both facade wings), 'one' = as it stands today (one wing, the other side a jagged stub with rubble). Origin = ground centre of the vault mouth.
+// userData: top (anchor over the apex), mouth (anchor in the opening), H (apex height), glow(v) warm light inside the vault (night).
+export function taqKasra({ wings = 'one', span = 25.6, H = 35, depth = 50, T = 3.2, wingW = 42, wingH = 33, seed = 89 } = {}) {
+  const g = new THREE.Group(), r = rng(seed);
+  const bt = brickTex({ repeat: [1, 1] }); bt.repeat.set(.55, .55); const bm = new THREE.MeshStandardMaterial({ map: bt, color: '#e8d2b0', roughness: .95 });
+  const bt2 = brickTex({ repeat: [1, 1] }); bt2.repeat.set(.55, .55); const dk = new THREE.MeshStandardMaterial({ map: bt2, color: '#8a6e52', roughness: 1 });
+  const par = (w, h, n = 40) => { const P = []; for (let i = 0; i <= n; i++) { const u = -1 + 2 * i / n; P.push(new THREE.Vector2(u * w / 2, h * (1 - Math.pow(Math.abs(u), 2.3)))); } return P; };
+  const outerW = span + T * 2.6, outerH = H + T; const sh = new THREE.Shape(par(outerW, outerH)); sh.lineTo(outerW / 2, 0); sh.lineTo(-outerW / 2, 0);
+  const hole = new THREE.Path(par(span, H).reverse()); sh.holes.push(hole);
+  const vg = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: false, curveSegments: 4 }); vg.translate(0, 0, -depth); const vault = new THREE.Mesh(vg, bm); g.add(vault);
+  const back = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(par(span, H))), dk); back.position.z = -depth + .4; g.add(back);
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 8), new THREE.MeshStandardMaterial({ color: '#2a1a0c', emissive: '#ffb860', emissiveIntensity: 0 })); door.position.set(0, 4, -depth + .5); g.add(door);
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(span, depth), new THREE.MeshStandardMaterial({ color: '#a8906c', roughness: 1 })); fl.rotation.x = -Math.PI / 2; fl.position.set(0, .05, -depth / 2); g.add(fl);
+  // facade wings: a thick wall with four tiers of blind arcades between engaged columns, cornices between the tiers
+  const wing = (side, intact) => { const w = new THREE.Group(); g.add(w); const x0 = side * outerW / 2;
+    const n = 9, cw = wingW / n, tiers = [[0, wingH * .36, 1], [wingH * .36, wingH * .6, 2], [wingH * .6, wingH * .8, 2], [wingH * .8, wingH, 3]];
+    if (intact) { const wall = new THREE.Mesh(new THREE.BoxGeometry(wingW, wingH, 5), bm); wall.position.set(x0 + side * wingW / 2, wingH / 2, -2.5); w.add(wall);
+      tiers.forEach(([y0, y1, k], ti) => { const th = y1 - y0; const cor = new THREE.Mesh(new THREE.BoxGeometry(wingW, .5, .8), bm); cor.position.set(x0 + side * wingW / 2, y1 - .25, .4); w.add(cor);
+        for (let i = 0; i < n * k; i++) { const ww = cw / k, cx = x0 + side * (ww * (i + .5)); const nm = new THREE.Mesh(new THREE.PlaneGeometry(ww * .6, th * .78), dk); nm.position.set(cx, y0 + th * .44, .02); w.add(nm);
+          const col = new THREE.Mesh(new THREE.CylinderGeometry(ww * .08, ww * .1, th * .9, 8), bm); col.position.set(x0 + side * ww * i, y0 + th * .45, .25); w.add(col); } }); }
+    else { for (let i = 0; i < 10; i++) { const hh = wingH * (.08 + r() * .3) * (1 - i / 14); const b = new THREE.Mesh(new THREE.BoxGeometry(wingW / 10 + .1, hh, 4 + r()), bm); b.position.set(x0 + side * (wingW / 10 * (i + .5)) * .5, hh / 2, -2.5); b.rotation.y = (r() - .5) * .05; w.add(b); }
+      const rb = []; for (let i = 0; i < 70; i++) rb.push(new THREE.DodecahedronGeometry(.6 + r() * 1.6, 0).translate(x0 + side * r() * wingW * .6, r() * .6, (r() - .2) * 10)); const rm = new THREE.Mesh(mergeGeometries(rb), dk); w.add(rm); }
+    return w; };
+  wing(1, true); wing(-1, wings === 'both');
+  const L = new THREE.PointLight('#ffb860', 0, 90, 1.3); L.position.set(0, 14, -14); g.add(L);
+  const top = new THREE.Object3D(); top.position.set(0, outerH + 2, 0); g.add(top); const mouth = new THREE.Object3D(); mouth.position.set(0, H * .45, -4); g.add(mouth);
+  g.userData = { top, mouth, H: outerH, glow: v => { L.intensity = 900 * clamp(v); door.material.emissiveIntensity = 1.4 * clamp(v); } };
+  return g;
+}
+// chaharTaq: an ORIGINAL small Sasanian-style fire temple (chahar-taq): four corner piers joined by four arches under a low dome, a stepped altar in the middle with a
+// fire burning on it (K.fire). s = side length. userData: fire, altarTop, k(v) fire strength.
+export function chaharTaq({ s = 7, h = 6.4, seed = 89 } = {}) {
+  const g = new THREE.Group(), pm = new THREE.MeshStandardMaterial({ map: brickTex({ repeat: [2, 2] }), color: '#dccbb0', roughness: .95 });
+  [[0, s / 2, 0], [0, -s / 2, Math.PI], [s / 2, 0, Math.PI / 2], [-s / 2, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const a = archWall({ w: s + 1.2, h, aw: s * .56, ah: h * .78, depth: 1.2, mat: pm }); a.position.set(x, 0, z); a.rotation.y = ry; g.add(a); });
+  const sq = new THREE.Mesh(new THREE.BoxGeometry(s + 1.2, .8, s + 1.2), pm); sq.position.y = h + .4; g.add(sq);
+  const dm = new THREE.Mesh(new THREE.SphereGeometry(s * .52, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), pm); dm.position.y = h + .8; dm.scale.y = .72; g.add(dm);
+  const al = new THREE.Group(); g.add(al); [[1.5, .4], [1.1, .5], [.8, .6]].reduce((y, [w, hh]) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, hh, w), pm); b.position.y = y + hh / 2; al.add(b); return y + hh; }, 0);
+  const bowl = new THREE.Mesh(new THREE.CylinderGeometry(.55, .35, .3, 16), new THREE.MeshStandardMaterial({ color: '#6a4a2a', metalness: .6, roughness: .4 })); bowl.position.y = 1.65; al.add(bowl);
+  const f = fire({ w: .6, d: .6, h: 1.5, n: 260, size: 9, seed, light: 26, dist: 22 }); f.position.y = 1.75; g.add(f);
+  const altarTop = new THREE.Object3D(); altarTop.position.y = 2.4; g.add(altarTop);
+  g.userData = { fire: f, altarTop, k: v => f.userData.k && f.userData.k(v) };
+  return g;
+}
+// salmanShrine: an ORIGINAL shrine in the manner of the shrine-mosque of Salman al-Farsi at Salman Pak: a square brick sanctuary with a tiled skirt and an inscription band,
+// a tall tiled iwan portal on +z, one large turquoise-tiled dome on a drum with windows, three small domes behind, two slender tiled minarets flanking the portal, and a
+// walled arcaded court (C = court half-size). grow(u) raises it over a grave (hall → portal/dome → minarets → court), glow(v) for dusk/night (≤ .9).
+// Origin = the grave (floor centre of the sanctuary). userData: domeAnchor, portalAnchor, grow, glow, C.
+export function salmanShrine({ w = 16, h = 10, domeR = 6, minH = 26, C = 34, seed = 89 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold();
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ repeat: [5, 3] }), color: '#f2dcc0', roughness: .9 });
+  const skirt = MAT.tile({ base: '#1a6a80', line: '#f2ead2', accent: '#d8b04a', repeat: [6, 1] }), turq = MAT.tile({ base: '#23a0a8', line: '#f2f4e8', accent: '#1a5a8a', repeat: [16, 5] });
+  const drumT = MAT.tile({ base: '#15607a', line: '#f2ead2', accent: '#e0b850', repeat: [12, 1] }), iwT = MAT.tile({ base: '#1d5f8e', line: '#f4ecd2', accent: '#e8c050', repeat: [3, 4] });
+  const body = new THREE.Group(), top = new THREE.Group(), mins = new THREE.Group(), court = new THREE.Group(); g.add(body, top, mins, court);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), brick); hall.position.y = h / 2; body.add(hall);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .14, 1.6, w + .14), skirt); sk.position.y = .8; body.add(sk);
+  const cb = calligraphyBand({ w: w * .95, h: 1, seed }); cb.position.set(0, h - .8, w / 2 + .08); body.add(cb);
+  const iw = archWall({ w: 8.4, h: h * 1.35, aw: 5, ah: h * 1.0, depth: 1.8, mat: iwT, trim: gold }); iw.position.set(0, 0, w / 2 + .7); body.add(iw);
+  const dmat = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .12 }), dw = new THREE.Mesh(new THREE.PlaneGeometry(4.6, h * .92), dmat); dw.position.set(0, h * .46, w / 2 + .1); body.add(dw);
+  const d = dome({ r: domeR, h: domeR * 1.35, drumH: domeR * .75, onion: 1.06, mat: turq, drumMat: drumT, ribs: 0, windows: 12 }); d.position.y = h; top.add(d);
+  const bd = domeBand({ r: domeR * 1.0, h: .9, seed, base: '#0b3a5c', glow: .6 }); bd.position.y = h + domeR * .3; bd.userData.reveal(1); top.add(bd);
+  [[-w * .3, -w * .3], [w * .3, -w * .3], [0, -w * .42]].forEach(([x, z], i) => { const sd = dome({ r: 2.2, h: 2.6, drumH: 1.1, onion: 1.02, mat: turq, drumMat: drumT, ribs: 0, windows: 0, finial: i === 2 }); sd.position.set(x, h, z); top.add(sd); });
+  [-1, 1].forEach(s => { const m = minaret({ h: minH, r: .85, mat: brick, tile: skirt, gold, balconies: 1 }); m.position.set(s * (w / 2 + 1.6), 0, w / 2 + 1.2); mins.add(m); });
+  const cw = brick; [[0, -C, 0], [-C, 0, Math.PI / 2], [C, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const a = arcade({ n: 10, w: C * 2 / 10, h: 6, aw: C * 2 / 10 * .64, ah: 4.6, depth: 1.2, mat: cw, trim: skirt }); a.position.set(x, 0, z); a.rotation.y = ry; court.add(a); });
+  [-1, 1].forEach(s => { const a = arcade({ n: 4, w: (C - 6) / 4, h: 6, aw: (C - 6) / 4 * .64, ah: 4.6, depth: 1.2, mat: cw, trim: skirt }); a.position.set(s * (C + 6) / 2, 0, C); a.rotation.y = Math.PI; court.add(a); });
+  const gate = archWall({ w: 12, h: 10, aw: 6, ah: 7.6, depth: 2, mat: iwT, trim: gold }); gate.position.set(0, 0, C); court.add(gate);
+  const cf = tiledFloor({ w: C * 2, d: C * 2, base: '#d8c8a8', line: '#9a8460', accent: '#2a7a7a', rep: 16 }); cf.position.y = .03; court.add(cf);
+  const an = new THREE.Object3D(); an.position.set(0, h + domeR * 2.2, 0); g.add(an); const pa = new THREE.Object3D(); pa.position.set(0, h * .9, w / 2 + 2); g.add(pa);
+  const L = new THREE.PointLight('#ffc47a', 0, 60, 1.3); L.position.set(0, 5, w / 2 + 6); g.add(L);
+  g.userData = { domeAnchor: an, portalAnchor: pa, C, dome: d,
+    glow: v => { const k = clamp(v); dmat.emissiveIntensity = .12 + .7 * k; L.intensity = 60 * k; },
+    grow: u => { const b = easeOut(clamp(u / .4)), t = easeOut(clamp((u - .3) / .35)), m = easeOut(clamp((u - .55) / .3)), c = easeOut(clamp((u - .7) / .3));
+      body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); mins.scale.set(1, Math.max(.001, m), 1); court.scale.set(1, Math.max(.001, c), 1); g.visible = u > .002; } };
+  return g;
+}
+// basket: a woven palm-leaf basket (original): a lathe with a woven texture; weave(u) builds it up from the base (0 → 1). r = rim radius.
+export function basket({ r = .3, h = .32, seed = 89 } = {}) {
+  const g = new THREE.Group(), q = rng(seed);
+  const tex = canvasTex(128, 64, (c, W, H) => { c.fillStyle = '#b08a52'; c.fillRect(0, 0, W, H); for (let y = 0; y < 8; y++) for (let x = 0; x < 16; x++) { c.fillStyle = (x + y) % 2 ? '#c9a468' : '#8a6a3a'; c.fillRect(x * 8 + 1, y * 8 + 1, 6, 6); } }, { repeat: [3, 1] });
+  const prof = [new THREE.Vector2(.001, 0), new THREE.Vector2(r * .7, 0), new THREE.Vector2(r * .92, h * .5), new THREE.Vector2(r, h), new THREE.Vector2(r * 1.04, h * 1.02)];
+  const m = new THREE.Mesh(new THREE.LatheGeometry(prof, 28), new THREE.MeshStandardMaterial({ map: tex, roughness: .9, side: THREE.DoubleSide })); g.add(m);
+  g.userData.weave = u => { m.scale.set(1, Math.max(.01, clamp(u)), 1); g.visible = u > .01; };
+  return g;
+}
+// trench: a long dug trench in the ground along x (len) with mounds of dug earth on both banks (instanced) — the Trench (Khandaq) dug round Madinah. Lay it on flat ground.
+export function trench({ len = 120, w = 3, d = 1.6, seed = 89, col = '#9a7a52' } = {}) {
+  const g = new THREE.Group(), q = rng(seed), em = new THREE.MeshStandardMaterial({ color: col, roughness: 1 });
+  const pit = new THREE.Mesh(new THREE.BoxGeometry(len, .02, w), new THREE.MeshStandardMaterial({ color: '#3a2a1a', roughness: 1 })); pit.position.y = .03; g.add(pit);
+  [-1, 1].forEach(s => { const wall = new THREE.Mesh(new THREE.BoxGeometry(len, d, .1), new THREE.MeshStandardMaterial({ color: '#5a4228', roughness: 1 })); wall.position.set(0, -d / 2 + .04, s * w / 2); g.add(wall); });
+  const n = Math.round(len * 1.6), im = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), em, n), M = new THREE.Matrix4();
+  for (let i = 0; i < n; i++) { const s = q() < .5 ? -1 : 1, x = (q() - .5) * len, sc = .5 + q() * .9; M.compose(new THREE.Vector3(x, 0, s * (w / 2 + .6 + q() * 1.2)), new THREE.Quaternion(), new THREE.Vector3(sc * 1.3, sc * .5, sc)); im.setMatrixAt(i, M); }
+  g.add(im); return g;
+}
