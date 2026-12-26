@@ -3253,3 +3253,51 @@ export function templeColumns({ n = 6, h = 20, r = 1.1, gap = 4.6, podH = 6, see
   for (let i = 0; i < 5; i++) { const dr = new THREE.Mesh(new THREE.CylinderGeometry(r * .95, r * .95, r * (1.4 + R() * 1.4), 20), cm); dr.rotation.z = Math.PI / 2; dr.rotation.y = R() * 3; dr.position.set((R() - .5) * W * 1.2, r * .95, r * 5 + R() * 8); g.add(dr); }
   g.userData.top = top + r * 3.8; g.userData.W = W; return g;
 }
+
+// ep88 (Nahj al-Balagha: the blank pages) — a large codex lying open whose leaves are separate pieces turning round the spine (local z axis, x = 0).
+// kinds: array of 'text' | 'blank' | 'title' per leaf (leaf 0 lies on top of the right-hand stack). Pages extend over local +x (w) and z (−h/2..h/2), face up.
+// userData.turn(p): leaves with index < p lie on the left (angle π), leaf floor(p) is mid-turn, the rest on the right; userData.fan(u, a0, a1): every leaf
+// stands at its own angle between a0 and a1 (u blends from the current turn pose to the fan); userData.reveal(v) gold glow over the written leaves;
+// userData.blank(v) a warm white glow on the blank leaves only ("left empty for words found later"); userData.fill(v) gold script fades onto the blank leaves;
+// userData.angles = current angles; userData.blanks = indices of blank leaves; userData.anchor(i) = Object3D at the middle of leaf i.
+export function leafBook({ w = 1.1, h = 1.5, kinds = null, seed = 88, cover = '#4a1a12' } = {}) {
+  const g = new THREE.Group(); kinds = kinds || ['title', 'text', 'text', 'text', 'blank', 'blank', 'text', 'text', 'text', 'blank', 'blank', 'text', 'text', 'blank', 'blank'];
+  const N = kinds.length;
+  const scriptTex = (sd, col, bg, title = false) => canvasTex(384, 512, (c, W, H) => {
+    if (bg) { c.fillStyle = bg; c.fillRect(0, 0, W, H); const r0 = rng(sd + 3); for (let i = 0; i < 600; i++) { c.fillStyle = `rgba(120,90,40,${r0() * .06})`; c.fillRect(r0() * W, r0() * H, 2 + r0() * 10, 2 + r0() * 10); }
+      c.strokeStyle = 'rgba(150,100,30,.75)'; c.lineWidth = 5; c.strokeRect(22, 22, W - 44, H - 44); c.lineWidth = 2; c.strokeRect(32, 32, W - 64, H - 64); }
+    if (col) { const rr = rng(sd); c.strokeStyle = col; c.fillStyle = col; c.lineCap = 'round';
+      if (title) { c.lineWidth = 8; c.beginPath(); c.ellipse(W / 2, H * .42, W * .3, H * .16, 0, 0, 7); c.stroke(); c.lineWidth = 3; c.beginPath(); c.ellipse(W / 2, H * .42, W * .34, H * .19, 0, 0, 7); c.stroke();
+        for (let x = W * .7; x > W * .3;) { c.lineWidth = 7; const l = 14 + rr() * 30; c.beginPath(); c.moveTo(x, H * .45); c.bezierCurveTo(x - l * .2, H * .45 + 14, x - l * .8, H * .45 + 14, x - l, H * .44); c.stroke(); c.beginPath(); c.moveTo(x - 4, H * .45); c.lineTo(x - 6, H * .36 - rr() * 14); c.stroke(); x -= l * .9; } }
+      else for (let row = 0; row < 10; row++) { const y = 74 + row * 40; for (let x = W - 50; x > 50;) { const k = rr(); c.lineWidth = 3 + rr() * 1.6;
+        if (k < .45) { c.beginPath(); c.moveTo(x, y + 10); c.lineTo(x - 2, y - 8 - rr() * 6); c.stroke(); x -= 8 + rr() * 7; }
+        else if (k < .8) { const l = 16 + rr() * 34; c.beginPath(); c.moveTo(x, y + 6); c.bezierCurveTo(x - l * .2, y + 15, x - l * .8, y + 15, x - l, y + 3); c.stroke(); x -= l * .8; }
+        else { c.beginPath(); c.arc(x - 4, y - 4, 2.6, 0, 7); c.fill(); x -= 8; } } } }
+  });
+  const pageGeo = () => { const geo = new THREE.PlaneGeometry(w, h, 12, 1); const p = geo.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i) + w / 2; p.setX(i, x); p.setZ(i, Math.sin(x / w * Math.PI) * w * .05); } geo.computeVertexNormals(); geo.rotateX(-Math.PI / 2); return geo; };
+  const bm = new THREE.MeshStandardMaterial({ color: cover, roughness: .65 });
+  const boards = new THREE.Mesh(new THREE.BoxGeometry(w * 2 + .1, .05, h + .1), bm); boards.position.y = -.03; g.add(boards);
+  const spine = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, h + .1, 10), bm); spine.rotation.x = Math.PI / 2; spine.position.y = -.01; g.add(spine);
+  const blankT = scriptTex(seed, null, '#f3e8cc'); const glowBlank = canvasTex(64, 64, (c, W, H) => { const gr = c.createRadialGradient(W / 2, H / 2, 2, W / 2, H / 2, W * .7); gr.addColorStop(0, 'rgba(255,250,232,1)'); gr.addColorStop(1, 'rgba(255,236,190,.35)'); c.fillStyle = gr; c.fillRect(0, 0, W, H); });
+  const leaves = [], txtG = [], blkG = [], fillG = [], blanks = [];
+  kinds.forEach((kd, i) => { const piv = new THREE.Group(); g.add(piv); const sd = seed + i * 7;
+    const pm = new THREE.MeshStandardMaterial({ map: kd === 'blank' ? blankT : scriptTex(sd, 'rgba(40,26,12,.9)', '#efe2c0', kd === 'title'), roughness: .85, side: THREE.DoubleSide });
+    const pg = new THREE.Mesh(pageGeo(), pm); piv.add(pg);
+    if (kd === 'blank') { blanks.push(i); const bmG = new THREE.MeshBasicMaterial({ map: glowBlank, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0, side: THREE.DoubleSide, color: new THREE.Color(1, .92, .74) });
+      const bl = new THREE.Mesh(pageGeo(), bmG); bl.position.y = .004; piv.add(bl); blkG.push(bmG);
+      const fm = new THREE.MeshBasicMaterial({ map: scriptTex(sd + 1, '#ffd36a', null), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0, side: THREE.DoubleSide, color: new THREE.Color(1.1, .82, .4) });
+      const fl = new THREE.Mesh(pageGeo(), fm); fl.position.y = .006; piv.add(fl); fillG.push(fm); }
+    else { const gm = new THREE.MeshBasicMaterial({ map: scriptTex(sd, '#ffd36a', null, kd === 'title'), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0, side: THREE.DoubleSide, color: new THREE.Color(1.1, .82, .4) });
+      const gl = new THREE.Mesh(pageGeo(), gm); gl.position.y = .004; piv.add(gl); txtG.push(gm); }
+    const an = new THREE.Object3D(); an.position.set(w * .5, .02, 0); piv.add(an); leaves.push({ piv, an }); });
+  const angles = new Array(N).fill(0); const lift = i => .004 + (N - i) * .0025;   // the stack's thickness: top leaf highest on the right
+  const apply = () => leaves.forEach((l, i) => { const a = angles[i]; l.piv.rotation.z = a; l.piv.position.y = lerp(lift(i), .004 + i * .0025, clamp(a / Math.PI)); });
+  const turnPose = p => kinds.map((_, i) => i < Math.floor(p) ? Math.PI - .02 * (Math.floor(p) - i) / N : i > Math.floor(p) ? .02 * (i - Math.floor(p)) / N : (p % 1) * Math.PI);
+  g.userData.turn = p => { const tp = turnPose(clamp(p, 0, N)); tp.forEach((a, i) => angles[i] = a); apply(); };
+  g.userData.fan = (u, a0 = .25, a1 = Math.PI - .25, base = 0) => { const tp = turnPose(base); for (let i = 0; i < N; i++) { const af = lerp(a1, a0, N > 1 ? i / (N - 1) : .5); angles[i] = lerp(tp[i], af, clamp(u)); } apply(); };
+  g.userData.reveal = v => txtG.forEach(m => m.opacity = clamp(v));
+  g.userData.blank = v => blkG.forEach(m => m.opacity = clamp(v) * .9);
+  g.userData.fill = v => fillG.forEach((m, k) => m.opacity = clamp(v * blkG.length - k));
+  g.userData.angles = angles; g.userData.blanks = blanks; g.userData.anchor = i => leaves[i].an; g.userData.N = N;
+  g.userData.turn(0); return g;
+}
