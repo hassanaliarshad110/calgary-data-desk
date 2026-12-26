@@ -173,6 +173,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · (scheduled, not published yet: 11:00, Metricool 486764550)
 - [ ] 2026-12-25 · On this day in Calgary, 1913: the city eyed four power plants of its own · Facebook: [reel](https://facebook.com/reel/1866348238348384) · Instagram: [reel](https://www.instagram.com/reel/DhYRYfVtg6o/)
 - [ ] 2026-12-24 · On this day in Calgary, 1910: a former MLA gave away land for an athletic ground · Facebook: [reel](https://facebook.com/reel/1818481169377575) · Instagram: [reel](https://www.instagram.com/reel/DhVtgIZCMYk/)
 - [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)

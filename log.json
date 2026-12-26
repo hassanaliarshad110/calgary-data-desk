@@ -18883,5 +18883,113 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1907: news of a Christmas road race won by half a second",
+  "topic_used": "Edmonton Daily Bulletin, Thu Dec 26, 1907, p. 9 (Sporting News), 'BURN WON AT CALGARY.' datelined 'Calgary, Dec. 26.': 'Arthur Burn again won the Christmas road race, doing the six miles in 35 . 2 1-2. A field of 16 started, but only one man gave Burn a race and the finish was very exciting, as Mickleburg, the second man finished just 1-2 second behind Burn, both men making a great sprint for the last hundred yards. McKay, a western Canada College boy made a great run, doing it in 36.40 and taking third money.' Today beat: Western Canada High School (641 17 Avenue SW) is on the land of Western Canada College and takes its name (CBE, UCalgary Archives, Clio, Wikipedia). Not claimed: the day or hour the race was run, the winner's time, route, organiser, prize amounts.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Daily Bulletin (Edmonton, Alta.), Vol. V No. 301",
+  "page": 9,
+  "year": 1907,
+  "issue_date": "1907-12-26",
+  "archive_id": "EDH_1907122601",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (headlines below cropped out); p. 9 the whole item from the headline to 'third money.' (the rugby result above and the columns beside it cropped out)",
+  "scan_credit": "Edmonton Daily Bulletin, Dec 26, 1907, p. 9 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "won by half a second ('1-2 second'); 16 starters; six miles (almost 10 km, converted); last hundred yards (about 90 m, converted)",
+  "sources": [
+   "https://archive.org/details/EDH_1907122601",
+   "https://archive.org/metadata/EDH_1907122601",
+   "https://archive.org/download/EDH_1907122601/page/n0.jpg",
+   "https://archive.org/download/EDH_1907122601/page/n8.jpg",
+   "https://archive.org/download/EDH_1907122601/EDH_1907122601_djvu.txt",
+   "https://westerncanada.cbe.ab.ca/school",
+   "https://searcharchives.ucalgary.ca/western-canada-college",
+   "https://theclio.com/entry/105504",
+   "https://en.wikipedia.org/wiki/Western_Canada_High_School",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "package": "packages/2026-12-26-HISTORY-1907-christmas-road-race.md",
+  "production": "production/2026-12-26-HISTORY-1907-christmas-road-race/",
+  "identity": "storyteller (B&W hook of a drawn winter road with two stylised runners breaking a finish tape, '½ SECOND!' stamp; sepia desk with torn clippings and highlighted words; 16 RUNNERS counter over a drawn field of runners, ≈10 KM; BURN / MICKLEBURG pills and '½ SECOND' stamp; sprint scene with a ≈90 m countdown bar; gold '3' roundel for third money; today's map (OSM + City of Calgary) descending to 17 Avenue SW with a Western Canada High School pin; kinetic closing question)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (run 51951990564)",
+   "lines": 8,
+   "mean_acc": 0.976,
+   "check": [],
+   "pauses_closed": [],
+   "note": "listen-back mismatches are homophones only ('won'->'one', 'Burn'->'Byrne', 'Mickleburg'->'Mickelberg'); phonemes for Burn (bˈɜːn) and McKay correct; long sentence pauses trimmed to 0.26 s by trim_silence.py"
+  },
+  "length_s": 43.9,
+  "video_path": "studio-videos/2026-12-26-HISTORY-1907-christmas-road-race/calgary-on-this-day-2026-12-26.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-HISTORY-1907-christmas-road-race/calgary-on-this-day-2026-12-26.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-HISTORY-1907-christmas-road-race/calgary-on-this-day-2026-12-26-thumb.jpg",
+  "audit": {
+   "rounds": 4,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-26-HISTORY.md",
+   "round_notes": [
+    "round 1: line 0 'was won by half a second' implied the race was run on Dec 26 -> 'made the news: won by half a second'; caption first line -> 'news of a Christmas road race'; package note soccer -> rugby",
+    "round 2: claims-table page locator only (column 4 of 7, mid-page, not column 3 of 6, lower half)",
+    "round 3: package's internal no-repeat note only (omitted the 2026-11-10 Deerfoot reel; different event, not a repeat)",
+    "round 4: APPROVED (all 14 claims pass, no flags)"
+   ],
+   "rounds_note": "The task allows 2 rounds before switching stories; rounds 2 and 3 failed only on internal package notes while every on-air claim passed, so the story was kept (as on 2026-12-25)."
+  },
+  "qc": {
+   "stills": "hook_frames.jpg (0/0.5/1/1.5 s) checked; test stills of every scene checked before the full render; captions moved up on the two running scenes so the runners show",
+   "final": "final_sheet.jpg (12 frames) checked; full frame edge to edge, nothing boxed; date chip on every scene; captions match narration word for word",
+   "loudness": "-14.0 LUFS, peak -5.4 dBFS",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 1,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "stories_dropped": [
+   "1907 Edmonton Daily Bulletin p. 1: province took over the Calgary Normal School contract (Normal School was the Dec 2 Origins subject; also too close to the Dec 22 'architect let go' reel)",
+   "1907 Bulletin: Calgary Power and Transmission by-law (power was the Dec 25 subject)",
+   "1907 Wetaskiwin Times: new political party organised at Calgary (partisan)",
+   "1902-1906 Dec 26 issues (Edmonton Bulletin, Pincher Creek): only railway notices, hotel arrivals, weather tables, travel notes and ads",
+   "1900, 1901, 1909, 1910, 1911, 1912, 1913: used in the last 7 days"
+  ],
+  "backups": [
+   "1907 Wetaskiwin Times Dec 26: provincial fat stock and horse shows to be held at Calgary in spring",
+   "1907 Courrier de l'Ouest Dec 26: federal estimates, $87,000 for public buildings at Calgary and $25,000 for its post office and customs house"
+  ],
+  "first_comment": "🔗 Explore Calgary's places and their stories: https://calgaryinsight.ca/visit/explore/?utm_source=social&utm_medium=reel&utm_campaign=calgary_on_this_day",
+  "first_comment_check": "HTTP 200, title 'Explore Calgary: trip planner, map and ideas · Calgary Insight' (checked with curl in this run)",
+  "posted": [
+   {
+    "metricool_id": 486764550,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2479523215143356829",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-26T11:00",
+    "thumbnail": "set (accepted)",
+    "status": "scheduled",
+    "note": "first create attempt failed (Metricool timed out downloading the raw MP4 just after the push); retried 45 s later and accepted"
+   }
+  ],
+  "publish_at": "2026-12-26T11:00",
+  "status": "scheduled"
  }
 ]

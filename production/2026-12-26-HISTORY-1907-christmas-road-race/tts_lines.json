@@ -1,0 +1,20 @@
+{
+ "v": [
+  "On this day in nineteen oh seven, Calgary's Christmas road race made the news: won by half a second.",
+  "A hundred and nineteen years ago today, the paper said Arthur Burn had won it again.",
+  "Sixteen runners started, on a course of almost ten kilometres.",
+  "Only one man gave Burn a race. Mickleburg finished half a second behind.",
+  "Both men sprinted the last ninety metres or so.",
+  "Third place, and third prize money, went to a Western Canada College boy named McKay.",
+  "That college stood on Seventeenth Avenue. Today, Western Canada High School is on that land, and keeps its name.",
+  "Would you race on Christmas Day? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}
