@@ -48,7 +48,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · The Ogden Shops: How a Railway Shop on the Prairie Built a Corner of Calgary · (scheduled, not published yet: YouTube film 2026-12-16 09:30, Metricool 470221679; Parts 1-4 as Instagram Reel + YouTube Short Dec 16-19 10:00 via the link-up task, Part 3 also on Facebook)
 - [ ] 2026-12-23 · The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue · YouTube: [film](https://www.youtube.com/watch?v=k2edkAHzWdw)
 - [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
-- [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · (YouTube film scheduled 17:30, not published yet)
+- [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · YouTube: [film](https://www.youtube.com/watch?v=lD9TmssHeX8)
 
 ## Calgary Fun Facts
 
@@ -106,7 +106,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-05 · The River Through Calgary Ends Up in Hudson Bay · Instagram: [reel](https://www.instagram.com/reel/Dglkt_ngMtC/) · Facebook: [reel](https://facebook.com/reel/1192308690411788) · YouTube: [Short](https://www.youtube.com/shorts/WFk4T_uQmKQ)
 - [ ] 2026-12-06 · Hockey Fans Gave This Calgary Street a New Name · YouTube: [Short](https://www.youtube.com/shorts/84UCpoEuN5g) · Facebook: [reel](https://facebook.com/reel/1698924431640378) · Instagram: [reel](https://www.instagram.com/reel/DgoJecEBx8_/)
 - [ ] 2026-12-16 · The Slopes Beside Canada Olympic Park Were a Bison Trap Long Before the Ski Jumps · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 2026-12-16 18:30, Metricool 472024599 / 472024622)
-- [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · (scheduled, not published yet: Facebook Reel 2026-12-25 18:30, Metricool 486151047; Instagram Reel 2026-12-25 18:30, Metricool 486151055; YouTube Short deferred, daily cap)
+- [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · Facebook: [reel](https://facebook.com/reel/1861813701533602) · Instagram: [reel](https://www.instagram.com/reel/DhZEe_3yt5C/) · (YouTube Short deferred, daily cap)
+- [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · (scheduled, not published yet: Facebook Reel 2026-12-26 18:30, Metricool 487479967; Instagram Reel + YouTube Short 2026-12-26 18:30, Metricool 487479983)
 
 
 ## Calgary News Explained
@@ -173,7 +174,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · (scheduled, not published yet: 11:00, Metricool 486764550)
+- [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · Facebook: [reel](https://facebook.com/reel/2378712079573841) · Instagram: [reel](https://www.instagram.com/reel/Dha28Hyu8Qc/)
 - [ ] 2026-12-25 · On this day in Calgary, 1913: the city eyed four power plants of its own · Facebook: [reel](https://facebook.com/reel/1866348238348384) · Instagram: [reel](https://www.instagram.com/reel/DhYRYfVtg6o/)
 - [ ] 2026-12-24 · On this day in Calgary, 1910: a former MLA gave away land for an athletic ground · Facebook: [reel](https://facebook.com/reel/1818481169377575) · Instagram: [reel](https://www.instagram.com/reel/DhVtgIZCMYk/)
 - [ ] 2026-12-22 · On this day in Calgary, 1909: City Hall's architect let go before it was finished · Facebook: [reel](https://facebook.com/reel/2253703068824587) · Instagram: [reel](https://www.instagram.com/reel/DhQkAyTwI0E/)

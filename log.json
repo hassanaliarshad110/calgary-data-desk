@@ -18530,8 +18530,11 @@
      "youtube video"
     ],
     "publish_at": "2026-12-25T17:30 America/Edmonton",
-    "status": "scheduled for 17:30 (next run confirms)",
-    "videoThumbnailUrl": true
+    "status": "PUBLISHED (confirmed by 2026-12-26 PM run)",
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=lD9TmssHeX8"
+    }
    }
   ]
  },
@@ -18843,9 +18846,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-25T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-26 PM run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1861813701533602"
+    }
    },
    {
     "metricool_id": 486151055,
@@ -18855,9 +18861,12 @@
      "instagram REEL"
     ],
     "publish_at": "2026-12-25T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-26 PM run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhZEe_3yt5C/"
+    }
    }
   ],
   "youtube_deferred": "Not posted to YouTube: Dec 25 already has 6 YouTube uploads (09:00, 12:30, 15:00, 16:00, 17:30, 19:45), over the PLAYBOOK section 0 max of 4 a day. The Short (same file, title 'Where Does the Elbow River Start? A Lake in Kananaskis | Calgary Fun Facts #shorts', tags and description in the package) can go up any day with room."
@@ -18990,8 +18999,12 @@
     ],
     "publish_at": "2026-12-26T11:00",
     "thumbnail": "set (accepted)",
-    "status": "scheduled",
-    "note": "first create attempt failed (Metricool timed out downloading the raw MP4 just after the push); retried 45 s later and accepted"
+    "status": "PUBLISHED (confirmed by 2026-12-26 PM run)",
+    "note": "first create attempt failed (Metricool timed out downloading the raw MP4 just after the push); retried 45 s later and accepted",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2378712079573841",
+     "instagram": "https://www.instagram.com/reel/Dha28Hyu8Qc/"
+    }
    }
   ],
   "publish_at": "2026-12-26T11:00",
@@ -19217,6 +19230,95 @@
    "https://dd.weather.gc.ca/today/observations/swob-ml/20261226/CYYC/",
    "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=30&format=raw",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Walden Wasn't Part of Calgary Until 2005 (this wasn't Calgary until this century)",
+  "topic_used": "The land south of the city and west of the Bow River (~5,600 acres) was separated from the Municipal District of Foothills No. 31 and annexed to Calgary effective Jan 1, 2005 (MGB 115/04; City dataset row Order In Council 52/2005); rural land with farms and pasture (MGB); Walden lies inside it (Annexed 2005, established 2007); Walden civic census population 0 in 2009, 2,181 in 2014.",
+  "changed_from_calendar": null,
+  "central_figure": "Joined Calgary Jan 1, 2005 (MGB 115/04); Walden 0 residents in 2009 → 2,181 in 2014 (City of Calgary civic census)",
+  "sources": [
+   "https://open.alberta.ca/dataset/ab1960e9-71fc-4484-84e0-1605ce48fddf/resource/757c7a17-afca-4c7f-84ad-d3ece99d0b75/download/mgb-115-04.pdf",
+   "https://data.calgary.ca/resource/g9nd-fuwf.json",
+   "https://data.calgary.ca/Base-Maps/Historic-City-Annexation/xrns-k6ck",
+   "https://www.calgary.ca/planning/annexation.html",
+   "https://en.wikipedia.org/wiki/Walden,_Calgary",
+   "https://www.calgary.ca/content/dam/www/csps/cns/documents/community_social_statistics/walden.pdf",
+   "https://data.calgary.ca/d/surr-xmvs"
+  ],
+  "length_s": 24.6,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-PM/walden-not-calgary.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-PM/walden-not-calgary-thumb.jpg",
+  "package": "packages/2026-12-26-PM-walden-not-calgary.md",
+  "production": "production/2026-12-26-PM/",
+  "identity": "Data Explainer lead + Civic real map (official annexation polygons, 2004 limit before/after) + Storyteller drawn farm plate",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-26-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.97,
+   "lines": 5,
+   "check": 0,
+   "pauses_closed": [
+    0
+   ]
+  },
+  "qc": {
+   "stills": "pass (after fixes: opening camera moved so the caption no longer covers the gold area, clipped 2004 label, long source notes, S2→S3 zoom transition replaced)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loudness_lufs": -14.6
+  },
+  "link": "https://calgaryinsight.ca/communities/walden/ (curl 200 this run; WebFetch refused by a permission timeout)",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 487479967,
+    "uuid": "-6790525362738214383",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6790525362738214383",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-26T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 487479983,
+    "uuid": "6343052299312776760",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6343052299312776760",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-26T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
   ]
  }
 ]
