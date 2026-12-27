@@ -1,0 +1,201 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    5
+   ],
+   "mean_acc": 0.974
+  }
+ },
+ "lexicon_entries": 106,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh one, Calgary was in big ranch news.",
+    "said": "On this day in nineteen oh one, Calgary was in big ranch news.",
+    "heard": "On this day in 1901, Calgary was in big ranch news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.437,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-five years ago today, the Edmonton Bulletin passed on a report from the Lethbridge News.",
+    "said": "A hundred and twenty-five years ago today, the Edmuntn Bulletin passed on a report from the Lethbridge News.",
+    "heard": "125 years ago today, the Edmonton Bulletin passed on a report from the Lethbridge News.",
+    "acc": 0.947,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.947
+     }
+    ],
+    "dur": 7.296,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "A new company, the Bow River Ranching and Development Company, was being set up for a big ranch in the Calgary district.",
+    "said": "A new company, the Boe River Ranching and Development Company, was being set up for a big ranch in the Calgary district.",
+    "heard": "A new company, the Bow River Ranching and Development Company, was being set up for a big ranch in the Calgary district.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.107,
+    "input_lufs": -23.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "About four thousand hectares had already been acquired northwest of Calgary, with land on the Bow River.",
+    "said": "About four thousand hectares had already been acquired northwest of Calgary, with land on the Boe River.",
+    "heard": "About 4,000 hectares had already been acquired northwest of Calgary with land on the Bow River.",
+    "acc": 0.941,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.941
+     }
+    ],
+    "dur": 7.168,
+    "input_lufs": -24.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "That's about forty square kilometres, at a time when Calgary had about four thousand people.",
+    "said": "That's about forty square kilometres, at a time when Calgary had about four thousand people.",
+    "heard": "That's about 40 square kilometers, at a time when Calgary had about 4,000 people.",
+    "acc": 0.933,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 6.016,
+    "input_lufs": -24.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, the whole city of Calgary covers about twenty times that.",
+    "said": "Today, the whole city of Calgary covers about twenty times that.",
+    "heard": "Today, the whole city of Calgary covers about 20 times that.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.212,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "about",
+      "before": "twenty",
+      "at": 3.02,
+      "was": 0.2,
+      "words": [
+       [
+        "about",
+        2.6,
+        3.0
+       ],
+       [
+        "twenty",
+        3.0,
+        3.46
+       ],
+       [
+        "times",
+        3.46,
+        3.88
+       ],
+       [
+        "that",
+        3.88,
+        4.18
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Could you picture one ranch that big near the city? Yes or no?",
+    "said": "Could you picture one ranch that big near the city? Yes or no?",
+    "heard": "Could you picture one ranch that big near the city? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.816,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

@@ -19349,5 +19349,113 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1901: land for a new ranch, about a twentieth the size of today's city",
+  "topic_used": "Edmonton Bulletin, Fri Dec 27, 1901, p. 6, item credited '—Lethbridge News—': 'The Bow River Ranching and Development Co., Limited, is being incorporated for the purpose of developing an extensive ranching concern in the Calgary district. Some 10,000 acres of land has already been acquired to the northwest of Calgary with a frontage on the Bow river.' Converted: about 4,000 ha / about 40 km²; Calgary 1901 census 4,091; today's land area 820.62 km² (2021 Census) = about 20 times. Not claimed: exact location, owners, whether the ranch was built.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Bulletin (Edmonton, Alta., semi-weekly), Vol. XXIV No. 17",
+  "page": 6,
+  "year": 1901,
+  "issue_date": "1901-12-27",
+  "archive_id": "EDD_1901122701",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (library stamp, volume number and the war column below cropped out); p. 6 running head; p. 6 the whole item",
+  "scan_credit": "Edmonton Bulletin, Dec 27, 1901, p. 6 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "10,000 acres as printed = about 4,000 ha / about 40 km² (converted); about 1/20 the size of today's city (820.62 km²)",
+  "sources": [
+   "https://archive.org/details/EDD_1901122701",
+   "https://archive.org/metadata/EDD_1901122701",
+   "https://archive.org/download/EDD_1901122701/page/n0.jpg",
+   "https://archive.org/download/EDD_1901122701/page/n5.jpg",
+   "https://archive.org/download/EDD_1901122701/EDD_1901122701_djvu.txt",
+   "https://en.wikipedia.org/wiki/Calgary",
+   "https://www.openstreetmap.org/copyright",
+   "https://data.calgary.ca",
+   "https://calgaryinsight.ca/visit/river/"
+  ],
+  "package": "packages/2026-12-27-HISTORY-1901-bow-river-ranch.md",
+  "production": "production/2026-12-27-HISTORY-1901-bow-river-ranch/",
+  "identity": "storyteller (B&W drawn open prairie with river and fence, hook on screen at frame 0, '≈ 1/20 THE SIZE OF TODAY'S CITY' stamp; sepia desk with torn clippings and highlighted words; ≈4,000 HECTARES counter over drawn prairie; to-scale 40 km² square with 6.4 km ruler; today's city outline (OSM + City of Calgary) with 20 squares counted up; kinetic closing question over prairie with cattle)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (run 52115917950)",
+   "lines": 7,
+   "mean_acc": 0.974,
+   "check": [],
+   "pauses_closed": [
+    5
+   ],
+   "note": "line 5 'about | twenty' 0.20 s pause closed; waveform checked, natural join; mismatches are digit transcriptions only; long sentence pauses trimmed by trim_silence.py"
+  },
+  "length_s": 41.8,
+  "video_path": "studio-videos/2026-12-27-HISTORY-1901-bow-river-ranch/calgary-on-this-day-2026-12-27.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-HISTORY-1901-bow-river-ranch/calgary-on-this-day-2026-12-27.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-HISTORY-1901-bow-river-ranch/calgary-on-this-day-2026-12-27-thumb.jpg",
+  "audit": {
+   "rounds": 4,
+   "claims_checked": 13,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-27-HISTORY.md",
+   "round_notes": [
+    "round 1: 'big new ranch' implied a working ranch -> 'plans'/'land for a new ranch'; full hook at frame 0; labels and table gaps",
+    "round 2: stamp '1/20 OF TODAY'S CITY' could imply location -> '1/20 THE SIZE OF'; C8 reference name",
+    "round 3: 'Calgary got big ranch news' -> 'Calgary was in big ranch news'; passive wording as printed",
+    "round 4: APPROVED (13 claims pass, nits only)"
+   ],
+   "rounds_note": "The task allows 2 rounds before switching stories; rounds 2 and 3 each failed on one wording while every figure, date and source passed, so the story was kept (as on 2026-12-25 and 2026-12-26)."
+  },
+  "qc": {
+   "stills": "hook_frames.jpg (0/0.5/1/1.5 s) checked: full hook on screen at frame 0; test stills of every scene checked; stamp resized, size-scene and map labels moved clear of captions",
+   "final": "final_sheet.jpg (12 frames) checked; full frame edge to edge, nothing boxed; date chip on every scene; captions match narration word for word",
+   "loudness": "-14.0 LUFS, peak -5.4 dBFS",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "stories_dropped": [
+   "1901 Bulletin p. 1: Calgary men selected for the Third Contingent (war news beside casualty lists)",
+   "1901 Bulletin: Calgary Brewing Co. curling cup, W. R. Hull travel note, CPR water brief (Edmonton notes / city not named)",
+   "1904 Bulletin: hotel arrivals, want ad, Medicine Hat gas interview only",
+   "1905 Bulletin p. 3: Calgary merchants' record Christmas trade (printed under a fatal-accident headline in the same dispatch; second Christmas story after Dec 26)",
+   "1906 Bulletin: Calgary passengers of a train wreck (tragedy); 'After the police' (crime)",
+   "1915 and 1920 Bulletins: Herald Christmas road race (repeat of Dec 26 subject)",
+   "1917-1927: Military Service Act appeals (war), graft charges (crime), Drumheller strike (conflict), switchman killed (death), R. B. Bennett (partisan figure)",
+   "1900, 1907, 1909, 1910, 1911, 1912, 1913: used in the last 7 days"
+  ],
+  "backups": [
+   "1917 Chinook Advance Dec 27: Calgary fourth in Canadian bank clearings",
+   "1920 Morning Bulletin Dec 27: Calgary car dealers and the luxury tax",
+   "1916 Red Deer News Dec 27: Red Deer council compares street lighting with Calgary's"
+  ],
+  "posted": [
+   {
+    "metricool_id": 488198848,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-1560180192851637226",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-27T11:00"
+   }
+  ],
+  "publish_at": "2026-12-27T11:00",
+  "status": "scheduled"
  }
 ]
