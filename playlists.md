@@ -49,7 +49,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-23 · The Town of Forest Lawn: How Lots on the Prairie Became a Town, Then Calgary's International Avenue · YouTube: [film](https://www.youtube.com/watch?v=k2edkAHzWdw)
 - [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
 - [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · YouTube: [film](https://www.youtube.com/watch?v=lD9TmssHeX8)
-- [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · (scheduled, not published yet: Facebook Reel 12:30, Metricool 488508022; Instagram Reel + YouTube Short 12:30, Metricool 488508057; YouTube film 17:30, Metricool 488508095)
+- [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · YouTube: [Short](https://www.youtube.com/shorts/p7Og66JWGuM) / film (scheduled 17:30, Metricool 488508095, not confirmed yet) · Instagram: [reel](https://www.instagram.com/reel/Dhdk_Wlh4YB/) · Facebook: [reel](https://facebook.com/reel/4780112288913400)
 
 ## Calgary Fun Facts
 
@@ -109,6 +109,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · The Slopes Beside Canada Olympic Park Were a Bison Trap Long Before the Ski Jumps · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 2026-12-16 18:30, Metricool 472024599 / 472024622)
 - [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · Facebook: [reel](https://facebook.com/reel/1861813701533602) · Instagram: [reel](https://www.instagram.com/reel/DhZEe_3yt5C/) · (YouTube Short deferred, daily cap)
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
+- [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · (scheduled, not published yet: Facebook Reel 18:30, Metricool 489017208; Instagram Reel + YouTube Short 18:30, Metricool 489017221)
 
 
 ## Calgary News Explained

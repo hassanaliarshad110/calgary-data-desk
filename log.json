@@ -19619,10 +19619,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-27T12:30 America/Edmonton",
-    "status": "scheduled for 12:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-27 PM run)",
     "videoThumbnailUrl": true,
     "firstCommentText": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4780112288913400"
+    }
    },
    {
     "metricool_id": 488508057,
@@ -19633,10 +19636,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-27T12:30 America/Edmonton",
-    "status": "scheduled for 12:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-27 PM run)",
     "videoThumbnailUrl": true,
     "firstCommentText": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhdk_Wlh4YB/",
+     "youtube": "https://www.youtube.com/shorts/p7Og66JWGuM"
+    }
    },
    {
     "metricool_id": 488508095,
@@ -19771,6 +19778,95 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Riley Park Calgary Was a Family's Homestead (this Calgary park was a family's homestead)",
+  "topic_used": "Riley Park (Hillhurst) was once part of the 146,000 ha Cochrane Ranch; in 1888 Thomas and Georgina Riley and their family of 10 children homesteaded the land; in 1909, following Thomas' death, their land was left to The City of Calgary; the Senator Patrick Burns Memorial Rock Garden on the park's northern hillside was constructed in the 1950s with more than 20,000 pieces of flagstone from the senator's demolished mansion (City of Calgary Riley Park page).",
+  "changed_from_calendar": "Angle kept, wording changed: no source read says the land was a 'hay field' before it was a park (only a garbled 1917 Parks report line about hay cut in the park after it became one), so the video says 'homestead' as the City page does; added the City page's rock-garden flagstone fact as the second twist.",
+  "central_figure": "Homesteaded 1888, left to the City 1909; rock garden: more than 20,000 flagstones from Senator Patrick Burns's demolished mansion (City of Calgary)",
+  "sources": [
+   "https://www.calgary.ca/parks/riley-park.html",
+   "https://en.wikipedia.org/wiki/Riley_Park",
+   "https://data.calgary.ca/resource/kami-qbfh.json",
+   "https://data.calgary.ca/d/surr-xmvs",
+   "https://data.calgary.ca/resource/4dx8-rtm5.json"
+  ],
+  "length_s": 22.0,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-PM/riley-park-homestead.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-PM/riley-park-homestead-thumb.jpg",
+  "package": "packages/2026-12-27-PM-riley-park-homestead.md",
+  "production": "production/2026-12-27-PM/",
+  "identity": "Data Explainer lead + Civic real street map (City Parks Sites polygons, Street Centreline) + Storyteller drawn plates (ranch, homestead, mansion breaking into flagstones)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-27-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 6,
+   "check": 0,
+   "pauses_closed": [
+    1,
+    2,
+    4
+   ]
+  },
+  "qc": {
+   "stills": "pass (after fixes: hook map zoomed in, rock-garden camera and label moved clear of the caption, 'built in the 1950s' raised to 48 px, closer's dimmed park box removed)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loudness_lufs": -14.5
+  },
+  "link": "https://calgaryinsight.ca/communities/hillhurst/ (curl 200, title 'Hillhurst, Calgary: population, 311 requests and crime | Calgary Insight'; WebFetch refused by a permission timeout, as on Dec 24-26)",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 489017208,
+    "uuid": "-4497993646377450390",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4497993646377450390",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-27T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 489017221,
+    "uuid": "5715080463216626697",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5715080463216626697",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-27T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
   ]
  }
 ]
