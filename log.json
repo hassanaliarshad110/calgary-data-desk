@@ -19651,5 +19651,99 @@
     "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-youtube.mp4"
    }
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "Calgary Flames Beat Canucks 2-1: Both Goals From Defencemen | Calgary Right Now",
+  "topic": "Last night's Calgary sport result: Flames 2, Canucks 1, Sat Dec 26, 2026 (Boxing Day) at the Scotiabank Saddledome; both Calgary goals by defencemen: Simon Nemec (power play, 16:22 of the 2nd, tied 1-1) and Jake Middleton (13:35 of the 3rd, 6:25 left, the winner); ended a five-game losing streak (0-3-2); Dustin Wolf 23 saves; next: Sharks at the Saddledome, Tue Dec 29, 7 p.m. ABT.",
+  "hook": "The Flames won last night. Here's the catch. (on screen: FLAMES WON. HERE'S THE CATCH. + gold 2–1 + chips FLAMES 2 · CANUCKS 1 / LAST NIGHT · SAT DEC 26)",
+  "why_this_story": "Kind 2 (last RIGHTNOW Dec 26 was kind 3). First Flames home game after a six-game road trip, on Boxing Day night; ended a five-game skid; the twist (both goals from defencemen) passes the hook test. No game-result topic in the last 14 days (Dec 25 was the World Juniors captain). No MOMENT today; not weather.",
+  "candidates_considered": [
+   "today's weather (no official reading reachable this run; 10:41 MOMENT watch: nothing rare)",
+   "Canada's World Juniors games (follow-up to the Dec 25 RIGHTNOW, within 14 days)"
+  ],
+  "dropped": [],
+  "central_figure": "Flames 2, Canucks 1; both goals by defencemen Nemec and Middleton (NHL.com recap, CalgaryFlames.com, Dec 27, 2026)",
+  "sources": [
+   "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026",
+   "https://www.nhl.com/flames/news/flames-get-offence-from-defence-in-boxing-day-win",
+   "https://sports.yahoo.com/nhl/articles/canucks-fight-until-end-fall-055548255.html",
+   "https://thebayareabrief.com/articles/flames-2-1-canucks-jake-middleton-third-period-ends-five-game-skid-dec-26-2026",
+   "https://flamesnation.ca/news/calgary-flames-beat-vancouver-canucks-2-1-boxing-day-recap-dec-26-2026",
+   "https://calgaryinsight.ca/?view=citynews"
+  ],
+  "facebook_topic_test": "n/a: Calgary Right Now never goes to Facebook (section 12).",
+  "pre_post_recheck": "No same-day figures (final score and fixed game facts); round 1 auditor re-read every source about 20 minutes before scheduling.",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 12,
+   "verdict": "APPROVED (round 1)",
+   "report": "audits/2026-12-27-RIGHTNOW.md",
+   "round1": "audits/2026-12-27-RIGHTNOW-round1.md (APPROVED 12/12; optional note 'Here's the twist' not taken: 'Here's the catch' is the section 12 hook example; note on the citynews page being client-rendered recorded)"
+  },
+  "length_s": 26.0,
+  "video_path": "studio-videos/2026-12-27-RIGHTNOW-flames-defence-goals/flames-defence-goals.mp4",
+  "thumbnail": "studio-videos/2026-12-27-RIGHTNOW-flames-defence-goals/flames-defence-goals-thumb.jpg",
+  "identity": "data-explainer lead (2–1 slam, kinetic hook, flip score cards, score flips, stamp, game card) + drawn rink with two puck paths from the blue line (illustrative); no logos, jerseys or player images",
+  "narration": {
+   "voice": "af_heart",
+   "lane": "studio-probe",
+   "asr_mean_acc": 0.986,
+   "check_lines": [
+    1
+   ],
+   "check_note": "line 1 only differs by ASR formatting ('two to one' written as '2-1', 'Saddle Dome'); heard text read and accepted",
+   "pauses_closed": [],
+   "lines_used_match": true,
+   "lexicon_added": [
+    "Nemec",
+    "defencemen",
+    "defenceman"
+   ],
+   "note": "v1 listen-back heard 'defensive men' on all three speeds; added defencemen/defenceman to the voice list and re-voiced (v2 heard 'defencemen'); Nemec heard 'Nemitz'/'Nemets' (NEM-ets as intended)"
+  },
+  "qc": {
+   "stills": "draft_sheet.jpg, rink_check.jpg (rink headline moved above the caption band), hook_sheet.jpg (0/0.5/1/1.5 s from the MP4)",
+   "final": "final_sheet.jpg",
+   "lufs": -14.5,
+   "size_mb": 5.8,
+   "scores": {
+    "hook": 2,
+    "text": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 2,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "instagram_type": "REEL (Sunday: showReelOnFeed true, not a trial reel)",
+  "first_comment_note": "calgaryinsight.ca/news/<id>/ article pages returned 404 on Dec 27, 2026 (even the Dec 10 page linked on Dec 25); used /?view=citynews (200), the 0b.5 fallback",
+  "posted": [
+   {
+    "metricool_id": 488859242,
+    "uuid": "-8142723655497072177",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-8142723655497072177",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "REEL (Sunday)",
+    "publish_at": "2026-12-27T19:45",
+    "status": "scheduled",
+    "thumbnail": "videoThumbnailUrl accepted",
+    "first_comment": "set",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-RIGHTNOW-flames-defence-goals/flames-defence-goals.mp4"
+   }
+  ],
+  "youtube_cap_check": "YouTube Dec 26 19:45 to Dec 28 19:45: Dec 26 19:45, Dec 27 12:30 and 17:30, Dec 28 12:00 and 16:00 = 5; this makes 6 (8 max). Dec 27 YouTube uploads: 12:30, 17:30, this = 3 (4 a day max).",
+  "spacing": "other Calgary Insight posts today: 11:00, 12:30, 17:30; 19:45 is 135 min after the last",
+  "status": "scheduled"
  }
 ]
