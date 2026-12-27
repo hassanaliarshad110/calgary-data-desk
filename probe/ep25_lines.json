@@ -1,0 +1,182 @@
+{
+ "kokoro": [
+  {
+   "id": "bs1",
+   "text": "मेरी ब्रेक नहीं लग रही!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q0",
+   "text": "बाजी! मेरा केप!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k0",
+   "text": "श्श्श! सुनो... बासिम चिल्ला रहा है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "bs2",
+   "text": "चप्पल से रोक रहा हूँ... रुक ही नहीं रही!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "मामाऽऽ... वो मेरा स्कूल प्रोजेक्ट का कपड़ा हैऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "k2",
+   "text": "उफ़! ये ले, मेरा दुपट्टा!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q1",
+   "text": "बासिम! मैं आ रहा हूँ!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "ये दुपट्टा तो उल्टा उड़ता है!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "bs3",
+   "text": "आगे बस है!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "पकड़ लिया!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "bs4",
+   "text": "हाँ... एक सुनहरा हीरो आया और साइकिल रोक दी!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "bs5",
+   "text": "अब रोज़ चेक करूँगा!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k3",
+   "text": "मामाऽऽ... मेरा प्रोजेक्ट गीला हो गयाऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "ck",
+   "text": "मामा! कुकर फटने वाला है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "am1",
+   "text": "باسم! نیچے بڑی سڑک ہے!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "og1",
+   "text": "रुको! सब गाड़ियाँ रुको!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb1",
+   "text": "یہ تو باسم ہے! میں جاتا ہوں!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "a2",
+   "text": "پہلے بتاؤ، یہ لال کپڑا کس کا ہے؟",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "a3",
+   "text": "اچھا اچھا، مت رو! پہلے اسے دھو دیتی ہوں!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "og2",
+   "text": "बस रोको! रोको!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb2",
+   "text": "باسم! تم ٹھیک ہو؟",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "am2",
+   "text": "بریک کا تار ٹوٹا ہوا ہے! ابھی ٹھیک کرتا ہوں۔",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-5%",
+   "pitch": "-15Hz"
+  },
+  {
+   "id": "og3",
+   "text": "साइकिल चलाने से पहले ब्रेक चेक करो!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-5%",
+   "pitch": "-20Hz"
+  },
+  {
+   "id": "bb3",
+   "text": "باسم کہہ رہا ہے، لال کپڑے والا ہیرو آیا تھا!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "a6",
+   "text": "لال کپڑے والا؟ یہ والا لال کپڑا؟",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، سائیکل چلانے سے پہلے بریک ضرور چیک کرو! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
