@@ -19745,5 +19745,32 @@
   "youtube_cap_check": "YouTube Dec 26 19:45 to Dec 28 19:45: Dec 26 19:45, Dec 27 12:30 and 17:30, Dec 28 12:00 and 16:00 = 5; this makes 6 (8 max). Dec 27 YouTube uploads: 12:30, 17:30, this = 3 (4 a day max).",
   "spacing": "other Calgary Insight posts today: 11:00, 12:30, 17:30; 19:45 is 135 min after the last",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 27 (16:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-27 16:41 Calgary (22:41 UTC); data fetched via studio-probe 5d9e066 (tts.py restored 34ff2bb)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z-22Z Dec 27): high 4.5 C (max_air_temp_pst1hr 20Z and 22Z), low -7.8 C (min_air_temp_pst1hr 08Z); 4.5 C at 22Z. Dec 27 thresholds (1926-2025, from 10:41 check): top-5 high >= 11.1, bottom-5 low <= -30.6: none met.",
+   "chinook": "24 h rise -9.5 (min_air_temp_pst1hr 05Z) to 4.5 (22Z) = 14.0 C, below 15 C; westerly winds with gusts only to 27 kt (50 km/h)",
+   "gust": "METAR max G27KT (50 km/h) at 16Z: below 80 km/h",
+   "snow": "none (METAR no precipitation)",
+   "alerts": "api.weather.gc.ca Calgary bbox: 0 features; citypage ab-52 warnings: []",
+   "traffic": "8 incidents in open data since 07Z (local midnight); last 365 days: max 111, p99 55, median 21.5: not rare",
+   "news": "WebSearch 16:50: no Calgary record, closure, outage or AQHI story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds; no watching item; 19:41 check looks again (chinook rise 14.0 C is close: re-test the 24 h rise and top-5 high)",
+  "evidence": "production/2026-12-27-MOMENT-watch/check-1641/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261227/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
