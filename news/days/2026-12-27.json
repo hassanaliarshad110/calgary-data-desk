@@ -58,7 +58,18 @@
    "id": "2026-12-27-second-marda-loop-barber-shop-set-on-fire-in-three-days-as-police-inve",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 300
+   "words": 300,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/KAMAZ_fire_truck_-_Moscow.jpg/1280px-KAMAZ_fire_truck_-_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:KAMAZ_fire_truck_-_Moscow.jpg",
+    "credit": "Юрий Д.К.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "KAMAZ fire truck - Moscow",
+    "query": "fire truck",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "fire truck"
   },
   {
    "title": "Calgary Transit fares rise Jan. 1, with a longer two-hour transfer window",
@@ -144,7 +155,18 @@
    "id": "2026-12-27-calgary-transit-fares-rise-jan-1-with-a-longer-two-hour-transfer-windo",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 344
+   "words": 344,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Calgary_CTrain_Mural_in_Sunalta.jpg/1280px-Calgary_CTrain_Mural_in_Sunalta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_CTrain_Mural_in_Sunalta.jpg",
+    "credit": "CnekYT",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Calgary CTrain Mural in Sunalta",
+    "query": "Calgary CTrain",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary CTrain"
   },
   {
    "title": "Mayor Farkas calls 2027 a year of execution after a year of water repairs and a 12.86 per cent tax rise",
@@ -208,7 +230,8 @@
    "id": "2026-12-27-mayor-farkas-calls-2027-a-year-of-execution-after-a-year-of-water-repa",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 420
+   "words": 420,
+   "image_tried": "Calgary Municipal Building"
   },
   {
    "title": "Alberta sets rules for treating oilsands tailings water, but approves no release",
@@ -259,7 +282,8 @@
    "id": "2026-12-27-alberta-sets-rules-for-treating-oilsands-tailings-water-but-approves-n",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 283
+   "words": 283,
+   "image_tried": "Athabasca River"
   },
   {
    "title": "Flames beat Canucks 2-1 on Boxing Day to end a five-game losing streak",
@@ -328,7 +352,18 @@
    "id": "2026-12-27-flames-beat-canucks-2-1-on-boxing-day-to-end-a-five-game-losing-streak",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 215
+   "words": 215,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Scotiabank_Saddledome%2C_southeast_view_20240819_1.jpg/1280px-Scotiabank_Saddledome%2C_southeast_view_20240819_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Scotiabank_Saddledome,_southeast_view_20240819_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Scotiabank Saddledome, southeast view 20240819 1",
+    "query": "Scotiabank Saddledome",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Scotiabank Saddledome"
   },
   {
    "title": "Canada opens the world junior championship with a 7-3 win over Switzerland in Edmonton",
@@ -396,7 +431,8 @@
    "id": "2026-12-27-canada-opens-the-world-junior-championship-with-a-7-3-win-over-switzer",
    "date": "2026-12-27",
    "published_at": "2026-12-27T23:42:41Z",
-   "words": 185
+   "words": 185,
+   "image_tried": "Rogers Place Edmonton"
   }
  ]
 }
