@@ -1,0 +1,149 @@
+{
+ "rule": "voice - (music+SFX) in 300-3400 Hz >= 10 dB; no SFX under any line; no noise beds",
+ "lines": {
+  "bs1": {
+   "voice_minus_bed_dB": 16.7,
+   "bed_hiss_4_10k_dBFS": -64.4
+  },
+  "m6": {
+   "voice_minus_bed_dB": 31.8,
+   "bed_hiss_4_10k_dBFS": -102.9
+  },
+  "q0": {
+   "voice_minus_bed_dB": 27.7,
+   "bed_hiss_4_10k_dBFS": -61.5
+  },
+  "k0": {
+   "voice_minus_bed_dB": 21.7,
+   "bed_hiss_4_10k_dBFS": -78.2
+  },
+  "am1": {
+   "voice_minus_bed_dB": 19.1,
+   "bed_hiss_4_10k_dBFS": -77.0
+  },
+  "bs2": {
+   "voice_minus_bed_dB": 20.5,
+   "bed_hiss_4_10k_dBFS": -77.9
+  },
+  "og1": {
+   "voice_minus_bed_dB": 20.3,
+   "bed_hiss_4_10k_dBFS": -78.3
+  },
+  "bb1": {
+   "voice_minus_bed_dB": 19.8,
+   "bed_hiss_4_10k_dBFS": -77.8
+  },
+  "qs": {
+   "voice_minus_bed_dB": 21.4,
+   "bed_hiss_4_10k_dBFS": -77.5
+  },
+  "pf": {
+   "voice_minus_bed_dB": 17.2,
+   "bed_hiss_4_10k_dBFS": -77.8
+  },
+  "a2": {
+   "voice_minus_bed_dB": 22.3,
+   "bed_hiss_4_10k_dBFS": -79.5
+  },
+  "k1": {
+   "voice_minus_bed_dB": 14.2,
+   "bed_hiss_4_10k_dBFS": -70.0
+  },
+  "a3": {
+   "voice_minus_bed_dB": 93.9,
+   "bed_hiss_4_10k_dBFS": -120.0
+  },
+  "k2": {
+   "voice_minus_bed_dB": 14.4,
+   "bed_hiss_4_10k_dBFS": -60.2
+  },
+  "jj": {
+   "voice_minus_bed_dB": 95.3,
+   "bed_hiss_4_10k_dBFS": -120.0
+  },
+  "n2": {
+   "voice_minus_bed_dB": 16.3,
+   "bed_hiss_4_10k_dBFS": -75.8
+  },
+  "qp": {
+   "voice_minus_bed_dB": 23.9,
+   "bed_hiss_4_10k_dBFS": -65.2
+  },
+  "q1": {
+   "voice_minus_bed_dB": 21.4,
+   "bed_hiss_4_10k_dBFS": -78.9
+  },
+  "q2": {
+   "voice_minus_bed_dB": 20.0,
+   "bed_hiss_4_10k_dBFS": -60.5
+  },
+  "bs3": {
+   "voice_minus_bed_dB": 20.3,
+   "bed_hiss_4_10k_dBFS": -77.8
+  },
+  "og2": {
+   "voice_minus_bed_dB": 19.1,
+   "bed_hiss_4_10k_dBFS": -77.8
+  },
+  "q3": {
+   "voice_minus_bed_dB": 25.3,
+   "bed_hiss_4_10k_dBFS": -62.8
+  },
+  "bb2": {
+   "voice_minus_bed_dB": 31.9,
+   "bed_hiss_4_10k_dBFS": -92.5
+  },
+  "bs4": {
+   "voice_minus_bed_dB": 34.6,
+   "bed_hiss_4_10k_dBFS": -92.6
+  },
+  "am2": {
+   "voice_minus_bed_dB": 23.7,
+   "bed_hiss_4_10k_dBFS": -83.8
+  },
+  "og3": {
+   "voice_minus_bed_dB": 32.9,
+   "bed_hiss_4_10k_dBFS": -91.4
+  },
+  "bs5": {
+   "voice_minus_bed_dB": 20.0,
+   "bed_hiss_4_10k_dBFS": -65.2
+  },
+  "a5": {
+   "voice_minus_bed_dB": 18.1,
+   "bed_hiss_4_10k_dBFS": -77.9
+  },
+  "kn": {
+   "voice_minus_bed_dB": 20.4,
+   "bed_hiss_4_10k_dBFS": -75.9
+  },
+  "bb3": {
+   "voice_minus_bed_dB": 19.1,
+   "bed_hiss_4_10k_dBFS": -77.9
+  },
+  "a6": {
+   "voice_minus_bed_dB": 36.6,
+   "bed_hiss_4_10k_dBFS": -104.2
+  },
+  "q6": {
+   "voice_minus_bed_dB": 20.7,
+   "bed_hiss_4_10k_dBFS": -78.1
+  },
+  "k3": {
+   "voice_minus_bed_dB": 14.0,
+   "bed_hiss_4_10k_dBFS": -70.3
+  },
+  "ck": {
+   "voice_minus_bed_dB": 16.2,
+   "bed_hiss_4_10k_dBFS": -63.4
+  },
+  "n3": {
+   "voice_minus_bed_dB": 15.9,
+   "bed_hiss_4_10k_dBFS": -76.4
+  }
+ },
+ "loudness": {
+  "I": -14.1,
+  "TP": -1.2
+ }
+}

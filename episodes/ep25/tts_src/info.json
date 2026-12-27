@@ -1,0 +1,136 @@
+{
+ "kokoro": {
+  "bs1": {
+   "dur": 1.877,
+   "ph": "mˌeːɾi bɾˈeːk nˈʌhĩ lˈʌɡ ɾˌəhi!"
+  },
+  "q0": {
+   "dur": 1.173,
+   "ph": "bˈaːɟi! mˌeːɾaː kˈeːp!"
+  },
+  "k0": {
+   "dur": 2.389,
+   "ph": "ʃʃʃˈʌ! sˈʊnoː... bˈaːsɪm cˈɪllaː ɾˌəhaː hɛː!"
+  },
+  "bs2": {
+   "dur": 2.923,
+   "ph": "cˈʌpːəl seː ɾˈoːk ɾˌəhaː hũ... ɾˈʊk hˈi nˈʌhĩ ɾˌəhi!"
+  },
+  "k1": {
+   "dur": 2.837,
+   "ph": "maːmˈaːː... ʋoː mˌeːɾaː skˈuːl pɾoːɟˈeːkʈ kaː kˈʌpr.ˌaː hˈɛːː..."
+  },
+  "k2": {
+   "dur": 1.792,
+   "ph": "ˈʊf! jeː lˈeː, mˌeːɾaː dʊpˈʌʈʈaː!"
+  },
+  "q1": {
+   "dur": 1.387,
+   "ph": "bˈaːsɪm! mɛ̃ ˈaː ɾˌəhaː hũ!"
+  },
+  "q2": {
+   "dur": 1.941,
+   "ph": "jeː dʊpˈʌʈʈaː tˈoː ˈʊlʈaː ˈʊr.tˌaː hɛː!"
+  },
+  "bs3": {
+   "dur": 0.981,
+   "ph": "ˈaːɡeː bˈʌs hɛː!"
+  },
+  "q3": {
+   "dur": 0.853,
+   "ph": "pˈʌkər. lˈɪjaː!"
+  },
+  "bs4": {
+   "dur": 3.136,
+   "ph": "hˈã... ˈeːk sˈʊnəhˌəɾaː hˈiːɾoː ˈaːjaː ɔːɾ sˈaːɪkˌɪl ɾˈoːk dˈi!"
+  },
+  "bs5": {
+   "dur": 1.643,
+   "ph": "ˈʌb ɾˈoːz cˈeːk kəɾˈũnɡaː!"
+  },
+  "k3": {
+   "dur": 2.389,
+   "ph": "maːmˈaːː... mˌeːɾaː pɾoːɟˈeːkʈ ɡˈiːlaː hoː ɡəjˈaːː..."
+  },
+  "ck": {
+   "dur": 1.941,
+   "ph": "mˈaːmaː! kˈʊkəɾ pʰˈʌʈnˌeː ʋˈaːlaː hɛː!"
+  }
+ },
+ "edge": {
+  "am1": "ok0",
+  "og1": "ok0",
+  "bb1": "ok0",
+  "a2": "ok0",
+  "a3": "ok0",
+  "og2": "ok1",
+  "bb2": "ok0",
+  "am2": "ok0",
+  "og3": "ok2",
+  "bb3": "ok0",
+  "a6": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "am1": {
+   "en": "Basim? It's a big island down there.",
+   "ur": "باسم میچے بڑی سوک ہے",
+   "hi": "बास्म नीचे बड़ी सवग है"
+  },
+  "og1": {
+   "en": "Ruko, sub-garia Ruko.",
+   "ur": "رکو! سب گاریا رکو!",
+   "hi": "रुको, सब गार्या रुको"
+  },
+  "bb1": {
+   "en": "This is Basim. I am leaving.",
+   "ur": "یہ تو باسم ہے میں جاتا ہوں",
+   "hi": "ये तो बास्स्म है. मैं जाता हूँ।"
+  },
+  "a2": {
+   "en": "First tell me, whose red dress is this?",
+   "ur": "پہلے بتاو یہ لال کپلا کس کا ہے",
+   "hi": "पहले बताव ये लाल कप्ला किसका है?"
+  },
+  "a3": {
+   "en": "Achcha achcha matru. Pehle isse dho deti ho.",
+   "ur": "اچھا اچھا مطرو پہلے اسے دھو دیتی ہو",
+   "hi": "अच्छा अच्छा मत्रू, पहले इसे द्हो देती हो."
+  },
+  "og2": {
+   "en": "bus loco? loco?",
+   "ur": "بس روکو روکو",
+   "hi": "बस लोखो लोखो"
+  },
+  "bb2": {
+   "en": "Basim, you are fine.",
+   "ur": "باسم تم ٹھیک ہو",
+   "hi": "बासिम, तुम खीख हो."
+  },
+  "am2": {
+   "en": "Brake is broken. I will fix it now.",
+   "ur": "بریگ کا تار ٹوٹا ہوا ہے ابھی ٹھیک کرتا ہوں",
+   "hi": "ब्रेग का तार तूटा हूँआ है, अभी त्हीक करता हूँ"
+  },
+  "og3": {
+   "en": "Before riding the cycle, check the brake.",
+   "ur": "سائیکل چلانے سے پہلے بریک چیک کرو.",
+   "hi": "शाएकिल चलाने से पहले ब्रेक चेख करो."
+  },
+  "bb3": {
+   "en": "Basim is known as the hero of the red dress.",
+   "ur": "باسم کہہ رہا ہے لال کپلے والا ہیرو آیا تھا",
+   "hi": "बासिम कह रहा है लाल कपले वाला हीरो आया था"
+  },
+  "a6": {
+   "en": "Lal Kaplewala. Yewala Lal Kapra.",
+   "ur": "لال کپلے والا یہ والا لال کپلہ",
+   "hi": "लाल कप्लेवाला ये वाला लाल कप्रा"
+  },
+  "n3": {
+   "en": "Do check the brake before riding the children's cycle. If you like the video, then like and subscribe.",
+   "ur": "بچوں سائیکل چلانے سے پہلے بریک ضرور چکھ کرو. ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو.",
+   "hi": "बच्छो साइकल चलाने से पहले ब्रेक ज़ोर चेख करो. वीडियो अच्छी लगी तो लाएक और सबस्क्राइब करो."
+  }
+ }
+}

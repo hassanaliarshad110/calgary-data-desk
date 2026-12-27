@@ -1,0 +1,332 @@
+{
+ "scenes": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "dur": 5.461
+  },
+  {
+   "id": "why",
+   "start": 5.461,
+   "dur": 14.458
+  },
+  {
+   "id": "gag",
+   "start": 19.918,
+   "dur": 16.493
+  },
+  {
+   "id": "power",
+   "start": 36.411,
+   "dur": 7.827
+  },
+  {
+   "id": "rescue",
+   "start": 44.238,
+   "dur": 24.883
+  },
+  {
+   "id": "after",
+   "start": 69.121,
+   "dur": 16.034
+  },
+  {
+   "id": "secret",
+   "start": 85.155,
+   "dur": 16.285
+  },
+  {
+   "id": "cliff",
+   "start": 101.439,
+   "dur": 3.678
+  },
+  {
+   "id": "endcard",
+   "start": 105.117,
+   "dur": 14.087
+  }
+ ],
+ "lines": {
+  "bs1": {
+   "scene": "cold",
+   "s": 0.25,
+   "d": 1.713,
+   "abs": 0.25,
+   "sp": "BASIM",
+   "txt": "Meri brake|nahi lag rahi!"
+  },
+  "m6": {
+   "scene": "cold",
+   "s": 2.75,
+   "d": 1.146,
+   "abs": 2.75,
+   "sp": "MAMA",
+   "txt": "Ye laal kapda|kiska hai?!"
+  },
+  "q0": {
+   "scene": "cold",
+   "s": 4.096,
+   "d": 1.065,
+   "abs": 4.096,
+   "sp": "QASIM",
+   "txt": "Baaji!|Mera cape!"
+  },
+  "k0": {
+   "scene": "why",
+   "s": 0.1,
+   "d": 2.232,
+   "abs": 5.561,
+   "sp": "SAKINA",
+   "txt": "Shhh! Suno...|Basim chilla raha hai!"
+  },
+  "am1": {
+   "scene": "why",
+   "s": 2.782,
+   "d": 2.474,
+   "abs": 8.243,
+   "sp": "AMMAR",
+   "txt": "Basim! Neeche|badi sadak hai!"
+  },
+  "bs2": {
+   "scene": "why",
+   "s": 5.556,
+   "d": 2.795,
+   "abs": 11.017,
+   "sp": "BASIM",
+   "txt": "Chappal se rok raha hoon...|ruk hi nahi rahi!"
+  },
+  "og1": {
+   "scene": "why",
+   "s": 8.751,
+   "d": 2.096,
+   "abs": 14.212,
+   "sp": "OFFICER GILL",
+   "txt": "Ruko!|Sab gaadiyaan ruko!"
+  },
+  "bb1": {
+   "scene": "why",
+   "s": 11.297,
+   "d": 2.46,
+   "abs": 16.758,
+   "sp": "BABA",
+   "txt": "Ye to Basim hai!|Main jaata hoon!"
+  },
+  "qs": {
+   "scene": "gag",
+   "s": 0.2,
+   "d": 1.276,
+   "abs": 20.118,
+   "sp": "QASIM",
+   "txt": "Mama! Suusuu aayi hai!"
+  },
+  "pf": {
+   "scene": "gag",
+   "s": 1.676,
+   "d": 1.736,
+   "abs": 21.594,
+   "sp": "MAMA",
+   "txt": "Phir se?! Abhi to gaye the!"
+  },
+  "a2": {
+   "scene": "gag",
+   "s": 3.611,
+   "d": 1.784,
+   "abs": 23.53,
+   "sp": "MAMA",
+   "txt": "Pehle batao, ye laal|kapda kiska hai?"
+  },
+  "k1": {
+   "scene": "gag",
+   "s": 5.795,
+   "d": 2.674,
+   "abs": 25.714,
+   "sp": "SAKINA",
+   "txt": "Mamaaa... wo mera school|project ka kapda haiii..."
+  },
+  "a3": {
+   "scene": "gag",
+   "s": 8.77,
+   "d": 2.616,
+   "abs": 28.688,
+   "sp": "MAMA",
+   "txt": "Achha achha, mat ro!|Pehle ise dho deti hoon!"
+  },
+  "k2": {
+   "scene": "gag",
+   "s": 12.685,
+   "d": 1.636,
+   "abs": 32.604,
+   "sp": "SAKINA",
+   "txt": "Uff! Ye le,|mera dupatta!"
+  },
+  "jj": {
+   "scene": "gag",
+   "s": 14.521,
+   "d": 0.972,
+   "abs": 34.439,
+   "sp": "SAKINA",
+   "txt": "Jaa jaldi!"
+  },
+  "n2": {
+   "scene": "power",
+   "s": 0.6,
+   "d": 3.628,
+   "abs": 37.011,
+   "sp": "NARR",
+   "txt": "Sirf Sakina jaanti hai...|har flush ke saath Qasim ban jata hai..."
+  },
+  "qp": {
+   "scene": "power",
+   "s": 5.028,
+   "d": 1.599,
+   "abs": 41.439,
+   "sp": "QASIM",
+   "txt": "SUUU-SUUU-MAN!"
+  },
+  "q1": {
+   "scene": "rescue",
+   "s": 1.0,
+   "d": 1.258,
+   "abs": 45.238,
+   "sp": "QASIM",
+   "txt": "Basim!|Main aa raha hoon!"
+  },
+  "q2": {
+   "scene": "rescue",
+   "s": 4.6,
+   "d": 1.804,
+   "abs": 48.838,
+   "sp": "QASIM",
+   "txt": "Ye dupatta to|ulta udta hai!"
+  },
+  "bs3": {
+   "scene": "rescue",
+   "s": 13.4,
+   "d": 0.821,
+   "abs": 57.638,
+   "sp": "BASIM",
+   "txt": "Aage bus hai!"
+  },
+  "og2": {
+   "scene": "rescue",
+   "s": 15.0,
+   "d": 1.749,
+   "abs": 59.238,
+   "sp": "OFFICER GILL",
+   "txt": "Bus roko!|Roko!"
+  },
+  "q3": {
+   "scene": "rescue",
+   "s": 21.6,
+   "d": 0.683,
+   "abs": 65.838,
+   "sp": "QASIM",
+   "txt": "Pakad liya!"
+  },
+  "bb2": {
+   "scene": "after",
+   "s": 0.6,
+   "d": 1.847,
+   "abs": 69.721,
+   "sp": "BABA",
+   "txt": "Basim!|Tum theek ho?"
+  },
+  "bs4": {
+   "scene": "after",
+   "s": 2.747,
+   "d": 2.966,
+   "abs": 71.868,
+   "sp": "BASIM",
+   "txt": "Haan... ek sunehra hero aaya|aur cycle rok di!"
+  },
+  "am2": {
+   "scene": "after",
+   "s": 6.113,
+   "d": 3.432,
+   "abs": 75.234,
+   "sp": "AMMAR",
+   "txt": "Brake ka taar toota hua hai!|Abhi theek karta hoon."
+  },
+  "og3": {
+   "scene": "after",
+   "s": 10.045,
+   "d": 2.684,
+   "abs": 79.167,
+   "sp": "OFFICER GILL",
+   "txt": "Cycle chalane se pehle|brake check karo!"
+  },
+  "bs5": {
+   "scene": "after",
+   "s": 13.13,
+   "d": 1.504,
+   "abs": 82.251,
+   "sp": "BASIM",
+   "txt": "Ab roz|check karunga!"
+  },
+  "a5": {
+   "scene": "secret",
+   "s": 0.3,
+   "d": 1.615,
+   "abs": 85.455,
+   "sp": "MAMA",
+   "txt": "Qasim!|Kahan the tum?"
+  },
+  "kn": {
+   "scene": "secret",
+   "s": 2.215,
+   "d": 1.102,
+   "abs": 87.37,
+   "sp": "QASIM",
+   "txt": "Kuch nahi Mama!"
+  },
+  "bb3": {
+   "scene": "secret",
+   "s": 3.717,
+   "d": 3.44,
+   "abs": 88.872,
+   "sp": "BABA",
+   "txt": "Basim keh raha hai, laal|kapde wala hero aaya tha!"
+  },
+  "a6": {
+   "scene": "secret",
+   "s": 7.457,
+   "d": 2.381,
+   "abs": 92.612,
+   "sp": "MAMA",
+   "txt": "Laal kapde wala?|Ye wala laal kapda?"
+  },
+  "q6": {
+   "scene": "secret",
+   "s": 10.238,
+   "d": 1.707,
+   "abs": 95.393,
+   "sp": "QASIM",
+   "txt": "Achha?|Mujhe to suusuu aayi thi!"
+  },
+  "k3": {
+   "scene": "secret",
+   "s": 12.344,
+   "d": 2.24,
+   "abs": 97.499,
+   "sp": "SAKINA",
+   "txt": "Mamaaa... mera project|geela ho gayaaa..."
+  },
+  "ck": {
+   "scene": "cliff",
+   "s": 0.4,
+   "d": 1.778,
+   "abs": 101.839,
+   "sp": "SAKINA",
+   "txt": "Mama! Cooker|phatne wala hai!"
+  },
+  "n3": {
+   "scene": "endcard",
+   "s": 0.8,
+   "d": 5.687,
+   "abs": 105.917,
+   "sp": "NARR",
+   "txt": "Bachcho, cycle chalane se pehle|brake zaroor check karo!~Video achhi lagi to|LIKE aur SUBSCRIBE karo!"
+  }
+ },
+ "total": 119.204
+}

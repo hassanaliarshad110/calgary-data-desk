@@ -1,0 +1,8 @@
+{"episode": 25, "title_roman": "Mama Ke Haath Mein Cape", "build": "2.5D (Dec 27 run)",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep25/",
+ "metricool": {"youtube_full": {"when": "2026-12-28 18:30 PKT", "uuid": "-8350044548040864507"}, "instagram_reel": {"when": "2026-12-28 19:35 PKT", "uuid": "5424954861775243985"},
+  "facebook_reel": {"when": "2026-12-28 19:35 PKT", "uuid": "4210807614293231578"}, "youtube_short": {"when": "2026-12-29 18:30 PKT", "uuid": "-4427423057590662121"},
+  "instagram_short_reel": {"when": "2026-12-29 19:35 PKT", "uuid": "1288589590780985747"}, "facebook_short_reel": {"when": "2026-12-29 19:35 PKT", "uuid": "2118534215242106864"}},
+ "youtube_title": "बासिम की साइकिल के ब्रेक फेल! Cycle Wala Cartoon | Susuman Ep 25 | Hindi Urdu Cartoon for Kids",
+ "short_title": "साइकिल के ब्रेक फेल, आगे बस! | Susuman | Hindi Urdu Cartoon #shorts",
+ "notes": "Recurring clips reused from Ep 24 (qs pf jj n2 qp a5 kn q6 m6); new edge lines ASR-checked (tts_src/info.json). Basim Kokoro hm_psi + kid filter, Ammar ur-IN-SalmanNeural -5%/-15Hz, Officer Gill hi-IN-MadhurNeural, Baba ur-IN-SalmanNeural as in earlier episodes."}
