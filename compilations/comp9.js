@@ -20,13 +20,16 @@ const CELL = {
   bakri: (x, y) => bakri({ x: x - 22, y: y + 92, s: .5, flip: 1, t: .12, pose: 'run', copy: 1 }), // Chameli (ep19_props.js)
   bees: (x, y) => { let g = compHive(x - 10, y - 95, .62); for (let i = 0; i < 9; i++) { const a = hs(i + 3) * 6.28, r = 70 + 40 * hs(i * 3 + 4); g += compBee(x + Math.cos(a) * r * 1.2, y + 10 + Math.sin(a) * r * .9, 1.15, i, hs(i + 4) > .5 ? 10 : 170); } return g; },
 };
+// image cell (Dec 27, 2026): {img: data-URI of an episode's own 1280x720 thumb_16x9.jpg, cx, cy, r: the source circle} -> clipped into the cell circle, red ring on top
+function imgCell(k, x, y, r, i) { const sc = r / k.r, W = 1280 * sc, H = 720 * sc;
+  return `<clipPath id="imc${i}"><circle cx="${x}" cy="${y}" r="${r - 4}"/></clipPath><image href="${k.img}" x="${(x - k.cx * sc).toFixed(1)}" y="${(y - k.cy * sc).toFixed(1)}" width="${W.toFixed(1)}" height="${H.toFixed(1)}" preserveAspectRatio="none" clip-path="url(#imc${i})"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${C.red}" stroke-width="10" opacity=".95"/>`; }
 const COMP9 = {
   thumb: (o) => { const w = 1280, h = 720;
     let g = `<rect width="${w}" height="${h}" fill="#ffcf3a"/>` + rays(330, 420, 24, '#ffb02e', '#ffd75e');
     g += `<g filter="url(#dof6)" opacity=".9">${roofsT(640, 640, .62)}</g><rect width="${w}" height="${h}" fill="#fff1d6" opacity=".2"/>`;
     // four animals in danger, right half, 2x2
     const cells = [[790, 300, 128], [1100, 300, 128], [790, 590, 128], [1100, 590, 128]];
-    if (o.cells) { o.cells.forEach((k, i) => { const [cx, cy] = cells[i]; g += dangerRing(...cells[i]) + CELL[k](cx, cy); }); }
+    if (o.cells) { o.cells.forEach((k, i) => { const [cx, cy, r] = cells[i]; g += dangerRing(...cells[i]) + (typeof k === 'string' ? CELL[k](cx, cy) : imgCell(k, cx, cy, r, i)); }); }
     else {
     g += dangerRing(...cells[0]) + bandar({ x: 790, y: 405, s: .95, pose: 'sit', angry: 1, flip: -1, item: 'glasses', t: .2 });
     g += dangerRing(...cells[1]) + gaay({ x: 1105, y: 380, s: .29, pose: 'sit', flip: -1, moo: 1, t: .2 });
