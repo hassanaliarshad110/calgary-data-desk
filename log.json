@@ -19457,5 +19457,27 @@
   ],
   "publish_at": "2026-12-27T11:00",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "REWIND",
+  "type": "year-in-review",
+  "series": "Calgary Insight",
+  "category": "Canada news, year in review",
+  "title": "Canada's 2026 in 60 Seconds: The Year's Big Moments, Rewound",
+  "topic_used": "18 Canadian moments of 2026, at least one per month, 4 Calgary/Alberta (water restrictions lifted Jan 16; Alberta referendum Oct 19; Grey Cup in Calgary Nov 15; World Juniors in Edmonton/Red Deer from Dec 26), then a summary (themes, counters 21 Olympic medals / 74.95% of valid votes remain / 2.75% rate) and Calgary's year",
+  "changed_from_calendar": null,
+  "planned_post": "2026-12-29 (IG+FB Reels 11:00, YouTube video 13:00, YouTube Short 18:00)",
+  "package": "packages/2026-12-29-REWIND-2026-rewind.md",
+  "production": "production/2026-rewind/",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 23,
+   "verdict": "CHANGES NEEDED (round 3: C21, 'a water main break' was Dec 30, 2025) - auditor's fixes applied, not re-audited",
+   "report": "audits/2026-12-29-REWIND.md"
+  },
+  "identity": "Data Explainer lead (news-desk look: drawn studio backdrop, 2026 REWIND lower third, ticker, VHS scrub, counters) + Storyteller real map of Canada (Natural Earth, north up)",
+  "status": "blocked-by-audit",
+  "reason": "PLAYBOOK 3b.4: not approved after 3 audit rounds, so not narrated, rendered or posted; scene code, thumbnails and TTS lines are ready (production/2026-rewind/NEXT.md)"
  }
 ]
