@@ -3397,3 +3397,43 @@ export function trench({ len = 120, w = 3, d = 1.6, seed = 89, col = '#9a7a52' }
   for (let i = 0; i < n; i++) { const s = q() < .5 ? -1 : 1, x = (q() - .5) * len, sc = .5 + q() * .9; M.compose(new THREE.Vector3(x, 0, s * (w / 2 + .6 + q() * 1.2)), new THREE.Quaternion(), new THREE.Vector3(sc * 1.3, sc * .5, sc)); im.setMatrixAt(i, M); }
   g.add(im); return g;
 }
+
+// ---------- ep90 (the shrine of the two sons of Muslim ibn Aqil, al-Musayyib): tiflanShrine ----------
+// tiflanShrine: ORIGINAL model of a twin-domed brothers' shrine by the Euphrates (never copied from a photo): a long brick sanctuary (w along x) with a tiled skirt
+// and a script band, TWO ribbed turquoise kashani domes side by side on tiled drums (one over each brother's grave, x = ±w/4), a tiled iwan portal with gold trim on +z,
+// four small corner guldasta turrets, an arcaded court with a gate on +z. No minarets. grow(u) hall → domes → turrets → court; glow(v) lit door, windows and court at night.
+// userData: domeAnchors [left, right] (over each dome top), portalAnchor, graveAnchors [left, right] (inside, at floor), C (court half-size), domes.
+export function tiflanShrine({ w = 24, d = 13, h = 8.5, domeR = 4.3, C = 28, seed = 90 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold();
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c9a57a', mortar: '#8f7050', repeat: [7, 3] }), color: '#f0dcc0', roughness: .9 });
+  const skirt = MAT.tile({ base: '#16607e', line: '#f2ead2', accent: '#d8b04a', repeat: [8, 1] }), turq = MAT.tile({ base: '#2aa6ae', line: '#f0f6ea', accent: '#1a5a8a', repeat: [18, 6] });
+  const drumT = MAT.tile({ base: '#13597a', line: '#f2ead2', accent: '#e0b850', repeat: [12, 1] }), iwT = MAT.tile({ base: '#1d5f8e', line: '#f4ecd2', accent: '#e8c050', repeat: [3, 4] });
+  const body = new THREE.Group(), top = new THREE.Group(), tur = new THREE.Group(), court = new THREE.Group(); g.add(body, top, tur, court);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), brick); hall.position.y = h / 2; body.add(hall);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .14, 1.5, d + .14), skirt); sk.position.y = .75; body.add(sk);
+  const par = new THREE.Mesh(new THREE.BoxGeometry(w + .5, .5, d + .5), skirt); par.position.y = h + .25; body.add(par);
+  const cb = calligraphyBand({ w: w * .92, h: .9, seed }); cb.position.set(0, h - .9, d / 2 + .08); body.add(cb);
+  // blind arches along the long front, two each side of the iwan
+  [-1, 1].forEach(s => [0, 1].forEach(k => { const a = archWall({ w: 3.4, h: h * .72, aw: 2.2, ah: h * .56, depth: .35, mat: brick, trim: skirt }); a.position.set(s * (6.2 + k * 3.6), 1.5, d / 2 + .2); body.add(a); }));
+  const iw = archWall({ w: 7.6, h: h * 1.4, aw: 4.4, ah: h * 1.02, depth: 1.8, mat: iwT, trim: gold }); iw.position.set(0, 0, d / 2 + .8); body.add(iw);
+  const dmat = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .1 }), dw = new THREE.Mesh(new THREE.PlaneGeometry(4.2, h * .95), dmat); dw.position.set(0, h * .47, d / 2 + .1); body.add(dw);
+  const domes = [-1, 1].map((s, i) => { const q = new THREE.Group(); q.position.set(s * w / 4, h + .5, 0); top.add(q);
+    const dm = dome({ r: domeR, h: domeR * 1.45, drumH: domeR * .8, onion: 1.08, mat: turq, drumMat: drumT, ribs: 16, windows: 10 }); q.add(dm);
+    const bd = domeBand({ r: domeR * 1.0, h: .7, seed: seed + i, base: '#0b3a5c', glow: .6 }); bd.position.y = domeR * .3; bd.userData.reveal(1); q.add(bd); return q; });
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const t = new THREE.Group(); t.position.set(sx * (w / 2 - .3), h, sz * (d / 2 - .3)); tur.add(t);
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(.45, .55, 2.4, 12), skirt); c.position.y = 1.2; t.add(c); const cp = new THREE.Mesh(new THREE.SphereGeometry(.55, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), turq); cp.position.y = 2.4; t.add(cp);
+    const fi = new THREE.Mesh(new THREE.ConeGeometry(.08, .6, 6), gold); fi.position.y = 3.2; t.add(fi); });
+  const cw = brick; [[0, -C, 0], [-C, 0, Math.PI / 2], [C, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const a = arcade({ n: 9, w: C * 2 / 9, h: 5.6, aw: C * 2 / 9 * .62, ah: 4.2, depth: 1.1, mat: cw, trim: skirt }); a.position.set(x, 0, z); a.rotation.y = ry; court.add(a); });
+  [-1, 1].forEach(s => { const a = arcade({ n: 4, w: (C - 5) / 4, h: 5.6, aw: (C - 5) / 4 * .62, ah: 4.2, depth: 1.1, mat: cw, trim: skirt }); a.position.set(s * (C + 5) / 2, 0, C); a.rotation.y = Math.PI; court.add(a); });
+  const gate = archWall({ w: 10, h: 9, aw: 5, ah: 6.8, depth: 1.8, mat: iwT, trim: gold }); gate.position.set(0, 0, C); court.add(gate);
+  const cf = tiledFloor({ w: C * 2, d: C * 2, base: '#d6c6a6', line: '#9a8460', accent: '#2a7a7a', rep: 14 }); cf.position.y = .03; court.add(cf);
+  const domeAnchors = domes.map(q => { const a = new THREE.Object3D(); a.position.set(q.position.x, h + .5 + domeR * 2.5, 0); g.add(a); return a; });
+  const graveAnchors = [-1, 1].map(s => { const a = new THREE.Object3D(); a.position.set(s * w / 4, 1, 0); g.add(a); return a; });
+  const pa = new THREE.Object3D(); pa.position.set(0, h * .9, d / 2 + 2); g.add(pa);
+  const L = new THREE.PointLight('#ffc47a', 0, 60, 1.3); L.position.set(0, 5, d / 2 + 6); g.add(L);
+  g.userData = { domeAnchors, graveAnchors, portalAnchor: pa, C, domes,
+    glow: v => { const k = clamp(v); dmat.emissiveIntensity = .1 + .7 * k; L.intensity = 55 * k; },
+    grow: u => { const b = easeOut(clamp(u / .4)), t = easeOut(clamp((u - .3) / .35)), m = easeOut(clamp((u - .55) / .3)), c = easeOut(clamp((u - .7) / .3));
+      body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); tur.scale.set(1, Math.max(.001, m), 1); tur.position.y = h * (b - 1); court.scale.set(1, Math.max(.001, c), 1); g.visible = u > .002; } };
+  return g;
+}
