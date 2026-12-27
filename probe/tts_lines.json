@@ -1,9 +1,15 @@
 {
  "v": [
-  "Everything lit up here wasn't part of Calgary until this century.",
-  "It joined the city on New Year's Day, two thousand five, from the Municipal District of Foothills.",
-  "Back then, it was rural land, with farms and pasture.",
-  "Today, part of it is Walden. In two thousand nine, nobody lived there. Five years later, more than two thousand people did.",
-  "Did you know it was this new? Yes or no?"
- ]
+  "On this day in nineteen oh one, Calgary was in big ranch news.",
+  "A hundred and twenty-five years ago today, the Edmonton Bulletin passed on a report from the Lethbridge News.",
+  "A new company, the Bow River Ranching and Development Company, was being set up for a big ranch in the Calgary district.",
+  "About four thousand hectares had already been acquired northwest of Calgary, with land on the Bow River.",
+  "That's about forty square kilometres, at a time when Calgary had about four thousand people.",
+  "Today, the whole city of Calgary covers about twenty times that.",
+  "Could you picture one ranch that big near the city? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {"v": "am_michael"},
+  "speed": {"v": 0.9}
+ }
 }
