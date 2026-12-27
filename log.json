@@ -19198,10 +19198,14 @@
     ],
     "instagram_type": "TRIAL_REEL (Saturday)",
     "publish_at": "2026-12-26T19:45",
-    "status": "scheduled",
+    "status": "PUBLISHED (confirmed by 2026-12-27 FLAGSHIP run)",
     "thumbnail": "videoThumbnailUrl accepted",
     "first_comment": "set",
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-RIGHTNOW-outdoor-rinks/outdoor-rinks.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-26-RIGHTNOW-outdoor-rinks/outdoor-rinks.mp4",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhbxz62hSCu/",
+     "youtube": "https://www.youtube.com/shorts/dWmZcs1dMYA"
+    }
    }
   ],
   "youtube_cap_check": "YouTube uploads Dec 26: Origins Part 4 (16:00) + this (19:45); under both the 4-a-day and 8-in-24h limits",
@@ -19303,9 +19307,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-26T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-27 FLAGSHIP run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1144845138170885"
+    }
    },
    {
     "metricool_id": 487479983,
@@ -19316,9 +19323,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-26T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-27 FLAGSHIP run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhbpRDENSsq/",
+     "youtube": "https://www.youtube.com/shorts/zx6lPKPFeQY"
+    }
    }
   ]
  },
@@ -19452,7 +19463,12 @@
      "instagram",
      "facebook"
     ],
-    "publish_at": "2026-12-27T11:00"
+    "publish_at": "2026-12-27T11:00",
+    "status": "PUBLISHED (confirmed by 2026-12-27 FLAGSHIP run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1193394740338009",
+     "instagram": "https://www.instagram.com/reel/DhdbSdauZ9V/"
+    }
    }
   ],
   "publish_at": "2026-12-27T11:00",
@@ -19506,6 +19522,134 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? (Calgary Insight Origins)",
+  "topic_used": "The King Edward Hotel (est. 1905, 9 Ave & 4 St SE, East Village): railway hotel, then the 'Home of the Blues' (Buddy Guy, John Hammond, Pinetop Perkins); closed 2004; acquired by the National Music Centre 2008; not safe, so dismantled brick by brick in 2013, bricks cleaned, stored on numbered pallets; rebuilt with original bricks, sandstone windowsills, cornices and neon sign; part of Studio Bell (opened Canada Day 2016), its largest artifact; reopened as a live music venue July 2018.",
+  "changed_from_calendar": null,
+  "central_figure": "Each brick was cleaned, stored and placed on numbered pallets; the King Eddy building is the largest artifact in Studio Bell's collection (Canada's History, 'New Life for King Eddy')",
+  "sources": [
+   "https://www.studiobell.ca/king-eddy",
+   "https://canadashistory.ca/explore/historic-sites/new-life-for-king-eddy",
+   "https://www.studiobell.ca/assets/documents/King-Eddy-Sign-Rises-Again_press-release_Oct2615.pdf",
+   "https://amp.cbc.ca/news/canada/calgary/king-eddy-hotel-dismantled-pieces-stored-meticulously-1.2462957",
+   "https://amp.cbc.ca/news/canada/calgary/king-eddy-hotel-reassembled-as-studio-bell-nears-completion-1.3177893",
+   "https://globalnews.ca/news/1029763/rebuild-underway-at-historic-king-eddy-hotel",
+   "https://amplify.nmc.ca/the-eddy-keeping-the-legend-alive",
+   "https://en.wikipedia.org/wiki/King_Edward_Hotel_(Calgary)",
+   "https://en.wikipedia.org/wiki/National_Music_Centre"
+  ],
+  "link": "https://calgaryinsight.ca/visit/downtown/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=king-eddy-brick-by-brick",
+  "link_check": "curl 200 on Dec 27, 2026; the page names Studio Bell and the King Eddy (/communities/east-village/ is 404)",
+  "facebook_topic_test": "PASS (a landmark East Village corner + one surprise in one sentence; sibling of the Peace Bridge 'built one way and moved into place')",
+  "length_s": {
+   "short": 52.18,
+   "youtube": 77.13
+  },
+  "video_path": [
+   "studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4",
+   "studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-thumb.jpg",
+   "studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-27-FLAGSHIP-king-eddy-brick-by-brick.md",
+  "production": "production/2026-12-27-FLAGSHIP/",
+  "identity": "Storyteller lead (night drone over the real East Village 3D from OSM footprints/heights; the King Eddy footprint built from brick blocks that explode, stack on numbered pallets and return; sepia time slip; Studio Bell ghosted then rising); Data Explainer borrowed (kinetic hook, year stamps, timeline); Civic Analyst borrowed (name cards, museum label card, source lines)",
+  "library": "animation-studio select_assets.py run (production/2026-12-27-FLAGSHIP/library_brief.json): used its OSM downtown buildings (same data as motion/geo) and the documentary story bed + city ambience via sfx.py; characters and props not used (real place, no people)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 19,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-27-FLAGSHIP.md",
+   "note": "rounds 1-2 passed every claim but failed on misplaced citations in the claims table; no script wording changed"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.986,
+   "lines": 17,
+   "check": [
+    5
+   ],
+   "check_note": "digits in the listen-back only ('2004'); names heard right",
+   "pauses_closed": [
+    2,
+    12
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving: bricks floating apart over the real East Village + hook word",
+    "short 52.2 s / wide 77.1 s, no end card",
+    "-14.5 LUFS both; 8.1 MB / 12.4 MB",
+    "safe areas 1: small credit lines near the bottom; Studio Bell's footprint hides part of the hotel in its own scene"
+   ]
+  },
+  "youtube_count_note": "Dec 27 YouTube uploads: this Short 12:30, this film 17:30 (+ the day's fun fact and Right Now Shorts if made) = at most 4 (section 0 cap).",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 488508022,
+    "uuid": "-93364239238739062",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-93364239238739062",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-27T12:30 America/Edmonton",
+    "status": "scheduled for 12:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4"
+   },
+   {
+    "metricool_id": 488508057,
+    "uuid": "7801977736759100735",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7801977736759100735",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-27T12:30 America/Edmonton",
+    "status": "scheduled for 12:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-short.mp4"
+   },
+   {
+    "metricool_id": 488508095,
+    "uuid": "925164071157517385",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=925164071157517385",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-27T17:30 America/Edmonton",
+    "status": "scheduled for 17:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-youtube.mp4"
+   }
   ]
  }
 ]
