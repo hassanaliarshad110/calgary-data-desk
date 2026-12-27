@@ -529,5 +529,10 @@
   "say": "Kairuls",
   "why": "Carson Carels (Flames prospect), two syllables CARE-ulz; Kokoro default one syllable 'kerlz' (phonemes.json, Dec 25, 2026)",
   "ipa": "kˈɛɹəlz"
+ },
+ "Nemec": {
+  "ipa": "nˈɛmɛts",
+  "say": "NEMets",
+  "why": "Simon Nemec, Flames defenceman (Slovak name, said NEM-ets); added before voicing Dec 27, 2026 RIGHTNOW"
  }
 }
