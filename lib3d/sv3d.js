@@ -3524,3 +3524,92 @@ export function floodWater({ seg = 64, color = '#5a8cab', seed = 92 } = {}) {
     update: t => { foam.material.opacity = .55 + .2 * Math.sin(t * 4); gl.material.opacity = .4 + .25 * Math.sin(t * 3.3); gl.rotation.y = t * .03; } };
   g.userData.spread(0); return g;
 }
+
+// ---------- ep93 (the shrine of al-Hurr al-Riyahi, near Karbala: the Imam's cloth still on his head): hurrShrine, openGrave, imamCloth ----------
+// hurrShrine: ORIGINAL model of a martyr's shrine in the Karbala plain: square brick sanctuary with a tiled skirt and script band, a tall gold-framed tiled iwan on +z,
+// a ribbed turquoise dome with gold lip and finial on a tiled drum with windows, two slender tiled minarets beside the iwan, and a CASTLE-LIKE crenellated court wall
+// (wikishia: a Qajar patron built "a castle-like courtyard") with round corner towers and a gate on +z. The grave lies at the origin under the dome.
+// grow(u) hall -> dome -> minarets -> court wall (for "he built a dome over the grave"), glow(v) lights the iwan, windows and court at night (keep ≤ .9).
+// anchors domeTop / iwan / grave; C = court half-size.
+export function hurrShrine({ w = 18, h = 11, domeR = 6.8, minH = 34, C = 40, seed = 93 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold();
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d2b384', mortar: '#a4845a', repeat: [5, 3] }), roughness: .9 });
+  const skirt = MAT.tile({ base: '#14607a', line: '#f2ead2', accent: '#e0b84a', repeat: [6, 1] }), iwT = MAT.tile({ base: '#0f5070', line: '#f6efd8', accent: '#e8c050', repeat: [3, 5] });
+  const domeT = new THREE.MeshStandardMaterial({ map: tileTex({ base: '#1d9aa8', line: '#eef6ea', accent: '#f0c050', repeat: [16, 6] }), roughness: .28, metalness: .12 });
+  const drumT = MAT.tile({ base: '#145a78', line: '#f2ead2', accent: '#e0b850', repeat: [12, 1] });
+  const wallM = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c8a678', mortar: '#9c7c52', repeat: [16, 1] }), roughness: .92 });
+  const body = new THREE.Group(), top = new THREE.Group(), mins = new THREE.Group(), court = new THREE.Group(); g.add(body, top, mins, court);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), brick); hall.position.y = h / 2; body.add(hall);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .14, 1.6, w + .14), skirt); sk.position.y = .8; body.add(sk);
+  [0, Math.PI / 2, Math.PI, -Math.PI / 2].forEach((a, i) => { const cb = calligraphyBand({ w: w * .92, h: .9, seed: seed + i }); cb.position.set(Math.sin(a) * (w / 2 + .08), h - .8, Math.cos(a) * (w / 2 + .08)); cb.rotation.y = a; body.add(cb); });
+  const cor = new THREE.Mesh(new THREE.BoxGeometry(w + .6, .4, w + .6), brick); cor.position.y = h + .2; body.add(cor);
+  // the iwan: a tall tiled portal block with a gold frame and a deep lit arch
+  const iw = w * .56, ih = h * 1.45, idp = 2.2; const iwan = archWall({ w: iw, h: ih, aw: iw * .58, ah: ih * .74, depth: idp, mat: iwT, trim: gold }); iwan.position.set(0, 0, w / 2 + idp / 2); body.add(iwan);
+  const fr = new THREE.Mesh(new THREE.BoxGeometry(iw + .5, .5, idp + .2), gold); fr.position.set(0, ih + .1, w / 2 + idp / 2); body.add(fr);
+  const dm = new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffc070', emissiveIntensity: .12 }), door = new THREE.Mesh(new THREE.PlaneGeometry(iw * .5, ih * .66), dm); door.position.set(0, ih * .33, w / 2 + .08); body.add(door);
+  // dome
+  const d = dome({ r: domeR, h: domeR * 1.3, drumH: domeR * .95, onion: 1.08, mat: domeT, drumMat: drumT, ribs: 0, windows: 12 }); d.position.y = h + .4; top.add(d);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(domeR * 1.0, domeR * .045, 8, 48), gold); lip.rotation.x = Math.PI / 2; lip.position.y = h + .4 + domeR * .95; top.add(lip);
+  const bd = domeBand({ r: domeR * 1.05, h: .8, seed, base: '#0b3a5c', glow: .7 }); bd.position.y = h + .4 + domeR * 1.15; bd.userData.reveal(1); top.add(bd);
+  [-1, 1].forEach(s => { const m = minaret({ h: minH, r: 1.25, mat: brick, tile: MAT.tile({ base: '#14607a', line: '#f2ead2', accent: '#e0b84a', repeat: [3, 10] }), gold, balconies: 2 }); m.position.set(s * (iw / 2 + 1.8), 0, w / 2 + 1.2); mins.add(m); });
+  // court: tiled floor + castle-like crenellated wall with round towers and a gate on +z
+  const fl = tiledFloor({ w: C * 2, d: C * 2, base: '#cdbb98', line: '#9a8460', accent: '#2a7a84', rep: 16 }); fl.position.y = .03; court.add(fl);
+  const wh = 6.2, wt = 1.4, gateW = 7; const segs = [];
+  const seg = (x0, z0, x1, z1) => { const L = Math.hypot(x1 - x0, z1 - z0); if (L < .5) return; const m = new THREE.Mesh(new THREE.BoxGeometry(L, wh, wt), wallM); m.position.set((x0 + x1) / 2, wh / 2, (z0 + z1) / 2); m.rotation.y = -Math.atan2(z1 - z0, x1 - x0); court.add(m); segs.push([x0, z0, x1, z1]); };
+  seg(-C, -C, C, -C); seg(-C, -C, -C, C); seg(C, -C, C, C); seg(-C, C, -gateW / 2, C); seg(gateW / 2, C, C, C);
+  const mg = new THREE.BoxGeometry(.9, .9, wt + .1); let nm = 0; segs.forEach(([x0, z0, x1, z1]) => { nm += Math.floor(Math.hypot(x1 - x0, z1 - z0) / 1.8); });
+  const merl = new THREE.InstancedMesh(mg, wallM, nm); const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(); let k = 0;
+  segs.forEach(([x0, z0, x1, z1]) => { const L = Math.hypot(x1 - x0, z1 - z0), n = Math.floor(L / 1.8), a = -Math.atan2(z1 - z0, x1 - x0); Q.setFromEuler(new THREE.Euler(0, a, 0));
+    for (let i = 0; i < n; i++) { const u = (i + .5) / n; M4.compose(new THREE.Vector3(lerp(x0, x1, u), wh + .45, lerp(z0, z1, u)), Q, new THREE.Vector3(1, 1, 1)); merl.setMatrixAt(k++, M4); } });
+  court.add(merl);
+  [[-C, -C], [C, -C], [-C, C], [C, C], [-gateW / 2 - 1.6, C], [gateW / 2 + 1.6, C]].forEach(([x, z], i) => { const r = i < 4 ? 2.6 : 2; const tw = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.1, wh + 2.4, 16), wallM); tw.position.set(x, (wh + 2.4) / 2, z); court.add(tw);
+    const cap = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.12, r * 1.12, .7, 16), wallM); cap.position.set(x, wh + 2.75, z); court.add(cap); });
+  const gm = new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffc070', emissiveIntensity: .1 }), gate = new THREE.Mesh(new THREE.PlaneGeometry(gateW, wh * .8), gm); gate.position.set(0, wh * .4, C + .05); court.add(gate);
+  const gt = new THREE.Mesh(new THREE.BoxGeometry(gateW + 1, 1, wt + .4), skirt); gt.position.set(0, wh * .8 + .5, C); court.add(gt);
+  const L = new THREE.PointLight('#ffc47a', 0, 60, 1.3); L.position.set(0, 6, w / 2 + 8); g.add(L); const L2 = new THREE.PointLight('#ffd49a', 0, 90, 1.2); L2.position.set(0, 4, C * .6); g.add(L2);
+  const aT = new THREE.Object3D(); aT.position.set(0, h + .4 + domeR * 2.5, 0); g.add(aT); const aI = new THREE.Object3D(); aI.position.set(0, ih * .6, w / 2 + idp + .3); g.add(aI); const aG = new THREE.Object3D(); aG.position.set(0, 1, 0); g.add(aG);
+  const winM = d.children.find(c => c.material && c.material.emissiveIntensity === 1.6); 
+  g.userData = { C, domeTop: aT, iwan: aI, grave: aG, dome: d, top, body, court, mins,
+    glow: v => { const kk = clamp(v); dm.emissiveIntensity = .12 + .8 * kk; gm.emissiveIntensity = .1 + .6 * kk; L.intensity = 60 * kk; L2.intensity = 40 * kk; },
+    grow: u => { const b = easeOut(clamp(u / .4)), t = easeOut(clamp((u - .32) / .38)), m = easeOut(clamp((u - .58) / .3)), c = easeOut(clamp((u - .72) / .28));
+      body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); mins.scale.set(1, Math.max(.001, m), 1); court.scale.set(1, Math.max(.001, c), 1);
+      body.visible = b > .002; top.visible = t > .002; mins.visible = m > .002; court.visible = c > .002; } };
+  g.userData.glow(0); return g;
+}
+// openGrave: a plain grave of packed earth and stone kerb whose top slab slides off (open(u)); light pours up out of it (light(u)), tint(c) shifts that light
+// (gold '#ffd890' ... a warm red '#ff6a50' for "the wound bled again" — a symbol in light only, never a body). Long axis x; head end at -x. anchor = above the head end.
+export function openGrave({ l = 2.2, w = .95, seed = 93 } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const earth = new THREE.MeshStandardMaterial({ color: '#8c7354', roughness: 1 }), kerbM = new THREE.MeshStandardMaterial({ color: '#cdbf9f', roughness: .9 }), slabM = new THREE.MeshStandardMaterial({ color: '#bfb193', roughness: .85 });
+  const pit = new THREE.Mesh(new THREE.BoxGeometry(l, .05, w), new THREE.MeshStandardMaterial({ color: '#0c0906', roughness: 1, emissive: '#ffd890', emissiveIntensity: 0 })); pit.position.y = .02; g.add(pit);
+  [[0, w / 2 + .1, l + .4, .2], [0, -w / 2 - .1, l + .4, .2]].forEach(([x, z, a, b]) => { const k = new THREE.Mesh(new THREE.BoxGeometry(a, .32, b), kerbM); k.position.set(x, .16, z); g.add(k); });
+  [-1, 1].forEach(s => { const k = new THREE.Mesh(new THREE.BoxGeometry(.2, .32, w + .4), kerbM); k.position.set(s * (l / 2 + .1), .16, 0); g.add(k); });
+  for (let i = 0; i < 14; i++) { const s = new THREE.Mesh(new THREE.DodecahedronGeometry(.12 + R() * .14, 0), earth); const a = R() * Math.PI * 2, rr = 1.4 + R() * .9; s.position.set(Math.cos(a) * rr * 1.3, .06, Math.sin(a) * rr * .8); s.rotation.set(R() * 3, R() * 3, R() * 3); g.add(s); }
+  const mound = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), earth); mound.scale.set(.9, .35, .6); mound.position.set(l * .95, 0, w * 1.1); g.add(mound);
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(l + .1, .22, w + .1), slabM); slab.position.y = .38; g.add(slab);
+  const cr = new THREE.Mesh(new THREE.CylinderGeometry(w * .45, w * .5, l * .9, 16, 1, false, 0, Math.PI), slabM); cr.rotation.z = Math.PI / 2; cr.rotation.y = Math.PI / 2; cr.rotation.x = 0; cr.scale.set(1, 1, .4); cr.position.y = .49; slab.add(cr); cr.position.set(0, .1, 0);
+  const shaft = lightShaft({ rTop: w * 1.1, rBottom: w * .42, len: 9, color: '#ffe2a4', opacity: 0 }); shaft.position.y = 9; g.add(shaft);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,226,160'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(4.2, 3, 1); halo.position.y = .9; g.add(halo);
+  const pl = new THREE.PointLight('#ffd890', 0, 14, 1.5); pl.position.y = 1.2; g.add(pl);
+  const an = new THREE.Object3D(); an.position.set(-l * .32, 1.2, 0); g.add(an);
+  const col = new THREE.Color('#ffd890'); let K0 = 0;
+  const apply = () => { pit.material.emissive.copy(col); pit.material.emissiveIntensity = 1.6 * K0; halo.material.color.copy(col).lerp(new THREE.Color('#ffffff'), .35); halo.material.opacity = .5 * K0; pl.color.copy(col); pl.intensity = 8 * K0;
+    const su = shaft.material.uniforms; if (su && su.opacity) su.opacity.value = .35 * K0; if (su && su.color) su.color.value.copy(col); else if (shaft.material.color) { shaft.material.color.copy(col); shaft.material.opacity = .35 * K0; } shaft.visible = K0 > .01; };
+  g.userData = { anchor: an, slab,
+    open: u => { const k = easeOut(clamp(u)); slab.position.set(0, .38 + Math.sin(Math.PI * k) * .25, k * (w + .9)); slab.rotation.x = k * .35; },
+    light: u => { K0 = clamp(u); apply(); }, tint: c => { col.set(c); apply(); } };
+  g.userData.open(0); g.userData.light(0); return g;
+}
+// imamCloth: the piece of cloth the Imam fastened over al-Hurr's head, as a symbol: a soft green headband with two short trailing ends, gold-edged; glow(v) lights it from
+// within, flutter(t) moves the ends. Never on a visible face; on a dark silhouette or floating in light. Origin = band centre; band lies in the xz plane (radius r).
+export function imamCloth({ r = .13, seed = 93 } = {}) {
+  const g = new THREE.Group(); const m = new THREE.MeshStandardMaterial({ color: '#2f8a5a', roughness: .7, emissive: '#3fd08a', emissiveIntensity: 0, side: THREE.DoubleSide });
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(r, r * 1.04, r * .55, 28, 1, true), m); g.add(band);
+  const edge = new THREE.Mesh(new THREE.TorusGeometry(r * 1.02, r * .035, 6, 28), MAT.gold()); edge.rotation.x = Math.PI / 2; edge.position.y = -r * .27; g.add(edge);
+  const tails = [-1, 1].map(s => { const geo = new THREE.PlaneGeometry(r * .5, r * 2.6, 1, 8); geo.translate(0, -r * 1.3, 0); const t = new THREE.Mesh(geo, m); t.position.set(s * r * .25, 0, -r * 1.02); g.add(t); t.userData.base = geo.attributes.position.array.slice(); return t; });
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('140,255,190'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(r * 9, r * 7, 1); g.add(halo);
+  const pl = new THREE.PointLight('#9affc8', 0, 6, 1.6); g.add(pl);
+  g.userData = { glow: v => { const k = clamp(v); m.emissiveIntensity = 1.2 * k; halo.material.opacity = .5 * k; pl.intensity = 3 * k; },
+    flutter: t => tails.forEach((tl, i) => { const p = tl.geometry.attributes.position, b = tl.userData.base; for (let j = 0; j < p.count; j++) { const y = b[j * 3 + 1]; p.array[j * 3 + 2] = b[j * 3 + 2] + Math.sin(t * 5 + y * 18 + i) * (-y) * .35; } p.needsUpdate = true; }) };
+  g.userData.glow(0); return g;
+}
