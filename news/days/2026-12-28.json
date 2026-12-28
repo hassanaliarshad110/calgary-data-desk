@@ -38,7 +38,8 @@
    "id": "2026-12-28-police-recover-18-000-in-instruments-stolen-from-the-calgary-fire-depa",
    "date": "2026-12-28",
    "published_at": "2026-12-28T23:42:14Z",
-   "words": 213
+   "words": 213,
+   "image_tried": "Calgary Fire Department fire truck"
   },
   {
    "title": "CTrains to run until about 4 a.m. on New Year's Eve, with late buses on 13 routes",
@@ -103,7 +104,8 @@
    "id": "2026-12-28-ctrains-to-run-until-about-4-a-m-on-new-year-s-eve-with-late-buses-on-",
    "date": "2026-12-28",
    "published_at": "2026-12-28T23:42:14Z",
-   "words": 275
+   "words": 275,
+   "image_tried": "Calgary CTrain"
   },
   {
    "title": "Police chief says officer wellness will be a priority in 2027 after a year of heavy hiring",
@@ -167,7 +169,8 @@
    "id": "2026-12-28-police-chief-says-officer-wellness-will-be-a-priority-in-2027-after-a-",
    "date": "2026-12-28",
    "published_at": "2026-12-28T23:42:14Z",
-   "words": 227
+   "words": 227,
+   "image_tried": "Calgary Police Service headquarters"
   },
   {
    "title": "Circle K Classic brings elite under-18 hockey to Max Bell and Seven Chiefs through New Year's Day",
@@ -215,7 +218,18 @@
    "id": "2026-12-28-circle-k-classic-brings-elite-under-18-hockey-to-max-bell-and-seven-ch",
    "date": "2026-12-28",
    "published_at": "2026-12-28T23:42:14Z",
-   "words": 171
+   "words": 171,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Max Bell Arena Calgary"
   },
   {
    "title": "WinSport opens its main hill to all skiers and snowboarders after a slow start to the season",
@@ -256,7 +270,18 @@
    "id": "2026-12-28-winsport-opens-its-main-hill-to-all-skiers-and-snowboarders-after-a-sl",
    "date": "2026-12-28",
    "published_at": "2026-12-28T23:42:14Z",
-   "words": 158
+   "words": 158,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Canada Olympic Park Calgary ski hill"
   }
  ]
 }
