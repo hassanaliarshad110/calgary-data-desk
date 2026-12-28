@@ -19653,9 +19653,12 @@
      "youtube video"
     ],
     "publish_at": "2026-12-27T17:30 America/Edmonton",
-    "status": "scheduled for 17:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-28 CIVIC run)",
     "videoThumbnailUrl": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-youtube.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-FLAGSHIP/king-eddy-brick-by-brick-youtube.mp4",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=gJLHDRvCd5g"
+    }
    }
   ]
  },
@@ -19743,10 +19746,14 @@
     ],
     "instagram_type": "REEL (Sunday)",
     "publish_at": "2026-12-27T19:45",
-    "status": "scheduled",
+    "status": "PUBLISHED (confirmed by 2026-12-28 CIVIC run)",
     "thumbnail": "videoThumbnailUrl accepted",
     "first_comment": "set",
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-RIGHTNOW-flames-defence-goals/flames-defence-goals.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-27-RIGHTNOW-flames-defence-goals/flames-defence-goals.mp4",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DheWmwsxlF8/",
+     "youtube": "https://www.youtube.com/shorts/kEfANQIFk8Y"
+    }
    }
   ],
   "youtube_cap_check": "YouTube Dec 26 19:45 to Dec 28 19:45: Dec 26 19:45, Dec 27 12:30 and 17:30, Dec 28 12:00 and 16:00 = 5; this makes 6 (8 max). Dec 27 YouTube uploads: 12:30, 17:30, this = 3 (4 a day max).",
@@ -19850,9 +19857,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-27T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-28 CIVIC run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1983849755914197"
+    }
    },
    {
     "metricool_id": 489017221,
@@ -19863,9 +19873,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-27T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-28 CIVIC run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DheOEPXyOGV/",
+     "youtube": "https://www.youtube.com/shorts/fzqn_6oXOYo"
+    }
    }
   ]
  },
@@ -20010,7 +20024,12 @@
      "instagram (REEL, feed)",
      "facebook (REEL)"
     ],
-    "publish_at": "2026-12-28T11:00 America/Edmonton"
+    "publish_at": "2026-12-28T11:00 America/Edmonton",
+    "status": "PUBLISHED (confirmed by 2026-12-28 CIVIC run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4576354529246742",
+     "instagram": "https://www.instagram.com/reel/DhgAFmBPABr/"
+    }
    }
   ],
   "publish_at": "2026-12-28T11:00",
@@ -20042,6 +20061,119 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2025&Month=12&Day=28&timeframe=2&submit=Download+Data",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Why did Calgary's ski hill open so late? WinSport's main hill opens after water restrictions",
+  "topic_used": "News explained: WinSport opened its main hill at Canada Olympic Park to all skiers and snowboarders on Boxing Day (Sat Dec 26, 2026); the Calgary Herald put the delay down to outdoor water restrictions and mild fall temperatures; the restrictions (no outdoor water use) came with the Bearspaw South feeder main repairs; the City let WinSport use up to 3 million litres a night for snowmaking (Nov 2026 exemption); WinSport said it would be held to about 40% of full snowmaking capacity; next, snowmaking shifts to the full terrain park and Servus Tube Park, opening dates uncertain (WinSport hill report).",
+  "changed_from_calendar": null,
+  "why_this_story": "Biggest non-crime Calgary story of the past ~48 h with official + independent reports (Calgary Herald Dec 27 and Dec 28, Arab Canada News Dec 27, CTV Dec 24/27, WinSport hill report Dec 26/28), tied to the year's biggest local story (the feeder main). Not in log.json. Passed over: Marda Loop barber-shop fires (crime), Mayor Farkas year-end interview (one source, opinion-led), transit fares (covered Dec 16), tailings rules (not Calgary), Flames/world juniors (sports results), week-old snow stories.",
+  "facebook_topic_test": "PASS (Canada Olympic Park ski hill, a place most Calgarians know, with a one-sentence twist: a water pipe was part of the reason it opened late); no Facebook video on this topic in 30 days. Facebook-only post + Instagram/YouTube post with its own caption.",
+  "central_figure": "up to 3 million litres of water a night for snowmaking under the City's November exemption; WinSport held to about 40% of full snowmaking capacity (The Weather Network, Nov 25, 2026)",
+  "sources": [
+   "https://ca.news.yahoo.com/christmas-including-ukrainian-christmas-star-222607580.html",
+   "https://ca.news.yahoo.com/today-calgary-2026-coming-end-131000147.html",
+   "https://arabcanadanews.ca/en/article/winsport-fully-opens-its-doors-in-calgary-after-weeks-of-delayed-ski-season-due-to-weather-and-water-restrictions",
+   "https://www.theweathernetwork.com/en/news/nature/outdoors/calgary-ski-hill-granted-exemption-for-snowmaking-during-water-restrictions",
+   "https://www.winsport.ca/winsport-info/hill-report/",
+   "https://www.winsport.ca/explore-winsport/winsport-hill-opening/"
+  ],
+  "length_s": 41.7,
+  "video_path": "studio-videos/2026-12-28-CIVIC/winsport-late-opening.mp4",
+  "thumbnail": "studio-videos/2026-12-28-CIVIC/winsport-late-opening-thumb.jpg",
+  "package": "packages/2026-12-28-CIVIC-winsport-late-opening.md",
+  "scene": "production/2026-12-28-CIVIC/scene.js",
+  "identity": "Civic Analyst lead (real map dive onto the Canada Olympic Park polygon, dated evidence chips, pipe cutaway shared with the Dec 18/21 feeder-main videos, gauge) + Storyteller drawn hill plate in three states (open/day, bare/warm, night snowmaking) + Data Explainer counter slams (3,000,000 L, 40%)",
+  "link": "https://calgaryinsight.ca/news/2026-11-24-winsport-cleared-to-use-water-for-overnight-snowmaking-as-feeder-main-/?utm_source=<facebook|instagram>&utm_medium=social&utm_campaign=winsport-late-opening",
+  "link_check": "HTTP 200 by direct request, title 'WinSport cleared to use water for overnight snowmaking as feeder main work stays on schedule | Calgary News' (no Calgary News article on the opening itself yet; this is our article on the same snowmaking story).",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-28-CIVIC.md",
+   "note": "Round 1: 10/10 PASS but 4 flags (present-tense S3/S4 text dated NOV 2026; 'full terrain park'; caption rows added; S5 gauge instead of a gun count). Round 2 APPROVED, no flags; live hill report Dec 28 confirms main runs open."
+  },
+  "narration": {
+   "lines": 8,
+   "durs": [
+    3.82,
+    4.629,
+    4.395,
+    4.693,
+    4.391,
+    4.957,
+    7.105,
+    4.939
+   ],
+   "voice": "af_heart, lane v2",
+   "asr_mean_acc": 0.992,
+   "asr_check": [],
+   "pauses_closed": [
+    4,
+    5
+   ],
+   "lexicon_added": [],
+   "names_checked": {
+    "WinSport": "phonemes wˈɪn spˈɔːɹt (correct; listen-back spells it 'Windsport')",
+    "Bearspaw": "heard correctly",
+    "Boxing Day": "heard correctly"
+   }
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "fixed on stills: hook 'FINALLY OPEN' wrapping into 'WHY SO LATE?', S1 title wrap over the date chip, S2 icons under the title, S3 feeder-main chip over the caption band, S1 north arrow over the subtitle",
+    "41.7 s, 1080x1920, 30 fps, -14.5 LUFS, peak -3.7 dBFS, 4.6 MB, no end card; counter lands on 3,000,000, gauge on 40; captions identical to the approved narration (checked by script); thumbnail checked at 270 px, full frame",
+    "ending scores 1: question to last frame 6.0 s (over the 4 s target)"
+   ]
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 490688725,
+    "uuid": "6854973460147620552",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6854973460147620552",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-28T15:00 America/Edmonton",
+    "status": "scheduled for 15:00 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 490688752,
+    "uuid": "2800708028463138140",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2800708028463138140",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-28T15:00 America/Edmonton",
+    "status": "scheduled for 15:00 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true,
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 28, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
+   }
   ]
  }
 ]
