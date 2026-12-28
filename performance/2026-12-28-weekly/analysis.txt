@@ -1,0 +1,66 @@
+TOTAL 314,194 (prev 365,675, -51,481, -14.1%)
+FB 215,256 23 -16.2% median 4654
+IG 98,419 37 -8.7% median 1324
+YT 519 24 -42.1% median 9.0
+last week's posts today: FB 366627 27 IG 122457 38
+last week FB >=10k now: [('A brick factory once stood in this Calgary park 🧱', 36879), ('Calgary, heavy snow is expected tonight ❄️', 72713), ("This Calgary bridge wasn't allowed to stand in the river. 🌉", 100358), ('Did you hear that wind this afternoon, Calgary? 💨', 42095), ("Marda Loop's name hides two people and a streetcar 🎬🚋", 18510), ('Long before the ski jumps, these slopes were a bison trap 🦬', 14748), ("Free fireworks over Prince's Island Park this New Year's Eve", 14742)]
+MOMENT share of FB+IG: 61388 FB 53922 IG 7466
+combined top [('NW Calgary was the bottom of a lake (flagship)', 101010), ('Moment: snowiest Dec 21 on record', 51119), ('Confederation Park was once a dump (flagship)', 19164), ('The Bow is curved on purpose', 11309), ('Forest Lawn Pt 1: once its own town', 10427), ('Moment: Christmas Eve chinook', 10293)]
+without biggest 213184 vs prev without biggest 285,963
+without top 3 142901
+median reel video 4205 37
+FB>=10k [('Confederation Park was once a dump (flagship)', 16949), ('Moment: snowiest Dec 21 on record', 47287), ('NW Calgary was the bottom of a lake (flagship)', 55941)]
+IG median skip 49.9 shares 1214 per1k 12.3 saves 506
+IG excl On This Day+Heroes skip 50.0 28
+IG skip<45 7 [('King Eddy taken apart brick by brick (flagship)', 44.5), ("Walden wasn't Calgary until this century", 41.3), ('Confederation Park was once a dump (flagship)', 44.1), ('Heritage Park: half the village built elsewhere (flagship)', 42.1), ('Forest Lawn Pt 1: once its own town', 43.7), ('Bearspaw feeder main replaced', 41.9), ('NW Calgary was the bottom of a lake (flagship)', 34.2)]
+IG 5+/1k 9 [('Confederation Park was once a dump (flagship)', 8.2), ('Remember This: skatepark was a football stadium', 17.9), ('Moment: Christmas Eve chinook', 15.3), ('Scam call that sounds like the police chief', 37.0), ('Forest Lawn Pt 1: once its own town', 8.0), ('The Bow is curved on purpose', 6.4), ('Moment: snowiest Dec 21 on record', 15.8), ('Right Now: where you can sled (22 hills)', 13.7), ('NW Calgary was the bottom of a lake (flagship)', 18.6)]
+views-weighted watch FB 14.5 IG 18.2
+FB slot | MOMENT 26,961.0 (2) · FLAGSHIP 10,775.0 (4) · ORIGINS 8,421.0 (1) · PM 4,714.0 (7) · HISTORY 4,494.0 (7) · NOSTALGIA 3,510.0 (1) · HEROES 1,525.0 (1)
+FB topic | right-now: weather 26,961.0 (2) · places 4,928.0 (12) · history 3,978.5 (8) · nature 3,590.0 (1)
+FB hook | you / today 26,961.0 (2) · hidden past 10,831.5 (2) · why it looks like that 8,186.0 (1) · this was all of it 7,081.5 (2) · where it comes from 5,142.0 (1) · date-led 4,494.0 (7) · place with a twist 4,021.0 (5) · where the name comes from 4,000.0 (1) · nostalgia / was once 3,510.0 (1) · story 1,525.0 (1)
+FB band | 46-75 s 6,568.5 (6) · unknown 4,973.0 (2) · <=25 s 4,714.0 (7) · 26-45 s 4,002.0 (8)
+FB tb | 20+ 47,287.0 (1) · 12-14 6,635.0 (5) · before 11 4,973.0 (2) · 17-20 4,714.0 (7) · 11-12 4,494.0 (7) · 14-17 3,510.0 (1)
+IG slot | MOMENT 3,733.0 (2) · FLAGSHIP 1,975.0 (4) · PM 1,691.0 (7) · CIVIC 1,541.0 (3) · RIGHTNOW 1,434.0 (7) · NOSTALGIA 1,285.0 (1) · ORIGINS 865.5 (4) · HISTORY 819.0 (7) · EXTRA 262.0 (1) · HEROES 200.0 (1)
+IG topic | right-now: weather 3,658.0 (3) · places 1,804.0 (12) · news 1,541.0 (3) · right-now: sport 1,096.5 (2) · right-now: city info 1,060.5 (4) · history 742.0 (11) · nature 354.0 (1) · other 262.0 (1)
+IG hook | why it looks like that 3,111.0 (1) · you / today 3,109.0 (4) · where it comes from 1,852.0 (1) · this was all of it 1,840.5 (2) · where the name comes from 1,367.0 (1) · hidden past 1,356.5 (4) · place with a twist 1,324.0 (5) · nostalgia / was once 1,285.0 (1) · you / question 1,270.0 (3) · you / place 1,212.0 (1) · headline 1,096.5 (2) · you / what's coming 1,060.5 (4) · date-led 819.0 (7) · story 200.0 (1)
+IG band | 46-75 s 1,555.5 (6) · <=25 s 1,434.0 (11) · 26-45 s 1,279.5 (14) · unknown 491.5 (6)
+IG tb | 20+ 3,808.0 (1) · 12-14 1,975.0 (6) · 17-20 1,493.0 (14) · 14-17 1,270.0 (7) · before 11 1,095.0 (2) · 11-12 819.0 (7)
+YT slot | PM 36.5 (2) · NOSTALGIA 25.0 (1) · MOMENT 24.0 (1) · RIGHTNOW 23.0 (4) · FLAGSHIP 21.0 (3) · FILM 10.5 (4) · ORIGINS 6.0 (3) · CIVIC 5.0 (3) · EXTRA 2.0 (1) · HEROES 1.0 (2)
+YT topic | right-now: city info 106.5 (2) · nature 61.0 (1) · right-now: sport 36.0 (1) · places 16.0 (9) · right-now: weather 16.0 (2) · history 6.0 (5) · news 5.0 (3) · other 2.0 (1)
+YT hook | you / what's coming 106.5 (2) · headline 36.0 (1) · nostalgia / was once 25.0 (1) · place with a twist 22.0 (3) · this was all of it 16.0 (1) · why it looks like that 12.0 (1) · - 10.5 (4) · you / today 8.0 (3) · hidden past 6.0 (3) · you / question 4.0 (3) · story 1.0 (2)
+YT band | <=25 s 24.0 (4) · 46-75 s 21.0 (5) · 26-45 s 8.0 (7) · >75 s 7.5 (2) · unknown 4.0 (6)
+YT tb | 17-20 21.0 (7) · 11-12 18.0 (2) · 12-14 14.0 (4) · before 11 7.5 (4) · 14-17 6.0 (7)
+IG skip slot | HEROES 87.0 (1) · EXTRA 65.8 (1) · RIGHTNOW 56.3 (7) · CIVIC 55.2 (3) · NOSTALGIA 52.3 (1) · PM 50.1 (7) · MOMENT 49.8 (2) · ORIGINS 49.0 (4) · HISTORY 48.3 (7) · FLAGSHIP 43.1 (4)
+IG skip topic | other 65.8 (1) · right-now: city info 57.9 (4) · right-now: sport 56.6 (2) · news 55.2 (3) · nature 53.1 (1) · history 49.9 (11) · right-now: weather 49.4 (3) · places 45.1 (12)
+IG skip hook | story 87.0 (1) · you / question 65.8 (3) · you / what's coming 57.9 (4) · headline 56.6 (2) · where it comes from 56.4 (1) · nostalgia / was once 52.3 (1) · why it looks like that 50.1 (1) · you / today 49.2 (4) · date-led 48.3 (7) · you / place 48.2 (1) · hidden past 47.8 (4) · where the name comes from 46.0 (1) · place with a twist 44.5 (5) · this was all of it 42.5 (2)
+IG skip band | <=25 s 53.9 (11) · unknown 53.8 (6) · 26-45 s 49.7 (14) · 46-75 s 44.3 (6)
+IG sh/1k slot | NOSTALGIA 17.9 (1) · MOMENT 15.5 (2) · FLAGSHIP 5.2 (4) · CIVIC 3.9 (3) · ORIGINS 2.1 (4) · RIGHTNOW 1.9 (7) · PM 1.8 (7) · HISTORY 0.0 (7) · HEROES 0.0 (1) · EXTRA 0.0 (1)
+FB TOP [('NW Calgary was the bottom of a lake (flagship)', 55941), ('Moment: snowiest Dec 21 on record', 47287), ('Confederation Park was once a dump (flagship)', 16949)] BOTTOM [('On This Day 1907: Christmas road race', 2729), ("Chinatown's blue dome modelled on an emperor's temple", 2632), ('Heroes Ep 3 part: she wrote to the Tanks †', 1525)]
+IG TOP [('NW Calgary was the bottom of a lake (flagship)', 45047), ('Right Now: where you can sled (22 hills)', 5092), ('Moment: snowiest Dec 21 on record', 3808)] BOTTOM [('Christmas message: the hardest text †', 262), ('Heroes Ep 3 part: she wrote to the Tanks †', 200), ('Right Now: most outdoor rinks still closed', 135)]
+YT TOP [('Right Now: where you can sled (22 hills)', 203), ("A wild cat lives in Calgary's neighbourhoods (bobcats)", 61), ("Right Now: Canada's world junior captain is a Flames pick", 36)] BOTTOM [('Confederation Park film (YouTube)', 1), ('Heroes Ep 3 part: she wrote to the Tanks †', 1), ('Heroes Ep 3 film: Fred McCall †', 1)]
+YT long 5 44 wm 62.9 weighted AVD 86 [('Forest Lawn Origins film (YouTube)', 227, 14)]
+YT shorts 19 475 10 YT all videos in period 2973 139 last uploads 2026-12-25 19:46:35
+YT traffic 5924 {'EXT_URL': '1%', 'HASHTAGS': '0%', 'NOTIFICATION': '0%', 'NO_LINK_OTHER': '1%', 'PLAYLIST': '0%', 'RELATED_VIDEO': '2%', 'SHORTS': '39%', 'SUBSCRIBER': '22%', 'YT_CHANNEL': '5%', 'YT_OTHER_PAGE': '2%', 'YT_PLAYLIST_PAGE': '0%', 'YT_SEARCH': '29%'}
+fb Mon [(10, 15247), (12, 14786), (11, 14246), (9, 13034), (17, 13011)]
+fb Tue [(10, 14999), (12, 14646), (11, 13949), (13, 12497), (16, 12454)]
+fb Wed [(12, 15834), (10, 15528), (11, 14677), (13, 13094), (9, 12813)]
+fb Thu [(10, 12351), (12, 11965), (11, 11510), (18, 10561), (9, 10490)]
+fb Fri [(10, 12767), (12, 12237), (11, 11682), (13, 10676), (9, 10439)]
+fb Sat [(10, 8850), (11, 7880), (12, 7871), (9, 7044), (13, 6516)]
+fb Sun [(10, 7653), (12, 6913), (18, 6739), (11, 6609), (9, 6266)]
+ig Mon [(20, 713), (19, 699), (18, 696), (16, 684), (17, 681)]
+ig Tue [(20, 732), (19, 702), (15, 697), (14, 694), (21, 689)]
+ig Wed [(21, 707), (20, 693), (12, 686), (8, 684), (11, 679)]
+ig Thu [(12, 745), (21, 736), (13, 732), (20, 732), (9, 729)]
+ig Fri [(20, 769), (19, 763), (18, 730), (17, 723), (9, 712)]
+ig Sat [(20, 565), (18, 557), (19, 542), (17, 532), (21, 532)]
+ig Sun [(18, 678), (19, 657), (20, 641), (17, 623), (12, 621)]
+yt Mon [(16, 9351), (15, 8608), (14, 7909), (10, 7794), (17, 7715)]
+yt Tue [(16, 10353), (17, 9202), (15, 9036), (14, 8899), (10, 8609)]
+yt Wed [(16, 12033), (15, 11147), (14, 10385), (10, 9951), (17, 9943)]
+yt Thu [(16, 11979), (10, 10723), (15, 10571), (14, 10183), (17, 10004)]
+yt Fri [(16, 10698), (10, 10537), (14, 10485), (13, 10208), (15, 10195)]
+yt Sat [(16, 5880), (10, 5392), (17, 5187), (12, 5108), (15, 4834)]
+yt Sun [(16, 5648), (17, 5417), (18, 5189), (15, 4563), (10, 4402)]
+RIGHTNOW trial 2 784.5 59.95 1.7433751743375174 [('Right Now: most outdoor rinks still closed', 135), ('Right Now: free street parking at Christmas', 1434)]
+RIGHTNOW normal 5 1552 56.3 1.9329896907216495 [('Right Now: Flames won, both goals from defencemen', 641), ("Right Now: Canada's world junior captain is a Flames pick", 1552), ('Right Now: free Christmas tree drop-off', 687), ('Right Now: white Christmas, 18 cm on the ground', 2560), ('Right Now: where you can sled (22 hills)', 5092)]

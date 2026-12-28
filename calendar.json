@@ -1834,9 +1834,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "Calgary's coldest and warmest New Year's Eves on record",
+  "topic": "This Calgary neighbourhood was an army base: Garrison Woods and Currie (then-and-now map; verify CFB Calgary's closure and the redevelopment with Canada Lands Company and City sources; keep the Mount Royal airfield of Dec 19 out of it)",
   "length": "15-35 s",
-  "format": "1080x1920 vertical"
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: replaces 'Calgary's coldest and warmest New Year's Eves on record' (a plain record, fails 7b's twist test; weather works only when people felt it that day, and date-led facts like the Christmas road race (2,729 FB) sat at the bottom). Replicates 'What it used to be': NW Calgary was a lake bed (55,941 FB, 45,047 IG), the Edworthy brick factory (36,879), Confederation Park was a dump (16,949). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2027-01-01",
@@ -2061,10 +2062,10 @@
   "type": "quick-insight",
   "skill": "calgary-data-explainer",
   "category": "Fun fact",
-  "topic": "The 'bunnies' on Calgary lawns aren't rabbits: they're hares that turn white for winter (verify white-tailed jackrabbit facts with City / Alberta wildlife sources)",
+  "topic": "Mahogany's lake was dug out of farmland: how Calgary's biggest lake community got a lake (map; verify the lake's size and history with the developer, City and CREB sources)",
   "length": "15-35 s",
   "format": "1080x1920 vertical",
-  "note": "Weekly review Dec 21: Replicates 'Nature that doesn't belong here' (Edworthy's mountain forest 35,123), in season. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+  "note": "Weekly review Dec 28: replaces 'the bunnies are hares' (an animal fact with no place to recognize: this week's bobcat reel made 3,590 FB and 354 IG, 53% skip). Replicates Lake Bonavista was prairie (16,084) and the lake-bed flagship (55,941). Quarry Park (Jan 7) is a different pit-to-suburb story: keep the hooks apart. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  },
  {
   "date": "2027-01-10",
@@ -2173,5 +2174,137 @@
   "length": "15-35 s",
   "format": "1080x1920 vertical",
   "note": "Weekly review Dec 21: Replicates 'Where it goes' (Bow to Hudson Bay 162,384) with this week's snow interest (62,447 FB, plow map 4,889 IG). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-14",
+  "day": "Thu",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Why is it called Mission? The Calgary neighbourhood named after a priests' mission (verify Notre-Dame de la Paix, Rouleauville and the dates with City heritage and Glenbow sources)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'How a place got its name': Marda Loop (18,510 FB, grown from 6,465 in a week) and the Red Mile (12,062). Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-15",
+  "day": "Fri",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "Downtown's riverbank was almost a railway: the 1960s plan to move the CPR tracks beside the Bow (map of today's riverbank with the plan drawn on; verify with City of Calgary Archives and Glenbow sources)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube",
+  "note": "Weekly review Dec 28: Replicates 'it was almost something else': Nose Hill almost a suburb (29,690), Fish Creek almost houses (Jan 3). Inglewood's highway (Dec 7) is a different plan and place. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-15",
+  "day": "Fri",
+  "slot": "CIVIC",
+  "type": "civic",
+  "skill": "calgary-storyteller",
+  "category": "Calgary news",
+  "topic": "Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",
+  "length": "30-60 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: News slot (Mon/Wed/Fri). Replicates the news that worked on Instagram: the police-chief scam call (37.0 shares per 1,000) and the Bearspaw pipe (2,450 views, 41.9% skip): something that changes the viewer's week. Facebook only if the story passes the 0d Facebook topic test. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-15",
+  "day": "Fri",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Ever seen a clear stripe of sky over the mountains? That's the chinook arch (verify with ECCC and University of Calgary sources)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'Nature that doesn't belong here' / weather people feel: chinook (104,071), Christmas Eve chinook moment (6,635 FB, 3,658 IG, 15.3 shares per 1,000). A sky people see, not a record. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-16",
+  "day": "Sat",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Who made the giant white head outside The Bow? Wonderland, and why you can walk inside it (verify the artist, material and access with the building's and the artist's sources)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'Who made it': Signal Hill's soldier-made numbers (38,020). The Bow's curve was Dec 22 (25 days): the hook is the sculpture, not the tower. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-17",
+  "day": "Sun",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "Why is Calgary's Central Library shaped like that? It was built over a CTrain line (3D map of the tracks under it; verify with City, Calgary Public Library and the architects' sources)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube",
+  "note": "Weekly review Dec 28: Replicates 'Why does it look like that?': the Peace Bridge (now 100,358 FB) and The Bow's curve (8,186 FB, 3,111 IG). The Dec 30 open 'why does it look like that' pick must not use the library. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-17",
+  "day": "Sun",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Where does the water go when you flush in Calgary? The treatment plants on the Bow (verify with the City's wastewater pages)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'Where it goes': the Bow to Hudson Bay (126,958) and the Elbow's source (5,142 FB, 1,852 IG). Snow storage (Jan 13) is a different 'where it goes': keep the hooks apart. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "CIVIC",
+  "type": "civic",
+  "skill": "calgary-storyteller",
+  "category": "Calgary news",
+  "topic": "Calgary news explained: the biggest Calgary story of the past two days, picked at run time and explained neutrally",
+  "length": "30-60 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: News slot (Mon/Wed/Fri). Replicates the news that worked on Instagram: the police-chief scam call (37.0 shares per 1,000) and the Bearspaw pipe (2,450 views, 41.9% skip): something that changes the viewer's week. Facebook only if the story passes the 0d Facebook topic test. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-18",
+  "day": "Mon",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Why the river looks two colours where the Elbow meets the Bow (verify with Alberta environment, City or University of Calgary sources; drop the topic if no source explains it)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'Why does it look like that?' for nature (Peace Bridge 100,358) at a place everyone knows; Fort Calgary (Dec 17) is 32 days earlier and about the fort, not the water. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-19",
+  "day": "Tue",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "skill": "calgary-storyteller",
+  "category": "Calgary story",
+  "topic": "This was all of Calgary in 1961: the city limits lit over today's map, so viewers find whether their community was in (verify the boundary with City annexation maps)",
+  "length": "60-120 s",
+  "format": "1080x1920 Short + 1920x1080 YouTube",
+  "note": "Weekly review Dec 28: Replicates 'This was all of it': the Seventeenth Avenue boundary (141,281) and the lake-bed map (55,941). Walden (Dec 26) was one community; this is the whole city. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
+ },
+ {
+  "date": "2027-01-19",
+  "day": "Tue",
+  "slot": "PM",
+  "type": "quick-insight",
+  "skill": "calgary-data-explainer",
+  "category": "Fun fact",
+  "topic": "Why is it called Nose Hill? (verify the name's origin with City and Glenbow sources; if they disagree, say so on screen)",
+  "length": "15-35 s",
+  "format": "1080x1920 vertical",
+  "note": "Weekly review Dec 28: Replicates 'How a place got its name' (Marda Loop 18,510, Red Mile 12,062). Nose Hill's 'almost a suburb' story was in November: the hook here is the name only. Daily run still applies the 7b topic test, the 0d Facebook topic test and the fact audit (sibling ideas are prompts, not facts)."
  }
 ]

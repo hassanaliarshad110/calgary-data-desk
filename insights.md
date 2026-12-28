@@ -4,6 +4,155 @@ Newest week at the top. Written by the Monday weekly review (PLAYBOOK section 0b
 
 ---
 
+## Week of Dec 21-27, 2026 (review run Dec 28, 2026)
+
+**Total: 314,194 views on this week's posts** (Facebook 215,256 on 23 reels · Instagram 98,419 on 37 reels · YouTube 519 on 24 uploads with data). Week before (Dec 14-20, measured the same way at its review): 365,675, so **-51,481 (-14.1%)**: Facebook -16.2%, Instagram -8.7%, YouTube -42.1% (YouTube is missing Sat-Sun, see below). One flagship made a third of it: "This part of Calgary used to be the bottom of a lake" (101,010 on all platforms). Without each week's biggest story: 213,184 vs 284,963. **The typical post did better:** median Facebook reel **4,654** (3,222 the week before, +44%), median Instagram reel **1,324** (493). Median Instagram 3-second skip **49.9%** (57.6%; target under 45%). Instagram shares 1,214 (1,372), **12.3 per 1,000 views** (12.7; target 5+, met); saves 506 (333). YouTube: subscribers **28** (22 at the last review; target 100 by end of January).
+
+How this was measured: per post from Metricool on Dec 28 ~11:20 (Facebook Reels FBRE02/05/10/11/13/07/08, Instagram Reels IGRE02/03/23/11/24/27/28/30/21/12/07, YouTube YTVV02/17/06/07/08/09/11/12, traffic YTTS01/02, subscribers YTEV01/05, best times for Dec 28-Jan 3), matched to log.json by caption and post time, worked out in Python (`performance/2026-12-28-weekly/`: raw pulls *.json, analyze.py, analysis.txt, tables.md, calendar_update.py). Counts are lifetime on Dec 28 for posts published Mon Dec 21 00:00 - Sun Dec 27 23:59 Calgary (Metricool timestamps run 6 h ahead), so Sunday posts have had under a day. Topic and hook types are our own labels. Facebook gives no reach, shares, saves or skip rate per reel; "Actions" is FBRE07. *Instagram comments minus our own first-comment link. † = not in the studio log (Heroes of Calgary Ep 3, the Christmas message). YouTube has no data yet for uploads after Fri Dec 25 19:46 (Walden, King Eddy, Riley Park, rinks and Flames Shorts, the King Eddy film). Instagram retention (IGRE27) came back empty. Site visits by utm_campaign are not available to this run, so clicks to calgaryinsight.ca are not measured here. The weekly YouTube long video (Vol. 2, Dec 26) and the Dec 27 year-in-review were blocked by the fact audit, so no long compilation went out this week.
+
+**Last week's posts kept growing (again):** the 27 Facebook reels of Dec 14-20 had 256,945 views at the Dec 21 review and have 366,627 today (+43%). The Edworthy brick factory went from 2,187 to 36,879, Marda Loop 6,465 to 18,510 (both now 10,000+ winners), the Peace Bridge 59,308 to 100,358, the snow warning 62,447 to 72,713. The 38 Instagram reels moved from 107,834 to 122,457.
+
+### Per platform
+
+#### Facebook Reels (23; sorted by views)
+
+| Post | Slot | Topic | Hook | Length | Posted (Calgary) | Views | Avg watch | Actions | Likes |
+|---|---|---|---|---|---|---|---|---|---|
+| NW Calgary was the bottom of a lake (flagship) | FLAGSHIP | places | place with a twist | 65 s | Mon 12:32 | **55,941** | 24 s | 140 | 624 |
+| Moment: snowiest Dec 21 on record | MOMENT | right-now: weather | you / today | 26 s | Mon 20:45 | **47,287** | 11 s | 149 | 486 |
+| Confederation Park was once a dump (flagship) | FLAGSHIP | places | hidden past | 63 s | Fri 12:31 | **16,949** | 15 s | 27 | 165 |
+| On This Day 1911: world's largest steel pipe order | HISTORY | history | date-led | 49 s | Wed 11:04 | **8,483** | 14 s | 13 | 78 |
+| Forest Lawn Pt 1: once its own town | ORIGINS | places | this was all of it | ? | Wed 10:08 | **8,421** | 16 s | 12 | 90 |
+| The Bow is curved on purpose | PM | places | why it looks like that | 20 s | Tue 18:30 | **8,186** | 10 s | 9 | 108 |
+| Moment: Christmas Eve chinook | MOMENT | right-now: weather | you / today | 30 s | Thu 13:06 | **6,635** | 10 s | 22 | 89 |
+| Walden wasn't Calgary until this century | PM | places | this was all of it | 25 s | Sat 18:30 | **5,742** | 12 s | 3 | 48 |
+| On This Day 1910: land given for an athletic ground | HISTORY | history | date-led | 42 s | Thu 11:11 | **5,642** | 8 s | 6 | 50 |
+| The Elbow River starts at this mountain lake | PM | places | where it comes from | 20 s | Fri 18:30 | **5,142** | 9 s | 5 | 62 |
+| Riley Park was a family's homestead | PM | places | hidden past | 22 s | Sun 18:30 | **4,714** | 10 s | 9 | 56 |
+| On This Day 1912: walk the world in a suit of newspapers | HISTORY | history | date-led | 48 s | Mon 11:10 | **4,654** | 10 s | 2 | 16 |
+| King Eddy taken apart brick by brick (flagship) | FLAGSHIP | places | place with a twist | 52 s | Sun 12:31 | **4,601** | 12 s | 6 | 64 |
+| On This Day 1913: four power plants | HISTORY | history | date-led | 44 s | Fri 11:03 | **4,494** | 11 s | 3 | 32 |
+| Heritage Park: half the village built elsewhere (flagship) | FLAGSHIP | places | place with a twist | 65 s | Wed 12:32 | **4,021** | 15 s | 6 | 52 |
+| Eau Claire's name came from Wisconsin | PM | places | where the name comes from | 18 s | Thu 18:30 | **4,000** | 7 s | 5 | 37 |
+| A wild cat lives in Calgary's neighbourhoods (bobcats) | PM | nature | place with a twist | 22 s | Wed 18:31 | **3,590** | 8 s | 16 | 36 |
+| Remember This: skatepark was a football stadium | NOSTALGIA | places | nostalgia / was once | 32 s | Thu 14:03 | **3,510** | 5 s | 9 | 15 |
+| On This Day 1901: land for a new ranch | HISTORY | history | date-led | 42 s | Sun 11:06 | **3,463** | 13 s | 3 | 17 |
+| On This Day 1909: City Hall's architect let go | HISTORY | history | date-led | 40 s | Tue 11:12 | **2,895** | 8 s | 2 | 17 |
+| On This Day 1907: Christmas road race | HISTORY | history | date-led | 44 s | Sat 11:10 | **2,729** | 8 s | 1 | 10 |
+| Chinatown's blue dome modelled on an emperor's temple | PM | places | place with a twist | 25 s | Mon 18:30 | **2,632** | 5 s | 2 | 13 |
+| Heroes Ep 3 part: she wrote to the Tanks † | HEROES | history | story | ? | Fri 09:02 | **1,525** | 7 s | 0 | 17 |
+
+#### Instagram Reels (37; sorted by views)
+
+| Post | Slot | Topic | Hook | Posted | Views | Avg watch | 3-s skip | Shares | per 1k views | Saves | Comments* |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| NW Calgary was the bottom of a lake (flagship) | FLAGSHIP | places | place with a twist | Mon 12:33 | **45,047** | 26.8 s | 34.2% | 836 | 18.6 | 307 | 22 |
+| Right Now: where you can sled (22 hills) | RIGHTNOW | right-now: city info | you / what's coming | Mon 19:45 | **5,092** | 12.5 s | 45.1% | 70 | 13.7 | 36 | 0 |
+| Moment: snowiest Dec 21 on record | MOMENT | right-now: weather | you / today | Mon 20:46 | **3,808** | 10.5 s | 49.4% | 60 | 15.8 | 8 | 1 |
+| Moment: Christmas Eve chinook | MOMENT | right-now: weather | you / today | Thu 13:08 | **3,658** | 10.4 s | 50.3% | 56 | 15.3 | 12 | 0 |
+| The Bow is curved on purpose | PM | places | why it looks like that | Tue 18:31 | **3,111** | 11.3 s | 50.1% | 20 | 6.4 | 8 | 1 |
+| Right Now: white Christmas, 18 cm on the ground | RIGHTNOW | right-now: weather | you / today | Wed 19:45 | **2,560** | 10.6 s | 49.1% | 5 | 2.0 | 4 | 1 |
+| Bearspaw feeder main replaced | CIVIC | news | you / today | Mon 15:05 | **2,450** | 13.8 s | 41.9% | 5 | 2.0 | 7 | 1 |
+| Riley Park was a family's homestead | PM | places | hidden past | Sun 18:31 | **2,250** | 8.4 s | 45.8% | 10 | 4.4 | 10 | 0 |
+| Confederation Park was once a dump (flagship) | FLAGSHIP | places | hidden past | Fri 12:31 | **2,194** | 14.6 s | 44.1% | 18 | 8.2 | 16 | 2 |
+| Forest Lawn Pt 1: once its own town | ORIGINS | places | this was all of it | Wed 10:07 | **1,990** | 14.0 s | 43.7% | 16 | 8.0 | 14 | 1 |
+| The Elbow River starts at this mountain lake | PM | places | where it comes from | Fri 18:31 | **1,852** | 13.2 s | 56.4% | 1 | 0.5 | 7 | 0 |
+| Heritage Park: half the village built elsewhere (flagship) | FLAGSHIP | places | place with a twist | Wed 12:31 | **1,756** | 15.7 s | 42.1% | 4 | 2.3 | 10 | 1 |
+| Walden wasn't Calgary until this century | PM | places | this was all of it | Sat 18:31 | **1,691** | 9.6 s | 41.3% | 3 | 1.8 | 4 | 0 |
+| Right Now: Canada's world junior captain is a Flames pick | RIGHTNOW | right-now: sport | headline | Fri 19:45 | **1,552** | 7.4 s | 57.0% | 3 | 1.9 | 4 | 0 |
+| Scam call that sounds like the police chief | CIVIC | news | you / question | Wed 15:05 | **1,541** | 8.9 s | 55.2% | 57 | 37.0 | 8 | 1 |
+| Right Now: free street parking at Christmas | RIGHTNOW | right-now: city info | you / what's coming | Tue 19:46 | **1,434** | 7.4 s | 55.1% | 5 | 3.5 | 3 | 0 |
+| Eau Claire's name came from Wisconsin | PM | places | where the name comes from | Thu 18:31 | **1,367** | 6.6 s | 46.0% | 3 | 2.2 | 4 | 0 |
+| On This Day 1911: world's largest steel pipe order | HISTORY | history | date-led | Wed 11:05 | **1,355** | 13.6 s | 49.9% | 4 | 3.0 | 7 | 1 |
+| King Eddy taken apart brick by brick (flagship) | FLAGSHIP | places | place with a twist | Sun 12:32 | **1,324** | 11.5 s | 44.5% | 2 | 1.5 | 5 | 1 |
+| Remember This: skatepark was a football stadium | NOSTALGIA | places | nostalgia / was once | Thu 14:05 | **1,285** | 8.0 s | 52.3% | 23 | 17.9 | 3 | 2 |
+| On This Day 1910: land given for an athletic ground | HISTORY | history | date-led | Thu 11:12 | **1,274** | 9.3 s | 47.7% | 2 | 1.6 | 4 | 0 |
+| Alberta government data breach | CIVIC | news | you / question | Fri 15:02 | **1,270** | 6.3 s | 77.1% | 5 | 3.9 | 3 | 0 |
+| Forest Lawn Pt 4: a town with its own mayor | ORIGINS | history | you / place | Sat 16:02 | **1,212** | 11.5 s | 48.2% | 5 | 4.1 | 4 | 1 |
+| On This Day 1913: four power plants | HISTORY | history | date-led | Fri 11:05 | **1,115** | 24.4 s | 48.3% | 0 | 0.0 | 2 | 0 |
+| On This Day 1912: walk the world in a suit of newspapers | HISTORY | history | date-led | Mon 11:12 | **819** | 12.7 s | 47.8% | 0 | 0.0 | 0 | 0 |
+| On This Day 1901: land for a new ranch | HISTORY | history | date-led | Sun 11:07 | **742** | 10.4 s | 50.1% | 1 | 1.3 | 4 | 0 |
+| Right Now: free Christmas tree drop-off | RIGHTNOW | right-now: city info | you / what's coming | Thu 19:45 | **687** | 5.4 s | 60.6% | 0 | 0.0 | 2 | 0 |
+| Right Now: Flames won, both goals from defencemen | RIGHTNOW | right-now: sport | headline | Sun 19:45 | **641** | 8.6 s | 56.3% | 0 | 0.0 | 0 | 0 |
+| Chinatown's blue dome modelled on an emperor's temple | PM | places | place with a twist | Mon 18:32 | **584** | 6.1 s | 53.9% | 0 | 0.0 | 0 | 0 |
+| On This Day 1907: Christmas road race | HISTORY | history | date-led | Sat 11:11 | **549** | 7.3 s | 50.0% | 0 | 0.0 | 2 | 0 |
+| Forest Lawn Pt 2: run by the province | ORIGINS | history | hidden past | Thu 16:03 | **519** | 9.4 s | 57.8% | 0 | 0.0 | 5 | 0 |
+| Forest Lawn Pt 3: Calgary's first mosque | ORIGINS | history | hidden past | Fri 16:04 | **464** | 11.7 s | 49.9% | 0 | 0.0 | 3 | 1 |
+| A wild cat lives in Calgary's neighbourhoods (bobcats) | PM | nature | place with a twist | Wed 18:31 | **354** | 8.1 s | 53.1% | 0 | 0.0 | 0 | 0 |
+| On This Day 1909: City Hall's architect let go | HISTORY | history | date-led | Tue 11:13 | **275** | 8.2 s | 48.1% | 0 | 0.0 | 0 | 0 |
+| Christmas message: the hardest text † | EXTRA | other | you / question | Thu 12:03 | **262** | 5.8 s | 65.8% | 0 | 0.0 | 0 | 0 |
+| Heroes Ep 3 part: she wrote to the Tanks † | HEROES | history | story | Fri 09:04 | **200** | 5.8 s | 87.0% | 0 | 0.0 | 0 | 0 |
+| Right Now: most outdoor rinks still closed | RIGHTNOW | right-now: city info | you / what's coming | Sat 19:45 | **135** | 5.4 s | 64.8% | 0 | 0.0 | 0 | 0 |
+
+#### YouTube uploads with data (24; sorted by views)
+
+| Upload | Kind | Posted | Views | Avg view duration | Watch min | Likes | Comments |
+|---|---|---|---|---|---|---|---|
+| Right Now: where you can sled (22 hills) | short | Mon 19:46 | 203 | 7 s | 27.0 | 0 | 1 |
+| A wild cat lives in Calgary's neighbourhoods (bobcats) | short | Wed 18:32 | 61 | 5 s | 5.3 | 2 | 1 |
+| Right Now: Canada's world junior captain is a Flames pick | short | Fri 19:46 | 36 | 5 s | 3.2 | 0 | 1 |
+| Remember This: skatepark was a football stadium | short | Thu 14:05 | 25 | 4 s | 2.0 | 0 | 1 |
+| Moment: snowiest Dec 21 on record | short | Tue 11:08 | 24 | 14 s | 5.8 | 0 | 0 |
+| NW Calgary was the bottom of a lake (flagship) | short | Mon 12:32 | 22 | 25 s | 9.5 | 1 | 0 |
+| Confederation Park was once a dump (flagship) | short | Fri 12:32 | 21 | 20 s | 7.3 | 1 | 0 |
+| Glacial Lake Calgary film (YouTube) | long | Mon 17:31 | 21 | 18 s | 6.3 | 0 | 0 |
+| Forest Lawn Pt 1: once its own town | short | Wed 10:07 | 16 | 21 s | 5.7 | 1 | 1 |
+| Forest Lawn Origins film (YouTube) | long | Wed 09:32 | 14 | 227 s | 53.0 | 0 | 0 |
+| The Bow is curved on purpose | short | Thu 11:11 | 12 | 8 s | 1.6 | 1 | 0 |
+| Right Now: free street parking at Christmas | short | Tue 19:46 | 10 | 4 s | 0.8 | 0 | 1 |
+| Right Now: white Christmas, 18 cm on the ground | short | Wed 19:46 | 8 | 11 s | 1.5 | 0 | 1 |
+| Heritage Park film (YouTube) | long | Wed 16:05 | 7 | 22 s | 2.7 | 1 | 0 |
+| Heritage Park: half the village built elsewhere (flagship) | short | Wed 12:31 | 7 | 4 s | 0.5 | 0 | 0 |
+| Forest Lawn Pt 3: Calgary's first mosque | short | Fri 16:05 | 6 | 12 s | 1.3 | 0 | 1 |
+| Forest Lawn Pt 2: run by the province | short | Thu 16:04 | 6 | 19 s | 1.9 | 0 | 1 |
+| Bearspaw feeder main replaced | short | Mon 15:06 | 6 | 20 s | 2.1 | 0 | 1 |
+| Scam call that sounds like the police chief | short | Wed 15:06 | 5 | 4 s | 0.3 | 0 | 1 |
+| Alberta government data breach | short | Fri 15:03 | 4 | 15 s | 1.0 | 1 | 1 |
+| Christmas message: the hardest text † | short | Thu 12:04 | 2 | 0 s | 0.0 | 0 | 1 |
+| Confederation Park film (YouTube) | long | Fri 17:31 | 1 | 7 s | 0.1 | 0 | 0 |
+| Heroes Ep 3 part: she wrote to the Tanks † | short | Fri 09:05 | 1 | 1 s | 0.0 | 0 | 0 |
+| Heroes Ep 3 film: Fred McCall † | long | Wed 07:47 | 1 | 47 s | 0.8 | 0 | 0 |
+
+### Medians (worked out in analyze.py; number of posts in brackets)
+- **Facebook by slot:** weather moment 26,961 (2) · flagship 10,775 (4) · Origins Part 1 8,421 (1, the one Facebook part per 0d rule 4; last week's Part 3 got 2,894) · fun fact 4,714 (7) · On This Day 4,494 (7; 2,430 the week before) · Remember This 3,510 (1) · Heroes 1,525 (1).
+- **Facebook by topic:** weather 26,961 (2) · places 4,928 (12) · history 3,979 (8) · nature 3,590 (1). **By hook:** you / today 26,961 (2) · hidden past ("was once") 10,832 (2) · why it looks like that 8,186 (1) · this was all of it 7,082 (2) · where it comes from 5,142 (1) · date-led 4,494 (7) · place with a twist 4,021 (5) · where the name comes from 4,000 (1) · nostalgia 3,510 (1) · story about a person 1,525 (1).
+- **Facebook by length:** 46-75 s 6,569 (6, the flagships) · 25 s or less 4,714 (7) · 26-45 s 4,002 (8). **By time:** 20+ 47,287 (1) · 12-14 6,635 (5) · before 11 4,973 (2) · 17-20 4,714 (7) · 11-12 4,494 (7). The time medians follow the topics that ran then.
+- **Instagram by slot (views / skip / shares per 1,000):** weather moment 3,733 / 49.8% / 15.5 · flagship 1,975 / 43.1% / 5.2 · fun fact 1,691 / 50.1% / 1.8 · news 1,541 / 55.2% / 3.9 · Right Now 1,434 / 56.3% / 1.9 · Remember This 1,285 / 52.3% / 17.9 · Origins part 866 / 49.0% / 2.1 · On This Day 819 / 48.3% / 0 · Christmas message 262 / 65.8% / 0 · Heroes 200 / 87.0% / 0.
+- **Instagram by hook (skip):** this was all of it 42.5% (2) · place with a twist 44.5% (5) · where the name comes from 46.0% (1) · hidden past 47.8% (4) · date-led 48.3% (7) · you / today 49.2% (4) · why it looks like that 50.1% (1) · headline 56.6% (2) · you / what's coming 57.9% (4) · you / question 65.8% (3) · story 87.0% (1). **By length (views / skip):** 46-75 s 1,556 / 44.3% · 25 s or less 1,434 / 53.9% · 26-45 s 1,280 / 49.7%. **By time (views):** 20+ 3,808 (1) · 12-14 1,975 (6) · 17-20 1,493 (14) · 14-17 1,270 (7) · before 11 1,095 (2) · 11-12 819 (7).
+- **Instagram targets (0d):** skip under 45% on 7 of 37 (6 of 38 the week before): lake bed 34.2%, Walden 41.3%, Bearspaw pipe 41.9%, Heritage Park 42.1%, Forest Lawn Pt 1 43.7%, Confederation Park 44.1%, King Eddy 44.5%. 5+ shares per 1,000 views on 9 of 37 (16 of 38): police-chief scam call 37.0, lake bed 18.6, skatepark 17.9, snowiest Dec 21 15.8, Christmas Eve chinook 15.3, sledding hills 13.7, Confederation Park 8.2, Forest Lawn Pt 1 8.0, The Bow 6.4.
+- **Trial vs normal reels (Right Now):** the two trials (Tue street parking 1,434, Sat rinks 135) had a median of 785 views, 60.0% skip, 1.7 shares per 1,000; the five normal Right Now reels 1,552 views, 56.3% skip, 1.9. Four trials so far: 1,170, 4,889, 1,434, 135. Still no sign that trials reach more people than the topic alone explains.
+- **YouTube:** traffic Shorts feed 39%, search **29%** (25% at the last review), subscribers 22%, channel pages 5%. Long videos: 5 uploads with data, 44 views, 63 watch minutes, view-weighted average view **1:26** (target 2:00+; 1:10 the week before). One passed 2:00: the Forest Lawn Origins film (3:47, 14 views). Shorts: 19 uploads, 475 views, median 10. Subscribers 22 to 28 (+6): reaching 100 by Jan 31 needs about 15 a week now.
+
+### Top and bottom 3
+- **Facebook top:** NW Calgary was the bottom of a lake 55,941 · did you feel that snow today? 47,287 · Confederation Park was once an informal dump 16,949. In common: a place or a day every Calgarian knows, and one plain sentence saying it used to be (or just was) something they did not expect; the two flagships opened on a map or a then-and-now picture.
+- **Facebook bottom:** On This Day 1907 Christmas road race 2,729 · Chinatown's blue dome was modelled on an emperor's temple 2,632 · Heroes Ep 3 part "She was six" 1,525. In common: no surprise about a place most people use: a date, a building many have never been inside, a person's story.
+- **Instagram top:** lake bed 45,047 (836 shares, 307 saves, 26.8 s average watch) · where you can sled 5,092 · snowiest Dec 21 3,808. In common: "you" + your own area or your own week ("Live in northwest Calgary?", "Going sledding this week?", "did you feel that snow?").
+- **Instagram bottom:** Christmas message 262 · Heroes "She was six" 200 · outdoor rinks still closed (trial reel) 135. In common: no Calgary place or number at frame 0, or a "no" answer (rinks closed) that gives nothing to do or share.
+- **YouTube top:** Where Can You Sled in a Calgary Park? 203 · Are There Bobcats in Calgary? 61 · Canada's world junior captain is a Flames pick 36. In common: a title that is the question people type. **Bottom:** Confederation Park film 1, Heroes part 1, Heroes Ep 3 film 1 (the films had under three days; Heroes titles are names, not searches).
+
+### Findings in plain words
+1. **Down 14% overall, but the usual post is up.** Last week had two big weather moments and the Peace Bridge; this week had one giant flagship. The median Facebook reel rose from 3,222 to 4,654 and the median Instagram reel from 493 to 1,324.
+2. **"This place used to be something else", shown on today's map, is the best pattern on both platforms.** The lake bed is the first history story to win Instagram too (45,047, 34.2% skip), because its Instagram first line put the viewer on the map ("Live in northwest Calgary?").
+3. **Flagships are working again** when they lead with the place's surprise: median 10,775 FB and 43.1% skip on Instagram (59.1% the week before).
+4. **Facebook place posts are judged too early.** Last week's reels grew 43% after the review; two fun facts became 10,000+ winners a week late.
+5. **One Facebook part per Origins episode works:** Forest Lawn Part 1 made 8,421 on Facebook against 220-2,894 for split parts before.
+6. **On This Day did better on Facebook (median 4,494) but still earns little on Instagram** (7 shares on 7 reels, median 819 views). Heroes (1,525 FB, 200 IG, 87% skip) and the Christmas message were the week's weakest.
+7. **YouTube is slowly turning toward search** (29% of traffic, +6 subscribers), but the week had no long compilation (blocked by the audit) and long films get very few viewers.
+
+### What to change
+- Calendar: 11 rows added (Jan 14-19, 2027), now filled to Jan 19, 2027 (22 days ahead). Two upcoming rows swapped: Dec 31 PM "coldest and warmest New Year's Eves on record" (a plain record) → Garrison Woods/Currie was an army base; Jan 9 PM "the bunnies are hares" (an animal with no place, like the bobcat reel) → Mahogany's lake was dug out of farmland. Every new row names the winner it replicates.
+- PLAYBOOK 0d replicate list: new 10,000+ winners added (lake bed 55,941, snowiest Dec 21 47,287, Confederation Park dump 16,949, brick factory now 36,879, Marda Loop now 18,510) with current counts for older winners. "What's working" rewritten for this week (5 lines).
+- Instagram: write the first line so the viewer finds themselves on the map ("Live in ___ ?") on every place/history reel, as the lake bed did. Right Now: pick topics with a practical "yes, you can" (sledding hills 5,092) over "it's closed" checks (rinks 135).
+- YouTube: Short titles as the question people type; the weekly long video needs its audit finished earlier in the week so Saturday is not missed.
+- Best times have not moved (Facebook weekdays 10:00 and 12:00, Sat/Sun 10:00; Instagram about 20:00, Thu 12:00; YouTube 16:00 daily), so section 7's table stays as it is.
+
+### For Hassan to decide (nothing changed)
+1. **PLAYBOOK section 1 still says "after 2026-12-31, stop and do nothing".** From Friday Jan 1 any run that follows it will stop, although the calendar now runs to Jan 19. Suggested: remove the end date (raised Dec 21, still open).
+2. Heroes of Calgary on Facebook and Instagram: post Part 1 and the full film only (like 0d rule 4 for Origins). This week's part made 1,525 FB / 200 IG with 87% skip.
+3. On This Day on Instagram: 7 reels, 7 shares in total. Keep it Facebook-first (it did 4,494 median there), or move the Instagram copy off the 11:00 slot?
+
+---
+
 ## Week of Dec 14-20, 2026 (review run Dec 21, 2026)
 
 **Total: 365,675 views on this week's posts** (Facebook 256,945 on 27 reels · Instagram 107,834 on 38 reels · YouTube 896 on 27 uploads with data). Week before (Dec 7-13, measured the same way): 133,378, so **+232,297 (+174%)**: Facebook +150%, Instagram +259%, YouTube +94%. Three stories made 64% of it: the Peace Bridge (80,712 on all platforms), the wind gust (79,103) and the snowfall warning (75,857). Without the two weather moments, Facebook is still +52% (156,401) and Instagram +78% (53,438); the week before had no weather moment. The typical post did not jump: median Facebook reel **3,222**, median Instagram reel **493**: 16 of the 38 Instagram reels were On This Day, Heroes or Origins parts, and most of those stayed under 600 views. Median Instagram 3-second skip **57.6%** (59.8% the week before; target under 45%). Instagram shares 1,372 (231 the week before), **12.7 per 1,000 views** (target 5+, met; 8.4 without the two moments); saves 333 (88). YouTube: 1,383 views on all videos in the period (789 the week before); subscribers **22** (17 at the last review; target 100 by end of January).
