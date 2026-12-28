@@ -1,0 +1,54 @@
+[
+ [
+  "citypage_ab52.json",
+  "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en"
+ ],
+ [
+  "metar.txt",
+  "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=36&format=raw"
+ ],
+ [
+  "alerts_api.json",
+  "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50"
+ ],
+ [
+  "hist_2026_50430.csv",
+  "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2026&Month=12&Day=1&timeframe=2&submit=Download+Data"
+ ],
+ [
+  "swob_20261221_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261221/WXO-DD/observations/swob-ml/20261221/CYYC/2026-12-21-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261222_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261222/WXO-DD/observations/swob-ml/20261222/CYYC/2026-12-22-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261223_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261223/WXO-DD/observations/swob-ml/20261223/CYYC/2026-12-23-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261224_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261224/WXO-DD/observations/swob-ml/20261224/CYYC/2026-12-24-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261225_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261225/WXO-DD/observations/swob-ml/20261225/CYYC/2026-12-25-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261226_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261226/WXO-DD/observations/swob-ml/20261226/CYYC/2026-12-26-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261227_1200.xml",
+  "https://hpfx.collab.science.gc.ca/20261227/WXO-DD/observations/swob-ml/20261227/CYYC/2026-12-27-1200-CYYC-MAN-swob.xml"
+ ],
+ [
+  "swob_20261221_1200_COR1.xml",
+  "https://hpfx.collab.science.gc.ca/20261221/WXO-DD/observations/swob-ml/20261221/CYYC/2026-12-21-1200-CYYC-MAN-COR1-swob.xml"
+ ],
+ [
+  "swob_20261228_1200.xml (= swob_20261228_1200_hpfx.xml)",
+  "https://hpfx.collab.science.gc.ca/20261228/WXO-DD/observations/swob-ml/20261228/CYYC/2026-12-28-1200-CYYC-MAN-swob.xml (also at https://dd.weather.gc.ca/today/observations/swob-ml/20261228/CYYC/2026-12-28-1200-CYYC-MAN-swob.xml today)"
+ ]
+]

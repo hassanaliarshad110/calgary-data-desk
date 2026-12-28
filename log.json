@@ -20175,5 +20175,84 @@
     "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 28, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
    }
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 1,
+  "category": "Calgary Right Now",
+  "title": "Will It Snow on New Year's Eve in Calgary? The Forecast | Calgary Right Now",
+  "topic": "New Year's Eve forecast: ECCC Calgary city forecast issued 4:00 p.m. Mon Dec 28, 2026 (22:00Z; posted 21:32Z) switched Thursday Dec 31 from 'Sunny. High plus 1.' (11:00 issue) to 'Periods of snow. High minus 3.'; Thursday night periods of snow, low minus 5; Wednesday sunny, high minus 1; Friday Jan 1, 2027 sunny, high zero.",
+  "hook": "Snow on New Year's Eve? It's in the forecast. (on screen: SNOW ON NEW YEAR'S EVE? + HIGH −3° + chip THU DEC 31 · CALGARY FORECAST, then PERIODS OF SNOW · THU DEC 31 at 1.6 s)",
+  "why_this_story": "Kind 1 (last RIGHTNOW Dec 27 was kind 2). No MOMENT posted today. The afternoon forecast flipped New Year's Eve from sunny to snow; NYE weather not covered in the last 14 days (Dec 15 covered the City's NYE event, not weather).",
+  "candidates_considered": [
+   "record snow one week later (dropped, see below)",
+   "coyote breeding season (sources conflict on months; City page gives none)",
+   "NYE transit service (covered Dec 15 and Dec 22)"
+  ],
+  "dropped": [
+   {
+    "topic": "Remember all that snow? 37.6 cm fell Dec 21 (ECCC), 6 a.m. snow depth 18 cm Dec 23 -> 10 cm Dec 28 (preliminary)",
+    "reason": "not approved after 3 audit rounds (round 1: hook mixed snowfall and depth, station name, link; round 2: Dec 21 bar used uncorrected SWOB 3 cm vs COR1 5 cm; round 3: caption record claim not attributed to CTV)",
+    "audit": "audits/2026-12-28-RIGHTNOW-snow-week-later-DROPPED.md",
+    "package": "packages/2026-12-28-RIGHTNOW-snow-week-later.md"
+   }
+  ],
+  "central_figure": "Thursday Dec 31: periods of snow, high −3 °C (ECCC Calgary forecast issued 4:00 p.m. Dec 28, 2026)",
+  "sources": [
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://weather.gc.ca/en/location/index.html?coords=51.046,-114.058",
+   "https://www.calgary.ca/events/new-years-eve.html"
+  ],
+  "package": "packages/2026-12-28-RIGHTNOW-nye-snow-forecast.md",
+  "production": "production/2026-12-28-RIGHTNOW-nye-snow-forecast/",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 15,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-28-RIGHTNOW.md"
+  },
+  "length_s": 24.4,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-RIGHTNOW-nye-snow-forecast/nye-snow-forecast.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-RIGHTNOW-nye-snow-forecast/nye-snow-forecast-thumb.jpg",
+  "identity": "explainer (lead) + storyteller drone",
+  "narration": {
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 6,
+   "check_lines": 0,
+   "pauses_closed": 0,
+   "lines_used_match": true
+  },
+  "qc": {
+   "stills": "0/0.5/1/1.5/1.7/2.4 s checked; second hook beat added at 1.6 s after first check",
+   "final": "contact sheet of 12 frames checked; cover checked at 270 px; full frame edge to edge; captions = narration; no end card; header from 3 s",
+   "loudness_lufs": -14.3,
+   "true_peak_dbfs": -3.9,
+   "size_mb": 7.0,
+   "scores": "no 0 on any QC item"
+  },
+  "forecast_recheck": "re-fetched 21:55Z before scheduling: issue 22:00Z unchanged; Wed/Thu/Thu night/Fri identical; no warnings",
+  "status": "scheduled",
+  "publish_at": "2026-12-28T19:45",
+  "posted": [
+   {
+    "metricool_id": 490926529,
+    "uuid": "-2599286653319625746",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2599286653319625746",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "REEL (normal, Monday)",
+    "publish_at": "2026-12-28T19:45 America/Edmonton",
+    "videoThumbnailUrl": "accepted",
+    "first_comment": "https://calgaryinsight.ca/?view=videos&utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+    "youtube_count_note": "YouTube posts in the 24 h around 19:45 Dec 28: Dec 27 19:45, Dec 28 12:00, 15:00, 16:00 + this = 5 (<= 8)",
+    "youtube_description_note": "Metricool uses the post text as the YouTube description (single text field); the package's longer YouTube description was not sent separately",
+    "status": "PENDING at scheduling; next run confirms"
+   }
+  ]
  }
 ]

@@ -1,0 +1,51 @@
+{
+ "swob_20261221_1200.xml": {
+  "snw_dpth_cm": "3",
+  "date_tm": "2026-12-21T12:00:00.000Z",
+  "note": "superseded: corrected report COR1 (issued 12:44 UTC) gives 5 cm"
+ },
+ "swob_20261222_1200.xml": {
+  "snw_dpth_cm": "17",
+  "date_tm": "2026-12-22T12:00:00.000Z"
+ },
+ "swob_20261223_1200.xml": {
+  "snw_dpth_cm": "18",
+  "date_tm": "2026-12-23T12:00:00.000Z"
+ },
+ "swob_20261224_1200.xml": {
+  "snw_dpth_cm": "13",
+  "date_tm": "2026-12-24T12:00:00.000Z"
+ },
+ "swob_20261225_1200.xml": {
+  "snw_dpth_cm": "12",
+  "date_tm": "2026-12-25T12:00:00.000Z"
+ },
+ "swob_20261226_1200.xml": {
+  "snw_dpth_cm": "8",
+  "date_tm": "2026-12-26T12:00:00.000Z"
+ },
+ "swob_20261227_1200.xml": {
+  "snw_dpth_cm": "8",
+  "date_tm": "2026-12-27T12:00:00.000Z"
+ },
+ "swob_20261228_1200.xml": {
+  "snw_dpth_cm": "10",
+  "date_tm": "2026-12-28T12:00:00.000Z"
+ },
+ "swob_20261221_1200_COR1.xml": {
+  "snw_dpth_cm": "5",
+  "date_tm": "2026-12-21T12:00:00.000Z",
+  "note": "corrected report, used"
+ },
+ "_used_series_cm": {
+  "2026-12-21": 5,
+  "2026-12-22": 17,
+  "2026-12-23": 18,
+  "2026-12-24": 13,
+  "2026-12-25": 12,
+  "2026-12-26": 8,
+  "2026-12-27": 8,
+  "2026-12-28": 10
+ },
+ "_checked": "COR1/COR2 checked for Dec 21-28 at 12 UTC: only Dec 21 has a correction"
+}
