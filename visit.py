@@ -474,5 +474,5 @@ def build(cache_dir, today=None, force=False):
     out['stats'] = [{'n': a, 'what': b, 'source': c} for a, b, c in STATS]
     out['areas_about'] = [{'area': a, 'about': b} for a, b, _ in AREAS]
     out['sources'] = SOURCES
-    out['checked'] = '2026-12-21'
+    out['checked'] = '2026-12-28'
     return out

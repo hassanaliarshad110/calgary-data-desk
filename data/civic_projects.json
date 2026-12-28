@@ -1,6 +1,6 @@
 {
  "note": "City facilities and pathways being built or planned that the Government of Alberta's Major Projects inventory does not list (it covers $5 million and up, and misses some City projects), checked by hand against the City's or the library's own page. Each one is placed by its community (comm) and shown in that community's ward. 'measured' says which Growth vs amenities amenity it adds when it opens; 'opens' (YYYY) and 'funded' decide whether the Forecast to 2030 counts it. The weekly check reviews every entry.",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "projects": [
   {
    "title": "Skyview Library",
@@ -132,7 +132,7 @@
    "owner": "City of Calgary",
    "amenity": true,
    "measured": "rec_centre",
-   "status": "Design: concept design done and the project about 60% designed (committee update, December 2026); the 2027-2030 budget (approved December 10, 2026) keeps the City's portion of funding; construction waits on provincial and federal funding",
+   "status": "Design: concept design done and the project about 60% designed (committee update, December 2026); the 2027-2030 budget (approved December 10, 2026) keeps the City's portion of funding; construction waits on provincial and federal funding; Coun. Andrew Yule gave a potential construction start of late 2028 (December 2026)",
    "budget": "About $500 million in all (approximate figure given to a City committee, December 2026), with about a third set aside by the City; $109 million allocated for the master plan and initial design",
    "cost": 109000000,
    "completion": "About five years after full funding",
@@ -146,7 +146,8 @@
    "sources": [
     "https://www.calgary.ca/major-projects/foothills-fieldhouse.html",
     "https://newsroom.calgary.ca/council-approves-20272030-budget-focused-on-calgarians-priorities/",
-    "https://livewirecalgary.com/2026/12/18/multisport-fieldhouse-still-the-focus-as-committee-eyes-expanded-mandate/"
+    "https://livewirecalgary.com/2026/12/18/multisport-fieldhouse-still-the-focus-as-committee-eyes-expanded-mandate/",
+    "https://livewirecalgary.com/2026/12/21/mcmahon-stadium-future-calgary-committee-sports/"
    ],
    "match": [
     "Foothills Fieldhouse",
