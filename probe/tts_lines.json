@@ -1,10 +1,15 @@
 {
  "v": [
-  "This Calgary park was a family's homestead.",
-  "Riley Park was once part of the giant Cochrane Ranch.",
-  "Then Thomas and Georgina Riley homesteaded it with their ten children.",
-  "After Thomas died, their land was left to the City.",
-  "And its rock garden was built with flagstone from Senator Patrick Burns's demolished mansion.",
-  "Did you know this? Yes or no?"
- ]
+  "On this day in nineteen hundred, Calgary's Stephen Avenue made the news.",
+  "A hundred and twenty-six years ago today, the Edmonton Bulletin reported a great fire in Calgary.",
+  "On Christmas morning, two stone blocks on Stephen Avenue burned: the Clarence and the Norman.",
+  "Both belonged to Senator James Lougheed, and the paper put the loss at about two hundred thousand dollars.",
+  "But it also said: no lives lost.",
+  "The Clarence Block on Stephen Avenue today dates from nineteen oh one, the year after the fire.",
+  "Did you know Stephen Avenue had a Christmas fire? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {"v": "am_michael"},
+  "speed": {"v": 0.9}
+ }
 }
