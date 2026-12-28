@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Acutech Electric · Unofficial design concept</title>
+<meta name="description" content="Unofficial design concept for Acutech Electric Ltd., a commercial and institutional electrical contractor in NE Calgary since 1996. Made by Hassan Ali, Calgary Insight.">
+<meta property="og:title" content="Acutech Electric · Unofficial design concept">
+<meta property="og:description" content="A concept website for Acutech Electric Ltd. in NE Calgary. Not the official site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181818'/%3E%3Cpath d='M18 5 9 18h6l-2 9 10-14h-6l1-8z' fill='%2322B5AE'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000000; --d1:#181818; --d2:#1F1F1F; --d3:#272727; --d4:#313131;
+  --paper:#FFFFFF; --paper-2:#F3F3F0; --line:#E2E2DC; --ink:#151515; --muted:#5E5E58;
+  --dmuted:#A3A39C; --dline:rgba(255,255,255,0.10);
+  --teal:#22B5AE; --teal-deep:#0E7C78; --teal-soft:#DDF3F1; --amber:#F2B33D;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Geist,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+svg{display:block;flex:none}
+a{color:inherit}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.mono{font-family:'Geist Mono',ui-monospace,monospace}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.dmuted{color:var(--dmuted)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:16px;top:-64px;background:var(--teal);color:#000;padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:56px}
+
+.concept{position:sticky;top:0;z-index:60;background:var(--amber);color:#151515;text-align:center;padding:8px 16px}
+.concept strong{font-weight:600}
+
+.navwrap{position:sticky;top:36px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0;pointer-events:none}
+nav.bar{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(24,24,24,0.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--dline);box-shadow:0 8px 24px rgba(0,0,0,0.25);color:#fff}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;gap:4px;list-style:none}
+.navlinks a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--dmuted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.navlinks a:hover{background:var(--d4);color:#fff}
+.navlinks a.current{color:#fff;background:var(--d3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:12px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(0.98)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.btn-teal{background:var(--teal);color:#000}
+.btn-teal:hover{background:#3CC7C0}
+.btn-dghost{background:transparent;border-color:rgba(255,255,255,0.22);color:#fff}
+.btn-dghost:hover{border-color:var(--teal)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#2A2A2A}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--teal-deep)}
+.btn-lg{padding:12px 16px}
+.toggle{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--dline);background:var(--d3);cursor:pointer;position:relative}
+.toggle span{position:absolute;left:11px;width:18px;height:2px;background:#fff;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.toggle span:nth-child(1){top:14px}.toggle span:nth-child(2){top:19px}.toggle span:nth-child(3){top:24px}
+.toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(24,24,24,0.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 24px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease);color:#fff}
+.panel.open{opacity:1;pointer-events:auto}
+.panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--dline);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.panel.open a{opacity:1;transform:none}
+.panel .btn{border-bottom:0;margin-top:16px;padding:12px 16px}
+
+/* hero */
+.hero{background:var(--d1);color:#fff;margin-top:-72px;padding:144px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;border:1px solid var(--dline);background:var(--d2);color:var(--dmuted)}
+.live{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{max-width:680px;margin:24px 0 16px;background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;color:var(--dmuted)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.proof{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--dline)}
+.proof div{display:flex;flex-direction:column;gap:4px}
+.proof b{font-weight:500;color:#fff}
+
+.sld{background:var(--d2);border:1px solid var(--dline);border-radius:24px;padding:24px}
+.sld-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sld svg text{font-family:'Geist Mono',monospace;font-size:11px;fill:#A3A39C}
+.sld .node{animation:nodeglow 3.2s var(--ease) infinite}
+.sld .node.n2{animation-delay:.4s}.sld .node.n3{animation-delay:.8s}.sld .node.n4{animation-delay:1.2s}.sld .node.n5{animation-delay:1.6s}.sld .node.n6{animation-delay:2s}
+@keyframes nodeglow{0%,100%{opacity:1}50%{opacity:.45}}
+.sld-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:var(--d3);color:var(--dmuted)}
+.chip i{width:6px;height:6px;border-radius:50%;background:var(--teal);display:block}
+
+/* facts strip */
+.facts{background:var(--black);color:#fff;padding:48px 0}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.fact{padding:24px;border-radius:16px;background:var(--d1);border:1px solid var(--dline)}
+.fact .num{font-family:'Geist Mono',monospace;font-size:36px;line-height:40px;font-weight:500;color:var(--teal)}
+.fact p{margin-top:8px}
+
+section.block{padding:96px 0}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head .caption-3{color:var(--teal-deep)}
+.sec-head h2{margin:12px 0 16px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{padding:24px;border-radius:16px;border:1px solid var(--line);background:#fff;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.svc:hover{transform:translateY(-4px);border-color:var(--teal)}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--teal-soft);color:var(--teal-deep);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc h3{margin-bottom:8px}
+.svc .src{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line)}
+
+/* tagline */
+.tagline{background:var(--paper-2);padding:96px 0}
+.tagline p{max-width:880px;margin:0 auto;text-align:center}
+.tagline .w{color:rgba(21,21,21,0.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--ink)}
+
+/* projects */
+.proj{background:var(--d1);color:#fff}
+.proj .sec-head .caption-3{color:var(--teal)}
+.proj .sec-head p{color:var(--dmuted)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{padding:8px 12px;border-radius:12px;border:1px solid var(--dline);background:var(--d2);color:var(--dmuted);cursor:pointer;font:inherit;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.tab:hover{color:#fff;border-color:rgba(255,255,255,0.25)}
+.tab[aria-selected="true"]{background:var(--teal);color:#000;border-color:var(--teal)}
+.site-card{display:none;grid-template-columns:320px 1fr;gap:32px;padding:32px;border-radius:24px;background:var(--d2);border:1px solid var(--dline)}
+.site-card.show{display:grid;animation:rise .6s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.site-meta .since{font-family:'Geist Mono',monospace;font-size:48px;line-height:48px;color:var(--teal);margin:12px 0}
+.site-card ul{list-style:none;display:grid;gap:12px}
+.site-card li{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:12px 16px;border-radius:12px;background:var(--d3)}
+.site-card li svg{margin-top:2px;color:var(--teal)}
+.site-card li b{font-weight:500;color:#fff}
+.site-card li span{color:var(--dmuted)}
+.surge{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:24px}
+.surge > div{padding:24px;border-radius:16px;border:1px solid rgba(242,179,61,0.35);background:var(--d2)}
+.surge .num{font-family:'Geist Mono',monospace;font-size:30px;line-height:36px;color:var(--amber)}
+.note-src{margin-top:24px;color:var(--dmuted)}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{padding:32px 24px;border-radius:16px;background:var(--paper-2)}
+.step .n{font-family:'Geist Mono',monospace;color:var(--teal-deep)}
+.step h3{margin:12px 0 8px}
+
+/* safety */
+.safe-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.badge{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:16px;border:1px solid var(--line)}
+.badge .ico{width:40px;height:40px;margin:0}
+.support{margin-top:24px;padding:24px;border-radius:16px;background:var(--teal-soft)}
+
+/* team */
+.team{background:var(--paper-2)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.person{padding:24px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.mono-av{width:56px;height:56px;border-radius:16px;background:var(--d1);color:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Geist Mono',monospace;font-size:18px;margin-bottom:16px}
+.person .role{color:var(--teal-deep);margin:4px 0 12px}
+.timeline{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.tl{padding:24px;border-right:1px solid var(--line)}
+.tl:last-child{border-right:0}
+.tl .yr{font-family:'Geist Mono',monospace;font-size:24px;line-height:32px;color:var(--ink)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:48px}
+details{border:1px solid var(--line);border-radius:16px;padding:0 24px;margin-bottom:12px;background:#fff}
+summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary .pl{transition:transform .5s var(--ease)}
+details[open] summary .pl{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--d1);color:#fff}
+.c-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.c-list{display:grid;gap:12px}
+.c-item{display:flex;gap:16px;align-items:center;padding:16px;border-radius:16px;background:var(--d2);border:1px solid var(--dline);text-decoration:none;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+a.c-item:hover{transform:translateY(-2px);border-color:var(--teal)}
+.c-item .ico{margin:0;background:var(--d3);color:var(--teal)}
+.c-card{padding:32px;border-radius:24px;background:var(--d2);border:1px solid var(--dline)}
+.mapdraw{border-radius:16px;background:var(--d3);margin:16px 0;overflow:hidden}
+
+footer{background:var(--black);color:var(--dmuted);padding:40px 0}
+.f-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:#fff}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero-grid,.safe-grid,.faq-grid,.c-grid{grid-template-columns:1fr}
+  .svc-grid,.team-grid,.steps{grid-template-columns:1fr 1fr}
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .site-card{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr 1fr}
+  .tl:nth-child(2){border-right:0}
+  .tl:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:760px){
+  .navlinks,.nav-cta{display:none}
+  .toggle{display:block}
+  nav.bar{width:100%;justify-content:space-between}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .svc-grid,.team-grid,.steps,.badges,.surge,.timeline{grid-template-columns:1fr}
+  .tl{border-right:0;border-bottom:1px solid var(--line)}
+  .tl:last-child{border-bottom:0}
+  section.block,.tagline{padding:64px 0}
+  .hero{padding:128px 0 64px}
+  .site-card{padding:24px}
+  .ctas .btn{width:100%}
+  .surge .num{font-size:24px;line-height:32px}
+  .concept{font-size:12px;line-height:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:opacity .2s linear!important}
+  .reveal{transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept body-6" role="note"><strong>Unofficial design concept by Hassan Ali · Calgary Insight.</strong> Not the official Acutech Electric website.</div>
+
+<div class="navwrap">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Acutech Electric, top of page">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#272727"/><path d="M18 5 9 18h6l-2 9 10-14h-6l1-8z" fill="#22B5AE"/></svg>
+      <span class="title-3">Acutech Electric</span>
+    </a>
+    <ul class="navlinks body-5">
+      <li><a href="#top" class="current" aria-current="page">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Project history</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-teal button-sm nav-cta" href="tel:+14032415804">
+      <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222 158.4 175.1 138a16 16 0 0 0-15.2 1.4l-25 16.7a77.4 77.4 0 0 1-36-35.8l16.6-25.3A16 16 0 0 0 117 80L97.6 33.8A16 16 0 0 0 81 24a56.3 56.3 0 0 0-49 56c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 56-49 16 16 0 0 0-10-16.6Z"/></svg>
+      403 241 5804</a>
+    <button class="toggle" aria-expanded="false" aria-controls="panel" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+<div class="panel heading-5" id="panel" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#projects">Project history</a>
+  <a href="#safety">Safety</a>
+  <a href="#team">Team</a>
+  <a href="#contact">Contact</a>
+  <a class="btn btn-teal button-md" href="tel:+14032415804">Call 403 241 5804</a>
+</div>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow caption-5"><span class="live" aria-hidden="true"></span>Calgary electrical contractor since September 1, 1996</span>
+      <h1 class="heading-1">Electrical work<br>for buildings that<br>can't switch off.</h1>
+      <p class="sub title-2">Commercial, institutional and light industrial electrical contracting from NE Calgary. Power distribution, fire alarm, structured cabling, nurse call and imaging suites, built inside working hospitals for more than 25 years.</p>
+      <div class="ctas">
+        <a class="btn btn-teal btn-lg button-md" href="tel:+14032415804">Call 403 241 5804</a>
+        <a class="btn btn-dghost btn-lg button-md" href="mailto:admin@acutechelectric.com?subject=Project%20inquiry">Send drawings to estimating</a>
+      </div>
+      <div class="proof">
+        <div><span class="caption-5 dmuted">Foothills Medical Centre</span><b class="body-5">On site since 1997</b></div>
+        <div><span class="caption-5 dmuted">Safety</span><b class="body-5">COR certified</b></div>
+        <div><span class="caption-5 dmuted">Member</span><b class="body-5">ECAA · Calgary Construction Association</b></div>
+      </div>
+    </div>
+
+    <figure class="sld reveal" aria-label="Drawing of a simple single line power diagram, from switchgear to hospital systems">
+      <div class="sld-head"><span class="caption-3 dmuted">Single line · concept drawing</span><span class="chip caption-5"><i></i>Live facility</span></div>
+      <svg viewBox="0 0 440 300" width="100%" role="img" aria-hidden="true">
+        <g stroke="#3A3A3A" stroke-width="1"><path d="M0 50h440M0 100h440M0 150h440M0 200h440M0 250h440M55 0v300M110 0v300M165 0v300M220 0v300M275 0v300M330 0v300M385 0v300" opacity=".5"/></g>
+        <g fill="none" stroke="#22B5AE" stroke-width="2">
+          <path d="M220 20v28"/>
+          <rect class="node" x="170" y="48" width="100" height="34" rx="6"/>
+          <path d="M220 82v20"/>
+          <circle class="node n2" cx="220" cy="114" r="12"/><circle class="node n2" cx="220" cy="132" r="12"/>
+          <path d="M220 144v18M80 162h280"/>
+          <path d="M80 162v26M175 162v26M265 162v26M360 162v26"/>
+          <rect class="node n3" x="48" y="188" width="64" height="30" rx="6"/>
+          <rect class="node n4" x="143" y="188" width="64" height="30" rx="6"/>
+          <rect class="node n5" x="233" y="188" width="64" height="30" rx="6"/>
+          <rect class="node n6" x="328" y="188" width="64" height="30" rx="6"/>
+          <path d="M80 218v30M175 218v30M265 218v30M360 218v30" stroke-dasharray="4 4"/>
+        </g>
+        <path d="M226 20 214 34h8l-4 10 12-16h-8l4-8z" fill="#F2B33D"/>
+        <text x="236" y="30">15 kV service</text>
+        <text x="186" y="69" fill="#fff" style="fill:#fff">SWITCHGEAR</text>
+        <text x="240" y="126">transformer</text>
+        <text x="58" y="207" style="fill:#fff">UPS</text>
+        <text x="151" y="207" style="fill:#fff">PANELS</text>
+        <text x="240" y="207" style="fill:#fff">FIRE</text>
+        <text x="335" y="207" style="fill:#fff">DATA</text>
+        <text x="40" y="268">battery bank</text>
+        <text x="138" y="268">imaging suite</text>
+        <text x="232" y="268">alarm panel</text>
+        <text x="322" y="268">wifi · nurse call</text>
+      </svg>
+      <figcaption class="sld-foot">
+        <span class="chip caption-5"><i></i>15 kV switchgear</span>
+        <span class="chip caption-5"><i></i>UPS battery banks</span>
+        <span class="chip caption-5"><i></i>Fire code upgrades</span>
+      </figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="facts" aria-label="Acutech in numbers">
+  <div class="wrap facts-grid">
+    <div class="fact reveal"><div class="num">1996</div><p class="body-6 dmuted">Founded on September 1 by Roger and Ben Albers</p></div>
+    <div class="fact reveal"><div class="num">5</div><p class="body-6 dmuted">Calgary hospitals in the project history, from Foothills to South Health Campus</p></div>
+    <div class="fact reveal"><div class="num">68 beds</div><p class="body-6 dmuted">Pandemic unit at Peter Lougheed Centre, design to completion in 3 weeks</p></div>
+    <div class="fact reveal"><div class="num">3</div><p class="body-6 dmuted">Owners running the company today: Tim Lang, Andrew McGuire and Jordan Smolak</p></div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="caption-3">Services</span>
+      <h2 class="heading-2">What we build and maintain</h2>
+      <p class="body-3 muted">Every service below comes from work Acutech has already delivered in Calgary facilities.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M215.8 119.6l-112-56A8 8 0 0 0 96 64v48H48a8 8 0 0 0 0 16h48v48a8 8 0 0 0 11.6 7.2l112-56a8 8 0 0 0 0-14.3ZM112 163.1V76.9L198.1 120Z" opacity="0"/><path d="M96 16h64a8 8 0 0 1 7.4 11.1L148.1 72H192a8 8 0 0 1 5.8 13.5l-112 120A8 8 0 0 1 72.4 197l18.9-69H48a8 8 0 0 1-7.6-10.5l48-96A8 8 0 0 1 96 16Zm5 16-40 80h41.8a8 8 0 0 1 7.7 10.1l-12.2 44.6 75.2-80.7H136a8 8 0 0 1-7.4-11.1L148.1 32Z"/></svg></div>
+        <h3 class="heading-6">Power distribution</h3>
+        <p class="body-6 muted">Switchgear, UPS battery banks and branch circuit panels, replaced inside active buildings with minimal shutdowns.</p>
+        <p class="src caption-5 muted">Delivered: 15 kV switchgear and UPS upgrades at Foothills</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M168 32h-80a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h80a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16Zm0 176H88V48h80Zm-40-24a12 12 0 1 1 12-12 12 12 0 0 1-12 12Zm-24-88a24 24 0 0 1 48 0v24a8 8 0 0 1-16 0V96a8 8 0 0 0-16 0v24a8 8 0 0 1-16 0Z"/></svg></div>
+        <h3 class="heading-6">Fire alarm systems</h3>
+        <p class="body-6 muted">Fire code upgrades that remove, replace and update alarm systems across multi building campuses.</p>
+        <p class="src caption-5 muted">Delivered: Main Building, towers and Tom Baker Cancer Centre</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M140 204a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm97.4-109.9a168 168 0 0 0-218.8 0 8 8 0 0 0 10.5 12.1 152 152 0 0 1 197.8 0 8 8 0 1 0 10.5-12.1Zm-32.4 36.3a120 120 0 0 0-154 0 8 8 0 0 0 10.3 12.3 104 104 0 0 1 133.4 0 8 8 0 1 0 10.3-12.3Zm-32.8 36.4a72 72 0 0 0-88.4 0 8 8 0 1 0 9.8 12.6 56 56 0 0 1 68.8 0 8 8 0 1 0 9.8-12.6Z"/></svg></div>
+        <h3 class="heading-6">Structured cabling and wifi</h3>
+        <p class="body-6 muted">Voice and data cabling, new wireless access points and the infrastructure behind provincial Connect Care rollouts.</p>
+        <p class="src caption-5 muted">Delivered: full facility wifi upgrade at Alberta Children's Hospital</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M168 224a8 8 0 0 1-8 8H96a8 8 0 0 1 0-16h64a8 8 0 0 1 8 8Zm53.9-40A15.9 15.9 0 0 1 208 192H48a16 16 0 0 1-13.8-24.1C43.4 152 48 128.8 48 104a80 80 0 0 1 160 0c0 24.8 4.6 48 13.8 63.9a15.9 15.9 0 0 1 .1 16.1ZM208 176c-10.7-18.5-16-43.3-16-72a64 64 0 0 0-128 0c0 28.7-5.4 53.5-16 72Z"/></svg></div>
+        <h3 class="heading-6">Nurse call systems</h3>
+        <p class="body-6 muted">Upgrades to existing nurse call systems on occupied patient units, planned around clinical care.</p>
+        <p class="src caption-5 muted">Delivered: Foothills and Peter Lougheed Centre</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88Zm0-144a56 56 0 1 0 56 56 56.1 56.1 0 0 0-56-56Zm0 96a40 40 0 1 1 40-40 40 40 0 0 1-40 40Z"/></svg></div>
+        <h3 class="heading-6">Imaging and specialty suites</h3>
+        <p class="body-6 muted">Power for MRI, CT, angiography and fluoroscopy rooms, cath labs and radiation vaults when new equipment arrives.</p>
+        <p class="src caption-5 muted">Delivered: 3T MRI at ACH, LINAC vaults at Tom Baker</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M226.8 66.5a8 8 0 0 0-12.7-2.2L176 102.4l-17.9-4.5-4.5-17.9 38.1-38.1a8 8 0 0 0-2.2-12.7A72 72 0 0 0 88 107.2L34.5 153.4a8 8 0 0 0-.4 11.7l56.8 56.8a8 8 0 0 0 11.7-.4L148.8 168a72 72 0 0 0 78-101.5ZM160 152a55.7 55.7 0 0 1-24.4-5.6 8 8 0 0 0-9.4 1.5l-28.3 32.6-30.5-30.5 32.6-28.3a8 8 0 0 0 1.5-9.4A56 56 0 0 1 168 48.3l-30.3 30.3a8 8 0 0 0-2.1 7.6l6.2 24.9a8 8 0 0 0 5.8 5.8l24.9 6.2a8 8 0 0 0 7.6-2.1L210 90.7A56 56 0 0 1 160 152Z"/></svg></div>
+        <h3 class="heading-6">Facilities maintenance</h3>
+        <p class="body-6 muted">Working directly with facility maintenance teams to add power, communications, security and lighting as needs change.</p>
+        <p class="src caption-5 muted">Ongoing at four Calgary hospitals</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <p class="heading-2" id="tagline">Replacing switchgear in a working hospital leaves no room for guesswork. Calgary has trusted that kind of job to Acutech since 1996.</p>
+</section>
+
+<section class="block proj" id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="caption-3">Project history</span>
+      <h2 class="heading-2">Five hospitals. Decades on site.</h2>
+      <p class="body-3">Pick a facility to see the work. Every line is taken from Acutech's own project list.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Facilities">
+      <button class="tab body-5" role="tab" aria-selected="true" aria-controls="p-fmc" id="t-fmc">Foothills Medical Centre</button>
+      <button class="tab body-5" role="tab" aria-selected="false" aria-controls="p-ach" id="t-ach">Alberta Children's Hospital</button>
+      <button class="tab body-5" role="tab" aria-selected="false" aria-controls="p-rgh" id="t-rgh">Rockyview General</button>
+      <button class="tab body-5" role="tab" aria-selected="false" aria-controls="p-plc" id="t-plc">Peter Lougheed Centre</button>
+      <button class="tab body-5" role="tab" aria-selected="false" aria-controls="p-shc" id="t-shc">South Health Campus</button>
+    </div>
+
+    <div class="site-card show" role="tabpanel" id="p-fmc" aria-labelledby="t-fmc">
+      <div class="site-meta"><span class="caption-3 dmuted">Maintained and crewed since</span><div class="since">1997</div><p class="body-6 dmuted">Acutech's longest running site, including the Tom Baker Cancer Centre.</p></div>
+      <ul class="body-6">
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>15 kV switchgear replacement.</b> <span>Removed and replaced in the active facility with minimal shutdown and disruption.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Fire code upgrades.</b> <span>Alarm systems in the Main Building, Special Services Building, North and South Towers and Tom Baker Cancer Centre.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>LINAC vault replacements.</b> <span>Every radiation vault at Tom Baker upgraded for new targeted radiation machines.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>UPS upgrade.</b> <span>New battery banks in the Main Building, SSB and McCaig Tower, with UPS branch circuit panels through the facility.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Cath lab, burn unit and imaging.</b> <span>Cardiac CT X ray replacement, the Allied Burn Unit renovation, MRI, CT, angiography and fluoroscopy installs.</span></div></li>
+      </ul>
+    </div>
+    <div class="site-card" role="tabpanel" id="p-ach" aria-labelledby="t-ach">
+      <div class="site-meta"><span class="caption-3 dmuted">Working here constantly since</span><div class="since">2011</div><p class="body-6 dmuted">Pediatric care, simulation training and the full facility network.</p></div>
+      <ul class="body-6">
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Wifi infrastructure upgrade.</b> <span>New wireless access points for the full facility, Rotary Flames House and the CDC building.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>3T MRI, CT and fluoroscopy.</b> <span>Existing installations removed, replaced and upgraded for new diagnostic imaging equipment.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>KidSIM Simulation Centre.</b> <span>Training operating rooms for AHS staff and students.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Mental health inpatient rooms.</b> <span>Upgrades to existing pediatric mental health rooms.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Connect Care and Good Earth.</b> <span>Infrastructure for the provincial Connect Care rollout, plus the Good Earth coffee house renovation.</span></div></li>
+      </ul>
+    </div>
+    <div class="site-card" role="tabpanel" id="p-rgh" aria-labelledby="t-rgh">
+      <div class="site-meta"><span class="caption-3 dmuted">Working here constantly since</span><div class="since">2008</div><p class="body-6 dmuted">Critical care, mechanical support and medication rooms.</p></div>
+      <ul class="body-6">
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>ICU, CCU and GI units.</b> <span>Electrical work for a new Intensive Care Unit, Critical Care Unit and Gastrointestinal Unit.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Chiller replacement.</b> <span>Replacement and addition of a new chiller in the existing facility.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Med room upgrades.</b> <span>Medication rooms replaced on Units 47, 48, 57, 58 and 59.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Imaging and Connect Care.</b> <span>MRI, CT, angiography and fluoroscopy installs, plus Connect Care wifi infrastructure.</span></div></li>
+      </ul>
+    </div>
+    <div class="site-card" role="tabpanel" id="p-plc" aria-labelledby="t-plc">
+      <div class="site-meta"><span class="caption-3 dmuted">Working here constantly since</span><div class="since">2013</div><p class="body-6 dmuted">Pandemic capacity, air handling and patient systems.</p></div>
+      <ul class="body-6">
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Pandemic facility.</b> <span>Emergency installation of a 68 bed unit in 3 weeks, design to completion, during 2020.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Fan wall upgrade.</b> <span>Existing air handling units removed and replaced with new fan walls.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Nurse call and imaging.</b> <span>Nurse call upgrades plus CT, angiography and fluoroscopy installs.</span></div></li>
+      </ul>
+    </div>
+    <div class="site-card" role="tabpanel" id="p-shc" aria-labelledby="t-shc">
+      <div class="site-meta"><span class="caption-3 dmuted">Field hospital build</span><div class="since">2020</div><p class="body-6 dmuted">Emergency capacity during the pandemic, plus ongoing facilities work.</p></div>
+      <ul class="body-6">
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Field hospital.</b> <span>Emergency installation of a 90 bed unit and a 97 bed unit over 3 months, design to completion.</span></div></li>
+        <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.7 77.7l-128 128a8 8 0 0 1-11.3 0l-56-56a8 8 0 0 1 11.3-11.3L96 188.7 218.3 66.3a8 8 0 0 1 11.3 11.3Z"/></svg><div><b>Facilities maintenance and engineering.</b> <span>Additional power, communications, security and lighting with the maintenance team.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="surge">
+      <div class="reveal"><div class="num">68 beds · 3 weeks</div><p class="body-6 dmuted">Peter Lougheed Centre pandemic unit, 2020</p></div>
+      <div class="reveal"><div class="num">90 + 97 beds · 3 months</div><p class="body-6 dmuted">South Health Campus field hospital, 2020</p></div>
+    </div>
+    <p class="note-src caption-5">Source: Acutech Electric's published project history. In this concept it is one tap from every page.</p>
+  </div>
+</section>
+
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="caption-3">Working with us</span>
+      <h2 class="heading-2">From scope to energized</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n body-5">01</span><h3 class="heading-6">Send the scope</h3><p class="body-6 muted">Email drawings, specs or a tender package to admin@acutechelectric.com, or call the office.</p></div>
+      <div class="step reveal"><span class="n body-5">02</span><h3 class="heading-6">Priced by a project manager</h3><p class="body-6 muted">Estimates come from a partner who has estimated and managed Acutech projects since 2009.</p></div>
+      <div class="step reveal"><span class="n body-5">03</span><h3 class="heading-6">Built by our crew</h3><p class="body-6 muted">Journeymen led by a master electrician and partner, under a COR certified safety program.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="safety" style="padding-top:0">
+  <div class="wrap safe-grid">
+    <div class="reveal">
+      <span class="caption-3" style="color:var(--teal-deep)">Safety and affiliations</span>
+      <h2 class="heading-3" style="margin:12px 0 16px">Prequalified for the sites where safety records get checked first.</h2>
+      <p class="body-3 muted">Acutech holds a Certificate of Recognition and belongs to the associations that set the standard for Alberta electrical and construction work. Partner Andrew McGuire has served on the ECAA Calgary Chapter since 2012 and its provincial board since 2017.</p>
+      <div class="support">
+        <span class="caption-3" style="color:var(--teal-deep)">Proud supporters of</span>
+        <p class="title-3" style="margin-top:8px">Heart Beats, supporting children with heart disease</p><p class="title-3">Terry Fox Foundation</p>
+      </div>
+    </div>
+    <div class="badges">
+      <div class="badge reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v56c0 52.7 25.5 84.6 46.9 102.1 23 18.8 46 25.2 47 25.5a8 8 0 0 0 4.2 0c1-.3 24-6.7 47-25.5C198.5 196.6 224 164.7 224 112V56a16 16 0 0 0-16-16Zm0 72c0 37.1-13.7 67.2-40.7 89.4A129.3 129.3 0 0 1 128 223.4a128.3 128.3 0 0 1-38.9-21.8C61.8 179.3 48 149.2 48 112V56h160Z"/></svg></div><div><p class="title-3">COR</p><p class="caption-5 muted">Certificate of Recognition, workplace safety</p></div></div>
+      <div class="badge reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M215.8 119.6 135.4 32.8a8 8 0 0 0-14.8 0L40.2 119.6A8 8 0 0 0 48 128h24v80a8 8 0 0 0 8 8h96a8 8 0 0 0 8-8v-80h24a8 8 0 0 0 7.8-8.4Z" opacity=".2"/><path d="M128 24 32 120h32v96h128v-96h32Zm48 80v96H80v-96H70.6L128 46.6l57.4 57.4Z"/></svg></div><div><p class="title-3">ECAA</p><p class="caption-5 muted">Electrical Contractors Association of Alberta</p></div></div>
+      <div class="badge reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M240 208h-16V96a16 16 0 0 0-16-16h-48V48a16 16 0 0 0-16-16H48a16 16 0 0 0-16 16v160H16a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16ZM208 96v112h-48V96ZM48 48h96v160h-16v-48a8 8 0 0 0-8-8H80a8 8 0 0 0-8 8v48H48Zm64 160H88v-40h24ZM64 80a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H72a8 8 0 0 1-8-8Zm48 0a8 8 0 0 1 8-8h0a8 8 0 0 1 0 16h0a8 8 0 0 1-8-8Zm-48 40a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H72a8 8 0 0 1-8-8Zm48 0a8 8 0 0 1 8-8h0a8 8 0 0 1 0 16h0a8 8 0 0 1-8-8Z"/></svg></div><div><p class="title-3">Calgary Construction Association</p><p class="caption-5 muted">Member</p></div></div>
+      <div class="badge reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a96 96 0 1 1-96-96 96 96 0 0 1 96 96Z" opacity=".2"/><path d="M128 24a104 104 0 1 0 104 104A104.1 104.1 0 0 0 128 24Zm45.7 85.7-56 56a8 8 0 0 1-11.3 0l-24-24a8 8 0 0 1 11.3-11.3L112 148.7l50.3-50.4a8 8 0 0 1 11.3 11.4Z"/></svg></div><div><p class="title-3">WCB Alberta · ACSA</p><p class="caption-5 muted">Workers' Compensation Board and Alberta Construction Safety Association</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block team" id="team">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="caption-3">Our team</span>
+      <h2 class="heading-2">Owners who came up through the trade</h2>
+    </div>
+    <div class="team-grid">
+      <article class="person reveal"><div class="mono-av" aria-hidden="true">TL</div><h3 class="heading-6">Tim Lang</h3><p class="role body-5">President</p><p class="body-6 muted">More than 30 years in electrical contracting. Started as an apprentice and has led Acutech's commercial and institutional work since taking ownership in 2006.</p></article>
+      <article class="person reveal"><div class="mono-av" aria-hidden="true">AM</div><h3 class="heading-6">Andrew McGuire</h3><p class="role body-5">PM / Estimator and Partner</p><p class="body-6 muted">Joined Acutech in 2003 as a third year electrician, journeyman and interprovincial in 2005, estimator and project manager from 2009, partner since 2020.</p></article>
+      <article class="person reveal"><div class="mono-av" aria-hidden="true">JS</div><h3 class="heading-6">Jordan Smolak</h3><p class="role body-5">Master Electrician and Partner</p><p class="body-6 muted">Began at Acutech as an apprentice in 2003 and rose to master electrician. Partner since 2020, with safety first on every job.</p></article>
+    </div>
+    <div class="timeline reveal" aria-label="Company timeline">
+      <div class="tl"><div class="yr">1996</div><p class="body-6 muted">Roger and Ben Albers open Acutech on September 1</p></div>
+      <div class="tl"><div class="yr">1997</div><p class="body-6 muted">Work begins at Foothills Medical Centre</p></div>
+      <div class="tl"><div class="yr">2006</div><p class="body-6 muted">Tim Lang and Scott Albers take ownership</p></div>
+      <div class="tl"><div class="yr">2020</div><p class="body-6 muted">Scott retires; Jordan Smolak and Andrew McGuire join the ownership</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="caption-3" style="color:var(--teal-deep)">FAQ</span>
+      <h2 class="heading-3" style="margin:12px 0 16px">Questions general contractors and facility managers ask</h2>
+      <p class="body-3 muted">Not answered here? Call 403 241 5804 or email the office.</p>
+    </div>
+    <div>
+      <details><summary class="title-3">What kind of work does Acutech do?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">Electrical contracting and structured cabling for commercial, institutional and light industrial buildings: power distribution, fire alarm, nurse call, data and wifi, imaging suites and facilities maintenance.</p></details>
+      <details><summary class="title-3">Can you work in a building that stays open?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">Yes. Most of Acutech's project history is inside operating hospitals, including a 15 kV switchgear replacement at Foothills done with minimal shutdown and disruption.</p></details>
+      <details><summary class="title-3">How fast can you mobilize?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">Timing depends on the job. In 2020 the crew took a 68 bed pandemic unit at Peter Lougheed Centre from design to completion in 3 weeks. Call to talk through your schedule.</p></details>
+      <details><summary class="title-3">How do I send a tender or drawings?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">Email admin@acutechelectric.com. The fax line, 403 241 5224, is also listed for documents.</p></details>
+      <details><summary class="title-3">Are you safety certified?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">Acutech shows a Certificate of Recognition (COR) and lists WCB Alberta and the Alberta Construction Safety Association among its affiliations.</p></details>
+      <details><summary class="title-3">Where is your office?<svg class="pl" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><p class="body-6">7 Skyline Crescent NE, Calgary, in the Skyline West area of NE Calgary.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap c-grid">
+    <div class="reveal">
+      <span class="caption-3" style="color:var(--teal)">Contact</span>
+      <h2 class="heading-2" style="margin:12px 0 16px">Have a project in a building that can't go dark?</h2>
+      <p class="body-3 dmuted" style="margin-bottom:32px">Call the office or send your drawings. A partner will look at it.</p>
+      <div class="c-list">
+        <a class="c-item" href="tel:+14032415804"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222 158.4 175.1 138a16 16 0 0 0-15.2 1.4l-25 16.7a77.4 77.4 0 0 1-36-35.8l16.6-25.3A16 16 0 0 0 117 80L97.6 33.8A16 16 0 0 0 81 24a56.3 56.3 0 0 0-49 56c0 79.4 64.6 144 144 144a56.3 56.3 0 0 0 56-49 16 16 0 0 0-10-16.6Z"/></svg></div><div><p class="caption-5 dmuted">Phone</p><p class="title-3">403 241 5804</p></div></a>
+        <a class="c-item" href="mailto:admin@acutechelectric.com?subject=Project%20inquiry"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.6 16L128 133.1 52.6 64ZM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2Z"/></svg></div><div><p class="caption-5 dmuted">Email</p><p class="title-3">admin@acutechelectric.com</p></div></a>
+        <div class="c-item"><div class="ico"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M214.6 48H80V40a16 16 0 0 0-16-16H48a16 16 0 0 0-16 16v176a16 16 0 0 0 16 16h16a16 16 0 0 0 16-16v-8h134.6A17.4 17.4 0 0 0 232 190.6V65.4A17.4 17.4 0 0 0 214.6 48ZM64 216H48V40h16Zm152-25.4a1.4 1.4 0 0 1-1.4 1.4H80V64h134.6a1.4 1.4 0 0 1 1.4 1.4ZM196 92a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm0 40a12 12 0 1 1-12-12 12 12 0 0 1 12 12Zm0 40a12 12 0 1 1-12-12 12 12 0 0 1 12 12Z"/></svg></div><div><p class="caption-5 dmuted">Fax</p><p class="title-3">403 241 5224</p></div></div>
+      </div>
+    </div>
+    <div class="c-card reveal">
+      <p class="caption-3 dmuted">Shop and office</p>
+      <p class="heading-6" style="margin-top:8px">7 Skyline Crescent NE<br>Calgary, AB T2K 5X2</p>
+      <svg class="mapdraw" viewBox="0 0 400 200" width="100%" role="img" aria-label="Simple drawn marker for 7 Skyline Crescent NE">
+        <rect width="400" height="200" fill="#272727"/>
+        <path d="M0 70h400" stroke="#3E3E3E" stroke-width="14"/>
+        <path d="M300 0v200" stroke="#3E3E3E" stroke-width="16"/>
+        <path d="M120 70c0 40 30 70 80 70h100" fill="none" stroke="#353535" stroke-width="8"/>
+                <text x="12" y="60" fill="#A3A39C" font-family="Geist Mono, monospace" font-size="11">Skyline West · NE Calgary</text>
+        <text x="132" y="160" fill="#A3A39C" font-family="Geist Mono, monospace" font-size="11">Skyline Cr NE</text>
+        <circle cx="210" cy="138" r="14" fill="#22B5AE" opacity=".25"/><circle cx="210" cy="138" r="6" fill="#22B5AE"/>
+      </svg>
+      <a class="btn btn-teal button-md" href="https://maps.google.com/?q=7+Skyline+Cr+NE,+Calgary,+AB+T2K+5X2" target="_blank" rel="noopener">Open in Google Maps</a>
+      <p class="caption-5 dmuted" style="margin-top:16px">Drawing is a sketch for orientation only.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap f-row caption-5">
+    <p>Acutech Electric Ltd. · 7 Skyline Cr NE, Calgary · Since 1996</p>
+    <p>Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca/">Calgary Insight</a>. Not the official Acutech Electric website. Facts taken from acutechelectric.com.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var t=document.querySelector('.toggle'),p=document.getElementById('panel');
+  function setMenu(open){t.setAttribute('aria-expanded',open);t.setAttribute('aria-label',open?'Close menu':'Open menu');p.classList.toggle('open',open);p.setAttribute('aria-hidden',!open);
+    p.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});}
+  t.addEventListener('click',function(){setMenu(t.getAttribute('aria-expanded')!=='true');});
+  p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(tab){tab.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false');document.getElementById(x.getAttribute('aria-controls')).classList.remove('show');});
+    tab.setAttribute('aria-selected','true');document.getElementById(tab.getAttribute('aria-controls')).classList.add('show');});});
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){if(reduce)el.classList.add('in');else io.observe(el);});
+
+  var tg=document.getElementById('tagline');
+  var words=tg.textContent.trim().split(/\s+/);
+  tg.innerHTML=words.map(function(w){return '<span class="w">'+w+'</span>';}).join(' ');
+  var spans=tg.querySelectorAll('.w');
+  if(reduce){spans.forEach(function(s){s.classList.add('on');});}
+  else{var ticking=false;function upd(){var line=window.innerHeight*0.7;spans.forEach(function(s){if(s.getBoundingClientRect().top<line)s.classList.add('on');});ticking=false;}
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});upd();}
+
+  var links=document.querySelectorAll('.navlinks a');
+  var secs=['top','services','projects','team','contact'].map(function(id){return document.getElementById(id);});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){var on=l.getAttribute('href')==='#'+e.target.id;l.classList.toggle('current',on);if(on)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});}});},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){if(s)so.observe(s);});
+})();
+</script>
+</body>
+</html>
