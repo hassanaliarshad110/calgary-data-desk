@@ -20156,9 +20156,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-28T15:00 America/Edmonton",
-    "status": "scheduled for 15:00 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-28 PM run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4722422778078606"
+    }
    },
    {
     "metricool_id": 490688752,
@@ -20169,10 +20172,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-28T15:00 America/Edmonton",
-    "status": "scheduled for 15:00 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-28 PM run)",
     "firstCommentText": true,
     "videoThumbnailUrl": true,
-    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 28, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)"
+    "youtube_count_note": "YouTube posts published or scheduled 24 h either side of 15:00 Dec 28, with this one: 6 (<= 8; today's 18:30 and 19:45 slots would make 8)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhgbJbnqjye/",
+     "youtube": "https://www.youtube.com/shorts/wNxCKoX5uoc"
+    }
    }
   ]
  },
@@ -20280,6 +20287,92 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Pelicans in Calgary? Yes, on the Bow River in Summer (pelicans have been seen fishing right here in Calgary)",
+  "topic_used": "American white pelicans on the Bow River in Calgary: spotted feeding from the Calgary Zoo down to Fish Creek Provincial Park; biologist Chris Fisher told CBC (Jul 15, 2019) the Bow's pelicans were 'teenagers' not yet of breeding age, staying until late September or October before migrating south to the United States; wingspan 2.4–2.9 m (The Canadian Encyclopedia).",
+  "changed_from_calendar": "Angle kept, wording narrowed: no City or Alberta government page read says 'every summer', so the video says pelicans 'have been seen' (CBC 2019) and adds the second twist from the same report (they were teenagers, too young to breed).",
+  "central_figure": "Wingspan 2.4–2.9 m (The Canadian Encyclopedia); 'teenagers' too young to breed (biologist Chris Fisher, CBC News, Jul 15, 2019)",
+  "sources": [
+   "https://www.cbc.ca/lite/story/1.5211935",
+   "https://thecanadianencyclopedia.ca/en/article/pelican"
+  ],
+  "length_s": 23.0,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-PM/bow-river-pelicans.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-PM/bow-river-pelicans-thumb.jpg",
+  "package": "packages/2026-12-28-PM-bow-river-pelicans.md",
+  "production": "production/2026-12-28-PM/",
+  "identity": "Data Explainer lead (kinetic hook, wingspan bar, stamp, chips) + Civic real map (Bow River route zoo to Fish Creek, pins) + Storyteller drawn plates (pelicans, river island, migration sweep)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-28-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 6,
+   "check": 0,
+   "pauses_closed": [
+    0
+   ],
+   "note": "first run stuck installing ffmpeg on the runner for 13 min; cancelled and re-run (attempt 2) succeeded"
+  },
+  "qc": {
+   "stills": "pass (after fixes: hook pelicans mid-frame and larger, BOW RIVER labels clear of captions and edge, Fish Creek pin on the Bow, route map refit, source chip moved)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loudness_lufs": -14.5
+  },
+  "link": "https://calgaryinsight.ca/visit/river/ (curl 200, title 'River & pathways: a visitor's guide · Calgary Insight'; WebFetch refused by a permission timeout, as on Dec 24-27)",
+  "youtube_count_note": "YouTube posts in the 24 h around 18:30 Dec 28: Dec 27 18:30 and 19:45, Dec 28 12:00, 15:00, 16:00, 19:45, plus this one = 7 (cap 8)",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 491099265,
+    "uuid": "7064998854895749890",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7064998854895749890",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-28T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   },
+   {
+    "metricool_id": 491099288,
+    "uuid": "3451025114207898942",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3451025114207898942",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-28T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "firstCommentText": true,
+    "videoThumbnailUrl": true
+   }
   ]
  }
 ]

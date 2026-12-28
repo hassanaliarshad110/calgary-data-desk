@@ -110,7 +110,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · Facebook: [reel](https://facebook.com/reel/1861813701533602) · Instagram: [reel](https://www.instagram.com/reel/DhZEe_3yt5C/) · (YouTube Short deferred, daily cap)
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
-
+- [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · (scheduled, not published yet: Facebook Reel 18:30, Metricool 491099265; Instagram Reel + YouTube Short 18:30, Metricool 491099288)
 
 ## Calgary News Explained
 
@@ -120,7 +120,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Monday/Wednesday/Friday news explained.
 
 ### To add
-- [ ] 2026-12-28 · Why Did Calgary's WinSport Ski Hill Open So Late? · (scheduled, not published yet: Facebook Reel 15:00, Metricool 490688725; Instagram Reel + YouTube Short 15:00, Metricool 490688752)
+- [ ] 2026-12-28 · Why Did Calgary's WinSport Ski Hill Open So Late? · YouTube: [Short](https://www.youtube.com/shorts/wNxCKoX5uoc) · Facebook: [reel](https://facebook.com/reel/4722422778078606) · Instagram: [reel](https://www.instagram.com/reel/DhgbJbnqjye/)
 - [ ] 2026-12-25 · Alberta Government Data Breach: What to Know If You're Affected · YouTube: [Short](https://www.youtube.com/shorts/KkcFbjM5uz4) · Instagram: [reel](https://www.instagram.com/reel/DhYsoEkBNB5/)
 - [ ] 2026-12-14 · Alberta School Flag Rules Explained: What Changes January 4 · YouTube: [Short](https://www.youtube.com/shorts/8BOpekUaYok) · Instagram: [reel](https://www.instagram.com/reel/Dg8YKHGi8gr/)
 - [ ] 2026-12-04 · Calgary to Edmonton by High-Speed Train? Alberta Asks for Proposals · YouTube: [Short](https://www.youtube.com/shorts/GDDpn94vqKo) · Facebook: [reel](https://facebook.com/reel/1194343289647307)
