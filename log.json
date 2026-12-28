@@ -19896,5 +19896,124 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue",
+  "topic_used": "Edmonton Bulletin, Fri Dec 28, 1900, p. 6, 'GREAT FIRE IN CALGARY.': the Clarence and Norman blocks on Stephen Avenue burned on Christmas morning; solid stone; owned by Senator Lougheed; 'Loss about $200,000'; 'No lives lost.'; the Herald praised the fire brigade and mounted police. Today beat: the Clarence Block (120 8 Ave SW) dates from 1901 (City heritage inventory). Not claimed: cause, tenants, Norman Block's later history, later fires, the 2022-23 redevelopment proposal.",
+  "changed_from_calendar": null,
+  "paper": "Edmonton Bulletin (Edmonton, Alta., semi-weekly)",
+  "page": 6,
+  "year": 1900,
+  "issue_date": "1900-12-28",
+  "archive_id": "EDD_1900122801",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (library stamp and the columns below cropped out); p. 6 running head; p. 6 the whole item from the headline to 'in quelling the fire.' (the LOCAL notes below cropped out)",
+  "scan_credit": "Edmonton Bulletin, Dec 28, 1900, p. 6 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "Loss about $200,000 (as printed); Clarence Block dated 1901",
+  "sources": [
+   "https://archive.org/details/EDD_1900122801",
+   "https://archive.org/metadata/EDD_1900122801",
+   "https://archive.org/download/EDD_1900122801/page/n0.jpg",
+   "https://archive.org/download/EDD_1900122801/page/n5.jpg",
+   "https://archive.org/download/EDD_1900122801/EDD_1900122801_djvu.txt",
+   "https://archive.org/download/CAH_1900122701/CAH_1900122701_djvu.txt",
+   "https://www.calgary.ca/content/dam/www/pda/pd/documents/heritage-planning/heritage-walking-tours/heritage-stephen-ave-student-walk-tour-teacher-guide.pdf",
+   "https://calgaryheritage.org/wp/wp-content/uploads/2022/11/Stephen-Ave-Fact-Sheet.pdf",
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/stephenave-be8fh",
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/stephenave-mn3hj-7zhpy",
+   "https://globalnews.ca/news/9632540/developer-turfs-stephen-avenue-skyscraper-project-calgary/",
+   "https://en.wikipedia.org/wiki/Stephen_Avenue",
+   "https://assets.cushmanwakefield.com/-/pmedia/257294/0/historic-bank-of-montreal-building_140-8-ave-sw_apr2026.pdf",
+   "https://www.openstreetmap.org/copyright",
+   "https://data.calgary.ca",
+   "https://calgaryinsight.ca/visit/downtown/"
+  ],
+  "package": "packages/2026-12-28-HISTORY-1900-stephen-avenue-fire.md",
+  "production": "production/2026-12-28-HISTORY-1900-stephen-avenue-fire/",
+  "identity": "storyteller (B&W drawn generic 1900 stone main street before dawn with a faint smoke wisp, hook on screen at frame 0, 'NO LIVES LOST' stamp; sepia desk with torn clippings and highlighted words; $200,000 'as printed' counter; today's downtown from above (OSM building footprints + Bow River) with Stephen Avenue band and pin, 'CLARENCE BLOCK · 1901'; kinetic closing question over the drawn street in daylight)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe (run 52301143070)",
+   "lines": 7,
+   "mean_acc": 0.976,
+   "check": [
+    3
+   ],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "note": "line 3 flagged only for digit transcription ('$200,000' heard as digits) and Lougheed heard as 'Laheed' (the voice list's LAW-heed); line 1 'Bulletin | reported' and line 3 'two | hundred' pauses closed to about 0.06 s, waveform checked, natural joins; 'Stephen' heard as 'Steven' (correct); long sentence pauses trimmed by trim_silence.py"
+  },
+  "length_s": 39.4,
+  "video_path": "studio-videos/2026-12-28-HISTORY-1900-stephen-avenue-fire/calgary-on-this-day-2026-12-28.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-HISTORY-1900-stephen-avenue-fire/calgary-on-this-day-2026-12-28.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-28-HISTORY-1900-stephen-avenue-fire/calgary-on-this-day-2026-12-28-thumb.jpg",
+  "audit": {
+   "rounds": 1,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-28-HISTORY.md",
+   "round_notes": [
+    "round 1: all 14 claims PASS; optional notes applied (hook drawing made pre-dawn with no falling snow; April 2026 Cushman & Wakefield site map naming the Clarence Block added to C10); no wording changed"
+   ]
+  },
+  "stories_dropped": [
+   "1905 Bulletin: Calgary squadron disbandment (military), swindler caught in Calgary (crime), Gleichen election appeal (politics), CPR double service east of Calgary ending (weak)",
+   "1906 Bulletin: P. Burns on an Edmonton packing plant (an Edmonton story); Calgary stone price comparison (an Edmonton quarry story)",
+   "1908 Bulletin: bowling team note, railway incorporation fragment (weak OCR), train collision on the same page (death)",
+   "1914 Bulletin: Calgary Monarchs hockey in Edmonton (Edmonton sports note); Christmas road race distance (repeat of Dec 26)",
+   "1900, 1903, 1904: only ads and personal notes besides the picked item"
+  ],
+  "backups": [
+   "1914 Edmonton Daily Bulletin: the Calgary Monarchs hockey team",
+   "1905 Daily Edmonton Bulletin: double CPR service east of Calgary to end Jan 1",
+   "1906 Edmonton Daily Bulletin: P. Burns, 'the Calgary cattle king'"
+  ],
+  "years_excluded_7_days": [
+   1912,
+   1909,
+   1911,
+   1910,
+   1913,
+   1907,
+   1901
+  ],
+  "qc": {
+   "stills": "hook frames 0/0.5/1/1.5 s checked (series tag, date, hook line and chip at frame 0; stamp at 1.4 s; full frame)",
+   "final": "contact sheet checked; 39.4 s; 1080x1920; -14.0 LUFS; thumbnail checked at 270 px",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "posted": [
+   {
+    "metricool_id": 489970797,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7908704960008045446",
+    "providers": [
+     "instagram (REEL, feed)",
+     "facebook (REEL)"
+    ],
+    "publish_at": "2026-12-28T11:00 America/Edmonton"
+   }
+  ],
+  "publish_at": "2026-12-28T11:00",
+  "status": "scheduled"
  }
 ]

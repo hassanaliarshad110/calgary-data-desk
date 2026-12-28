@@ -1,0 +1,235 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    3
+   ],
+   "pauses_closed": [
+    1,
+    3
+   ],
+   "mean_acc": 0.976
+  }
+ },
+ "lexicon_entries": 109,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen hundred, Calgary's Stephen Avenue made the news.",
+    "said": "On this day in nineteen hundred, Calgary's Stephen Avenue made the news.",
+    "heard": "On this day in 1900, Calgary's Stephen Avenue made the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.864,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-six years ago today, the Edmonton Bulletin reported a great fire in Calgary.",
+    "said": "A hundred and twenty-six years ago today, the Edmuntn Bulletin reported a great fire in Calgary.",
+    "heard": "126 years ago today, the Edmonton Bulletin reported a great fire in Calgary.",
+    "acc": 0.941,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.941
+     }
+    ],
+    "dur": 6.812,
+    "input_lufs": -23.5,
+    "flow_fixed": [
+     {
+      "after": "bulletin",
+      "before": "reported",
+      "at": 4.46,
+      "was": 0.16,
+      "words": [
+       [
+        "bulletin",
+        3.66,
+        4.3
+       ],
+       [
+        "reported",
+        4.3,
+        4.94
+       ],
+       [
+        "a",
+        4.94,
+        5.18
+       ],
+       [
+        "great",
+        5.18,
+        5.44
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "On Christmas morning, two stone blocks on Stephen Avenue burned: the Clarence and the Norman.",
+    "said": "On Christmas morning, two stone blocks on Stephen Avenue burned: the Clarence and the Norman.",
+    "heard": "On Christmas morning, two stone blocks on Stephen Avenue burned, the Clarence and the Norman.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.507,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Both belonged to Senator James Lougheed, and the paper put the loss at about two hundred thousand dollars.",
+    "said": "Both belonged to Senator James Lawheed, and the paper put the loss at about two hundred thousand dollars.",
+    "heard": "Both belonged to Senator James Laheed, and the paper put the loss at about $200,000.",
+    "acc": 0.889,
+    "mismatches": [
+     "thousand->zero",
+     "dollars->(missing)"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.889
+     }
+    ],
+    "dur": 7.079,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "two",
+      "before": "hundred",
+      "at": 5.18,
+      "was": 0.17,
+      "words": [
+       [
+        "two",
+        5.16,
+        5.84
+       ],
+       [
+        "hundred",
+        5.16,
+        5.84
+       ],
+       [
+        "zero",
+        5.84,
+        6.56
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "But it also said: no lives lost.",
+    "said": "But it also said: no lives lost.",
+    "heard": "But it also said, no lives lost.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.816,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "The Clarence Block on Stephen Avenue today dates from nineteen oh one, the year after the fire.",
+    "said": "The Clarence Block on Stephen Avenue today dates from nineteen oh one, the year after the fire.",
+    "heard": "The Clarence Block on Stephen Avenue today dates from 1901, the year after the fire.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.507,
+    "input_lufs": -24.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Did you know Stephen Avenue had a Christmas fire? Yes or no?",
+    "said": "Did you know Stephen Avenue had a Christmas fire? Yes or no?",
+    "heard": "Did you know Steven Avenue had a Christmas fire? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.029,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

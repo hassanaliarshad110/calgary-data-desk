@@ -176,6 +176,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · (scheduled, not published yet: Facebook Reel + Instagram Reel 11:00, Metricool 489970797)
 - [ ] 2026-12-27 · On this day in Calgary, 1901: land for a new ranch, about a twentieth the size of today's city · Facebook: [reel](https://facebook.com/reel/1193394740338009) · Instagram: [reel](https://www.instagram.com/reel/DhdbSdauZ9V/)
 - [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · Facebook: [reel](https://facebook.com/reel/2378712079573841) · Instagram: [reel](https://www.instagram.com/reel/Dha28Hyu8Qc/)
 - [ ] 2026-12-25 · On this day in Calgary, 1913: the city eyed four power plants of its own · Facebook: [reel](https://facebook.com/reel/1866348238348384) · Instagram: [reel](https://www.instagram.com/reel/DhYRYfVtg6o/)
