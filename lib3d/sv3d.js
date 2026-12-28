@@ -3437,3 +3437,90 @@ export function tiflanShrine({ w = 24, d = 13, h = 8.5, domeR = 4.3, C = 28, see
       body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); tur.scale.set(1, Math.max(.001, m), 1); tur.position.y = h * (b - 1); court.scale.set(1, Math.max(.001, c), 1); g.visible = u > .002; } };
   return g;
 }
+
+// ---------- added ep92 (Masjid al-Kufa: the mosque of the prophets) ----------
+// lightRows: worshippers told as small upright flames of light standing in straight prayer rows facing the qibla (-z): "a thousand prophets prayed here" —
+// light only, never figures. Grid of cols x rows, row 0 nearest the qibla. userData.reveal(u) lights them in order (row by row from the qibla back; count = u * N),
+// split: index from which the colour turns to colB (e.g. prophets gold, then successors blue-white); bow(v) 0 standing → 1 every flame dips low and wide (sujud),
+// flare(v), k(v), update(t). Origin = centre of the front row.
+export function lightRows({ cols = 40, rows = 25, dx = 2.1, dz = 2.6, h = 1.2, seed = 92, split = 1e9, colA = '#ffcf7a', colB = '#bfe0ff' } = {}) {
+  const r = rng(seed), pos = [], at = []; let i = 0;
+  for (let j = 0; j < rows; j++) for (let c = 0; c < cols; c++, i++) { pos.push((c - (cols - 1) / 2) * dx + (r() - .5) * .25, h * .55, j * dz + (r() - .5) * .2); at.push(i, r() * 6.28, i >= split ? 1 : 0, .85 + r() * .3); }
+  const N = i, U = { time: { value: 0 }, n: { value: N }, k: { value: 1 }, flare: { value: 0 }, bow: { value: 0 }, h: { value: h }, A: { value: new THREE.Color(colA) }, B: { value: new THREE.Color(colB) } };
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('at', new THREE.Float32BufferAttribute(at, 4));
+  const pts = new THREE.Points(geo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: U,
+    vertexShader: `attribute vec4 at; uniform float time,n,k,flare,bow,h; varying float vA; varying float vM; varying float vP; varying float vB;
+      void main(){ vec3 p=position; float on=clamp(n-at.x,0.,1.); float b=bow*(.85+.15*sin(at.y)); p.y=mix(h*.55,h*.16,b)+.04*sin(time*2.+at.y*3.);
+        vA=on*k*(.55+.25*sin(time*1.7+at.y)+flare); vM=at.z; vP=at.y*2.+time*3.; vB=b; vec4 mv=modelViewMatrix*vec4(p,1.);
+        gl_PointSize=clamp(h*at.w*(1.+.3*flare)*2100./-mv.z, 1.5, 300.); vA*=smoothstep(.6,4.,-mv.z); gl_Position=projectionMatrix*mv; }`,
+    fragmentShader: `uniform vec3 A,B; varying float vA,vM,vP,vB; void main(){ vec2 p=(gl_PointCoord-.5)*2.; p.y=-p.y; p.y=mix(p.y,(p.y+.6)*1.9-.6,vB); p.x=p.x/mix(1.,1.7,vB); p.x+=.05*sin(p.y*4.+vP)*(p.y+1.);
+        float w=.34*sqrt(max(0.,(p.y+.82)*1.2))*smoothstep(.95,-.35,p.y); float s=abs(p.x)/max(w,.001); float body=exp(-s*s*1.6)*smoothstep(.95,.2,p.y)*smoothstep(-.95,-.6,p.y);
+        float core=exp(-dot((p-vec2(0.,-.25))*vec2(5.,2.6),(p-vec2(0.,-.25))*vec2(5.,2.6))); float halo=.2*exp(-dot(p,p)*3.4); vec3 c=mix(A,B,vM);
+        gl_FragColor=vec4((c*(body*.75+halo)+mix(c,vec3(1.,.97,.9),.6)*core*.8)*vA,1.); }` })); pts.frustumCulled = false;
+  const g = new THREE.Group(); g.add(pts);
+  Object.assign(g.userData, { N, update: t => U.time.value = t, reveal: u => U.n.value = clamp(u) * N, count: c => U.n.value = c, k: v => U.k.value = v, flare: v => U.flare.value = v, bow: v => U.bow.value = clamp(v) }); return g;
+}
+// noahArk: an ORIGINAL stylised wooden ark under construction — a long round-bilged hull on a keel, curved ribs, plank strakes, raised ends and a long gabled deck-house.
+// Length along local x, beam along z, keel at y = 0 (it stands on low wooden stocks). build(u): stocks + keel (0-.12) → ribs rise one by one from the middle out (.08-.45)
+// → strakes close the hull bottom-up, each growing from the middle to the ends (.4-.85) → deck-house (.8-1). glow(v) warms the ribs and lights a gold rim along the hull
+// (a "this is the place" light), k for the rim only. userData: L, B, H, top (anchor over the deck), build, glow.
+export function noahArk({ L = 56, B = 13, H = 8.5, nRib = 25, nStrake = 9, seed = 92 } = {}) {
+  const g = new THREE.Group(), r = rng(seed); const sheer = x => H + 2.6 * Math.pow(2 * x / L, 2), half = x => B / 2 * Math.pow(Math.max(0, 1 - Math.pow(Math.abs(2 * x / L), 3.2)), .5);
+  const P = (x, th) => { const s = Math.sin(th), c = Math.cos(th); return new THREE.Vector3(x, 1.2 + (sheer(x) - 1.2 * 0) * (1 - Math.pow(Math.abs(c), .55)) * (1 - .25 * Math.pow(Math.abs(2 * x / L), 3)), half(x) * Math.sign(s) * Math.pow(Math.abs(s), .55)); };
+  const plankTex = canvasTex(512, 64, (c, w, h) => { c.fillStyle = '#7a5232'; c.fillRect(0, 0, w, h); for (let k = 0; k < 900; k++) { c.fillStyle = r() < .5 ? 'rgba(40,22,10,.25)' : 'rgba(200,150,100,.12)'; c.fillRect(r() * w, r() * h, 14 + r() * 40, 1 + r() * 1.5); }
+    c.fillStyle = 'rgba(30,16,6,.8)'; c.fillRect(0, 0, w, 3); c.fillRect(0, h - 3, w, 3); for (let k = 0; k < 6; k++) { c.fillRect(k * w / 6 + r() * 20, 0, 2, h); } }, { repeat: [5, 1] });
+  const pm = new THREE.MeshStandardMaterial({ map: plankTex, roughness: .8, side: THREE.DoubleSide }), rm = new THREE.MeshStandardMaterial({ color: '#4a2e18', roughness: .75, emissive: '#ff9a40', emissiveIntensity: 0 });
+  const stocks = new THREE.Group(); g.add(stocks); for (let k = -4; k <= 4; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(1.2, 1.2, B * .7), rm); b.position.set(k * L / 10, .6, 0); stocks.add(b); }
+  const keel = new THREE.Mesh(new THREE.BoxGeometry(L * .98, .7, .7), rm); keel.position.y = 1.45; g.add(keel);
+  const ribs = []; for (let i = 0; i < nRib; i++) { const x = (i / (nRib - 1) - .5) * L * .92; const pts = []; for (let a = -1; a <= 1.0001; a += .1) pts.push(P(x, a * Math.PI / 2)); pts.forEach(p => p.y += .3);
+    const tb = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, .2, 6, false), rm); tb.userData.ord = Math.abs(x) / (L / 2); g.add(tb); ribs.push(tb); }
+  const strakes = []; for (let j = 0; j < nStrake; j++) for (const sd of [-1, 1]) { const a0 = j / nStrake * Math.PI / 2, a1 = (j + 1) / nStrake * Math.PI / 2, nx = 48, ny = 3, pos = [], uv = [], idx = [];
+    for (let ix = 0; ix <= nx; ix++) for (let iy = 0; iy <= ny; iy++) { const x = (ix / nx - .5) * L * .97, th = sd * lerp(a0, a1, iy / ny), p = P(x, th); pos.push(p.x, p.y + .32, p.z * 1.02); uv.push(ix / nx, iy / ny); }
+    for (let ix = 0; ix < nx; ix++) for (let iy = 0; iy < ny; iy++) { const a = ix * (ny + 1) + iy, b = a + ny + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+    const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); sg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); sg.setIndex(idx); sg.computeVertexNormals();
+    const m = new THREE.Mesh(sg, pm); m.userData.j = j; g.add(m); strakes.push(m); }
+  const house = new THREE.Group(); g.add(house); const hw = L * .5, hd = B * .62, hh = 3.6; const hm = new THREE.MeshStandardMaterial({ map: plankTex, roughness: .8 });
+  const hb = new THREE.Mesh(new THREE.BoxGeometry(hw, hh, hd), hm); hb.position.y = hh / 2; house.add(hb); const roofG = new THREE.CylinderGeometry(hd * .62, hd * .62, hw * 1.04, 3, 1); roofG.rotateZ(Math.PI / 2);
+  const roof = new THREE.Mesh(roofG, new THREE.MeshStandardMaterial({ color: '#3e2614', roughness: .85 })); roof.position.y = hh + hd * .3; roof.scale.set(1, .6, 1); house.add(roof);
+  for (let k = 0; k < 6; k++) { const w = new THREE.Mesh(new THREE.PlaneGeometry(1, 1.1), new THREE.MeshStandardMaterial({ color: '#1a1008', emissive: '#ffbe62', emissiveIntensity: .35 })); w.position.set((k - 2.5) * hw / 6.5, hh * .6, hd / 2 + .02); house.add(w); }
+  const deck = new THREE.Mesh(new THREE.BoxGeometry(L * .8, .3, B * .9), hm); deck.position.y = H * .86 + .3; g.add(deck); house.position.y = H * .86 + .45;
+  const rimPts = []; for (let k = 0; k <= 80; k++) { const x = (k / 80 - .5) * L * .97; const p = P(x, Math.PI / 2); rimPts.push(new THREE.Vector3(p.x, p.y + .4, p.z * 1.03)); } for (let k = 80; k >= 0; k--) { const x = (k / 80 - .5) * L * .97; const p = P(x, -Math.PI / 2); rimPts.push(new THREE.Vector3(p.x, p.y + .4, p.z * 1.03)); }
+  const rimM = new THREE.MeshBasicMaterial({ color: '#ffd27a', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }); const rim = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rimPts, true), 300, .16, 6, true), rimM); g.add(rim);
+  const top = new THREE.Object3D(); top.position.set(0, H + 6, 0); g.add(top); const glowL = new THREE.PointLight('#ffc47a', 0, L * 1.4, 1.4); glowL.position.set(0, H * 1.4, B); g.add(glowL);
+  g.userData = { L, B, H, top, build: u => { const s = easeOut(clamp(u / .12)); stocks.scale.set(1, Math.max(.001, s), 1); keel.scale.set(Math.max(.001, s), 1, 1); keel.visible = stocks.visible = u > .002;
+      ribs.forEach(m => { const k = easeOut(clamp((u - .08 - m.userData.ord * .3) / .07)); m.scale.set(1, Math.max(.001, k), Math.max(.001, k)); m.visible = k > .002; });
+      strakes.forEach(m => { const k = easeOut(clamp((u - .4 - m.userData.j / nStrake * .38) / .08)); m.scale.set(Math.max(.001, k), 1, 1); m.visible = k > .002; });
+      const d = easeOut(clamp((u - .78) / .12)); deck.scale.set(Math.max(.001, d), 1, 1); deck.visible = d > .002; const c = easeOut(clamp((u - .85) / .15)); house.scale.set(1, Math.max(.001, c), 1); house.visible = c > .002; },
+    glow: v => { const k = clamp(v); rm.emissiveIntensity = .25 * k; rimM.opacity = .85 * k; glowL.intensity = 260 * k; } };
+  g.userData.build(1); return g;
+}
+// tannur: a round clay bread-oven (the oven of the flood, "فار التنور"): a tapering clay drum with a thick lip and a dark mouth. boil(k, t): the mouth lights pale blue, water
+// wells up as a spray of drops (parabolic, additive pale blue) and spills; userData.update(t) keeps the spray moving. Origin = ground centre. userData.mouth (anchor).
+export function tannur({ r = 1.1, h = 1.2, seed = 92 } = {}) {
+  const g = new THREE.Group(), rr = rng(seed); const prof = [new THREE.Vector2(r, 0), new THREE.Vector2(r * .98, h * .5), new THREE.Vector2(r * .82, h), new THREE.Vector2(r * .62, h * 1.04), new THREE.Vector2(r * .5, h * .96), new THREE.Vector2(r * .46, h * .4)];
+  const clay = new THREE.MeshStandardMaterial({ map: canvasTex(256, 128, (c, w, hh) => { c.fillStyle = '#9a6a44'; c.fillRect(0, 0, w, hh); for (let k = 0; k < 500; k++) { c.fillStyle = rr() < .5 ? 'rgba(60,34,18,.18)' : 'rgba(220,170,120,.12)'; c.fillRect(rr() * w, rr() * hh, 3 + rr() * 8, 1 + rr() * 2); } }, { repeat: [3, 1] }), roughness: .95, side: THREE.DoubleSide });
+  g.add(new THREE.Mesh(new THREE.LatheGeometry(prof, 32), clay)); const mm = new THREE.MeshBasicMaterial({ color: '#0e0a08' }); const mouth = new THREE.Mesh(new THREE.CircleGeometry(r * .47, 24).rotateX(-Math.PI / 2), mm); mouth.position.y = h * .42; g.add(mouth);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('180,215,255'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0, fog: false })); glow.scale.set(r * 4, r * 3, 1); glow.position.y = h * 1.2; g.add(glow);
+  const n = 500, P = [], A = []; for (let k = 0; k < n; k++) { P.push(0, h, 0); A.push(rr() * 6.283, rr(), .5 + rr(), rr()); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); geo.setAttribute('at', new THREE.Float32BufferAttribute(A, 4));
+  const U = { time: { value: 0 }, k: { value: 0 }, r: { value: r }, h: { value: h } };
+  const spray = new THREE.Points(geo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: U,
+    vertexShader: `attribute vec4 at; uniform float time,k,r,h; varying float vA; void main(){ float T=.9*at.z; float u=fract(time/T+at.y); float sp=(.4+1.6*at.w)*k; vec3 p=vec3(cos(at.x)*r*.4*(.3+u*sp*1.6),h+ (3.2*k*at.z)*u-4.2*u*u*k*at.z,sin(at.x)*r*.4*(.3+u*sp*1.6));
+      p.y=max(p.y,.05); vA=k*(1.-u)*step(.01,k); vec4 mv=modelViewMatrix*vec4(p,1.); gl_PointSize=clamp(5.*(.6+at.w)*160./-mv.z,1.,24.); gl_Position=projectionMatrix*mv; }`,
+    fragmentShader: 'varying float vA; void main(){ float d=length(gl_PointCoord-.5); gl_FragColor=vec4(vec3(.72,.86,1.)*vA*smoothstep(.5,0.,d),1.); }' })); spray.frustumCulled = false; g.add(spray);
+  const L = new THREE.PointLight('#a8d0ff', 0, 18, 1.5); L.position.y = h + 1; g.add(L); const an = new THREE.Object3D(); an.position.y = h + .4; g.add(an);
+  let K0 = 0; g.userData = { mouth: an, update: t => { U.time.value = t; }, boil: (k, t = 0) => { K0 = clamp(k); U.k.value = K0; mm.color.set(K0 > .05 ? '#7aa8d8' : '#0e0a08'); glow.material.opacity = .42 * K0 * (.9 + .1 * Math.sin(t * 6)); L.intensity = 30 * K0; } };
+  return g;
+}
+// floodWater: water spreading over the ground from a point: a disc of dark reflective water with a bright foam ring at its edge and glints. spread(R) sets the radius
+// (0 = none), update(t) moves the glints and foam. Lay it at y ≈ .08 over a floor.
+export function floodWater({ seg = 64, color = '#5a8cab', seed = 92 } = {}) {
+  const g = new THREE.Group(), rr = rng(seed); const w = new THREE.Mesh(new THREE.CircleGeometry(1, seg).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color, roughness: .22, metalness: .25, emissive: '#1c4a6a', emissiveIntensity: .5, transparent: true, opacity: .85 })); g.add(w);
+  const ft = canvasTex(256, 256, (c, W, H) => { const q = c.createRadialGradient(W / 2, H / 2, W * .38, W / 2, H / 2, W * .5); q.addColorStop(0, 'rgba(255,255,255,0)'); q.addColorStop(.8, 'rgba(230,245,255,.9)'); q.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = q; c.fillRect(0, 0, W, H); });
+  const foam = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 2.1).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: ft, transparent: true, opacity: .7, blending: THREE.AdditiveBlending, depthWrite: false, color: '#cfe6ff' })); foam.position.y = .03; g.add(foam);
+  const P = []; for (let k = 0; k < 400; k++) { const a = rr() * 6.283, d = Math.sqrt(rr()); P.push(Math.cos(a) * d, .05, Math.sin(a) * d); } const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(P, 3));
+  const gl = new THREE.Points(pg, new THREE.PointsMaterial({ color: '#eaf4ff', size: .5, transparent: true, opacity: .6, blending: THREE.AdditiveBlending, depthWrite: false })); g.add(gl);
+  let R = 0; g.userData = { spread: v => { R = Math.max(0, v); const s = Math.max(.001, R); w.scale.set(s, 1, s); foam.scale.set(s, 1, s); gl.scale.set(s, 1, s); gl.material.size = .25 + R * .012; g.visible = R > .01; },
+    update: t => { foam.material.opacity = .55 + .2 * Math.sin(t * 4); gl.material.opacity = .4 + .25 * Math.sin(t * 3.3); gl.rotation.y = t * .03; } };
+  g.userData.spread(0); return g;
+}
