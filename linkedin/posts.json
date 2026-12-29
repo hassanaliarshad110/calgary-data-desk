@@ -1,0 +1,73 @@
+[
+ {
+  "date": "2026-11-17",
+  "topic": "Introducing Calgary Insight",
+  "status": "posted"
+ },
+ {
+  "date": "2026-11-19",
+  "topic": "What Calgarians pay",
+  "status": "posted"
+ },
+ {
+  "date": "2026-11-24",
+  "topic": "Growth or Spending (15% tax)",
+  "status": "posted"
+ },
+ {
+  "date": "2026-11-26",
+  "topic": "Budget Intelligence, 384 requests",
+  "status": "posted"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Police study",
+  "status": "posted"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Ageing sewers",
+  "status": "posted"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Downtown time-lapse (video)",
+  "status": "posted"
+ },
+ {
+  "date": "2026-12-29",
+  "deck": "2026-12-29-budget-approved",
+  "doc": "Calgary's 2027–2030 budget: what council approved",
+  "text": "Council cut two points from Calgary's 2027 property tax increase. Over four years, the path barely moved.\n\nThe 2027–2030 budget passed 8–7 on December 10. The increase in City property tax revenue from existing properties for 2027 went from a proposed 15% to 12.9%.\n\nBut the reported rates for 2028, 2029 and 2030 are each slightly higher than first proposed. Compounded, we get about 43% by 2030, against about 44% in the original plan.\n\nWhat else stands out:\n→ A typical home (assessed at the $688,000 median) pays about $37 a month more in 2027: $21 in total property tax, $16 for water, waste and recycling\n→ The total property tax bill, with the provincial share, rises 6.1%, the City estimates\n→ $20 billion in capital over four years, including $1.7 billion for two wastewater treatment plants\n\nThe later years aren't locked in. The City says 2028 to 2030 will be reviewed each year and can be adjusted.\n\nIf you plan around City taxes and fees, which matters more to you: the 2027 number, or the four-year path? 👇\n\nBudget Intelligence link in the first comment.\n🌐 calgaryinsight.ca\n\n#Calgary #yyc #MunicipalFinance #PropertyTax #yycCouncil",
+  "comment": "Council's decision and all 384 budget requests: https://calgaryinsight.ca/?view=budget-intelligence&utm_source=linkedin&utm_medium=social&utm_campaign=li_budget_approved",
+  "status": "scheduled",
+  "audit": "independent audit Dec 29, 2026; fixes applied"
+ },
+ {
+  "date": "2026-12-30",
+  "deck": "2026-12-30-who-311-hears",
+  "doc": "Who Calgary's 311 hears: two years, 195 communities",
+  "text": "Calgary's 311 closes requests about equally fast across income and language groups. It doesn't hear from every community equally.\n\nWe studied two years of 311 requests across 195 communities:\n→ The share closed within 7 days is within 1.5% of what's expected in every income and language group\n→ Communities where about 5% of residents don't speak English make about 23% fewer infrastructure reports than those with about 1%, like for like (95% range: 9% to 33%)\n→ Comparing the groups with the most and fewest non-English speakers, reports are lower in 20 of 21 request types, including potholes, sidewalks and streetlights\n\nThat matters for anyone who uses service requests to decide where to send crews. A quiet neighbourhood isn't always a well-served one.\n\nOne caution: this is a pattern, not a cause. Fewer reports could partly reflect fewer problems.\n\nIf you work with service data, how do you account for the people who never call? 👇\n\nFull study and method in the first comment.\n🌐 calgaryinsight.ca\n\n#Calgary #yyc #311 #OpenData #LocalGovernment",
+  "comment": "Findings, 12 recommendations and the full method: https://calgaryinsight.ca/studies/who-calgarys-311-hears/?utm_source=linkedin&utm_medium=social&utm_campaign=li_311_study",
+  "status": "scheduled",
+  "audit": "independent audit Dec 29, 2026; fixes applied"
+ },
+ {
+  "date": "2026-12-31",
+  "deck": "2026-12-31-tourism-stopover",
+  "doc": "Calgary's visitor economy: the 7 million+ who never leave the airport",
+  "text": "More than seven million international travellers connect through Calgary each year without leaving the airport, Tourism Calgary says.\n\nFor scale: Calgary had more than 10.5 million visitors in 2025, a record year, and they spent $3.3 billion. The goal is $6 billion by 2035.\n\nOne idea being tested is a stopover. Tourism Calgary and WestJet launched a pilot in June that lets travellers on eligible routes stop here for up to seven days, starting with the United Kingdom.\n\nInternational visitor spending was already growing before the pilot: up 15.6% in the first quarter of 2026, compared with a year earlier.\n\nAs 2027 begins, what would persuade a connecting traveller to stay a night or two in Calgary? 👇\n\n🌐 calgaryinsight.ca\n\nSource: Tourism Calgary, June 2026.\n\n#Calgary #yyc #Tourism #VisitorEconomy #Hospitality",
+  "comment": "Explore Calgary: https://calgaryinsight.ca/visit/?utm_source=linkedin&utm_medium=social&utm_campaign=li_tourism_stopover",
+  "status": "scheduled",
+  "audit": "independent audit Dec 29, 2026; fixes applied"
+ },
+ {
+  "date": "2027-01-04",
+  "deck": "2027-01-04-electoral-map",
+  "doc": "Alberta's new electoral map: same votes, three maps",
+  "text": "Same votes. Three maps. Three seat counts, and a UCP majority on each.\n\nWe compared Alberta's 2023 votes on three maps, using a published unofficial recount for the two new ones (UCP–NDP):\n→ 2017 map: 49–38, the actual result\n→ Independent commission's map: 48–41, estimate\n→ Adopted 91-seat map: 50–41, estimate\n\nThe bigger difference is the estimated swing the NDP would need for a majority: about 0.45 points on the commission's map, 2.46 on the 2017 map and 3.81 on the adopted one. On all three, the NDP wins a majority at an even two-party vote.\n\nThe adopted map's divisions are less equal in size than the commission's (7.8% average distance from the average, against 5.8%). All seven seats decided by under two points on it are in Calgary.\n\nThe map is now before the courts. Our study doesn't predict how they will rule, and holding 2023 votes fixed is not a forecast for 2027.\n\nWhich test of a fair map would you put first: equal population, communities kept together, or seats that match votes? 👇\n\nFull study, data and scripts in the first comment.\n🌐 calgaryinsight.ca\n\n#Alberta #Calgary #abpoli #ElectoralBoundaries #OpenData",
+  "comment": "Full study, short version, data and scripts: https://calgaryinsight.ca/studies/alberta-electoral-map/?utm_source=linkedin&utm_medium=social&utm_campaign=li_electoral_map",
+  "status": "held: study page must first be updated (royal assent, lawsuits filed); recheck court status",
+  "audit": "independent audit Dec 29, 2026; fixes applied"
+ }
+]
