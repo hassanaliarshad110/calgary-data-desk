@@ -113,6 +113,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
 - [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
+- [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · (scheduled, not published yet: 18:30)
 
 ## Calgary News Explained
 

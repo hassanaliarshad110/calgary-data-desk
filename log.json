@@ -20526,7 +20526,12 @@
      "facebook (REEL)"
     ],
     "publish_at": "2026-12-29T11:00 America/Edmonton",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "thumbnail": "videoThumbnailUrl accepted",
+    "status": "PUBLISHED (confirmed by 2026-12-29 PM run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1150768894454061",
+     "instagram": "https://www.instagram.com/reel/DhilbsMPfOm/"
+    }
    }
   ],
   "publish_at": "2026-12-29T11:00",
@@ -20654,10 +20659,13 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-29T12:30 America/Edmonton",
-    "status": "scheduled for 12:30 (confirm below or next run)",
+    "status": "PUBLISHED (confirmed by 2026-12-29 PM run)",
     "videoThumbnailUrl": true,
     "firstCommentText": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2075478313144951"
+    }
    },
    {
     "metricool_id": 492541139,
@@ -20668,10 +20676,14 @@
      "youtube short"
     ],
     "publish_at": "2026-12-29T12:30 America/Edmonton",
-    "status": "scheduled for 12:30 (confirm below or next run)",
+    "status": "PUBLISHED (confirmed by 2026-12-29 PM run)",
     "videoThumbnailUrl": true,
     "firstCommentText": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhiusGIBlrD/",
+     "youtube": "https://www.youtube.com/shorts/TB9Gn7vrEcE"
+    }
    },
    {
     "metricool_id": 492541224,
@@ -20681,7 +20693,7 @@
      "youtube video"
     ],
     "publish_at": "2026-12-29T17:30 America/Edmonton",
-    "status": "scheduled for 17:30 (next run confirms)",
+    "status": "PENDING at 17:35 check (YouTube video due 17:30; next run confirms)",
     "videoThumbnailUrl": true,
     "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4"
    }
@@ -21126,5 +21138,97 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Why Is Montgomery in Calgary Named After a British Military Leader? (this Calgary neighbourhood is named after a British military leader)",
+  "topic_used": "Montgomery (NW Calgary, on the Bow): first called Shouldice after James Shouldice's family, who bought the land in 1906; in 1943 post-office problems over the name's similarity to the town of Shouldice led the Shouldice family to choose Montgomery, after Bernard Law Montgomery, a military leader from Great Britain.",
+  "changed_from_calendar": "Calendar 'After the 1886 fire, Calgary rebuilt downtown in stone: the Sandstone City' replaced: Dec 28 On This Day was a fire on Stephen Avenue's stone blocks (same street, building type and fire subject one day earlier: 7b no-repeat / fits-the-day), and the 1886 fire and Sandstone City are on the already-posted list. Replacement from 0d replicate list 'How a place got its name'. Dropped first: Nose Hill cactus (no source read says it), Rouleauville/Mission (posted Dec 1).",
+  "central_figure": "Renamed in 1943 (calgarycommunities.com, CREB, Wikipedia); land bought by James Shouldice in 1906 (calgarycommunities.com, Calgary Public Library)",
+  "sources": [
+   "https://calgarycommunities.com/communities/montgomery-community-association/",
+   "https://www.creb.com/News/CREBNow/2014/October/a_city_founded/",
+   "https://mycalgary.com/?p=170932",
+   "https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/calgary/res87.htm",
+   "https://en.wikipedia.org/wiki/Montgomery,_Calgary",
+   "https://data.calgary.ca/d/surr-xmvs"
+  ],
+  "length_s": 25.2,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-PM/montgomery-name.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-PM/montgomery-name-thumb.jpg",
+  "package": "packages/2026-12-29-PM-montgomery-name.md",
+  "production": "production/2026-12-29-PM/",
+  "identity": "Data Explainer lead (kinetic hook, street-name plate slam and flips, 1943 stamp, chips) + Civic real map (today's city, Montgomery outline from City community boundaries, Bow River) + Storyteller drawn plate (envelope between two SHOULDICE signposts, labelled illustration)",
+  "facebook_topic_test": "PASS (known NW neighbourhood + one-sentence surprise)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-29-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.975,
+   "lines": 5,
+   "check": 0,
+   "pauses_closed": [
+    0
+   ],
+   "note": "Shouldice spoken from the lexicon (SHOLE-dice); recogniser wrote it 'shoal dice' / 'Scholdeis' (two syllables, as intended); Montgomery and Bernard default phonemes fine"
+  },
+  "qc": {
+   "stills": "pass (after fixes: hook clear of the gold outline in S0a/S0b, labels moved off captions, envelope/question mark spacing, 1943 stamp below the header)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "loudness_lufs": -14.6,
+   "size_mb": 4.5,
+   "thumbnail": "checked at 270 px"
+  },
+  "link": "https://calgaryinsight.ca/communities/montgomery/ (curl 200, title 'Montgomery, Calgary: population, 311 requests and crime | Calgary Insight'; auditor r2 confirmed; WebFetch timed out on permission)",
+  "posted": [
+   {
+    "metricool_id": 493150596,
+    "uuid": "-996867474932479728",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-996867474932479728",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-29T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   },
+   {
+    "metricool_id": 493150789,
+    "uuid": "455471149943835834",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=455471149943835834",
+    "providers": [
+     "instagram REEL (feed)",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-29T18:30 America/Edmonton",
+    "status": "scheduled for 18:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true
+   }
+  ],
+  "status": "done"
  }
 ]

@@ -1,0 +1,161 @@
+{
+ "summary": {
+  "v": {
+   "lines": 5,
+   "check": [],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.975
+  }
+ },
+ "lexicon_entries": 112,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary neighbourhood is named after a British military leader.",
+    "said": "This Calgary neighbourhood is named after a British military leader.",
+    "heard": "This Calgary neighbourhood is named after a British military leader.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.547,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "neighbourhood",
+      "before": "is",
+      "at": 1.21,
+      "was": 0.31,
+      "words": [
+       [
+        "neighbourhood",
+        0.56,
+        1.1
+       ],
+       [
+        "is",
+        1.1,
+        1.62
+       ],
+       [
+        "named",
+        1.62,
+        1.92
+       ],
+       [
+        "after",
+        1.92,
+        2.34
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's Montgomery. It started out as Shouldice, named for the family who bought the land.",
+    "said": "It's Montgomery. It started out as Sholedice, named for the family who bought the land.",
+    "heard": "It's Montgomery. It started out as shoal dice, named for the family who bought the land.",
+    "acc": 0.933,
+    "mismatches": [
+     "shouldice->shoal"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.933
+     }
+    ],
+    "dur": 5.143,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "But the name caused problems at the post office, because there was also a town called Shouldice.",
+    "said": "But the name caused problems at the post office, because there was also a town called Sholedice.",
+    "heard": "But the name caused problems at the post office, because there was also a town called Scholdeis.",
+    "acc": 0.941,
+    "mismatches": [
+     "shouldice->scholdeis"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.941
+     }
+    ],
+    "dur": 5.013,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "So in nineteen forty-three, the family chose a new name: Montgomery, after the British commander Bernard Montgomery.",
+    "said": "So in nineteen forty-three, the family chose a new name: Montgomery, after the British commander Bernard Montgomery.",
+    "heard": "So in 1943, the family chose a new name, Montgomery, after the British commander Bernard Montgomery.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.04,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Did you know this? Yes or no?",
+    "said": "Did you know this? Yes or no?",
+    "heard": "Did you know this? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.469,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
