@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Kirkman Bus Sales · Unofficial design concept</title>
+<meta name="description" content="Unofficial design concept for Kirkman Bus Sales, a family bus dealership in NE Calgary. Made by Hassan Ali, Calgary Insight. Not the official website.">
+<meta property="og:title" content="Kirkman Bus Sales · Unofficial design concept">
+<meta property="og:description" content="A concept website for Kirkman Bus Sales in NE Calgary. Not the official site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23102A56'/%3E%3Cpath d='M9 8h4v7l6-7h5l-7 8 7 8h-5l-6-7v7H9z' fill='%23FFC629'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#102A56; --navy-2:#0B1F42; --navy-3:#1B3A70; --ink:#0F1B2D; --muted:#56627A;
+  --paper:#FFFFFF; --paper-2:#F5F6F8; --line:#E1E5EC; --yellow:#FFC629; --yellow-soft:#FFF4D1;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+svg{display:block;flex:none}
+a{color:inherit}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.025em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.015em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.01em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:16px}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:2px;border-radius:8px}
+
+/* concept banner */
+.concept{background:var(--ink);color:#fff;text-align:center;padding:8px 16px;position:sticky;top:0;z-index:60}
+.concept p{font-size:12px;line-height:16px;font-weight:500}
+.concept b{color:var(--yellow);font-weight:600}
+
+/* nav */
+.navbar{position:sticky;top:32px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0}
+.nav{display:flex;align-items:center;gap:24px;background:rgba(255,255,255,0.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;padding:8px 8px 8px 12px;box-shadow:0 8px 24px rgba(16,42,86,0.08)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand-mark{width:32px;height:32px;border-radius:8px;background:var(--navy);display:grid;place-items:center}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;text-decoration:none;padding:8px 12px;border-radius:8px;color:var(--muted);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.nav-links a:hover{background:var(--paper-2);color:var(--ink)}
+.nav-links a[aria-current="page"]{color:var(--ink);background:var(--paper-2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:12px;padding:8px 12px;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(0.98)}
+.btn-primary{background:var(--yellow);color:var(--navy-2)}
+.btn-primary:hover{background:#FFD35A}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy-3)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:#C6CDD8}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.mobile-panel{position:fixed;inset:0;z-index:45;background:rgba(255,255,255,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:144px 24px 32px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .3s var(--ease)}
+.menu-open .mobile-panel{opacity:1;pointer-events:auto}
+.mobile-panel a{text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .mobile-panel a{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:80px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--yellow-soft);color:#6B4E00;border-radius:999px;padding:4px 12px}
+.hero h1{max-width:680px;margin:24px 0 16px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:24px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.proof div{display:flex;flex-direction:column;gap:4px}
+.proof strong{font-size:24px;line-height:32px;font-weight:600;color:var(--navy)}
+
+/* finder card */
+.finder{background:var(--navy);color:#fff;border-radius:24px;padding:24px;box-shadow:0 24px 48px rgba(16,42,86,0.22)}
+.finder-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.seat-out{font-size:48px;line-height:48px;font-weight:600;color:var(--yellow)}
+.finder label{display:block;margin-bottom:8px;color:#C9D3E6}
+input[type=range]{width:100%;accent-color:var(--yellow);height:24px;cursor:pointer}
+.ticks{display:flex;justify-content:space-between;color:#9FB0CF;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{border:1px solid rgba(255,255,255,0.18);background:transparent;color:#DCE4F2;border-radius:999px;padding:4px 12px;cursor:pointer;font:inherit;font-size:14px;line-height:20px;font-weight:500;transition:background-color .3s var(--ease),color .3s var(--ease),transform .5s var(--ease)}
+.chip:hover{background:rgba(255,255,255,0.08)}
+.chip:active{transform:scale(0.98)}
+.chip[aria-pressed="true"]{background:var(--yellow);color:var(--navy-2);border-color:var(--yellow)}
+.matches{display:flex;flex-direction:column;gap:8px;max-height:264px;overflow:auto;padding-right:4px}
+.match{display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(255,255,255,0.06);border-radius:12px;padding:12px}
+.match small{display:block;color:#9FB0CF;font-size:12px;line-height:16px}
+.seatpill{background:rgba(255,198,41,0.16);color:var(--yellow);border-radius:8px;padding:4px 8px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap}
+.empty{background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;color:#DCE4F2}
+.finder-foot{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+
+/* sections */
+section{scroll-margin-top:120px}
+.sec{padding:96px 0}
+.sec-alt{background:var(--paper-2)}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{margin:12px 0 16px}
+.kicker{color:var(--navy-3)}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.cat-icon{width:48px;height:48px;border-radius:12px;background:var(--yellow-soft);display:grid;place-items:center;color:var(--navy)}
+.cat ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.cat li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.cat li span:last-child{color:var(--muted);white-space:nowrap}
+.cat .ask{margin-top:auto}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.step-num{width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--yellow);display:grid;place-items:center;font-weight:600;margin-bottom:16px}
+.step h3{margin-bottom:8px}
+
+.tagline{padding:128px 0;background:var(--navy-2)}
+.tagline p{max-width:880px;margin:0 auto;text-align:center;color:#fff}
+.tagline .w{opacity:.3;transition:opacity .6s var(--ease)}
+.tagline .w.on{opacity:1}
+
+.service{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.svc-card{border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.svc-card.dark{background:var(--navy);color:#fff}
+.svc-card.dark .muted{color:#C9D3E6}
+.svc-card.light{background:#fff;border:1px solid var(--line)}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:12px}
+.svc-list li{display:flex;gap:12px;align-items:flex-start}
+.check{width:24px;height:24px;border-radius:8px;background:var(--yellow);display:grid;place-items:center;color:var(--navy-2);flex:none}
+
+.about{display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:start}
+.timeline{list-style:none;display:flex;flex-direction:column;gap:0;border-radius:20px;border:1px solid var(--line);background:#fff;overflow:hidden}
+.timeline li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:24px;border-top:1px solid var(--line)}
+.timeline li:first-child{border-top:0}
+.timeline .yr{font-size:24px;line-height:32px;font-weight:600;color:var(--navy)}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.brands span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:#fff}
+
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.person{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.avatar{width:48px;height:48px;border-radius:12px;background:var(--navy);color:var(--yellow);display:grid;place-items:center;font-weight:600}
+.person a.mail{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--navy-3);font-weight:600;font-size:14px;line-height:20px;word-break:break-all}
+.person a.mail:hover{text-decoration:underline}
+
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.job{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--paper-2);border-radius:8px;padding:4px 8px;font-size:12px;line-height:16px;font-weight:500}
+
+.faq{max-width:840px}
+.faq details{border-top:1px solid var(--line);padding:24px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:32px;height:32px;border-radius:8px;background:var(--paper-2);display:grid;place-items:center;transition:transform .5s var(--ease)}
+.faq details[open] .pm{transform:rotate(45deg)}
+.faq details p{margin-top:12px;max-width:720px}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.visit-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px}
+.visit-card dl{display:grid;grid-template-columns:120px 1fr;gap:12px 16px;margin-top:16px}
+.visit-card dt{color:var(--muted)}
+.final{background:var(--yellow);border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;color:var(--navy-2)}
+.final h2{max-width:560px}
+
+footer{background:var(--ink);color:#C9D3E6;padding:48px 0 32px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-note{border-top:1px solid rgba(255,255,255,0.1);margin-top:32px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero-grid,.about,.service,.visit,.jobs{grid-template-columns:1fr}
+  .cats,.team,.steps{grid-template-columns:1fr 1fr}
+  .heading-1{font-size:48px;line-height:48px}
+  .heading-2{font-size:36px;line-height:40px}
+}
+@media (max-width:720px){
+  .nav-links,.nav .btn-primary{display:none}
+  .menu-btn{display:block}
+  .nav{gap:12px;width:100%;justify-content:space-between}
+  .hero{padding:48px 0 48px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .cats,.team,.steps{grid-template-columns:1fr}
+  .sec{padding:64px 0}
+  .tagline{padding:80px 0}
+  .final{padding:32px}
+  .foot{grid-template-columns:1fr}
+  .visit-card{padding:24px}
+  .visit-card dl{grid-template-columns:1fr;gap:4px}
+  .visit-card dd{margin-bottom:12px}
+  .timeline li{grid-template-columns:1fr;gap:4px}
+  .hero-cta .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transform:none;transition:opacity .3s linear}
+  .btn:hover{transform:none}
+  .tagline .w{opacity:1!important;transition:none}
+  .mobile-panel a{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note"><p><b>Unofficial design concept</b> by Hassan Ali · Calgary Insight. Not the official Kirkman Bus Sales website.</p></div>
+
+<div class="navbar" id="top">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Kirkman Bus Sales concept, back to top">
+      <span class="brand-mark"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h5v9l7-9h6l-8 10 8 12h-6l-7-10v10H7z" fill="#FFC629"/></svg></span>
+      <span class="title-3">Kirkman <span class="muted">Bus Sales</span></span>
+    </a>
+    <ul class="nav-links title-4">
+      <li><a href="#buses" aria-current="page">Buses</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#visit">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+14032533010">
+      <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M222 158.4 175.9 138a16 16 0 0 0-15.2 1.4l-24.6 16.4a75.6 75.6 0 0 1-35.9-35.8l16.4-24.7a16 16 0 0 0 1.4-15.2L97.6 34a16 16 0 0 0-16.6-9.5A56.2 56.2 0 0 0 32 80c0 79.4 64.6 144 144 144a56.2 56.2 0 0 0 55.5-49 16 16 0 0 0-9.5-16.6Z"/></svg>
+      403 253 3010</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mpanel"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+<div class="mobile-panel heading-5" id="mpanel" aria-hidden="true">
+  <a href="#buses">Buses</a><a href="#service">Service and parts</a><a href="#about">About</a><a href="#team">Team</a><a href="#careers">Careers</a><a href="#visit">Contact</a>
+  <a class="btn btn-primary button-md" href="tel:+14032533010" style="margin-top:16px;border:0">Call 403 253 3010</a>
+</div>
+
+<main id="main">
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow caption-3">Family run in Calgary since 1957</span>
+      <h1 class="heading-1">The right bus for every route,<br>sold and serviced in NE Calgary</h1>
+      <p class="sub body-3 muted">Luxury coaches, tour and shuttle buses, crew transport and para transit buses from Champion, Krystal, Federal and Braun Mobility. From 10 passenger van conversions to 48 passenger touring coaches, with service and parts from the same team.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark btn-lg button-md" href="#buses">Find a bus by seats
+          <svg width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="m221.7 133.7-72 72a8 8 0 0 1-11.4-11.4l58.4-58.3H40a8 8 0 0 1 0-16h156.7l-58.4-58.3a8 8 0 0 1 11.4-11.4l72 72a8 8 0 0 1 0 11.4Z"/></svg></a>
+        <a class="btn btn-ghost btn-lg button-md" href="https://outlook.office365.com/owa/calendar/KirkmanBusSalesLtd@kirkmanbussales.ca/bookings/" target="_blank" rel="noopener">Book service online</a>
+      </div>
+      <div class="proof">
+        <div><strong>3 generations</strong><span class="caption-5 muted">of the Kirkman family in buses</span></div>
+        <div><strong>10 to 48</strong><span class="caption-5 muted">passengers across the lineup</span></div>
+        <div><strong>Buses only</strong><span class="caption-5 muted">sales, service and support</span></div>
+      </div>
+    </div>
+
+    <div class="finder" id="finder" aria-labelledby="finder-title">
+      <div class="finder-top">
+        <div>
+          <p class="caption-3" style="color:#9FB0CF" id="finder-title">Bus finder</p>
+          <p class="title-2">How many passengers?</p>
+        </div>
+        <div class="seat-out" aria-live="polite"><span id="seatVal">24</span></div>
+      </div>
+      <label for="seats" class="body-6">Drag to the number of seated passengers you need</label>
+      <input id="seats" type="range" min="10" max="48" step="1" value="24">
+      <div class="ticks caption-5"><span>10</span><span>20</span><span>30</span><span>40</span><span>48</span></div>
+      <div class="chips" role="group" aria-label="Use">
+        <button class="chip" type="button" data-use="all" aria-pressed="true">All uses</button>
+        <button class="chip" type="button" data-use="Luxury" aria-pressed="false">Luxury</button>
+        <button class="chip" type="button" data-use="Tour and shuttle" aria-pressed="false">Tour and shuttle</button>
+        <button class="chip" type="button" data-use="Crew transport" aria-pressed="false">Crew</button>
+        <button class="chip" type="button" data-use="Para transit" aria-pressed="false">Para transit</button>
+      </div>
+      <div class="matches" id="matches" aria-live="polite"></div>
+      <div class="finder-foot">
+        <span class="caption-5" style="color:#9FB0CF">Seat counts are the maximum for each model.</span>
+        <a class="btn btn-primary button-sm" id="askBtn" href="mailto:jon@kirkmanbussales.com?subject=Bus%20enquiry">Ask about these</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="sec sec-alt" id="buses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">The lineup</p>
+      <h2 class="heading-2">Buses by what they do</h2>
+      <p class="body-3 muted">Every model below is one the dealership lists today, with its maximum seating. Tell the sales team your route and passenger count, and they put together a package built for it.</p>
+    </div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">Buying a bus</p>
+      <h2 class="heading-2">Three steps from quote to keys</h2>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><div class="step-num">1</div><h3 class="heading-6">Tell us the job</h3><p class="body-6 muted">Passengers, routes, accessibility needs and budget. School activity trips, hotel shuttles and work crews all need different buses.</p></article>
+      <article class="step reveal"><div class="step-num">2</div><h3 class="heading-6">Get a package built for it</h3><p class="body-6 muted">The sales team matches a chassis and body from Champion, Krystal, Federal or Braun Mobility, new or used, and prices it as one package.</p></article>
+      <article class="step reveal"><div class="step-num">3</div><h3 class="heading-6">Drive it, then keep it running</h3><p class="body-6 muted">Service and parts stay with the same dealership, so the people who sold the bus help keep it on the road.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Our promise">
+  <p class="heading-2" id="tagline">One of the last true bus dealers in Western Canada. Only buses, from the first quote to the thousandth service call.</p>
+</section>
+
+<section class="sec" id="service">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">Service and parts</p>
+      <h2 class="heading-2">Keep every bus on the road</h2>
+      <p class="body-3 muted">A bus that sits in the yard costs a school, a hotel or a crew operator money every day. Book a service slot online or call the shop.</p>
+    </div>
+    <div class="service">
+      <div class="svc-card dark reveal">
+        <h3 class="heading-5">Book a service slot</h3>
+        <p class="body-3 muted">Pick a time in the online booking calendar, any hour of the day, without waiting on hold.</p>
+        <ul class="svc-list body-5">
+          <li><span class="check"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="m229.7 77.7-128 128a8 8 0 0 1-11.4 0l-56-56a8 8 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8 8 0 0 1 11.4 11.4Z"/></svg></span>Repairs and maintenance by heavy duty mechanics</li>
+          <li><span class="check"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="m229.7 77.7-128 128a8 8 0 0 1-11.4 0l-56-56a8 8 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8 8 0 0 1 11.4 11.4Z"/></svg></span>Brakes, cooling, air conditioning, exhaust and engine controls</li>
+          <li><span class="check"><svg width="14" height="14" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="m229.7 77.7-128 128a8 8 0 0 1-11.4 0l-56-56a8 8 0 0 1 11.4-11.4L96 188.7 218.3 66.3a8 8 0 0 1 11.4 11.4Z"/></svg></span>Some work can be done at your location</li>
+        </ul>
+        <a class="btn btn-primary button-md" style="align-self:flex-start" href="https://outlook.office365.com/owa/calendar/KirkmanBusSalesLtd@kirkmanbussales.ca/bookings/" target="_blank" rel="noopener">Open the booking calendar</a>
+      </div>
+      <div class="svc-card light reveal">
+        <h3 class="heading-5">Parts and service desk</h3>
+        <p class="body-3 muted">Email a VIN, a part number or a photo of the problem and the right desk answers.</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <a class="btn btn-ghost button-md" style="justify-content:space-between" href="mailto:parts@kirkmanbussales.com">parts@kirkmanbussales.com <svg width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.6 16L128 133.1 52.6 64ZM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2V192Z"/></svg></a>
+          <a class="btn btn-ghost button-md" style="justify-content:space-between" href="mailto:service@kirkmanbussales.com">service@kirkmanbussales.com <svg width="18" height="18" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8Zm-20.6 16L128 133.1 52.6 64ZM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2V192Z"/></svg></a>
+          <a class="btn btn-dark button-md" href="tel:+14032533010">Call the shop · 403 253 3010</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="caption-3 kicker">Our story</p>
+      <h2 class="heading-2" style="margin:12px 0 16px">Three generations of moving Albertans</h2>
+      <p class="body-3 muted">Walter Kirkman started in buses in 1957 as Wayne Bus Sales. Kirkman Bus Sales followed in 1996, and the family has stayed with one thing ever since: selling, servicing and supporting buses. Today a team of 12 serves schools, tour operators, shuttle fleets, industry and para transit providers across Alberta.</p>
+      <div class="brands body-5"><span>Champion Bus</span><span>Krystal Coach</span><span>Federal Coach</span><span>Braun Mobility</span></div>
+    </div>
+    <ol class="timeline reveal">
+      <li><span class="yr">1957</span><div><p class="title-3">Wayne Bus Sales</p><p class="body-6 muted">Walter Kirkman opens the family's first bus business.</p></div></li>
+      <li><span class="yr">1996</span><div><p class="title-3">Kirkman Bus Sales</p><p class="body-6 muted">The dealership takes the family name.</p></div></li>
+      <li><span class="yr">Today</span><div><p class="title-3">2612 26 Street NE</p><p class="body-6 muted">The dealership in NE Calgary, led by General Manager Jason Kirkman.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">Who to ask</p>
+      <h2 class="heading-2">Reach the right person first time</h2>
+    </div>
+    <div class="team">
+      <article class="person reveal"><div class="avatar">JK</div><div><p class="title-2">Jason Kirkman</p><p class="body-6 muted">General Manager and fleet sales</p></div><a class="mail" href="mailto:jason@kirkmanbussales.com">jason@kirkmanbussales.com</a></article>
+      <article class="person reveal"><div class="avatar">AW</div><div><p class="title-2">Amanda Wandzura</p><p class="body-6 muted">Sales coordinator</p></div><a class="mail" href="mailto:amanda@kirkmanbussales.com">amanda@kirkmanbussales.com</a></article>
+      <article class="person reveal"><div class="avatar">JN</div><div><p class="title-2">Jon</p><p class="body-6 muted">New bus sales</p></div><a class="mail" href="mailto:jon@kirkmanbussales.com">jon@kirkmanbussales.com</a></article>
+      <article class="person reveal"><div class="avatar">CY</div><div><p class="title-2">Cindy</p><p class="body-6 muted">Used bus sales</p></div><a class="mail" href="mailto:cindy@kirkmanbussales.com">cindy@kirkmanbussales.com</a></article>
+      <article class="person reveal"><div class="avatar">PT</div><div><p class="title-2">Parts</p><p class="body-6 muted">Part numbers, availability and orders</p></div><a class="mail" href="mailto:parts@kirkmanbussales.com">parts@kirkmanbussales.com</a></article>
+      <article class="person reveal"><div class="avatar">SV</div><div><p class="title-2">Service</p><p class="body-6 muted">Repairs, maintenance and bookings</p></div><a class="mail" href="mailto:service@kirkmanbussales.com">service@kirkmanbussales.com</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="careers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">Careers</p>
+      <h2 class="heading-2">Join a family business</h2>
+      <p class="body-3 muted">Permanent, full time roles in Calgary. Call 403 253 3010 to apply.</p>
+    </div>
+    <div class="jobs">
+      <article class="job reveal"><h3 class="heading-5">Heavy duty mechanic</h3><p class="body-6 muted">Repair, maintenance and service. Troubleshoot faults, test repairs and explain the work to customers. Fuel injection, exhaust, cooling, air conditioning, engine controls, brakes, tires and wheels.</p><div class="tags"><span>Heavy Duty Equipment Mechanic certificate</span><span>2 to 3 years experience</span><span>Own tools</span></div><a class="btn btn-ghost button-sm" style="align-self:flex-start" href="tel:+14032533010">Call to apply</a></article>
+      <article class="job reveal"><h3 class="heading-5">Bus sales person</h3><p class="body-6 muted">Base salary plus commission. Build and keep a customer list, advise on product and travel across southern Alberta. Bus experience not required, training provided.</p><div class="tags"><span>Clean driver's licence and abstract</span><span>Q endorsement an asset</span></div><a class="btn btn-ghost button-sm" style="align-self:flex-start" href="tel:+14032533010">Call to apply</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="caption-3 kicker">Questions</p>
+      <h2 class="heading-2">Before you call</h2>
+    </div>
+    <div class="faq">
+      <details><summary class="title-2">Do you sell used buses as well as new?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">Yes. Cindy handles used bus sales and Jon handles new bus sales. Email either one with the size and use you have in mind.</p></details>
+      <details><summary class="title-2">What sizes of bus do you carry?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">From 10 passenger van conversions up to 48 passenger touring coaches. Use the bus finder at the top of this page to see which listed models fit your passenger count.</p></details>
+      <details><summary class="title-2">Which brands do you represent?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">Champion Bus, Krystal Coach, Federal Coach and Braun Mobility.</p></details>
+      <details><summary class="title-2">Do you have wheelchair accessible buses?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">Yes. The para transit lineup includes Champion Crusader, Challenger and Defender models seating up to 44, and the dealership represents Braun Mobility.</p></details>
+      <details><summary class="title-2">Can I book service online?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">Yes. Open the booking calendar from the Service section and pick a time, or call 403 253 3010.</p></details>
+      <details><summary class="title-2">Do you sell school buses?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">School and school activity buses are part of the range. Ask Jon for the models available now and he will send specs and pricing.</p></details>
+      <details><summary class="title-2">Where are you?<span class="pm"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></span></summary><p class="body-3 muted">2612 26 Street NE, Calgary, Alberta T1Y 1A5. Toll free 1 888 381 3010.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="visit">
+  <div class="wrap">
+    <div class="visit">
+      <div class="visit-card reveal">
+        <p class="caption-3 kicker">Visit and contact</p>
+        <h2 class="heading-3" style="margin-top:12px">Kirkman Bus Sales</h2>
+        <dl class="body-3">
+          <dt>Address</dt><dd>2612 26 Street NE<br>Calgary, Alberta T1Y 1A5</dd>
+          <dt>Local</dt><dd><a href="tel:+14032533010">403 253 3010</a></dd>
+          <dt>Toll free</dt><dd><a href="tel:+18883813010">1 888 381 3010</a></dd>
+          <dt>Fax</dt><dd>403 204 9877</dd>
+          <dt>Email</dt><dd><a href="mailto:jason@kirkmanbussales.com">jason@kirkmanbussales.com</a></dd>
+        </dl>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+          <a class="btn btn-dark button-md" href="https://www.google.com/maps/search/?api=1&query=2612+26+Street+NE+Calgary+AB+T1Y+1A5" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn-ghost button-md" href="tel:+14032533010">Call now</a>
+        </div>
+      </div>
+      <div class="final reveal" style="flex-direction:column;align-items:flex-start;justify-content:center">
+        <h2 class="heading-3">Tell us your passengers and route. We will build the bus around them.</h2>
+        <p class="body-3">Fleet quotes, used buses, service and parts.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-dark btn-lg button-md" href="tel:+14032533010">Call 403 253 3010</a>
+          <a class="btn btn-ghost btn-lg button-md" href="mailto:jason@kirkmanbussales.com?subject=Fleet%20quote">Email for a quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="title-2" style="color:#fff">Kirkman Bus Sales</p>
+        <p class="body-6" style="margin-top:8px">Bus sales, service and parts. 2612 26 Street NE, Calgary, Alberta T1Y 1A5.</p>
+      </div>
+      <div class="body-6" style="display:flex;flex-direction:column;gap:8px">
+        <a href="#buses">Buses</a><a href="#service">Service and parts</a><a href="#careers">Careers</a><a href="#faq">Questions</a>
+      </div>
+      <div class="body-6" style="display:flex;flex-direction:column;gap:8px">
+        <a href="tel:+14032533010">403 253 3010</a><a href="tel:+18883813010">1 888 381 3010</a><a href="mailto:jason@kirkmanbussales.com">jason@kirkmanbussales.com</a>
+      </div>
+    </div>
+    <div class="foot-note caption-5">
+      <span>Unofficial design concept by Hassan Ali · Calgary Insight (<a href="https://calgaryinsight.ca">calgaryinsight.ca</a>). Not the official Kirkman Bus Sales website. Business facts taken from kirkmanbussales.com.</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var BUSES=[
+    {m:'Federal Spirit',u:'Luxury',s:24},{m:'Federal Premier',u:'Luxury',s:44},{m:'General Coach Crusader',u:'Luxury',s:17},
+    {m:'Krystal E 450',u:'Luxury',s:24},{m:'Krystal F550',u:'Luxury',s:32},{m:'Krystal Freightliner M2',u:'Luxury',s:36},
+    {m:'Champion Crusader',u:'Tour and shuttle',s:21},{m:'General Coach American Crusader',u:'Tour and shuttle',s:21},{m:'Champion Challenger',u:'Tour and shuttle',s:28},
+    {m:'General Coach American Coach',u:'Tour and shuttle',s:44},{m:'Champion F550 Defender',u:'Tour and shuttle',s:32},{m:'Champion F650 Defender',u:'Tour and shuttle',s:44},
+    {m:'Champion Defender',u:'Crew transport',s:44},{m:'General Coach American Coach',u:'Crew transport',s:44},
+    {m:'Champion Crusader',u:'Para transit',s:21},{m:'Champion Challenger',u:'Para transit',s:24},{m:'Champion Defender',u:'Para transit',s:44}
+  ];
+  var ICON={
+    'Luxury':'<path fill="currentColor" d="M239.2 97.4A16.4 16.4 0 0 0 224.6 86l-59.4-4.8-22.9-55.4a16.4 16.4 0 0 0-30.4 0L89 81.2 29.4 86a16.4 16.4 0 0 0-9.4 28.8l45.4 39.2-13.8 58.5a16.4 16.4 0 0 0 24.6 17.9L128 199l51.8 31.4a16.4 16.4 0 0 0 24.6-17.9L190.6 154l45.4-39.2a16.4 16.4 0 0 0 3.2-17.4Z"/>',
+    'Tour and shuttle':'<path fill="currentColor" d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88Zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32Z"/>',
+    'Crew transport':'<path fill="currentColor" d="M216 72h-40v-8a24 24 0 0 0-24-24h-48a24 24 0 0 0-24 24v8H40a16 16 0 0 0-16 16v112a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V88a16 16 0 0 0-16-16ZM96 64a8 8 0 0 1 8-8h48a8 8 0 0 1 8 8v8H96Z"/>',
+    'Para transit':'<path fill="currentColor" d="M160 40a32 32 0 1 1-32-32 32 32 0 0 1 32 32Zm46.5 146.3a8 8 0 0 0-10.2 4.9A56 56 0 1 1 112 120.9V136a8 8 0 0 0 8 8h48v40a8 8 0 0 0 8 8h24a8 8 0 0 0 0-16h-16v-40a8 8 0 0 0-8-8h-48v-16h40a8 8 0 0 0 0-16h-40V87a8 8 0 0 0-16 0v17.7a72 72 0 1 0 99.4 91.8 8 8 0 0 0-4.9-10.2Z"/>',
+    'School and activity':'<path fill="currentColor" d="M251.8 90.5 131.8 26.5a8 8 0 0 0-7.6 0l-120 64a8 8 0 0 0 0 14L32 119.5v48.6a15.9 15.9 0 0 0 4.1 10.7C49.2 193.4 78.5 216 128 216a134 134 0 0 0 48-8.6V240a8 8 0 0 0 16 0v-40.2a121 121 0 0 0 27.9-21.1 15.9 15.9 0 0 0 4.1-10.7v-48.6l27.8-14.9a8 8 0 0 0 0-14Z"/>'
+  };
+  var useSel='all', seats=document.getElementById('seats'), out=document.getElementById('seatVal'), list=document.getElementById('matches'), ask=document.getElementById('askBtn');
+  function render(){
+    var n=+seats.value; out.textContent=n;
+    var m=BUSES.filter(function(b){return b.s>=n && (useSel==='all'||b.u===useSel)}).sort(function(a,b){return a.s-b.s});
+    if(!m.length){
+      list.innerHTML='<div class="empty body-6">No listed model in this group seats '+n+'. Larger and custom builds are available on request: ask the sales team.</div>';
+    } else {
+      list.innerHTML=m.map(function(b){return '<div class="match"><div><span class="title-4">'+b.m+'</span><small>'+b.u+'</small></div><span class="seatpill">Up to '+b.s+'</span></div>'}).join('');
+    }
+    var subj='Bus enquiry: '+n+' passengers'+(useSel==='all'?'':', '+useSel.toLowerCase());
+    ask.href='mailto:jon@kirkmanbussales.com?subject='+encodeURIComponent(subj);
+  }
+  seats.addEventListener('input',render);
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true'); useSel=c.getAttribute('data-use'); render();
+  })});
+  render();
+
+  var groups=['Luxury','Tour and shuttle','Crew transport','Para transit'];
+  var cats=document.getElementById('cats'), html='';
+  groups.forEach(function(g){
+    var items=BUSES.filter(function(b){return b.u===g});
+    html+='<article class="cat reveal"><div class="cat-icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true">'+ICON[g]+'</svg></div><h3 class="heading-5">'+g+'</h3><ul class="body-6">'+
+      items.map(function(b){return '<li><span>'+b.m+'</span><span>Up to '+b.s+'</span></li>'}).join('')+
+      '</ul><a class="btn btn-ghost button-sm ask" href="mailto:jon@kirkmanbussales.com?subject='+encodeURIComponent(g+' bus enquiry')+'">Ask about '+g.toLowerCase()+' buses</a></article>';
+  });
+  html+='<article class="cat reveal"><div class="cat-icon"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true">'+ICON['School and activity']+'</svg></div><h3 class="heading-5">School and activity</h3><p class="body-6 muted">School buses and activity buses for field trips and teams. Ask for the models and specs available now.</p><a class="btn btn-ghost button-sm ask" href="mailto:jon@kirkmanbussales.com?subject=School%20bus%20enquiry">Ask about school buses</a></article>';
+  html+='<article class="cat reveal" style="background:var(--navy);color:#fff;border-color:var(--navy)"><div class="cat-icon" style="background:rgba(255,198,41,0.16);color:var(--yellow)"><svg width="24" height="24" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M232 128a104 104 0 1 1-104-104 104.1 104.1 0 0 1 104 104Zm-88-48a8 8 0 0 0-8 8v32H104a8 8 0 0 0 0 16h32v32a8 8 0 0 0 16 0v-32h32a8 8 0 0 0 0-16h-32V88a8 8 0 0 0-8-8Z"/></svg></div><h3 class="heading-5">Used buses</h3><p class="body-6" style="color:#C9D3E6">Looking for a pre owned bus? Tell Cindy the size and use you need and ask what is in stock.</p><a class="btn btn-primary button-sm ask" href="mailto:cindy@kirkmanbussales.com?subject=Used%20bus%20enquiry">Email Cindy</a></article>';
+  cats.innerHTML=html;
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ if(reduce){el.classList.add('in')} else io.observe(el)});
+
+  var t=document.getElementById('tagline');
+  t.innerHTML=t.textContent.split(' ').map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
+  var words=[].slice.call(t.querySelectorAll('.w'));
+  if(reduce){words.forEach(function(w){w.classList.add('on')})}
+  else{
+    var ticking=false;
+    function upd(){ticking=false;var line=window.innerHeight*0.62;words.forEach(function(w){if(w.getBoundingClientRect().top<line)w.classList.add('on')})}
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});
+    upd();
+  }
+
+  var body=document.body, mb=document.querySelector('.menu-btn'), panel=document.getElementById('mpanel');
+  function setMenu(open){body.classList.toggle('menu-open',open);mb.setAttribute('aria-expanded',open);mb.setAttribute('aria-label',open?'Close menu':'Open menu');panel.setAttribute('aria-hidden',!open);
+    [].slice.call(panel.querySelectorAll('a')).forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms'})}
+  mb.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'))});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+
+  var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.removeAttribute('aria-current');if(l.getAttribute('href')==='#'+e.target.id)l.setAttribute('aria-current','page')})}})},{rootMargin:'-45% 0px -50% 0px'});
+  ['buses','service','about','team','visit'].forEach(function(id){so.observe(document.getElementById(id))});
+})();
+</script>
+</body>
+</html>
