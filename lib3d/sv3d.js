@@ -3613,3 +3613,52 @@ export function imamCloth({ r = .13, seed = 93 } = {}) {
     flutter: t => tails.forEach((tl, i) => { const p = tl.geometry.attributes.position, b = tl.userData.base; for (let j = 0; j < p.count; j++) { const y = b[j * 3 + 1]; p.array[j * 3 + 2] = b[j * 3 + 2] + Math.sin(t * 5 + y * 18 + i) * (-y) * .35; } p.needsUpdate = true; }) };
   g.userData.glow(0); return g;
 }
+
+// ---------- ep94 (Tal al-Zaynabiyya, Karbala: the hill where Bibi Zainab watched) ----------
+// zaynabiHill: ORIGINAL model of the Zaynabi hill beside the Imam Husayn shrine: a low hill (H ~5 m above the shrine ground, base radius R0, top radius R1).
+// Two states in one group: natural (sandy mound with soft noise, as on Ashura) and built (today: a tile-clad retaining wall round the hill, an iron railing on the rim,
+// a straight stair up the +z side, and on the top a small marble-clad maqam with a tiled skirt, a lit doorway on +z, a script band and a ribbed kashani dome on a tiled drum).
+// userData.state(k): 0 = natural, 1 = built (cross-fade by scale/visibility); grow(u): wall + stair → hall → dome (run it after state(1)); glow(v) ≤ .9 lights the door, drum windows
+// and a warm point light; anchors top (standing spot on the hilltop), domeTop, door. Never copied from a photo.
+export function zaynabiHill({ H = 5, R0 = 13, R1 = 8.5, seed = 94, domeCol = '#2f8a7a' } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  // natural mound
+  const nat = new THREE.Group(); g.add(nat);
+  const prof = []; for (let i = 0; i <= 16; i++) { const u = i / 16; const r = lerp(R0 + 4, 0, u); const y = u < .55 ? H * ease(u / .55) : H * (1 + .04 * Math.sin(u * 9)); prof.push(new THREE.Vector2(Math.max(.01, r), y)); }
+  const mg = new THREE.LatheGeometry(prof, 72); const p = mg.attributes.position;
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), y = p.getY(i); const n = Math.sin(x * .7 + seed) * Math.cos(z * .55) * .35 + Math.sin(x * 1.9 + z * 1.3) * .12; p.setY(i, Math.max(0, y + n * clamp(y / H * 3) * clamp((H - y) / 1 + .2))); }
+  mg.computeVertexNormals(); const mound = new THREE.Mesh(mg, new THREE.MeshStandardMaterial({ color: '#c9a878', roughness: .96 })); nat.add(mound);
+  for (let i = 0; i < 26; i++) { const a = R() * Math.PI * 2, rr = R() * (R0 + 2); const s = new THREE.Mesh(new THREE.DodecahedronGeometry(.18 + R() * .3, 0), new THREE.MeshStandardMaterial({ color: '#8f7656', roughness: 1 })); const yy = rr < R1 ? H : H * clamp(1 - (rr - R1) / (R0 + 4 - R1)); s.position.set(Math.cos(a) * rr, yy, Math.sin(a) * rr); nat.add(s); }
+  // built: retaining wall, railing, stair
+  const built = new THREE.Group(); g.add(built); const base = new THREE.Group(), hall = new THREE.Group(), top = new THREE.Group(); built.add(base, hall, top);
+  const wallT = MAT.tile({ base: '#c9a46a', line: '#f4ead4', accent: '#1f6f8a', repeat: [22, 2] });
+  const wall = new THREE.Mesh(new THREE.CylinderGeometry(R1 + .3, R1 + .6, H, 40, 1, false), wallT); wall.position.y = H / 2; base.add(wall);
+  const cap = new THREE.Mesh(new THREE.TorusGeometry(R1 + .32, .16, 6, 48), new THREE.MeshStandardMaterial({ color: '#e8dcc4', roughness: .6 })); cap.rotation.x = Math.PI / 2; cap.position.y = H; base.add(cap);
+  const deck = tiledFloor({ w: R1 * 2, d: R1 * 2, base: '#e2d6bc', line: '#a89272', accent: '#2a7a7a', rep: 6 }); deck.position.y = H + .02; const dk = new THREE.Mesh(new THREE.CircleGeometry(R1 + .3, 40), new THREE.MeshStandardMaterial({ color: '#ddd0b4', roughness: .7 })); dk.rotation.x = -Math.PI / 2; dk.position.y = H + .01; base.add(dk);
+  const iron = new THREE.MeshStandardMaterial({ color: '#1c1a18', metalness: .7, roughness: .45 }), rail = [];
+  for (let i = 0; i < 64; i++) { const a = i / 64 * Math.PI * 2; if (Math.abs(Math.atan2(Math.cos(a), Math.sin(a))) < .2) continue; const po = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, 1.1, 5), iron); po.position.set(Math.sin(a) * (R1 + .1), H + .55, Math.cos(a) * (R1 + .1)); rail.push(po.geometry.clone().translate(po.position.x, po.position.y, po.position.z)); }
+  [1.05, .55].forEach(y => { const t = new THREE.TorusGeometry(R1 + .1, .03, 4, 64, Math.PI * 2 - .4); t.rotateX(Math.PI / 2); t.rotateY(Math.PI / 2 + .2); t.translate(0, H + y, 0); rail.push(t); });
+  base.add(new THREE.Mesh(mergeGeometries(rail.map(x => x.index ? x.toNonIndexed() : x)), iron));
+  const stone = new THREE.MeshStandardMaterial({ color: '#e4d8c0', roughness: .55 }), nS = 18, rise = H / nS, run = .32, sw = 3.2;
+  for (let i = 0; i < nS; i++) { const st = new THREE.Mesh(new THREE.BoxGeometry(sw, rise * (i + 1), run), stone); st.position.set(0, rise * (i + 1) / 2, R1 + .2 + (nS - i) * run - run / 2); base.add(st); }
+  [-1, 1].forEach(s => { const cw = new THREE.Mesh(new THREE.BoxGeometry(.3, H * .6, nS * run), wallT); cw.position.set(s * (sw / 2 + .15), H * .3, R1 + .2 + nS * run / 2); base.add(cw); });
+  // the maqam on the hilltop
+  const w = 7, hh = 4.2; const marble = new THREE.MeshStandardMaterial({ color: '#cbbfa6', roughness: .5, metalness: .05 });
+  const box = new THREE.Mesh(new THREE.BoxGeometry(w, hh, w), marble); box.position.y = H + hh / 2; hall.add(box);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .1, 1.1, w + .1), MAT.tile({ base: '#1d6e78', line: '#f2ead2', accent: '#d8b04a', repeat: [5, 1] })); sk.position.y = H + .55; hall.add(sk);
+  const cb = calligraphyBand({ w: w * .92, h: .62, seed }); cb.position.set(0, H + hh - .5, w / 2 + .06); hall.add(cb); if (cb.userData.reveal) cb.userData.reveal(1);
+  const cor = new THREE.Mesh(new THREE.BoxGeometry(w + .4, .3, w + .4), marble); cor.position.y = H + hh + .15; hall.add(cor);
+  const dm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .12 }); const door = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 2.6), dm); door.position.set(0, H + 1.3, w / 2 + .06); hall.add(door);
+  const arch = new THREE.Mesh(new THREE.TorusGeometry(.95, .12, 6, 20, Math.PI), MAT.gold()); arch.position.set(0, H + 2.55, w / 2 + .08); hall.add(arch);
+  const kash = MAT.tile({ base: domeCol, line: '#e8f0dc', accent: '#2a9aa8', repeat: [14, 4] }), drumT = MAT.tile({ base: '#16627a', line: '#f2ead2', accent: '#e0b850', repeat: [10, 1] });
+  const d = dome({ r: 2.7, h: 3.4, drumH: 1.6, onion: 1.06, mat: kash, drumMat: drumT, ribs: 12, windows: 8 }); d.position.y = H + hh + .3; top.add(d);
+  const L = new THREE.PointLight('#ffc47a', 0, 30, 1.4); L.position.set(0, H + 2.4, w / 2 + 3); g.add(L);
+  const aTop = new THREE.Object3D(); aTop.position.set(0, H + 1.6, 0); g.add(aTop); const aDome = new THREE.Object3D(); aDome.position.set(0, H + hh + 5.6, 0); g.add(aDome); const aDoor = new THREE.Object3D(); aDoor.position.set(0, H + 1.4, w / 2 + .3); g.add(aDoor);
+  let S = 1;
+  g.userData = { top: aTop, domeTop: aDome, door: aDoor, H, R0, R1,
+    state: k => { S = k; nat.visible = k < .999; built.visible = k > .001; nat.scale.y = Math.max(.001, 1 - .15 * k); },
+    glow: v => { const k = clamp(v); dm.emissiveIntensity = .12 + .8 * k; L.intensity = 26 * k; },
+    grow: u => { const b = easeOut(clamp(u / .4)), hl = easeOut(clamp((u - .3) / .35)), t = easeOut(clamp((u - .55) / .45)); base.scale.set(1, Math.max(.001, b), 1);
+      hall.scale.set(1, Math.max(.001, hl), 1); hall.position.y = H * (1 - Math.max(.001, hl)); top.scale.setScalar(Math.max(.001, t)); top.position.y = 0; built.visible = S > .001 && u > .002; } };
+  g.userData.state(1); return g;
+}
