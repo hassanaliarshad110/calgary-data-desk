@@ -50,6 +50,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
 - [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · YouTube: [film](https://www.youtube.com/watch?v=lD9TmssHeX8)
 - [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · YouTube: [Short](https://www.youtube.com/shorts/p7Og66JWGuM) / [film](https://www.youtube.com/watch?v=gJLHDRvCd5g) · Instagram: [reel](https://www.instagram.com/reel/Dhdk_Wlh4YB/) · Facebook: [reel](https://facebook.com/reel/4780112288913400)
+- [ ] 2026-12-29 · This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins) · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 12:30, Metricool 492541112 / 492541139; YouTube film 17:30, Metricool 492541224)
 
 ## Calgary Fun Facts
 
@@ -110,7 +111,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-25 · The River Beside the Stampede Grounds Starts at This Mountain Lake (Elbow Lake) · Facebook: [reel](https://facebook.com/reel/1861813701533602) · Instagram: [reel](https://www.instagram.com/reel/DhZEe_3yt5C/) · (YouTube Short deferred, daily cap)
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
-- [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · (scheduled, not published yet: Facebook Reel 18:30, Metricool 491099265; Instagram Reel + YouTube Short 18:30, Metricool 491099288)
+- [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
 
 ## Calgary News Explained
 
@@ -243,7 +244,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-25 · World Juniors 2027: Team Canada's Captain Is a Calgary Flames Pick · YouTube: [Short](https://www.youtube.com/shorts/5ynbeDP1P98) · Instagram: [reel](https://www.instagram.com/reel/DhZNA56hEzy/)
 - [ ] 2026-12-26 · Are Calgary's Outdoor Skating Rinks Open? 6 of 8 City Rinks Still Closed · YouTube: [Short](https://www.youtube.com/shorts/dWmZcs1dMYA) · Instagram: [reel](https://www.instagram.com/reel/Dhbxz62hSCu/)
 - [ ] 2026-12-27 · Calgary Flames Beat Canucks 2-1: Both Goals From Defencemen · YouTube: [Short](https://www.youtube.com/shorts/kEfANQIFk8Y) · Instagram: [reel](https://www.instagram.com/reel/DheWmwsxlF8/)
-- [ ] 2026-12-28 · Will It Snow on New Year's Eve in Calgary? The Forecast · YouTube: (scheduled, not published yet) · Instagram: (scheduled, not published yet)
+- [ ] 2026-12-28 · Will It Snow on New Year's Eve in Calgary? The Forecast · YouTube: not uploaded (daily upload quota error; not re-posted Dec 29 because the forecast changed) · Instagram: [reel](https://www.instagram.com/reel/Dhg7Z7tTr4S/)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)

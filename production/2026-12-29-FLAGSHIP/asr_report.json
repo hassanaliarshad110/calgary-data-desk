@@ -1,0 +1,426 @@
+{
+ "summary": {
+  "v": {
+   "lines": 16,
+   "check": [],
+   "pauses_closed": [
+    1,
+    12,
+    13
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 109,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This is where Calgary's streets stop being straight.",
+    "said": "This is where Calgary's streets stop being straight.",
+    "heard": "This is where Calgary streets stop being straight.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.24,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "And the shape of your street is a clue to when your neighbourhood was built.",
+    "said": "And the shape of your street is a clue to when your neighbourhood was built.",
+    "heard": "and the shape of your street is a clue to when your neighborhood was built.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.371,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "street",
+      "before": "is",
+      "at": 1.04,
+      "was": 0.23,
+      "words": [
+       [
+        "street",
+        0.68,
+        1.02
+       ],
+       [
+        "is",
+        1.02,
+        1.36
+       ],
+       [
+        "a",
+        1.36,
+        1.48
+       ],
+       [
+        "clue",
+        1.48,
+        1.7
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It starts with a grid. In eighteen eighty-four, railway surveyors were laying out Calgary's streets and avenues.",
+    "said": "It starts with a grid. In eighteen eighty-four, railway surveyors were laying out Calgary's streets and avenues.",
+    "heard": "It starts with a grid. In 1884, railway surveyors were laying out Calgary streets and avenues.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.465,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Across the prairie, the land survey drew squares, whatever the land looked like.",
+    "said": "Across the prairie, the land survey drew squares, whatever the land looked like.",
+    "heard": "Across the prairie, the land survey drew squares, whatever the land looked like.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.203,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "For about seventy-five years, Calgary grew block by block, in a grid.",
+    "said": "For about seventy-five years, Calgary grew block by block, in a grid.",
+    "heard": "For about 75 years, Calgary grew block by block in a grid.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.096,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "But there was a big exception. And it came from the same railway.",
+    "said": "But there was a big exception. And it came from the same railway.",
+    "heard": "But there was a big exception, and it came from the same railway.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.628,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Around nineteen ten, the railway brought in the Olmsted Brothers, a design firm from Massachusetts, to plan Scarboro and help plan Mount Royal.",
+    "said": "Around nineteen ten, the railway brought in the Olmsted Brothers, a design firm from Massachusetts, to plan Scarboro and help plan Mount Roiyal.",
+    "heard": "Around 1910, the railway brought in the Olmsted Brothers, a design firm from Massachusetts, to plan Scarborough and help plan Mount Royal.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.003,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "In both neighbourhoods, the streets curve to follow the hills.",
+    "said": "In both neighbourhoods, the streets curve to follow the hills.",
+    "heard": "In both neighborhoods, the streets curve to follow the hills.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.136,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "Calgary almost went further. In nineteen thirteen, the City hired a planner named Thomas Mawson, who preferred curving streets to the grid.",
+    "said": "Calgary almost went further. In nineteen thirteen, the City hired a planner named Thomas Mawson, who preferred curving streets to the grid.",
+    "heard": "Calgary almost went further. In 1913, the city hired a planner named Thomas Mawson, who preferred curving streets to the grid.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.257,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Then the First World War ended Calgary's boom, and his plan was never carried out.",
+    "said": "Then the First World War ended Calgary's boom, and his plan was never carried out.",
+    "heard": "Then the First World War ended Calgary's boom, and his plan was never carried out.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.715,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "The big change came after the Second World War, with a huge surge in car ownership.",
+    "said": "The big change came after the Second World War, with a huge surge in car ownership.",
+    "heard": "The big change came after the Second World War, with a huge surge in car ownership.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.843,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "New neighbourhoods were planned around an elementary school, with crescents and bent streets.",
+    "said": "New neighbourhoods were planned around an elementary school, with crescents and bent streets.",
+    "heard": "New neighborhoods were planned around an elementary school, with crescents and bent streets.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.715,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "And Calgary's suburbs built after nineteen sixty are full of curving streets and cul-de-sacs.",
+    "said": "And Calgary's suburbs built after nineteen sixty are full of curving streets and cul-de-sacs.",
+    "heard": "And Calgary's suburbs, built after 1960, are full of curving streets and cul-de-sacs.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.079,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "sixty",
+      "before": "are",
+      "at": 2.58,
+      "was": 0.4,
+      "words": [
+       [
+        "nineteen",
+        1.68,
+        2.3
+       ],
+       [
+        "sixty",
+        1.68,
+        2.3
+       ],
+       [
+        "are",
+        2.9,
+        3.06
+       ],
+       [
+        "full",
+        3.06,
+        3.34
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "One retired City transit planner says curves also meant more land to sell, with less of it going to roads and back lanes.",
+    "said": "One retired City transit planner says curves also meant more land to sell, with less of it going to roads and back lanes.",
+    "heard": "One retired city transit planner says curves also meant more land to sell, with less of it going to roads and back lanes.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.339,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "curves",
+      "before": "also",
+      "at": 2.8,
+      "was": 0.23,
+      "words": [
+       [
+        "curves",
+        2.26,
+        2.68
+       ],
+       [
+        "also",
+        2.68,
+        3.22
+       ],
+       [
+        "meant",
+        3.22,
+        3.52
+       ],
+       [
+        "more",
+        3.52,
+        3.78
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "So, is your street a straight line or a curve?",
+    "said": "So, is your street a straight line or a curve?",
+    "heard": "So, is your street a straight line or a curve?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.325,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 15,
+    "text": "Straight or curved? Drop your thoughts below.",
+    "said": "Straight or curved? Drop your thoughts below.",
+    "heard": "Straight or curved, drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.067,
+    "input_lufs": -21.7,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

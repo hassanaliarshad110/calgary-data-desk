@@ -20258,7 +20258,12 @@
     "first_comment": "https://calgaryinsight.ca/?view=videos&utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
     "youtube_count_note": "YouTube posts in the 24 h around 19:45 Dec 28: Dec 27 19:45, Dec 28 12:00, 15:00, 16:00 + this = 5 (<= 8)",
     "youtube_description_note": "Metricool uses the post text as the YouTube description (single text field); the package's longer YouTube description was not sent separately",
-    "status": "PENDING at scheduling; next run confirms"
+    "status": "instagram PUBLISHED; youtube ERROR (confirmed by 2026-12-29 FLAGSHIP run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhg7Z7tTr4S/"
+    },
+    "youtube_error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com'",
+    "youtube_retry": "NOT re-posted on Dec 29: the reel says Environment Canada's latest forecast calls for periods of snow on New Year's Eve, but ECCC's Calgary forecast at 2026-12-29T16:35Z (api.weather.gc.ca citypageweather-realtime, ab-52) says Thursday 'Sunny. High minus 2.' / Thursday night 'Clear. Low minus 5.' Re-posting would state an outdated forecast."
    }
   ]
  },
@@ -20356,9 +20361,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-28T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-29 FLAGSHIP run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/2760980344360591"
+    }
    },
    {
     "metricool_id": 491099288,
@@ -20369,9 +20377,13 @@
      "youtube short"
     ],
     "publish_at": "2026-12-28T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-29 FLAGSHIP run)",
     "firstCommentText": true,
-    "videoThumbnailUrl": true
+    "videoThumbnailUrl": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhgy2gWzN07/",
+     "youtube": "https://www.youtube.com/shorts/_2AFoEU7f3c"
+    }
    }
   ]
  },
@@ -20546,6 +20558,133 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50430&Year=2025&Month=12&Day=29&timeframe=2&submit=Download+Data",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins)",
+  "topic_used": "Where Calgary's grid ends: CPR surveyors laid out the streets and avenues in 1884 on a grid (Dominion Land Survey squares, regardless of the land); about 75 years of block-by-block grid growth; the exception from the same railway: Scarboro (planned 1909-1910 by J. C. Olmsted of the Olmsted Brothers, Brookline, Massachusetts) and Mount Royal (CPR curves from 1905/1907, the 1911 South Mount Royal plan with Olmsted advice), streets following the contours; Thomas Mawson hired Feb 4, 1913, fond of curvilinear streets, plan never carried out after WWI ended the boom; post-war car-ownership surge, neighbourhood units around an elementary school with crescents; post-1960 suburbs full of curves and cul-de-sacs; retired City transit planner Neil McKendrick: curves meant more saleable land, less for roads and alleys. Map of every street from the City's Street Centreline data.",
+  "changed_from_calendar": null,
+  "central_figure": "In 1884 CPR surveyors laid out Calgary's streets and avenues; for about 75 years the city grew in a grid; Calgary's post-1960 suburbs are full of curved streets and cul-de-sacs (Heritage Calgary; U of C; Everyday Tourist)",
+  "sources": [
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-resources/calgary-mount-royal-garden-part1.pdf",
+   "https://www.heritagecalgary.ca/s/Mount-Royal-Walking-Tour-web-jwzc.pdf",
+   "https://www.heritageinspiresyyc.org/heritage-places/communities-mount-royal/",
+   "https://scarboro.squarespace.com/history-scarboro-unique",
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/subdivisions",
+   "https://www.heritagecalgary.ca/heritage-calgary-blog/mawsonplan",
+   "https://sapl.ucalgary.ca/sites/default/files/teams/3/Ideas/Presentation%20-%201108%20-%20Calgary's%20Middle%20Ring%20Neighbourhoods.pdf",
+   "https://everydaytourist.ca/street-views/grid-vs-curvilinear-streets-which-one-is-betternbsp",
+   "https://data.calgary.ca/d/4dx8-rtm5"
+  ],
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=calgary-grid-to-curves",
+  "link_check": "curl 200 on Dec 29, 2026 (title 'Calgary communities: population, 311 requests and crime for every neighbourhood'); /communities/mount-royal/ is 404, /upper-mount-royal/ and /scarboro/ are 200",
+  "facebook_topic_test": "PASS (every viewer's own street on today's real map + one surprise in one sentence; sibling of the boundary map and 'Why does it look like that?')",
+  "length_s": {
+   "short": 55.94,
+   "youtube": 83.66
+  },
+  "video_path": [
+   "studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4",
+   "studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-thumb.jpg",
+   "studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-29-FLAGSHIP-where-calgarys-grid-ends.md",
+  "production": "production/2026-12-29-FLAGSHIP/",
+  "identity": "Storyteller lead (north-up night map of all 120,627 City street segments: gold straight grid, blue curves, orange Upper Mount Royal + Scarboro; push-ins and glides, ring-by-ring draw-on, shaded-relief reveal); Data Explainer borrowed (kinetic hook, year stamps, chips, cumulative reveal); Civic Analyst borrowed (attributed quote card, schematics, source lines)",
+  "library": "animation-studio select_assets.py run (production/2026-12-29-FLAGSHIP/library_brief.json): used its map/pin graphic patterns and the documentary story bed via sfx.py; the 3D downtown was not used (the story needs the whole city top-down); streets from City open data (prep.py)",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 19,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-29-FLAGSHIP.md",
+   "note": "r1: C8 (Olmsted credited with all of Mount Royal) and C9 (Lower Mount Royal in the highlight) failed; fixed L6/L7 wording and map; r2 approved"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 16,
+   "check": [],
+   "pauses_closed": [
+    1,
+    12,
+    13
+   ],
+   "names": "Olmsted, Massachusetts, Mawson, Scarboro, Mount Royal heard right"
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "frame 0 moving: push-in on the real street map, hook word at 0.0 s",
+    "short 55.9 s / wide 83.7 s, no end card",
+    "-14.5 / -14.4 LUFS; 20.3 MB / 33.7 MB (dense line art)",
+    "L6 labels fixed and re-rendered in both cuts; joins checked"
+   ]
+  },
+  "youtube_count_note": "YouTube uploads around today: Dec 28 15:00, 16:00, 18:30 + this Short 12:30 + this film 17:30 (+ today's fun fact / Right Now Shorts if made) <= 8. Note: Dec 28's 5th upload (19:45) hit YouTube's daily upload quota.",
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 492541112,
+    "uuid": "-6263746699350029200",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6263746699350029200",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-29T12:30 America/Edmonton",
+    "status": "scheduled for 12:30 (confirm below or next run)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4"
+   },
+   {
+    "metricool_id": 492541139,
+    "uuid": "-4834638539581600869",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4834638539581600869",
+    "providers": [
+     "instagram REEL",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-29T12:30 America/Edmonton",
+    "status": "scheduled for 12:30 (confirm below or next run)",
+    "videoThumbnailUrl": true,
+    "firstCommentText": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-short.mp4"
+   },
+   {
+    "metricool_id": 492541224,
+    "uuid": "5099271625713600924",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5099271625713600924",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-29T17:30 America/Edmonton",
+    "status": "scheduled for 17:30 (next run confirms)",
+    "videoThumbnailUrl": true,
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4"
+   }
   ]
  }
 ]
