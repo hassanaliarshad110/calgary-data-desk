@@ -1,0 +1,110 @@
+{
+ "kokoro": {
+  "q0": {
+   "dur": 1.664,
+   "ph": "bˈaːɟi! sˈiːʈi ɾˈʊk hˈi nˈʌhĩ ɾˌəhi!"
+  },
+  "k0": {
+   "dur": 1.6,
+   "ph": "dˈaːdi, ɾˈʊkoː! ɡˈʌɾəm hɛː!"
+  },
+  "k1": {
+   "dur": 2.133,
+   "ph": "daːdˈiːː... mˌʊɟʰeː ɖˈʌɾ lˈʌɡ ɾˌəhaː hˈɛːː..."
+  },
+  "k2": {
+   "dur": 1.515,
+   "ph": "dˈaːdi, pˈiːcʰeː hˈʌʈoː!"
+  },
+  "q1": {
+   "dur": 1.259,
+   "ph": "pˈʌhəlˌeː ɡˈɛːs bˈʌnd!"
+  },
+  "q2": {
+   "dur": 0.939,
+   "ph": "kˈeːp ki ɖʰˈaːl!"
+  },
+  "q3": {
+   "dur": 1.6,
+   "ph": "ˈʌb ˈɪseː ʈʰˈʌɳɖaː hˈoːneː dˈoː!"
+  },
+  "dn": {
+   "dur": 3.584,
+   "ph": "ɾəsˈoːi sˈeːfʈi! ɡˈʌɾəm kˈʊkəɾ koː kˈʌbʰi hˈaːtʰ mˈʌt ləɡˈaːoː!"
+  },
+  "am": {
+   "dur": 2.496,
+   "ph": "ɔːɾ sˈiːʈi nˈə ɾˈʊkeː, tˈoː bˈʌr.õ koː bʊlˈaːoː!"
+  }
+ },
+ "edge": {
+  "lf1": "ok0",
+  "a1": "ok0",
+  "dd1": "ok0",
+  "a2": "ok0",
+  "dd2": "ok0",
+  "a3": "ok0",
+  "lf2": "ok0",
+  "dd3": "ok0",
+  "a6": "ok0",
+  "zm": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "lf1": {
+   "en": "Oh! This CT has been running for a long time.",
+   "ur": "ارے یہ سیٹی قب سے بجرہی ہے",
+   "hi": "औरे, ये सीटी कब से बज रही है।"
+  },
+  "a1": {
+   "en": "Hi! Mera Kukar. Maito bool hi gai.",
+   "ur": "ہائی! میرا کوکر! میں تو بھول ہی گئی!",
+   "hi": "हाई. मेरा कुकर. मैं तो बूल ही गई."
+  },
+  "dd1": {
+   "en": "Me siti uttar deti hun.",
+   "ur": "میں سیٹی اتار دیتی ہوں",
+   "hi": "मैं सीटी उतार देती हूँ"
+  },
+  "a2": {
+   "en": "Sabra soe se bahar. Me kapla lati ho.",
+   "ur": "سبر سوئی سے بہر میں کپلا لاتی ہوں",
+   "hi": "सब्रसोई से बाहर मैं कप्ला लाती हो"
+  },
+  "dd2": {
+   "en": "aja meri bachi bahar chalte hain.",
+   "ur": "آجا میری بچی بہر چلتے ہیں",
+   "hi": "आजा मेरी बच्छी बहर चलते है।"
+  },
+  "a3": {
+   "en": "Guess who closed the door?",
+   "ur": "گیس کیسنے بند کی؟",
+   "hi": "गेस किस ने बंद की?"
+  },
+  "lf2": {
+   "en": "Let the cooker cool down, then open it.",
+   "ur": "ککل کو ٹھنڈا ہونے دو پھر کھولا",
+   "hi": "कुकल को तन्दा होने दो, फिर खोलना."
+  },
+  "dd3": {
+   "en": "Iksunihra bachak huki se oata.",
+   "ur": "ایک سنہرہ بچا کھوکی سے ہوا تھا",
+   "hi": "इक सुनह्रा बच्याख्योगी से अवाता"
+  },
+  "a6": {
+   "en": "Sunehra, where is your spectacles?",
+   "ur": "سنہرہ بچا آپ کا چشمہ کہا ہے",
+   "hi": "सूनेहरा बच्चा, अपका चश्मा कहाँ है?"
+  },
+  "zm": {
+   "en": "Basim Jangla Mat Fando",
+   "ur": "با سم جنگلا مد فاندو",
+   "hi": "बासिम जंगला मत फान्दो"
+  },
+  "n3": {
+   "en": "Call your parents to stay away from the hot things in the kitchen. If you like the video, then like and subscribe.",
+   "ur": "بچوں رسوی میں گرم چیزوں سے دور رہو بڑوں کو بلاو ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो रसुई में गर्म चीजों से दूर रहु भ़ों को बलाओ. वीडियो अच्छी लगी तो लाएक और स्व्स्क्रिब करो."
+  }
+ }
+}

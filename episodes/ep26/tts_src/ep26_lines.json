@@ -1,0 +1,142 @@
+{
+ "kokoro": [
+  {
+   "id": "q0",
+   "text": "बाजी! सीटी रुक ही नहीं रही!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "k0",
+   "text": "दादी, रुको! गरम है!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "दादीऽऽ... मुझे डर लग रहा हैऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "k2",
+   "text": "दादी, पीछे हटो!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q1",
+   "text": "पहले गैस बंद!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "केप की ढाल!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "अब इसे ठंडा होने दो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "dn",
+   "text": "रसोई सेफ़्टी! गरम कुकर को कभी हाथ मत लगाओ!",
+   "voice": "hm_omega",
+   "speed": 1.0
+  },
+  {
+   "id": "am",
+   "text": "और सीटी न रुके, तो बड़ों को बुलाओ!",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  }
+ ],
+ "edge": [
+  {
+   "id": "lf1",
+   "text": "ارے، یہ سیٹی کب سے بج رہی ہے؟",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "a1",
+   "text": "ہائے! میرا کوکر! میں تو بھول ہی گئی!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "dd1",
+   "text": "میں سیٹی اتار دیتی ہوں...",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "a2",
+   "text": "سب رسوئی سے باہر! میں کپڑا لاتی ہوں!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "dd2",
+   "text": "آ جا میری بچی، باہر چلتے ہیں!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "a3",
+   "text": "گیس کس نے بند کی؟!",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "lf2",
+   "text": "کوکر کو ٹھنڈا ہونے دو، پھر کھولنا!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "+8%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "dd3",
+   "text": "ایک سنہرا بچہ کھڑکی سے اڑا تھا!",
+   "asr": 1,
+   "voice": "ur-IN-GulNeural",
+   "rate": "-10%",
+   "pitch": "-10Hz"
+  },
+  {
+   "id": "a6",
+   "text": "سنہرا بچہ؟ آپ کا چشمہ کہاں ہے؟",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "zm",
+   "text": "बासिम! जंगला मत फाँदो!",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، رسوئی میں گرم چیزوں سے دور رہو، بڑوں کو بلاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}

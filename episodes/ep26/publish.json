@@ -1,0 +1,8 @@
+{"episode": 26, "title_roman": "Cooker Ki Seeti", "build": "2.5D (Dec 29 run)",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep26/",
+ "metricool": {"youtube_full": {"when": "2026-12-30 18:30 PKT", "uuid": "-8079525261935293077"}, "instagram_reel": {"when": "2026-12-30 19:35 PKT", "uuid": "4103307874365556178"},
+  "facebook_reel": {"when": "2026-12-30 19:35 PKT", "uuid": "1131634620632023859"}, "youtube_short": {"when": "2026-12-31 18:30 PKT", "uuid": "3218725164318477913"},
+  "instagram_short_reel": {"when": "2026-12-31 19:35 PKT", "uuid": "3815826558774299144"}, "facebook_short_reel": {"when": "2026-12-31 19:35 PKT", "uuid": "9007943845305601837"}},
+ "youtube_title": "कुकर की सीटी रुकी नहीं! Cooker Wala Cartoon | Susuman Ep 26 | Hindi Urdu Cartoon for Kids",
+ "short_title": "कुकर की सीटी, दादी खतरे में! | Susuman | Hindi Urdu Cartoon #shorts",
+ "notes": "Recurring clips reused from Ep 25 (ck qs pf jj n2 qp a5 kn q6); new edge lines ASR-checked (tts_src/info.json). Dadi + Latifa ur-IN-GulNeural (proposed voices), Daniel Kokoro hm_omega / Amara hf_alpha (no filter), Zahra Miss hi-IN-SwaraNeural. Title without the 😱 per the binding Nov 20 kids-quality rule (as Ep 25). New sprite variant CAST.dadiNoG (glasses drawn as a prop) in sk.html."}
