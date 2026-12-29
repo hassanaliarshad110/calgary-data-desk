@@ -1,0 +1,176 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [],
+   "pauses_closed": [
+    2
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 112,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Mountains this week? Read this first.",
+    "said": "Mountains this week? Read this first.",
+    "heard": "Mountains This Week. Read this first.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.789,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Avalanche Canada's special warning now runs through Monday, January fourth.",
+    "said": "Avalanche Canada's special warning now runs through Monday, January fourth.",
+    "heard": "Avalanche Canada's special warning now runs through Monday, January 4th.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.48,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It covers the backcountry, including Kananaskis Country and the national mountain parks.",
+    "said": "It covers the backcountry, including Canuhnasskiss Country and the national mountain parks.",
+    "heard": "It covers the back country, including Kananaskis Country and the National Mountain Parks.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.956,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "country",
+      "before": "and",
+      "at": 3.42,
+      "was": 0.16,
+      "words": [
+       [
+        "country",
+        2.92,
+        3.24
+       ],
+       [
+        "and",
+        3.24,
+        3.66
+       ],
+       [
+        "the",
+        3.66,
+        3.76
+       ],
+       [
+        "national",
+        3.76,
+        4.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "A thick slab of snow sits on buried weak layers, and it can be set off from a distance.",
+    "said": "A thick slab of snow sits on buried weak layers, and it can be set off from a distance.",
+    "heard": "A thick slab of snow sits on buried weak layers, and it can be set off from a distance.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.928,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Stay out from under big slopes, keep to slopes under thirty degrees, and carry rescue gear you're trained to use.",
+    "said": "Stay out from under big slopes, keep to slopes under thirty degrees, and carry rescue gear you're trained to use.",
+    "heard": "Stay out from under big slopes, keep to slopes under 30 degrees and carry rescue gear you're trained to use.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.101,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Heading out this week? Yes or no? Drop your thoughts below.",
+    "said": "Heading out this week? Yes or no? Drop your thoughts below.",
+    "heard": "heading out this week? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.576,
+    "input_lufs": -21.3,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

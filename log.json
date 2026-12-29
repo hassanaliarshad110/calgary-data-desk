@@ -20686,5 +20686,103 @@
     "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Is There an Avalanche Warning in Kananaskis? Extended to January 4 | Calgary Right Now",
+  "topic": "Avalanche Canada's Special Public Avalanche Warning (with Parks Canada, Alberta Parks and the Province of B.C.), in effect since Dec 23, extended on Dec 28 through Mon Jan 4, 2027, for backcountry in B.C.'s Interior and western Alberta incl. Kananaskis Country and the national mountain parks; slab up to ~100 cm over buried weak layers, remote triggering; advice: avoid runout zones, slopes under 30 degrees, transceiver/probe/shovel and training.",
+  "hook": "Mountains this week? Read this first. (on screen: MOUNTAINS THIS WEEK? READ THIS. + gold JAN 4 + chips SPECIAL AVALANCHE WARNING / EXTENDED · THROUGH MON JAN 4)",
+  "why_this_story": "Kind 3 (last RIGHTNOW Dec 28 was kind 1). Backcountry warning over the holiday week when Calgarians head to Kananaskis; extended Dec 28. Not Calgary weather (kind 1). No MOMENT posted today. No avalanche topic in the last 14 days.",
+  "candidates_considered": [
+   "Wranglers 4-0 shutout (dropped, see below)",
+   "World Juniors with Calgary's Landon DuPont (World Juniors covered Dec 25)",
+   "ZOOLIGHTS final week (weak twist)",
+   "NYE transit (covered Dec 15, Dec 22)",
+   "new library rules Jan 1 (provincial policy)"
+  ],
+  "dropped": [
+   {
+    "topic": "Calgary Wranglers 4, Henderson Silver Knights 0 (Mon Dec 28, Saddledome): Say 24-save shutout, Morton's 100th AHL point, rematch Wed Dec 30",
+    "reason": "not approved after 3 audit rounds: round 1 APPROVED; listen-back then heard 'Goalie' as 'goley' and 'Owen Say' as 'ONC', so line 3 was reworded twice; round 2 APPROVED; round 3 NOT APPROVED ('Their goalie' ambiguous after 'against the Henderson Silver Knights'; source line missing two sources). Every fact passed in all rounds.",
+    "audits": [
+     "audits/2026-12-29-RIGHTNOW-wranglers-shutout-DROPPED-round1.md",
+     "audits/2026-12-29-RIGHTNOW-wranglers-shutout-DROPPED-round2.md",
+     "audits/2026-12-29-RIGHTNOW-wranglers-shutout-DROPPED-round3.md"
+    ],
+    "package": "packages/2026-12-29-RIGHTNOW-wranglers-shutout.md",
+    "production": "production/2026-12-29-RIGHTNOW-wranglers-shutout/"
+   }
+  ],
+  "central_figure": "Special avalanche warning extended through Monday, January 4, 2027 (Avalanche Canada, Dec 28, 2026)",
+  "sources": [
+   "https://avalanche.ca/news/20281228-spaw-extended",
+   "https://www.einpresswire.com/article/965391088/special-public-avalanche-warning-extended-for-b-c-interior-and-western-alberta-backcountry",
+   "https://ckpgtoday.ca/2026/12/29/special-avalanche-warning-for-b-c-interior-extended-to-jan-4-2027/",
+   "https://fernie.com/blog/special-public-avalanche-warning-extended/",
+   "https://1029rewindradio.ca/2026/12/29/avalanche-canada-extends-special-warning-for-b-c-and-alberta-backcountry-users/",
+   "https://calgarycitizen.com/p/tuesday-dec-29-2026"
+  ],
+  "package": "packages/2026-12-29-RIGHTNOW-avalanche-warning.md",
+  "production": "production/2026-12-29-RIGHTNOW-avalanche-warning/",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-29-RIGHTNOW.md",
+   "round_notes": [
+    "round 1: NOT APPROVED (facts all passed): pair 'under 30 degrees' with avoiding runout zones; add the training to the rescue gear; caption must say Kananaskis is included; map extra tags",
+    "round 2: APPROVED (14/14 PASS; narration shortened to stay under 30 s, resort line cut)"
+   ]
+  },
+  "length_s": 29.96,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-RIGHTNOW-avalanche-warning/avalanche-warning.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-RIGHTNOW-avalanche-warning/avalanche-warning-thumb.jpg",
+  "identity": "explainer (lead) + storyteller drawn mountains (parallax), snowpack cross-section, remote-trigger crack, runout zone, slope-angle diagram",
+  "narration": {
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 6,
+   "check_lines": 0,
+   "pauses_closed": [
+    2
+   ],
+   "pauses_note": "line 2: 0.06 s join after 'back' / 'country' (backcountry); Kananaskis heard correctly",
+   "lines_used_match": true,
+   "timing": "lead 0.25, gap 0.15, tail 1.15 (to stay under 30 s)"
+  },
+  "qc": {
+   "stills": "draft stills checked three times: bottom light band removed (read as a border), slope diagrams and the snowpack moved above the caption band, weak-layer chip moved on top, closer caption lowered so calgaryinsight.ca shows; hook_sheet.jpg (0/0.5/1/1.5 s) from the MP4",
+   "final": "final_sheet.jpg (12 frames) checked; full frame edge to edge; captions = approved narration; no end card; header from 3 s",
+   "loudness_lufs": -14.6,
+   "true_peak_dbfs": -3.8,
+   "size_mb": 10.4,
+   "scores": "no 0 on any QC item",
+   "thumbnail": "avalanche-warning-thumb.jpg 1080x1920 = frame 0 design, checked at 270 px"
+  },
+  "same_day_recheck": "no same-day readings (fixed warning dates); sources re-opened by the round 2 auditor at about 15:50 Calgary time",
+  "status": "scheduled",
+  "publish_at": "2026-12-29T19:45",
+  "posted": [
+   {
+    "metricool_id": 493003028,
+    "uuid": "-172941550745401985",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-172941550745401985",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "TRIAL_REEL (Tuesday)",
+    "publish_at": "2026-12-29T19:45 America/Edmonton",
+    "videoThumbnailUrl": "accepted",
+    "first_comment": "https://calgaryinsight.ca/visit/mountains/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+    "youtube_count_note": "YouTube in the 24 h around 19:45 Dec 29: Dec 29 12:30 Short, 17:30 video (+ the PM fun-fact Short if scheduled) + this = 3-4 (<= 8); Dec 28 19:45 failed (quota), not counted",
+    "spacing_note": "60+ min from 17:30 and 18:30",
+    "status": "PENDING (to be confirmed by the next run)"
+   }
+  ]
  }
 ]
