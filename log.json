@@ -20784,5 +20784,320 @@
     "status": "PENDING (to be confirmed by the next run)"
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "ORIGINS",
+  "type": "origins",
+  "category": "Calgary Origins",
+  "series": "Calgary Insight Origins",
+  "title": "Macleod Trail: How a Freight Trail to a Fort Became a Calgary Highway",
+  "topic_used": "Macleod Trail, 1874-today: NWMP's first post in what is now Alberta on an Oldman River island, Oct 1874, named after James Macleod; Fort Calgary 1875 at the Bow-Elbow confluence; the route between the forts became known as the Macleod Trail (City of Calgary), part of the much older Old North Trail used by Indigenous groups for more than a thousand years (Blackfeet Chief Brings-Down-the-Sun, City of Calgary); steamboats to Fort Benton, Montana; I.G. Baker bull trains north to Fort Whoop-Up and west to Fort Macleod; the Macleod Trail as the last leg to Calgary; wagons three in a row behind oxen, about 130 oxen and 30 wagons every summer (Gazette), 16-19 km a day (converted), summer only; stagecoaches for passengers and mail, the only horse, wagon and stagecoach route linking Fort Macleod with the north before the railway (Alberta Register), I.G. Baker service from 1882, all year, about 48 km a day (converted), two to three days, five stopping houses, John MacMillan's at Okotoks (early 1880s; post office by 1884); $15 fare in 1884, $5 for a trunk; CPR to Calgary 1883; last bull team 1885 (Dunn); railway through Okotoks 1892, trail largely out of use; Dunn quote; trail's end in Ramsay/Inglewood: Métis settler Antonie Godin (Alberta Sweetgrass), homestead 1876, sold to Louis and Angelique Roselle 1880, $10,000 to an agent for Wesley Orr 1883, Orr Street 1887, Spiller Road 1967 (Edward Vincent Spiller), northern section renamed 8th Street; Spiller Road = original alignment pre-1967; Guy Weadick planted the marker idea; 21 wagon-wheel markers by 2023, the last in Ramsay near the MacDonald Bridge, July 2023; Chinook Drive-In 1949-58 just south of the then city limits; Chinook Centre Aug 16, 1960; downtown one-way northbound past City Hall, Olympic Plaza, Stampede grounds; 27.7 km, Highway 2A into Highway 2; Canada's first diverging diamond interchange at Macleod Trail and 162 Avenue, Aug 13, 2017 (cross to the left side; left turns without crossing oncoming traffic; -75% injury and -38% total collisions in five years, City of Calgary 2023).",
+  "changed_from_calendar": "Calendar topic changed. Calendar row 2026-12-30 ORIGINS: “Ep 8: Ringing in the New Year: how Calgary has welcomed each new year, from frontier Hogmanay to downtown fireworks”. Replaced with Macleod Trail: how a freight trail to a fort became a Calgary highway. Reasons: (1) the owner's Dec 8, 2026 rule 0(b) and PLAYBOOK 0d rule 1: Origins topics must be a place, neighbourhood or landmark + one surprise (“this was all of it” maps), never an event or process story; a New Year's traditions film is an event topic with no single place at frame 0 (the Dec 22 run already noted Ep 8 as a holiday-tradition episode when it replaced Ep 7); (2) 0d exception list: New Year's Eve fireworks was posted to Facebook on Dec 15 only at Hassan's request, “not a pattern to repeat without Hassan's yes”. Macleod Trail is a road every Calgarian knows with a one-sentence surprise (“This Calgary road was once a trail for oxen”), a sibling of the top Facebook patterns “Where it goes / where it came from” (Bow → Hudson Bay, 126,958) and “How a place got its name” (Marda Loop, 18,510), told on a real map of today's city with the road lit from downtown to the city limit at frame 0.",
+  "central_figure": "Macleod Trail is named for Fort Macleod (Wikipedia); the route between Fort Macleod and Fort Calgary became known as the Macleod Trail after 1875 (City of Calgary), the only horse, wagon and stagecoach route linking Fort Macleod with the north before the railway (Alberta Register of Historic Places); part of its original Calgary stretch is now Spiller Road (City of Calgary, 1967)",
+  "sources": [
+   "https://ammsa.com/publications/alberta-sweetgrass/ancient-aboriginal-trail-recognized-historical-significance",
+   "https://amp.cbc.ca/news/canada/calgary/diverging-diamond-interchange-opens-calgary-1.4245773",
+   "https://en.wikipedia.org/wiki/Chinook_Centre",
+   "https://en.wikipedia.org/wiki/Macleod_Trail",
+   "https://en.wikipedia.org/wiki/Ramsay,_Calgary",
+   "https://globalnews.ca/news/3667111/canadas-first-diverging-diamond-interchange-now-open-to-calgary-traffic",
+   "https://hermis.alberta.ca/ARHP/Details.aspx?DeptID=1&ObjectID=4664-0450",
+   "https://newsroom.calgary.ca/calgarys-first-diverging-diamond-interchange-shown-to-have-greatly-improved-safety-for-motorists/",
+   "https://okotoksonline.com/articles/old-macleod-trail-markers-finally-completed",
+   "https://thecanadianencyclopedia.ca/en/article/fort-macleod",
+   "https://westernwheel.ca/local-news/pioneers-wagon-route-receives-marker-1526096",
+   "https://www-prd.calgary.ca/roads/safety/diverging-diamond-interchange.html",
+   "https://www.calgary.ca/content/dam/www/transportation/documents/transportation-infrastructure/8-street-and-old-north-trail.pdf",
+   "https://www.fortmacleodgazette.com/2014/volunteers-work-to-preserve-story-of-old-macleod-trail/",
+   "https://www.fortmacleodgazette.com/the-old-macleod-trail/",
+   "https://www.hmdb.org/m.asp?m=221500",
+   "https://www.openstreetmap.org/relation/3227127",
+   "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=21"
+  ],
+  "package": "packages/2026-12-30-ORIGINS-macleod-trail.md",
+  "production": "production/2026-12-30-ORIGINS/",
+  "identity": "Storyteller lead (painted parallax prairie: log forts 1874/1875, the Old North Trail glowing under the ruts, a Missouri River steamboat, bull trains of oxen and three wagons, a stagecoach and four horses (summer, winter, at a stopping house with a POST OFFICE sign), the railway and grass over the ruts, the cabin at the trail's end, street-sign flips MACLEOD TRAIL → ORR STREET → SPILLER ROAD → 8 STREET SE, a wagon-wheel marker by the bridge, Macleod Trail in perspective with a 1950s drive-in, a 1960s mall and today's eight lanes) + Data Explainer counters and an animated diverging-diamond schematic + Civic Analyst document cards, real maps of today's Calgary (Macleod Trail drawn on, Ramsay/Inglewood outlines, one-way downtown, Highway 2A/2) and a schematic Fort Benton → Fort Macleod → Calgary route map; library: MUS-001 documentary bed + counter/highlight graphics; synthesised effects",
+  "link": "https://calgaryinsight.ca/communities/?utm_source=<platform>&utm_medium=social&utm_campaign=origins-macleod-trail-part-<n>",
+  "link_check": "HTTP 200 by curl on Dec 29, 2026 (title 'Calgary communities: population, 311 requests and crime for every neighbourhood | Calgary Insight'); WebFetch of calgaryinsight.ca has been refused in these runs (PROVENANCE_REQUIRED)",
+  "indigenous": {
+   "named": [
+    "Blackfeet (Old North Trail, City of Calgary; AMMSA calls Brings-Down-the-Sun a Piikani leader)",
+    "Métis (settler Antonie Godin, Alberta Sweetgrass / City of Calgary)"
+   ],
+   "caption_source_line": "📚 Source (Old North Trail, Métis settler): City of Calgary, Eighth Street SE & the Old North Trail · Alberta Sweetgrass (2011)",
+   "where": "film only (YouTube description); no reel contains Indigenous content",
+   "consultation": "not required: short factual mentions from published sources; none claimed"
+  },
+  "facebook_part": {
+   "part": 1,
+   "why": "'This Calgary road was once a trail for oxen': a Calgary place everyone knows (Macleod Trail) + one surprise in one plain sentence over the lit map of today's city at frame 0 (0b.2b; sibling of 'where it came from' (Bow to Hudson Bay, 126,958) and 'how a place got its name' (Marda Loop, 18,510)). Part 2 (stagecoach) and Part 4 (interchange) are process/how-it-works beats, Part 3's Spiller Road is a street fewer Calgarians know. Parts 2, 3 and 4 go to Instagram and YouTube only (0d rule 4)."
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 56,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-30-ORIGINS.md",
+   "rounds_detail": [
+    "R1 NOT APPROVED: 4 FAIL ('began as' → 'was once' (C1, C53) since the route followed the older Old North Trail; doc-card quote not verbatim; Dunn attribution), 2 UNSUPPORTED (data portal blocked), 8 flags",
+    "R2 NOT APPROVED: 2 FAIL (Part 2 hook text 'The only road to Fort Macleod'; Spiller Road alignment wording), flag: add one sourced Old North Trail line",
+    "R3 APPROVED: 54/54 claims + 2 maps PASS, advisory notes only"
+   ]
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 0.963,
+   "lines": 72,
+   "lexicon_added": [
+    "stagecoach",
+    "Stagecoach",
+    "stagecoaches"
+   ],
+   "check_lines_note": "First voicing: the listen-back heard 'stage a coach' / 'Stasia coaches' (an extra syllable) in 4 lines → stagecoach words added to probe/lexicon.json and PRONUNCIATION.md, re-voiced: all stagecoach lines now heard right (acc 1.0). Remaining 'check' lines are digit formatting by the listen-back model (1880s, $15, $5, 28 km, 2A) or homophones of the fixed names: Macleod (muh-KLOWD) heard as McLeod/McCloud, Whoop-Up as 'Wupup', fare as 'fair', road's as 'Rhodes'; every other name heard right (Okotoks, MacMillan, Benton, Dunn, Spiller, Orr, Roselle, Godin, Weadick, Blackfeet, Brings-Down-the-Sun, Missouri, Métis). Pauses closed by the flow check in 22 lines."
+  },
+  "length_s": 435.3,
+  "chapters": [
+   {
+    "n": 1,
+    "title": "The Road to Fort Benton",
+    "t": "0:00"
+   },
+   {
+    "n": 2,
+    "title": "Stagecoach Days",
+    "t": "2:05"
+   },
+   {
+    "n": 3,
+    "title": "The Trail's End",
+    "t": "3:56"
+   },
+   {
+    "n": 4,
+    "title": "Macleod Trail Today",
+    "t": "5:26"
+   }
+  ],
+  "video_path": "social-media/social/calgary-origins-macleod-trail/macleod-trail-film.mp4, macleod-trail-part1..4.mp4 (+ thumbnails)",
+  "qc": {
+   "stills": "pass (after fixes)",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "no 0s; item 9 = 1: vertical painted scenes keep the vehicles small against the wide sky; item 12 = 1: film 7:15 (four chapters of about 1:30-2:05, shorter than the ~10 min target) because the audited script ran shorter",
+    "stills fixes: stagecoach driver moved to the front, vehicles enlarged and lifted above the captions in vertical, route-map labels and Missouri label moved clear of captions, Fort Benton label kept on screen in vertical, downtown pins merged (City Hall · Olympic Plaza) to stop overlapping labels, interchange label lifted, hook-map label hidden behind hook text removed, film thumbnail reframed on the whole road",
+    "film -14.4 LUFS; parts -14.4 to -14.6 LUFS; film 76.5 MB (1250 kbps, 435.2 s), parts 21-24 MB (60.3-67.6 s)"
+   ]
+  },
+  "website": "not added: this run's task forbids touching main/the website (playbook section 8 website step skipped)",
+  "status": "done",
+  "blocked_reason": null,
+  "posted": [
+   {
+    "metricool_id": 493012619,
+    "uuid": "5213741120439601040",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5213741120439601040",
+    "providers": [
+     "youtube-video"
+    ],
+    "file": "macleod-trail-film.mp4",
+    "publish_at": "2026-12-30T09:30",
+    "status": "scheduled",
+    "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-thumb-yt.jpg"
+   }
+  ],
+  "pending_link": [
+   {
+    "part": 1,
+    "file": "macleod-trail-part1.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part1.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part1-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "facebook",
+      "type": "REEL",
+      "own_post": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Why Is It Called Macleod Trail? It Was Once a Trail for Oxen | Part 1 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Macleod Trail",
+       "Macleod Trail history",
+       "Fort Macleod",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "This Calgary road was once a trail for oxen.\nCalgary Insight Origins, Part 1 of 4: Macleod Trail is named for a police fort far to the south. Long trains of oxen and wagons once hauled freight along it to Calgary, only in summer.\nWould you have walked beside an ox team? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Driven Macleod Trail this week? It was once a trail for oxen.\nCalgary Insight Origins, Part 1 of 4: Macleod Trail is named for a police fort far to the south. Long trains of oxen and wagons once hauled freight along it to Calgary, only in summer.\nWould you have walked beside an ox team? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #MacleodTrail #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yyctraffic #MacleodTrail #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-macleod-trail-part-one",
+    "first_comment_instagram": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-macleod-trail-part-one",
+    "first_comment_youtube": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-macleod-trail-part-one",
+    "post_at": "2026-12-30T10:00",
+    "link_to": 493012619,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url. No Indigenous content in this part (no source line needed).",
+    "length_s": 67.7,
+    "status": "pending_link",
+    "facebook_note": "Facebook: this is the episode's ONE Reel (PLAYBOOK 0d rule 4): 'This Calgary road was once a trail for oxen': a Calgary place everyone knows (Macleod Trail) + one surprise in one plain sentence over the lit map of today's city at frame 0 (0b.2b; sibling of 'where it came from' (Bow to Hudson Bay, 126,958) and 'how a place got its name' (Marda Loop, 18,510)). Part 2 (stagecoach) and Part 4 (interchange) are process/how-it-works beats, Part 3's Spiller Road is a street fewer Calgarians know. Own Metricool post, provider facebook only, same caption with '▶ Full film on our YouTube channel: Calgary Insight' (no URL); firstCommentText = '▶ Full film: https://youtu.be/<id>' then first_comment."
+   },
+   {
+    "part": 2,
+    "file": "macleod-trail-part2.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part2.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part2-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Calgary to Fort Macleod by Stagecoach: Macleod Trail Before the Railway | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Macleod Trail",
+       "Macleod Trail history",
+       "Fort Macleod",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Before the railway, this was the only stagecoach road between Calgary and Fort Macleod.\nCalgary Insight Origins, Part 2 of 4: stagecoaches carried passengers and the mail, stopping houses changed the horses, and then the railway put the old trail out of business.\nStagecoach or train: which would you have taken? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Ever driven from Calgary to Fort Macleod? Before the railway, you went by stagecoach.\nCalgary Insight Origins, Part 2 of 4: stagecoaches carried passengers and the mail, stopping houses changed the horses, and then the railway put the old trail out of business.\nStagecoach or train: which would you have taken? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #MacleodTrail #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yyctraffic #MacleodTrail #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-macleod-trail-part-two",
+    "first_comment_instagram": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-macleod-trail-part-two",
+    "first_comment_youtube": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-macleod-trail-part-two",
+    "post_at": "2026-12-31T10:00",
+    "link_to": 493012619,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url. No Indigenous content in this part (no source line needed).",
+    "length_s": 63.8,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 3,
+    "file": "macleod-trail-part3.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part3.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part3-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Where Is the Original Macleod Trail in Calgary? Part of It Is Spiller Road | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Macleod Trail",
+       "Macleod Trail history",
+       "Fort Macleod",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "Part of the first Macleod Trail in Calgary has another name today.\nCalgary Insight Origins, Part 3 of 4: the trail's Calgary end became Orr Street, then Spiller Road, and a wagon-wheel marker in Ramsay now stands near where the old trail ended.\nHave you seen the wagon wheel in Ramsay? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Live near Ramsay? Part of the first Macleod Trail runs through here, under another name today.\nCalgary Insight Origins, Part 3 of 4: the trail's Calgary end became Orr Street, then Spiller Road, and a wagon-wheel marker in Ramsay now stands near where the old trail ended.\nHave you seen the wagon wheel in Ramsay? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #MacleodTrail #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yyctraffic #MacleodTrail #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-macleod-trail-part-three",
+    "first_comment_instagram": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-macleod-trail-part-three",
+    "first_comment_youtube": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-macleod-trail-part-three",
+    "post_at": "2027-01-01T10:00",
+    "link_to": 493012619,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url. No Indigenous content in this part (no source line needed).",
+    "length_s": 60.3,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   },
+   {
+    "part": 4,
+    "file": "macleod-trail-part4.mp4",
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part4.mp4",
+    "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/social-media/social/calgary-origins-macleod-trail/macleod-trail-part4-thumb.jpg",
+    "providers": [
+     {
+      "network": "instagram",
+      "type": "REEL",
+      "showReelOnFeed": true
+     },
+     {
+      "network": "youtube",
+      "type": "short",
+      "title": "Macleod Trail Diverging Diamond: Why Drivers Cross to the Left | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "tags": [
+       "Calgary",
+       "Calgary history",
+       "Macleod Trail",
+       "Macleod Trail history",
+       "Fort Macleod",
+       "Calgary Insight Origins",
+       "CalgaryInsightOrigins"
+      ]
+     }
+    ],
+    "caption_without_link": "On this Calgary road, drivers briefly cross over to the left side.\nCalgary Insight Origins, Part 4 of 4: Macleod Trail and 162 Avenue has Canada's first diverging diamond interchange, built so left turns never cut across oncoming traffic.\nHave you driven the crossover? Yes or no? Drop your thoughts below 👇",
+    "caption_instagram_without_link": "Drive south on Macleod Trail? At 162 Avenue you briefly drive on the left side.\nCalgary Insight Origins, Part 4 of 4: Macleod Trail and 162 Avenue has Canada's first diverging diamond interchange, built so left turns never cut across oncoming traffic.\nHave you driven the crossover? Yes or no? Drop your thoughts below 👇",
+    "hashtags": "#Calgary #yyc #CalgaryHistory #MacleodTrail #CalgaryInsightOrigins",
+    "hashtags_instagram": "#yyc #calgary #yyctraffic #MacleodTrail #CalgaryInsightOrigins",
+    "follow_line": "🔔 Follow @calgaryinsight for more Calgary stories",
+    "first_comment": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=facebook&utm_medium=social&utm_campaign=origins-macleod-trail-part-four",
+    "first_comment_instagram": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=instagram&utm_medium=social&utm_campaign=origins-macleod-trail-part-four",
+    "first_comment_youtube": "🔗 Find your community on calgaryinsight.ca: https://calgaryinsight.ca/communities/?utm_source=youtube&utm_medium=social&utm_campaign=origins-macleod-trail-part-four",
+    "post_at": "2027-01-02T10:00",
+    "link_to": 493012619,
+    "note": "Section 7b layout: Instagram/YouTube caption gets '▶ Full film: https://youtu.be/<id>' + '🌐 More Calgary stories, studies and analysis: calgaryinsight.ca' + follow line (Instagram uses caption_instagram_without_link and hashtags_instagram, PLAYBOOK 0d). No AI labels (instagramData.isAiGenerated false, youtubeData.isAiGeneratedContent false); videoThumbnailUrl = thumbnail_url. No Indigenous content in this part (no source line needed).",
+    "length_s": 62.1,
+    "status": "pending_link",
+    "facebook_note": "Facebook: one Reel per episode, PLAYBOOK 0d rule 4 (Part 1 is this episode's Facebook Reel); this part goes to Instagram and YouTube only"
+   }
+  ]
  }
 ]

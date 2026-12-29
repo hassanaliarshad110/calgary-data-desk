@@ -14,6 +14,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 
 | Written | Say it like | Note |
 | --- | --- | --- |
+| stagecoach / Stagecoach / stagecoaches | STAYJ-kohch(-iz) | two syllables; Dec 29, 2026 (Macleod Trail Origins): the listen-back heard 'stage a coach' and 'Stasia coaches'; now IPA stˈeɪdʒkˌoʊtʃ |
 | Acheson | ATCH-uh-sun | Assistant Commissioner Acheson Irvine; Kokoro said 'Aixson' (QC Nov 17, 2026) |
 | Royal (Mount Royal) | ROY-ul (two syllables) | Upper/Lower Mount Royal; listen-back heard 'Rile' on Dec 13, 2026; fixed in the voice list |
 | Mount Royal University's | mownt ROY-ul yoo-nih-VUR-sih-teez | whole phrase in one piece; with the word-only 'Royal' entry the listen-back heard 'Mount Ryan University's' (QC Dec 19, 2026) |

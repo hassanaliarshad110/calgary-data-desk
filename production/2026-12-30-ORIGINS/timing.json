@@ -1,0 +1,609 @@
+{
+ "film": [
+  {
+   "i": "S00",
+   "in": "00:00.00",
+   "out": "00:04.04",
+   "dur": 4.04,
+   "scene": "P1 hook",
+   "cap": "L0",
+   "sfx": "impact, whoosh"
+  },
+  {
+   "i": "S01",
+   "in": "00:04.04",
+   "out": "00:11.44",
+   "dur": 7.4,
+   "scene": "P1 strip",
+   "cap": "L1",
+   "sfx": "city"
+  },
+  {
+   "i": "S02",
+   "in": "00:11.44",
+   "out": "00:18.54",
+   "dur": 7.1,
+   "scene": "P1 route",
+   "cap": "L2",
+   "sfx": "pop"
+  },
+  {
+   "i": "S03",
+   "in": "00:18.54",
+   "out": "00:23.63",
+   "dur": 5.08,
+   "scene": "P1 citymap",
+   "cap": "L3",
+   "sfx": "ping, riser"
+  },
+  {
+   "i": "S04",
+   "in": "00:23.63",
+   "out": "00:28.21",
+   "dur": 4.59,
+   "scene": "P1 chapter",
+   "cap": "L4",
+   "sfx": "crowd_murmur, wind"
+  },
+  {
+   "i": "S05",
+   "in": "00:28.21",
+   "out": "00:38.49",
+   "dur": 10.28,
+   "scene": "P1 trail",
+   "cap": "L5",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S06",
+   "in": "00:38.49",
+   "out": "00:44.30",
+   "dur": 5.8,
+   "scene": "P1 name",
+   "cap": "L6",
+   "sfx": "wind"
+  },
+  {
+   "i": "S07",
+   "in": "00:44.30",
+   "out": "00:51.65",
+   "dur": 7.36,
+   "scene": "P1 trail",
+   "cap": "L7",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S08",
+   "in": "00:51.65",
+   "out": "00:56.38",
+   "dur": 4.72,
+   "scene": "P1 route",
+   "cap": "L8",
+   "sfx": "pop"
+  },
+  {
+   "i": "S09",
+   "in": "00:56.38",
+   "out": "01:09.37",
+   "dur": 12.99,
+   "scene": "P1 trail",
+   "cap": "L9",
+   "sfx": "click, swell, wind"
+  },
+  {
+   "i": "S10",
+   "in": "01:09.37",
+   "out": "01:13.72",
+   "dur": 4.35,
+   "scene": "P1 route",
+   "cap": "L10",
+   "sfx": "pop, whoosh"
+  },
+  {
+   "i": "S11",
+   "in": "01:13.72",
+   "out": "01:20.59",
+   "dur": 6.87,
+   "scene": "P1 trail",
+   "cap": "L11",
+   "sfx": "click, sea, wind"
+  },
+  {
+   "i": "S12",
+   "in": "01:20.59",
+   "out": "01:29.10",
+   "dur": 8.5,
+   "scene": "P1 route",
+   "cap": "L12",
+   "sfx": "pop, riser"
+  },
+  {
+   "i": "S13",
+   "in": "01:29.10",
+   "out": "01:33.64",
+   "dur": 4.54,
+   "scene": "P1 route",
+   "cap": "L13",
+   "sfx": "pop"
+  },
+  {
+   "i": "S14",
+   "in": "01:33.64",
+   "out": "01:40.36",
+   "dur": 6.72,
+   "scene": "P1 trail",
+   "cap": "L14",
+   "sfx": "rumble, whoosh, wind"
+  },
+  {
+   "i": "S15",
+   "in": "01:40.36",
+   "out": "01:50.85",
+   "dur": 10.5,
+   "scene": "P1 stats",
+   "cap": "L15",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S16",
+   "in": "01:50.85",
+   "out": "01:55.37",
+   "dur": 4.52,
+   "scene": "P1 trail",
+   "cap": "L16",
+   "sfx": "click, rumble, wind"
+  },
+  {
+   "i": "S17",
+   "in": "01:55.37",
+   "out": "02:00.41",
+   "dur": 5.03,
+   "scene": "P1 trail",
+   "cap": "L17",
+   "sfx": "rumble, wind"
+  },
+  {
+   "i": "S18",
+   "in": "02:00.41",
+   "out": "02:05.99",
+   "dur": 5.58,
+   "scene": "P1 question",
+   "cap": "L18",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S20",
+   "in": "02:05.99",
+   "out": "02:11.10",
+   "dur": 5.12,
+   "scene": "P2 trail",
+   "cap": "L20",
+   "sfx": "rumble, whoosh, wind"
+  },
+  {
+   "i": "S21",
+   "in": "02:11.10",
+   "out": "02:23.54",
+   "dur": 12.44,
+   "scene": "P2 doc",
+   "cap": "L21",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S22",
+   "in": "02:23.54",
+   "out": "02:31.22",
+   "dur": 7.68,
+   "scene": "P2 route",
+   "cap": "L22",
+   "sfx": "click, pop"
+  },
+  {
+   "i": "S23",
+   "in": "02:31.22",
+   "out": "02:36.15",
+   "dur": 4.93,
+   "scene": "P2 trail",
+   "cap": "L23",
+   "sfx": "rumble, whoosh, wind"
+  },
+  {
+   "i": "S24",
+   "in": "02:36.15",
+   "out": "02:40.18",
+   "dur": 4.03,
+   "scene": "P2 trail",
+   "cap": "L24",
+   "sfx": "click, rumble, whoosh, wind"
+  },
+  {
+   "i": "S25",
+   "in": "02:40.18",
+   "out": "02:45.77",
+   "dur": 5.59,
+   "scene": "P2 trail",
+   "cap": "L25",
+   "sfx": "click, rumble, whoosh, wind"
+  },
+  {
+   "i": "S26",
+   "in": "02:45.77",
+   "out": "02:52.49",
+   "dur": 6.72,
+   "scene": "P2 trail",
+   "cap": "L26",
+   "sfx": "wind"
+  },
+  {
+   "i": "S27",
+   "in": "02:52.49",
+   "out": "02:56.05",
+   "dur": 3.56,
+   "scene": "P2 route",
+   "cap": "L27",
+   "sfx": "pop"
+  },
+  {
+   "i": "S28",
+   "in": "02:56.05",
+   "out": "03:03.37",
+   "dur": 7.32,
+   "scene": "P2 name",
+   "cap": "L28",
+   "sfx": "wind"
+  },
+  {
+   "i": "S29",
+   "in": "03:03.37",
+   "out": "03:09.32",
+   "dur": 5.95,
+   "scene": "P2 trail",
+   "cap": "L29",
+   "sfx": "click, whoosh, wind"
+  },
+  {
+   "i": "S30",
+   "in": "03:09.32",
+   "out": "03:16.57",
+   "dur": 7.25,
+   "scene": "P2 stats",
+   "cap": "L30",
+   "sfx": "click, impact, ticks, whoosh"
+  },
+  {
+   "i": "S31",
+   "in": "03:16.57",
+   "out": "03:19.71",
+   "dur": 3.13,
+   "scene": "P2 stats",
+   "cap": "L31",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S32",
+   "in": "03:19.71",
+   "out": "03:26.15",
+   "dur": 6.44,
+   "scene": "P2 trail",
+   "cap": "L32",
+   "sfx": "click, rumble, wind"
+  },
+  {
+   "i": "S33",
+   "in": "03:26.15",
+   "out": "03:35.19",
+   "dur": 9.04,
+   "scene": "P2 trail",
+   "cap": "L33",
+   "sfx": "click, rumble, wind"
+  },
+  {
+   "i": "S34",
+   "in": "03:35.19",
+   "out": "03:42.57",
+   "dur": 7.38,
+   "scene": "P2 trail",
+   "cap": "L34",
+   "sfx": "click, rumble, wind"
+  },
+  {
+   "i": "S35",
+   "in": "03:42.57",
+   "out": "03:51.38",
+   "dur": 8.81,
+   "scene": "P2 doc",
+   "cap": "L35",
+   "sfx": "click, shutter"
+  },
+  {
+   "i": "S36",
+   "in": "03:51.38",
+   "out": "03:56.02",
+   "dur": 4.65,
+   "scene": "P2 question",
+   "cap": "L36",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S38",
+   "in": "03:56.02",
+   "out": "03:58.88",
+   "dur": 2.86,
+   "scene": "P3 citymap",
+   "cap": "L38",
+   "sfx": "ping, pop"
+  },
+  {
+   "i": "S39",
+   "in": "03:58.88",
+   "out": "04:08.39",
+   "dur": 9.5,
+   "scene": "P3 name",
+   "cap": "L39",
+   "sfx": "wind"
+  },
+  {
+   "i": "S40",
+   "in": "04:08.39",
+   "out": "04:12.18",
+   "dur": 3.79,
+   "scene": "P3 trail",
+   "cap": "L40",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S41",
+   "in": "04:12.18",
+   "out": "04:17.21",
+   "dur": 5.03,
+   "scene": "P3 trail",
+   "cap": "L41",
+   "sfx": "click, whoosh, wind"
+  },
+  {
+   "i": "S42",
+   "in": "04:17.21",
+   "out": "04:25.72",
+   "dur": 8.51,
+   "scene": "P3 stats",
+   "cap": "L42",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S43",
+   "in": "04:25.72",
+   "out": "04:31.87",
+   "dur": 6.14,
+   "scene": "P3 trail",
+   "cap": "L43",
+   "sfx": "click, whoosh, wind"
+  },
+  {
+   "i": "S44",
+   "in": "04:31.87",
+   "out": "04:38.69",
+   "dur": 6.82,
+   "scene": "P3 trail",
+   "cap": "L44",
+   "sfx": "click, whoosh, wind"
+  },
+  {
+   "i": "S45",
+   "in": "04:38.69",
+   "out": "04:44.45",
+   "dur": 5.76,
+   "scene": "P3 trail",
+   "cap": "L45",
+   "sfx": "whoosh, wind"
+  },
+  {
+   "i": "S46",
+   "in": "04:44.45",
+   "out": "04:53.40",
+   "dur": 8.95,
+   "scene": "P3 citymap",
+   "cap": "L46",
+   "sfx": "ping, pop, riser"
+  },
+  {
+   "i": "S47",
+   "in": "04:53.40",
+   "out": "04:56.83",
+   "dur": 3.43,
+   "scene": "P3 trail",
+   "cap": "L47",
+   "sfx": "wind"
+  },
+  {
+   "i": "S48",
+   "in": "04:56.83",
+   "out": "05:03.57",
+   "dur": 6.74,
+   "scene": "P3 name",
+   "cap": "L48",
+   "sfx": "wind"
+  },
+  {
+   "i": "S49",
+   "in": "05:03.57",
+   "out": "05:11.29",
+   "dur": 7.72,
+   "scene": "P3 route",
+   "cap": "L49",
+   "sfx": "pop"
+  },
+  {
+   "i": "S50",
+   "in": "05:11.29",
+   "out": "05:20.87",
+   "dur": 9.58,
+   "scene": "P3 trail",
+   "cap": "L50",
+   "sfx": "click, wind"
+  },
+  {
+   "i": "S51",
+   "in": "05:20.87",
+   "out": "05:26.28",
+   "dur": 5.41,
+   "scene": "P3 question",
+   "cap": "L51",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "S53",
+   "in": "05:26.28",
+   "out": "05:36.43",
+   "dur": 10.15,
+   "scene": "P4 strip",
+   "cap": "L53",
+   "sfx": "city, click, crowd_murmur"
+  },
+  {
+   "i": "S54",
+   "in": "05:36.43",
+   "out": "05:45.06",
+   "dur": 8.63,
+   "scene": "P4 strip",
+   "cap": "L54",
+   "sfx": "city, click"
+  },
+  {
+   "i": "S55",
+   "in": "05:45.06",
+   "out": "05:54.84",
+   "dur": 9.78,
+   "scene": "P4 citymap",
+   "cap": "L55",
+   "sfx": "ping, pop, riser"
+  },
+  {
+   "i": "S56",
+   "in": "05:54.84",
+   "out": "06:02.12",
+   "dur": 7.28,
+   "scene": "P4 citymap",
+   "cap": "L56",
+   "sfx": "ping, riser"
+  },
+  {
+   "i": "S57",
+   "in": "06:02.12",
+   "out": "06:06.51",
+   "dur": 4.39,
+   "scene": "P4 strip",
+   "cap": "L57",
+   "sfx": "city"
+  },
+  {
+   "i": "S58",
+   "in": "06:06.51",
+   "out": "06:16.93",
+   "dur": 10.42,
+   "scene": "P4 ddi",
+   "cap": "L58",
+   "sfx": "city, click, riser"
+  },
+  {
+   "i": "S59",
+   "in": "06:16.93",
+   "out": "06:22.44",
+   "dur": 5.5,
+   "scene": "P4 ddi",
+   "cap": "L59",
+   "sfx": "city"
+  },
+  {
+   "i": "S60",
+   "in": "06:22.44",
+   "out": "06:27.02",
+   "dur": 4.58,
+   "scene": "P4 ddi",
+   "cap": "L60",
+   "sfx": "city, whoosh"
+  },
+  {
+   "i": "S61",
+   "in": "06:27.02",
+   "out": "06:36.72",
+   "dur": 9.7,
+   "scene": "P4 stats",
+   "cap": "L61",
+   "sfx": "click, impact, ticks"
+  },
+  {
+   "i": "S62",
+   "in": "06:36.72",
+   "out": "06:41.78",
+   "dur": 5.06,
+   "scene": "P4 citymap",
+   "cap": "L62",
+   "sfx": "ping, riser"
+  },
+  {
+   "i": "S63",
+   "in": "06:41.78",
+   "out": "06:51.33",
+   "dur": 9.56,
+   "scene": "P4 trail",
+   "cap": "L63",
+   "sfx": "rumble, whoosh, wind"
+  },
+  {
+   "i": "S64",
+   "in": "06:51.33",
+   "out": "06:56.69",
+   "dur": 5.35,
+   "scene": "P4 trail",
+   "cap": "L64",
+   "sfx": "wind"
+  },
+  {
+   "i": "S66",
+   "in": "06:56.69",
+   "out": "07:02.32",
+   "dur": 5.63,
+   "scene": "P4 question",
+   "cap": "L66",
+   "sfx": "swell, wind"
+  },
+  {
+   "i": "END",
+   "in": "07:02.32",
+   "out": "07:15.28",
+   "dur": 12.96,
+   "scene": "end card",
+   "cap": "END",
+   "sfx": "swell, click"
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "title": "The Road to Fort Benton",
+   "t": "0:00"
+  },
+  {
+   "n": 2,
+   "title": "Stagecoach Days",
+   "t": "2:05"
+  },
+  {
+   "n": 3,
+   "title": "The Trail's End",
+   "t": "3:56"
+  },
+  {
+   "n": 4,
+   "title": "Macleod Trail Today",
+   "t": "5:26"
+  }
+ ],
+ "total": 435.28,
+ "parts": {
+  "1": 67.72599999999998,
+  "2": 63.765,
+  "3": 60.333999999999996,
+  "4": 62.101
+ }
+}

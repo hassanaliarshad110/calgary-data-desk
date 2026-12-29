@@ -51,6 +51,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · YouTube: [film](https://www.youtube.com/watch?v=lD9TmssHeX8)
 - [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · YouTube: [Short](https://www.youtube.com/shorts/p7Og66JWGuM) / [film](https://www.youtube.com/watch?v=gJLHDRvCd5g) · Instagram: [reel](https://www.instagram.com/reel/Dhdk_Wlh4YB/) · Facebook: [reel](https://facebook.com/reel/4780112288913400)
 - [ ] 2026-12-29 · This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins) · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 12:30, Metricool 492541112 / 492541139; YouTube film 17:30, Metricool 492541224)
+- [ ] 2026-12-30 · Macleod Trail: How a Freight Trail to a Fort Became a Calgary Highway (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-30 09:30, Metricool 493012619; Parts 1-4 Wed-Sat 10:00 via the link-up task, Facebook Reel on Part 1 only)
 
 ## Calgary Fun Facts
 
