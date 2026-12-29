@@ -544,5 +544,20 @@
   "ipa": "dɪfˈɛnsmən",
   "say": "dihFENSEmun",
   "why": "singular of defencemen; same fix (Dec 27, 2026)"
+ },
+ "stagecoach": {
+  "say": "Stayjkohch",
+  "why": "Dec 29, 2026 (Macleod Trail Origins): listen-back heard 'stage a coach' / 'Stasia coaches', an extra syllable; fixed as two syllables STAYJ-kohch",
+  "ipa": "stˈeɪdʒkˌoʊtʃ"
+ },
+ "Stagecoach": {
+  "say": "Stayjkohch",
+  "why": "Dec 29, 2026 (Macleod Trail Origins): listen-back heard 'stage a coach' / 'Stasia coaches', an extra syllable; fixed as two syllables STAYJ-kohch",
+  "ipa": "stˈeɪdʒkˌoʊtʃ"
+ },
+ "stagecoaches": {
+  "say": "Stayjkohchiz",
+  "why": "Dec 29, 2026 (Macleod Trail Origins): listen-back heard 'stage a coach' / 'Stasia coaches', an extra syllable; fixed as two syllables STAYJ-kohch",
+  "ipa": "stˈeɪdʒkˌoʊtʃᵻz"
  }
 }
