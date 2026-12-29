@@ -3662,3 +3662,45 @@ export function zaynabiHill({ H = 5, R0 = 13, R1 = 8.5, seed = 94, domeCol = '#2
       hall.scale.set(1, Math.max(.001, hl), 1); hall.position.y = H * (1 - Math.max(.001, hl)); top.scale.setScalar(Math.max(.001, t)); top.position.y = 0; built.visible = S > .001 && u > .002; } };
   g.userData.state(1); return g;
 }
+
+// ---------- ep95 (al-Muqaddas al-Ardabili: the stranger who washed a pilgrim's clothes) ----------
+// clothBundle: a pilgrim's travel clothes as a small stack of folded garments (striped wool, a sash on top), no person needed to read it.
+// userData.clean(v): 0 = road-dusty brown-grey, 1 = washed (pale cream, faint warm glow); userData.lift(u, t) = the top garment rises, unfolds a little
+// and flutters (held up after washing); userData.drip(k) = falling water drops under it. Origin = bottom centre, about 0.5 x 0.36 x 0.28 m.
+export function clothBundle({ w = .5, d = .36, seed = 95, col = '#b8a888', stripe = '#7a4a2a' } = {}) {
+  const g = new THREE.Group(), r = rng(seed);
+  const tex = canvasTex(256, 128, (c, W, H) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, H); c.fillStyle = stripe; [14, 26, W - 32, W - 20].forEach(x => c.fillRect(x, 0, 5, H)); c.globalAlpha = .1; for (let i = 0; i < 700; i++) { c.fillStyle = r() < .5 ? '#000' : '#fff'; c.fillRect(r() * W, r() * H, 2, 3); } });
+  const dirt = new THREE.Color('#6e5e48'), clean = new THREE.Color('#f4ead6'), base = new THREE.Color(col);
+  const mats = [], layers = [];
+  for (let i = 0; i < 4; i++) { const m = new THREE.MeshStandardMaterial({ map: tex, color: base.clone(), roughness: .95, emissive: '#ffe2a8', emissiveIntensity: 0 }); mats.push(m);
+    const hh = .055 + r() * .02, geo = new THREE.BoxGeometry(w * (1 - i * .05), hh, d * (1 - i * .04), 6, 1, 4); const p = geo.attributes.position;
+    for (let k = 0; k < p.count; k++) { const x = p.getX(k), y = p.getY(k), z = p.getZ(k); p.setY(k, y + Math.sin(x * 9 + i) * .006 + (y > 0 ? .008 * Math.cos(z * 7) : 0)); p.setX(k, x * (1 - .06 * Math.abs(y) / hh)); }
+    geo.computeVertexNormals(); const b = new THREE.Mesh(geo, m); const y0 = layers.reduce((a, l) => a + l.hh, 0); b.position.set((r() - .5) * .02, y0 + hh / 2, (r() - .5) * .02); b.rotation.y = (r() - .5) * .12; g.add(b); layers.push({ b, hh, y0 }); }
+  const sash = new THREE.Mesh(new THREE.TorusGeometry(d * .42, .012, 6, 24), new THREE.MeshStandardMaterial({ color: '#5a2a1a', roughness: .9 })); sash.rotation.x = Math.PI / 2; sash.scale.set(1.35, 1, 1); sash.position.y = layers.reduce((a, l) => a + l.hh, 0) + .006; g.add(sash);
+  const top = layers[layers.length - 1], H = layers.reduce((a, l) => a + l.hh, 0);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,236,196'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(w * 3, w * 2.2, 1); halo.position.y = H * .6; g.add(halo);
+  const dp = particles({ n: 60, box: [w * .9, .5, d * .6], center: [0, -.2, 0], color: '#cfe6ff', size: .9, speed: 1.6, seed, opacity: 0, rise: -1 }); g.add(dp);
+  const U = g.userData; Object.assign(U, { H, anchor: (() => { const o = new THREE.Object3D(); o.position.y = H + .05; g.add(o); return o; })(),
+    clean: v => { v = clamp(v); mats.forEach(m => { m.color.copy(dirt).lerp(clean, v); m.emissiveIntensity = .05 * v; }); halo.material.opacity = .16 * v; },
+    lift: (u, t = 0) => { u = clamp(u); const b = top.b; b.position.y = top.y0 + top.hh / 2 + u * .35; b.rotation.x = -u * 1.1 + Math.sin(t * 5) * .06 * u; b.rotation.z = Math.sin(t * 3.3) * .05 * u; b.scale.set(1 + u * .25, 1, 1 + u * .6); },
+    drip: k => { dp.material.uniforms ? dp.material.uniforms.opacity.value = .7 * k : (dp.material.opacity = .7 * k); dp.visible = k > .02; } });
+  U.clean(0); U.drip(0); return g;
+}
+// washTub: a wide shallow copper basin on the floor, water inside that ripples (scrub(k, t) stirs it and throws small splashes),
+// with a clay jar beside it (jar, spout anchor for K.pour). Origin = floor centre of the basin; userData.water (y of the surface), r.
+export function washTub({ r = .55, seed = 95 } = {}) {
+  const g = new THREE.Group(), R = rng(seed);
+  const prof = [[0, 0], [r * .62, 0], [r * .82, .05], [r * .97, .16], [r, .2], [r * 1.04, .21]].map(([x, y]) => new THREE.Vector2(x, y));
+  const cu = new THREE.MeshStandardMaterial({ color: '#b06a3a', roughness: .38, metalness: .75, side: THREE.DoubleSide }); g.add(new THREE.Mesh(new THREE.LatheGeometry(prof, 40), cu));
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(r * 1.03, .014, 6, 48), cu); lip.rotation.x = Math.PI / 2; lip.position.y = .21; g.add(lip);
+  const wg = new THREE.CircleGeometry(r * .95, 48, 0, Math.PI * 2).rotateX(-Math.PI / 2); const wp = wg.attributes.position, W0 = Array.from({ length: wp.count }, (_, i) => [wp.getX(i), wp.getZ(i)]);
+  const wm = new THREE.MeshStandardMaterial({ color: '#5f8aa0', roughness: .08, metalness: .25, emissive: '#2a4a5a', emissiveIntensity: .25, transparent: true, opacity: .85 });
+  const wa = new THREE.Mesh(wg, wm); wa.position.y = .15; g.add(wa);
+  const foam = particles({ n: 120, box: [r * 1.4, .08, r * 1.4], center: [0, .17, 0], color: '#eef6ff', size: .7, speed: .3, seed, opacity: .0 }); g.add(foam);
+  const spl = pour({ n: 260, seed: seed + 1, color: '#d8ecff' }); g.add(spl); spl.userData.wet(.001);
+  const jar = clayJar({ h: .48 }); jar.position.set(-r * 1.3, 0, -r * 1.5); g.add(jar);
+  const U = g.userData; let K = 0; Object.assign(U, { water: .15, r, jar, spout: (() => { const o = new THREE.Object3D(); o.position.set(-r * 1.3, .5, -r * 1.5); g.add(o); return o; })(),
+    scrub: (k, t = 0) => { K = clamp(k); for (let i = 0; i < wp.count; i++) { const [x, z] = W0[i]; const d = Math.hypot(x, z); wp.setY(i, (Math.sin(d * 22 - t * 7) * .006 + Math.sin(x * 13 + t * 5.3) * .004) * (.3 + K)); } wp.needsUpdate = true; wg.computeVertexNormals();
+      const fu = foam.material.uniforms; if (fu && fu.opacity) fu.opacity.value = .55 * K; spl.userData.k(K * .5); spl.userData.set([Math.sin(t * 4) * .1, .2, 0], [Math.sin(t * 4) * .1 + .25, .02, .18]); } });
+  U.scrub(0); return g;
+}
