@@ -178,6 +178,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · Facebook: [reel](https://facebook.com/reel/4576354529246742) · Instagram: [reel](https://www.instagram.com/reel/DhgAFmBPABr/)
+- [ ] 2026-12-29 · On this day in Calgary, 1906: land southwest of the city sold for more than eight times what it cost · (scheduled for 11:00, not published yet)
 - [ ] 2026-12-27 · On this day in Calgary, 1901: land for a new ranch, about a twentieth the size of today's city · Facebook: [reel](https://facebook.com/reel/1193394740338009) · Instagram: [reel](https://www.instagram.com/reel/DhdbSdauZ9V/)
 - [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · Facebook: [reel](https://facebook.com/reel/2378712079573841) · Instagram: [reel](https://www.instagram.com/reel/Dha28Hyu8Qc/)
 - [ ] 2026-12-25 · On this day in Calgary, 1913: the city eyed four power plants of its own · Facebook: [reel](https://facebook.com/reel/1866348238348384) · Instagram: [reel](https://www.instagram.com/reel/DhYRYfVtg6o/)

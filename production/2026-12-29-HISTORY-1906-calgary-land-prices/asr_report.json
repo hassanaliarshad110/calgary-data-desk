@@ -1,0 +1,229 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    3,
+    4
+   ],
+   "mean_acc": 0.982
+  }
+ },
+ "lexicon_entries": 109,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh six, Calgary land prices made the news.",
+    "said": "On this day in nineteen oh six, Calgary land prices made the news.",
+    "heard": "On this day in 1906, Calgary land prices made the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.651,
+    "input_lufs": -23.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty years ago today, an Edmonton weekly, the Saturday News, reported it.",
+    "said": "A hundred and twenty years ago today, an Edmuntn weekly, the Saturday News, reported it.",
+    "heard": "120 years ago today, and Edmonton Weekly, the Saturday News, reported it.",
+    "acc": 0.933,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.933
+     }
+    ],
+    "dur": 6.379,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It said real estate activity in Calgary was rising, with money coming in from the eastern states.",
+    "said": "It said real estate activity in Calgary was rising, with money coming in from the eastern states.",
+    "heard": "It said real estate activity in Calgary was rising, with money coming in from the eastern states.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.955,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "Land southwest of the city sold for more than eight times what it cost some months before.",
+    "said": "Land southwest of the city sold for more than eight times what it cost some months before.",
+    "heard": "Land southwest of the city sold for more than eight times what it costs some months before.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.762,
+    "input_lufs": -23.6,
+    "flow_fixed": [
+     {
+      "after": "city",
+      "before": "sold",
+      "at": 1.76,
+      "was": 0.25,
+      "words": [
+       [
+        "city",
+        1.38,
+        1.72
+       ],
+       [
+        "sold",
+        1.72,
+        2.28
+       ],
+       [
+        "for",
+        2.28,
+        2.58
+       ],
+       [
+        "more",
+        2.58,
+        2.8
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "It added that property dealers no longer saw Calgary and Edmonton as rivals. Both would become great cities.",
+    "said": "It added that property dealers no longer saw Calgary and Edmuntn as rivals. Both would become great cities.",
+    "heard": "It added that property dealers no longer saw Calgary and Edmonton as rivals. Both would become great cities.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.863,
+    "input_lufs": -23.1,
+    "flow_fixed": [
+     {
+      "after": "dealers",
+      "before": "no",
+      "at": 2.02,
+      "was": 0.22,
+      "words": [
+       [
+        "dealers",
+        1.34,
+        1.88
+       ],
+       [
+        "no",
+        1.88,
+        2.38
+       ],
+       [
+        "longer",
+        2.38,
+        2.7
+       ],
+       [
+        "saw",
+        2.7,
+        3.06
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "That year, about twelve thousand people lived in Calgary. Today, more than one and a half million do.",
+    "said": "That year, about twelve thousand people lived in Calgary. Today, more than one and a half million do.",
+    "heard": "That year, about 12,000 people lived in Calgary. Today, more than one and a half million do.",
+    "acc": 0.944,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.944
+     }
+    ],
+    "dur": 6.615,
+    "input_lufs": -23.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Are Calgary and Edmonton still rivals? Yes or no?",
+    "said": "Are Calgary and Edmuntn still rivals? Yes or no?",
+    "heard": "Are Calgary and Edmonton still rivals? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.475,
+    "input_lufs": -22.8,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
