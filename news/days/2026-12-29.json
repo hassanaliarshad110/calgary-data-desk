@@ -43,7 +43,8 @@
    "id": "2026-12-29-new-provincial-library-rules-take-effect-jan-1-moving-sexually-explici",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 373
+   "words": 373,
+   "image_tried": "Calgary Central Library"
   },
   {
    "title": "Police seize about $115,000 in cocaine and cash; two charged with trafficking",
@@ -105,7 +106,18 @@
    "id": "2026-12-29-police-seize-about-115-000-in-cocaine-and-cash-two-charged-with-traffi",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 255
+   "words": 255,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_scene_after_the_fire_was_extinguished_%282807922150%29.jpg/1280px-The_scene_after_the_fire_was_extinguished_%282807922150%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_scene_after_the_fire_was_extinguished_(2807922150).jpg",
+    "credit": "RAF-YYC from Calgary, Canada",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "The scene after the fire was extinguished (2807922150)",
+    "query": "Calgary Police Service vehicle",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary Police Service vehicle"
   },
   {
    "title": "Police watchdog clears Calgary officers in Dalhousie LRT shooting and a 2025 in-custody death",
@@ -147,7 +159,18 @@
    "id": "2026-12-29-police-watchdog-clears-calgary-officers-in-dalhousie-lrt-shooting-and-",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 330
+   "words": 330,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dalhousie_%28C-Train%29_8.jpg/1280px-Dalhousie_%28C-Train%29_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dalhousie_(C-Train)_8.jpg",
+    "credit": "User:Thivierr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Dalhousie (C-Train) 8",
+    "query": "Dalhousie station Calgary CTrain",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Dalhousie station Calgary CTrain"
   },
   {
    "title": "City's cybersecurity report moved up to Jan. 12 as incidents keep Rocky View County and Canadian Blood Services disrupted",
@@ -183,7 +206,8 @@
    "id": "2026-12-29-city-s-cybersecurity-report-moved-up-to-jan-12-as-incidents-keep-rocky",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 254
+   "words": 254,
+   "image_tried": "Calgary Municipal Building"
   },
   {
    "title": "Premier says Alberta can get close to its $100-billion data-centre target, but not every project will be built",
@@ -257,7 +281,8 @@
    "id": "2026-12-29-premier-says-alberta-can-get-close-to-its-100-billion-data-centre-targ",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 319
+   "words": 319,
+   "image_tried": "electrical transmission towers Alberta"
   },
   {
    "title": "City's New Year's Eve party returns to Eau Claire with a kids' countdown, shuttles and a Memorial Drive closure",
@@ -311,7 +336,8 @@
    "id": "2026-12-29-city-s-new-year-s-eve-party-returns-to-eau-claire-with-a-kids-countdow",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 335
+   "words": 335,
+   "image_tried": "Prince's Island Park Calgary"
   },
   {
    "title": "Opal Creek in Kananaskis named one of the world's key geological heritage sites",
@@ -354,7 +380,8 @@
    "id": "2026-12-29-opal-creek-in-kananaskis-named-one-of-the-world-s-key-geological-herit",
    "date": "2026-12-29",
    "published_at": "2026-12-29T23:41:51Z",
-   "words": 244
+   "words": 244,
+   "image_tried": "Peter Lougheed Provincial Park Kananaskis"
   }
  ]
 }
