@@ -21569,5 +21569,106 @@
   },
   "status": "blocked-by-audit",
   "reason": "Not approved after the 3-round limit (PLAYBOOK 3b). Not narrated, rendered or posted. Proposed round-4 wording is at the top of the package."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "Flames Set NHL Record: 66 Straight Wins When Scoring 4+ Goals | Calgary Right Now",
+  "topic": "Flames 5, Sharks 1 (Tue Dec 29, 2026, Scotiabank Saddledome): Calgary's 66th consecutive win when scoring four or more goals (NHL.com: excluding shootout-deciding goals), an NHL record passing the New York Rangers' 65 (Oct 31, 2011 - Nov 5, 2014); Coronato two goals, Wolf 20 saves; ended San Jose's seven-game winning streak.",
+  "hook": "Sixty-six in a row. The Flames just set an NHL record. (on screen: gold 66 + FLAMES JUST SET AN NHL RECORD + chips WHEN SCORING 4+ GOALS / FLAMES 5 · SHARKS 1 / TUE DEC 29 · SADDLEDOME)",
+  "why_this_story": "Kind 2 (last RIGHTNOW Dec 29 was kind 3). A Calgary team set an NHL record last night; Instagram over-indexes on last-night sport. Different game and angle from the Dec 27 Flames-Canucks reel; no record/streak topic in the last 14 days; no MOMENT today.",
+  "candidates_considered": [
+   "Wranglers 4-0 shutout (dropped by the Dec 29 audit; older result)",
+   "today's weather (ECCC page not reachable through the reader)"
+  ],
+  "central_figure": "66 straight wins when scoring 4+ goals, NHL record (NHL.com, CP, AP; Dec 29-30, 2026)",
+  "sources": [
+   "https://www.nhl.com/sharks/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026-x4078",
+   "https://www.tsn.ca/nhl/article/flames-beat-sharks-set-obscure-nhl-record/",
+   "https://medicinehatnews.com/sports/national-sports/2026/12/29/calgary-flames-beat-san-jose-sharks-5-1-set-obscure-nhl-record/",
+   "https://abcnews.com/Sports/wireStory/coronato-leads-flames-5-1-victory-san-jose-139252968",
+   "https://www.espn.com/nhl/boxscore/_/gameId/401893025"
+  ],
+  "package": "packages/2026-12-30-RIGHTNOW-flames-nhl-record.md",
+  "production": "production/2026-12-30-RIGHTNOW-flames-nhl-record/",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 9,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-30-RIGHTNOW.md",
+   "round_notes": [
+    "round 1: NOT APPROVED only for the source-line date (all 9 claims PASS); fixed to Dec 29-30, 2026, added S0 scope chip WHEN SCORING 4+ GOALS, closing hold 1.5 s",
+    "round 2: APPROVED (9/9 PASS, new auditor re-opened every source)"
+   ]
+  },
+  "length_s": 27.3,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-30-RIGHTNOW-flames-nhl-record/flames-nhl-record.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-30-RIGHTNOW-flames-nhl-record/flames-nhl-record-thumb.jpg",
+  "identity": "explainer (lead): number slam, kinetic hook, flip score cards, 66-dot unit grid with counter, head-to-head bars, name cards, stamps",
+  "narration": {
+   "voice": "af_heart",
+   "asr_mean_acc": 0.984,
+   "lines_checked": 7,
+   "check_lines": [
+    1
+   ],
+   "check_note": "line 1 ASR formatting only ('5-1')",
+   "pauses_closed": [
+    2
+   ],
+   "pauses_note": "line 2: 0.30 s after 'win' closed to 0.06 s",
+   "lines_used_match": true,
+   "timing": "lead 0.25, gap 0.2, tail 1.5"
+  },
+  "qc": {
+   "stills": "draft stills checked twice (third chip moved above the caption band, chip colour fixed, hook moved below the 3 s header); hook_sheet.jpg (0/0.5/1/1.5 s) from the MP4",
+   "final": "final_sheet.jpg (10 frames); full frame; captions = approved narration; follow pill mid-video; no end card",
+   "loudness_lufs": -14.5,
+   "size_mb": 5.9,
+   "scores": "no 0 on any QC item",
+   "thumbnail": "flames-nhl-record-thumb.jpg 1080x1920 = frame 0 design, checked at 270 px"
+  },
+  "same_day_recheck": "no same-day readings (final score, fixed record)",
+  "status": "scheduled",
+  "publish_at": "2026-12-30T19:45",
+  "youtube_deferred": {
+   "reason": "YouTube 'Video Uploads per day' quota errors on Dec 28 19:45, Dec 29 17:30/18:30/19:45 and Dec 30 10:00 (after the 09:30 film published): a 19:45 upload today would fail",
+   "metricool_id": 495003420,
+   "uuid": "-2609752214477912651",
+   "publish_at": "2027-01-01T14:00 America/Edmonton",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2609752214477912651",
+   "status": "scheduled"
+  },
+  "posted": [
+   {
+    "metricool_id": 495002959,
+    "uuid": "-9158618061191887487",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-9158618061191887487",
+    "providers": [
+     "instagram"
+    ],
+    "instagram_type": "REEL (Wednesday, showReelOnFeed true)",
+    "publish_at": "2026-12-30T19:45 America/Edmonton",
+    "videoThumbnailUrl": "accepted",
+    "first_comment": "https://calgaryinsight.ca/?view=citynews&utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
+    "spacing_note": "75 min after the 18:30 fun-fact slot; nothing else within 60 min",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 495003420,
+    "uuid": "-2609752214477912651",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2609752214477912651",
+    "providers": [
+     "youtube"
+    ],
+    "youtube_type": "short (SPORTS)",
+    "publish_at": "2027-01-01T14:00 America/Edmonton",
+    "videoThumbnailUrl": "accepted",
+    "status": "scheduled (youtube_deferred)"
+   }
+  ]
  }
 ]

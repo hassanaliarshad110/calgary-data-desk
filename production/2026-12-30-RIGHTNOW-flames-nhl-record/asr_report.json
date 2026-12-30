@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    1
+   ],
+   "pauses_closed": [
+    2
+   ],
+   "mean_acc": 0.984
+  }
+ },
+ "lexicon_entries": 112,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Sixty-six in a row. The Flames just set an NHL record.",
+    "said": "Sixty-six in a row. The Flames just set an NHL record.",
+    "heard": "66 in a row. The Flames just set an NHL record.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.777,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "Tuesday night, they beat San Jose five to one.",
+    "said": "Tuesday night, they beat San Jose five to one.",
+    "heard": "Tuesday night, they beat San Jose 5-1.",
+    "acc": 0.889,
+    "mismatches": [
+     "to->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.889
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 2.731,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 2,
+    "text": "It was their sixty-sixth straight win when scoring four or more goals.",
+    "said": "It was their sixty-sixth straight win when scoring four or more goals.",
+    "heard": "It was their 66th straight win when scoring four or more goals.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.6,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "win",
+      "before": "when",
+      "at": 1.84,
+      "was": 0.3,
+      "words": [
+       [
+        "win",
+        1.48,
+        1.8
+       ],
+       [
+        "when",
+        1.8,
+        2.22
+       ],
+       [
+        "scoring",
+        2.22,
+        2.56
+       ],
+       [
+        "four",
+        2.56,
+        2.98
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "That broke the New York Rangers' record of sixty-five.",
+    "said": "That broke the New York Rangers' record of sixty-five.",
+    "heard": "That broke the New York Rangers record of 65.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.901,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Matt Coronato scored twice, and Dustin Wolf made twenty saves.",
+    "said": "Matt Coronato scored twice, and Dustin Wolf made twenty saves.",
+    "heard": "Matt Coronado scored twice, and Dustin Wolf made 20 saves.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.797,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It also ended the Sharks' seven-game winning streak.",
+    "said": "It also ended the Sharks' seven-game winning streak.",
+    "heard": "It also ended the Sharks' seven-game winning streak.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.645,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Can they make it sixty-seven? Yes or no? Drop your thoughts below.",
+    "said": "Can they make it sixty-seven? Yes or no? Drop your thoughts below.",
+    "heard": "Can they make it 67? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.96,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
