@@ -45,7 +45,8 @@
    "id": "2026-12-30-two-charged-after-people-met-through-dating-apps-were-robbed-drugged-o",
    "date": "2026-12-30",
    "published_at": "2026-12-30T23:44:00Z",
-   "words": 405
+   "words": 405,
+   "image_tried": "Calgary Police Service car"
   },
   {
    "title": "Light snow and flurries return for New Year's Eve after Calgary's mild spell",
@@ -100,7 +101,18 @@
    "id": "2026-12-30-light-snow-and-flurries-return-for-new-year-s-eve-after-calgary-s-mild",
    "date": "2026-12-30",
    "published_at": "2026-12-30T23:44:00Z",
-   "words": 278
+   "words": 278,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Calgary skyline winter snow"
   },
   {
    "title": "Saltlik leaves Stephen Avenue after 24 years, and Sunterra closes its Kensington Road store on Thursday",
@@ -148,7 +160,18 @@
    "id": "2026-12-30-saltlik-leaves-stephen-avenue-after-24-years-and-sunterra-closes-its-k",
    "date": "2026-12-30",
    "published_at": "2026-12-30T23:44:00Z",
-   "words": 198
+   "words": 198,
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Calgary_Skyline_from_North_near_Kensington.jpg/1280px-Calgary_Skyline_from_North_near_Kensington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Calgary_Skyline_from_North_near_Kensington.jpg",
+    "credit": "Ash-M-Bishop",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Calgary Skyline from North near Kensington",
+    "query": "Calgary skyline",
+    "via": "Wikimedia Commons"
+   },
+   "image_tried": "Stephen Avenue Calgary"
   }
  ]
 }
