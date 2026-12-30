@@ -40,6 +40,7 @@ L={
 'a_q5':('qas','मामा! नल में पानी नहीं आ रहा!','Mama! Nal mein paani nahi aa raha!'),
 'a_m9':('mama','پانی نہیں… تو طاقت بھی نہیں!','Paani nahi… to taaqat bhi nahi!',('-6%','+0Hz')),
 'a_v1':('seth','ہا ہا ہا! سارے شہر کا پانی… اب میرا ہے!','Ha ha ha! Saare sheher ka paani… ab MERA hai!'),
+'a_les':('mama','بچو! سوسو کے بعد، صابن سے ہاتھ ضرور دھونا!','Bachcho! Susu ke baad, sabun se haath zaroor dhona!'),
 'a_n2':('nar','کون ہے یہ پانی چور؟ دیکھیے اگلی قسط میں!','Kaun hai ye paani chor? Dekhiye agli qist mein!'),
 # ---- S2 E2
 'b_q1':('qas','मेरी ताक़त… कहाँ गई?!','Meri taaqat… kahan gayi?!'),
