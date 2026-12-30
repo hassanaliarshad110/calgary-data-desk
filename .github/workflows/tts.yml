@@ -11,6 +11,7 @@ jobs:
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
           pip install -q kokoro-onnx soundfile edge-tts faster-whisper
-          python tts.py
+          python tts.py > log.txt 2>&1 || true
+          mkdir -p out; tail -c 6000 log.txt > out/log.txt
           cd out; git init -q -b susuman-3d-voices; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm voices
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-voices
