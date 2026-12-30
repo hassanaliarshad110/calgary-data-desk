@@ -3704,3 +3704,125 @@ export function washTub({ r = .55, seed = 95 } = {}) {
       const fu = foam.material.uniforms; if (fu && fu.opacity) fu.opacity.value = .55 * K; spl.userData.k(K * .5); spl.userData.set([Math.sin(t * 4) * .1, .2, 0], [Math.sin(t * 4) * .1 + .25, .02, .18]); } });
   U.scrub(0); return g;
 }
+
+// ---------- ep96 (Shaykh Baha'i: the candle-bath legend of Isfahan) ----------
+// candle: a wax candle in a small brass dish with a living flame (two soft sprites + a flickering point light). Origin = base of the dish.
+// userData.k(v) flame strength (0 = out), update(t) flicker, flame (anchor at the flame), light (the PointLight; distance set by `dist`).
+export function candle({ h = .3, r = .04, light = 3, dist = 7, seed = 96 } = {}) {
+  const g = new THREE.Group(), R = rng(seed);
+  const brass = new THREE.MeshStandardMaterial({ color: '#b8893c', metalness: .9, roughness: .3 });
+  const dish = new THREE.Mesh(new THREE.CylinderGeometry(r * 2.6, r * 2.1, r * .5, 24), brass); dish.position.y = r * .25; g.add(dish);
+  const wax = new THREE.MeshStandardMaterial({ color: '#f2e6cc', roughness: .55, emissive: '#ffb060', emissiveIntensity: .25 });
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(r * .96, r, h, 20), wax); body.position.y = r * .5 + h / 2; g.add(body);
+  const drip = new THREE.Mesh(new THREE.TorusGeometry(r * .92, r * .18, 6, 20), wax); drip.rotation.x = Math.PI / 2; drip.position.y = r * .5 + h - r * .1; g.add(drip);
+  const wick = new THREE.Mesh(new THREE.CylinderGeometry(r * .07, r * .07, r * .6, 5), MAT.dark()); wick.position.y = r * .5 + h + r * .25; g.add(wick);
+  const fy = r * .5 + h + r * 1.2; const fl = new THREE.Object3D(); fl.position.y = fy; g.add(fl);
+  const sp = (c, sx, sy, op) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex(c), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: op })); s.scale.set(sx, sy, 1); s.position.y = fy; s.material.fog = false; g.add(s); return s; };
+  const core = sp('255,250,225', r * 1.3, r * 3.6, 1), mid = sp('255,190,90', r * 3, r * 6, .8), halo = sp('255,170,80', r * 22, r * 22, .28);
+  const L = new THREE.PointLight('#ffb35c', light, dist, 1.6); L.position.y = fy; g.add(L);
+  let K = 1; const ph = R() * 6;
+  Object.assign(g.userData, { flame: fl, light: L, core, halo,
+    k: v => { K = clamp(v); g.userData.update(g.userData._t || 0); },
+    update: t => { g.userData._t = t; const f = .88 + .08 * Math.sin(t * 13 + ph) + .05 * Math.sin(t * 29 + ph * 2);
+      core.material.opacity = K * f; mid.material.opacity = .8 * K * f; halo.material.opacity = .28 * K * f; core.scale.set(r * 1.3, r * 3.6 * (.9 + .15 * f), 1); core.position.x = mid.position.x = Math.sin(t * 3.1 + ph) * r * .12;
+      L.intensity = light * K * f; core.visible = mid.visible = halo.visible = K > .01; } });
+  g.userData.update(0); return g;
+}
+// hammamHall: the hot hall (garmkhaneh) of a Persian bathhouse, original model: an octagon of eight pointed-arch niches (apothem r) with a tiled dado,
+// stone benches in the niches, a plaster dome pierced by rings of small glass skylights (jam-khaneh) that drop shafts of light, a central octagonal pool
+// with rippling warm water, and steam. Origin = floor centre. userData: sky(v) skylights + shafts, steam(v), water(k, t), warm(v) a soft central glow,
+// anchors {candle (on the back bench, -z), pool, top}; domeY.
+export function hammamHall({ r = 8, h = 5.2, seed = 96 } = {}) {
+  const g = new THREE.Group(), R = rng(seed), side = 2 * r * Math.tan(Math.PI / 8);
+  const plaster = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d8c3a0', mortar: '#c4ab84', repeat: [3, 2] }), roughness: .85 });
+  const stone = new THREE.MeshStandardMaterial({ color: '#b9a07c', roughness: .7 }), dark = new THREE.MeshStandardMaterial({ color: '#8a6e4e', roughness: .9 });
+  const tile = MAT.tile({ base: '#16707e', line: '#f2e8cc', accent: '#e0a83a', repeat: [2, 1] });
+  const fl = new THREE.Mesh(new THREE.CircleGeometry(r / Math.cos(Math.PI / 8), 8, Math.PI / 8).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#c8b28c', line: '#9c8462', accent: '#2a7a88', repeat: [6, 6] }), roughness: .35, metalness: .05 }));
+  fl.position.y = .01; g.add(fl);
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, q = new THREE.Group(); q.rotation.y = a; g.add(q);
+    const wall = archWall({ w: side + .02, h, aw: side * .62, ah: h * .72, depth: .7, mat: plaster }); wall.position.z = -r - .35; q.add(wall);
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(side, h), plaster); back.position.set(0, h / 2, -r - 1.5); q.add(back);
+    const dado = new THREE.Mesh(new THREE.PlaneGeometry(side * .62, 1.5), tile); dado.position.set(0, .75 + .55, -r - 1.49); q.add(dado);
+    const sideL = new THREE.Mesh(new THREE.PlaneGeometry(.8, h), plaster); sideL.position.set(-side * .31, h / 2, -r - 1.1); sideL.rotation.y = Math.PI / 2; q.add(sideL);
+    const sideR = sideL.clone(); sideR.position.x = side * .31; sideR.rotation.y = -Math.PI / 2; q.add(sideR);
+    const bench = new THREE.Mesh(new THREE.BoxGeometry(side * .62, .55, 1.15), stone); bench.position.set(0, .275, -r - .95); q.add(bench);
+    const pier = new THREE.Mesh(new THREE.BoxGeometry(.5, 1.6, .9), tile); pier.position.set(side / 2, .8, -r - .25); q.add(pier); }
+  // octagon-to-dome ring + dome
+  const ring = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.09, r * 1.09, .5, 8, 1, true), plaster); ring.material.side = THREE.DoubleSide; ring.rotation.y = Math.PI / 8; ring.position.y = h + .25; g.add(ring);
+  const domeM = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#e0cca8', mortar: '#cdb48c', repeat: [10, 4] }), roughness: .9, side: THREE.BackSide });
+  const DR = r * 1.09, DH = .82; const dm = new THREE.Mesh(new THREE.SphereGeometry(DR, 48, 20, 0, Math.PI * 2, 0, Math.PI / 2), domeM); dm.scale.y = DH; dm.position.y = h + .5; g.add(dm);
+  const skyM = new THREE.MeshStandardMaterial({ color: '#fff6dc', emissive: '#fff2cc', emissiveIntensity: 2, roughness: .2 });
+  const holes = []; [[.18, 1], [.42, 8], [.64, 12], [.82, 16]].forEach(([e, n], ri) => { for (let j = 0; j < n; j++) { const a = j / n * Math.PI * 2 + ri * .3, ph = e * Math.PI / 2;
+      const x = Math.cos(a) * Math.sin(ph) * DR * .985, z = Math.sin(a) * Math.sin(ph) * DR * .985, y = h + .5 + Math.cos(ph) * DR * DH * .985; if (n === 1) { holes.push([0, h + .5 + DR * DH * .985, 0]); continue; } holes.push([x, y, z]); } });
+  const hg = holes.map(([x, y, z]) => { const c = new THREE.CircleGeometry(n_r(), 10); const o = new THREE.Object3D(); o.position.set(x, y, z); o.lookAt(0, h * .3, 0); o.updateMatrix(); return c.applyMatrix4(o.matrix); });
+  function n_r() { return .16 + R() * .05; }
+  g.add(new THREE.Mesh(mergeGeometries(hg), skyM));
+  const shafts = new THREE.Group(); g.add(shafts); holes.forEach(([x, y, z], i) => { if (i % 2 && i > 0) return; const s = lightShaft({ rTop: .14, rBottom: .7, len: y, color: '#ffe8bc', opacity: .16 }); s.position.set(x, y, z); s.rotation.z = -x / y * .25; s.rotation.x = z / y * .25; shafts.add(s); });
+  // pool
+  const pr = r * .42; const rim = new THREE.Mesh(new THREE.CylinderGeometry(pr + .35, pr + .45, .5, 8), stone); rim.rotation.y = Math.PI / 8; rim.position.y = .25; g.add(rim);
+  const wg = new THREE.CircleGeometry(pr / Math.cos(Math.PI / 8) * .98, 8, Math.PI / 8).rotateX(-Math.PI / 2); const wpos = wg.attributes.position; const sub = new THREE.CircleGeometry(pr, 48).rotateX(-Math.PI / 2);
+  const wm = new THREE.MeshStandardMaterial({ color: '#5e94a0', roughness: .06, metalness: .3, emissive: '#c88a4a', emissiveIntensity: .15, transparent: true, opacity: .9 });
+  const wa = new THREE.Mesh(sub, wm); wa.position.y = .52; g.add(wa); const sp = sub.attributes.position, S0 = Array.from({ length: sp.count }, (_, i) => [sp.getX(i), sp.getZ(i)]);
+  const fount = new THREE.Mesh(new THREE.CylinderGeometry(.18, .3, .7, 8), stone); fount.position.y = .55; g.add(fount);
+  const st = smoke({ n: 220, w: r * 1.4, h: h * 1.6, size: 160, seed: seed + 3, color: '#f6efe2', opacity: .16 }); st.position.y = .4; g.add(st);
+  const warm = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,200,130'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); warm.scale.set(r * 2.2, r * 1.4, 1); warm.position.y = 1.4; g.add(warm);
+  const aC = new THREE.Object3D(); aC.position.set(0, .56, -r - .75); g.add(aC); const aP = new THREE.Object3D(); aP.position.set(0, .6, 0); g.add(aP); const aT = new THREE.Object3D(); aT.position.set(0, h + .5 + DR * DH, 0); g.add(aT);
+  Object.assign(g.userData, { anchors: { candle: aC, pool: aP, top: aT }, domeY: h + .5, poolR: pr, shafts,
+    sky: v => { skyM.emissiveIntensity = 2.4 * v; shafts.children.forEach(s => s.material.uniforms.opacity.value = .16 * v); shafts.visible = v > .02; },
+    steam: v => st.userData.k(v), warm: v => { warm.material.opacity = .3 * v; wm.emissiveIntensity = .12 + .45 * v; },
+    water: (k, t) => { for (let i = 0; i < sp.count; i++) { const [x, z] = S0[i]; const d = Math.hypot(x, z); sp.setY(i, (Math.sin(d * 3.2 - t * 2.4) * .025 + Math.sin(x * 2.1 + t * 1.3) * .012) * k); } sp.needsUpdate = true; sub.computeVertexNormals(); } });
+  g.userData.sky(1); g.userData.steam(1); g.userData.warm(0); g.userData.water(1, 0); return g;
+}
+// hammamRoof: a Persian bathhouse seen from outside, original model: a low brick block half sunk in the ground with a flat roof carrying one large low
+// plaster dome and four smaller ones, all studded with glass skylight knobs (jam-khaneh) that glow from inside at dusk/night, a tiled entrance portal
+// on +z and a furnace chimney (gulkhan) at the back with a thin plume. Origin = ground centre. userData.glow(v), plume(v), anchors {top, door}.
+export function hammamRoof({ w = 30, d = 24, h = 3.2, seed = 96 } = {}) {
+  const g = new THREE.Group(), R = rng(seed);
+  const br = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c9a87a', mortar: '#a2845c', repeat: [8, 1] }), roughness: .92 });
+  const pl = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d8c29c', mortar: '#c3a983', repeat: [6, 3] }), roughness: .95 });
+  const blk = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), br); blk.position.y = h / 2; g.add(blk);
+  const par = new THREE.Mesh(new THREE.BoxGeometry(w + .4, .3, d + .4), pl); par.position.y = h + .15; g.add(par);
+  const knobM = new THREE.MeshStandardMaterial({ color: '#d8e8e0', roughness: .15, metalness: .1, emissive: '#ffc070', emissiveIntensity: 0 }); const kg = [];
+  const domes = [[0, -1, 7.2, .5], [-9.5, -6, 3.6, .55], [9.5, -6, 3.6, .55], [-9.5, 6, 3.2, .6], [9.5, 6, 3.2, .6]];
+  domes.forEach(([x, z, rr, sy]) => { const dm = new THREE.Mesh(new THREE.SphereGeometry(rr, 36, 14, 0, Math.PI * 2, 0, Math.PI / 2), pl); dm.scale.y = sy; dm.position.set(x, h + .3, z); g.add(dm);
+    const rings = rr > 5 ? [[.0, 1], [.35, 8], [.6, 12], [.82, 16]] : [[.0, 1], [.5, 7]];
+    rings.forEach(([e, n], ri) => { for (let j = 0; j < n; j++) { const a = j / n * Math.PI * 2 + ri * .4, ph = e * Math.PI / 2; const px = x + Math.cos(a) * Math.sin(ph) * rr, pz = z + Math.sin(a) * Math.sin(ph) * rr, py = h + .3 + Math.cos(ph) * rr * sy;
+      const k = new THREE.SphereGeometry(.2 + (rr > 5 ? .06 : 0), 10, 6, 0, Math.PI * 2, 0, Math.PI / 2); k.translate(px, py - .04, pz); kg.push(k); } }); });
+  g.add(new THREE.Mesh(mergeGeometries(kg), knobM));
+  const portal = new THREE.Group(); portal.position.set(0, 0, d / 2 + .6); g.add(portal);
+  const pw = archWall({ w: 7, h: 6.4, aw: 3, ah: 4.6, depth: 1.2, mat: br, trim: MAT.tile({ base: '#145c70', line: '#f0e6c6', accent: '#d9a640', repeat: [6, 1] }) }); portal.add(pw);
+  const tp = new THREE.Mesh(new THREE.PlaneGeometry(2.9, 4.4), new THREE.MeshStandardMaterial({ color: '#2a1a0c', emissive: '#ffb050', emissiveIntensity: 0 })); tp.position.set(0, 2.2, -.4); portal.add(tp);
+  const pan = new THREE.Mesh(new THREE.PlaneGeometry(6.2, 1.4), MAT.tile({ base: '#0f4f66', line: '#f4ead0', accent: '#e6b040', repeat: [5, 1] })); pan.position.set(0, 5.55, .62); portal.add(pan);
+  const ch = new THREE.Mesh(new THREE.CylinderGeometry(.7, .9, 5, 10), br); ch.position.set(w / 2 - 3, h + 2.5, -d / 2 + 2); g.add(ch);
+  const pm = smoke({ n: 90, w: 1.2, h: 16, size: 140, seed: seed + 5, color: '#c8c0b4', opacity: .22 }); pm.position.set(w / 2 - 3, h + 5, -d / 2 + 2); g.add(pm);
+  const aT = new THREE.Object3D(); aT.position.set(0, h + .3 + 7.2 * .5, -1); g.add(aT); const aD = new THREE.Object3D(); aD.position.set(0, 2.5, d / 2 + 1.2); g.add(aD);
+  Object.assign(g.userData, { anchors: { top: aT, door: aD }, glow: v => { knobM.emissiveIntensity = 2.2 * v; tp.material.emissiveIntensity = .5 * v; }, plume: v => pm.userData.k(v) });
+  g.userData.glow(0); g.userData.plume(1); return g;
+}
+// teachingHall: a scholar's teaching room at a shrine's foot, original model: an open-fronted brick hall (back wall, two side walls, flat roof with a
+// small tiled dome), a tiled pointed-arch front frame on +z, a rug, lamps; inside, seatedRing students (students(v) fades them in/out) round a kursi spot,
+// and a plainGrave at that spot (grave(v) raises and lights it: "the classroom became his grave"). glow(v) lamps. Origin = floor centre; anchors {front, grave, top}.
+export function teachingHall({ w = 11, d = 9, h = 5.6, seed = 96 } = {}) {
+  const g = new THREE.Group();
+  const br = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#d2b48a', mortar: '#a88a62', repeat: [5, 2] }), roughness: .9 });
+  const tl = MAT.tile({ base: '#145c78', line: '#f4ead0', accent: '#e6b040', repeat: [4, 1] });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w, d).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#c8b490', line: '#a08a66', accent: '#2a7a88', repeat: [5, 4] }), roughness: .5 })); fl.position.set(0, .03, 0); g.add(fl);
+  const back = new THREE.Mesh(new THREE.BoxGeometry(w, h, .5), br); back.position.set(0, h / 2, -d / 2); g.add(back);
+  [-1, 1].forEach(s => { const sw = new THREE.Mesh(new THREE.BoxGeometry(.5, h, d), br); sw.position.set(s * w / 2, h / 2, 0); g.add(sw); });
+  const dado = new THREE.Mesh(new THREE.PlaneGeometry(w - .6, 1.3), tl); dado.position.set(0, .65, -d / 2 + .26); g.add(dado);
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(w + .6, .5, d + .6), br); roof.position.y = h + .25; g.add(roof);
+  const front = archWall({ w: w + .6, h: h + .5, aw: w * .78, ah: h * .86, depth: .6, mat: br, trim: tl }); front.position.z = d / 2 + .05; g.add(front);
+  const fb = new THREE.Mesh(new THREE.PlaneGeometry(w * .86, .9), tl); fb.position.set(0, h - .05, d / 2 + .37); g.add(fb);
+  const dm = dome({ r: 2.2, h: 3, drumH: 1.4, onion: 1.02, ribs: 10, windows: 6, mat: new THREE.MeshStandardMaterial({ map: tileTex({ base: '#1d8aa0', line: '#eef4e6', accent: '#f0c050', repeat: [8, 3] }), roughness: .35, metalness: .1 }) }); dm.position.set(0, h + .5, -.5); g.add(dm);
+  const rg = rug({ w: w * .7, d: d * .62, seed, base: '#5a1a1a', field: '#8a2e24' }); rg.position.set(0, .05, -.3); g.add(rg);
+  const ring = seatedRing({ n: 26, r0: 2.0, rows: 2, dr: .95, seed, gap: [0, 1.4] }); ring.position.set(0, .05, -1.2); g.add(ring);
+  const tch = silhouette({ pose: 'sit', h: 1.82 }); tch.position.set(0, .05, -2.0); g.add(tch);
+  const gr = plainGrave({ l: 2.0, w: .8, h: .5, cloth: '#1a5a3a', seed }); gr.position.set(0, 0, -2.0); g.add(gr);
+  const lamps = []; [[-w / 2 + .9, -d / 2 + .9], [w / 2 - .9, -d / 2 + .9], [-w / 2 + .9, d / 2 - 1], [w / 2 - .9, d / 2 - 1]].forEach(([x, z], i) => { const l = lantern({ intensity: 1.4, dist: 7, size: .14, seed: seed + i }); l.position.set(x, h - 1.4, z); g.add(l); lamps.push(l); });
+  const aF = new THREE.Object3D(); aF.position.set(0, 2.5, d / 2 + .5); g.add(aF); const aG = new THREE.Object3D(); aG.position.set(0, .7, -2.0); g.add(aG); const aT = new THREE.Object3D(); aT.position.set(0, h + 5.5, -.5); g.add(aT);
+  Object.assign(g.userData, { anchors: { front: aF, grave: aG, top: aT }, ring, teacher: tch, grave: gr,
+    students: v => { ring.visible = tch.visible = v > .02; ring.scale.setScalar(.6 + .4 * clamp(v)); tch.scale.setScalar(clamp(v) < 1 ? Math.max(.01, clamp(v)) : 1); },
+    graveK: v => { gr.visible = v > .01; gr.scale.set(1, Math.max(.01, clamp(v)), 1); gr.userData.light && gr.userData.light(clamp(v)); },
+    glow: v => lamps.forEach(l => { l.visible = v > .05; }) });
+  g.userData.students(1); g.userData.graveK(0); return g;
+}
