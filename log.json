@@ -20699,9 +20699,20 @@
      "youtube video"
     ],
     "publish_at": "2026-12-29T17:30 America/Edmonton",
-    "status": "PENDING at 17:35 check (YouTube video due 17:30; next run confirms)",
+    "status": "ERROR (YouTube): Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' (confirmed by 2026-12-30 CIVIC run (getScheduledPosts))",
     "videoThumbnailUrl": true,
-    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4"
+    "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-29-FLAGSHIP/where-calgarys-grid-ends-youtube.mp4",
+    "youtube_retry": {
+     "metricool_id": 494805290,
+     "uuid": "-3168575679180422097",
+     "providers": [
+      "youtube video"
+     ],
+     "publish_at": "2026-12-31T11:00 America/Edmonton",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3168575679180422097",
+     "note": "same file (Metricool copy), text, title and thumbnail; YouTube-only re-schedule per PLAYBOOK section 7 (next day's 11:00 had passed when found, so Dec 31 11:00)",
+     "status": "scheduled"
+    }
    }
   ]
  },
@@ -20782,7 +20793,7 @@
    "thumbnail": "avalanche-warning-thumb.jpg 1080x1920 = frame 0 design, checked at 270 px"
   },
   "same_day_recheck": "no same-day readings (fixed warning dates); sources re-opened by the round 2 auditor at about 15:50 Calgary time",
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-29T19:45",
   "posted": [
    {
@@ -20799,7 +20810,21 @@
     "first_comment": "https://calgaryinsight.ca/visit/mountains/?utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
     "youtube_count_note": "YouTube in the 24 h around 19:45 Dec 29: Dec 29 12:30 Short, 17:30 video (+ the PM fun-fact Short if scheduled) + this = 3-4 (<= 8); Dec 28 19:45 failed (quota), not counted",
     "spacing_note": "60+ min from 17:30 and 18:30",
-    "status": "PENDING (to be confirmed by the next run)"
+    "status": "instagram PUBLISHED; youtube ERROR: Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' (confirmed by 2026-12-30 CIVIC run (getScheduledPosts))",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhjgMrpATiC/"
+    },
+    "youtube_retry": {
+     "metricool_id": 494805309,
+     "uuid": "6228608207107934033",
+     "providers": [
+      "youtube short"
+     ],
+     "publish_at": "2026-12-31T14:00 America/Edmonton",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=6228608207107934033",
+     "note": "same file, title and thumbnail; Instagram-only 'Link in bio' line dropped from the YouTube text",
+     "status": "scheduled"
+    }
    }
   ]
  },
@@ -21016,7 +21041,13 @@
      "instagram_youtube": 494370110,
      "facebook": 494370155
     },
-    "link_placement": "Instagram/YouTube caption: '▶ Full film: <link>'; Facebook: own post, caption without URL, link in firstCommentText (PLAYBOOK 7b)"
+    "link_placement": "Instagram/YouTube caption: '▶ Full film: <link>'; Facebook: own post, caption without URL, link in firstCommentText (PLAYBOOK 7b)",
+    "confirmed_2026_12_30": {
+     "instagram (494370110)": "PUBLISHED https://www.instagram.com/reel/DhlDSvMBkbo/",
+     "youtube (494370110)": "ERROR: The request metadata specifies an invalid or empty video title (title is over YouTube's 100-character limit); not re-posted by this run",
+     "facebook (494370155)": "PUBLISHED https://facebook.com/reel/3694256504088224",
+     "checked_by": "2026-12-30 CIVIC run (getScheduledPosts)"
+    }
    },
    {
     "part": 2,
@@ -21302,9 +21333,12 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-29T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "PUBLISHED (confirmed by 2026-12-30 CIVIC run (getScheduledPosts))",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1557304503164707"
+    }
    },
    {
     "metricool_id": 493150789,
@@ -21315,9 +21349,23 @@
      "youtube short"
     ],
     "publish_at": "2026-12-29T18:30 America/Edmonton",
-    "status": "scheduled for 18:30 (next run confirms)",
+    "status": "instagram PUBLISHED; youtube ERROR: Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' (confirmed by 2026-12-30 CIVIC run (getScheduledPosts))",
     "videoThumbnailUrl": true,
-    "firstCommentText": true
+    "firstCommentText": true,
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhjXvCYhEys/"
+    },
+    "youtube_retry": {
+     "metricool_id": 494805332,
+     "uuid": "3695289645062441343",
+     "providers": [
+      "youtube short"
+     ],
+     "publish_at": "2027-01-01T11:00 America/Edmonton",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3695289645062441343",
+     "note": "same file, title and thumbnail; YouTube link line uses utm_source=youtube",
+     "status": "scheduled"
+    }
    }
   ],
   "status": "done"
@@ -21455,10 +21503,15 @@
      "facebook"
     ],
     "publish_at": "2026-12-30T11:00 America/Edmonton",
-    "thumbnail": "videoThumbnailUrl accepted"
+    "thumbnail": "videoThumbnailUrl accepted",
+    "status": "PUBLISHED (confirmed by 2026-12-30 CIVIC run (getScheduledPosts))",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1155184720651573",
+     "instagram": "https://www.instagram.com/reel/DhlJyMwpMmQ/"
+    }
    }
   ],
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-30",
@@ -21487,5 +21540,34 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=1926&Month=12&Day=30&timeframe=2&submit=Download+Data",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Alberta's new library rules: what changes in Calgary",
+  "topic_used": "News explained: under Bill 28 (amended Libraries Act, May 2026) items that visually depict sexual acts must come off open shelves; Calgary Public Library moving just under 200 titles to a centralized warehouse, borrowed by hold; 15 and under need a parent's permission; CPL treats existing youth cards as permission unless a parent opts out; Municipal Affairs Minister's Dec 17 letter says parents must opt in, compliance deadline moved Jan 1 -> Feb 1, clarifying amendments promised before Dec 31; CPL reviewing the letter.",
+  "changed_from_calendar": null,
+  "why_this_story": "Original start date is Fri Jan 1; back in the news Dec 29 (Calgary Citizen; our Calgary News article of Dec 29); two independent outlets (Calgary Herald Dec 3/Dec 18, CBC Dec 3/Dec 19). Not in log.json. Passed over: Flames 5-1 (sports result), Alberta COVID/flu pressure (province-wide), Canadian Blood Services cyberattack (national; cyber story ran Dec 25), avalanche warning (RIGHTNOW Dec 29), NYE (covered Dec 15 and Dec 28), Strathmore/Rocky View (not Calgary), crime/crash stories.",
+  "facebook_topic_test": "FAIL (policy/process story): planned Instagram Reel + YouTube Short only",
+  "sources": [
+   "https://ca.news.yahoo.com/calgary-public-library-introduces-holds-201613695.html",
+   "https://ca.news.yahoo.com/deadline-book-restrictions-alberta-government-174200757.html",
+   "https://ca.news.yahoo.com/restricted-books-pulled-calgary-library-004655863.html",
+   "https://ca.news.yahoo.com/province-extends-deadline-libraries-comply-002708437.html",
+   "https://calgarycitizen.com/p/calgary-library-restricted-works-jan-1"
+  ],
+  "link": "https://calgaryinsight.ca/news/2026-12-29-new-provincial-library-rules-take-effect-jan-1-moving-sexually-explici/ (from news/index.json; not WebFetch-checked because nothing was posted)",
+  "package": "packages/2026-12-30-CIVIC-alberta-library-rules.md",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 18,
+   "verdict": "NOT APPROVED",
+   "report": "audits/2026-12-30-CIVIC.md",
+   "note": "Every claim passed in all three rounds; round 1 flagged caption balance, the S1 quote, the S2 warehouse icon; round 2 required the library's position to be spoken; round 3 required L5/S5 to say the February 1 deadline is for libraries to comply (as written it could be heard as a deadline for parents)."
+  },
+  "status": "blocked-by-audit",
+  "reason": "Not approved after the 3-round limit (PLAYBOOK 3b). Not narrated, rendered or posted. Proposed round-4 wording is at the top of the package."
  }
 ]

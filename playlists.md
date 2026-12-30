@@ -50,8 +50,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-23 · Half of This Calgary Village Was Built Somewhere Else (Heritage Park) · YouTube: [Short](https://www.youtube.com/shorts/34tsl5OZ_DY) · Instagram: [reel](https://www.instagram.com/reel/DhTRtbmhO5E/) · Facebook: [reel](https://facebook.com/reel/1831386028791573) · (YouTube film scheduled, not published yet)
 - [ ] 2026-12-25 · This Calgary Park Was Once an Informal Dump (Confederation Park) · YouTube: [Short](https://www.youtube.com/shorts/2OV-Snnh0EM) · Instagram: [reel](https://www.instagram.com/reel/DhYbSMhhJL8/) · Facebook: [reel](https://facebook.com/reel/1927340891970526) · YouTube: [film](https://www.youtube.com/watch?v=lD9TmssHeX8)
 - [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · YouTube: [Short](https://www.youtube.com/shorts/p7Og66JWGuM) / [film](https://www.youtube.com/watch?v=gJLHDRvCd5g) · Instagram: [reel](https://www.instagram.com/reel/Dhdk_Wlh4YB/) · Facebook: [reel](https://facebook.com/reel/4780112288913400)
-- [ ] 2026-12-29 · This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins) · (scheduled, not published yet: Facebook Reel + Instagram Reel + YouTube Short 12:30, Metricool 492541112 / 492541139; YouTube film 17:30, Metricool 492541224)
-- [ ] 2026-12-30 · Macleod Trail: How a Freight Trail to a Fort Became a Calgary Highway (Calgary Insight Origins) · (scheduled, not published yet: film YouTube 2026-12-30 09:30, Metricool 493012619; Parts 1-4 Wed-Sat 10:00 via the link-up task, Facebook Reel on Part 1 only)
+- [ ] 2026-12-29 · This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/TB9Gn7vrEcE) / film (failed Dec 29, YouTube upload quota; re-scheduled 2026-12-31 11:00, Metricool 494805290) · Facebook: [reel](https://facebook.com/reel/2075478313144951) · Instagram: [reel](https://www.instagram.com/reel/DhiusGIBlrD/)
+- [ ] 2026-12-30 · Macleod Trail: How a Freight Trail to a Fort Became a Calgary Highway (Calgary Insight Origins) · YouTube: [film](https://www.youtube.com/watch?v=0jkOa34hky8) / Part 1 Short failed (title over 100 characters) · Facebook: [Part 1 reel](https://facebook.com/reel/3694256504088224) · Instagram: [Part 1 reel](https://www.instagram.com/reel/DhlDSvMBkbo/) · (Parts 2-4 scheduled Thu-Sat 10:00)
 
 ## Calgary Fun Facts
 
@@ -113,7 +113,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
 - [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
-- [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · (scheduled, not published yet: 18:30)
+- [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2027-01-01 11:00, Metricool 494805332) · Facebook: [reel](https://facebook.com/reel/1557304503164707) · Instagram: [reel](https://www.instagram.com/reel/DhjXvCYhEys/)
 
 ## Calgary News Explained
 
@@ -181,7 +181,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · Facebook: [reel](https://facebook.com/reel/4576354529246742) · Instagram: [reel](https://www.instagram.com/reel/DhgAFmBPABr/)
-- [ ] 2026-12-30 · On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary · (scheduled for 11:00, not published yet)
+- [ ] 2026-12-30 · On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary · Facebook: [reel](https://facebook.com/reel/1155184720651573) · Instagram: [reel](https://www.instagram.com/reel/DhlJyMwpMmQ/)
 - [ ] 2026-12-29 · On this day in Calgary, 1906: land southwest of the city sold for more than eight times what it cost · Facebook: [reel](https://facebook.com/reel/1150768894454061) · Instagram: [reel](https://www.instagram.com/reel/DhilbsMPfOm/)
 - [ ] 2026-12-27 · On this day in Calgary, 1901: land for a new ranch, about a twentieth the size of today's city · Facebook: [reel](https://facebook.com/reel/1193394740338009) · Instagram: [reel](https://www.instagram.com/reel/DhdbSdauZ9V/)
 - [ ] 2026-12-26 · On this day in Calgary, 1907: news of a Christmas road race won by half a second · Facebook: [reel](https://facebook.com/reel/2378712079573841) · Instagram: [reel](https://www.instagram.com/reel/Dha28Hyu8Qc/)
@@ -248,7 +248,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-26 · Are Calgary's Outdoor Skating Rinks Open? 6 of 8 City Rinks Still Closed · YouTube: [Short](https://www.youtube.com/shorts/dWmZcs1dMYA) · Instagram: [reel](https://www.instagram.com/reel/Dhbxz62hSCu/)
 - [ ] 2026-12-27 · Calgary Flames Beat Canucks 2-1: Both Goals From Defencemen · YouTube: [Short](https://www.youtube.com/shorts/kEfANQIFk8Y) · Instagram: [reel](https://www.instagram.com/reel/DheWmwsxlF8/)
 - [ ] 2026-12-28 · Will It Snow on New Year's Eve in Calgary? The Forecast · YouTube: not uploaded (daily upload quota error; not re-posted Dec 29 because the forecast changed) · Instagram: [reel](https://www.instagram.com/reel/Dhg7Z7tTr4S/)
-- [ ] 2026-12-29 · Is There an Avalanche Warning in Kananaskis? Extended to January 4 · (scheduled, not published yet: Instagram trial reel + YouTube Short, 19:45)
+- [ ] 2026-12-29 · Is There an Avalanche Warning in Kananaskis? Extended to January 4 · Instagram: [reel](https://www.instagram.com/reel/DhjgMrpATiC/) · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2026-12-31 14:00, Metricool 494805309)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
