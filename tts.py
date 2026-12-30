@@ -18,5 +18,6 @@ for key,x in L.items():
 from faster_whisper import WhisperModel
 m=WhisperModel('small',compute_type='int8'); r={}
 for key in L:
-    s,i=m.transcribe(f'{o}/{key}.wav',language='hi' if L[key][0] in K else 'ur'); r[key]=[round(i.duration,2),' '.join(q.text for q in s)]
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f'{o}/{key}.wav','-ar','16000','a16.wav']); au=sf.read('a16.wav',dtype='float32')[0]
+    s,i=m.transcribe(au,language='hi' if L[key][0] in K else 'ur'); r[key]=[round(i.duration,2),' '.join(q.text for q in s)]
 json.dump(r,open(o+'/asr.json','w'),ensure_ascii=False,indent=0)
