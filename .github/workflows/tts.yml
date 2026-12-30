@@ -1,0 +1,16 @@
+name: Susuman 3D voices
+on: { push: { branches: [susuman-3d-tts] } }
+permissions: { contents: write }
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
+          pip install -q kokoro-onnx soundfile edge-tts faster-whisper
+          python tts.py
+          cd out; git init -q -b susuman-3d-voices; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm voices
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-voices
