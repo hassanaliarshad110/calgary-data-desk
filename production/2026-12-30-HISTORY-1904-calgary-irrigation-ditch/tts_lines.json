@@ -1,0 +1,19 @@
+{
+ "v": [
+  "On this day in nineteen oh four, Calgary's giant ditch made the news.",
+  "A hundred and twenty-two years ago today, the Daily Edmonton Bulletin printed a report from Calgary.",
+  "It called the digging there the biggest irrigation project in America, beaten only in India and Egypt.",
+  "It said three steam diggers took huge bites of earth, moving ahead about thirty metres a day.",
+  "They left a ditch the size of a small river, about eighteen metres wide.",
+  "Today, that canal still starts on the Bow River in Calgary, at Harvie Passage.",
+  "Have you seen this canal? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
+}

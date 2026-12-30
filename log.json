@@ -20531,11 +20531,17 @@
     "publicUrls": {
      "facebook": "https://facebook.com/reel/1150768894454061",
      "instagram": "https://www.instagram.com/reel/DhilbsMPfOm/"
+    },
+    "confirmed": {
+     "facebook": "https://facebook.com/reel/1150768894454061",
+     "instagram": "https://www.instagram.com/reel/DhilbsMPfOm/",
+     "status": "PUBLISHED",
+     "checked": "2026-12-30"
     }
    }
   ],
   "publish_at": "2026-12-29T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-29",
@@ -21258,5 +21264,115 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary",
+  "topic_used": "Daily Edmonton Bulletin, Fri Dec 30, 1904, p. 3, col. 2, 'A New Land of Promise' (special correspondence, Ottawa Free Press, datelined Calgary, N.W.T., Dec. 20): 'the digging of the biggest irrigation project in America, excelled only once in India and once in Egypt'; 'three colossal steam giants ... took a huge bite out of the earth'; 'these three machines advance just about 100 feet a day, leaving in their wake a ditch which is the size of a small river, sixty feet wide'. Today beat: the Western Headworks Canal, originally built by the CPR, still begins on the Bow River at Harvie Passage (WID; weir built 1904 per Wikipedia/CCE). Not claimed: writer's identity, area/acre figures, 'score of miles', opening year.",
+  "changed_from_calendar": null,
+  "paper": "Daily Edmonton Bulletin (Edmonton, Alta., daily except Sunday), Vol. 2 No. 303",
+  "page": 3,
+  "year": 1904,
+  "issue_date": "1904-12-30",
+  "archive_id": "EDE_1904123001",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (cropped above the headline row); p. 3 running head; p. 3 col. 2 the article heading and dateline, 'I stopped at Calgary ... once in Egypt.', 'I expected ... twelve to twenty feet deep.'",
+  "scan_credit": "Daily Edmonton Bulletin, Dec 30, 1904, p. 3 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "a ditch 'the size of a small river, sixty feet wide' (about 18 m), dug by three steam diggers at about 100 feet (about 30 m) a day, as the paper reported",
+  "sources": [
+   "https://archive.org/details/EDE_1904123001",
+   "https://archive.org/metadata/EDE_1904123001",
+   "https://archive.org/download/EDE_1904123001/page/n0.jpg",
+   "https://archive.org/download/EDE_1904123001/page/n2.jpg",
+   "https://archive.org/download/EDE_1904123001/EDE_1904123001_djvu.txt",
+   "https://wid.net/what-we-do/our-canals-and-pipelines/",
+   "https://wid.net/who-we-are/our-history/",
+   "https://www.canadianconsultingengineer.com/features/water-resources-taming-a-weir/",
+   "https://en.wikipedia.org/wiki/Bow_River",
+   "https://www.openstreetmap.org/copyright",
+   "https://data.calgary.ca",
+   "https://calgaryinsight.ca/visit/river/"
+  ],
+  "package": "packages/2026-12-30-HISTORY-1904-calgary-irrigation-ditch.md",
+  "production": "production/2026-12-30-HISTORY-1904-calgary-irrigation-ditch/",
+  "identity": "storyteller (B&W drawn generic prairie with a steam shovel biting a wide ditch to the horizon, hook on screen at frame 0, 'BIGGEST IN AMERICA?' stamp; sepia desk with torn clippings and highlighted words; '≈ 30 m A DAY' and '≈ 18 m WIDE' cards with 'converted from' notes and a width bar; today's Calgary from above with the Western Headworks main canal drawing on from a Harvie Passage pin; kinetic closing question over the drawn ditch now carrying water)",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "lines": 7,
+   "mean_acc": 0.981,
+   "check": [],
+   "pauses_closed": [],
+   "note": "Edmonton heard as 'Edmondton' (three syllables, lexicon form); Harvie heard as 'Harvey' (correct); line 4 'left a ditch' heard 'left to ditch' (weak article, said correctly); numbers heard as digits; long sentence pauses trimmed by trim_silence.py; first line 4.41 s"
+  },
+  "length_s": 38.8,
+  "video_path": "studio-videos/2026-12-30-HISTORY-1904-calgary-irrigation-ditch/calgary-on-this-day-2026-12-30.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-30-HISTORY-1904-calgary-irrigation-ditch/calgary-on-this-day-2026-12-30.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-30-HISTORY-1904-calgary-irrigation-ditch/calgary-on-this-day-2026-12-30-thumb.jpg",
+  "mix": {
+   "lufs": -14.0,
+   "true_peak_dbtp": -4.4
+  },
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5 s and busy scenes checked; number cards moved clear of captions; slam scale softened; DOWNTOWN label removed (cut off)",
+   "final": "contact sheet checked; full frame edge to edge, nothing boxed; captions = approved script",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   }
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-30-HISTORY.md",
+   "note": "rounds 1-2 failed on wording only (hook said Calgary did the digging; caption/line 3 stated the paper's account as our fact); every figure passed each round, so round 3 verified the fixes rather than switching to a backup"
+  },
+  "stories_dropped": [
+   {
+    "story": "1903 Daily Edmonton Bulletin: 'The Eye Opener has been moved from High River to Calgary.'",
+    "why": "Bob Edwards' Eye Opener was the Dec 3 HISTORY episode (27 days ago): Facebook one-topic-per-30-days rule; backup after Jan 2"
+   },
+   {
+    "story": "1904 same article: Calgary as 'capital and metropolis of the country of the remittance man'",
+    "why": "second, separate story in the article; could read as mocking a group"
+   },
+   {
+    "story": "1904 Ponoka Herald, 1903 Bulletin ads/timetables",
+    "why": "notes and ads only"
+   },
+   {
+    "story": "1905 Saturday News: Calgary Board of Trade freight-rate complaint",
+    "why": "weaker twist (backup 2)"
+   }
+  ],
+  "years_excluded": "1900, 1901, 1906, 1907, 1910, 1911, 1913 (used Dec 23-29)",
+  "posted": [
+   {
+    "metricool_id": 494120582,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=3235164628931202090",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-30T11:00 America/Edmonton",
+    "thumbnail": "videoThumbnailUrl accepted"
+   }
+  ],
+  "status": "scheduled"
  }
 ]

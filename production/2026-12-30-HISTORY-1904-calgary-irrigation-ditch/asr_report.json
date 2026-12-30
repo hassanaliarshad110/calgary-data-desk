@@ -1,0 +1,168 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [],
+   "mean_acc": 0.981
+  }
+ },
+ "lexicon_entries": 112,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh four, Calgary's giant ditch made the news.",
+    "said": "On this day in nineteen oh four, Calgary's giant ditch made the news.",
+    "heard": "On this day in 1904, Calgary's giant ditch made the news.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.651,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-two years ago today, the Daily Edmonton Bulletin printed a report from Calgary.",
+    "said": "A hundred and twenty-two years ago today, the Daily Edmuntn Bulletin printed a report from Calgary.",
+    "heard": "122 years ago today, the Daily Edmondton Bulletin printed a report from Calgary.",
+    "acc": 0.941,
+    "mismatches": [
+     "a->one"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.941
+     }
+    ],
+    "dur": 6.976,
+    "input_lufs": -23.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It called the digging there the biggest irrigation project in America, beaten only in India and Egypt.",
+    "said": "It called the digging there the biggest irrigation project in America, beaten only in India and Egypt.",
+    "heard": "It called the digging there the biggest irrigation project in America, beaten only in India and Egypt.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.467,
+    "input_lufs": -22.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It said three steam diggers took huge bites of earth, moving ahead about thirty metres a day.",
+    "said": "It said three steam diggers took huge bites of earth, moving ahead about thirty metres a day.",
+    "heard": "It said three steam diggers took huge bites of Earth, moving ahead about 30 meters a day.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.208,
+    "input_lufs": -23.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "They left a ditch the size of a small river, about eighteen metres wide.",
+    "said": "They left a ditch the size of a small river, about eighteen metres wide.",
+    "heard": "They left to ditch the size of a small river, about 18 meters wide.",
+    "acc": 0.929,
+    "mismatches": [
+     "a->to"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.929
+     }
+    ],
+    "dur": 4.843,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, that canal still starts on the Bow River in Calgary, at Harvie Passage.",
+    "said": "Today, that canal still starts on the Boe River in Calgary, at Harvie Passage.",
+    "heard": "Today, that canal still starts on the Bow River in Calgary at Harvey Passage.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.312,
+    "input_lufs": -23.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Have you seen this canal? Yes or no?",
+    "said": "Have you seen this canal? Yes or no?",
+    "heard": "Have you seen this canal? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.908,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.838,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.472,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}
