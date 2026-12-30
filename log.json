@@ -21047,7 +21047,8 @@
      "youtube (494370110)": "ERROR: The request metadata specifies an invalid or empty video title (title is over YouTube's 100-character limit); not re-posted by this run",
      "facebook (494370155)": "PUBLISHED https://facebook.com/reel/3694256504088224",
      "checked_by": "2026-12-30 CIVIC run (getScheduledPosts)"
-    }
+    },
+    "youtube_retry_note": "link-up task 2026-12-30 17:41 run: Part 1 YouTube Short not re-posted (channel hit the daily YouTube upload quota on Dec 29 and Dec 31 slots are full); left for Hassan or the production run's confirm step. Fixed title if re-posted: 'Why Is It Called Macleod Trail? | Part 1 of 4 | Calgary Insight Origins #shorts'."
    },
    {
     "part": 2,
@@ -21063,7 +21064,7 @@
      {
       "network": "youtube",
       "type": "short",
-      "title": "Calgary to Fort Macleod by Stagecoach: Macleod Trail Before the Railway | Part 2 of 4 | Calgary Insight Origins #shorts",
+      "title": "Macleod Trail by Stagecoach Before the Railway | Part 2 of 4 | Calgary Insight Origins #shorts",
       "category": "EDUCATION",
       "madeForKids": false,
       "tags": [
@@ -21096,7 +21097,7 @@
     "scheduled_by": "link-up task, 2026-12-30 09:44 MST",
     "scheduled_posts": [
      {
-      "metricool_id": 494370986,
+      "metricool_id": 495203906,
       "uuid": "-3717971433988734287",
       "providers": [
        "instagram-reel",
@@ -21107,7 +21108,13 @@
      }
     ],
     "metricool_ids": {
-     "instagram_youtube": 494370986
+     "instagram_youtube": 495203906
+    },
+    "title_fix": {
+     "by": "link-up task 2026-12-30 17:41 run",
+     "old_title": "Calgary to Fort Macleod by Stagecoach: Macleod Trail Before the Railway | Part 2 of 4 | Calgary Insight Origins #shorts",
+     "old_metricool_id": 494370986,
+     "reason": "Old YouTube title was over 100 characters (Part 1 failed on YouTube today with 'invalid or empty video title'); story part shortened per PLAYBOOK 7c, suffix kept. Text, first comment, media, thumbnail, time and providers unchanged; draft false."
     }
    },
    {
@@ -21124,7 +21131,7 @@
      {
       "network": "youtube",
       "type": "short",
-      "title": "Where Is the Original Macleod Trail in Calgary? Part of It Is Spiller Road | Part 3 of 4 | Calgary Insight Origins #shorts",
+      "title": "Where Is the Original Macleod Trail in Calgary? | Part 3 of 4 | Calgary Insight Origins #shorts",
       "category": "EDUCATION",
       "madeForKids": false,
       "tags": [
@@ -21157,7 +21164,7 @@
     "scheduled_by": "link-up task, 2026-12-30 09:44 MST",
     "scheduled_posts": [
      {
-      "metricool_id": 494371081,
+      "metricool_id": 495203925,
       "uuid": "3851578537886960528",
       "providers": [
        "instagram-reel",
@@ -21168,7 +21175,13 @@
      }
     ],
     "metricool_ids": {
-     "instagram_youtube": 494371081
+     "instagram_youtube": 495203925
+    },
+    "title_fix": {
+     "by": "link-up task 2026-12-30 17:41 run",
+     "old_title": "Where Is the Original Macleod Trail in Calgary? Part of It Is Spiller Road | Part 3 of 4 | Calgary Insight Origins #shorts",
+     "old_metricool_id": 494371081,
+     "reason": "Old YouTube title was over 100 characters (Part 1 failed on YouTube today with 'invalid or empty video title'); story part shortened per PLAYBOOK 7c, suffix kept. Text, first comment, media, thumbnail, time and providers unchanged; draft false."
     }
    },
    {
@@ -21185,7 +21198,7 @@
      {
       "network": "youtube",
       "type": "short",
-      "title": "Macleod Trail Diverging Diamond: Why Drivers Cross to the Left | Part 4 of 4 | Calgary Insight Origins #shorts",
+      "title": "Macleod Trail Diverging Diamond Explained | Part 4 of 4 | Calgary Insight Origins #shorts",
       "category": "EDUCATION",
       "madeForKids": false,
       "tags": [
@@ -21218,7 +21231,7 @@
     "scheduled_by": "link-up task, 2026-12-30 09:44 MST",
     "scheduled_posts": [
      {
-      "metricool_id": 494371160,
+      "metricool_id": 495203941,
       "uuid": "-6604255990306092279",
       "providers": [
        "instagram-reel",
@@ -21229,7 +21242,13 @@
      }
     ],
     "metricool_ids": {
-     "instagram_youtube": 494371160
+     "instagram_youtube": 495203941
+    },
+    "title_fix": {
+     "by": "link-up task 2026-12-30 17:41 run",
+     "old_title": "Macleod Trail Diverging Diamond: Why Drivers Cross to the Left | Part 4 of 4 | Calgary Insight Origins #shorts",
+     "old_metricool_id": 494371160,
+     "reason": "Old YouTube title was over 100 characters (Part 1 failed on YouTube today with 'invalid or empty video title'); story part shortened per PLAYBOOK 7c, suffix kept. Text, first comment, media, thumbnail, time and providers unchanged; draft false."
     }
    }
   ]
