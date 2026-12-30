@@ -3826,3 +3826,149 @@ export function teachingHall({ w = 11, d = 9, h = 5.6, seed = 96 } = {}) {
     glow: v => lamps.forEach(l => { l.visible = v > .05; }) });
   g.userData.students(1); g.userData.graveK(0); return g;
 }
+
+// ---------- ep97 (Khaymagah / al-Mukhayyam al-Husayni, Karbala): campCrescent, fireLine, mukhayyam, mukhayyamNave ----------
+// round pavilion tent geometry (open wall + conical roof + pole tip), merged; origin base centre.
+function pavilionGeo(r = 1, wh = .62, rh = .7, seg = 14) {
+  const wall = new THREE.CylinderGeometry(r, r, wh, seg, 1, true); wall.translate(0, wh / 2, 0);
+  const roof = new THREE.ConeGeometry(r * 1.14, rh, seg, 1, true); roof.translate(0, wh + rh / 2 - .02, 0);
+  const pole = new THREE.CylinderGeometry(r * .035, r * .035, rh * .4, 5); pole.translate(0, wh + rh + rh * .12, 0);
+  return mergeGeometries([wall, roof, pole]);
+}
+// fireLine: one flame-particle system spread over many points (tents, a trench): each point has an order 0..1; userData.set(u) lights every point whose order < u
+// (a fire that spreads), k(v) global strength, update(t). Up to `lights` flickering point lights follow the lit part. Origin = the points' own space.
+export function fireLine({ pts = [[0, 0, 0]], order = null, spread = 1, h = 3, per = 40, size = 10, seed = 97, lights = 3, light = 30, dist = 30 } = {}) {
+  const r = rng(seed), pos = [], ph = [], oo = []; const ord = order || pts.map((_, i) => i / Math.max(1, pts.length - 1));
+  pts.forEach((p, i) => { for (let j = 0; j < per; j++) { const a = r() * 6.283, rr = Math.sqrt(r()) * spread; pos.push(p[0] + Math.cos(a) * rr, p[1], p[2] + Math.sin(a) * rr); ph.push(r(), .7 + r() * .6, r() * 6.283); oo.push(ord[i]); } });
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('ph', new THREE.Float32BufferAttribute(ph, 3)); g.setAttribute('o', new THREE.Float32BufferAttribute(oo, 1));
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false,
+    uniforms: { time: { value: 0 }, H: { value: h }, size: { value: size }, k: { value: 1 }, u: { value: 0 } },
+    vertexShader: `attribute vec3 ph; attribute float o; uniform float time, H, size, k, u; varying float vL; varying float vA;
+      void main(){ float on = smoothstep(o, o + .06, u); float life = fract(ph.x + time * .9 * ph.y); vec3 p = position;
+        p.y += life * H * (.4 + .6 * on); p.x += sin(time * 6. + ph.z + life * 5.) * .22 * life; p.z += cos(time * 5. + ph.z) * .15 * life;
+        vL = life; vA = smoothstep(0., .08, life) * (1. - life) * on;
+        vec4 mv = modelViewMatrix * vec4(p, 1.); gl_PointSize = min(size * (1.15 - life * .8) * (300. / -mv.z), 44.); gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform float k; varying float vL; varying float vA;
+      void main(){ float dd = length(gl_PointCoord - .5); float s = smoothstep(.5, 0., dd);
+        vec3 c = mix(vec3(1., .8, .42), vec3(1., .38, .06), smoothstep(.03, .35, vL)); c = mix(c, vec3(.55, .08, .02), smoothstep(.5, .95, vL));
+        gl_FragColor = vec4(c * s * s * vA * .3 * k, 1.); }` });
+  const P = new THREE.Points(g, m); P.frustumCulled = false; const grp = new THREE.Group(); grp.add(P);
+  const sorted = pts.map((p, i) => [ord[i], p]).sort((a, b) => a[0] - b[0]); const Ls = [];
+  for (let i = 0; i < lights; i++) { const L = new THREE.PointLight('#ff8a3a', 0, dist, 1.6); grp.add(L); Ls.push(L); }
+  let K = 1, U = 0;
+  grp.userData.set = u => { U = u; m.uniforms.u.value = u; const lit = sorted.filter(s => s[0] < u); grp.visible = lit.length > 0 && K > .001;
+    Ls.forEach((L, i) => { if (!lit.length) { L.visible = false; return; } const s = lit[Math.min(lit.length - 1, Math.floor((i + .5) / Ls.length * lit.length))][1]; L.visible = true; L.position.set(s[0], s[1] + h * .5, s[2]); L.userData.w = Math.min(1, lit.length / Math.max(1, sorted.length / Ls.length)); }); };
+  grp.userData.k = v => { K = clamp(v); m.uniforms.k.value = K; grp.visible = K > .001 && U > 0; };
+  grp.userData.update = t => { m.uniforms.time.value = t; Ls.forEach((L, i) => { L.intensity = light * K * (L.userData.w || 0) * (.8 + .14 * Math.sin(t * 13 + i * 2.1) + .06 * Math.sin(t * 31 + i)); }); };
+  grp.userData.set(0); return grp;
+}
+// campCrescent: a caravan's camp of n round pavilion tents pitched on a horseshoe arc (radius r, span arc) opening towards +z, the largest tent in the middle of the back (a = 0);
+// one InstancedMesh. grow(u) raises the tents from the middle outward, glow(v) warm light inside (night), burn(u) chars them in burnOrder with a fireLine (fire) on them,
+// update(t). userData: pts (tent centres), trenchPts (points along a trench ~6 m behind the arc), main (centre of the main tent), anchors.
+export function campCrescent({ n = 60, r = 44, arc = Math.PI * 1.3, seed = 97, tr = 1.3, mainR = 2.6 } = {}) {
+  const g = new THREE.Group(), q = rng(seed), geo = pavilionGeo(1, .62, .7);
+  const m = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .95, side: THREE.DoubleSide, emissive: '#ff9a48', emissiveIntensity: 0 });
+  const im = new THREE.InstancedMesh(geo, m, n); g.add(im); const T = [], cols = ['#ece0c4', '#e2d2b0', '#d6c49c', '#efe6d0', '#3c2e22'];
+  for (let i = 0; i < n; i++) { const a = -arc / 2 + arc * i / (n - 1), main = i === Math.floor(n / 2); const rr = main ? mainR : tr * (.9 + q() * .25);
+    const p = [Math.sin(a) * r, 0, -Math.cos(a) * r]; const c = new THREE.Color(main ? '#f4ecd6' : cols[q() < .18 ? 4 : Math.floor(q() * 4)]);
+    T.push({ p, a, rr, h: main ? 1.5 : 1, c, grow: Math.abs(a) / (arc / 2), burn: main ? .55 : .04 + q() * .86, main }); }
+  const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), S = new THREE.Vector3(), V = new THREE.Vector3(), CH = new THREE.Color('#17100b'), C = new THREE.Color();
+  let G = 1, B = 0;
+  const apply = () => T.forEach((o, i) => { const gv = easeOut(clamp((G * 1.15 - o.grow) / .15)); const bv = clamp((B - o.burn) / .12);
+    S.set(o.rr, Math.max(.001, gv * o.h * o.rr * (1 - .35 * bv)), o.rr); Q.setFromAxisAngle(V.set(0, 1, 0), -o.a); M4.compose(V.set(...o.p), Q, S); im.setMatrixAt(i, M4);
+    C.copy(o.c).lerp(CH, bv * .92); im.setColorAt(i, C); });
+  g.userData.grow = u => { G = u; apply(); im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; };
+  g.userData.glow = v => { m.emissiveIntensity = .3 * clamp(v); };
+  const fl = fireLine({ pts: T.map(o => [o.p[0], .3, o.p[2]]), order: T.map(o => o.burn), spread: tr * .8, h: 4.2, per: 120, size: 22, seed: seed + 3, lights: 3, light: 80, dist: 50 }); g.add(fl);
+  g.userData.burn = u => { B = u; apply(); im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; fl.userData.set(u * 1.05); };
+  g.userData.fire = fl;
+  const N = 40; g.userData.trenchPts = []; for (let i = 0; i < N; i++) { const a = -arc / 2 * .96 + arc * .96 * i / (N - 1); g.userData.trenchPts.push([Math.sin(a) * (r + 6), 0, -Math.cos(a) * (r + 6)]); }
+  g.userData.pts = T.map(o => o.p); g.userData.main = T.find(o => o.main).p; g.userData.n = n; g.userData.r = r; g.userData.arc = arc;
+  g.userData.grow(1); g.userData.burn(0); return g;
+}
+// curved trench along a list of points (dug earth line with spoil mounds on both sides); fireLine-ready (use the same points). Origin = points' space.
+export function curvedTrench({ pts = [[0, 0, 0], [10, 0, 0]], w = 2.4, seed = 97 } = {}) {
+  const g = new THREE.Group(), q = rng(seed), dark = new THREE.MeshStandardMaterial({ color: '#2e2216', roughness: 1 }), em = new THREE.MeshStandardMaterial({ color: '#9a7a52', roughness: 1 });
+  const curve = new THREE.CatmullRomCurve3(pts.map(p => new THREE.Vector3(p[0], .04, p[2]))); const N = pts.length * 3, pos = [], idx = [];
+  for (let i = 0; i <= N; i++) { const u = i / N, P = curve.getPointAt(u), Tg = curve.getTangentAt(u), Nn = new THREE.Vector3(-Tg.z, 0, Tg.x).normalize(); pos.push(P.x + Nn.x * w / 2, .04, P.z + Nn.z * w / 2, P.x - Nn.x * w / 2, .04, P.z - Nn.z * w / 2); if (i) { const b = i * 2; idx.push(b - 2, b - 1, b, b - 1, b + 1, b); } }
+  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); sg.setIndex(idx); sg.computeVertexNormals(); g.add(new THREE.Mesh(sg, dark));
+  const n = N * 4, im = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), em, n), M = new THREE.Matrix4();
+  for (let i = 0; i < n; i++) { const u = q(), P = curve.getPointAt(u), Tg = curve.getTangentAt(u), Nn = new THREE.Vector3(-Tg.z, 0, Tg.x).normalize(), s = q() < .5 ? -1 : 1, d = w / 2 + .5 + q() * 1.1, sc = .45 + q() * .8;
+    M.compose(new THREE.Vector3(P.x + Nn.x * s * d, 0, P.z + Nn.z * s * d), new THREE.Quaternion(), new THREE.Vector3(sc * 1.3, sc * .45, sc)); im.setMatrixAt(i, M); }
+  g.add(im); return g;
+}
+// stone tent canvas: cream stripes with a tile-blue valance; used by mukhayyam's pleated roof
+function canvasStripeTex(rep = 16) { return canvasTex(256, 256, (c, W, H) => { c.fillStyle = '#e9dcc0'; c.fillRect(0, 0, W, H); for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? '#d9c8a4' : '#efe4cc'; c.fillRect(i * W / 8, 0, W / 8, H); }
+  c.fillStyle = 'rgba(120,90,50,.18)'; for (let i = 0; i < 8; i++) c.fillRect(i * W / 8 + W / 8 - 3, 0, 3, H); }, { repeat: [rep, 1] }); }
+function pleatedCone(r, h, seg = 64, pleats = 16, amp = .035) { const geo = new THREE.ConeGeometry(r, h, seg, 6, true); const p = geo.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const a = Math.atan2(v.z, v.x), f = (h / 2 - v.y) / h, rr = Math.hypot(v.x, v.z); if (rr < 1e-4) continue; const k = 1 + amp * Math.cos(a * pleats) * f - .06 * Math.sin(f * Math.PI) ; p.setXYZ(i, v.x * k, v.y, v.z * k); }
+  geo.computeVertexNormals(); return geo; }
+// mukhayyam: ORIGINAL model of today's campsite building at Karbala as the sources describe it (never copied from a photo): a walled enclosure (half-size C) with arcaded walls and
+// a tiled gate iwan on +z, eleven small blue-green domes along the walls, and in the middle a round hall "like a big tent": a brick drum with a tiled skirt under a pleated stone-canvas
+// tent roof with a scalloped valance and a gold finial, flanked at the front by two pavilions with large blue-green domes. glow(v) lights the gate, the hall door and the court (dusk/night).
+// userData: anchors {top, gate, hall, center}, C.
+export function mukhayyam({ C = 23, hallR = 11.3, seed = 97 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold(), brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c9a57a', mortar: '#8f7050', repeat: [6, 2] }), color: '#f0dcc0', roughness: .9 });
+  const skirt = MAT.tile({ base: '#16607e', line: '#f2ead2', accent: '#d8b04a', repeat: [10, 1] }), bg = new THREE.MeshStandardMaterial({ color: '#2a9a8e', roughness: .3, metalness: .2, emissive: '#0a3a36', emissiveIntensity: .25 });
+  const drumT = MAT.tile({ base: '#13597a', line: '#f2ead2', accent: '#e0b850', repeat: [10, 1] });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(C * 2, C * 2), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#d2c2a0', line: '#a08a66', accent: '#5a8a7a', repeat: [10, 10] }), roughness: .6 })); fl.rotation.x = -Math.PI / 2; fl.position.y = .03; g.add(fl);
+  const wallH = 7; [[0, -C, 0], [-C, 0, Math.PI / 2], [C, 0, -Math.PI / 2]].forEach(([x, z, ry]) => { const a = arcade({ n: 5, w: C * 2 / 5, h: wallH, aw: 5, ah: 5, depth: 1.4, mat: brick, trim: skirt }); a.position.set(x, 0, z); a.rotation.y = ry; g.add(a); });
+  [-1, 1].forEach(s => { const a = arcade({ n: 2, w: (C - 7) / 2, h: wallH, aw: 4, ah: 5, depth: 1.4, mat: brick, trim: skirt }); a.position.set(s * (7 + (C - 7) / 2), 0, C); a.rotation.y = Math.PI; g.add(a); });
+  const iw = archWall({ w: 14, h: 13, aw: 7, ah: 9.5, depth: 2.2, mat: MAT.tile({ base: '#1d5f8e', line: '#f4ecd2', accent: '#e8c050', repeat: [3, 4] }), trim: gold }); iw.position.set(0, 0, C); g.add(iw);
+  const gateM = new THREE.MeshStandardMaterial({ color: '#1a1208', emissive: '#ffc070', emissiveIntensity: .15 }); const gp = new THREE.Mesh(new THREE.PlaneGeometry(7, 9.5), gateM); gp.position.set(0, 4.75, C - 1.2); g.add(gp);
+  const small = []; const sd = () => dome({ r: 1.5, h: 2.3, drumH: 1.1, onion: 1.05, mat: bg, drumMat: drumT, ribs: 0, windows: 0 });
+  [[-C, -C], [C, -C], [-C, C], [C, C], [-C * .4, -C], [C * .4, -C], [-C, -C * .2], [C, -C * .2], [-C, C * .5], [C, C * .5]].forEach(([x, z]) => { const d = sd(); d.position.set(x, wallH, z); g.add(d); small.push(d); });
+  const dg = sd(); dg.scale.setScalar(1.3); dg.position.set(0, 13, C); g.add(dg); small.push(dg);
+  const hall = new THREE.Mesh(new THREE.CylinderGeometry(hallR, hallR, 6.5, 32, 1, true), brick); hall.position.y = 3.25; g.add(hall);
+  const sk = new THREE.Mesh(new THREE.CylinderGeometry(hallR + .08, hallR + .08, 1.4, 32, 1, true), skirt); sk.position.y = .7; g.add(sk);
+  const roofM = new THREE.MeshStandardMaterial({ map: canvasStripeTex(18), color: '#d6c6a4', roughness: .85, side: THREE.DoubleSide });
+  const roof = new THREE.Mesh(pleatedCone(hallR * 1.16, 10.5, 72, 18, .05), roofM); roof.position.y = 6.5 + 5.25 - .2; g.add(roof);
+  const val = new THREE.Mesh(new THREE.CylinderGeometry(hallR * 1.13, hallR * 1.13, 1.1, 72, 1, true), MAT.tile({ base: '#1f7a72', line: '#f2e2b0', accent: '#d8b04a', repeat: [36, 1] })); val.position.y = 6.2; g.add(val);
+  const fin = new THREE.Group(); [[.5, 0], [.35, .55], [.22, 1]].forEach(([s, dy]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(s, 14, 10), gold); b.position.y = dy; fin.add(b); }); const rod = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, 2, 6), gold); rod.position.y = 1.8; fin.add(rod); fin.position.y = 6.5 + 10.3; g.add(fin);
+  const door = archWall({ w: 6, h: 7.2, aw: 3.4, ah: 5.4, depth: 1.2, mat: MAT.tile({ base: '#1d5f8e', line: '#f4ecd2', accent: '#e8c050', repeat: [2, 3] }), trim: gold }); door.position.set(0, 0, hallR + .2); g.add(door);
+  const dM = new THREE.MeshStandardMaterial({ color: '#1a1208', emissive: '#ffc878', emissiveIntensity: .2 }); const dp = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 5.4), dM); dp.position.set(0, 2.7, hallR - .3); g.add(dp);
+  const big = []; [-1, 1].forEach(s => { const pv = new THREE.Group(); pv.position.set(s * 15.5, 0, 9); const b = new THREE.Mesh(new THREE.BoxGeometry(7, 7.5, 7), brick); b.position.y = 3.75; pv.add(b);
+    const bs = new THREE.Mesh(new THREE.BoxGeometry(7.1, 1.3, 7.1), skirt); bs.position.y = .65; pv.add(bs); const bd = dome({ r: 3.2, h: 4.8, drumH: 2.2, onion: 1.08, mat: bg, drumMat: drumT, ribs: 12, windows: 8 }); bd.position.y = 7.5; pv.add(bd); g.add(pv); big.push(pv); });
+  const L = new THREE.PointLight('#ffc070', 0, 60, 1.5); L.position.set(0, 8, C * .55); g.add(L);
+  const A = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+  g.userData = { C, hallR, anchors: { top: A(0, 18.5, 0), gate: A(0, 14, C), hall: A(0, 6, hallR), center: A(0, 2, 0) }, small, big,
+    glow: v => { gateM.emissiveIntensity = .15 + 1.1 * v; dM.emissiveIntensity = .2 + 1.3 * v; L.intensity = 60 * v; } };
+  return g;
+}
+// mukhayyamNave: ORIGINAL interior of the tent-like hall: a long nave (along z, entrance at +z, qibla wall with a mihrab niche at -z), each side a row of n brick arches
+// "like a palanquin" (pointed arch + a small domed canopy above it, a niche behind), a striped stone-canvas barrel ceiling, marble floor. lit(c) lights c of 2n niches one by one
+// (alternating left/right from the qibla end towards the entrance), ghost(u) fills the lit niches with glowing litters (light only, never a person), mihrab(v), update(t).
+// userData: anchors {end, mid, door}, niches [{x, z, side}], count.
+export function mukhayyamNave({ n = 8, L = 40, Wd = 10, h = 7.6, seed = 97 } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold(), brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c09a6c', mortar: '#8a6a48', repeat: [3, 3] }), color: '#f2dcc0', roughness: .9 });
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(Wd + 4, L), new THREE.MeshStandardMaterial({ map: tileTex({ base: '#c9bea6', line: '#9c8f76', accent: '#3f7a70', repeat: [5, 16] }), roughness: .55, metalness: .05 })); fl.rotation.x = -Math.PI / 2; g.add(fl);
+  const sp = (L - 8) / n, niches = [], NI = [];
+  [-1, 1].forEach(side => { for (let i = 0; i < n; i++) { const z = L / 2 - 4 - sp * (i + .5), x = side * Wd / 2;
+    const w = archWall({ w: sp, h: h - .3, aw: sp * .66, ah: 5.0, depth: .4, mat: brick }); w.position.set(x, 0, z); w.rotation.y = side * Math.PI / 2; g.add(w);
+    const can = new THREE.Mesh(new THREE.SphereGeometry(sp * .3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), MAT.tile({ base: '#1f7a72', line: '#f2e2b0', accent: '#d8b04a', repeat: [4, 1] })); can.scale.set(1, 1.25, .5); can.position.set(x - side * .45, 5.45, z); g.add(can);
+    const cf = new THREE.Mesh(new THREE.SphereGeometry(.12, 10, 8), gold); cf.position.set(x - side * .45, 5.45 + sp * .37, z); g.add(cf);
+    const back = new THREE.Mesh(new THREE.PlaneGeometry(sp * .8, 5.2), new THREE.MeshStandardMaterial({ color: '#1c140c', emissive: '#ffbe6a', emissiveIntensity: 0, roughness: 1 })); back.position.set(x + side * 1.9, 2.6, z); back.rotation.y = -side * Math.PI / 2; g.add(back);
+    const sideA = new THREE.Mesh(new THREE.BoxGeometry(1.9, 5.4, .15), brick); [-1, 1].forEach(e => { const s2 = sideA.clone(); s2.position.set(x + side * .95, 2.7, z + e * sp * .36); g.add(s2); }); const nt = new THREE.Mesh(new THREE.BoxGeometry(1.9, .15, sp * .74), brick); nt.position.set(x + side * .95, 5.3, z); g.add(nt);
+    const hg = new THREE.Group(); hg.position.set(x + side * 1.15, .55, z); hg.scale.setScalar(.85); const gm = new THREE.MeshBasicMaterial({ color: '#ffd89a', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
+    const pl = new THREE.Mesh(new THREE.BoxGeometry(1.0, .5, 1.3), brick); pl.position.y = -.3; hg.add(pl);
+    const wl = new THREE.Mesh(new THREE.BoxGeometry(.8, .9, 1.05), gm); wl.position.y = .45; hg.add(wl); const rf = new THREE.Mesh(new THREE.SphereGeometry(.55, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), gm); rf.scale.set(.8, .8, 1); rf.position.y = .9; hg.add(rf);
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,214,150'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); halo.scale.set(3.4, 3.4, 1); halo.position.y = .9; hg.add(halo); g.add(hg);
+    const mouth = new THREE.Sprite(new THREE.SpriteMaterial({ map: softTex('255,206,130'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); mouth.scale.set(sp * .9, 5.6, 1); mouth.position.set(x - side * .3, 2.7, z); g.add(mouth);
+    niches.push({ x, z, side, i }); NI.push({ back, gm, halo, mouth, side, i }); } });
+  const order = []; for (let i = n - 1; i >= 0; i--) { order.push(NI.find(o => o.side === -1 && o.i === i)); order.push(NI.find(o => o.side === 1 && o.i === i)); }
+  const ceilM = new THREE.MeshStandardMaterial({ map: canvasStripeTex(10), roughness: .85, side: THREE.DoubleSide }); const rise = 2.2, hw = Wd / 2 + .6, hyp = Math.hypot(hw, rise);
+  [-1, 1].forEach(sd => { const pl = new THREE.Mesh(new THREE.PlaneGeometry(hyp, L), ceilM); pl.rotation.x = Math.PI / 2; pl.rotation.y = -sd * Math.atan2(rise, hw); pl.position.set(sd * hw / 2, h + rise / 2 - .3, 0); g.add(pl); });
+  const ridge = new THREE.Mesh(new THREE.CylinderGeometry(.12, .12, L, 8), gold); ridge.rotation.x = Math.PI / 2; ridge.position.y = h + rise - .3; g.add(ridge);
+  for (let i = 0; i < 5; i++) { const lt = lantern({ intensity: 0, dist: 1, size: .2, seed: 97 + i }); lt.children.filter(c => c.isPointLight).forEach(c => lt.remove(c)); lt.position.set(0, h + rise - 1.6, L / 2 - 6 - i * (L - 12) / 4); g.add(lt); }
+  const val = new THREE.Mesh(new THREE.BoxGeometry(.3, .9, L), MAT.tile({ base: '#1f7a72', line: '#f2e2b0', accent: '#d8b04a', repeat: [20, 1] })); [-1, 1].forEach(s => { const v = val.clone(); v.position.set(s * (Wd / 2 - .2), h - .6, 0); g.add(v); });
+  const endW = archWall({ w: Wd + 3, h: h + 2, aw: 3.6, ah: 5.6, depth: 1, mat: brick, trim: MAT.tile({ base: '#16607e', line: '#f2ead2', accent: '#d8b04a', repeat: [6, 1] }) }); endW.position.set(0, 0, -L / 2); g.add(endW);
+  const mM = new THREE.MeshStandardMaterial({ color: '#1a1a10', emissive: '#d8f0c8', emissiveIntensity: .1 }); const mih = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 5.6), mM); mih.position.set(0, 2.8, -L / 2 - .4); g.add(mih);
+  const doorW = archWall({ w: Wd + 3, h: h + 2, aw: 5, ah: 6.6, depth: 1, mat: brick }); doorW.position.set(0, 0, L / 2); g.add(doorW);
+  const L1 = new THREE.PointLight('#ffc888', 0, 30, 1.4), L2 = L1.clone(); L1.position.set(0, 5.5, L / 4); L2.position.set(0, 5.5, -L / 4); g.add(L1, L2);
+  const A = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; }; let C = 0, U = 0, TT = 0;
+  const paint = t => order.forEach((o, k) => { const lv = clamp(C - k), gv = clamp(U * order.length - k) * lv; const fl = .92 + .08 * Math.sin(t * 2.2 + k);
+    o.back.material.emissiveIntensity = (.1 + 1.1 * lv) * fl; o.gm.opacity = .55 * gv * fl; o.halo.material.opacity = (.18 * lv + .35 * gv) * fl; o.mouth.material.opacity = (.42 * lv + .12 * gv) * fl; });
+  g.userData = { anchors: { end: A(0, 2.5, -L / 2), mid: A(0, 2.5, 0), door: A(0, 3, L / 2) }, niches, count: order.length, L, Wd, h,
+    lit: c => { C = c; L1.intensity = L2.intensity = 6 + 14 * clamp(c / order.length); paint(TT); }, ghost: u => { U = u; paint(TT); }, mihrab: v => { mM.emissiveIntensity = .1 + .9 * v; }, update: t => { TT = t; paint(t); } };
+  g.userData.lit(0); return g;
+}
