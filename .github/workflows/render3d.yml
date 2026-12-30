@@ -1,37 +1,16 @@
-name: Susuman 3D render
+name: Susuman 3D collect
 on:
   push:
     branches: [susuman-3d]
-permissions:
-  contents: write
-concurrency: { group: susuman-3d, cancel-in-progress: true }
+permissions: { contents: write, actions: read }
 jobs:
-  render:
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        c: ["s1 0:18","s1 18:36","s1 36:54","s1 54:81","s1 81:108","s2 0:36","s2 36:58","s2 58:84","s2 84:110","s3 0:28","s3 28:55","s3 55:82","s4 0:40","s4 40:80","s5 0:32","s5 32:64","s5 64:94","s6 0:43","s6 43:86","s6 86:130","s6 130:173"]
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.13' }
-      - run: |
-          sudo apt-get update -q && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 libegl1 >/dev/null
-          pip install -q bpy==5.3.1 scikit-image scipy
-      - run: W=1920 SPP=20 python shots.py ${{ matrix.c }} out 2>&1 | grep -E "OK|Error|line"
-      - id: n
-        run: echo "n=$(echo '${{ matrix.c }}' | tr ' :' '__')" >> $GITHUB_OUTPUT
-      - uses: actions/upload-artifact@v4
-        with: { name: "f_${{ steps.n.outputs.n }}", path: out }
   join:
-    needs: render
-    if: always()
     runs-on: ubuntu-latest
     steps:
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
       - uses: actions/download-artifact@v4
-        with: { path: fr, merge-multiple: true }
+        with: { path: fr, merge-multiple: true, run-id: 52764412171, github-token: "${{ secrets.GITHUB_TOKEN }}" }
       - run: |
-          mkdir o; ls fr | wc -l; for s in s1 s2 s3 s4 s5 s6; do (cd fr; ls ${s}_*.jpg | sed "s/.*/file '&'/" > $s.txt); ffmpeg -v error -r 24 -f concat -safe 0 -i fr/$s.txt -c:v libx264 -crf 12 -preset medium -pix_fmt yuv420p o/$s.mp4 || true; done
-          ls fr/*.jpg > o/list.txt; cd o; git init -q -b susuman-3d-out; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm "3D render"
+          mkdir o; for s in s1 s2 s3 s4 s5 s6; do (cd fr; ls ${s}_*.jpg | sed "s/.*/file '&'/" > $s.txt); ffmpeg -v error -r 24 -f concat -safe 0 -i fr/$s.txt -c:v libx264 -crf 12 -preset medium -pix_fmt yuv420p o/$s.mp4; done
+          cd o; git init -q -b susuman-3d-out; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm "3D render"
           git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-out
