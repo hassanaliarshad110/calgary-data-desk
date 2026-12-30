@@ -114,6 +114,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
 - [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
 - [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2027-01-01 11:00, Metricool 494805332) · Facebook: [reel](https://facebook.com/reel/1557304503164707) · Instagram: [reel](https://www.instagram.com/reel/DhjXvCYhEys/)
+- [ ] 2026-12-30 · Do Calgary's Bankers Hall Towers Look Like Cowboy Hats? · (scheduled, not published yet: Facebook Reel 2026-12-30 18:30, Metricool 495200761; Instagram Reel + YouTube Short 2026-12-30 18:30, Metricool 495200790)
 
 ## Calgary News Explained
 

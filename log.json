@@ -21697,5 +21697,66 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Do Calgary's Bankers Hall Towers Look Like Cowboy Hats? (these Calgary towers are wearing cowboy hats)",
+  "topic_used": "Bankers Hall (downtown Calgary): the angled crowns of the twin towers resemble a pair of cowboy hats from a distance (Skyrise; Wikipedia says intended); a white cowboy hat is on Calgary's flag; West top gold, East top silver (Wikipedia); gold and silver associated with banking (Everyday Tourist); twin towers of equal height.",
+  "changed_from_calendar": "Open pick ('Why does it look like that?'): chose Bankers Hall's cowboy-hat crowns; passes 7b (twist, one-sentence hook, no repeat in log/calendar, not a Dec 24-Jan 6 place) and the 0d Facebook topic test.",
+  "central_figure": null,
+  "sources": [
+   "https://calgary.skyrisecities.com/news/2016/08/architrivia-cowboy-hat-crowns",
+   "https://en.wikipedia.org/wiki/Bankers_Hall",
+   "https://everydaytourist.ca/city-planning-101/2019/2/25/calgary-buildings-designed-by-calgariansnbsp"
+  ],
+  "length_s": 20.1,
+  "video_path": "studio-videos/2026-12-30-PM/bankers-hall-cowboy-hats.mp4",
+  "thumbnail": "studio-videos/2026-12-30-PM/bankers-hall-cowboy-hats-thumb.jpg",
+  "identity": "data-explainer lead + civic real map + storyteller drawn plate",
+  "link": "https://calgaryinsight.ca/visit/downtown/ (HTTP 200 checked this run)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 7,
+   "verdict": "APPROVED"
+  },
+  "narration": {
+   "lines": 5,
+   "mean_acc": 1.0,
+   "check": [],
+   "pauses_closed": [
+    2
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": "all 2 (no 0)",
+   "loudness_lufs": -14.6
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 495200761,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6100140766578915849",
+    "providers": [
+     "facebook"
+    ],
+    "publish_at": "2026-12-30T18:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 495200790,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4063544846926825527",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "publish_at": "2026-12-30T18:30 America/Edmonton",
+    "status": "scheduled"
+   }
+  ]
  }
 ]
