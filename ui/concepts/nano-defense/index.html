@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Nano Defense · Unofficial design concept</title>
+<meta name="description" content="Unofficial design concept for Nano Defense, a paint protection studio in NE Calgary. Made by Hassan Ali, Calgary Insight. Not the official website.">
+<meta property="og:title" content="Nano Defense · Unofficial design concept">
+<meta property="og:description" content="A concept website for Nano Defense in NE Calgary. Not the official site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181818'/%3E%3Cpath d='M16 5l9 3.5v7c0 5.5-3.8 9.6-9 11.5-5.2-1.9-9-6-9-11.5v-7z' fill='none' stroke='%23E5262E' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='15.5' r='2.6' fill='%23E5262E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000000; --bg-2:#181818; --bg-3:#1F1F1F; --bg-4:#272727; --bg-5:#313131;
+  --text:#FFFFFF; --muted:#A3A3A3; --dim:#6E6E6E; --line:#313131;
+  --red:#E5262E; --red-2:#FF4A51; --red-soft:rgba(229,38,46,0.14);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:Geist,system-ui,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg{display:block;flex:none}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.mono{font-family:"Geist Mono",monospace}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.03em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.02em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.01em}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.red{color:var(--red-2)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--red);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:16px}
+:focus-visible{outline:2px solid var(--red-2);outline-offset:3px;border-radius:8px}
+
+/* concept banner */
+.concept{background:#131209;border:1px solid #272727;color:#fff;text-align:center;padding:8px 16px;position:sticky;top:0;z-index:60}
+.concept p{font-size:12px;line-height:16px;font-weight:500}
+.concept b{color:var(--red-2);font-weight:600}
+
+/* nav */
+.navbar{position:sticky;top:34px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(24,24,24,0.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.08)}
+.brand{display:flex;align-items:center;gap:8px}
+.brand .word{font-size:16px;line-height:24px;font-weight:600;letter-spacing:0.02em}
+.brand .word span{color:var(--red-2)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 12px;border-radius:8px;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.links a:hover{color:#fff;background:var(--bg-4)}
+.links a.active{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:8px;border:1px solid transparent;cursor:pointer;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);white-space:nowrap}
+.btn:active{transform:scale(0.98)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-2);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--bg-5);color:#fff;background:var(--bg-2)}
+.btn-ghost:hover{border-color:#5a5a5a;transform:translateY(-2px)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;background:var(--bg-4);border:0;color:#fff;cursor:pointer;position:relative}
+.menu-btn i{position:absolute;left:12px;right:12px;height:2px;background:#fff;border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn i:nth-child(1){top:14px}.menu-btn i:nth-child(2){top:19px}.menu-btn i:nth-child(3){top:24px}
+.menu-open .menu-btn i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn i:nth-child(2){opacity:0}
+.menu-open .menu-btn i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(0,0,0,0.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:144px 24px 40px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{font-size:30px;line-height:36px;font-weight:600;padding:8px 0;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+.panel .btn{margin-top:24px;font-size:16px;line-height:24px}
+
+/* hero */
+.hero{padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 8px;border-radius:9999px;background:var(--bg-2);border:1px solid var(--line);color:var(--muted)}
+.eyebrow .dot{width:8px;height:8px;border-radius:9999px;background:var(--red)}
+.hero h1{max-width:680px;margin-top:24px;background:linear-gradient(90deg,#FFFFFF,#9B9B9B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--muted);font-size:18px;line-height:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:40px;color:var(--muted)}
+.proof span{display:inline-flex;align-items:center;gap:8px}
+.proof svg{color:var(--red-2)}
+
+/* coverage card */
+.card{background:var(--bg-2);border:1px solid var(--line);border-radius:24px}
+.cover{padding:24px}
+.cover-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px;border-radius:12px;background:var(--bg);border:1px solid var(--line);margin-top:24px}
+.tab{border:0;background:transparent;color:var(--muted);padding:8px 4px;border-radius:8px;cursor:pointer;font-family:inherit;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.tab:hover{color:#fff}
+.tab[aria-selected="true"]{background:var(--bg-4);color:#fff}
+.car-stage{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-top:24px}
+.car-stage svg .z{fill:#272727;stroke:#4a4a4a;stroke-width:1.5;transition:fill .5s var(--ease),stroke .5s var(--ease)}
+.car-stage svg .z.on{fill:rgba(229,38,46,0.55);stroke:#FF4A51}
+.car-stage svg .glass{fill:#131313;stroke:#3a3a3a;stroke-width:1.5}
+.zone-list{list-style:none;display:grid;gap:8px}
+.zone-list li{display:flex;align-items:center;gap:8px;color:var(--dim);transition:color .3s var(--ease)}
+.zone-list li i{width:8px;height:8px;border-radius:9999px;background:var(--bg-5);transition:background-color .3s var(--ease)}
+.zone-list li.on{color:#fff}
+.zone-list li.on i{background:var(--red)}
+.price-line{display:flex;align-items:baseline;justify-content:space-between;margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.price-big{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.02em}
+
+/* sections */
+section{scroll-margin-top:112px}
+.sec{padding:96px 0}
+.sec-head{max-width:680px}
+.sec-head p{margin-top:16px}
+.k{color:var(--red-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px}
+.svc{padding:32px;display:flex;flex-direction:column;gap:16px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.svc:hover{transform:translateY(-4px);border-color:#4a4a4a}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--red-soft);color:var(--red-2);display:grid;place-items:center}
+.svc ul{list-style:none;display:grid;gap:8px;color:var(--muted)}
+.svc ul li{display:flex;gap:8px}
+.svc ul li::before{content:"";width:4px;height:4px;border-radius:9999px;background:var(--red);margin-top:8px;flex:none}
+.svc .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid var(--line)}
+.tag{display:inline-flex;padding:4px 8px;border-radius:9999px;background:var(--bg-4);color:var(--muted)}
+
+/* price table */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.tier{padding:32px;display:flex;flex-direction:column;gap:16px}
+.tier.pick{border-color:var(--red)}
+.tier .amt{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.03em}
+.tier .amt small{font-size:14px;line-height:20px;font-weight:500;color:var(--muted);letter-spacing:0}
+.subnote{margin-top:24px;color:var(--dim)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;counter-reset:s}
+.step{padding:32px}
+.step .n{font-family:"Geist Mono",monospace;color:var(--red-2);font-size:14px;line-height:20px;font-weight:500}
+.step h3{margin-top:24px}
+.step p{margin-top:8px}
+
+/* tagline */
+.tagline{padding:96px 0}
+.tagline p{max-width:880px;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em}
+.tagline .w{color:rgba(255,255,255,0.28);transition:color .6s var(--ease)}
+.tagline .w.lit{color:#fff}
+.tagline .w.lit.r{color:var(--red-2)}
+
+/* reviews */
+.quote{padding:32px;display:flex;flex-direction:column;gap:24px}
+.quote blockquote{font-size:20px;line-height:28px;font-weight:500}
+.quote .who{display:flex;align-items:center;gap:12px}
+.av{width:40px;height:40px;border-radius:9999px;background:var(--bg-4);display:grid;place-items:center;font-weight:600;font-size:14px;line-height:20px}
+
+/* faq */
+.faq{margin-top:48px;display:grid;gap:8px;max-width:880px}
+.faq details{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:0 24px;transition:border-color .3s var(--ease)}
+.faq details[open]{border-color:#4a4a4a}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{transition:transform .5s var(--ease);color:var(--muted)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq dd{padding:0 0 24px;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr 0.9fr;gap:16px;margin-top:48px}
+.visit .card{padding:32px}
+.contact-list{list-style:none;display:grid;gap:16px;margin-top:24px}
+.contact-list a,.contact-list div{display:flex;gap:16px;align-items:flex-start;padding:16px;border-radius:16px;background:var(--bg);border:1px solid var(--line);transition:border-color .3s var(--ease),transform .5s var(--ease)}
+.contact-list a:hover{border-color:#5a5a5a;transform:translateY(-2px)}
+.map{position:relative;overflow:hidden;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end}
+.map svg.grid{position:absolute;inset:0;width:100%;height:100%}
+.map .pin-card{position:relative;background:rgba(24,24,24,0.86);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:16px}
+
+/* final cta */
+.final{padding:96px 0}
+.final .card{padding:64px 48px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.final h2{max-width:680px}
+.final p{max-width:560px;margin-top:16px}
+
+footer{padding:48px 0;border-top:1px solid var(--line)}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;color:var(--dim)}
+.foot-grid a{text-decoration:underline;text-underline-offset:3px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{transform:none;transition:opacity .4s linear}
+  .panel a{transform:none}
+  .tagline .w{transition:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.tiers,.steps{grid-template-columns:1fr 1fr}
+  .visit{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .links,.nav .btn-call{display:none}
+  .menu-btn{display:block}
+  .nav{gap:16px;width:100%;justify-content:space-between}
+}
+@media (max-width:640px){
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .tagline p{font-size:30px;line-height:36px}
+  .hero{padding:48px 0 64px}
+  .hero .sub{font-size:16px;line-height:24px}
+  .sec,.tagline,.final{padding:64px 0}
+  .grid-3,.grid-2,.tiers,.steps{grid-template-columns:1fr}
+  .car-stage{grid-template-columns:1fr;justify-items:center}
+  .zone-list{grid-template-columns:1fr 1fr;width:100%}
+  .final .card{padding:48px 24px}
+  .cta-row .btn{flex:1 1 100%}
+  .concept p{font-size:12px}
+  .navbar{top:50px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note"><p><b>Unofficial design concept</b> by Hassan Ali · Calgary Insight. Not the official Nano Defense website.</p></div>
+
+<div class="navbar">
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="brand" aria-label="Nano Defense home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 4v7.5C26 21.6 21.8 26 16 28 10.2 26 6 21.6 6 15.5V8z" fill="none" stroke="#E5262E" stroke-width="2.2" stroke-linejoin="round"/><path d="M11 19V12l10 7v-7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">NANO <span>DEFENSE</span></span>
+    </a>
+    <div class="links body-5">
+      <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="btn btn-red button-sm btn-call" href="tel:+15877796669">
+      <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.2l-47.1-21.1a16 16 0 0 0-15.2 1.4 4.2 4.2 0 0 0-.4.3l-24.6 21a76 76 0 0 1-35.4-35.2l21-25a3.6 3.6 0 0 0 .3-.4 16 16 0 0 0 1.3-15.1L101 37.3a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 55.9-48.8 16 16 0 0 0-9.5-16.6z"/></svg>
+      587 779 6669
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><i></i><i></i><i></i></button>
+  </nav>
+</div>
+<div class="panel" id="panel" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#prices">Prices</a>
+  <a href="#process">Process</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#visit">Visit</a>
+  <a class="btn btn-red btn-lg button-md" href="tel:+15877796669">Call 587 779 6669</a>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="eyebrow caption-4"><span class="dot"></span>Paint protection studio · Stonegate Landing NE</span>
+      <h1 class="heading-1">Stop rock chips<br>before they start.</h1>
+      <p class="sub">XPEL paint protection film, Revivify self healing coatings, XPEL Prime window tint and ExoShield windshield film, fitted by a team of detailers who explain every step before they start.</p>
+      <div class="cta-row">
+        <a class="btn btn-red btn-lg button-md" href="tel:+15877796669">
+          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.2l-47.1-21.1a16 16 0 0 0-15.2 1.4 4.2 4.2 0 0 0-.4.3l-24.6 21a76 76 0 0 1-35.4-35.2l21-25a3.6 3.6 0 0 0 .3-.4 16 16 0 0 0 1.3-15.1L101 37.3a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 55.9-48.8 16 16 0 0 0-9.5-16.6z"/></svg>
+          Call for a quote
+        </a>
+        <a class="btn btn-ghost btn-lg button-md" href="#prices">See package prices</a>
+      </div>
+      <div class="proof caption-4">
+        <span><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v58.8c0 89.6 75.8 119.3 91 124.3a15.4 15.4 0 0 0 10 0c15.2-5 91-34.7 91-124.3V56a16 16 0 0 0-16-16zm-34.3 69.7l-56 56a8 8 0 0 1-11.4 0l-24-24a8 8 0 0 1 11.4-11.4l18.3 18.4 50.3-50.4a8 8 0 0 1 11.4 11.4z"/></svg>10 year warranty on XPEL film</span>
+        <span><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M225.9 102.8c-3.8-3.9-7.7-8-9.2-11.5s-1.4-8.7-1.5-14c-.1-9.7-.3-20.8-8-28.5s-18.8-7.9-28.5-8c-5.3-.1-10.7-.2-14-1.5s-7.6-5.4-11.5-9.2C146.3 23.5 138.4 16 128 16s-18.3 7.5-25.2 14.1c-3.9 3.8-8 7.7-11.5 9.2s-8.7 1.4-14 1.5c-9.7.1-20.8.3-28.5 8s-7.9 18.8-8 28.5c-.1 5.3-.2 10.7-1.5 14s-5.4 7.6-9.2 11.5C23.5 109.7 16 117.6 16 128s7.5 18.3 14.1 25.2c3.8 3.9 7.7 8 9.2 11.5s1.4 8.7 1.5 14c.1 9.7.3 20.8 8 28.5s18.8 7.9 28.5 8c5.3.1 10.7.2 14 1.5s7.6 5.4 11.5 9.2c6.9 6.6 14.8 14.1 25.2 14.1s18.3-7.5 25.2-14.1c3.9-3.8 8-7.7 11.5-9.2s8.7-1.4 14-1.5c9.7-.1 20.8-.3 28.5-8s7.9-18.8 8-28.5c.1-5.3.2-10.7 1.5-14s5.4-7.6 9.2-11.5c6.6-6.9 14.1-14.8 14.1-25.2s-7.5-18.3-14.1-25.2zm-52.2 6.9l-56 56a8 8 0 0 1-11.4 0l-24-24a8 8 0 0 1 11.4-11.4l18.3 18.4 50.3-50.4a8 8 0 0 1 11.4 11.4z"/></svg>IDA certified detailer</span>
+        <span><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M152 120h-16V56h8a32 32 0 0 1 32 32 8 8 0 0 0 16 0 48 48 0 0 0-48-48h-8V24a8 8 0 0 0-16 0v16h-8a48 48 0 0 0 0 96h8v64h-16a32 32 0 0 1-32-32 8 8 0 0 0-16 0 48 48 0 0 0 48 48h16v16a8 8 0 0 0 16 0v-16h16a48 48 0 0 0 0-96zm-40 0a32 32 0 0 1 0-64h8v64zm40 80h-16v-64h16a32 32 0 0 1 0 64z"/></svg>Payment plans through Financeit</span>
+      </div>
+    </div>
+
+    <div class="card cover rv" aria-label="Paint protection film coverage">
+      <div class="cover-head">
+        <div>
+          <p class="caption-3 muted">Film coverage</p>
+          <h2 class="heading-6" style="margin-top:8px">Pick a package, see what's covered</h2>
+        </div>
+        <span class="tag caption-4">XPEL</span>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Film packages">
+        <button class="tab button-sm" role="tab" aria-selected="false" data-p="standard">Standard</button>
+        <button class="tab button-sm" role="tab" aria-selected="true" data-p="deluxe">Deluxe</button>
+        <button class="tab button-sm" role="tab" aria-selected="false" data-p="ultimate">Ultimate</button>
+        <button class="tab button-sm" role="tab" aria-selected="false" data-p="custom">Custom</button>
+      </div>
+      <div class="car-stage">
+        <svg width="150" height="300" viewBox="0 0 150 300" role="img" aria-label="Top view of a car with the covered areas in red">
+          <!-- mirrors -->
+          <rect class="z" data-z="mirrors" x="4" y="102" width="18" height="12" rx="4"/>
+          <rect class="z" data-z="mirrors" x="128" y="102" width="18" height="12" rx="4"/>
+          <!-- body sides (custom) -->
+          <path class="z" data-z="sides" d="M22 96 h8 v118 h-8 a6 6 0 0 1 -2 -4 v-110 a6 6 0 0 1 2 -4z"/>
+          <path class="z" data-z="sides" d="M128 96 h-8 v118 h8 a6 6 0 0 0 2 -4 v-110 a6 6 0 0 0 -2 -4z"/>
+          <!-- front bumper -->
+          <path class="z" data-z="bumper" d="M30 22 Q75 4 120 22 L124 36 H26z"/>
+          <!-- headlights -->
+          <rect class="z" data-z="lights" x="28" y="38" width="22" height="8" rx="3"/>
+          <rect class="z" data-z="lights" x="100" y="38" width="22" height="8" rx="3"/>
+          <!-- hood: partial (front) + rest -->
+          <path class="z" data-z="hoodfront" d="M52 38 H98 L100 48 H124 V62 H26 V48 H50z"/>
+          <path class="z" data-z="hoodrest" d="M26 62 H124 V96 H26z"/>
+          <!-- windshield -->
+          <path class="glass" d="M32 98 H118 L110 122 H40z"/>
+          <!-- pillars + roof -->
+          <path class="z" data-z="roof" d="M30 98 L40 124 H110 L120 98 L122 102 L112 128 V176 L122 204 L118 206 L110 186 H40 L32 206 L28 204 L38 176 V128 L28 102z"/>
+          <!-- rear glass -->
+          <path class="glass" d="M40 188 H110 L116 206 H34z"/>
+          <!-- trunk -->
+          <path class="z" data-z="trunk" d="M30 210 H120 V252 H30z"/>
+          <!-- tail lights -->
+          <rect class="z" data-z="tail" x="30" y="254" width="22" height="8" rx="3"/>
+          <rect class="z" data-z="tail" x="98" y="254" width="22" height="8" rx="3"/>
+          <!-- rear bumper -->
+          <path class="z" data-z="rear" d="M26 264 H124 L120 278 Q75 294 30 278z"/>
+        </svg>
+        <ul class="zone-list body-6" aria-live="polite">
+          <li data-l="hoodfront"><i></i><span data-hood>Partial hood and fenders</span></li>
+          <li data-l="bumper"><i></i>Front bumper</li>
+          <li data-l="mirrors"><i></i>Mirrors</li>
+          <li data-l="lights"><i></i>Headlights and fog lights</li>
+          <li data-l="roof"><i></i>Roof and pillars</li>
+          <li data-l="sides"><i></i>Doors, rockers, side panels</li>
+          <li data-l="trunk"><i></i>Trunk and tail lights</li>
+          <li data-l="rear"><i></i>Rear bumper</li>
+        </ul>
+      </div>
+      <div class="price-line">
+        <div><p class="caption-4 muted" id="pkgName">Deluxe package</p><p class="price-big" id="pkgPrice">$749</p></div>
+        <p class="caption-4 muted" id="pkgNote" style="text-align:right">Starting price<br>before tax</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">What we do</p>
+      <h2 class="heading-2" style="margin-top:16px">Six ways to protect what you drive</h2>
+      <p class="body-3 muted">Every product is tested on Calgary cars for months before we offer it. You get a straight answer on what your vehicle needs, and what it does not.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 40H48a16 16 0 0 0-16 16v58.8c0 89.6 75.8 119.3 91 124.3a15.4 15.4 0 0 0 10 0c15.2-5 91-34.7 91-124.3V56a16 16 0 0 0-16-16zm0 74.8c0 78.4-66.4 104.6-80 109.1-13.5-4.5-80-30.6-80-109.1V56h160z"/></svg></div>
+        <h3 class="heading-6">Paint protection film</h3>
+        <p class="body-6 muted">Clear XPEL urethane film over the areas that take the hits. It stops stone chips, resists stains and yellowing, and fine scratches heal with heat.</p>
+        <ul class="body-6"><li>Computer cut patterns for a precise fit</li><li>Finish that looks like factory paint</li><li>10 year warranty</li></ul>
+        <div class="foot"><span class="caption-4 muted">From</span><span class="title-2">$649</span></div>
+      </article>
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M174 47.8a8 8 0 0 0-12 0C147.4 64.5 112 108.6 112 152a64 64 0 0 0 128 0c0-43.4-35.4-87.5-50-104.2zM176 200a48.1 48.1 0 0 1-48-48c0-31.7 23.9-66.6 48-94.9 24.1 28.3 48 63.2 48 94.9a48.1 48.1 0 0 1-48 48zM96 88c0-25.1-23.6-50.1-28-54.5a8 8 0 0 0-11.4 0C52.2 37.9 28 62.9 28 88a34 34 0 0 0 68 0z"/></svg></div>
+        <h3 class="heading-6">Self healing coating</h3>
+        <p class="body-6 muted">Revivify coatings are one thick layer that repairs light scratches and etching with heat, sheds water and keeps its gloss without wax.</p>
+        <ul class="body-6"><li>SH Lite, 3 years</li><li>SH Ultra, twice as thick, 5 years</li><li>Graphene Pro, up to 5 years</li></ul>
+        <div class="foot"><span class="caption-4 muted">From</span><span class="title-2">$1,099</span></div>
+      </article>
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 24a104 104 0 1 0 104 104A104.2 104.2 0 0 0 128 24zm0 192a88 88 0 1 1 88-88 88.1 88.1 0 0 1-88 88zm40-88a40 40 0 1 1-40-40 40 40 0 0 1 40 40z"/></svg></div>
+        <h3 class="heading-6">Windshield protection</h3>
+        <p class="body-6 muted">ExoShield is a razor thin, optically clear film that makes a windshield six times more impact resistant, without blocking driver assist cameras or sensors.</p>
+        <ul class="body-6"><li>Over 90% visible light transmission</li><li>Blocks 99.9% of UV</li><li>Hard coat resists wiper and sand scratches</li></ul>
+        <div class="foot"><span class="caption-4 muted">From</span><span class="title-2">$499</span></div>
+      </article>
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0zm72 88a64 64 0 1 1-64-64 64.1 64.1 0 0 1 64 64zm-16 0a48 48 0 1 0-48 48 48 48 0 0 0 48-48zM58.3 69.7a8 8 0 0 0 11.4-11.4l-16-16a8 8 0 0 0-11.4 11.4zm0 116.6-16 16a8 8 0 0 0 11.4 11.4l16-16a8 8 0 0 0-11.4-11.4zM192 72a8 8 0 0 0 5.7-2.3l16-16a8 8 0 0 0-11.4-11.4l-16 16A8 8 0 0 0 192 72zm5.7 114.3a8 8 0 0 0-11.4 11.4l16 16a8 8 0 0 0 11.4-11.4zM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8zm80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8zm112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16z"/></svg></div>
+        <h3 class="heading-6">Window tint</h3>
+        <p class="body-6 muted">XPEL Prime and ceramic tint keep the cabin cooler, cut glare and block over 99% of UV, backed by a lifetime transferable warranty.</p>
+        <ul class="body-6"><li>Shades of 50, 35, 20 and 5%</li><li>Ceramic option for more heat rejection</li><li>Up to 95% more privacy</li></ul>
+        <div class="foot"><span class="caption-4 muted">Price</span><span class="title-3">Quote by vehicle</span></div>
+      </article>
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208 144a15.8 15.8 0 0 1-10.5 15l-52.2 19.2L126 230.5a16 16 0 0 1-30 0l-19.3-52.3L24.5 159a16 16 0 0 1 0-30l52.2-19.2L96 57.5a16 16 0 0 1 30 0l19.3 52.3 52.2 19.2a15.8 15.8 0 0 1 10.5 15zM152 48h16v16a8 8 0 0 0 16 0V48h16a8 8 0 0 0 0-16h-16V16a8 8 0 0 0-16 0v16h-16a8 8 0 0 0 0 16zm88 32h-8v-8a8 8 0 0 0-16 0v8h-8a8 8 0 0 0 0 16h8v8a8 8 0 0 0 16 0v-8h8a8 8 0 0 0 0-16z"/></svg></div>
+        <h3 class="heading-6">Paint correction</h3>
+        <p class="body-6 muted">Machine polishing that removes swirls, holograms, light scratches, oxidation and water spots for good. We measure clear coat thickness first, so paint is never burnt.</p>
+        <ul class="body-6"><li>Several correction levels</li><li>Works on fiberglass, plastic and carbon</li><li>Defects removed permanently</li></ul>
+        <div class="foot"><span class="caption-4 muted">Price</span><span class="title-3">Quote after inspection</span></div>
+      </article>
+      <article class="card svc rv">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.7 133.7l-56 56a8 8 0 0 1-11.4 0L128 163.3l-26.3 26.4a8 8 0 0 1-11.4 0L64 163.3l-26.3 26.4a8 8 0 0 1-11.4-11.4l32-32a8 8 0 0 1 11.4 0L96 172.7l26.3-26.4a8 8 0 0 1 11.4 0l26.3 26.4 50.3-50.4a8 8 0 0 1 11.4 11.4zM232 72v24a8 8 0 0 1-16 0V80H40v16a8 8 0 0 1-16 0V72a8 8 0 0 1 8-8h16V48a8 8 0 0 1 8-8h144a8 8 0 0 1 8 8v16h16a8 8 0 0 1 8 8z"/></svg></div>
+        <h3 class="heading-6">Boat detailing</h3>
+        <p class="body-6 muted">Calgary has more boaters than people expect. We detail and protect boats so Alberta sun and lake water do less damage over the season.</p>
+        <ul class="body-6"><li>Cleaning and paint care</li><li>Protection before the season starts</li><li>Same team, same products</li></ul>
+        <div class="foot"><span class="caption-4 muted">Price</span><span class="title-3">Quote by boat</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE -->
+<section class="tagline" aria-label="Our approach">
+  <div class="wrap">
+    <p class="rv-words">We are not your regular car wash. We protect, restore, enhance and preserve the paint you paid for.</p>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="sec" id="prices" style="padding-top:48px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">Prices</p>
+      <h2 class="heading-2" style="margin-top:16px">Starting prices, published up front</h2>
+      <p class="body-3 muted">Final price depends on the vehicle. Call with the year, make and model and we will confirm it before you book.</p>
+    </div>
+    <h3 class="heading-5 rv" style="margin-top:64px">Paint protection film</h3>
+    <div class="tiers">
+      <div class="card tier rv">
+        <p class="title-2">Standard</p>
+        <p class="amt">$649<small> and up</small></p>
+        <p class="body-6 muted">The economical choice for the main impact areas.</p>
+        <ul class="body-6 muted" style="list-style:none;display:grid;gap:8px"><li>Partial hood and fenders</li><li>Front bumper</li><li>Mirrors</li></ul>
+      </div>
+      <div class="card tier rv">
+        <p class="title-2">Deluxe</p>
+        <p class="amt">$749<small> and up</small></p>
+        <p class="body-6 muted">Extended coverage for more of the front end.</p>
+        <ul class="body-6 muted" style="list-style:none;display:grid;gap:8px"><li>Partial hood and fenders</li><li>Front bumper and mirrors</li><li>Headlights and fog lights</li><li>Roof and pillars</li></ul>
+      </div>
+      <div class="card tier pick rv">
+        <p class="title-2">Ultimate <span class="tag caption-4" style="margin-left:8px">Full front</span></p>
+        <p class="amt">$1,499<small> and up</small></p>
+        <p class="body-6 muted">Premium film on the complete frontal impact area.</p>
+        <ul class="body-6 muted" style="list-style:none;display:grid;gap:8px"><li>Full hood and fenders</li><li>Front bumper and mirrors</li><li>Headlights and fog lights</li><li>Roof and pillars</li></ul>
+      </div>
+    </div>
+    <p class="subnote body-6">Custom package: the whole vehicle, or any panels you choose, such as doors, rockers, trunk, rear bumper and tail lights. Priced per vehicle.</p>
+
+    <h3 class="heading-5 rv" style="margin-top:64px">Self healing coatings</h3>
+    <div class="tiers">
+      <div class="card tier rv">
+        <p class="title-2">Revivify SH Lite</p>
+        <p class="amt">$1,099<small> and up</small></p>
+        <p class="body-6 muted">Entry level self healing coating. No wax or topper needed for up to 3 years.</p>
+      </div>
+      <div class="card tier pick rv">
+        <p class="title-2">Revivify SH Ultra</p>
+        <p class="amt">$1,499<small> and up</small></p>
+        <p class="body-6 muted">Professional grade, twice the thickness of SH Lite, lasting 5 years.</p>
+      </div>
+      <div class="card tier rv">
+        <p class="title-2">Graphene Pro</p>
+        <p class="amt">$1,599<small> and up</small></p>
+        <p class="body-6 muted">Reduced graphene oxide formula. No wax or topper needed for up to 5 years.</p>
+      </div>
+    </div>
+    <p class="subnote body-6">ExoShield windshield film starts at $499. A new windshield now often costs over $1,500, and driver assist cameras add to that.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">How it works</p>
+      <h2 class="heading-2" style="margin-top:16px">Education first, then the work</h2>
+    </div>
+    <div class="steps">
+      <div class="card step rv">
+        <p class="n">01</p>
+        <h3 class="heading-6">Tell us about the car</h3>
+        <p class="body-6 muted">Call or email with the year, make and model, and the service you are thinking about. We reply with a price range right away.</p>
+      </div>
+      <div class="card step rv">
+        <p class="n">02</p>
+        <h3 class="heading-6">Inspect and choose</h3>
+        <p class="body-6 muted">We look at the paint, measure clear coat thickness where it matters, and recommend what fits your driving and budget. No upselling.</p>
+      </div>
+      <div class="card step rv">
+        <p class="n">03</p>
+        <h3 class="heading-6">Install and aftercare</h3>
+        <p class="body-6 muted">The work is done in our Barlow Trail NE studio. When you pick up, we show you exactly how to wash and maintain it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">Customers</p>
+      <h2 class="heading-2" style="margin-top:16px">What owners say</h2>
+      <p class="body-6 muted">Quoted from testimonials published on Nano Defense's current website.</p>
+    </div>
+    <div class="grid-2">
+      <figure class="card quote rv">
+        <blockquote>"They will never oversell you on a service or product and are very honest in their work. They are very meticulous and take pride in their work; the results speak for themselves."</blockquote>
+        <figcaption class="who"><span class="av">TR</span><span><span class="title-4" style="display:block">Tim Reuscher</span><span class="caption-5 muted">2018 BMW X4 M40i</span></span></figcaption>
+      </figure>
+      <figure class="card quote rv">
+        <blockquote>"Absolutely amazing results and the best customer service hands down."</blockquote>
+        <figcaption class="who"><span class="av">MG</span><span><span class="title-4" style="display:block">Matt G</span><span class="caption-5 muted">2014 BMW M5</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">FAQ</p>
+      <h2 class="heading-2" style="margin-top:16px">Questions we hear every week</h2>
+    </div>
+    <dl class="faq">
+      <details class="rv"><summary class="title-2"><dt>Which film package do I need?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">Standard covers the spots that chip first. If you drive the Deerfoot or highway to the mountains often, Ultimate covers the full hood and fenders so there is no film edge across the hood. We will tell you honestly if the cheaper option is enough.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>What does self healing actually mean?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">Light scratches, swirls and etching in the film or Revivify coating flatten back out with heat, from the sun or warm water. Deep damage still needs repair, but daily wash marks disappear.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>How is Revivify different from a 9H ceramic coating?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">A scratched 9H coating can only be fixed by polishing and coating again, and bird droppings can etch it. Revivify repairs itself with heat and resists water spots better.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>Will windshield film interfere with my cameras?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">No. ExoShield is made to work with the cameras and sensors behind the windshield that run driver assist features, and it lets over 90% of visible light through.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>What warranty do I get?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">XPEL paint protection film carries a 10 year warranty. XPEL Prime window tint has a lifetime warranty that transfers to the next owner.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>Can I pay over time?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">Yes. Payment plans are available through Financeit, so a full front package can be spread over monthly payments. Ask when you call.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>Does film or coating help resale value?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">Original paint without chips is worth more at trade in, and a protected windshield means fewer replaced factory parts. That is the main reason owners of new vehicles protect them on day one.</dd></details>
+      <details class="rv"><summary class="title-2"><dt>Where are you, and do I need to book?</dt><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><dd class="body-3">We are at 12318 Barlow Trail NE, Unit 105A, in Stonegate Landing near the airport. Please call before you come so we can plan time for your vehicle.</dd></details>
+    </dl>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="caption-3 k">Visit</p>
+      <h2 class="heading-2" style="margin-top:16px">Studio on Barlow Trail NE</h2>
+    </div>
+    <div class="visit">
+      <div class="card rv">
+        <h3 class="heading-6">Get a price for your vehicle</h3>
+        <p class="body-6 muted" style="margin-top:8px">Have the year, make and model ready, plus the service you want.</p>
+        <ul class="contact-list">
+          <li><a href="tel:+15877796669"><span class="ico"><svg width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.4 158.2l-47.1-21.1a16 16 0 0 0-15.2 1.4 4.2 4.2 0 0 0-.4.3l-24.6 21a76 76 0 0 1-35.4-35.2l21-25a3.6 3.6 0 0 0 .3-.4 16 16 0 0 0 1.3-15.1L101 37.3a16 16 0 0 0-16.6-9.5A56.3 56.3 0 0 0 36 84c0 75 61 136 136 136a56.3 56.3 0 0 0 55.9-48.8 16 16 0 0 0-9.5-16.6z"/></svg></span><span><span class="caption-4 muted" style="display:block">Call</span><span class="title-2">(587) 779 6669</span></span></a></li>
+          <li><a href="mailto:sales@nanodefense.ca?subject=Quote%20request"><span class="ico"><svg width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.6 16L128 133.1 52.6 64zM216 192H40V74.2l82.6 75.7a8 8 0 0 0 10.8 0L216 74.2z"/></svg></span><span><span class="caption-4 muted" style="display:block">Email</span><span class="title-2">sales@nanodefense.ca</span></span></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=12318+Barlow+Trail+NE+%23105A+Calgary+AB+T3N+2A9" target="_blank" rel="noopener"><span class="ico"><svg width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M128 64a40 40 0 1 0 40 40 40 40 0 0 0-40-40zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24zm0-112a88.1 88.1 0 0 0-88 88c0 31.4 14.5 64.7 42 96.3a254.2 254.2 0 0 0 41.5 38.3 8 8 0 0 0 9.2 0 254.2 254.2 0 0 0 41.3-38.3c27.5-31.6 42-64.9 42-96.3a88.1 88.1 0 0 0-88-88zm0 206c-16.5-13-72-60.8-72-118a72 72 0 0 1 144 0c0 57.2-55.5 105-72 118z"/></svg></span><span><span class="caption-4 muted" style="display:block">Directions</span><span class="title-2">12318 Barlow Trail NE #105A</span><span class="body-6 muted" style="display:block">Calgary, AB T3N 2A9</span></span></a></li>
+        </ul>
+      </div>
+      <div class="card map rv" aria-label="Location: Stonegate Landing, NE Calgary">
+        <svg class="grid" viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="360" fill="#181818"/>
+          <g stroke="#272727" stroke-width="1">
+            <path d="M0 60H400M0 120H400M0 180H400M0 240H400M0 300H400M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360"/>
+          </g>
+          <path d="M210 0 C205 90 215 200 205 360" stroke="#3a3a3a" stroke-width="10" fill="none"/>
+          <text x="218" y="40" fill="#6E6E6E" font-family="Geist, sans-serif" font-size="12">Barlow Trail NE</text>
+          <circle cx="209" cy="196" r="22" fill="rgba(229,38,46,0.18)"/>
+          <circle cx="209" cy="196" r="8" fill="#E5262E" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <div class="pin-card">
+          <p class="title-3">Nano Defense</p>
+          <p class="body-6 muted">Stonegate Landing, NE Calgary. Simplified map, not to scale.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <div class="card rv">
+      <h2 class="heading-2">Protect it before the next gravel season</h2>
+      <p class="body-3 muted">Call with your vehicle and we will tell you which package fits and what it costs. No pressure, no upsell.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-red btn-lg button-md" href="tel:+15877796669">Call for a quote</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:sales@nanodefense.ca?subject=Quote%20request">Email the studio</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid caption-5">
+    <span>Unofficial design concept by Hassan Ali · Calgary Insight (<a href="https://calgaryinsight.ca">calgaryinsight.ca</a>). Not the official Nano Defense website. Business facts taken from Nano Defense's current website.</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // menu
+  var body=document.body, btn=document.querySelector('.menu-btn'), panel=document.getElementById('panel');
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    panel.setAttribute('aria-hidden',!open);
+    panel.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});
+  }
+  btn.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'));});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+  // reveals
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  } else els.forEach(function(e){e.classList.add('in');});
+
+  // active nav
+  var navLinks=document.querySelectorAll('.links a');
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+x.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('main section[id]').forEach(function(s){so.observe(s);});
+  }
+
+  // tagline words
+  var tp=document.querySelector('.rv-words');
+  var accent=['protect,','restore,','enhance','preserve'];
+  tp.innerHTML=tp.textContent.trim().split(/\s+/).map(function(w){return '<span class="w'+(accent.indexOf(w)>-1?' r':'')+'">'+w+'</span>';}).join(' ');
+  var words=tp.querySelectorAll('.w');
+  if(reduce){words.forEach(function(w){w.classList.add('lit');});}
+  else{
+    var ticking=false;
+    function upd(){
+      var line=window.innerHeight*0.62;
+      words.forEach(function(w){var r=w.getBoundingClientRect(); if(r.top<line) w.classList.add('lit');});
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});
+    upd();
+  }
+
+  // packages
+  var P={
+    standard:{name:'Standard package',price:'$649',note:'Starting price<br>before tax',z:['hoodfront','bumper','mirrors'],hood:'Partial hood and fenders'},
+    deluxe:{name:'Deluxe package',price:'$749',note:'Starting price<br>before tax',z:['hoodfront','bumper','mirrors','lights','roof'],hood:'Partial hood and fenders'},
+    ultimate:{name:'Ultimate package',price:'$1,499',note:'Starting price<br>before tax',z:['hoodfront','hoodrest','bumper','mirrors','lights','roof'],hood:'Full hood and fenders'},
+    custom:{name:'Custom package',price:'Quote',note:'Whole car or<br>panels you choose',z:['hoodfront','hoodrest','bumper','mirrors','lights','roof','sides','trunk','tail','rear'],hood:'Full hood and fenders'}
+  };
+  var tabs=document.querySelectorAll('.tab');
+  function show(k){
+    var p=P[k];
+    tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.p===k);});
+    document.querySelectorAll('.car-stage .z').forEach(function(z){z.classList.toggle('on',p.z.indexOf(z.dataset.z)>-1);});
+    document.querySelectorAll('.zone-list li').forEach(function(li){
+      var l=li.dataset.l, on=p.z.indexOf(l)>-1 || (l==='trunk'&&p.z.indexOf('tail')>-1);
+      li.classList.toggle('on',on);
+    });
+    document.querySelector('[data-hood]').textContent=p.hood;
+    document.getElementById('pkgName').textContent=p.name;
+    document.getElementById('pkgPrice').textContent=p.price;
+    document.getElementById('pkgNote').innerHTML=p.note;
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.p);});});
+  show('deluxe');
+})();
+</script>
+</body>
+</html>
