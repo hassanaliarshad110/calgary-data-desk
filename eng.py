@@ -29,12 +29,15 @@ def H(k,a,b,c):
     return A([a*k['shx'],b*(k['ua']+k['fa']),k['hip']+c*(k['sh']-k['hip'])])
 def idl(k,x): return A([x*(k['shx']+.36*k['ua']),-.12*k['ua'],k['sh']-(k['ua']+k['fa'])*.96])
 PO={ # (left),(right) hand, (fistL,fistR), poles
- 'idle':(None,None,0,0),'hips':((1.45,-.10,.22),(-1.45,-.10,.22),1,1),'point':(None,(-.75,-.95,1.05),0,0),'pointL':((.75,-.95,1.05),None,0,0),'pointup':(None,(-2.0,-.50,1.42),0,0),
+ 'idle':(None,None,0,0),'hips':((1.45,-.10,.22),(-1.45,-.10,.22),1,1),'point':(None,(-.75,-.95,1.05),0,0),'pointL':((.75,-.95,1.05),None,0,0),'pointup':(None,(-2.1,-.50,1.30),0,0),
  'up':((2.35,-.3,1.80),(-2.35,-.3,1.80),0,0),'cheer':((2.0,-.4,1.70),(-2.0,-.4,1.70),1,1),'shock':((.66,-.72,1.10),(-.66,-.72,1.10),0,0),'hero':((1.45,-.10,.25),(-2.15,-.30,1.85),1,1),'fold':((-.45,-.52,.55),(.45,-.60,.66),1,1),
  'shrug':((2.2,-.45,.70),(-2.2,-.45,.70),0,0),'hold':((.62,-.80,.62),(-.62,-.80,.62),0,0),'cry':((.85,-.62,1.30),(-.85,-.62,1.30),1,1),'pray':((.12,-.72,.95),(-.12,-.72,.95),0,0),'think':((-.30,-.50,.42),(-.15,-.62,1.12),0,1),
  'fly':((.55,.30,-.10),(-1.9,-.35,1.72),1,1),'kara':((.10,-.78,.98),(-.35,-.80,.92),0,1),'lift':((.95,-.30,2.0),(-.95,-.30,2.0),0,0),'steer':((.8,-.8,.5),(-.8,-.8,.5),1,1),'back':((.35,.45,.05),(-.35,.45,.05),0,0),'wave':(None,(-2.1,-.35,1.65),0,0),'reach':((.45,-.98,.85),(-.45,-.98,.85),0,0)}
 EM={'neutral':dict(smile=.1),'happy':dict(smile=.85,open=.12,brow=.2,squint=.25),'laugh':dict(smile=1,open=.6,wideM=.5,squint=.6,blink=.35,brow=.2),'sad':dict(smile=-.7,browin=.6,lid=.2),'worry':dict(smile=-.4,browin=.55,wide=.4,open=.08),'shock':dict(wide=1,brow=.35,browin=.35,open=.55,oo=.5,smile=-.2),
  'angry':dict(smile=-.5,browin=-.55,brow=-.12,lid=.2,squint=.25),'smug':dict(smile=.65,browin=-.35,lid=.32,skew=.5),'evil':dict(smile=.95,open=.35,wideM=.5,browin=-.7,lid=.2),'cry':dict(smile=-1,open=.7,wideM=.5,browin=.75,blink=.85),'proud':dict(smile=.6,browin=-.2,brow=.1,lid=.05),'soft':dict(smile=.55,browin=.3,lid=.22),'awe':dict(smile=.35,open=.35,wide=.9,brow=.35,browin=.2),'tired':dict(smile=-.35,lid=.45,browin=.4),'wink':dict(smile=.9,open=.1,blinkL=1,skew=-.5),'det':dict(smile=.1,browin=-.45,lid=.12)}
+def PL_(n,s_):
+    if n in('up','cheer','wave','pointup','hero','fly','point','pointL'): return A([.35*s_,.45,-1.]) if not(n=='hero' and s_>0) else A([1,.55,-.3])
+    return A([s_,.55,-.5])
 def seq(t,L,b=.26):
     L=[(0,L)] if isinstance(L,str) else L; cur=L[0][1]; prv=cur; T0=-9
     for a,n in L:
@@ -78,7 +81,7 @@ def act(P,t,pos=(0,0,0),yaw=0,pose='idle',em='neutral',look=None,who=None,walk=N
     if fly: ft=dict(footL=(k['hipx'],.10,k['ank']+.10*k['hip']+.03*math.sin(t*8)),footR=(-k['hipx'],.05,k['ank']+.03*math.sin(t*8+2)),footpitchL=.9,footpitchR=.9)
     lk_t=tilt; hl=hl-A([0,0,kn]); hr=hr-A([0,0,kn])
     P.pose(dict(t=t,pos=pos,yaw=yaw,tilt=rx(lk_t)@ry(roll),scale=(scale/math.sqrt(sq),scale/math.sqrt(sq),scale*sq),hips=(side*.5+sk,0,bob+idz-kn),pelvis=(0,.10*math.sin(t*1.1+ph)*(not sw),side),spine=(.6*lean+.02*math.sin(t*2.1+ph),0,-side*.8+sk),chest=(.4*lean+.03*amp,.05*math.sin(t*1.3+ph)*(not sw),0),
-      head=(-hw[1]-.6*lean*(look is None)*.3+.07*amp*math.sin(t*8.3+ph)+head[0]-lk_t*.75*(fly>0),hw[0]+head[1],.045*math.sin(t*1.7+ph)+head[2]),handL=hl,handR=hr,fistL=bool(fl),fistR=bool(fr),poleL=(1,.55,-.5),poleR=(-1,.55,-.5),face=f,wind=wind,jig=(.004*math.sin(t*9)*(amp+.2),0,-.25*(sq-1)),**ft))
+      head=(-hw[1]-.6*lean*(look is None)*.3+.07*amp*math.sin(t*8.3+ph)+head[0]-lk_t*.75*(fly>0),hw[0]+head[1],.045*math.sin(t*1.7+ph)+head[2]),handL=hl,handR=hr,fistL=bool(fl),fistR=bool(fr),poleL=PL_(p0,1)*(1-min(x,1))+PL_(p1,1)*min(x,1),poleR=PL_(p0,-1)*(1-min(x,1))+PL_(p1,-1)*min(x,1),face=f,wind=wind,jig=(.004*math.sin(t*9)*(amp+.2),0,-.25*(sq-1)),**ft))
 # ------------------------------------------------------------ particles
 class Pts:
     def __init__(s,name,n,m,k=8,sm_=True): g=ball((0,0,0),1,k); s.n=n; s.b=np.tile(g[0],(n,1)); s.k=len(g[0]); s.o=newmesh(name,*merge([g]*n),m,sm_); s.o.hide_render=True

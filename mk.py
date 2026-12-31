@@ -14,6 +14,7 @@ for ep in('fin','e1','e2'):
 y='''name: Susuman 3D episodes
 on: { push: { branches: [susuman-3d-render] } }
 permissions: { contents: write }
+concurrency: { group: susuman-3d-render, cancel-in-progress: true }
 jobs:
 '''
 prev=None

@@ -177,7 +177,7 @@ def rain(t,cx=0,cy=0): r=np.random.default_rng(4).uniform(0,1,(340,4)); ph=(r[:,
 def c15(t,D,c): # everyone dances, crane + orbit
     bk5(t,.95,-1.9,.95); hp=[i*.46 for i in range(14)]; A2(Bb,t,(.75,.2,0),-.2+.3*math.sin(t*3),[(0,'up')],'laugh',who='baba',hop=[(q,.07,.30) for q in hp]); A2(M,t,(-.55,.35,0),.2+.3*math.sin(t*3+1),[(0,'cheer')],'laugh',hop=[(q+.2,.07,.30) for q in hp],ph=1); A2(S,t,(1.55,-.1,0),-.5+.4*math.sin(t*4),'up','laugh',hop=[(q+.1,.09,.30) for q in hp],ph=2); A2(Q,t,(-.05,-.75,0),t*2.4 if t>1 else 0,'up','laugh',hop=[(q,.13,.34) for q in hp],ph=3); cat.set((-1.35,-.55,0),.5,t,hp=.35,hy=.3*math.sin(t*3)); rain(t); an=.75-1.3*t/D; camset(orbit((0,0),4.3,an,.7+1.6*ease(t,0,D)),(.1,0,1.05),28,None)
 def c16(t,D,c):
-    A2(M,t,(.42,.05,0),-.08,[(0,'idle'),(c['b_les']+.2,'pointup')],'happy',who='mama',look=Z.cam.location); A2(Q,t,(-.30,-.2,0),.05,[(0,'idle'),(c['b_les']+1.6,'cheer')],'happy',look=Z.cam.location,ph=1); cat.set((-.85,-.35,0),.25,t,hy=-.1); camset(two(t,D,(.05,-3.0,.75),(.05,-2.5,.95)),(.02,0,.95),32,3)
+    A2(M,t,(.42,.05,0),-.08,[(0,'idle'),(c['b_les']+.2,'pointup')],'happy',who='mama',look=Z.cam.location); A2(Q,t,(-.30,-.2,0),.05,[(0,'idle'),(c['b_les']+1.6,'cheer')],'happy',look=Z.cam.location,ph=1); cat.set((-.86,.12,0),.25,t,hy=-.1,sc=1.15); camset(two(t,D,(.02,-3.1,.75),(.02,-2.65,.90)),(-.02,0,.90),32,3)
 def c17(t,D,c): # the fake: reveal from boots up
     A2(Q,t,(0,3.72,3.02),0,[(0,'hips'),(1.7,'hero')],'evil',look=(0,-4,2.5),face=dict(blink=.35)); HF.on(t,1,wind=(3.2,.6,1),aura=0); HF.sp.off(); glow((0,2.9,3.2),10,(.35,1,.45)); u=ease(t,.3,D-.4); camset((.5-.4*u,1.55,2.75),(0,3.72,3.12+.68*u),30,None,roll=.10-.1*u)
 def c18(t,D,c):

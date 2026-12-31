@@ -1,6 +1,7 @@
 name: Susuman 3D episodes
 on: { push: { branches: [susuman-3d-render] } }
 permissions: { contents: write }
+concurrency: { group: susuman-3d-render, cancel-in-progress: true }
 jobs:
   r_fin:
     runs-on: ubuntu-latest
