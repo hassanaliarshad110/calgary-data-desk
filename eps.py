@@ -1,7 +1,9 @@
+import os
 import eng
 from eng import *
 from eng import _M
 E_=G
+VT=int(os.environ.get('VERT')=='1')   # wider framing for the vertical cut
 def build(setn,need):
     g=globals()
     if setn=='mela':
@@ -109,7 +111,7 @@ def b5(t,D,c):  # launch pad: ground-level, looking past his shoes
     T=c['a_s2']; go=T+ENVd('a_s2')-.35; cr=.9*ease(t,.2,go); up=max(0,t-go)**2*9; sh=math.sin(t*38)*.3*cr*(t<go)
     A2(S,t,(.95,.35,0),-.7,[(0,'idle'),(T,'pointup'),(go,'cheer')],'happy',who='sak',look=Q if up<2 else (0,0,4)); A2(M,t,(-1.05,.45,0),.6,[(0,'fold'),(go,'cheer')],'happy',look=Q if up<2 else (0,0,4),ph=2); A2(Q,t,(0,0,up),0,[(0,'steer'),(go,'hero')],[(0,'det'),(go,'laugh')],look=(0,-2,1.4+up),kneel=cr*(t<go),lean=.35*(t<go),shake=sh*3); HQ.on(t,1,max(0,1-abs(t-go)/.25)*.35,wind=(.4,.9,.5) if t<go else (0,.3,-5)); camset((.55,-1.75,.16),(0,0,.62+.5*min(up,2.2)),22,None,roll=.05,shake=(.02*math.sin(t*60)*(abs(t-go)<.3),.02*math.sin(t*51)*(abs(t-go)<.3)))
 def b6(t,D,c):  # flying beside him, camera rolls
-    x=-3.5+2.4*t; T=c['a_q4']; wb=ease(t,T+1.2,T+1.9); z=3.3+.25*math.sin(t*2.2)+wb*.35*math.sin(t*9); A2(Q,t,(x,1.0,z),1.45,[(0,'fly'),(T+1.35,'up')],[(0,'laugh'),(T+1.3,'shock')],who='qas',fly=1,tilt=1.15-.5*wb*(1+math.sin(t*8))*.6,roll=.9*wb*math.sin(t*6),look=None); HQ.on(t,1,wind=(-9,.5,.5)); camset((x+.45-.5*t/D,-1.75,z+.28-.6*(t/D)),(x+.10,1.0,z+.12),30,3.5,roll=.16*math.sin(t*1.6))
+    x=-3.5+2.4*t; T=c['a_q4']; wb=ease(t,T+1.2,T+1.9); z=3.3+.25*math.sin(t*2.2)+wb*.35*math.sin(t*9); A2(Q,t,(x,1.0,z),1.45,[(0,'fly'),(T+1.35,'up')],[(0,'laugh'),(T+1.3,'shock')],who='qas',fly=1,tilt=1.15-.5*wb*(1+math.sin(t*8))*.6,roll=.9*wb*math.sin(t*6),look=None); HQ.on(t,1,wind=(-9,.5,.5)); camset((x+.45-.5*t/D+.12*VT,-1.75-.5*VT,z+.28-.6*(t/D)),(x+.10+.22*VT,1.0,z+.12),30-7*VT,3.5,roll=.16*math.sin(t*1.6))
 def b7(t,D,c):  # crash in the laundry, held by the hoodie
     h=.40; sw=.35*math.exp(-t*1.1)*math.sin(t*7); A2(Q,t,(-2.2+sw*.25,2.72,h+.52),sw*.4,'back',[(0,'shock'),(.9,'tired')],look=(-2.2,-2,1.2),roll=sw,feet=dict(footL=(.058,.0,.05+.03*math.sin(t*7)),footR=(-.058,.0,.05-.03*math.sin(t*7)))); HQ.on(t,1,wind=(0,.3,0),aura=.5); a=np.arange(5)*1.257+t*4; HQ.sp.set(np.stack([-2.2+sw*.25+.33*np.cos(a),2.72+.33*np.sin(a),0*a+h+1.62],1),.026); camset(two(t,D,(-1.9,-.6,1.55),(-2.1,.35,1.50)),(-2.2,2.7,1.45),34,None)
 def b8(t,D,c):  # Baba arrives, shot between Mama and Qasim
@@ -156,7 +158,7 @@ def c7(t,D,c):  # over Seth's shoulder, power sputters
 def c8(t,D,c):  # high, lonely
     A2(Q,t,(0,0,0),.1,'fold','sad',who='qas',look=(.2,-1,.1) if t<c['b_q3'] else (.3,-1.2,1.6),kneel=1.3,lean=.2); HQ.on(t,1,wind=(0,.2,0),aura=0); HQ.sp.off(); camset(two(t,D,(.6,-2.0,2.2),(.35,-1.45,1.45)),(0,0,.52),34,None,roll=.08)
 def c9(t,D,c):
-    A2(Q,t,(-.42,0,0),.75,'idle',[(0,'sad'),(c['b_m2']+1.6,'soft')],look=M); HQ.on(t,1,wind=(0,.2,0),aura=0); HQ.sp.off(); A2(M,t,(.42,.05,0),-.85,[(0,'hold'),(c['b_m2']+.7,'pray')],'soft',who='mama',look=Q,kneel=1.6,lean=.1); camset(two(t,D,(-.75,-1.9,.95),(.35,-1.9,.90)),(0,0,.88),36,2)
+    A2(Q,t,(-.42,0,0),.75,'idle',[(0,'sad'),(c['b_m2']+1.6,'soft')],look=M); HQ.on(t,1,wind=(0,.2,0),aura=0); HQ.sp.off(); A2(M,t,(.42,.05,0),-.85,[(0,'hold'),(c['b_m2']+.7,'pray')],'soft',who='mama',look=Q,kneel=1.6,lean=.1); camset(two(t,D,(-.75+.45*VT,-1.9-.35*VT,.95),(.35-.2*VT,-1.9-.35*VT,.90)),(0,0,.88),36-13*VT,2)
 def c10(t,D,c): # Sakina's tears land on the kara
     T=c['b_s2']; k=ease(t,.2,.6); A2(S,t,(.38,.15,0),-.35,[(0,'cry')],'cry',who='sak',look=(-.3,-.8,.6)); tears(S,t,k,.75); A2(Q,t,(-.45,-.15,0),.6,'kara','awe',look=S); g=ease(t,T+.8,T+1.6); km.inputs['Emission Strength'].default_value=1.8*g; glow(Q.world('handR')+A([0,-.12,.1]),2.5*g); camset(two(t,D,(-.9,-1.75,.72),(-.35,-1.55,.9)),(.0,0,.88),30,None,roll=.08)
 def c11(t,D,c):
