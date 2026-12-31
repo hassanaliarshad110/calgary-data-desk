@@ -157,8 +157,10 @@ def card(kind):
         big(d,(c,330),'SUSUMAN',230,'#ffd21f','#8f0f1c',sw=18); t={'fin':('SEASON 1 FINALE','MAMA KO PATA CHAL GAYA!'),'e1':('SEASON 2 · EPISODE 1','MAMA BHI HERO THI!'),'e2':('SEASON 2 · EPISODE 2','PAANI CHOR!')}[ep]; big(d,(c,560),t[0],84,'#ffffff'); big(d,(c,730),t[1],130,'#ffffff','#d63f84')
     elif not vert:
         big(d,(c,110),{'fin':'SEASON 2 AA RAHA HAI!','e1':'AGLA EPISODE: PAANI CHOR!','e2':'AGLA EPISODE: NAQLI SUSUMAN!'}[ep],108)
-        d.rounded_rectangle((70,250,1030,790),30,fill='#ffd21f'); d.rounded_rectangle((1110,250,1850,666),30,fill='#1b1026',outline='#ffffff',width=8); d.text((1480,458),'Agla video',font=bal(60),fill='#cbb7dd',anchor='mm'); d.ellipse((1370,700,1590,920),fill='#1b1026',outline='#ffffff',width=8)
-        d.rounded_rectangle((120,850,520,980),40,fill='#ffffff'); d.text((320,915),'LIKE',font=bal(78),fill='#1d6fe0',anchor='mm'); d.rounded_rectangle((560,850,1060,980),40,fill='#e3202b'); d.text((810,915),'SUBSCRIBE',font=bal(74),fill='white',anchor='mm'); d.text((1480,985),'Har Somwar naya 3D episode!',font=bal(46),fill='white',stroke_width=5,stroke_fill='#2a0a3a',anchor='mm')
+        d.rounded_rectangle((70,250,1030,790),30,fill='#ffd21f'); d.rounded_rectangle((1100,250,1850,680),30,fill='#d63f84')
+        if ep=='e2': grab('c17',.8,'ov/nx.png')
+        nx=Image.open({'fin':'th/f12_0079.jpg','e1':'th/c3_0069.jpg','e2':'ov/nx.png'}[ep]).convert('RGB').resize((718,404),Image.LANCZOS); im.paste(nx,(1116,263)); big(d,(1475,765),'AGLE SOMWAR!',104,'#ffffff')
+        d.rounded_rectangle((120,850,520,980),40,fill='#ffffff'); d.text((320,915),'LIKE',font=bal(78),fill='#1d6fe0',anchor='mm'); d.rounded_rectangle((560,850,1060,980),40,fill='#e3202b'); d.text((810,915),'SUBSCRIBE',font=bal(74),fill='white',anchor='mm'); d.text((1475,880),'Har Somwar naya 3D episode!',font=bal(54),fill='white',stroke_width=5,stroke_fill='#2a0a3a',anchor='mm')
     else: big(d,(c,700),'POORA EPISODE',150); big(d,(c,880),'YOUTUBE PAR!',150,'#ffffff'); big(d,(c,1120),'SUSUMAN',190,'#ffd21f','#8f0f1c',sw=16)
     im.save(fn); return fn
 vin=[]; fc=''; 

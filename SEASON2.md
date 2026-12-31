@@ -22,7 +22,7 @@ Hassan (Dec 30, 2026): the 3D look is approved; Season 2 is all 3D; everything i
 | S2E8 | TODO, Mar 1 | Sheher Ka Paani | Season midpoint: the big tanki, all heroes together, and Dada Abu says "I always knew" |
 
 ## Script rules
-75-120 s of story. Frame 0 is danger or fun already in motion; a character speaks within 2 s. No title card, recap or narrator in the first 15 s (use the small corner name tag). Something new every 8-10 s. An animal where it fits. One kind lesson near the end, cliffhanger, then the 12 s end screen (left: looping clip; right: boxes for YouTube's end-screen video and subscribe). Kids say Mama and Baba. Never show inside a washroom. No real brands or characters. Hindustani words both countries use. Made for kids: no "comment below".
+75-120 s of story. Frame 0 is danger or fun already in motion; a character speaks within 2 s. No title card, recap or narrator in the first 15 s (use the small corner name tag). Something new every 8-10 s. An animal where it fits. One kind lesson near the end, cliffhanger, then the 12 s end screen (left: looping clip; right: a picture from the next episode. YouTube does not allow clickable end screens on made-for-kids videos, so never leave empty boxes). Kids say Mama and Baba. Never show inside a washroom. No real brands or characters. Hindustani words both countries use. Made for kids: no "comment below".
 
 ## Camera rules
 Mix in every episode: extreme close-up (eyes, kara, mouth), close-up, over the shoulder, low hero angle, high or top-down, tracking, orbit, crash zoom, wide. Never the same angle twice in a row; no shot over 7 s. Keep the head clear of the top edge, faces turned to camera while talking, hands away from faces, faces above the subtitle area (y < 0.82).

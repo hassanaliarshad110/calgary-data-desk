@@ -1,0 +1,3 @@
+# deliver.sh ep vert : assemble, then loudness to -14 LUFS and a file under 95 MB
+set -e; O=$(python3 post.py $1 $2 | tail -1); L=$(ffmpeg -hide_banner -i $O -af ebur128 -f null - 2>&1 | grep "I:" | tail -1 | grep -oE "\-?[0-9.]+"); G=$(python3 -c "print(round(-14-($L),2))")
+ffmpeg -v error -y -i $O -c:v libx264 -preset veryfast -crf 18 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -af "volume=${G}dB,alimiter=limit=0.86:level=0" -ar 44100 -c:a aac -b:a 192k -movflags +faststart x_$O; mv x_$O $O; ls -la $O; ffmpeg -hide_banner -i $O -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2
