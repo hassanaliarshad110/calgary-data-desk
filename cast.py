@@ -204,7 +204,7 @@ class Person:
             hd=ell(P,(0,q*.72,sh+.01),(q*.95,q*.52,q*.62)); d=sm(d,hd,.03)            # hood hanging at the back
             d=sm(d,torus(P,(0,-.004,sh+.015),q*.70,q*.24,.9),.03)
             pk=boxr(P,(0,-q*.88,h+.62*q),(q*.55,q*.10,q*.30),q*.1); d=sm(d,pk,.008); return np.where(np.abs(P[...,0])<q*1.35,np.maximum(d,h-.22*q-P[...,2]),d)
-        lo=A([J['handR'][0]-.05,-.2,h-.1]); hi=A([J['handL'][0]+.05,.25,sh+.12]); s.add(mesh(n+'hoodie',f,lo,hi,res,cloth,2),s.segw(s.TB,q*.16))
+        lo=A([J['handR'][0]-.05,-.2,h-.1]); hi=A([J['handL'][0]+.05,.25,sh+.12]); s.add(mesh(n+'hoodie',f,lo,hi,res,cloth,2),s.segw(s.TB,q*.11))
         s.add(mesh(n+'inner',lambda P:sm(torus(P,(0,-.008,sh+.034),q*.62,q*.17,.9),ell(P,(0,-q*.70,sh-.035),(q*.30,q*.14,q*.42)),.012),(-q*1.3,-q*1.3,sh-.12),(q*1.3,q*1.3,sh+.09),res*.7,red,1),'chest')
         L=[]
         for x in(-1,1):
@@ -240,6 +240,7 @@ class Person:
             d=capz(P,(0,0,h+.17),(0,0,sh-.07),q*.84,q*.98,1,.72); d=sm(d,capz(P,(0,0,h),(0,0,h+.17),q*1.08,q*.84,1,.78),.05)
             a=np.arctan2(P[...,1],P[...,0]); fl=1+.035*np.sin(a*9)*np.clip((h-P[...,2])/.25,0,1)
             z=np.clip((h-P[...,2])/(h-hem),0,1.1); rad=q*(1.08+.42*z)*fl; sk=(np.hypot(P[...,0],P[...,1]/.80)-rad)*.8; sk=np.maximum(sk,np.maximum(P[...,2]-h,hem-P[...,2])); d=sm(d,sk,.02)
+            if k.get('belly'): d=sm(d,ell(P,(0,-q*.42,h+.13),(q*1.22,q*1.0,q*1.25)),.06)
             return sm(d,s.arms_f(P,q*.40,q*.33,q*.36),.04)
         lo=A([J['handR'][0]-.06,-.27,hem-.02]); hi=A([J['handL'][0]+.06,.27,sh+.1])
         sw=s.segw(s.TB,q*.14)
@@ -248,6 +249,7 @@ class Person:
             X=np.zeros_like(W); g=.86*t; X[:,BI['pelvis']]=1-g; X[:,BI['thighL']]=g*u; X[:,BI['thighR']]=g*(1-u); return np.where(sel[:,None],X,W)
         s.add(mesh(n+'kurta',f,lo,hi,res,cloth,2),w); s.kw=w
         a=np.linspace(0,2*np.pi,90); z=hem+.012; rad=q*1.495*(1+.035*np.sin(a*9)); s.add(newmesh(n+'border',*tube(np.stack([rad*np.cos(a),rad*.80*np.sin(a),a*0+z],1),.010,8,False),gd),w)
+        if k.get('male'): s.male_kurta(q,h,sh,n); s.legs(k['pants'],q*.62,q*.50,q*.34); s.shoes(skin); return
         t=np.linspace(-1,1,24); s.add(newmesh(n+'neckl',*merge([tube(np.stack([q*.52*t,-q*.62-.02*(1-t*t),sh+.02-.075*(1-t*t)],1),.006,8)]+[(usphere(12,8)[0]*.009+A([0,-q*.725,sh-.085-i*.032]),usphere(12,8)[1]) for i in range(3)]),gd),'chest')
         s.legs(k['pants'],q*.62,q*.50,q*.34); s.shoes(skin)
         for sd in'LR':
@@ -264,6 +266,34 @@ class Person:
         def dw(V):
             W=np.zeros((len(V),17)); a=np.clip((V[:,2]-h)/(sh-.1-h),0,1); W[:,BI['chest']]=a; W[:,BI['pelvis']]=1-a; return W
         s.dup=s.add(o,dw); s.dupT=np.repeat(t,nw)
+    def male_kurta(s,q,h,sh,n):
+        k=s.k; wh=mat(n+'btn',k.get('btn','#f0ead8'),.4); L=[(usphere(12,8)[0]*.009+A([0,-q*(.70 if not k.get('belly') else .80)-.012*i*(2.6 if k.get('belly') else .2),sh-.05-i*.055]),usphere(12,8)[1]) for i in range(4)]
+        t=np.linspace(-2.6,2.6,30); L.append(tube(np.stack([q*.50*np.sin(t),.0-q*.46*np.cos(t),sh+.045+.0*t],1),.016,8)); s.add(newmesh(n+'coll',*merge(L),mat(n+'coll',k.get('trimc',k['cloth']),.6)),'chest')
+    def hair_short(s):
+        k=s.k; hc=A(k['hc']); hr=A(k['hr']); R=hr[0]; n=k['name']; hm=mat(n+'hair',k['hairc'],.45)
+        def f(P):
+            q=(P-hc)/hr; d=q/(np.linalg.norm(q,axis=-1)[...,None]+1e-9); fr=np.clip(-d[...,1],-1,1); ln=np.where(fr>.0,.52-.50*np.clip(.45-fr,0,.45)*1.6,-.38+0*fr); ln=np.where((fr>-.25)&(fr<=0),np.minimum(ln,.16+1.6*fr),ln)
+            sh_=ell(P,hc+A([.01,.012,.022]),hr*A([1.07,1.09,1.12])); a=P[...,0]*70/ (R/.17); sh_=sh_-.004*np.sin(a+6*d[...,1]); return np.maximum(sh_,(ln-d[...,2])*.15)
+        s.add(mesh(n+'hs',f,hc-hr*1.35,hc+hr*1.45,k['res'],hm,2),'head'); mz=hc[2]+k['mz']*R
+        if k.get('beard'):
+            def g(P):
+                x=np.abs(P[...,0]); top=P[...,2]-(hc[2]-.33*R+1.5*np.maximum(0,x-.60*R)); e=ell(P,(0,hc[1]-hr[1],mz-.03*R),(.36*R,.6*R,.135*R)); return np.maximum(np.maximum(s.headf(P)-.006,top),np.maximum(-e,P[...,1]-(hc[1]+.25*hr[1])))
+            s.add(mesh(n+'beard',g,hc-hr*1.3-A([0,.02,.02]),hc+hr*1.3,k['res']*.8,mat(n+'beard',k['beard'],.8),1),'head')
+        if k.get('glasses'):
+            L=[]
+            for x in(-1,1):
+                a=np.linspace(0,2*np.pi,41); w,h_=k['eye'][0]*1.35,k['eye'][2]*1.10; sx=np.sign(np.cos(a))*np.abs(np.cos(a))**.45; sz=np.sign(np.sin(a))*np.abs(np.sin(a))**.45; y=hc[1]-hr[1]*1.08; L.append(tube(np.stack([x*k['eyec'][0]*1.02+w*sx,y+a*0+.10*np.abs(x*k['eyec'][0]+w*sx)*.6,hc[2]+k['eyec'][2]+h_*sz],1),.0055,8,False)); L.append(tube([(x*(k['eyec'][0]+w),y+.02,hc[2]+.01),(x*hr[0]*1.03,hc[1]-.02,hc[2]+.012),(x*hr[0]*1.04,hc[1]+.04,hc[2])],.005,6))
+            L.append(tube([(-.02,hc[1]-hr[1]*1.11,hc[2]+.008),(0,hc[1]-hr[1]*1.14,hc[2]+.014),(.02,hc[1]-hr[1]*1.11,hc[2]+.008)],.005,6)); s.add(newmesh(n+'gls',*merge(L),mat('frame','#1b1b20',.25,coat=.6)),'head')
+    def hair_pagri(s):
+        s.hair_short(); k=s.k; hc=A(k['hc']); hr=A(k['hr']); R=hr[0]; n=k['name']; pm=mat(n+'pag',k['pagri'],.75,sheen=.5); gd=mat('gold','#e8a91c',.22,1); L=[]
+        for j in range(6):
+            a=np.linspace(0,2*np.pi,49); r=R*(1.10-.035*j+.03*(j==1)); tl=.16*(1 if j%2 else -1); L.append(tube(hc+np.stack([r*np.cos(a),r*.95*np.sin(a)+.01,R*(.50+.135*j)+tl*.35*R*np.cos(a)],1),R*(.17-.006*j),10,False))
+        L.append((lambda g:(g[0]*A([R*.8,R*.75,R*.42])+hc+A([0,.01,R*1.18]),g[1]))(usphere(24,16))); s.add(newmesh(n+'pagri',*merge(L),pm),'head')
+        c=hc+A([0,-hr[1]*1.17,R*.78]); s.add(newmesh(n+'jewel',*merge([(usphere(16,12)[0]*R*.13+c,usphere(16,12)[1])]),mat('ruby','#ff2038',.1,emit=.8,coat=1)),'head'); t=np.linspace(0,1,14); s.add(newmesh(n+'feather',*tube(c+np.stack([.05*R*np.sin(t*3),.12*R*t,R*(.1+.85*t)],1),R*.10*np.sin(np.pi*(t*.9+.08)),8),gd),'head')
+        L=[]; mz=hc[2]+k['mz']*R+.17*R
+        for x in(-1,1):
+            t=np.linspace(0,1,26); X=x*(.03+.62*t-.10*np.clip(t-.75,0,1)*4*(t-.75))*R; Z=mz+R*(-.05*np.sin(t*3.0)+.42*np.clip(t-.45,0,1)**1.4); p=s.surf(np.clip(X,-.8*R,.8*R),Z)-A([0,.035*R,0]); p[:,1]-=.10*R*t; L.append(tube(p,R*(.095*(1-t)**.6+.012),8))
+        s.add(newmesh(n+'mous',*merge(L),mat(n+'hair',k['hairc'],.4)),'head')
     # ---------- hands: open and fist versions
     def hands(s,skin):
         k=s.k; J=s.J; q=k['hand']; s.hd={}
@@ -352,3 +382,8 @@ SAKINA=dict(QASIM,name='sakina',res=.007,hip=.60,sh=.93,neck=.985,shx=.115,ua=.2
   brow=dict(x0=.17,x1=.64,z=.47,arc=.10,r=.045),bi=0,lid=.05,lash=1.0,cloth='#219b8b',trim='#17786c',pants='#23404f',bw=.118,emblem=0,kara=0,shoe=.066,solec='#ffffff',strp='#219b8b',hand=.055)
 MAMA=dict(name='mama',res=.0075,hip=.80,sh=1.20,neck=1.265,shx=.135,ua=.25,fa=.225,hipx=.075,knee=.43,ank=.07,hc=(0,-.01,1.47),hr=(.178,.165,.188),nr=.040,skin='#b87a50',eye=(.042,.033,.049),eyec=(.070,-.130,.004),hairc='#100908',hairt='bun',lip='#a83c4a',lipr=.036,mw=.27,mz=-.56,sm=.15,
   brow=dict(x0=.17,x1=.66,z=.46,arc=.11,r=.042),lid=.10,lash=1.25,nose=.95,body='kurta',cloth='#177d78',dup='#e8498a',pants='#f1ebe0',bw=.135,hem=.44,shoe=.072,shoec='#7a3222',solec='#4a1d12',strp='#e8a91c',hand=.060)
+
+BABA=dict(MAMA,name='baba',hip=.84,sh=1.29,neck=1.355,shx=.155,ua=.265,fa=.235,hipx=.08,knee=.45,hc=(0,-.01,1.565),hr=(.176,.165,.192),nr=.052,skin='#bd8054',eye=(.037,.030,.041),hairc='#14100e',hairt='short',lip='#9a5a45',lipr=.026,brow=dict(x0=.17,x1=.70,z=.47,arc=.07,r=.062),lash=.5,nose=1.15,
+  cloth='#8b929c',trimc='#767d87',pants='#ece7da',bw=.150,hem=.58,male=1,beard='#2a1c15',glasses=1,shoec='#5a3726',solec='#2a1810',strp='#3a2418',hand=.066,jhumka=0)
+SETH=dict(MAMA,name='seth',hip=.72,sh=1.13,neck=1.185,shx=.185,ua=.235,fa=.205,hipx=.095,knee=.39,hc=(0,-.02,1.40),hr=(.198,.18,.19),nr=.075,skin='#c98f5e',eye=(.040,.032,.042),eyec=(.074,-.142,.012),iris='#2f3d18',iris2='#7c8a2c',pup=.8,hairc='#15100d',hairt='pagri',lip='#8c4438',lipr=.026,mw=.34,mz=-.60,
+  brow=dict(x0=.10,x1=.74,z=.40,arc=.10,r=.095),bi=-.6,lash=.4,lid=.22,nose=1.7,cloth='#c08a1e',trimc='#6d1f28',btn='#ffd34d',pants='#5b2a30',pagri='#8f1f34',bw=.175,hem=.50,male=1,belly=1,shoec='#6d1f28',solec='#2a0f12',strp='#e8a91c',hand=.070)

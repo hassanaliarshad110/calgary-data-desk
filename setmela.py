@@ -78,6 +78,8 @@ def build_set():
     for i in range(20):
         G=Bag(); m=col[r.integers(8)]; h=r.uniform(.8,1.08); G.add(m,tube([(0,0,.28*h),(0,0,.7*h),(0,0,1.05*h),(0,0,1.3*h)],[.23,.22,.18,.10],12)); mat('sk%d'%(i%3),['#b87a50','#c98e62','#8d5a3a'][i%3],.6); mat('hr','#17100c',.6); mat('lg','#3a4256',.8)
         G.add('sk%d'%(i%3),ball((0,-.01,1.47*h),.155,16)); G.add('hr',(lambda q:(q[0]*A([1.08,1.05,1])+A([0,.03,1.51*h]),q[1]))(ball((0,0,0),.158,16)))
+        mat('cw_','#ffffff',.3); mat('ck_','#100c0a',.3); mat('cl_','#a04a44',.5); t_=np.linspace(-1,1,9); G.add('cl_',tube(np.stack([t_*.045,-.150+.012*t_*t_,1.47*h-.062+.022*t_*t_],1),.008,6))
+        for x in(-1,1): G.add('cw_',ball((x*.055,-.128,1.47*h+.018),.036,12)); G.add('ck_',ball((x*.053,-.156,1.47*h+.016),.017,10))
         for x in(-1,1): G.add('lg',tube([(x*.09,0,.02),(x*.09,0,.2),(x*.08,0,.45)],.07,8)); G.add(m,tube([(x*.17,0,1.18*h),(x*.27,-.03,.95*h),(x*.26,-.12,.75*h)],.055,8))
         o=G.out('cr'); x=r.uniform(-8,8); y=r.uniform(7.6,12) if i>5 else r.uniform(4.2,5.4); x=x if i>5 else [-6.4,-3.0,.8,1.3,4.9,7.2][i]
         crowd.append((o,x,y,r.uniform(-1,1)*.35*(i>5),r.uniform(0,6)))
@@ -122,7 +124,7 @@ class Cape:
     """verlet cloth cape pinned to the shoulders"""
     def __init__(s,p,ln=.44,col='#d3162a'):
         s.p=p; s.n=17; s.m=17; q=p.k['bw']; a=np.linspace(-1.35,1.35,s.n); sh=p.k['sh']; s.pin=np.stack([q*1.12*np.sin(a),q*.93*np.cos(a)-.0*a,sh+.018-.02*np.abs(a)],1)-p.J['chest']; s.ln=ln
-        F=[(i*s.n+j,i*s.n+j+1,(i+1)*s.n+j+1,(i+1)*s.n+j) for i in range(s.m-1) for j in range(s.n-1)]; s.o=newmesh('cape',np.zeros((s.n*s.m,3)),F,mat('cape',col,.5,sheen=.5)); so=s.o.modifiers.new('t','SOLIDIFY'); so.thickness=.006; su=s.o.modifiers.new('s','SUBSURF'); su.levels=su.render_levels=1; s.X=None
+        F=[(i*s.n+j,i*s.n+j+1,(i+1)*s.n+j+1,(i+1)*s.n+j) for i in range(s.m-1) for j in range(s.n-1)]; s.o=newmesh('cape',np.zeros((s.n*s.m,3)),F,mat('cape'+col,col,.5,sheen=.5)); so=s.o.modifiers.new('t','SOLIDIFY'); so.thickness=.006; su=s.o.modifiers.new('s','SUBSURF'); su.levels=su.render_levels=1; s.X=None
     def pins(s):
         r,o=s.p.M['chest']; return ((o+s.pin@r.T)*s.p.sc)@s.p.R0.T+s.p.root
     def step(s,dt,wind,t,sub=4):

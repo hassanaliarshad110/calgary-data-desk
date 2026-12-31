@@ -32,8 +32,12 @@ def init(sh):
     c=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',c); C.scene.collection.objects.link(co); C.scene.camera=co; G['cam']=co
     # a soft key and rim that follow the action
     G['key']=area((-1.6,-3.2,2.8),(0,0,1),72,1.6,(1,.86,.68)); G['fil']=area((3.2,-2.6,1.6),(0,0,1),38,2.2,(.72,.78,1))
+    rset()
+def rset():
     r=C.scene.render; s=C.scene; r.engine='CYCLES'; s.cycles.samples=int(os.environ.get('SPP','24')); s.cycles.use_denoising=True; s.cycles.max_bounces=5; s.cycles.diffuse_bounces=2; s.cycles.glossy_bounces=2; s.cycles.transparent_max_bounces=10; s.cycles.sample_clamp_indirect=3; s.cycles.sample_clamp_direct=12; s.cycles.use_adaptive_sampling=True; s.cycles.adaptive_threshold=.03; r.use_persistent_data=True
-    r.resolution_x=int(os.environ.get('W','1280')); r.resolution_y=r.resolution_x*9//16; s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.view_settings.exposure=.12; r.image_settings.file_format='JPEG'; r.image_settings.quality=95
+    r.resolution_x=int(os.environ.get('W','1280')); r.resolution_y=r.resolution_x*9//16
+    if os.environ.get('VERT')=='1': r.resolution_y=r.resolution_x*16//9
+    s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'; s.view_settings.exposure=.12; r.image_settings.file_format='JPEG'; r.image_settings.quality=95
 def camset(p,to,lens,f=None,fd=None,shake=(0,0)):
     cam.location=p; aim(cam,A(to,float)+A([shake[0],0,shake[1]])); d=cam.data; d.lens=lens; d.dof.use_dof=f is not None
     if f: d.dof.aperture_fstop=f; d.dof.focus_distance=fd or float(np.linalg.norm(A(p,float)-A(to,float)))
@@ -79,7 +83,8 @@ def s2(t):
     Q.pose(dict(t=t,pos=(-1.15,-.05,j),yaw=.25*(1-hs)-sp*4*math.pi*(t<2.62)+0*hs,scale=(2-sq,2-sq,sq) if abs(sq-1)>.001 else (1,1,1),hips=(0,0,-.06*cr-.05*ld-.018*hs),spine=(.22*cr-.08*hs,0,.04*hs+ov*.3),head=(.15*cr-.14*hs,0,ov),handL=hl,handR=hr_,fistL=t>1.2,fistR=t>1.2,poleR=(-1,.2,-.7),poleL=(1,.7,-.2),face=fc,jig=(ov*.25,0,-.03*ld),**ft))
     vis(S,False); vis(Mm,False); drr.location=(0,-30,0)
     k=back((t-2.05)/.45) if on else 1; power(on,t,k,fl); dust((-1.15,-.05),t-2.76,.8)
-    if on: cape.step(1/FPS,(3.2*hs+.6,.9,1.4*(1-hs)+.9),t)
+    if t<2.6: cape.o.hide_render=True; cape.X=None
+    else: cape.step(1/FPS,(3.2*hs+.6,.9,1.4*(1-hs)+.9),t)
     p=kf(t,(0,(-.95,-2.1,.72)),(1.2,(-1.0,-1.55,.72)),(1.9,(-1.05,-1.75,.66)),(2.7,(-1.02,-2.55,.42)),(4.6,(-1.0,-2.25,.44))); camset(p,kf(t,(0,(-1.12,0,.68)),(1.8,(-1.14,0,.64)),(2.3,(-1.14,0,.84)),(2.8,(-1.12,0,.66)),(4.6,(-1.12,0,.68))),40,2.6,None,(.02*ld*math.sin(t*90),.03*ld*math.sin(t*77)))
     Q.pose_done=1
 def s3(t):
@@ -93,12 +98,12 @@ def s3(t):
     lk=st(t,hit,hit+.3)
     Q.pose(dict(t=t,pos=pq,yaw=yw,tilt=rx(ti),head=(-1.0*(1-st(t,hit-.1,hit+.5))-.25*land*0,0,0),handL=lf*(1-r)+Lh*r,handR=fw*(1-r)+Rh*r,worldL=True,worldR=True,fistL=t<hit-.2,fistR=t<hit-.2,poleL=(1,.3,-.4),poleR=(-1,.3,-.4),spine=(-.12*r,0,0),hips=(0,0,-.05*max(0,1-abs(t-hit-1.0)/.16)),footL=(.058,.05*(1-land),.05+.04*(1-land)),footR=(-.058,.0,.05),footpitchL=.9*(1-land),footpitchR=.9*(1-land),face=dict(browin=-.35,open=.45*(1-lk)+.0,smile=.2+.3*land,lid=.15,gaze=(0,.25*(1-land)),blink=bl(t,.8)),jig=(-.03*(1-lk),0,0)))
     c=1-0*t; pk=st(t,hit+1.2,hit+1.7)
-    Mm.pose(dict(t=t,pos=(1.12,.28,0),yaw=-.55,hips=(.008*math.sin(t*26),.03,-.12),spine=(-.04,0,-.10),chest=(.20,-.2,-.12),head=(.32,.35,-.12),handL=(.08,-.33,1.44),handR=(-.17,-.32,1.42),poleL=(1,-.3,-.7),poleR=(-1,-.3,-.7),footL=(.09,-.12,.07),footR=(-.09,.08,.07),face=dict(blink=1,browin=.4,brow=-.1,open=.5,smile=-.9,wideM=.6),wind=(.05+.12*shk,.10,.03)))
+    Mm.pose(dict(t=t,pos=(1.12,.28,0),yaw=-.55,hips=(.008*math.sin(t*26),.03,-.12),spine=(-.04,0,-.10),chest=(.20,-.2,-.12),head=(.32,.35,-.12),handL=(.10,-.42,1.36),handR=(-.19,-.41,1.33),poleL=(1,-.3,-.7),poleR=(-1,-.3,-.7),footL=(.09,-.12,.07),footR=(-.09,.08,.07),face=dict(blink=1,browin=.4,brow=-.1,open=.5,smile=-.9,wideM=.6),wind=(.05+.12*shk,.10,.03)))
     vis(S,False); power(True,t,1,max(0,1-abs(t-hit)/.25)*.26 if t>hit-.05 else 0); dust((.15,-.25),t-hit-.95,.9); vv=5*(1-land); cape.step(1/FPS,(-vv*2.2,.6,.8+.4*vv*.3),t)
     f=kf(t,(0,(-1.6,-3.7,1.15)),(hit,(.25,-3.5,1.05)),(3.4,(.45,-2.9,.95))); camset(f,kf(t,(0,(-1.0,0,1.35)),(hit,(.5,0,1.12)),(3.4,(.55,0,.98))),34,4,3.4,(.045*shk*math.sin(t*95),.045*shk*math.sin(t*83)))
 def s4(t):
     o=st(t,.25,.95); look=st(t,.9,1.1); tr=.006*math.sin(t*20)
-    Mm.pose(dict(t=t,pos=(1.12,.28,0),yaw=-.35,spine=(.02,0,0),chest=(.12*(1-o)+.06*st(t,2.4,3.1),0,0),head=(.26*(1-o)+.24*look+.0,.12*(1-o)-.12*look,.05*math.sin(t*1.4)+.06*st(t,1.2,1.8)),handL=kf(t,(0,(.10,-.33,1.40)),(.3,(.10,-.33,1.38)),(1.0,(.12,-.23,1.18)),(2.3,(.12,-.23,1.18)),(2.8,(.045+tr,-.235,1.315))),handR=kf(t,(0,(-.14,-.32,1.42)),(.4,(-.14,-.32,1.41)),(1.1,(-.14,-.22,1.16)),(2.3,(-.14,-.22,1.16)),(2.9,(-.045+tr,-.235,1.30))),poleL=(1,-.2,-.9),poleR=(-1,-.2,-.9),face={**dict(blink=kf(t,(0,1),(.55,1),(.85,.15),(.95,.0)).item() if t<1 else bl(t,1.15,1.7),wide=.95*look,brow=.35*look,browin=.5*look+.2,open=.10+.12*look+.25*st(t,2.7,3.0),oo=.4,smile=-.5*(1-look),gaze=(-.12*look,-.20*look)),**talk('s4','mam',t)},wind=(.02,.05,.01)))
+    Mm.pose(dict(t=t,pos=(1.12,.28,0),yaw=-.35,spine=(.02,0,0),chest=(.12*(1-o)+.06*st(t,2.4,3.1),0,0),head=(.26*(1-o)+.24*look+.0,.12*(1-o)-.12*look,.05*math.sin(t*1.4)+.06*st(t,1.2,1.8)),handL=kf(t,(0,(.10,-.36,1.36)),(.3,(.10,-.36,1.34)),(1.0,(.12,-.23,1.18)),(2.3,(.12,-.23,1.18)),(2.8,(.045+tr,-.235,1.315))),handR=kf(t,(0,(-.14,-.35,1.36)),(.4,(-.14,-.35,1.35)),(1.1,(-.14,-.22,1.16)),(2.3,(-.14,-.22,1.16)),(2.9,(-.045+tr,-.235,1.30))),poleL=(1,-.2,-.9),poleR=(-1,-.2,-.9),face={**dict(blink=kf(t,(0,1),(.55,1),(.85,.15),(.95,.0)).item() if t<1 else bl(t,1.15,1.7),wide=.95*look,brow=.35*look,browin=.5*look+.2,open=.10+.12*look+.25*st(t,2.7,3.0),oo=.4,smile=-.5*(1-look),gaze=(-.12*look,-.20*look)),**talk('s4','mam',t)},wind=(.02,.05,.01)))
     Q.pose(dict(pos=(.15,-.25,0),yaw=1)); vis(Q,False); vis(S,False); power(False,t); gl.hide_render=False; gl.location=(.62,-.62,1.12); gl.data.energy=7+2.0*math.sin(t*5); drr.location=(0,-30,0); dust((0,0,0),-1)
     camset(kf(t,(0,(.80,-1.75,1.36)),(3.3,(.86,-1.18,1.39))),kf(t,(0,(1.09,.2,1.40)),(3.3,(1.09,.2,1.43))),45,1.8,None)
 def s5(t):
