@@ -22220,5 +22220,32 @@
   "spacing": "135 min after the 17:30 flagship widescreen (YouTube); no other Calgary Insight post scheduled after 17:30 today in getScheduledPosts (15:41 check)",
   "instagram_skip_rate": null,
   "instagram_shares": null
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 31 (16:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-31 16:42 Calgary (22:42 UTC); data fetched via studio-probe 7677952 (tts.py restored 0b4ff9c)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z-22Z): high 5.8 C (max_air_temp_pst1hr 19Z-20Z), low -4.8 C (09Z); 4.6 C at 22Z and falling after sunset. Dec 31 top-5 high threshold 10.0 C (record 13.3 in 1958, from check-1041 hist_dec31.json): not met.",
+   "chinook": "largest 24 h rise 14.0 C (-8.2 C min_air_temp_pst1hr at 05Z to 5.8 C at 20Z): below the 15 C threshold; westerly winds 11-12 kt, gusts to 19 kt (35 km/h) in METAR",
+   "gust": "max gust 19 kt (35 km/h): below 80 km/h",
+   "snow": "no precipitation in METAR; not first snow",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings: []",
+   "traffic": "7 incidents since 07Z at fetch time; 365-day max 101: not rare",
+   "news": "WebSearch 16:45: no Calgary record, closure, outage, AQHI or river story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds (warm afternoon swing of 14.0 C is just under the 15 C chinook bar); nothing to watch; next check 19:41",
+  "evidence": "production/2026-12-31-MOMENT-watch/check-1641/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261231/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
