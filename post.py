@@ -114,7 +114,7 @@ for key,(a,b) in VO.items():
     for q in wd:
         if d.textlength((rows[-1]+' '+q).strip(),f)>(1500 if not vert else 900): rows.append(q)
         else: rows[-1]=(rows[-1]+' '+q).strip()
-    y0=(985 if not vert else 1400)-(len(rows)-1)*fs*1.12
+    y0=(985 if not vert else 820 if key=='b_v2' else 1400)-(len(rows)-1)*fs*1.12
     if lab: g_=bal(32); cw=d.textlength(lab,g_)+34; d.rounded_rectangle((W/2-cw/2,y0-86,W/2+cw/2,y0-40),16,fill=c); d.text((W/2,y0-63),lab,font=g_,fill='white',anchor='mm')
     for i,q in enumerate(rows): d.text((W/2,y0+i*fs*1.12),q,font=f,fill='white' if lab else '#ffe9a0',stroke_width=7,stroke_fill='#1a1020',anchor='mm')
     ov(im,a,b+.15)
@@ -127,11 +127,11 @@ def bar(a,b,p,lab='SUSU POWER'):
 HOOK={'fin':'AAJ MAMA KO PATA CHAL JAYEGA!','e1':'MAMA BHI HERO?!','e2':'POWER KHATAM?!'}[ep]; s0=SEG[0]; 
 if vert:
     hh={'fin':['MAMA KO PATA','CHAL GAYA!'],'e1':['MAMA BHI','HERO THI?!'],'e2':['PAANI CHOR','VS SUSUMAN!']}[ep]
-    im,d=new(); [big(d,(W/2,210+i*150),q,140,'#ffffff' if i==0 else '#ffd21f') for i,q in enumerate(hh)]; ov(im,0,2.3)
+    im,d=new(); [big(d,(W/2,{'fin':210,'e1':1000,'e2':1000}[ep]+i*150),q,140,'#ffffff' if i==0 else '#ffd21f') for i,q in enumerate(hh)]; ov(im,0,2.3)
 else: stick(HOOK,0,TL[s0][1],*(((W/2,120),104,-2) if ep=='fin' else ((420,850),104,-4) if ep=='e2' else ((440,170),100,-4)))
 def S(s,t,a,b,xy,sz,**k):
     if s in TL: 
-        if vert: xy=(W/2,330); sz=int(sz*.9)
+        if vert: xy=(W/2,330); sz=int(sz*.9); a=max(a,2.35) if s==s0 else a
         stick(t,at(s,a),at(s,b) if b else at(s,TL[s][1]),xy,sz,**k)
 S('f3','18 BAAR!',P.get('f3',{}).get('c',{}).get('f_m2',0)+.75 if ep=='fin' else 0,None,(1450,300),170); S('s2','SUUU-SUUU-MAN!',2.75,4.5,(W/2,130),150); 
 S('b1','USOOL #1',.5,None,(330,150),110); S('b4','USOOL #2',.5,None,(330,150),110); S('b7','DHADAAM!',.05,1.2,(1450,230),150); S('b16','AAJ KA SABAK: HAATH DHONA!',.2,None,(W/2,110),92,rot=-1); S('f8','AAJ KA SABAK: MAMA BABA KO BATAO!',.2,None,(W/2,105),84,rot=-1); S('c16','AAJ KA SABAK: PAANI BACHAO!',.2,None,(W/2,105),92,rot=-1); S('c3','1 BALTI = 1000 RUPAY!',1.8,None,(1350,190),110); S('c17','NAQLI SUSUMAN?!',1.7,None,(W/2,130),130); S('b14','SUKHA SETH',.1,1.6,(W/2,130),140,fill='#9dff5a',st='#10240a'); S('f12','MAMA BHI HERO?!',.6,3.2,(1330,220),120)
