@@ -1,0 +1,38 @@
+name: Susuman 3D fixes
+on: { push: { branches: [susuman-3d-fix] } }
+permissions: { contents: write }
+concurrency: { group: susuman-3d-fix, cancel-in-progress: true }
+jobs:
+  r_fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix: { c: ["e1 b6 0:14 1", "e1 b6 14:28 1", "e1 b6 28:42 1", "e1 b6 42:56 1", "e2 c9 0:14 1", "e2 c9 14:28 1", "e2 c9 28:42 1", "e2 c9 42:56 1", "e2 c9 56:70 1", "e2 c9 70:84 1", "e2 c9 84:90 1"] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libice6 libegl1 >/dev/null
+          pip install -q bpy==5.3.1 scikit-image scipy
+      - run: |
+          set -- ${{ matrix.c }}
+          if [ "$4" = 1 ]; then export VERT=1 W=810; else export W=1600; fi
+          SPP=12 python eps.py $1 $2 $3 out 2>&1 | grep -E "OK|Error|line"
+          echo "n=$(echo $1_$2_$3_$4 | tr ':' '-')" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        with: { name: "fix__${{ env.n }}", path: out }
+  j_fix:
+    needs: [r_fix]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
+      - uses: actions/download-artifact@v4
+        with: { path: fr, pattern: "fix__*", merge-multiple: true }
+      - run: |
+          mkdir o; for s in $(ls fr | sed 's/_.*//' | sort -u); do (cd fr; ls ${s}_*.jpg | sed "s/.*/file '&'/" > $s.txt); ffmpeg -v error -r 24 -f concat -safe 0 -i fr/$s.txt -c:v libx264 -crf 13 -preset medium -pix_fmt yuv420p o/$s.mp4; done; ls fr/*.jpg > o/list.txt
+          cd o; git init -q -b susuman-3d-out-fix4; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm "3D render fix"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-out-fix4

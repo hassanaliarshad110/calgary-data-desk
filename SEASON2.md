@@ -11,9 +11,9 @@ Hassan (Dec 30, 2026): the 3D look is approved; Season 2 is all 3D; everything i
 ## Episodes
 | # | Status | Title | Beats |
 |---|---|---|---|
-| Ep 28 | MADE, Mon 2027-01-04 | Season 1 finale: Mama Ko Pata Chal Gaya! | mela, drone, kara, reveal, sandook |
-| S2E1 | MADE, Mon 2027-01-11 | Mama Bhi Hero Thi! | old kara, training on the roof, Baba and the bulb, taps run dry, Seth |
-| S2E2 | MADE, Mon 2027-01-18 | Paani Chor! | Seth sells water, power gone mid-fight, neighbours give water drop by drop, Mama + Susuman together, NEW Susuman on TV |
+| Ep 28 | MADE AND SCHEDULED, Mon 2027-01-04 | Season 1 finale: Mama Ko Pata Chal Gaya! | mela, drone, kara, reveal, sandook |
+| S2E1 | MADE AND SCHEDULED, Mon 2027-01-11 | Mama Bhi Hero Thi! | old kara, training on the roof, Baba and the bulb, taps run dry, Seth |
+| S2E2 | MADE AND SCHEDULED, Mon 2027-01-18 | Paani Chor! | Seth sells water, power gone mid-fight, neighbours give water drop by drop, Mama + Susuman together, NEW Susuman on TV |
 | S2E3 | NEXT, Mon 2027-01-25 | Naqli Susuman! | COLD OPEN: the green-caped boy "saves" a kite and breaks the whole clothesline; everyone cheers him; Qasim is jealous; the fake gets stuck on the tanki; Qasim rescues him in secret and lets him keep the clapping. Lesson: a good deed does not need applause |
 | S2E4 | TODO, Feb 1 | Mama Ki Cape Dhul Gayi! | COLD OPEN: Mama's cape shrinks in the wash as a runaway cycle-rickshaw rolls downhill; she saves it in a dupatta; Baba finds a tiny cape. Lesson: hold a grown-up's hand on the road |
 | S2E5 | TODO, Feb 8 | Baba Ne Dekh Liya?! | COLD OPEN: Baba's torch hits Susuman's face in the dark; Mama, Sakina and Mano the cat cover up faster and faster. Lesson: say sorry when you break something |
@@ -35,7 +35,14 @@ Mix in every episode: extreme close-up (eyes, kara, mouth), close-up, over the s
 5. `python3 post.py <ep> <0|1>`: score, effects, mix, subtitles, tags, end screen, final MP4. It needs `/home/claude/susu` (branch susuman-kit) for fonts and `musiclib.py`, and the clips in `out_<ep>` / `out_<ep>v`. It prints the quietest voice margins: all must be 10 dB or more. Add the new episode's moods, effects, stickers and vertical shot list in the tables near the top.
 
 ## Voices
-Qasim, Sakina, Amara: Kokoro. Mama: ur-PK-UzmaNeural. Narrator: ur-PK-AsadNeural. Baba and Sukha Seth: ur-IN-SalmanNeural with different pitch (new in Season 2, waiting for Hassan's ear).
+Qasim, Sakina, Amara: Kokoro. Mama: ur-PK-UzmaNeural. Narrator: ur-PK-AsadNeural. Baba and Sukha Seth: ur-IN-SalmanNeural with different pitch (new in Season 2; Hassan watched S2E1 on Dec 30 and said "Its good").
 
 ## Publishing (Metricool brand 8051708, Asia/Karachi)
 Files go to `susuman-media/<folder>/`, used by raw.githubusercontent.com URL. YouTube 16:9 Monday 18:30; Instagram Reel 19:35; Facebook Reel 19:35 as its own post, link only in the first comment; YouTube Short Tuesday 18:30. Titles start with the danger in Devanagari, then a Roman keyword, then "Susuman S2 Ep N | Hindi Urdu Cartoon for Kids". No TikTok.
+
+## Lessons from the first three episodes (check these on the previews)
+- Red cape: when a character falls or the camera is above, the cape can blow across the face and look like blood. Hide it (`HQ.cape.o.hide_render=True`) in such shots.
+- Hook text and stickers must never cover a face, in both shapes. In the Reel put the hook around y 1000.
+- Vertical shots of two people or of flying need a wider lens (`VT` in eps.py), and the subtitle must not sit on a small character.
+- No floating doors or walls: look at the set edges in every new angle.
+- Small fixes: render only the shots that changed on branch `susuman-3d-fix` (workflow `fix3d.yml`), then swap the clips into `out_<ep>`.
