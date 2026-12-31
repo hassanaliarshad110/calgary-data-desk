@@ -17987,7 +17987,7 @@
     "confirmed_by": "2026-12-24 PM run (getScheduledPosts)"
    }
   ],
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2026-12-24",
@@ -21913,5 +21913,44 @@
   "publish_at": "2026-12-31T11:00",
   "timing_note": "11:00 slot kept (not passed when scheduled at 07:28). A YouTube-only post (Origins film 'Why Does Calgary Have Curved Streets?', Metricool 494805290) is also at 11:00, on a different platform; Origins Part 2 (Instagram + YouTube) is at 10:00, 60 minutes earlier.",
   "status": "scheduled"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "NOSTALGIA",
+  "type": "nostalgia",
+  "series": "Remember This, Calgary?",
+  "category": "nostalgia",
+  "episode": 5,
+  "title": "Happy Valley: This Calgary Neighbourhood Was an Amusement Park | Remember This, Calgary?",
+  "topic": "Happy Valley, a year-round amusement park west of the city beside the Bow River (opened 1961; indoor and outdoor pools, trail rides, campground, ski hill; operated to about the late 1970s per the VRCA); first Valley Ridge homes in the early 1990s; today Valley Ridge (NW Calgary) with a golf course on part of the old park land",
+  "topic_used": "Happy Valley / Valley Ridge",
+  "decade": "1970s",
+  "years": "about 1961 to the late 1970s (VRCA); THEN -> NOW today",
+  "hook": "This Calgary neighbourhood used to be an amusement park.",
+  "changed_from_calendar": null,
+  "sources": [
+   "https://vrca.community/memberships/welcome-package/",
+   "https://www.creb.com/News/CREBNow/2020/July/fleeting_fun_remembering_bonzai_waterslide/",
+   "https://mycalgary.com/community/calgary/nw-communities/montgomery/montgomery-memories-part-11-entertainment/",
+   "https://unofficialnetworks.com/2026/07/17/calgarys-lost-ski-resort-the-story-of-happy-valley-disneyland-of-calgary/",
+   "https://unofficialnetworks.com/2026/01/02/lost-ski-areas-calgary/",
+   "https://en.wikipedia.org/wiki/Valley_Ridge,_Calgary",
+   "https://www.creb.com/News/CREBNow/2021/March/golf_course_connections_valley_ridge/",
+   "https://cmcalgary.ca/calgary/communities/valley-ridge/",
+   "https://www.pgaofalberta.com/our-members/find-facility/valley-ridge-gc-471/",
+   "https://www.travelalberta.com/map?id=10815"
+  ],
+  "image_rights": "planned all engine-drawn; map OSM + City of Calgary Open Data (credited); no photos, logos or people",
+  "package": "packages/2026-12-31-NOSTALGIA-happy-valley.md",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 7,
+   "verdict": "NOT APPROVED",
+   "report": "audits/2026-12-31-NOSTALGIA.md",
+   "note": "R1: closing date ('by the 1980s') conflicted, how it became a neighbourhood unexplained, weak sources, pool drawing, ending length. R2: 1976 golf-course date traced to one origin and conflicted with a 1980 build year; Google Sites page mislabelled VRCA. R3: all 7 claims PASS; not approved only because the on-screen source line left out three sources cited in the claims table (CMcalgary, PGA of Alberta, Travel Alberta). Credit line fixed in the package after R3, not re-audited (3-round limit)."
+  },
+  "first_comment_link_check": "curl -L https://calgaryinsight.ca/communities/valley-ridge/ -> HTTP 200; audit round 2 WebFetch -> HTTP 200",
+  "status": "blocked-by-audit",
+  "reason": "Fact audit not APPROVED within 3 rounds (PLAYBOOK 3b.4); not narrated, rendered or posted. Package ready for a fresh audit."
  }
 ]
