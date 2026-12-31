@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Wave Homes · Unofficial design concept</title>
+<meta name="description" content="Unofficial design concept for Wave Homes, a custom home builder in NE Calgary. Made by Hassan Ali, Calgary Insight. Not the official website.">
+<meta property="og:title" content="Wave Homes · Unofficial design concept">
+<meta property="og:description" content="A concept website for Wave Homes in NE Calgary. Not the official site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F2233'/%3E%3Cpath d='M7 15l9-7 9 7' fill='none' stroke='%23C9AE7C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 22c3-3 6-3 9 0s6 3 9 0' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF8F4; --bg-2:#F2EEE6; --card:#FFFFFF; --ink:#0F2233; --ink-2:#3B4A57; --muted:#6B7680; --line:#E3DDD1;
+  --navy:#0F2233; --navy-2:#18324A; --sand:#B39A6B; --sand-2:#C9AE7C; --sand-soft:#EFE6D6;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+svg{display:block;flex:none}
+button{font-family:inherit}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.03em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.025em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.02em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-0.015em}
+.heading-5{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.01em}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)} .ink2{color:var(--ink-2)}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:16px}
+:focus-visible{outline:2px solid var(--sand);outline-offset:2px;border-radius:8px}
+
+/* concept banner */
+.concept{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--navy);color:#fff;padding:8px 16px;text-align:center}
+.concept p{font-size:12px;line-height:16px;font-weight:500}
+.concept b{color:var(--sand-2);font-weight:600}
+
+/* nav */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(250,248,244,0.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(15,34,51,0.08);width:max-content;max-width:calc(100% - 32px)}
+.brand{display:flex;align-items:center;gap:8px}
+.brand-name{font-size:16px;line-height:24px;font-weight:600;letter-spacing:0.02em}
+.brand-name span{color:var(--sand)}
+.nav-links{display:flex;gap:4px}
+.nav-links a{padding:8px 12px;border-radius:8px;color:var(--ink-2);transition:background-color .3s var(--ease),color .3s var(--ease)}
+.nav-links a:hover{background:var(--bg-2);color:var(--ink)}
+.nav-links a.is-current{color:var(--ink);background:var(--bg-2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;transition:transform .5s var(--ease),background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);cursor:pointer;border:1px solid transparent;white-space:nowrap}
+.btn:active{transform:scale(0.98)}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);background:var(--card);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--sand);transform:translateY(-1px)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);align-items:center;justify-content:center;cursor:pointer}
+.menu-btn i{position:absolute;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn{position:relative}
+.menu-btn i:nth-child(1){transform:translateY(-4px)} .menu-btn i:nth-child(2){transform:translateY(4px)}
+.menu-open .menu-btn i:nth-child(1){transform:rotate(45deg)} .menu-open .menu-btn i:nth-child(2){transform:rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(250,248,244,0.96);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:96px 24px 64px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{font-size:30px;line-height:36px;font-weight:600;padding:8px 0;opacity:0;transform:translateY(24px);transition:transform .5s var(--ease),opacity .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* layout */
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{padding:96px 0}
+.eyebrow{color:var(--sand);margin-bottom:16px;display:block}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+/* hero */
+.hero{padding:160px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{max-width:680px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px;color:var(--ink-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.proof{margin-top:32px;display:flex;gap:12px;align-items:flex-start;max-width:520px;padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.proof .q{flex:1}
+.proof cite{display:block;font-style:normal;margin-top:4px}
+.plan{border-radius:24px;background:var(--navy);padding:24px;position:relative;overflow:hidden;border:1px solid var(--navy)}
+.plan svg{width:100%;height:auto}
+.plan .tag{display:inline-block;margin-top:8px;background:rgba(255,255,255,0.08);color:#fff;padding:8px 12px;border-radius:12px;border:1px solid rgba(255,255,255,0.14)}
+.draw path,.draw line,.draw rect,.draw polyline{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.6s var(--ease) forwards}
+.draw .d2{animation-delay:.4s}.draw .d3{animation-delay:.8s}.draw .d4{animation-delay:1.2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.fact{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.fact strong{display:block;font-size:30px;line-height:36px;font-weight:600;color:var(--navy)}
+.fact span{display:block;margin-top:4px}
+
+/* styles */
+.styles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.style{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line);transition:transform .5s var(--ease),border-color .3s var(--ease)}
+.style:hover{transform:translateY(-4px);border-color:var(--sand)}
+.style .ic{width:48px;height:48px;border-radius:12px;background:var(--sand-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--navy)}
+.style p{margin-top:8px}
+
+/* communities */
+.alt{background:var(--bg-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink-2);transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.chip:hover{border-color:var(--sand)}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.comms{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.comm{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:8px;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.comm.hide{display:none}
+.comm .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{white-space:nowrap;padding:4px 8px;border-radius:999px;font-size:12px;line-height:16px;font-weight:600}
+.b-open{background:#E4F1E8;color:#1F6B3A}
+.b-sold{background:#EFE9E1;color:#7A6A55}
+.b-info{background:#E5ECF3;color:#22476B}
+.comm .area{color:var(--sand)}
+
+/* features tabs */
+.tabs{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:start}
+.tablist{display:flex;flex-direction:column;gap:4px}
+.tab{text-align:left;padding:12px 16px;border-radius:12px;border:1px solid transparent;background:none;cursor:pointer;color:var(--ink-2);font-family:inherit;display:flex;gap:12px;align-items:center;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.tab:hover{background:var(--card)}
+.tab[aria-selected="true"]{background:var(--card);border-color:var(--line);color:var(--ink)}
+.tabpanel{padding:32px;border-radius:24px;background:var(--card);border:1px solid var(--line);min-height:320px}
+.tabpanel[hidden]{display:none}
+.tabpanel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.tabpanel li{display:flex;gap:8px;align-items:flex-start}
+.tabpanel li svg{margin-top:2px;color:var(--sand)}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.spec div{padding:16px;border-radius:12px;background:var(--bg)}
+.spec strong{display:block;font-size:24px;line-height:32px;font-weight:600;color:var(--navy)}
+
+/* tagline reveal */
+.reveal-sec{padding:128px 0}
+.tagline{max-width:880px}
+.tagline .w{color:rgba(15,34,51,0.28);transition:color .6s var(--ease)}
+.tagline .w.on{color:var(--ink)}
+
+/* warranty */
+.warranty{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wcard{padding:32px;border-radius:24px;background:var(--navy);color:#fff;border:1px solid var(--navy)}
+.wcard strong{display:block;font-size:48px;line-height:48px;font-weight:600;color:var(--sand-2)}
+.wcard p{margin-top:12px;color:rgba(255,255,255,0.78)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.step .n{width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;margin-bottom:16px}
+.step p{margin-top:8px}
+.note{margin-top:24px}
+
+/* founder */
+.founder{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center}
+.mono-card{aspect-ratio:4/5;border-radius:24px;background:var(--navy);display:flex;align-items:center;justify-content:center;border:1px solid var(--navy)}
+.founder blockquote{margin-top:24px;padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+
+/* reviews */
+.reviews{columns:2;column-gap:16px}
+.review{break-inside:avoid;margin-bottom:16px;padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.review .stars{display:flex;gap:2px;color:var(--sand);margin-bottom:12px}
+.review footer{margin-top:16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.src{margin-top:8px}
+.src a{text-decoration:underline;text-underline-offset:2px}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:12px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{transition:transform .5s var(--ease)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq .a{padding:0 24px 24px;color:var(--ink-2)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.1fr 1fr;gap:32px}
+.cta-card{padding:48px;border-radius:24px;background:var(--navy);color:#fff;border:1px solid var(--navy)}
+.cta-card p{color:rgba(255,255,255,0.78);margin-top:16px;max-width:520px}
+.cta-card .btn-primary{background:var(--sand-2);color:var(--navy)}
+.cta-card .btn-primary:hover{background:#D8BF90}
+.cta-card .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,0.24)}
+.info{display:flex;flex-direction:column;gap:12px}
+.info a,.info div{display:flex;gap:16px;align-items:center;padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);transition:border-color .3s var(--ease),transform .5s var(--ease)}
+.info a:hover{border-color:var(--sand);transform:translateY(-2px)}
+.info .ic{width:40px;height:40px;border-radius:12px;background:var(--sand-soft);display:flex;align-items:center;justify-content:center;color:var(--navy)}
+footer.site{padding:48px 0 96px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+.rise{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rise.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav-links,.nav .btn-primary{display:none}
+  .menu-btn{display:flex}
+  .nav{gap:16px}
+  .hero-grid,.tabs,.founder,.contact{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .styles,.warranty{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .tablist{flex-direction:row;overflow-x:auto;padding-bottom:4px}
+  .tab{white-space:nowrap}
+  .mono-card{aspect-ratio:16/9}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  section{padding:64px 0}
+  .hero{padding:120px 0 48px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .facts,.styles,.warranty,.steps{grid-template-columns:1fr}
+  .fact strong{font-size:24px;line-height:32px}
+  .tabpanel{padding:24px}
+  .tabpanel ul,.spec{grid-template-columns:1fr}
+  .reviews{columns:1}
+  .cta-card{padding:32px 24px}
+  .wcard strong{font-size:36px;line-height:40px}
+  .reveal-sec{padding:80px 0}
+  .hero-cta .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .rise{transform:none;transition:opacity .3s linear}
+  .draw path,.draw line,.draw rect,.draw polyline{animation:none;stroke-dashoffset:0}
+  .tagline .w{color:var(--ink)!important;transition:none}
+  .panel a{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note"><p><b>Unofficial design concept</b> by Hassan Ali · Calgary Insight. Not the official Wave Homes website.</p></div>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top" aria-label="Wave Homes concept, back to top">
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0F2233"/><path d="M7 15l9-7 9 7" fill="none" stroke="#C9AE7C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 22c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="brand-name">WAVE <span>HOMES</span></span>
+  </a>
+  <div class="nav-links body-5">
+    <a href="#top" class="is-current" aria-current="page">Home</a>
+    <a href="#styles">Homes</a>
+    <a href="#communities">Communities</a>
+    <a href="#features">Features</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="btn btn-primary button-sm" href="tel:+14037640222">
+    <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg>
+    Call 403.764.0222</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><i></i><i></i></button>
+</nav>
+<div class="panel" id="panel" aria-hidden="true">
+  <a href="#styles">Homes</a>
+  <a href="#communities">Communities</a>
+  <a href="#features">Features</a>
+  <a href="#process">Process</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow caption-3">Custom home builder · NE Calgary</span>
+      <h1 class="heading-1">Your custom home,<br>built the way<br>you pictured it</h1>
+      <p class="sub body-3">Wave Homes builds duplexes, laned homes, front attached garage homes, infills and custom estate houses across Calgary, Airdrie and Chestermere. You choose the layout and the finishes. Ricky Kaler's team builds it.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14037640222">
+          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg>
+          Talk to a builder</a>
+        <a class="btn btn-ghost btn-lg button-md" href="#communities">See where we build</a>
+      </div>
+      <figure class="proof">
+        <svg width="24" height="24" viewBox="0 0 256 256" fill="#B39A6B" aria-hidden="true"><path d="M100 56H40a16 16 0 0 0-16 16v64a16 16 0 0 0 16 16h60v8a32 32 0 0 1-32 32 8 8 0 0 0 0 16 48.05 48.05 0 0 0 48-48V72a16 16 0 0 0-16-16zm116 0h-60a16 16 0 0 0-16 16v64a16 16 0 0 0 16 16h60v8a32 32 0 0 1-32 32 8 8 0 0 0 0 16 48.05 48.05 0 0 0 48-48V72a16 16 0 0 0-16-16z"/></svg>
+        <blockquote class="q body-6 ink2">"Wave Homes allowed me to move walls, add more square footage, choose my flooring, my tile, my trim, my countertops..."<cite class="caption-4 muted">Homeowner review, wavehomes.ca</cite></blockquote>
+      </figure>
+    </div>
+    <div class="plan" aria-hidden="true">
+      <svg class="draw" viewBox="0 0 520 410" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="40" y="40" width="440" height="320" rx="4" stroke="#C9AE7C" stroke-width="3"/>
+        <line class="d2" x1="260" y1="40" x2="260" y2="210" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2"/>
+        <line class="d2" x1="40" y1="210" x2="360" y2="210" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2"/>
+        <line class="d3" x1="360" y1="210" x2="360" y2="360" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2"/>
+        <polyline class="d3" points="150,210 150,280 40,280" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2"/>
+        <path class="d4" d="M260 120 a40 40 0 0 1 40 40" stroke="#C9AE7C" stroke-opacity=".8" stroke-width="2"/>
+        <path class="d4" d="M150 210 a36 36 0 0 0 36 -36" stroke="#C9AE7C" stroke-opacity=".8" stroke-width="2"/>
+        <rect class="d3" x="290" y="70" width="160" height="60" rx="4" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>
+        <rect class="d4" x="380" y="250" width="70" height="80" rx="4" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>
+        <line class="d4" x1="40" y1="395" x2="480" y2="395" stroke="#C9AE7C" stroke-opacity=".6" stroke-width="1.5"/>
+        <line x1="40" y1="388" x2="40" y2="402" stroke="#C9AE7C" stroke-opacity=".6" stroke-width="1.5"/>
+        <line x1="480" y1="388" x2="480" y2="402" stroke="#C9AE7C" stroke-opacity=".6" stroke-width="1.5"/>
+        <text x="150" y="128" fill="#FFFFFF" fill-opacity=".75" font-family="Manrope" font-size="14" font-weight="500" text-anchor="middle">Great room</text>
+        <text x="370" y="170" fill="#FFFFFF" fill-opacity=".75" font-family="Manrope" font-size="14" font-weight="500" text-anchor="middle">Kitchen + island</text>
+        <text x="250" y="292" fill="#FFFFFF" fill-opacity=".75" font-family="Manrope" font-size="14" font-weight="500" text-anchor="middle">Front attached garage</text>
+        <text x="95" y="250" fill="#FFFFFF" fill-opacity=".55" font-family="Manrope" font-size="12" font-weight="500" text-anchor="middle">Mudroom</text>
+      </svg>
+      <span class="tag caption-4">Illustration only · not a Wave Homes plan</span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="facts">
+      <div class="fact rise"><strong>10</strong><span class="body-6 muted">Calgary, Airdrie and Chestermere communities built in</span></div>
+      <div class="fact rise"><strong>10 ft</strong><span class="body-6 muted">Ceilings among the interior options</span></div>
+      <div class="fact rise"><strong>R&#8209;40</strong><span class="body-6 muted">Ceiling insulation in the energy package</span></div>
+      <div class="fact rise"><strong>25 yr</strong><span class="body-6 muted">Roof and exterior warranty, standard</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="styles">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">Home styles</span>
+      <h2 class="heading-2">One builder for every stage of life</h2>
+      <p class="body-3 ink2">From a first home to a custom estate, every Wave home is planned with you, from the layout to the finished product.</p>
+    </div>
+    <div class="styles">
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M240 208h-16v-92.46l5.66 5.66a8 8 0 0 0 11.31-11.32l-96-96a16 16 0 0 0-22.62 0l-96 96a8 8 0 0 0 11.31 11.32L32 115.54V208H16a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16zM48 99.54l80-80 80 80V208h-40v-56a8 8 0 0 0-8-8H96a8 8 0 0 0-8 8v56H48zM152 208h-48v-48h48z"/></svg></div><h3 class="heading-6">Front attached garage homes</h3><p class="body-6 muted">Plans from 1,700+ to 2,000+ sq ft, with pond lots in Kinniburgh, Chestermere.</p></article>
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M232 208h-8V96a8 8 0 0 0-3.56-6.66l-80-53.33a8 8 0 0 0-8.88 0L128 38.38 124.44 36a8 8 0 0 0-8.88 0l-80 53.33A8 8 0 0 0 32 96v112h-8a8 8 0 0 0 0 16h208a8 8 0 0 0 0-16zM48 100.28l72-48 72 48V208h-32v-48a8 8 0 0 0-8-8H104a8 8 0 0 0-8 8v48H48zM144 208h-32v-40h32zm64 0V100.28L142.42 56.6 136 52.31 128 47l8-5.34 72 48z"/></svg></div><h3 class="heading-6">Duplex and laned homes</h3><p class="body-6 muted">Smart footprints for first time buyers and families who want more space for the money.</p></article>
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M232 224H24a8 8 0 0 1 0-16h8V40a16 16 0 0 1 16-16h96a16 16 0 0 1 16 16v48h48a16 16 0 0 1 16 16v104h8a8 8 0 0 1 0 16zm-24-16V104h-48v104zM48 208h96V40H48zm24-128a8 8 0 0 1 8-8h32a8 8 0 0 1 0 16H80a8 8 0 0 1-8-8zm0 40a8 8 0 0 1 8-8h32a8 8 0 0 1 0 16H80a8 8 0 0 1-8-8zm0 40a8 8 0 0 1 8-8h32a8 8 0 0 1 0 16H80a8 8 0 0 1-8-8z"/></svg></div><h3 class="heading-6">Inner city infills</h3><p class="body-6 muted">Modern infill projects in established neighbourhoods such as Parkdale in NW Calgary.</p></article>
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M239.98 128a8 8 0 0 1-8 8H136v80a8 8 0 0 1-16 0v-80H24a8 8 0 0 1-5.66-13.66l104-104a8 8 0 0 1 11.32 0l104 104a8 8 0 0 1 2.32 5.66zM43.31 120h169.38L128 35.31z"/></svg></div><h3 class="heading-6">Custom estate houses</h3><p class="body-6 muted">Large exclusive lots, such as the seven estate lots in The Canals, Airdrie.</p></article>
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M240 208h-8V88a8 8 0 0 0-8-8h-64V40a8 8 0 0 0-8-8H40a8 8 0 0 0-8 8v168h-8a8 8 0 0 0 0 16h216a8 8 0 0 0 0-16zM168 96h48v112h-48zM48 48h96v160h-24v-48a8 8 0 0 0-8-8H80a8 8 0 0 0-8 8v48H48zm56 160H88v-40h16zM64 72a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H72a8 8 0 0 1-8-8zm48 0a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16h-16a8 8 0 0 1-8-8zm-48 40a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H72a8 8 0 0 1-8-8zm48 0a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16h-16a8 8 0 0 1-8-8z"/></svg></div><h3 class="heading-6">Multi family</h3><p class="body-6 muted">Rubix in Skyview Ranch, NE Calgary, and townhomes in Bayside, Airdrie.</p></article>
+      <article class="style rise"><div class="ic"><svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor"><path d="M227.31 73.37 182.63 28.68a16 16 0 0 0-22.63 0L36.69 152A15.86 15.86 0 0 0 32 163.31V208a16 16 0 0 0 16 16h44.69a15.86 15.86 0 0 0 11.31-4.69L227.31 96a16 16 0 0 0 0-22.63zM92.69 208H48v-44.69l88-88L180.69 120zM192 108.68 147.31 64l24-24L216 84.68z"/></svg></div><h3 class="heading-6">Fully custom builds</h3><p class="body-6 muted">Move walls, add square footage, pick every finish. Contemporary, mid century modern, country and cottage styles.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="communities" class="alt">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">Communities</span>
+      <h2 class="heading-2">Where Wave builds</h2>
+      <p class="body-3 ink2">Filter by city to see what is open now and what has sold out. Call for current lots and plans.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter communities">
+      <button class="chip button-sm" aria-pressed="true" data-f="all">All</button>
+      <button class="chip button-sm" aria-pressed="false" data-f="calgary">Calgary</button>
+      <button class="chip button-sm" aria-pressed="false" data-f="airdrie">Airdrie</button>
+      <button class="chip button-sm" aria-pressed="false" data-f="chestermere">Chestermere</button>
+      <button class="chip button-sm" aria-pressed="false" data-f="open">Open now</button>
+    </div>
+    <div class="comms" id="comms">
+      <article class="comm" data-c="chestermere open"><div class="row"><h3 class="heading-6">Kinniburgh</h3><span class="badge b-open">Lots available</span></div><span class="caption-4 area">Southeast Chestermere</span><p class="body-6 muted">Front attached garage pond lots. Plans from 1,700+, 1,800+ and 2,000+ sq ft.</p></article>
+      <article class="comm" data-c="airdrie open"><div class="row"><h3 class="heading-6">The Canals</h3><span class="badge b-open">7 estate lots</span></div><span class="caption-4 area">Airdrie</span><p class="body-6 muted">Large executive homes on large lots in a quiet, established canal community.</p></article>
+      <article class="comm" data-c="airdrie open"><div class="row"><h3 class="heading-6">Midtown</h3><span class="badge b-open">Lots available</span></div><span class="caption-4 area">Central Airdrie</span><p class="body-6 muted">Showhome video and virtual tour available. Ask about current lots.</p></article>
+      <article class="comm" data-c="airdrie open"><div class="row"><h3 class="heading-6">Bayside</h3><span class="badge b-open">Townhomes</span></div><span class="caption-4 area">Airdrie</span><p class="body-6 muted">Multi family townhomes near the canal, Veterans Blvd and the QE2.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Rubix in Skyview</h3><span class="badge b-info">Multi family</span></div><span class="caption-4 area">Skyview Ranch, NE Calgary</span><p class="body-6 muted">Close to Stoney Trail, Metis Trail and about five minutes from YYC.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Inner City</h3><span class="badge b-info">Infills</span></div><span class="caption-4 area">Parkdale, NW Calgary</span><p class="body-6 muted">Near the Bow River pathways, Foothills Hospital and the University of Calgary.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Harvest Hills</h3><span class="badge b-sold">Sold</span></div><span class="caption-4 area">Northeast Calgary</span><p class="body-6 muted">Completed community.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Redstone</h3><span class="badge b-sold">Sold</span></div><span class="caption-4 area">Northeast Calgary</span><p class="body-6 muted">Completed community.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Nolan Hill</h3><span class="badge b-sold">Sold</span></div><span class="caption-4 area">Northwest Calgary</span><p class="body-6 muted">Completed community.</p></article>
+      <article class="comm" data-c="calgary"><div class="row"><h3 class="heading-6">Hamptons</h3><span class="badge b-sold">Sold</span></div><span class="caption-4 area">Northwest Calgary</span><p class="body-6 muted">Completed community.</p></article>
+    </div>
+    <p class="caption-5 muted note" id="empty" hidden>No communities match that filter yet. Call 403.764.0222 to ask what is coming next.</p>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">What comes in a Wave home</span>
+      <h2 class="heading-2">Standard where others charge extra</h2>
+    </div>
+    <div class="tabs rise">
+      <div class="tablist" role="tablist" aria-label="Home features">
+        <button class="tab title-3" role="tab" aria-selected="true" aria-controls="t-kitchen" id="b-kitchen">Kitchen</button>
+        <button class="tab title-3" role="tab" aria-selected="false" aria-controls="t-bath" id="b-bath" tabindex="-1">Bath</button>
+        <button class="tab title-3" role="tab" aria-selected="false" aria-controls="t-energy" id="b-energy" tabindex="-1">Energy</button>
+        <button class="tab title-3" role="tab" aria-selected="false" aria-controls="t-exterior" id="b-exterior" tabindex="-1">Exterior</button>
+        <button class="tab title-3" role="tab" aria-selected="false" aria-controls="t-interior" id="b-interior" tabindex="-1">Interior</button>
+      </div>
+      <div>
+        <div class="tabpanel" role="tabpanel" id="t-kitchen" aria-labelledby="b-kitchen">
+          <h3 class="heading-4">Every kitchen is custom</h3>
+          <p class="body-3 ink2" style="margin-top:12px">Choose any cabinets, any layout and any design: large islands, deep cabinets, extra storage.</p>
+          <ul class="body-6">
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Custom trim, door profiles and mouldings</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Countertops standard in every kitchen</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Top of the line appliances</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Layouts planned around how you cook</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="t-bath" aria-labelledby="b-bath" hidden>
+          <h3 class="heading-4">Master suites done properly</h3>
+          <p class="body-3 ink2" style="margin-top:12px">The master bedroom and kitchen are the two most used spaces in a home, so they get the best finishes.</p>
+          <ul class="body-6">
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Granite or quartz countertops</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Soft close cabinets</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Upgraded fixtures</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Top of the line finishes throughout</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="t-energy" aria-labelledby="b-energy" hidden>
+          <h3 class="heading-4">Built for Calgary winters</h3>
+          <div class="spec">
+            <div><strong>R&#8209;40</strong><span class="caption-4 muted">Ceilings</span></div>
+            <div><strong>R&#8209;20</strong><span class="caption-4 muted">Exterior walls</span></div>
+            <div><strong>R&#8209;35</strong><span class="caption-4 muted">Spray foam, cantilevers</span></div>
+            <div><strong>R&#8209;28</strong><span class="caption-4 muted">Spray foam, garage ceiling</span></div>
+            <div><strong>R&#8209;22</strong><span class="caption-4 muted">Spray foam, floor joists</span></div>
+            <div><strong>95%</strong><span class="caption-4 muted">High efficiency furnace</span></div>
+          </div>
+          <p class="body-6 muted" style="margin-top:16px">Plus a power direct vent hot water heater and low e, argon filled windows.</p>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="t-exterior" aria-labelledby="b-exterior" hidden>
+          <h3 class="heading-4">Curb appeal that lasts</h3>
+          <ul class="body-6">
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Stucco, vinyl or Hardie board finish</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>8 ft front door, many styles</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Concrete stairs, black glass railing option</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>30 year shingles and large windows</li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="t-interior" aria-labelledby="b-interior" hidden>
+          <h3 class="heading-4">Details you will notice every day</h3>
+          <ul class="body-6">
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Custom millwork and fireplace mouldings</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Open to below options, custom staircases</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Glass and metal railings</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>Wide plank engineered hardwood or luxury vinyl plank</li>
+            <li><svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32z"/></svg>10 foot ceilings</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal-sec alt" aria-label="Our promise">
+  <div class="wrap">
+    <p class="tagline heading-2" id="tagline">You choose the walls, the floors and the trim. We build the home you pictured, not the one a catalogue allows.</p>
+  </div>
+</section>
+
+<section id="warranty">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">Peace of mind</span>
+      <h2 class="heading-2">Covered long after possession day</h2>
+    </div>
+    <div class="warranty">
+      <div class="wcard rise"><strong>2 yr</strong><p class="body-3">New home warranty program on your essential home needs.</p></div>
+      <div class="wcard rise"><strong>10 yr</strong><p class="body-3">Foundation and building envelope coverage, standard.</p></div>
+      <div class="wcard rise"><strong>25 yr</strong><p class="body-3">Roof and exterior warranty on every Wave home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="alt">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">How it works</span>
+      <h2 class="heading-2">From land to possession day</h2>
+      <p class="body-3 ink2">Wave Homes walks every client through a 9 step process. Here it is at a glance.</p>
+    </div>
+    <div class="steps">
+      <div class="step rise"><div class="n">1</div><h3 class="heading-6">Talk to the team</h3><p class="body-6 muted">Call or email and get your own relations manager.</p></div>
+      <div class="step rise"><div class="n">2</div><h3 class="heading-6">Pick your lot</h3><p class="body-6 muted">Choose a community and an available lot.</p></div>
+      <div class="step rise"><div class="n">3</div><h3 class="heading-6">Design it together</h3><p class="body-6 muted">Your input from the layout through every finish.</p></div>
+      <div class="step rise"><div class="n">4</div><h3 class="heading-6">Build and move in</h3><p class="body-6 muted">Constant contact during the build, then possession day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="founder">
+  <div class="wrap founder">
+    <div class="mono-card rise" aria-hidden="true">
+      <svg width="120" height="120" viewBox="0 0 32 32"><path d="M7 15l9-7 9 7" fill="none" stroke="#C9AE7C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 22c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="rise">
+      <span class="eyebrow caption-3">Owner and founder</span>
+      <h2 class="heading-3">Meet Ricky Kaler</h2>
+      <p class="body-3 ink2" style="margin-top:16px">Ricky started as a young entrepreneur in India and moved to Canada for a more promising future. He worked, saved, bought real estate and flipped it, then founded Wave Homes out of a passion for building creative, affordable housing. Today Wave is a custom home builder and commercial developer across Calgary, Airdrie and the surrounding area, and Ricky still sits down with clients himself.</p>
+      <blockquote class="body-6 ink2">"Right away, Ricky and Dalip sat down with us to go over how we could achieve our vision and when all was said and done, it turned out to be incredible."<span class="caption-4 muted" style="display:block;margin-top:8px">Jeremiah &amp; Sasha, homeowners</span></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="alt">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">Reviews</span>
+      <h2 class="heading-2">What Wave homeowners say</h2>
+      <p class="src caption-5 muted">Quoted from the testimonials Wave Homes publishes at <a href="https://wavehomes.ca/testimonials.html" rel="noopener">wavehomes.ca/testimonials.html</a>. Shortened, words unchanged.</p>
+    </div>
+    <div class="reviews">
+      <figure class="review rise"><blockquote class="body-3">"Wave Homes allowed me to move walls, add more square footage, choose my flooring, my tile, my trim, my countertops and even let me get black trim for my windows (I've always wanted black trim)."</blockquote><footer><span class="title-4">Wave homeowner</span><span class="caption-5 muted">wavehomes.ca</span></footer></figure>
+      <figure class="review rise"><blockquote class="body-3">"From start to finish they were in constant contact, bringing us back down to earth when we were worried about some things and fixing all issues we had promptly and professionally."</blockquote><footer><span class="title-4">James &amp; Sharline</span><span class="caption-5 muted">wavehomes.ca</span></footer></figure>
+      <figure class="review rise"><blockquote class="body-3">"They have been extremely responsive to any questions we had and helped make the process as smooth as possible for us as first time homebuyers."</blockquote><footer><span class="title-4">Lee&#8209;shawn &amp; Andre</span><span class="caption-5 muted">wavehomes.ca</span></footer></figure>
+      <figure class="review rise"><blockquote class="body-3">"They treated me like a VIP and I was very impressed with how responsive they were."</blockquote><footer><span class="title-4">Dale</span><span class="caption-5 muted">wavehomes.ca</span></footer></figure>
+      <figure class="review rise"><blockquote class="body-3">"Whether you're looking to build custom or want to look into some layouts that fit your criteria, Ricky is always willing to help out."</blockquote><footer><span class="title-4">Chantelle</span><span class="caption-5 muted">wavehomes.ca</span></footer></figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="eyebrow caption-3">FAQ</span>
+      <h2 class="heading-2">Questions buyers ask first</h2>
+    </div>
+    <div class="faq rise">
+      <details><summary class="title-2">Where does Wave Homes build?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">Calgary, Airdrie and Chestermere. Open now: Kinniburgh in Chestermere, The Canals, Midtown and Bayside in Airdrie, plus inner city infills in Calgary. Hamptons, Nolan Hill, Harvest Hills and Redstone are sold out.</p></details>
+      <details><summary class="title-2">Can I really change the floor plan?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">Yes. Wave homeowners describe moving walls, adding square footage and choosing their own flooring, tile, trim and countertops. Every kitchen is custom.</p></details>
+      <details><summary class="title-2">What warranty comes with a new home?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">A 2 year new home warranty program, 10 year foundation and envelope coverage, and a 25 year roof and exterior warranty, all standard.</p></details>
+      <details><summary class="title-2">How energy efficient are Wave homes?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">R&#8209;40 ceilings, R&#8209;20 walls, spray foam in cantilevers, garage ceiling and floor joists, a 95% furnace, a direct vent hot water heater and low e argon windows.</p></details>
+      <details><summary class="title-2">What home sizes are available in Chestermere?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">Front attached garage plans of 1,700+, 1,800+ and 2,000+ sq ft, with main and upper floor plans for each.</p></details>
+      <details><summary class="title-2">How much does a Wave home cost?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">Prices depend on the lot, plan and finishes you choose. Call 403.764.0222 or email info@wavehomes.ca for current lots and pricing.</p></details>
+      <details><summary class="title-2">Can I see a showhome first?<svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8z"/></svg></summary><p class="a body-3">Yes. There is a showhome video and virtual tour for Midtown, Airdrie, and the team can arrange a visit. Call to book a time.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap contact">
+    <div class="cta-card rise">
+      <span class="eyebrow caption-3">Start your build</span>
+      <h2 class="heading-3">Ready to build your Wave home?</h2>
+      <p class="body-3">Call or email and you will be connected with your own relations manager.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14037640222">Call 403.764.0222</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:info@wavehomes.ca">Email info@wavehomes.ca</a>
+      </div>
+    </div>
+    <div class="info rise">
+      <a href="https://www.google.com/maps/search/?api=1&query=2332+23+St+NE+Calgary+AB+T2E+8N3" rel="noopener"><span class="ic"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M128 64a40 40 0 1 0 40 40 40 40 0 0 0-40-40zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24zm0-112a88.1 88.1 0 0 0-88 88c0 31.4 14.51 64.68 42 96.25a254.19 254.19 0 0 0 41.45 38.3 8 8 0 0 0 9.18 0 254.19 254.19 0 0 0 41.37-38.3c27.45-31.57 42-64.85 42-96.25a88.1 88.1 0 0 0-88-88z"/></svg></span><span><span class="title-3" style="display:block">Office</span><span class="body-6 muted">2332 23 St NE, Calgary, AB T2E 8N3</span></span></a>
+      <a href="tel:+14037640222"><span class="ic"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62z"/></svg></span><span><span class="title-3" style="display:block">Phone</span><span class="body-6 muted">403.764.0222</span></span></a>
+      <a href="mailto:info@wavehomes.ca"><span class="ic"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224 48H32a8 8 0 0 0-8 8v136a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V56a8 8 0 0 0-8-8zm-20.57 16L128 133.15 52.57 64zM216 192H40V74.19l82.59 75.71a8 8 0 0 0 10.82 0L216 74.19z"/></svg></span><span><span class="title-3" style="display:block">Email</span><span class="body-6 muted">info@wavehomes.ca</span></span></a>
+      <a href="https://www.instagram.com/wavehomesyyc/" rel="noopener"><span class="ic"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M128 80a48 48 0 1 0 48 48 48.05 48.05 0 0 0-48-48zm0 80a32 32 0 1 1 32-32 32 32 0 0 1-32 32zm48-136H80a56.06 56.06 0 0 0-56 56v96a56.06 56.06 0 0 0 56 56h96a56.06 56.06 0 0 0 56-56V80a56.06 56.06 0 0 0-56-56zm40 152a40 40 0 0 1-40 40H80a40 40 0 0 1-40-40V80a40 40 0 0 1 40-40h96a40 40 0 0 1 40 40zm-24-108a12 12 0 1 1-12-12 12 12 0 0 1 12 12z"/></svg></span><span><span class="title-3" style="display:block">Instagram</span><span class="body-6 muted">@wavehomesyyc</span></span></a>
+      <a href="https://www.youtube.com/@wavehomes9567/videos" rel="noopener"><span class="ic"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M164.44 121.34l-48-32A8 8 0 0 0 104 96v64a8 8 0 0 0 12.44 6.66l48-32a8 8 0 0 0 0-13.32zM120 145.05v-34.1L145.58 128zM234.33 69.52a24 24 0 0 0-14.49-16.4C185.56 39.88 131 40 128 40s-57.56-.12-91.84 13.12a24 24 0 0 0-14.49 16.4C19.08 79.5 16 97.74 16 128s3.08 48.5 5.67 58.48a24 24 0 0 0 14.49 16.41C69 215.56 120.4 216 127.34 216h1.32c6.94 0 58.37-.44 91.18-13.11a24 24 0 0 0 14.49-16.41c2.59-10 5.67-28.22 5.67-58.48s-3.08-48.5-5.67-58.48z"/></svg></span><span><span class="title-3" style="display:block">YouTube</span><span class="body-6 muted">Showhome videos</span></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <span class="brand-name">WAVE <span style="color:var(--sand)">HOMES</span></span>
+      <p class="caption-5 muted" style="margin-top:8px;max-width:520px">Unofficial design concept made by Hassan Ali, Calgary Insight (calgaryinsight.ca), from facts Wave Homes publishes. Not affiliated with Wave Homes Ltd. Floor plan drawing is an illustration only.</p>
+    </div>
+    <div class="caption-5 muted"><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // menu
+  var body=document.body,btn=document.querySelector('.menu-btn'),panel=document.getElementById('panel');
+  function setMenu(open){body.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu');panel.setAttribute('aria-hidden',!open);
+    panel.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});}
+  btn.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'));});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+  // reveals
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+  document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+  // nav current
+  var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=secs.indexOf(e.target);links.forEach(function(l,j){l.classList.toggle('is-current',i===j);if(i===j)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});}});},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){if(s)so.observe(s);});
+  // community filter
+  var chips=[].slice.call(document.querySelectorAll('.chip')),cards=[].slice.call(document.querySelectorAll('.comm')),empty=document.getElementById('empty');
+  chips.forEach(function(c){c.addEventListener('click',function(){var f=c.dataset.f;chips.forEach(function(x){x.setAttribute('aria-pressed',x===c);});var n=0;
+    cards.forEach(function(k){var show=f==='all'||k.dataset.c.split(' ').indexOf(f)>-1;k.classList.toggle('hide',!show);if(show)n++;});empty.hidden=n>0;});});
+  // tabs
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t);});t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(d){e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];sel(n);n.focus();}});});
+  // tagline word reveal
+  var tg=document.getElementById('tagline');
+  var words=tg.textContent.trim().split(/\s+/);tg.innerHTML=words.map(function(w){return '<span class="w">'+w+'</span>';}).join(' ');
+  var ws=[].slice.call(tg.querySelectorAll('.w'));
+  if(reduce){ws.forEach(function(w){w.classList.add('on');});}
+  else{var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');wo.unobserve(e.target);}});},{rootMargin:'0px 0px -38% 0px'});ws.forEach(function(w){wo.observe(w);});}
+})();
+</script>
+</body>
+</html>
