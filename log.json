@@ -22115,5 +22115,110 @@
   ],
   "youtube_cap_check": "24 h around 17:30: 8 YouTube uploads published or scheduled (Dec 31 10:00, 11:00, 12:30, 14:00, 17:30; Jan 1 10:00, 11:00, 14:00), within the cap of 8 (the Dec 30 18:30 upload failed and is not counted)",
   "status": "done"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 3,
+  "category": "Calgary Right Now",
+  "title": "Can You Set Off Fireworks in Calgary on New Year's Eve? | Calgary Right Now",
+  "topic": "Personal fireworks on New Year's Eve: Calgary Fire Department (City newsroom, Dec 29, 2026): personal fireworks not permitted in Calgary, incl. fireworks bought outside Calgary; fines starting at $1,000 for openly displaying, possessing or discharging without a permit; small birthday cake sparklers permitted when used responsibly; free City fireworks show at midnight Dec 31 at Eau Claire Plaza and Prince's Island Park. City newsroom Sept 22, 2026 (+ Daily Hive): Fire Operations and Fees Bylaw amendments effective Sept 22, 2026 raised the fine for discharging without a permit to $1,000; tonight is the first New Year's Eve under it.",
+  "hook": "Fireworks in your backyard tonight? It could cost you a thousand dollars. (on screen: gold $1,000 + BACKYARD FIREWORKS TONIGHT? + chip CALGARY · NEW YEAR'S EVE)",
+  "why_this_story": "Kind 3 (last RIGHTNOW Dec 30 was kind 2). New Year's Eve tonight; CFD reminder Dec 29; first NYE since the fine rose. No fireworks-rule story in the last 14 days (Dec 15 NYE event reel is outside 14 days; the free show is only the alternative here). No MOMENT posted today; not weather anyway.",
+  "candidates_considered": [
+   "tonight's forecast low minus 11, wind chill minus 18 (too close to the Dec 28 NYE forecast reel)",
+   "Calgary Transit fare changes Jan 1 (CIVIC Dec 16)",
+   "2027 rule changes list (Daily Hive page would not load)"
+  ],
+  "central_figure": "$1,000 fine for setting off fireworks without a permit (City of Calgary newsroom, Sept 22 and Dec 29, 2026)",
+  "sources": [
+   "https://newsroom.calgary.ca/calgary-fire-department-reminds-residents-to-celebrate-safely-this-new-years-eve/",
+   "https://newsroom.calgary.ca/city-implements-stronger-fireworks-enforcement-to-improve-public-safety/",
+   "https://dailyhive.com/calgary/calgary-fireworks-new-fine",
+   "https://www.ctvnews.ca/calgary/article/calgary-fire-department-urges-residents-to-leave-fireworks-to-professionals-on-new-years-eve/",
+   "https://newsroom.calgary.ca/calgary-fire-department-reminds-calgarians-of-the-fireworks-bylaw/"
+  ],
+  "package": "packages/2026-12-31-RIGHTNOW-fireworks-fine.md",
+  "production": "production/2026-12-31-RIGHTNOW-fireworks-fine/",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 8,
+   "verdict": "APPROVED",
+   "approved_round": 2,
+   "report": "audits/2026-12-31-RIGHTNOW.md",
+   "round_notes": [
+    "round 1: NOT APPROVED (old $500 figure/'doubled' conflicts with an Oct 2025 release listing a $250 minimum; downtown link unverified; dollar amount in YouTube description; sparklers condition dropped). Fixed: old amount dropped, 'raised the fine ... to a thousand dollars', sparklers 'if used responsibly', link checked.",
+    "round 2: APPROVED (8/8 PASS, new auditor re-opened every source)",
+    "round 3 (a post-approval cut of the sparklers line to fit 30 s): every fact PASS but NOT APPROVED for flow; cut abandoned. Final video uses the round 2 approved text word for word; to fit 30 s the approved voice lines play 12% faster (atempo 1.12, no wording change)."
+   ]
+  },
+  "length_s": 29.7,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-RIGHTNOW-fireworks-fine/fireworks-fine.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-RIGHTNOW-fireworks-fine/fireworks-fine-thumb.jpg",
+  "identity": "explainer",
+  "narration_qc": {
+   "lines": 7,
+   "mean_acc": 0.937,
+   "check_lines": [
+    2,
+    6
+   ],
+   "check_reason": "ASR formatting only: heard '$1,000' for 'a thousand dollars'",
+   "pauses_closed": [
+    3,
+    5,
+    6
+   ],
+   "names_heard": [
+    "Calgary",
+    "Prince's Island Park",
+    "Eau Claire Plaza"
+   ]
+  },
+  "qc": {
+   "stills": "hook_sheet.jpg (0/0.5/1/1.5 s): $1,000 + BACKYARD at frame 0, full hook by 0.5 s, voice from 0.2 s, full bleed",
+   "final": "final_sheet.jpg (8 frames): every string matches the approved on-screen list, captions = approved narration, closer with Drop your thoughts below + calgaryinsight.ca held 1.4 s, no end card",
+   "loudness_lufs": -14.6,
+   "size_mb": 7.6,
+   "scores": {
+    "hook": 2,
+    "text": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 2,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "status": "scheduled",
+  "publish_at": "2026-12-31T19:45",
+  "metricool_id": 496887979,
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1962424993273564592",
+  "posted": [
+   {
+    "metricool_id": 496887979,
+    "uuid": "1962424993273564592",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1962424993273564592",
+    "providers": [
+     "instagram"
+    ],
+    "instagram_type": "REEL",
+    "showReelOnFeed": true,
+    "publish_at": "2026-12-31T19:45",
+    "thumbnail": "accepted",
+    "first_comment": "set"
+   }
+  ],
+  "youtube_deferred": {
+   "reason": "YouTube 8-uploads-in-24-hours cap (PLAYBOOK 7): 8 YouTube posts already published/scheduled between Dec 30 19:45 and Jan 1 19:45 (Dec 31 10:00, 11:00, 12:30, 14:00, 17:30; Jan 1 10:00, 11:00, 14:00), so this would be the 9th. Not rescheduled: the Short is about tonight (New Year's Eve), so a later upload would be out of date.",
+   "title": "Can You Set Off Fireworks in Calgary on New Year's Eve? | Calgary Right Now #shorts",
+   "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-RIGHTNOW-fireworks-fine/fireworks-fine.mp4"
+  },
+  "spacing": "135 min after the 17:30 flagship widescreen (YouTube); no other Calgary Insight post scheduled after 17:30 today in getScheduledPosts (15:41 check)",
+  "instagram_skip_rate": null,
+  "instagram_shares": null
  }
 ]

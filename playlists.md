@@ -263,6 +263,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
 - [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · YouTube: [Short](https://www.youtube.com/shorts/0eyz2l1514Q) · Instagram: [reel](https://www.instagram.com/reel/DhHLfjdh6m8/)
+- [ ] 2026-12-31 · Can You Set Off Fireworks in Calgary on New Year's Eve? · Instagram: reel (scheduled 19:45, not published yet) · YouTube: deferred (daily cap; not rescheduled, tonight-only topic)
+
 
 ## Calgary Insight Long Videos
 
