@@ -66,12 +66,14 @@ for LANG, J in ALL.items():
             if any(d for *_, d in segs): info['segments'][i] = [[t, s['voice'], s['rate'], s['pitch'], s['volume']] for t, s, d in segs]
             for k, (txt, s, dialog) in enumerate(segs):
                 p = os.path.join(out, f'{LANG}_{i}_{k}.mp3')
-                for attempt in range(3):
+                for attempt in range(5):
                     try:
                         await edge_tts.Communicate(txt, s['voice'], rate=sgn(s['rate'], '%'), pitch=sgn(s['pitch'], 'Hz'),
-                                                   volume=sgn(s['volume'], '%')).save(p); break
+                                                   volume=sgn(s['volume'], '%')).save(p)
+                        if os.path.exists(p) and os.path.getsize(p) > 2000: break
                     except Exception as e:
                         info['err'][f'{i}.{k}'] = repr(e)
+                    await asyncio.sleep(3 * (attempt + 1))   # the service sometimes closes the connection (1006): wait, then try again
                 gap = b'\x00\x00' * int(44100 * GAP) if dialog else b''
                 pcm += gap + to_pcm(p) + gap
                 if os.path.exists(p): os.remove(p)
