@@ -132,7 +132,7 @@ def b16(t,D,c):
     A2(M,t,(.38,0,0),-.08,[(0,'idle'),(c['a_les']+.2,'pointup')],'happy',who='mama',look=Z.cam.location); A2(Q,t,(-.36,-.2,0),.08,[(0,'shrug'),(c['a_les']+1.5,'cheer')],'laugh',look=Z.cam.location,hop=[c['a_les']+1.6]); r=np.random.default_rng(3).uniform(0,1,(46,4)); ph=(r[:,0]+t*(.12+.2*r[:,1]))%1; bub.set(np.stack([(r[:,2]-.5)*3.2,-.8+1.6*r[:,3],.2+2.0*ph],1),(.02+.05*r[:,1])*np.sin(np.pi*ph)); camset(two(t,D,(.1,-3.0,.85),(.05,-2.5,1.0)),(.05,0,1.0),32,3)
 # ================================================================ S2 E2
 def c0(t,D,c):  # falling, camera above him, ground rushing
-    z=7.2-1.9*t; A2(Q,t,(0,.4,z),.4+t*.8,'up','shock',who='qas',look=None,tilt=-1.25,roll=.25*math.sin(t*5),fly=0,shake=.6,feet=dict(footL=(.09,-.10+.05*math.sin(t*14),.12),footR=(-.09,-.08-.05*math.sin(t*14),.14))); HQ.on(t,1,wind=(1,1.0,7),aura=.35*max(0,math.sin(t*20))); camset((.35,-.35,z+1.9),Q.world('chest')+A([0,0,0]),26,None,roll=.5*math.sin(t*1.3))
+    z=7.2-1.9*t; A2(Q,t,(0,.4,z),.4+t*.8,'up','shock',who='qas',look=None,tilt=-1.25,roll=.25*math.sin(t*5),fly=0,shake=.6,feet=dict(footL=(.09,-.10+.05*math.sin(t*14),.12),footR=(-.09,-.08-.05*math.sin(t*14),.14))); HQ.on(t,1,wind=(1,1.0,7),aura=.35*max(0,math.sin(t*20))); HQ.cape.o.hide_render=True; camset((.35,-.35,z+1.9),Q.world('chest')+A([0,0,0]),26,None,roll=.5*math.sin(t*1.3))
 def bk5(t,y=-.35,x0=-1.6,dx=.62):
     for i,b in enumerate(bks): b.set((x0+i*dx,y+.05*math.sin(i*2),0),(0,0,i))
 def c1(t,D,c):  # dolly along the empty buckets to the dry tap
