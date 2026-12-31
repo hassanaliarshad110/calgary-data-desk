@@ -178,7 +178,7 @@ def tanker():
     B.add('chrome',tube([(-1.32,0,1.0),(-1.55,0,1.0),(-1.6,0,.9)],.05,10)); B.add('yel',ball((0,0,1.92),.14,16))
     return Obj('tanker',B)
 def mkset(kind,night):
-    r=np.random.default_rng(11); P={'red2':'#d9322e','cream':'#fbeccb','teal2':'#1f9c94','yel':'#f7b718','pink2':'#ee5a94','blue2':'#3b78d8','grn':'#54ab47','purp':'#8a56c2','wood':'#a5693a','woodd':'#6d4224','org':'#f2802a','steel':'#c9d0d6','wallc':'#f0d3a0','wallb':'#7fb8c9','wallp':'#e9a58c','wallg':'#a9c48f','doorb':'#2f73b8','leaf':'#4c9a3c','leaf2':'#74b84a','trunk':'#7a5232','tankk':'#22262c','pot':'#b85a32','rope':'#d8c49a','winl':'#ffd98a','wind':'#3c5566'}
+    r=np.random.default_rng(11); P={'wallst':'#f2b28c','red2':'#d9322e','cream':'#fbeccb','teal2':'#1f9c94','yel':'#f7b718','pink2':'#ee5a94','blue2':'#3b78d8','grn':'#54ab47','purp':'#8a56c2','wood':'#a5693a','woodd':'#6d4224','org':'#f2802a','steel':'#c9d0d6','wallc':'#f0d3a0','wallb':'#7fb8c9','wallp':'#e9a58c','wallg':'#a9c48f','doorb':'#2f73b8','leaf':'#4c9a3c','leaf2':'#74b84a','trunk':'#7a5232','tankk':'#22262c','pot':'#b85a32','rope':'#d8c49a','winl':'#ffd98a','wind':'#3c5566'}
     for n,c in P.items(): mat(n,c,.75 if n not in('steel',) else .25,1 if n=='steel' else 0)
     if night: b=_M['winl'].node_tree.nodes['Principled BSDF']; b.inputs['Emission Color'].default_value=lin('#ffc35a'); b.inputs['Emission Strength'].default_value=4; _M['winl'].cycles.emission_sampling='NONE'
     m=mat('bulbw','#ffd27a',.4,emit=9 if night else 2.5); m.cycles.emission_sampling='NONE'; col=['red2','teal2','yel','pink2','blue2','grn','purp','org']; B=Bag(); w=mat('wire','#30241f',.8)
@@ -236,6 +236,7 @@ def mkset(kind,night):
         charpai(-3.6,2.2); line(-6.2,1.2,2.95,2.35); pot(-1.7,2.95); pot(1.3,2.95,.9); pot(5.3,2.9,1.1)
         for sx in(-6.2,1.2): B.add('woodd',tube([(sx,2.95,0),(sx,2.95,2.45)],.035,8))
         B.add('doorb',box((-6.9,1.6,1.0),(.05,.5,1.0)))
+        B.add('wallst',box((-7.9,1.6,1.3),(.97,1.15,1.3))); B.add('cream',box((-7.9,1.6,2.66),(1.12,1.3,.07))); B.add('cream',box((-6.92,1.6,1.04),(.04,.6,1.06))); B.add('steel',box((-6.83,1.98,.98),(.035,.05,.05)))   # stair room around the door
     # string of bulbs
     t=np.linspace(0,1,32); Q_=np.stack([-6+12*t,3.0-.5*np.sin(np.pi*t),3.35-.8*4*t*(1-t)*.6],1); B.add('wire',tube(Q_,.008,5)); [B.add('bulbw',ball(q-A([0,0,.05]),.036,8)) for q in Q_[1:-1]]
     # water tower on the skyline (Seth's den)

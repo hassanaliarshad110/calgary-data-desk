@@ -128,7 +128,7 @@ HOOK={'fin':'AAJ MAMA KO PATA CHAL JAYEGA!','e1':'MAMA BHI HERO?!','e2':'POWER K
 if vert:
     hh={'fin':['MAMA KO PATA','CHAL GAYA!'],'e1':['MAMA BHI','HERO THI?!'],'e2':['PAANI CHOR','VS SUSUMAN!']}[ep]
     im,d=new(); [big(d,(W/2,210+i*150),q,140,'#ffffff' if i==0 else '#ffd21f') for i,q in enumerate(hh)]; ov(im,0,2.3)
-else: stick(HOOK,0,TL[s0][1],*(((W/2,120),104,-2) if ep!='e2' else ((420,560),104,-4)))
+else: stick(HOOK,0,TL[s0][1],*(((W/2,120),104,-2) if ep=='fin' else ((420,560),104,-4) if ep=='e2' else ((440,170),100,-4)))
 def S(s,t,a,b,xy,sz,**k):
     if s in TL: 
         if vert: xy=(W/2,330); sz=int(sz*.9)
