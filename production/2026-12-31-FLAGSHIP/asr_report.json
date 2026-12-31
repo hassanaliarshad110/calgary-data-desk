@@ -1,0 +1,418 @@
+{
+ "summary": {
+  "v": {
+   "lines": 14,
+   "check": [],
+   "pauses_closed": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 112,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary hill got its name from a billboard.",
+    "said": "This Calgary hill got its name from a billboard.",
+    "heard": "This Calgary hill got its name from a billboard.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.38,
+    "input_lufs": -21.7,
+    "flow_fixed": [
+     {
+      "after": "hill",
+      "before": "got",
+      "at": 0.93,
+      "was": 0.24,
+      "words": [
+       [
+        "hill",
+        0.52,
+        0.88
+       ],
+       [
+        "got",
+        0.88,
+        1.28
+       ],
+       [
+        "its",
+        1.28,
+        1.46
+       ],
+       [
+        "name",
+        1.46,
+        1.66
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's Tom Campbell's Hill, in northeast Calgary, looking over the Bow River and Nose Creek.",
+    "said": "It's Tom Campbell's Hill, in northeast Calgary, looking over the Boe River and Nose Creek.",
+    "heard": "It's Tom Campbell's Hill, in northeast Calgary, looking over the Bow River and Nose Creek.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.077,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Tom Campbell sold hats. His men's hat shop dated back to nineteen ten.",
+    "said": "Tom Campbell sold hats. His men's hat shop dated back to nineteen ten.",
+    "heard": "Tom Campbell sold hats. His men's hat shop dated back to 1910.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.417,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "And for many years, a large sign stood on this hill, advertising Tom Campbell's Hats.",
+    "said": "And for many years, a large sign stood on this hill, advertising Tom Campbell's Hats.",
+    "heard": "And for many years, a large sign stood on this hill, advertising Tom Campbell's hats.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.205,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "The City says that sign is where the hill's name comes from.",
+    "said": "The City says that sign is where the hill's name comes from.",
+    "heard": "The city says that sign is where the Hill's name comes from.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.969,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "sign",
+      "before": "is",
+      "at": 1.33,
+      "was": 0.27,
+      "words": [
+       [
+        "sign",
+        0.84,
+        1.24
+       ],
+       [
+        "is",
+        1.24,
+        1.68
+       ],
+       [
+        "where",
+        1.68,
+        1.8
+       ],
+       [
+        "the",
+        1.8,
+        1.92
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "But the billboard isn't the only surprise up here.",
+    "said": "But the billboard isn't the only surprise up here.",
+    "heard": "But the billboard isn't the only surprise up here.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.451,
+    "input_lufs": -21.2,
+    "flow_fixed": [
+     {
+      "after": "billboard",
+      "before": "isnt",
+      "at": 0.72,
+      "was": 0.19,
+      "words": [
+       [
+        "billboard",
+        0.24,
+        0.58
+       ],
+       [
+        "isnt",
+        0.58,
+        1.14
+       ],
+       [
+        "the",
+        1.14,
+        1.22
+       ],
+       [
+        "only",
+        1.22,
+        1.5
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "For a time, the hill was a pasture for exotic animals from the Calgary Zoo.",
+    "said": "For a time, the hill was a pasture for exotic animals from the Calgary Zoo.",
+    "heard": "For a time, the hill was a pasture for exotic animals from the Calgary Zoo.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.297,
+    "input_lufs": -22.7,
+    "flow_fixed": [
+     {
+      "after": "animals",
+      "before": "from",
+      "at": 3.24,
+      "was": 0.2,
+      "words": [
+       [
+        "animals",
+        2.62,
+        3.12
+       ],
+       [
+        "from",
+        3.12,
+        3.54
+       ],
+       [
+        "the",
+        3.54,
+        3.68
+       ],
+       [
+        "calgary",
+        3.68,
+        3.94
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Then came a plan to turn it into an industrial park.",
+    "said": "Then came a plan to turn it into an industrial park.",
+    "heard": "Then came a plan to turn it into an industrial park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.901,
+    "input_lufs": -22.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "That plan was strongly opposed. And in nineteen ninety-one, the hill became a natural park instead.",
+    "said": "That plan was strongly opposed. And in nineteen ninety-one, the hill became a natural park instead.",
+    "heard": "That plan was strongly opposed, and in 1991, the hill became a natural park instead.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.676,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Today it protects a small patch of rough fescue grassland, one of this area's major ecosystems.",
+    "said": "Today it protects a small patch of rough fescue grassland, one of this area's major ecosystems.",
+    "heard": "Today it protects a small patch of rough fescue grassland, one of this area's major ecosystems.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.037,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "It's home to Richardson's ground squirrels, which are getting harder to find in the city.",
+    "said": "It's home to Richardson's ground squirrels, which are getting harder to find in the city.",
+    "heard": "It's home to Richardson's ground squirrels, which are getting harder to find in the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.48,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "And from its interpretive exhibit, there's an excellent view of the city skyline.",
+    "said": "And from its interpretive exhibit, there's an excellent view of the city skyline.",
+    "heard": "And from its interpretive exhibit, there's an excellent view of the city skyline.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.416,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "A hat seller's sign, zoo animals, and an industrial park that was never built. All on one hill.",
+    "said": "A hat seller's sign, zoo animals, and an industrial park that was never built. All on one hill.",
+    "heard": "A hat seller's sign, zoo animals, and an industrial park that was never built, all on one hill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.081,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Did you know? Drop your thoughts below.",
+    "said": "Did you know? Drop your thoughts below.",
+    "heard": "Did you know? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.747,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

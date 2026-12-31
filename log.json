@@ -20711,7 +20711,10 @@
      "publish_at": "2026-12-31T11:00 America/Edmonton",
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3168575679180422097",
      "note": "same file (Metricool copy), text, title and thumbnail; YouTube-only re-schedule per PLAYBOOK section 7 (next day's 11:00 had passed when found, so Dec 31 11:00)",
-     "status": "scheduled"
+     "status": "PUBLISHED (confirmed by 2026-12-31 FLAGSHIP run)",
+     "publicUrls": {
+      "youtube": "https://www.youtube.com/watch?v=woAqdqyZMr8"
+     }
     }
    }
   ]
@@ -21674,7 +21677,10 @@
     "videoThumbnailUrl": "accepted",
     "first_comment": "https://calgaryinsight.ca/?view=citynews&utm_source=instagram&utm_medium=social&utm_campaign=calgary_right_now",
     "spacing_note": "75 min after the 18:30 fun-fact slot; nothing else within 60 min",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2026-12-31 FLAGSHIP run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhmE_jnSeKK/"
+    }
    },
    {
     "metricool_id": 495003420,
@@ -21764,7 +21770,10 @@
      "facebook"
     ],
     "publish_at": "2026-12-30T18:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2026-12-31 FLAGSHIP run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/1793735138360269"
+    }
    },
    {
     "metricool_id": 495200790,
@@ -21774,7 +21783,10 @@
      "youtube"
     ],
     "publish_at": "2026-12-30T18:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "instagram PUBLISHED; youtube ERROR: Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' (confirmed by 2026-12-31 FLAGSHIP run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhl8gCYqdoF/"
+    }
    }
   ]
  },
@@ -21907,7 +21919,12 @@
      "facebook"
     ],
     "publish_at": "2026-12-31T11:00 America/Edmonton",
-    "thumbnail": "set"
+    "thumbnail": "set",
+    "status": "PUBLISHED (confirmed by 2026-12-31 FLAGSHIP run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4692040427608014",
+     "instagram": "https://www.instagram.com/reel/DhnuURyi1dG/"
+    }
    }
   ],
   "publish_at": "2026-12-31T11:00",
@@ -21980,5 +21997,123 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=1926&Month=12&Day=31&timeframe=2&submit=Download+Data",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "This Calgary Hill Got Its Name From a Billboard: Tom Campbell's Hill (Calgary Insight Origins)",
+  "topic_used": "Tom Campbell's Hill: the City says the name originates from a large sign that stood on the hill for many years advertising Tom Campbell's Hats (a men's hat shop dating back to 1910, Calgary Heritage Initiative); for a short period the hill was home to exotic species from the Calgary Zoo (zoo pasture); a proposal to make it an industrial park was strongly opposed and it became a natural park, created in 1991; rough fescue grassland, Richardson's ground squirrels, skyline view from the interpretive exhibit. North-up night map of the real park outline, Bow River, Nose Creek and the downtown-district footprints.",
+  "changed_from_calendar": null,
+  "central_figure": "The hill's name comes from a large sign advertising Tom Campbell's Hats (City of Calgary); it became a natural park in 1991 after an industrial park proposal was strongly opposed (City of Calgary)",
+  "sources": [
+   "https://www.calgary.ca/parks/locations/ne-parks/tom-campbells-hill.html",
+   "https://calgaryheritage.org/wp/celebrating-calgary-150-booms-and-busts-part-one/",
+   "https://calgaryjournal.ca/2015/03/03/calgary-s-best-kept-secret-in-the-city-s-core-of-urban-dwelling/",
+   "https://www.cochraneeagle.ca/local-news/thursday-tack-and-tales-from-stockmens-memorial-foundation-2124029"
+  ],
+  "link": "https://calgaryinsight.ca/communities/bridgeland-riverside/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=tom-campbells-hill",
+  "link_check": "curl -L 200 on Dec 31, 2026 (communities/bridgeland-riverside/); the park outline is mostly (about 78%) inside the City's BRIDGELAND/RIVERSIDE community district",
+  "facebook_topic_test": "PASS (a hill many Calgarians know beside the zoo and Memorial Drive + one surprise: named after a billboard; sibling of 'How a place got its name' and 'Who made it')",
+  "length_s": {
+   "short": 48.2,
+   "youtube": 65.77
+  },
+  "video_path": [
+   "studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-short.mp4",
+   "studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-youtube.mp4"
+  ],
+  "thumbnail_path": [
+   "studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-thumb.jpg",
+   "studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-thumb-yt.jpg"
+  ],
+  "package": "packages/2026-12-31-FLAGSHIP-tom-campbells-hill.md",
+  "production": "production/2026-12-31-FLAGSHIP/",
+  "identity": "Storyteller lead (north-up night map of the real park outline, rivers, roads and downtown-district footprints; push-ins and glides; the hill's fill changes with each of its lives; drawn billboard, hats, hoofprints, grass and ground squirrel in one warm flat style); Data Explainer borrowed (kinetic hook, year stamps, chips, cumulative recap); Civic Analyst borrowed (the City's sentence as an attributed quote, schematic plan blocks, source lines)",
+  "library": "animation-studio select_assets.py run (production/2026-12-31-FLAGSHIP/library_brief.json): suggested the 3D downtown and skyline sets; not used because the auditor found about half of the geo pack's downtown building heights are defaults (towers would be wrong); used the documentary story bed and effects via sfx.py",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 18,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-31-FLAGSHIP.md",
+   "note": "r1: zoo pin not across the Bow; Bridgeland share; 3D heights; 'Later' in captions; plan wording; follow line; C19; ending. r2: downtown-only buildings; zoo pin off Memorial Drive; ending length; C16 note. r3 APPROVED."
+  },
+  "narration": {
+   "lane": "studio-probe af_heart",
+   "asr_mean_acc": 1.0,
+   "lines_checked": 14,
+   "check": [],
+   "pauses_closed": [
+    0,
+    4,
+    5,
+    6
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "notes": [
+    "see production/2026-12-31-FLAGSHIP/qc.md"
+   ]
+  },
+  "posted": [
+   {
+    "metricool_id": 496526063,
+    "uuid": "1409380143258158704",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1409380143258158704",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-31T12:30 America/Edmonton",
+    "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-short.mp4",
+    "videoThumbnailUrl": "accepted",
+    "first_comment": "utm_source=facebook",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 496526489,
+    "uuid": "-6899034925957888560",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-6899034925957888560",
+    "providers": [
+     "instagram REEL (feed)",
+     "youtube short"
+    ],
+    "publish_at": "2026-12-31T12:30 America/Edmonton",
+    "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-short.mp4",
+    "videoThumbnailUrl": "accepted",
+    "first_comment": "utm_source=instagram",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 496526541,
+    "uuid": "-2625702720327826507",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-2625702720327826507",
+    "providers": [
+     "youtube video"
+    ],
+    "publish_at": "2026-12-31T17:30 America/Edmonton",
+    "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-youtube.mp4",
+    "videoThumbnailUrl": "accepted",
+    "status": "scheduled"
+   }
+  ],
+  "youtube_cap_check": "24 h around 17:30: 8 YouTube uploads published or scheduled (Dec 31 10:00, 11:00, 12:30, 14:00, 17:30; Jan 1 10:00, 11:00, 14:00), within the cap of 8 (the Dec 30 18:30 upload failed and is not counted)",
+  "status": "done"
  }
 ]
