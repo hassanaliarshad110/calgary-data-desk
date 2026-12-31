@@ -21952,5 +21952,33 @@
   "first_comment_link_check": "curl -L https://calgaryinsight.ca/communities/valley-ridge/ -> HTTP 200; audit round 2 WebFetch -> HTTP 200",
   "status": "blocked-by-audit",
   "reason": "Fact audit not APPROVED within 3 rounds (PLAYBOOK 3b.4); not narrated, rendered or posted. Package ready for a fresh audit."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 31 (10:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-31 10:41 Calgary (16:41 UTC); data fetched via studio-probe 4739bd6 (tts.py restored dfc16df)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z-16Z Dec 31): high -0.5 C (max_air_temp_pst1hr 07Z-08Z), low -4.8 C (09Z); -2.5 C at 16Z; ECCC forecast high plus 3. Dec 31 history 1926-2025 (99 years, 1992 missing; stn 2205 to 2012, 50430 after): top-5 high >= 10.0 (record 13.3 in 1958), bottom-5 low <= -31.7 (record -35.6 in 1927): none met.",
+   "chinook": "no 24 h rise near 15 C (hourly air_temp Dec 30-31 between -6.8 and 1.5 C); winds calm to light (METAR 0-6 kt)",
+   "gust": "no gusts in SWOB/METAR to 16Z: below 80 km/h",
+   "snow": "none at CYYC (METAR no precipitation; snow depth 4 cm, not first snow)",
+   "alerts": "api.weather.gc.ca bbox: 1 freezing rain warning, but for 'Rocky View Co. near Irricana Beiseker and Kathyrn', not Calgary; citypage ab-52 warnings: [] (not issued for Calgary)",
+   "traffic": "0 incidents in open data since 07Z (local midnight) at fetch time; last 365 days daily counts in traffic_daily365.json: not rare",
+   "news": "WebSearch 10:45: no Calgary record, closure, outage, AQHI or river story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds; nothing to watch (forecast high plus 3 vs top-5 threshold 10.0 C); next check 16:41",
+  "evidence": "production/2026-12-31-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261231/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=1926&Month=12&Day=31&timeframe=2&submit=Download+Data",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
