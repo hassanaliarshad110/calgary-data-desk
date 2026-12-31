@@ -21805,5 +21805,113 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1908: news that Calgary beat Edmonton for Alberta's bowling title by one pin",
+  "topic_used": "The Edmonton Daily Bulletin, Thu Dec 31, 1908, p. 8, 'SPORTING NEWS / BOWLING. / CALGARY BOWLERS WIN.': 'The Calgary bowling team won the bowling championship of Alberta at the Club Bowling Alleys last night, defeating the Edmonton bowlers by the narrow margin of one pin ... the joy of the cowpunchers was great'; Edmonton lost six straight in Calgary on Monday, won five of six in the return match; Edmonton's last bowler (Sammy Schuelz) 'only required 8 pins to tie or 9 to win' and left three standing. Today beat: the Calgary-Edmonton rivalry is called the Battle of Alberta (Wikipedia lead; The Hockey News). Pays off the Dec 23 backup (Edmonton's challenge to 'the cow town').",
+  "changed_from_calendar": null,
+  "paper": "The Edmonton Daily Bulletin (Edmonton, Alta., daily except Sunday), Vol. V Number 324",
+  "page": 8,
+  "year": 1908,
+  "issue_date": "1908-12-31",
+  "archive_id": "EDH_1908123101",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (cropped above the headline row, which carries an unrelated disaster); p. 8 running head; p. 8 'BOWLING. / CALGARY BOWLERS WIN.' + first paragraph; 'The finish of the series ... five games from Calgary.'; 'When Sammy Schuelz ... gave them the championship.'",
+  "scan_credit": "Edmonton Daily Bulletin, Dec 31, 1908, p. 8 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "Calgary won the bowling championship of Alberta by one pin; Edmonton's last bowler needed nine to win and left three standing (as the paper reported)",
+  "sources": [
+   "https://archive.org/details/EDH_1908123101",
+   "https://archive.org/metadata/EDH_1908123101",
+   "https://archive.org/download/EDH_1908123101/page/n0.jpg",
+   "https://archive.org/download/EDH_1908123101/page/n7.jpg",
+   "https://archive.org/download/EDH_1908123101/EDH_1908123101_djvu.txt",
+   "https://en.wikipedia.org/wiki/Battle_of_Alberta",
+   "https://thehockeynews.com/news/news/the-history-of-the-battle-of-alberta",
+   "https://en.wikipedia.org/wiki/Alberta",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "package": "packages/2026-12-31-HISTORY-1908-calgary-bowling-title.md",
+  "production": "production/2026-12-31-HISTORY-1908-calgary-bowling-title/",
+  "identity": "storyteller (B&W drawn generic 1900s bowling alley, ball rolling at frame 0 and pins scattering at 1.35 s with the hook on screen from frame 0 and an 'ALBERTA CHAMPIONS' stamp; sepia desk with torn clippings and highlighted words; tally boards 6-0 in Calgary and 5-1 in Edmonton; drawn last ball: seven pins fall, three stay; 'BY ONE PIN' stamp and the 'cowpunchers' quote card; simplified map of Alberta with Edmonton and Calgary pins and a 'BATTLE OF ALBERTA' stamp; kinetic closing question)",
+  "length_s": 42.2,
+  "video_path": "studio-videos/2026-12-31-HISTORY-1908-calgary-bowling-title/calgary-on-this-day-2026-12-31.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-HISTORY-1908-calgary-bowling-title/calgary-on-this-day-2026-12-31.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-HISTORY-1908-calgary-bowling-title/calgary-on-this-day-2026-12-31-thumb.jpg",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean": 1.0,
+   "lines_checked": 7,
+   "check": [],
+   "pauses_closed": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "pauses closed after 'Bulletin', 'six', 'bowler', 'cowpunchers' (0.20-0.34 s) checked in the trimmed waveforms: no gap left mid-phrase except a natural 0.17 s after 'that Calgary' (line 1); Edmonton heard as three syllables in every line; line 0 is 5.5 s (required opening plus the claim)."
+  },
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5/2.4 s checked (pins moved below the hook text after the first check); mid-scene stills checked (note, tallies and map moved clear of captions; closing question resized to fit)",
+   "final": "contact sheet checked; full frame edge to edge; nothing boxed; captions = approved script word for word",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.1
+  },
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 14,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-31-HISTORY.md",
+   "note": "R1 NOT APPROVED (audits/2026-12-31-HISTORY-round1.md): 'still called the Battle of Alberta' implied the name existed in 1908 ('still' removed); caption line 1 dated the win (Dec 30, 'last night') to Dec 31 (now 'news that Calgary beat...'); tag 'the paper's word for Calgary's team' added; note on the legible scorer's name corrected. R2 APPROVED, 14/14, no must-fix (advisory: second very-close-finish hook in five days after Dec 26)."
+  },
+  "stories_dropped": [
+   "1903 Daily Edmonton Bulletin: Edmonton juvenile hockey team to play in Calgary for the Jackson cup (an Edmonton note, no result); personal visits",
+   "1903 Wetaskiwin Times: Calgary business college ad, personal notes",
+   "1908 Lacombe Advertiser: biggest single Christmas mail consignment west of Winnipeg at Calgary's post office (dated Dec 24; third Christmas story in a week)",
+   "1908 Edmonton Daily Bulletin: stock company's Calgary receipts (Edmonton theatre ad), weather line, Saskatoon-Calgary railway editorial line (thin)",
+   "1909 Edmonton Daily Bulletin: 'Fitzgerald, the Calgary runner' to race in San Francisco and later Dorando (a running story five days after the Dec 26 road race)",
+   "1909 Crossfield Chronicle: personal notes, police court and burial items (excluded)",
+   "1912 Edmonton Daily Bulletin: curling/hockey results, hotel register (thin)"
+  ],
+  "backups": [
+   "1909 Edmonton Daily Bulletin: Fitzgerald, the Calgary runner, lined up to race Dorando",
+   "1908 Lacombe Advertiser: biggest Christmas mail consignment west of Winnipeg arrives at Calgary",
+   "1912 Edmonton Daily Bulletin: Calgary sports results"
+  ],
+  "link_check": "https://calgaryinsight.ca/visit/explore/ opened in this run (200, 'Explore Calgary: trip planner, map and ideas · Calgary Insight'), with the utm parameters",
+  "posted": [
+   {
+    "metricool_id": 496134978,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=7260576505324127045",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2026-12-31T11:00 America/Edmonton",
+    "thumbnail": "set"
+   }
+  ],
+  "publish_at": "2026-12-31T11:00",
+  "timing_note": "11:00 slot kept (not passed when scheduled at 07:28). A YouTube-only post (Origins film 'Why Does Calgary Have Curved Streets?', Metricool 494805290) is also at 11:00, on a different platform; Origins Part 2 (Instagram + YouTube) is at 10:00, 60 minutes earlier.",
+  "status": "scheduled"
  }
 ]
