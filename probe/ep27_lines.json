@@ -1,0 +1,141 @@
+{
+ "kokoro": [
+  {
+   "id": "b1",
+   "text": "मेरी टोपी! भालू ले जाएगा!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "k1",
+   "text": "मिसऽऽ... क़ासिम को सूसू आई हैऽऽ...",
+   "voice": "hf_alpha",
+   "speed": 1.0
+  },
+  {
+   "id": "k2",
+   "text": "बाबा, देखो! बासिम फिर जंगले के पार!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  },
+  {
+   "id": "q1",
+   "text": "बासिम, रुको! हिलना मत!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b2",
+   "text": "बचाओ! किनारा टूट रहा है!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "q2",
+   "text": "पकड़ लिया!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "q3",
+   "text": "भालू भाई, टोपी वापस करो!",
+   "voice": "hf_beta",
+   "speed": 1.05
+  },
+  {
+   "id": "b4",
+   "text": "सॉरी मिस! अब कभी नहीं!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "b3",
+   "text": "एक सुनहरे सुपरहीरो ने मुझे बचाया!",
+   "voice": "hm_psi",
+   "speed": 1.05
+  },
+  {
+   "id": "sk1",
+   "text": "मामा! ऊपर देखो!",
+   "voice": "hf_alpha",
+   "speed": 1.05
+  }
+ ],
+ "edge": [
+  {
+   "id": "bb1",
+   "text": "باسم! ٹوپی سے زیادہ ضروری تم ہو!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "dh1",
+   "text": "मैं ज़ूकीपर चाचा को बुलाता हूँ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "a1",
+   "text": "سب ٹھیک ہے نا؟ بچے کہاں ہیں؟",
+   "asr": 1,
+   "voice": "ur-PK-UzmaNeural",
+   "rate": "+5%"
+  },
+  {
+   "id": "zm2",
+   "text": "लाइन में रहो! कोई अकेला नहीं जाएगा!",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "zm3",
+   "text": "अच्छा अच्छा! वॉशरूम सामने है, जल्दी!",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "bb2",
+   "text": "باسم! تم ٹھیک ہو؟ یہ سنہرا ہیرو کون تھا؟!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "zm4",
+   "text": "जंगला जानवरों के घर की हद है, उसके पार कभी मत जाना!",
+   "asr": 1,
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+0%"
+  },
+  {
+   "id": "dh2",
+   "text": "कुछ गिर जाए तो ज़ूकीपर को बोलो, खुद मत जाओ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "bb3",
+   "text": "سنہرا سپرہیرو؟ تمہیں دھوپ لگ گئی ہے!",
+   "asr": 1,
+   "voice": "ur-IN-SalmanNeural",
+   "rate": "-3%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "n3",
+   "text": "بچو، چڑیا گھر میں جنگلے کے پار کبھی مت جاؤ! ویڈیو اچھی لگی تو LIKE اور SUBSCRIBE کرو!",
+   "asr": 1,
+   "voice": "ur-PK-AsadNeural",
+   "rate": "+8%"
+  }
+ ]
+}
