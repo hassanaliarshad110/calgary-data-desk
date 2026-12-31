@@ -1,0 +1,8 @@
+{"episode": 27, "title_roman": "Chidiya Ghar Ka Jangla", "build": "2.5D (Dec 31 run) - the last Season 1 episode made with this kit",
+ "media": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/susuman-media/ep27/",
+ "metricool": {"youtube_full": {"when": "2027-01-01 18:30 PKT", "uuid": "7732546581485144042"}, "instagram_reel": {"when": "2027-01-01 19:35 PKT", "uuid": "7741377142896935868"},
+  "facebook_reel": {"when": "2027-01-01 19:35 PKT", "uuid": "3311102035254723304"}, "youtube_short": {"when": "2027-01-02 18:30 PKT", "uuid": "1215962008752705066"},
+  "instagram_short_reel": {"when": "2027-01-02 19:35 PKT", "uuid": "-741173669655394213"}, "facebook_short_reel": {"when": "2027-01-02 19:35 PKT", "uuid": "-6164420778372346822"}},
+ "youtube_title": "भालू का जंगला, बासिम खतरे में! Chidiya Ghar Cartoon | Susuman Ep 27 | Hindi Urdu Cartoon for Kids",
+ "short_title": "भालू का जंगला, बासिम खतरे में! | Susuman | Hindi Urdu Cartoon #shorts",
+ "notes": "Recurring clips reused from Ep 26 (zm qs pf jj n2 qp a5 kn q6). New edge lines ASR-checked (tts_src/info.json, info_b.json): Baba ur-IN-SalmanNeural, Dharmender hi-IN-MadhurNeural (re-voiced: 'chidiya ghar wale chacha' instead of 'zookeeper', which ASR heard as 'Zuki par'), Zahra Miss hi-IN-SwaraNeural, Mama ur-PK-UzmaNeural, narrator ur-PK-AsadNeural (LIKE/SUBSCRIBE in Latin script, ASR ok). Basim Kokoro hm_psi + kid filter, Sakina hf_alpha (+sob on k1). Title without the 😱 per the binding Nov 20 kids-quality rule; description without a keyword list (same rule). Full vertical episode used for the IG/FB Reels (1:50)."}

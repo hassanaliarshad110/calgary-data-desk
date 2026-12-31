@@ -1,0 +1,284 @@
+{
+ "scenes": [
+  {
+   "id": "cold",
+   "start": 0.0,
+   "dur": 5.099
+  },
+  {
+   "id": "why",
+   "start": 5.099,
+   "dur": 9.154
+  },
+  {
+   "id": "gag",
+   "start": 14.253,
+   "dur": 16.121
+  },
+  {
+   "id": "power",
+   "start": 30.374,
+   "dur": 7.827
+  },
+  {
+   "id": "rescue",
+   "start": 38.202,
+   "dur": 24.942
+  },
+  {
+   "id": "after",
+   "start": 63.144,
+   "dur": 15.597
+  },
+  {
+   "id": "secret",
+   "start": 78.74,
+   "dur": 13.829
+  },
+  {
+   "id": "cliff",
+   "start": 92.569,
+   "dur": 3.823
+  },
+  {
+   "id": "endcard",
+   "start": 96.392,
+   "dur": 13.811
+  }
+ ],
+ "lines": {
+  "zm": {
+   "scene": "cold",
+   "s": 0.25,
+   "d": 2.393,
+   "abs": 0.25,
+   "sp": "ZAHRA MISS",
+   "txt": "Basim!|Jangla mat phaando!"
+  },
+  "b1": {
+   "scene": "cold",
+   "s": 2.843,
+   "d": 1.957,
+   "abs": 2.843,
+   "sp": "BASIM",
+   "txt": "Meri topi!|Bhaalu le jayega!"
+  },
+  "bb1": {
+   "scene": "why",
+   "s": 0.1,
+   "d": 3.013,
+   "abs": 5.199,
+   "sp": "BABA",
+   "txt": "Basim! Topi se zyada|zaroori tum ho!"
+  },
+  "dh1": {
+   "scene": "why",
+   "s": 3.413,
+   "d": 2.26,
+   "abs": 8.512,
+   "sp": "DHARMENDER",
+   "txt": "Main chidiya ghar wale|chacha ko bulata hoon!"
+  },
+  "a1": {
+   "scene": "why",
+   "s": 6.273,
+   "d": 2.081,
+   "abs": 11.372,
+   "sp": "MAMA",
+   "txt": "Sab theek hai na?|Bachche kahan hain?"
+  },
+  "qs": {
+   "scene": "gag",
+   "s": 0.3,
+   "d": 1.276,
+   "abs": 14.553,
+   "sp": "QASIM",
+   "txt": "Mama! Suusuu aayi hai!"
+  },
+  "pf": {
+   "scene": "gag",
+   "s": 1.776,
+   "d": 1.736,
+   "abs": 16.029,
+   "sp": "MAMA",
+   "txt": "Phir se?! Abhi to gaye the!"
+  },
+  "zm2": {
+   "scene": "gag",
+   "s": 3.811,
+   "d": 2.872,
+   "abs": 18.065,
+   "sp": "ZAHRA MISS",
+   "txt": "Line mein raho!|Koi akela nahi jayega!"
+  },
+  "k1": {
+   "scene": "gag",
+   "s": 7.183,
+   "d": 2.322,
+   "abs": 21.437,
+   "sp": "SAKINA",
+   "txt": "Misss... Qasim ko|suusuu aayi haiii..."
+  },
+  "zm3": {
+   "scene": "gag",
+   "s": 9.805,
+   "d": 3.544,
+   "abs": 24.059,
+   "sp": "ZAHRA MISS",
+   "txt": "Achha achha!|Washroom saamne hai, jaldi!"
+  },
+  "jj": {
+   "scene": "gag",
+   "s": 14.249,
+   "d": 0.972,
+   "abs": 28.502,
+   "sp": "SAKINA",
+   "txt": "Jaa jaldi!"
+  },
+  "n2": {
+   "scene": "power",
+   "s": 0.6,
+   "d": 3.628,
+   "abs": 30.974,
+   "sp": "NARR",
+   "txt": "Sirf Sakina jaanti hai...|har flush ke saath Qasim ban jata hai..."
+  },
+  "qp": {
+   "scene": "power",
+   "s": 5.028,
+   "d": 1.599,
+   "abs": 35.402,
+   "sp": "QASIM",
+   "txt": "SUUU-SUUU-MAN!"
+  },
+  "k2": {
+   "scene": "rescue",
+   "s": 0.2,
+   "d": 2.899,
+   "abs": 38.402,
+   "sp": "SAKINA",
+   "txt": "Baba, dekho! Basim|phir jangle ke paar!"
+  },
+  "q1": {
+   "scene": "rescue",
+   "s": 3.4,
+   "d": 1.491,
+   "abs": 41.602,
+   "sp": "QASIM",
+   "txt": "Basim, ruko!|Hilna mat!"
+  },
+  "b2": {
+   "scene": "rescue",
+   "s": 10.2,
+   "d": 1.668,
+   "abs": 48.402,
+   "sp": "BASIM",
+   "txt": "Bachao!|Kinara toot raha hai!"
+  },
+  "q2": {
+   "scene": "rescue",
+   "s": 15.4,
+   "d": 0.683,
+   "abs": 53.602,
+   "sp": "QASIM",
+   "txt": "Pakad liya!"
+  },
+  "q3": {
+   "scene": "rescue",
+   "s": 19.6,
+   "d": 1.842,
+   "abs": 57.802,
+   "sp": "QASIM",
+   "txt": "Bhaalu bhai,|topi wapas karo!"
+  },
+  "bb2": {
+   "scene": "after",
+   "s": 0.5,
+   "d": 3.955,
+   "abs": 63.644,
+   "sp": "BABA",
+   "txt": "Basim! Tum theek ho?|Ye sunehra hero kaun tha?!"
+  },
+  "zm4": {
+   "scene": "after",
+   "s": 4.855,
+   "d": 3.993,
+   "abs": 67.999,
+   "sp": "ZAHRA MISS",
+   "txt": "Jangla jaanwaron ke ghar ki hadd hai,|uske paar kabhi mat jaana!"
+  },
+  "b4": {
+   "scene": "after",
+   "s": 9.148,
+   "d": 1.654,
+   "abs": 72.292,
+   "sp": "BASIM",
+   "txt": "Sorry Miss!|Ab kabhi nahi!"
+  },
+  "dh2": {
+   "scene": "after",
+   "s": 11.302,
+   "d": 3.295,
+   "abs": 74.445,
+   "sp": "DHARMENDER",
+   "txt": "Kuch gir jaaye to chidiya ghar|walon ko bolo, khud mat jao!"
+  },
+  "a5": {
+   "scene": "secret",
+   "s": 0.3,
+   "d": 1.615,
+   "abs": 79.04,
+   "sp": "MAMA",
+   "txt": "Qasim!|Kahan the tum?"
+  },
+  "kn": {
+   "scene": "secret",
+   "s": 2.215,
+   "d": 1.102,
+   "abs": 80.955,
+   "sp": "QASIM",
+   "txt": "Kuch nahi Mama!"
+  },
+  "b3": {
+   "scene": "secret",
+   "s": 3.767,
+   "d": 2.51,
+   "abs": 82.507,
+   "sp": "BASIM",
+   "txt": "Ek sunehre superhero ne|mujhe bachaya!"
+  },
+  "bb3": {
+   "scene": "secret",
+   "s": 6.628,
+   "d": 3.145,
+   "abs": 85.368,
+   "sp": "BABA",
+   "txt": "Sunehra superhero?|Tumhe dhoop lag gayi hai!"
+  },
+  "q6": {
+   "scene": "secret",
+   "s": 10.222,
+   "d": 1.707,
+   "abs": 88.963,
+   "sp": "QASIM",
+   "txt": "Achha?|Mujhe to suusuu aayi thi!"
+  },
+  "sk1": {
+   "scene": "cliff",
+   "s": 0.4,
+   "d": 1.323,
+   "abs": 92.969,
+   "sp": "SAKINA",
+   "txt": "Mama!|Upar dekho!"
+  },
+  "n3": {
+   "scene": "endcard",
+   "s": 0.8,
+   "d": 5.411,
+   "abs": 97.192,
+   "sp": "NARR",
+   "txt": "Bachcho, chidiya ghar mein jangle ke|paar kabhi mat jao!~Video achhi lagi to|LIKE aur SUBSCRIBE karo!"
+  }
+ },
+ "total": 110.203
+}

@@ -1,0 +1,21 @@
+{
+ "kokoro": [],
+ "edge": [
+  {
+   "id": "dh1",
+   "text": "मैं चिड़िया घर वाले चाचा को बुलाता हूँ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  },
+  {
+   "id": "dh2",
+   "text": "कुछ गिर जाए तो चिड़िया घर वालों को बोलो, खुद मत जाओ!",
+   "asr": 1,
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+8%",
+   "pitch": "+25Hz"
+  }
+ ]
+}

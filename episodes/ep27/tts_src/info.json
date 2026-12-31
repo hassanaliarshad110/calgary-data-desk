@@ -1,0 +1,108 @@
+{
+ "kokoro": {
+  "b1": {
+   "dur": 2.112,
+   "ph": "mˌeːɾi ʈˈoːpi! bʰˈaːluː lˈeː ɟaːˈeːɡaː!"
+  },
+  "k1": {
+   "dur": 2.496,
+   "ph": "mɪsˈʌː... qˈaːsɪm koː sˈuːsuː ˈaːi hˈɛːː..."
+  },
+  "k2": {
+   "dur": 3.029,
+   "ph": "bˈaːbaː, dˈeːkʰoː! bˈaːsɪm pʰˈɪɾ ɟˈʌŋɡəlˌeː keː pˈaːɾ!"
+  },
+  "q1": {
+   "dur": 1.621,
+   "ph": "bˈaːsɪm, ɾˈʊkoː! hˈɪlnˌaː mˈʌt!"
+  },
+  "b2": {
+   "dur": 1.813,
+   "ph": "bəcˈaːoː! kɪnˈaːɾaː ʈˈuːʈ ɾˌəhaː hɛː!"
+  },
+  "q2": {
+   "dur": 0.853,
+   "ph": "pˈʌkər. lˈɪjaː!"
+  },
+  "q3": {
+   "dur": 1.984,
+   "ph": "bʰˈaːluː bʰˈaːi, ʈˈoːpi ʋˈaːpəs kˈʌɾoː!"
+  },
+  "b4": {
+   "dur": 1.813,
+   "ph": "sˈɔɾi mˈɪs! ˈʌb kˈʌbʰi nˈʌhĩ!"
+  },
+  "b3": {
+   "dur": 2.645,
+   "ph": "ˈeːk sˈʊnəhˌəɾeː sˌʊpəɾhˈiːɾoː nˈeː mˌʊɟʰeː bəcˈaːjaː!"
+  },
+  "sk1": {
+   "dur": 1.472,
+   "ph": "mˈaːmaː! ˈupəɾ dˈeːkʰoː!"
+  }
+ },
+ "edge": {
+  "bb1": "ok0",
+  "dh1": "ok0",
+  "a1": "ok0",
+  "zm2": "ok0",
+  "zm3": "ok0",
+  "bb2": "ok0",
+  "zm4": "ok0",
+  "dh2": "ok0",
+  "bb3": "ok0",
+  "n3": "ok0"
+ },
+ "asr": {
+  "bb1": {
+   "en": "Basim, you are more important than a cap.",
+   "ur": "باسم، توپی سے زیادہ ضروری تم ہو۔",
+   "hi": "बासिम, तोपी से जाडा जरूरी तुम हो"
+  },
+  "dh1": {
+   "en": "I'll call uncle on Zuki",
+   "ur": "میں زوکی پر چاچا کو بلاتا ہوں",
+   "hi": "मैं जुकी पर चाचा को बुलाता हूँ"
+  },
+  "a1": {
+   "en": "Everything is fine. Where are the children?",
+   "ur": "سب ہی کہنا، بچے کہا ہے",
+   "hi": "सब हीख हैना? बच्छे कहा है?"
+  },
+  "zm2": {
+   "en": "Lain mein raho. Koi akela nahi jayega.",
+   "ur": "لائن میں رہو کوئی اکیلا نہیں جائے گا",
+   "hi": "लाई में रहो, कोई अकेला नहीं जाएगा"
+  },
+  "zm3": {
+   "en": "Achha achha. Washroom saamne hai. Jaldi.",
+   "ur": "اچھا اچھا واشروم سامنے ہے جلدی",
+   "hi": "अच्छा अच्छा वोश्रूम सामने है, जल्दी"
+  },
+  "bb2": {
+   "en": "Basim, are you okay? Who was this golden hero?",
+   "ur": "باسم تم ٹھیکھوڑ یہ سنہرہ ہیرو کون تھا",
+   "hi": "बासिम, तुम ठीक होर, ये सुनेहरा हीरो कोन ता?"
+  },
+  "zm4": {
+   "en": "Jangla Janwaro ke ghar ki had hai. Uske paar kabhi mad jaana.",
+   "ur": "جنگلا جانوروں کے گھر کی ہاد ہے اس کے پار کبھی مجھ جانا",
+   "hi": "जंगला जानवरो के गर की हाद है, उसके पार कभी मज जाना"
+  },
+  "dh2": {
+   "en": "kuch gir jaay to zuki par ko bolo khud mat jao",
+   "ur": "کچھ گر جائے تو ذوکی پر کو بولو کھد مت جاؤ",
+   "hi": "कुछ गिर जाए तो जूकी पर को बोलो, कुछ मत जाूूू"
+  },
+  "bb3": {
+   "en": "Sunehra Sapar Hero, tumhe dhoop lag gaye hain.",
+   "ur": "سنہرہ سپر ہیرو، تمہیں دھوپ لگ گئی ہے",
+   "hi": "सुनहरा सपर हीरो, तुमहे धूप लगगगे है"
+  },
+  "n3": {
+   "en": "Don't ever go beyond the jungle in a children's house. If you like the video, then like and subscribe.",
+   "ur": "بچوں چلیا گھر میں جنگلے کے پار کبھی مک جاؤ ویڈیو اچھی لگی تو لائیک اور سبسکرائب کرو",
+   "hi": "बच्छो चिल्या गर में जंगले के पार कभी मक्जाओ. वीडियो अच्छी लगी तो लाएक और सबस्क्राइप करो."
+  }
+ }
+}
