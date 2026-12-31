@@ -188,3 +188,6 @@ All on the studio skeleton (`CAST.<key>` in engine/chars.js, branch `animation-s
 - Set: the dhalaan gali in an AANDHI (`aandhi(t, cam, { calm })` in episodes/ep22/ep22_props.js): dust bands at six depths, wind curls, flying leaves, flapping laundry; `calm` 0..1 settles the storm; `WDIR` = wind direction. Plus the CHAI DHABA: `stallBack()` (shelves, awning, kettle), `dhabaPoles()` + `boardSvg({x,H,a,rl,rr,fray})` the hanging signboard, `benchSvg()`.
 - Props: `page22()` two-sided diary page (face, wet = the ink runs), `diaryBook()` (lock), `akhbar()` newspaper, `balti()` bucket, `waterArc()`/`splashBurst()`/`drips()`, `toffee()`, `bigTiffin()` + `siteRow()` (Ep 23 flash), `nearMiss()` "BAAL BAAL BACHE!" stamp, `tally22()` (suusuu counter for 10+), `CAST.dadaAbuNG` (glasses on the forehead, in sk.html).
 - Voices: no new voices. Zahra Miss, Latifa, Ammar and Dada Abu use their (proposed) voices again; ASR-checked.
+
+## After the Season 1 finale (from Jan 4, 2027)
+Mama knows that Qasim is Susuman, and she was the gali's first hero herself (the old silver kara in the sandook). Only Qasim, Sakina and Mama know; Baba, Dada Abu, Dadi, Basim and the gali do not. The 3D versions of the characters live on branch `susuman-3d` (`cast.py`).
