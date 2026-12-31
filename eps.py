@@ -160,7 +160,7 @@ def c9(t,D,c):
 def c10(t,D,c): # Sakina's tears land on the kara
     T=c['b_s2']; k=ease(t,.2,.6); A2(S,t,(.38,.15,0),-.35,[(0,'cry')],'cry',who='sak',look=(-.3,-.8,.6)); tears(S,t,k,.75); A2(Q,t,(-.45,-.15,0),.6,'kara','awe',look=S); g=ease(t,T+.8,T+1.6); km.inputs['Emission Strength'].default_value=1.8*g; glow(Q.world('handR')+A([0,-.12,.1]),2.5*g); camset(two(t,D,(-.9,-1.75,.72),(-.35,-1.55,.9)),(.0,0,.88),30,None,roll=.08)
 def c11(t,D,c):
-    A2(Bb,t,(.4,.1,0),-.45,[(0,'hold')],'happy',who='baba',look=Q,lean=.3); p=(Bb.world('handR')+Bb.world('handL'))/2; bks[3].set(p+A([0,-.03,-.34]),(0,0,.3),.62); A2(Q,t,(-.55,-.35,0),1.2,'kara','laugh',look=Bb); km.inputs['Emission Strength'].default_value=2; glow(Q.world('handR')+A([0,-.12,.1]),3); camset(two(t,D,(-1.35,-1.7,.55),(-1.15,-1.45,.62)),(.05,0,1.05),28,None)
+    A2(Bb,t,(.4,.1,0),-.45,[(0,'hold')],'happy',who='baba',look=Q,lean=.3); p=(Bb.world('handR')+Bb.world('handL'))/2; bottle().set(p+A([0,-.06,-.10]),(.15,.25,0),1.15); A2(Q,t,(-.55,-.35,0),1.2,'kara','laugh',look=Bb); km.inputs['Emission Strength'].default_value=2; glow(Q.world('handR')+A([0,-.12,.1]),3); camset(two(t,D,(-1.35,-1.7,.55),(-1.15,-1.45,.62)),(.05,0,1.05),28,None)
 def c12(t,D,c): # back to back, fast orbit
     T=c['b_m3']; go=T+ENVd('b_m3')-.45; fl=max(0,1-abs(t-go)/.35)*(t>go-.25); A2(M,t,(.22,.1,0),-.55,[(0,'fold'),(go,'hero')],[(0,'det'),(go,'proud')],who='mama',look=(1.2,-3,1.6)); A2(Q,t,(-.30,-.12,0),.55,[(0,'fold'),(go,'hero')],[(0,'det'),(go,'laugh')],look=(-1.2,-3,1.2)); km.inputs['Emission Strength'].default_value=2*(t<go)
     if t>=go: HM.on(t,back((t-go)/.4),fl*.8,wind=(2.4,.9,1)); HQ.on(t,back((t-go)/.4),fl*.8,wind=(-2.0,.9,1))

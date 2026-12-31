@@ -159,6 +159,14 @@ def bucket(cn='blue2',water=True):
     t=np.linspace(0,math.pi,16); B.add('steel',tube(np.stack([.125*np.cos(t),.0*t-.05*np.sin(t),.20+.13*np.sin(t)],1),.005,6)); 
     if water: watermat(); B.add('water',(np.stack([.108*np.cos(a),.108*np.sin(a),0*a+.17],1),[tuple(range(n))]))
     return Obj('bucket',B)
+_BT=[]
+def bottle():   # Baba's water bottle (one shared object)
+    if not _BT:
+        B=Bag(); n=28; a=np.linspace(0,2*np.pi,n,endpoint=False); mat('btl','#4fb4ea',.12,coat=1); mat('lbl','#ffffff',.5)
+        pr=((.001,0),(.052,.004),(.058,.03),(.058,.17),(.048,.205),(.024,.235),(.022,.255),(.001,.256)); lathe=lambda P: (np.concatenate([np.stack([r*np.cos(a),r*np.sin(a),0*a+z],1) for r,z in P]),[(i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j) for i in range(len(P)-1) for j in range(n)])
+        B.add('btl',lathe(pr)); B.add('lbl',lathe(((.0588,.075),(.0605,.078),(.0605,.128),(.0588,.131)))); B.add('red2',lathe(((.030,.243),(.033,.246),(.033,.283),(.028,.290),(.001,.291))))
+        _BT.append(Obj('bottle',B))
+    return _BT[0]
 def tanker():
     B=Bag(); mat('tk','#2c6fb3',.35,coat=.5); mat('tkd','#1b2028',.6); mat('chrome','#dfe5ea',.15,1); mat('glass','#9fd0e8',.05,coat=1); mat('lampy','#ffe9a8',.3,emit=3)
     x=np.linspace(-1.25,1.25,14); r=.62*np.minimum(1,(1-(np.abs(x)/1.33)**8))**.5; B.add('tk',tube(np.stack([x,0*x,0*x+1.25],1),r,36)); 
