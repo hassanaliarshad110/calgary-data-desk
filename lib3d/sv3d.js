@@ -4020,3 +4020,24 @@ export function awnShrine({ w = 13, h = 8.4, domeR = 5.2, C = 30, wallH = 6, see
       body.visible = b > .002; top.visible = t > .002; court.visible = c > .002; } };
   g.userData.glow(0); return g;
 }
+// festiveCourt (ep99, from ep71's page-level homeCourt): an ORIGINAL family courtyard strung for a celebration (a wedding, an Eid, a taklif day): tiled floor, four brick
+// arcades with tiled trims and back walls, a rug in the middle, four lantern garlands criss-crossing at ~6 m and four corner lanterns. No figures (add silhouettes in the page).
+// userData.light(u) lights the garlands in a wave (0..1), userData.lamps(v) the corner lanterns, userData.update(t) sways them; anchors: centre / rug. Court ±10 m round the origin.
+export function festiveCourt({ seed = 99, lamps = 10, floor = '#c8ab84' } = {}) {
+  const g = new THREE.Group();
+  const fl = tiledFloor({ w: 22, d: 22, base: floor, line: '#8f7656', accent: '#16697a', rep: 9 }); fl.position.y = .02; g.add(fl);
+  const ws = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c6a47c', mortar: '#94744e', repeat: [5, 2] }), roughness: .9 });
+  const trim = MAT.tile({ base: '#16697a', line: '#f0e4c8', accent: '#d8a848', repeat: [6, 1] });
+  [[0, -10, 0], [-10, 0, Math.PI / 2], [10, 0, -Math.PI / 2], [0, 10, Math.PI]].forEach(([x, z, ry]) => { const a = arcade({ n: 4, w: 5, h: 6.2, aw: 3.4, ah: 4.6, mat: ws, trim }); a.position.set(x, 0, z); a.rotation.y = ry; g.add(a);
+    const back = new THREE.Mesh(new THREE.BoxGeometry(20.5, 6.2, .5), ws); back.position.set(x * 1.12, 3.1, z * 1.12); back.rotation.y = ry; g.add(back); });
+  const rg = rug({ w: 5.2, d: 4, seed, base: '#5a1a1a', field: '#8a2e24' }); rg.position.set(0, .04, -1.2); g.add(rg);
+  const gl = []; [[[-9.6, 6.1, -9.6], [9.6, 6.1, 9.6], 1.6], [[9.6, 6.1, -9.6], [-9.6, 6.1, 9.6], 1.6], [[-9.6, 6.0, 0], [9.6, 6.0, 0], 1.2], [[0, 6.0, -9.6], [0, 6.0, 9.6], 1.2]].forEach(([a, b, sag], i) => {
+    const l = lanternGarland({ n: 16, size: .17, seed: seed + i, light: i < 2 }); l.userData.set(a, b, sag); g.add(l); gl.push(l); });
+  const lan = []; [[-8.6, -8.6], [8.6, -8.6], [-8.6, 8.6], [8.6, 8.6]].forEach(([x, z], i) => { const l = lantern({ intensity: lamps, dist: 16, size: .38, seed: seed + 20 + i }); l.position.set(x, 4.4, z); g.add(l); lan.push(l); });
+  const aC = new THREE.Object3D(); aC.position.set(0, 1.6, 0); g.add(aC); const aR = new THREE.Object3D(); aR.position.set(0, .3, -1.2); g.add(aR);
+  g.userData = { gl, lan, anchors: { centre: aC, rug: aR },
+    light: u => gl.forEach((l, i) => l.userData.light(clamp(u * 1.15 - i * .05))),
+    lamps: v => lan.forEach(l => l.traverse(o => { if (o.isPointLight) o.intensity = lamps * v; })),
+    update: t => { gl.forEach(l => l.userData.update(t)); lan.forEach(l => l.userData.update && l.userData.update(t)); } };
+  g.userData.light(1); return g;
+}
