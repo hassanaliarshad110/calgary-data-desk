@@ -3972,3 +3972,51 @@ export function mukhayyamNave({ n = 8, L = 40, Wd = 10, h = 7.6, seed = 97 } = {
     lit: c => { C = c; L1.intensity = L2.intensity = 6 + 14 * clamp(c / order.length); paint(TT); }, ghost: u => { U = u; paint(TT); }, mihrab: v => { mM.emissiveIntensity = .1 + .9 * v; }, update: t => { TT = t; paint(t); } };
   g.userData.lit(0); return g;
 }
+
+// ---------- ep98 (The shrine of Awn ibn Abdullah near Karbala: whose grave is under the blue dome?) ----------
+// awnShrine: ORIGINAL roadside desert shrine (never traced from a photo): a square court enclosed by a ~6 m brick wall that carries a lapis band of abstract Qur'anic-style
+// script along its top on every outer face (the shrine page speaks of "a brick wall six metres high inscribed with verses"), a tiled gate block on +z with a lit arched door;
+// inside, a square brick sanctuary with a tiled skirt and script band, four small tiled corner turrets (guldasta) and a tall blue ribbed kashani dome on a tiled drum with
+// windows and a gold finial; a plain grave inside (anchor). userData: grow(u) grave → hall → dome → court wall (the dome that rose over a grave), glow(v) ≤ .9 for dusk/night
+// (door, gate, drum windows, a warm court light), band(u) lights the wall band gold panel by panel; anchors domeTop, gate, grave, court; C = court half-size.
+export function awnShrine({ w = 13, h = 8.4, domeR = 5.2, C = 30, wallH = 6, seed = 98, domeCol = '#2f6fc0' } = {}) {
+  const g = new THREE.Group(), gold = MAT.gold();
+  const brick = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#cfae7e', mortar: '#a08058', repeat: [4, 3] }), roughness: .9 });
+  const wallM = new THREE.MeshStandardMaterial({ map: brickTex({ base: '#c4a072', mortar: '#977650', repeat: [18, 2] }), roughness: .92 });
+  const skirt = MAT.tile({ base: '#1a4f8a', line: '#f2ead2', accent: '#e0b84a', repeat: [5, 1] });
+  const kash = new THREE.MeshStandardMaterial({ map: tileTex({ base: domeCol, line: '#eef4f8', accent: '#9fd8f0', repeat: [16, 6] }), roughness: .3, metalness: .1 });
+  const drumT = MAT.tile({ base: '#16427a', line: '#f2ead2', accent: '#e0b850', repeat: [12, 1] });
+  const graveG = new THREE.Group(), body = new THREE.Group(), top = new THREE.Group(), court = new THREE.Group(); g.add(graveG, body, top, court);
+  const gr = plainGrave({ l: 2.2, w: .9, h: .55, cloth: '#1d5a3a', seed }); graveG.add(gr);
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), brick); hall.position.y = h / 2; body.add(hall);
+  const sk = new THREE.Mesh(new THREE.BoxGeometry(w + .12, 1.5, w + .12), skirt); sk.position.y = .75; body.add(sk);
+  [0, Math.PI / 2, Math.PI, -Math.PI / 2].forEach((a, i) => { const cb = calligraphyBand({ w: w * .9, h: .8, seed: seed + i }); cb.position.set(Math.sin(a) * (w / 2 + .07), h - .7, Math.cos(a) * (w / 2 + .07)); cb.rotation.y = a; body.add(cb); });
+  const cor = new THREE.Mesh(new THREE.BoxGeometry(w + .5, .35, w + .5), brick); cor.position.y = h + .17; body.add(cor);
+  const dm = new THREE.MeshStandardMaterial({ color: '#2a1a0a', emissive: '#ffc070', emissiveIntensity: .1 });
+  const da = archWall({ w: 4.4, h: h * .78, aw: 2.6, ah: h * .58, depth: 1.2, mat: skirt, trim: gold }); da.position.set(0, 0, w / 2 + .6); body.add(da);
+  const dr = new THREE.Mesh(new THREE.PlaneGeometry(2.4, h * .56), dm); dr.position.set(0, h * .28, w / 2 + .05); body.add(dr);
+  [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => { const t = new THREE.Mesh(new THREE.CylinderGeometry(.55, .65, 2.2, 10), skirt); t.position.set(sx * (w / 2 - .2), h + 1.1, sz * (w / 2 - .2)); top.add(t);
+    const c = new THREE.Mesh(new THREE.SphereGeometry(.62, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), kash); c.position.set(sx * (w / 2 - .2), h + 2.2, sz * (w / 2 - .2)); top.add(c); });
+  const d = dome({ r: domeR, h: domeR * 1.45, drumH: domeR * .95, onion: 1.08, mat: kash, drumMat: drumT, ribs: 14, windows: 12 }); d.position.y = h + .35; top.add(d);
+  const bd = domeBand({ r: domeR * 1.02, h: .7, seed, base: '#0b2a5c', glow: .6 }); bd.position.y = h + .35 + domeR * .45; bd.userData.reveal(1); top.add(bd);
+  // court: floor + a 6 m brick wall with a script band along the top of every outer face, gate on +z
+  const fl = tiledFloor({ w: C * 2, d: C * 2, base: '#cdbb98', line: '#9a8460', accent: '#1f5a8a', rep: 14 }); fl.position.y = .03; court.add(fl);
+  const wt = 1.1, gateW = 6; const bands = [];
+  const seg = (x0, z0, x1, z1, out) => { const L = Math.hypot(x1 - x0, z1 - z0); if (L < .5) return; const a = -Math.atan2(z1 - z0, x1 - x0); const m = new THREE.Mesh(new THREE.BoxGeometry(L, wallH, wt), wallM); m.position.set((x0 + x1) / 2, wallH / 2, (z0 + z1) / 2); m.rotation.y = a; court.add(m);
+    const cb = calligraphyBand({ w: L * .96, h: 1.05, seed: seed + 10 + bands.length, base: '#123a78' }); const nx = Math.sin(-a) * 0, cx = (x0 + x1) / 2 + out[0] * (wt / 2 + .06), cz = (z0 + z1) / 2 + out[1] * (wt / 2 + .06); cb.position.set(cx, wallH - .85, cz); cb.rotation.y = Math.atan2(out[0], out[1]); court.add(cb); bands.push(cb);
+    const cap = new THREE.Mesh(new THREE.BoxGeometry(L, .3, wt + .3), brick); cap.position.set((x0 + x1) / 2, wallH + .15, (z0 + z1) / 2); cap.rotation.y = a; court.add(cap); };
+  seg(-C, -C, C, -C, [0, -1]); seg(-C, -C, -C, C, [-1, 0]); seg(C, -C, C, C, [1, 0]); seg(-C, C, -gateW / 2 - 1.6, C, [0, 1]); seg(gateW / 2 + 1.6, C, C, C, [0, 1]);
+  [[-C, -C], [C, -C], [-C, C], [C, C]].forEach(([x, z]) => { const p = new THREE.Mesh(new THREE.BoxGeometry(2, wallH + 1.2, 2), wallM); p.position.set(x, (wallH + 1.2) / 2, z); court.add(p); const c = new THREE.Mesh(new THREE.SphereGeometry(.7, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), kash); c.position.set(x, wallH + 1.2, z); court.add(c); });
+  const gb = archWall({ w: gateW + 3.2, h: wallH + 2.6, aw: gateW * .62, ah: wallH * .9, depth: 2, mat: skirt, trim: gold }); gb.position.set(0, 0, C); court.add(gb);
+  const gm = new THREE.MeshStandardMaterial({ color: '#2a1a08', emissive: '#ffc070', emissiveIntensity: .1 }), gate = new THREE.Mesh(new THREE.PlaneGeometry(gateW * .6, wallH * .86), gm); gate.position.set(0, wallH * .43, C - .2); court.add(gate);
+  const gcb = calligraphyBand({ w: gateW + 2.6, h: .9, seed: seed + 30, base: '#123a78' }); gcb.position.set(0, wallH + 1.85, C + 1.06); court.add(gcb); bands.push(gcb);
+  const L = new THREE.PointLight('#ffc47a', 0, 50, 1.3); L.position.set(0, 5, w / 2 + 7); g.add(L); const L2 = new THREE.PointLight('#ffd49a', 0, 60, 1.2); L2.position.set(0, 4, C + 6); g.add(L2);
+  const A = (x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+  g.userData = { C, w, h, domeR, dome: d, body, top, court, grave: gr, bands, domeTop: A(0, h + .35 + domeR * 2.5, 0), gate: A(0, wallH * .6, C + 1.4), graveA: A(0, 1.1, 0), courtA: A(0, 2, C * .55),
+    glow: v => { const k = clamp(v); dm.emissiveIntensity = .1 + .8 * k; gm.emissiveIntensity = .1 + .7 * k; L.intensity = 50 * k; L2.intensity = 35 * k; },
+    band: u => bands.forEach(b => b.userData.reveal && b.userData.reveal(clamp(u))),
+    grow: u => { const b = easeOut(clamp((u - .12) / .36)), t = easeOut(clamp((u - .4) / .34)), c = easeOut(clamp((u - .7) / .3));
+      body.scale.set(1, Math.max(.001, b), 1); top.position.y = h * (b - 1); top.scale.setScalar(Math.max(.001, t)); court.scale.set(1, Math.max(.001, c), 1);
+      body.visible = b > .002; top.visible = t > .002; court.visible = c > .002; } };
+  g.userData.glow(0); return g;
+}

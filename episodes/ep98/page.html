@@ -1,0 +1,330 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Shia Voice ep98 · The shrine of Awn ibn Abdullah near Karbala: whose grave is under the blue dome? (FORMAT v2, 3D)</title>
+<style>
+@font-face { font-family: 'NotoNastaliq'; src: url('fonts/NotoNastaliqUrdu.ttf'); }
+@font-face { font-family: 'Amiri'; src: url('fonts/Amiri-Regular.ttf'); }
+@font-face { font-family: 'Amiri'; font-weight: bold; src: url('fonts/Amiri-Bold.ttf'); }
+@font-face { font-family: 'Cinzel'; src: url('fonts/Cinzel.ttf'); }
+html, body { margin: 0; background: #000; }
+</style>
+<script type="importmap">{ "imports": { "three": "../../lib3d/vendor/three/build/three.module.js", "three/addons/": "../../lib3d/vendor/three/jsm/" } }</script>
+</head><body>
+<script type="module">
+/* FORMAT v2 episode page. window.setup(cfg) builds the six 3D scenes; window.frame(scene, t, q) returns a JPEG data URL.
+   Layout rules: text only inside y 250–1450, clear of the right 120 px; captions in the band y 1150–1450. */
+import * as K from '../../lib3d/sv3d.js';
+const { THREE, clamp, lerp, ease, easeOut, easeIn } = K;
+const W = 1080, H = 1920, SAFE_R = W - 120, CAP_Y0 = 1150, CAP_Y1 = 1450;
+let CFG, L, ST, OUT, G, SCN = [], CHUNKS = [], STARTS = [];
+const GOLD = '#f2c14e', CREAM = '#fff4dc';
+
+// ---------- fonts / text ----------
+const FF = () => CFG.lang === 'ur' ? 'NotoNastaliq' : 'Amiri';
+const fnt = (px, w = 'bold') => CFG.lang === 'ur' ? `${px}px NotoNastaliq` : `${w} ${px}px Amiri`;
+function text(s, x, y, { px = 60, color = '#fff', stroke = 'rgba(0,0,0,.9)', sw = 12, align = 'center', alpha = 1, font = null, glow = 0, maxW = 0 } = {}) {
+  if (!s || alpha <= 0) return;
+  if (s.includes('ﷺ') && CFG.lang === 'ur' && !font) {   // ep57: Nastaliq's ﷺ is huge — draw it in Amiri at .9 size, segments laid out right to left
+    const segs = s.split(/(ﷺ)/).filter(Boolean); G.save(); G.globalAlpha = clamp(alpha); G.textBaseline = 'middle'; G.direction = 'rtl'; G.textAlign = 'right'; G.lineJoin = 'round';
+    const fo = g => g === 'ﷺ' ? `bold ${Math.round(px * .9)}px Amiri` : fnt(px); const ws = segs.map(g => { G.font = fo(g); return G.measureText(g).width; }); const tw = ws.reduce((a, b) => a + b, 0);
+    G.translate(x, y); if (maxW && tw > maxW) G.scale(maxW / tw, maxW / tw); let xx = align === 'center' ? tw / 2 : align === 'right' ? 0 : tw;
+    segs.forEach((g, i) => { G.font = fo(g); const yy = g === 'ﷺ' ? -px * .08 : 0; if (glow) { G.shadowColor = 'rgba(255,190,80,.85)'; G.shadowBlur = glow; }
+      if (sw) { G.strokeStyle = stroke; G.lineWidth = sw; G.strokeText(g, xx, yy); } G.shadowBlur = 0; G.fillStyle = color; G.fillText(g, xx, yy); xx -= ws[i]; });
+    G.restore(); return; } G.save(); G.globalAlpha = clamp(alpha); G.font = font || fnt(px); G.textAlign = align; G.textBaseline = 'middle';
+  G.direction = /[؀-ۿ]/.test(s) ? 'rtl' : 'ltr';
+  if (maxW) { const w = G.measureText(s).width; if (w > maxW) { const k = maxW / w; G.translate(x, y); G.scale(k, k); x = 0; y = 0; } }
+  if (glow) { G.shadowColor = 'rgba(255,190,80,.85)'; G.shadowBlur = glow; }
+  if (sw) { G.lineJoin = 'round'; G.strokeStyle = stroke; G.lineWidth = sw; G.strokeText(s, x, y); }
+  G.shadowBlur = 0; G.fillStyle = color; G.fillText(s, x, y); G.restore();
+}
+function rrect(x, y, w, h, r) { G.beginPath(); G.moveTo(x + r, y); G.arcTo(x + w, y, x + w, y + h, r); G.arcTo(x + w, y + h, x, y + h, r); G.arcTo(x, y + h, x, y, r); G.arcTo(x, y, x + w, y, r); G.closePath(); }
+function chip(s, cx, cy, { px = 46, a = 1, fill = 'rgba(12,10,8,.72)', border = GOLD, color = CREAM, pad = 34, font = null, h = 0 } = {}) {
+  if (a <= 0) return; G.save(); G.globalAlpha = clamp(a); G.font = font || fnt(px); const w = Math.min(G.measureText(s).width + pad * 2, SAFE_R - 60);
+  const hh = h || px * (CFG.lang === 'ur' && !font ? 2.1 : 1.7); let x = cx - w / 2; if (x + w > SAFE_R) x = SAFE_R - w; if (x < 40) x = 40;
+  G.translate(0, (1 - clamp(a)) * 24); rrect(x, cy - hh / 2, w, hh, hh / 2); G.fillStyle = fill; G.fill(); G.lineWidth = 3; G.strokeStyle = border; G.stroke(); G.restore();
+  text(s, x + w / 2, cy + (1 - clamp(a)) * 24 + (CFG.lang === 'ur' && !font ? px * .12 : 0), { px, color, sw: 0, alpha: a, font, maxW: w - pad * 1.4 });
+}
+const fadeIO = (t, a, b, f = .35) => clamp((t - a) / f) * clamp((b - t) / f);
+
+// ---------- captions: 2–4 word chunks, timed by length across the line's audio ----------
+function buildChunks() {
+  const gold = L.gold || [];
+  CHUNKS = CFG.caps.map((line, i) => {
+    const words = line.replace(/…/g, '… ').split(/\s+/).filter(Boolean); const out = []; let cur = [];
+    const endP = w => /[،,.۔؟?!:…]$/.test(w);
+    words.forEach((w, k) => { cur.push(w); const n = cur.length;
+      if (n === 1 && /[.۔؟?!…]$/.test(w)) { const q = out[out.length - 1]; if (q && q.length <= 3 && !endP(q[q.length - 1])) q.push(w); else out.push(cur); cur = []; return; }   // ep73: a one-word sentence end stays with its own sentence, never with the next one
+      if (n >= 3 || (n >= 2 && endP(w)) || (n === 1 && endP(w) && w.length > 6) || k === words.length - 1) { out.push(cur); cur = []; } });
+    const V = CFG.voiced && CFG.voiced[i];
+    if (V && V.length) {   // ep73: spread the letters over the voiced stretches only (pauses measured in the wav), so each chunk sits on its own words
+      const wt = out.map(c => c.join('').length + 1), tot = wt.reduce((a, b) => a + b, 0), VT = V.reduce((a, [x, y]) => a + y - x, 0);
+      const at = u => { let r = u * VT; for (const [x, y] of V) { if (r <= y - x + 1e-6) return x + r; r -= y - x; } return V[V.length - 1][1]; }; let acc = 0; const st = out.map((c, k) => { const s0 = at(acc / tot + (k ? 1e-4 : 0)); acc += wt[k]; return s0; });
+      return out.map((c, k) => ({ words: c.map(w => w.replace(/[،,.۔]$/, '')), s: Math.max(0, st[k] - .04), e: k < out.length - 1 ? st[k + 1] - .04 : V[V.length - 1][1] + .1, gold: c.map(w => gold.some(g => w.includes(g))) })); }
+    // weights: characters + pause after punctuation
+    const wt = out.map(c => c.join(' ').length + (endP(c[c.length - 1]) ? 6 : 0) + (c[c.length - 1].endsWith('…') ? 10 : 0));
+    const tot = wt.reduce((a, b) => a + b, 0); const D = CFG.durs[i] * .97; let acc = .05;
+    return out.map((c, k) => { const s = acc; acc += wt[k] / tot * D; return { words: c.map(w => w.replace(/[،,.۔]$/, '')), s, e: acc, gold: c.map(w => gold.some(g => w.includes(g))) }; });
+  });
+}
+function captions(si, t) {
+  if (si === 0) return; const lt = t - (si === 0 ? CFG.lead : 0); const ch = CHUNKS[si]; if (!ch) return;
+  const c = ch.find(c => lt >= c.s && lt < c.e + .02) || (lt >= ch[ch.length - 1].e && lt < ch[ch.length - 1].e + .35 ? ch[ch.length - 1] : null); if (!c) return;
+  const MU = L.mute && L.mute[si]; if (MU && MU.length && c.words.some(w => MU.some(m => w.includes(m))) && (!L.muteAfter || lt >= (TW[L.muteAfter[si]] || 0) - .3)) return;   // ep93: per-scene mute: the big on-screen words already say this chunk
+  const k = easeOut((lt - c.s) / .14), sc = .82 + .18 * k; const px = CFG.lang === 'ur' ? 74 : 88; const y = CFG.lang === 'ur' ? 1300 : 1305;
+  G.save(); G.font = fnt(px); const sp = px * .32; const SF = `bold ${Math.round(px * .9)}px Amiri`;
+  const ws = c.words.map(w => { if (!w.includes('ﷺ')) return G.measureText(w).width; G.save(); G.font = SF; const m = G.measureText(w).width; G.restore(); return m; }); let tw = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
+  const maxW = SAFE_R - 80 - 60; const s2 = tw > maxW ? maxW / tw : 1; const cx = (60 + SAFE_R - 40) / 2;
+  G.translate(cx, y); G.scale(sc * s2, sc * s2); G.textBaseline = 'middle'; G.direction = 'rtl'; G.textAlign = 'right'; G.lineJoin = 'round';
+  // band shadow for contrast
+  let x = tw / 2; c.words.forEach((w, j) => {
+    const sal = w.includes('ﷺ'); if (sal) { G.save(); G.font = SF; }
+    G.lineWidth = 16; G.strokeStyle = 'rgba(0,0,0,.92)'; G.strokeText(w, x, 0);
+    G.fillStyle = c.gold[j] ? GOLD : '#ffffff'; G.fillText(w, x, 0); if (sal) G.restore(); x -= ws[j] + sp; });
+  G.restore();
+}
+
+// ---------- header + end card ----------
+function header(gt) {
+  const a = clamp((gt - 3) / .5); if (a <= 0) return;
+  G.save(); G.globalAlpha = a * .95; G.font = '600 34px Cinzel'; G.textAlign = 'left'; G.textBaseline = 'middle'; G.letterSpacing = '6px';
+  G.fillStyle = 'rgba(0,0,0,.45)'; rrect(52, 262, 330, 58, 29); G.fill(); G.strokeStyle = 'rgba(242,193,78,.8)'; G.lineWidth = 2; G.stroke();
+  G.fillStyle = GOLD; G.beginPath(); G.arc(84, 291, 9, 0, 7); G.fill(); G.fillStyle = CREAM; G.fillText('SHIA VOICE', 104, 293); G.restore();
+}
+function endCard(si, t) {
+  if (si !== SCN.length - 1) return; const D = CFG.scenes[si].dur; const t0 = D - 3.4; if (t < t0 - .2) return; const a = clamp((t - t0) / .4);
+  G.save(); G.globalAlpha = a * .55; const gr = G.createLinearGradient(0, 380, 0, 1120); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(.3, 'rgba(0,0,0,.8)'); gr.addColorStop(.8, 'rgba(0,0,0,.8)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); G.fillStyle = gr; G.fillRect(0, 380, W, 740); G.restore();
+  text(L.ask, (60 + SAFE_R) / 2, 560, { px: CFG.lang === 'ur' ? 62 : 72, color: '#fff', sw: 12, alpha: a, maxW: SAFE_R - 120 });
+  const b = clamp((t - t0 - .35) / .35); chip(L.comment, 330, 740, { px: CFG.lang === 'ur' ? 44 : 50, a: b, fill: 'rgba(242,193,78,.95)', color: '#1a1206', border: '#fff' });
+  chip(L.follow, 700, 740, { px: CFG.lang === 'ur' ? 44 : 50, a: b, fill: 'rgba(20,90,110,.92)', color: '#fff', border: GOLD });
+  const c = clamp((t - t0 - .7) / .35); chip(L.next, (60 + SAFE_R) / 2, 930, { px: CFG.lang === 'ur' ? 40 : 46, a: c, fill: 'rgba(10,10,10,.78)', color: CREAM });
+}
+
+// ---------- 3D helpers ----------
+const keys = (D, list) => list.map(k => ({ ...k, t: k.t * D }));
+function skyScene({ sky, sun = [-.4, .12, -1], sunCol = '#ffd2a0', sunI = 2.4, hemi = ['#ffd9b0', '#3a2a1a', 1.1], fog = ['#e8a874', .0011], starsN = 0 }) {
+  const s = new THREE.Scene(); const skyM = K.skyDome({ ...sky, sunDir: sun }); s.add(skyM); s.userData.sky = skyM; if (starsN) { const st = K.stars({ n: starsN }); s.add(st); s.userData.stars = st; }
+  s.environment = K.envFromSky(ST.R, { ...sky, sunDir: sun }); s.environmentIntensity = .9;
+  const hl = new THREE.HemisphereLight(hemi[0], hemi[1], hemi[2]); s.add(hl); const d = new THREE.DirectionalLight(sunCol, sunI); d.position.set(sun[0] * 1000, Math.max(sun[1], .05) * 1000 + 200, sun[2] * 1000); s.add(d); s.userData.hemi = hl; s.userData.sun = d;
+  s.fog = new THREE.FogExp2(fog[0], fog[1]); return s;
+}
+function walkers(s, n, { z0 = 0, z1 = -60, xw = 3.5, seed = 3, scale = 1, x0 = 0 } = {}) {
+  const r = K.rng(seed), list = [];
+  for (let i = 0; i < n; i++) { const f = K.silhouette({ pose: 'stand', h: 1.72 * (0.9 + r() * .2), veil: r() < .45 }); f.scale.setScalar(scale);
+    const x = x0 + (r() - .5) * 2 * xw, z = lerp(z0, z1, r()), v = (r() < .5 ? -1 : 1) * (.6 + r() * .6); f.rotation.y = v > 0 ? 0 : Math.PI; s.add(f); list.push({ f, x, z, v, ph: r() * 6 }); }
+  return t => list.forEach(o => { o.f.position.set(o.x, Math.abs(Math.sin(t * 5 + o.ph)) * .04, o.z + o.v * t); });
+}
+const PROJ = {}; // screen positions of 3D anchors for 2D labels
+function project(name, obj, dy = 0) { ST.cam.updateMatrixWorld(); let r = obj; while (r.parent) r = r.parent; r.updateMatrixWorld(); const v = new THREE.Vector3(); obj.getWorldPosition(v); v.y += dy; v.project(ST.cam); PROJ[name] = { x: (v.x + 1) / 2 * W, y: (1 - v.y) / 2 * H, vis: v.z < 1 && Math.abs(v.x) < 1.2 && Math.abs(v.y) < 1.2 }; }
+const NUM = s => CFG.lang === 'ur' ? String(s).replace(/[0-9]/g, d => String.fromCharCode(0x06F0 + +d)) : String(s).replace(/[0-9]/g, d => String.fromCharCode(0x0660 + +d));
+
+
+// moods, ground, halos (ep77)
+const NIGHT = { top: '#071138', mid: '#22346e', bottom: '#5a5674', sunC: '#b8c6ff', glow: .3, hemi: ['#9aa8e0', '#3a2c22', 1.1], sunL: '#a8b8f0', sunI: 1.2, fog: '#232c54', fd: .0013, st: 1 };
+const DAWN = { top: '#4a7cc8', mid: '#f8c490', bottom: '#ffe2b4', sunC: '#ffe6b0', glow: .5, hemi: ['#ffeeda', '#5a4632', 1.05], sunL: '#ffd8a0', sunI: 2.6, fog: '#ecc8a0', fd: .0009, st: 0 };
+const DUSK = { top: '#1c2f78', mid: '#d8846a', bottom: '#ffbe86', sunC: '#ffb070', glow: .4, hemi: ['#ffd6c0', '#4a3426', 1.15], sunL: '#ffbf90', sunI: 2.0, fog: '#a8705e', fd: .0010, st: .45 };
+const BLUE = { top: '#0e1c52', mid: '#44508a', bottom: '#e09a70', sunC: '#ffb478', glow: .4, hemi: ['#b0b8e8', '#3a2a1c', 1.1], sunL: '#c8b8d8', sunI: 1.2, fog: '#3c4064', fd: .0011, st: .9 };
+const moodSky = m => ({ sky: { top: m.top, mid: m.mid, bottom: m.bottom, sunColor: m.sunC, glow: m.glow, sunSize: .02 }, sunCol: m.sunL, sunI: m.sunI, hemi: m.hemi, fog: [m.fog, m.fd], starsN: 1700 });
+const _a = new THREE.Color(), _b = new THREE.Color();
+function mood(s, A, B = A, u = 0) { const U = s.userData.sky.material.uniforms; const c = (dst, x, y) => dst.copy(_a.set(x)).lerp(_b.set(y), u);
+  c(U.top.value, A.top, B.top); c(U.mid.value, A.mid, B.mid); c(U.bottom.value, A.bottom, B.bottom); c(U.sunColor.value, A.sunC, B.sunC); U.glow.value = lerp(A.glow, B.glow, u);
+  const h = s.userData.hemi, d = s.userData.sun; c(h.color, A.hemi[0], B.hemi[0]); c(h.groundColor, A.hemi[1], B.hemi[1]); h.intensity = lerp(A.hemi[2], B.hemi[2], u); c(d.color, A.sunL, B.sunL); d.intensity = lerp(A.sunI, B.sunI, u);
+  c(s.fog.color, A.fog, B.fog); s.fog.density = lerp(A.fd, B.fd, u); const k = lerp(A.st, B.st, u); s.userData.stars.visible = k > .02; s.userData.stars.material.uniforms.size.value = 3.4 * k; }
+const ground = (s, o = {}) => { const tr = K.terrain({ color: '#b08c60', amp: 3, flatR: 420, size: 3400, seg: 90, ...o }); tr.position.y = -.4; s.add(tr); return tr; };
+const bigHalo = (s, x, y, z, w, h, op, col = '255,225,160') => { const g = new THREE.Sprite(new THREE.SpriteMaterial({ map: K.softTex(col), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: op })); g.scale.set(w, h, 1); g.position.set(x, y, z); s.add(g); return g; };
+const MORN = { top: '#2f74c8', mid: '#86bcec', bottom: '#f8e0b4', sunC: '#fff0cc', glow: .3, hemi: ['#e4f0ff', '#7a5c3a', 1.1], sunL: '#ffe4b4', sunI: 3.3, fog: '#dcc8a4', fd: .0009, st: 0 };
+const EMBER = { top: '#1c2c78', mid: '#8a6aa8', bottom: '#ffb070', sunC: '#ffc080', glow: .34, hemi: ['#b8c0ec', '#5a4232', 1.25], sunL: '#ffc898', sunI: 1.6, fog: '#8a6a80', fd: .0022, st: .3 };
+const SUNUP = { top: '#24408c', mid: '#e0704a', bottom: '#f4a050', sunC: '#e0704a', glow: .02, hemi: ['#ffc8a0', '#3a2820', .7], sunL: '#ffb070', sunI: 1.2, fog: '#b8603c', fd: .0011, st: 0 };
+// the Imam's light as ONE soft upright glow (ep76)
+function softLight(im, t, k) { if (!im.userData.soft) { im.userData.soft = 1; im.children[2].material.map = K.softTex('255,248,226'); im.children[3].material.map = K.softTex('255,214,140'); } im.userData.update(t, k); const [pillar, outer, core, halo] = im.children, p = k * (.93 + .07 * Math.sin(t * 2.1)), h = 2.7; outer.visible = false; pillar.material.uniforms.opacity.value = .1 * p; core.scale.set(h * .8, h * 1.7, 1); core.position.y = h * .52; core.material.opacity = Math.min(1, .78 * p); core.material.fog = halo.material.fog = false; halo.scale.set(h * 1.5, h * 2.3, 1); halo.position.y = h * .52; halo.material.opacity = .3 * p; halo.material.depthTest = false; }
+const anchor = (g, x, y, z) => { const o = new THREE.Object3D(); o.position.set(x, y, z); g.add(o); return o; };
+const torch = (g, x, y, z, i, L = 7) => { const p = new THREE.Mesh(new THREE.CylinderGeometry(.06, .08, y, 6), K.MAT.wood()); p.position.set(x, y / 2, z); g.add(p); const f = K.fire({ w: .35, d: .35, h: 1.1, n: 110, size: 7, seed: 77 + i, light: L, dist: 16 }); f.position.set(x, y, z); g.add(f); return f; };
+// a revered person who is not shown: ONE small soft light (ep82)
+function smallLight(s, { h = 1.7 } = {}) { const g = new THREE.Group(); s.add(g); const c = bigHalo(g, 0, h * .62, 0, .8, 1.5, .95, '255,250,232'), hl = bigHalo(g, 0, h * .62, 0, 3.4, 4.2, .35); c.material.fog = hl.material.fog = false;
+  const L = new THREE.PointLight('#ffdf9c', 6, 16, 1.5); L.position.y = 1.3; g.add(L); return { g, c, hl, L, set(k, t = 0) { const p = k * (.93 + .07 * Math.sin(t * 2.3)); c.material.opacity = Math.min(1, .95 * p); hl.material.opacity = Math.min(.8, .35 * p); L.intensity = 9 * p; g.visible = k > .01; } }; }
+const pin = (name, label, { y = 440, px = 46, a = 1, gold = false, font = null } = {}) => { const P = PROJ[name]; if (!P || !P.vis) return chip(label, (60 + SAFE_R) / 2, y, { px, a, font, ...(gold ? goldChip : {}) });
+  const cx = clamp(P.x, 260, SAFE_R - 220); G.save(); G.globalAlpha = clamp(a) * .9; G.strokeStyle = GOLD; G.lineWidth = 3; G.setLineDash([10, 8]); G.beginPath(); G.moveTo(cx, y + px * .9); G.lineTo(P.x, P.y - 10); G.stroke(); G.setLineDash([]); G.fillStyle = GOLD; G.beginPath(); G.arc(P.x, P.y, 8, 0, 7); G.fill(); G.restore();
+  chip(label, cx, y, { px, a, font, ...(gold ? goldChip : {}) }); };
+const GOLDHR = { top: '#2f6cc0', mid: '#f2c690', bottom: '#ffe4b8', sunC: '#fff0c0', glow: .4, hemi: ['#ffeeda', '#5a4632', 1.05], sunL: '#ffe0b0', sunI: 2.8, fog: '#e8cca4', fd: .0006, st: 0 };
+const FEST = { top: '#0c1a4e', mid: '#3a4a8c', bottom: '#d88a68', sunC: '#ffb478', glow: .35, hemi: ['#c0c4f0', '#4a3424', 1.2], sunL: '#d8c0d8', sunI: 1.3, fog: '#3c4068', fd: .0010, st: .9 };
+const moon = (s, x, y, z, r = 22) => { const m = K.crescent({ r, phase: .82, tilt: .3 }); m.position.set(x, y, z); s.add(m); return m; };
+const desk = g => { const m = new THREE.MeshStandardMaterial({ color: '#5c3418', roughness: .5 }); const t = new THREE.Mesh(new THREE.BoxGeometry(1.5, .06, .9), m); t.position.y = .4; g.add(t); for (const [x, z] of [[-.66, -.36], [.66, -.36], [-.66, .36], [.66, .36]]) { const l = new THREE.Mesh(new THREE.CylinderGeometry(.035, .05, .4, 8), m); l.position.set(x, .2, z); g.add(l); } };
+const motes = (g, box, c, o = {}) => { const p = K.particles({ n: 260, box, center: c, color: '#ffe2ac', size: 1.0, speed: .35, opacity: .7, ...o }); g.add(p); return p; };
+function writer(g, { z = 0, seed = 79, big = 1 } = {}) {
+  const q = new THREE.Group(); q.position.z = z; g.add(q); const man = K.silhouette({ pose: 'sit', h: 1.84 }); man.position.set(0, .05, -1.0); q.add(man); const dk = new THREE.Group(); q.add(dk); desk(dk); const bk = K.openBook({ w: .4 * big, h: .56 * big, seed }); bk.position.set(0, .47, .02); bk.rotation.x = .16; q.add(bk); const ql = K.quill({ pw: .34 * big, ph: .46 * big }); ql.position.set(-.2 * big, .53, .02); ql.rotation.x = .16; q.add(ql);
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(.045, .06, .08, 14), K.MAT.gold()); pot.position.set(.56, .47, -.2); q.add(pot); const lt = K.lantern({ intensity: 1.2, dist: 5, size: .11, seed: 5 }); lt.position.set(-.58, .58, -.22); q.add(lt); const pile = K.bookPile({ n: 7, cols: 1, seed: 80, bw: .34, bd: .26 }); pile.position.set(.58, .43, .16); pile.scale.set(1, .32, 1); q.add(pile);
+  const hl = new THREE.Sprite(new THREE.SpriteMaterial({ map: K.softTex('255,214,130'), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); hl.scale.set(2.6, 1.9, 1); hl.position.set(0, .75, .1); q.add(hl); const L = new THREE.PointLight('#ffd690', 0, 9, 1.5); L.position.set(0, 1.1, .35); q.add(L); const sp = K.sparkles({ n: 90, w: 2.2, h: 1.7, seed: 81, size: 2.6, color: '#fff0c0' }); sp.position.set(0, 1.25, .1); q.add(sp); sp.userData.k(0);
+  return { q, man, bk, ql, pile, sp, lt, glow: v => { bk.userData.reveal(v); hl.material.opacity = .2 * v; L.intensity = 3.2 * v; } };
+}
+
+
+// ---------- per-scene 2D overlays ----------
+let TW = {};
+function big(s, y, a, { px = 100, color = GOLD, sc = 1, glow = 40 } = {}) { const cx = (60 + SAFE_R) / 2; G.save(); G.translate(cx, y); G.scale(sc, sc); text(s, 0, 0, { px, color, sw: 18, alpha: a, glow, maxW: SAFE_R - 140 }); G.restore(); }
+const goldChip = { fill: 'rgba(242,193,78,.94)', color: '#1a1206', border: '#fff' };
+const popK = (t, b, d = .3) => { const kk = clamp((t - b) / d); return kk > 0 && kk < 1 ? .2 * Math.sin(Math.PI * kk) : 0; };
+// ---------- ep98 sets: the desert shrine on the Karbala–Baghdad road (K.awnShrine at the origin, turned so its gate faces the road at x = RX; palm orchards west and east),
+// Karbala far to the south (-z) on the horizon (KZ, compressed: two gold domes + a town), the plain of Karbala at red dusk (the Imam's light and Awn's small light),
+// a lamp-lit study (al-Mufid writing, x = SX), the Karbala shrine at night (x = -4000), and the estate of the other sayyid in the old days (x = EX: palms, a house, his walk).
+const RX = 62, KZ = -1150, SX = 4000, EX = -4000, NX2 = 8000;
+function road(s, { x = RX, z0 = KZ - 200, z1 = 900, w = 13 } = {}) {
+  const L = z1 - z0; const m = new THREE.Mesh(new THREE.PlaneGeometry(w, L), new THREE.MeshStandardMaterial({ color: '#3a3532', roughness: .95 })); m.rotation.x = -Math.PI / 2; m.position.set(x, .06, (z0 + z1) / 2); s.add(m);
+  const dash = new THREE.Mesh(new THREE.PlaneGeometry(.25, 4), new THREE.MeshBasicMaterial({ color: '#e8dcc0' })); const n = Math.floor(L / 12); const im = new THREE.InstancedMesh(dash.geometry, dash.material, n); const M4 = new THREE.Matrix4();
+  for (let i = 0; i < n; i++) { M4.makeRotationX(-Math.PI / 2); M4.setPosition(x, .08, z0 + i * 12 + 6); im.setMatrixAt(i, M4); } s.add(im);
+  [-1, 1].forEach(sd => { const e = new THREE.Mesh(new THREE.PlaneGeometry(1.2, L), new THREE.MeshStandardMaterial({ color: '#a8916c', roughness: 1 })); e.rotation.x = -Math.PI / 2; e.position.set(x + sd * (w / 2 + .6), .05, (z0 + z1) / 2); s.add(e); });
+  return m;
+}
+function awnSet(s, { glow = 0, crowdN = 0, karbala = true, seed = 98 } = {}) {
+  ground(s, { color: '#bb9c70', amp: 2.4, flatR: 1400, size: 5200 });
+  const sh = K.awnShrine({ seed }); sh.rotation.y = Math.PI / 2; s.add(sh); sh.userData.glow(glow); sh.userData.grow(1);
+  road(s);
+  const pg = K.palmGrove({ n: 220, w: 340, d: 520, seed, clear: [[0, 0, 60]] }); pg.position.set(-250, 0, -40); s.add(pg);
+  const pg2 = K.palmGrove({ n: 120, w: 240, d: 420, seed: seed + 3 }); pg2.position.set(RX + 190, 0, 60); s.add(pg2);
+  s.add(K.rocks({ n: 260, w: 260, d: 600, seed, clear: [[0, 0, 40], [RX, 0, 12]] }));
+  let cr = null; if (crowdN) { cr = K.crowd({ n: crowdN, w: 50, d: 50, seed, clear: [[0, 0, 10.5], [0, 12, 3.5]] }); sh.add(cr); }
+  let kb = null; if (karbala) { kb = new THREE.Group(); kb.position.set(0, 0, KZ); s.add(kb); const a = K.shrine({ domeR: 11, minH: 62, court: 90, seed: 97 }); kb.add(a); const b = K.shrine({ domeR: 9, minH: 50, court: 70, seed: 99 }); b.position.set(300, 0, -260); kb.add(b);
+    const c = K.cityscape({ seed: 97, radius: 520, n: 520, river: false, palms: true, domes: 2, minarets: 3, clear: [[0, 0, 70], [300, -260, 70], [RX, 400, 30], [RX, 300, 30]] }); c.position.y = -.3; kb.add(c); }
+  return { sh, cr, kb, aD: sh.userData.domeTop, aG: sh.userData.gate, aK: kb ? anchor(kb, 0, 40, 0) : null };
+}
+function imamLight(s, x, z, sc = 1) { const im = K.holyLight3D({ h: 3, intensity: 12 }); im.position.set(x, 0, z); im.scale.setScalar(sc); s.add(im); return im; }
+const interior = s => { s.userData.sky.visible = false; if (s.userData.stars) s.userData.stars.visible = false; s.fog.density = 0; };
+function studySet(g) { const rm = K.studyRoom({ seed: 98 }); g.add(rm); const wr = writer(g, { z: -1.2, seed: 98, big: 1.1 }); g.add(K.particles({ n: 160, box: [6, 4, 7], center: [0, 2, 0], color: '#ffe2ac', size: .5, speed: .2, opacity: .5 })); return { rm, wr }; }
+function estateSet(g, { seed = 98 } = {}) {
+  const tr = K.terrain({ color: '#b39468', amp: 2, flatR: 600, size: 3000, seg: 70 }); tr.position.y = -.4; g.add(tr);
+  const pg = K.palmGrove({ n: 260, w: 260, d: 260, seed: seed + 7, clear: [[0, 0, 26], [-30, 22, 16], [-12, 14, 9], [-6, 22, 8], [2, 30, 9], [6, 40, 12]] }); g.add(pg);
+  const hs = K.courtyardHouse({ w: 14, d: 12, seed }); hs.position.set(-30, 0, 22); hs.rotation.y = .4; g.add(hs);
+  const cn = K.canal({ len: 700, w: 14, amp: 14, seed }); cn.position.set(70, .02, 0); g.add(cn);
+  const sh = K.awnShrine({ seed: seed + 1 }); sh.rotation.y = Math.PI / 2; g.add(sh); sh.userData.grow(0);
+  const man = K.silhouette({ pose: 'stand', h: 1.8, staff: true }); g.add(man);
+  return { sh, man, hs };
+}
+// a lineage in light: three chips in a column joined by gold lines (drawn in 2D)
+function lineage(items, a, { x = (60 + SAFE_R) / 2, y0 = 430, dy = 120, px = 44 } = {}) {
+  items.forEach((it, i) => { const k = clamp(a[i]); if (k <= 0) return; if (i) { G.save(); G.globalAlpha = k; G.strokeStyle = GOLD; G.lineWidth = 4; G.beginPath(); G.moveTo(x, y0 + (i - 1) * dy + px * .95); G.lineTo(x, y0 + i * dy - px * .95); G.stroke(); G.restore(); }
+    chip(it.s, x, y0 + i * dy, { px, a: k, ...(it.gold ? goldChip : {}) }); });
+}
+
+// Scene 0 — HOOK "A blue dome in the desert… whose grave is it?": bright golden afternoon; the camera rushes low beside the road and swings off it towards the blue dome
+// over its brick wall; on the hook's second half a soft beam rises over the dome and the wall's band lights gold.
+function scene0() {
+  const s = skyScene({ ...moodSky(GOLDHR), sun: [-.6, .3, .7] }); const P = awnSet(s, { glow: .05, crowdN: 90 });
+  const bm = K.domeBeam({ h: 120, r0: 1.4, r1: 7, seed: 98 }); bm.position.set(0, P.sh.userData.h + 14, 0); s.add(bm);
+  s.add(K.particles({ n: 380, box: [160, 40, 160], center: [20, 14, 40], color: '#fff0c8', size: 1.4, speed: .3, opacity: .5 }));
+  return { s, opt: { bloom: .24, exposure: .72, vig: .3 }, update(t, D) { mood(s, GOLDHR); s.fog.density = .0004;
+    const q = TW.q + CFG.lead, k = clamp((t - q + .1) / .8); bm.userData.update(t, .9 * k); P.sh.userData.band(k);
+    const u = clamp(t / Math.max(D, 3.5)), e = easeOut(u);
+    ST.cam.position.set(lerp(RX - 3, 38, e), lerp(5, 12, e), lerp(150, 58, e)); ST.cam.lookAt(lerp(RX - 34, 0, Math.min(1, e * 1.4)), lerp(7, 9.5, e), lerp(40, 0, Math.min(1, e * 1.4)));
+    ST.cam.fov = 50; ST.cam.updateProjectionMatrix(); } };
+}
+// Scene 1 — "On the road from Karbala to Baghdad, about ten kilometres away, stands a blue dome.": a high golden crane over the road; Karbala's gold domes far to the south;
+// a line of light runs along the road from Karbala to the shrine while a 0→10 km counter runs; on 'dome' the camera settles on the blue dome.
+function scene1() {
+  const s = skyScene({ ...moodSky(GOLDHR), sun: [-.7, .26, .5] }); const P = awnSet(s, { glow: .08, crowdN: 120 });
+  const arc = K.lightArc({ width: 1.3, color: '#ffd98a' }); arc.userData.set([RX, 2, KZ + 120], [RX - 6, 3, 10], 20); arc.userData.draw(0); s.add(arc);
+  const hl = bigHalo(s, 0, 14, 0, 50, 40, 0); hl.material.fog = false;
+  s.add(K.particles({ n: 400, box: [300, 60, 600], center: [RX, 25, -300], color: '#ffe8bc', size: 1.8, speed: .3, opacity: .4 }));
+  return { s, opt: { bloom: .26, exposure: .74, vig: .32 }, update(t, D) { mood(s, GOLDHR); s.fog.density = .00028;
+    arc.userData.draw(easeOut(clamp((t - .3) / Math.max(.8, TW.dome - .3)))); hl.material.opacity = .16 * clamp((t - TW.dome) / .5);
+    const u = ease(clamp(t / D));
+    ST.cam.position.set(lerp(RX + 150, RX + 70, u), lerp(150, 46, u), lerp(260, 120, u)); ST.cam.lookAt(lerp(RX - 20, 0, u), lerp(10, 10, u), lerp(KZ * .6, 0, u));
+    ST.cam.fov = 50; ST.cam.updateProjectionMatrix(); project('kb', P.aK, 0); project('dome', P.aD, 0); } };
+}
+// Scene 2 — "Many call it the shrine of Awn: the son of Bibi Zainab, the grandson of Ja'far al-Tayyar.": warm dusk; the camera glides in through the gate over the court
+// full of pilgrims to the sanctuary door; the name lands on its word; the lineage (Ja'far al-Tayyar → Abdullah + Bibi Zainab → Awn) appears as chips.
+function scene2() {
+  const s = skyScene({ ...moodSky(DUSK), sun: [.5, .1, -1] }); const P = awnSet(s, { glow: .5, crowdN: 260, karbala: false });
+  s.add(K.particles({ n: 300, box: [70, 20, 70], center: [0, 8, 0], color: '#ffe2b0', size: 1.0, speed: .3, opacity: .5 }));
+  return { s, opt: { bloom: .26, exposure: .8, vig: .34 }, update(t, D) { mood(s, DUSK); s.fog.density = .0006; P.sh.userData.glow(.45 + .35 * clamp((t - TW.awn) / .5)); P.sh.userData.band(.6);
+    const u = ease(clamp(t / D)); const C = P.sh.userData.C;
+    ST.cam.position.set(lerp(C + 30, C - 6, u), lerp(14, 5.5, u), lerp(14, 4, u)); ST.cam.lookAt(lerp(0, 0, u), lerp(7, 7.5, u), lerp(0, 0, u));
+    ST.cam.fov = 50; ST.cam.updateProjectionMatrix(); project('dome', P.aD, 0); } };
+}
+// Scene 3 — "Awn was martyred at Karbala with his uncle Imam al-Husayn (a). But Shaykh al-Mufid writes: Awn is buried with the other Hashimite martyrs, at the feet of Imam al-Husayn.":
+// red dusk on the plain of Karbala — the Imam's soft light with Awn's small light beside it, which rises into the sky (no figure, nothing graphic); CUT on 'mufid' into a lamp-lit
+// study where a scholar writes and the book lights gold; CUT on 'feet' to the Karbala shrine at night, a crane down to the gold dome with a beam over it.
+function scene3() {
+  const RED = { top: '#3a1a36', mid: '#9a3c22', bottom: '#e0703a', sunC: '#ff7a3a', glow: .2, hemi: ['#e09070', '#3a2418', 1.0], sunL: '#ff8a50', sunI: 1.3, fog: '#7a3420', fd: .0012, st: 0 };
+  const s = skyScene({ ...moodSky(RED), sun: [.95, .06, -.25] }); ground(s, { color: '#a8865c', amp: 2.6, flatR: 600, size: 3600 }); s.add(K.rocks({ n: 300, w: 200, d: 200, seed: 98, clear: [[0, -40, 8]] }));
+  const pg = K.palmGrove({ n: 80, w: 400, d: 80, seed: 101 }); pg.position.set(0, 0, -320); s.add(pg);
+  const im = imamLight(s, -1.4, -40, 1); const aw = smallLight(s, { h: 1.6 }); aw.g.position.set(1.6, 0, -40);
+  const S = new THREE.Group(); S.position.x = SX; s.add(S); const st = studySet(S);
+  const N = new THREE.Group(); N.position.x = EX; s.add(N); const ks = K.shrine({ domeR: 11, minH: 62, court: 90, seed: 97 }); N.add(ks); const bm = K.domeBeam({ h: 130, r0: 2, r1: 9, seed: 97 }); bm.position.set(0, 44, 0); N.add(bm);
+  const nc = K.cityscape({ seed: 98, radius: 360, n: 300, river: false, palms: true, domes: 1, minarets: 2, clear: [[0, 0, 70]] }); nc.position.y = -.3; N.add(nc);
+  const opt = { bloom: .28, exposure: .86, vig: .36 }; return { s, opt, update(t, D) { const mu = TW.mufid, ft = TW.feet;
+    if (t < mu) { mood(s, RED); s.userData.sky.visible = true; opt.exposure = .8; opt.bloom = .26; softLight(im, t, .34); const r = clamp((t - (mu - 1.8)) / 1.5); aw.set(.85 * (1 - .4 * r), t); aw.g.position.y = 14 * easeIn(r);
+      const u = ease(clamp(t / mu)); ST.cam.position.set(lerp(-4, 3, u), lerp(2.2, 3.2, u), lerp(-30, -31.5, u)); ST.cam.lookAt(0, lerp(1.7, 3.6, u), -40); ST.cam.fov = 50; }
+    else if (t < ft) { mood(s, NIGHT); interior(s); s.userData.hemi.intensity = .5; s.userData.sun.intensity = 0; opt.exposure = .9; opt.bloom = .26; st.wr.glow(clamp((t - mu - .3) / .8)); st.wr.ql.userData.write && st.wr.ql.userData.write(t, 1);
+      const u = ease(clamp((t - mu) / Math.max(1, ft - mu))); ST.cam.position.set(SX + lerp(1.8, 1.0, u), lerp(1.9, 1.5, u), lerp(1.6, .6, u)); ST.cam.lookAt(SX, .5, -1.2); ST.cam.fov = 50; }
+    else { mood(s, NIGHT); s.userData.sky.visible = true; s.fog.density = .0006; opt.exposure = .84; opt.bloom = .3; bm.userData.update(t, clamp((t - ft) / .6));
+      const u = ease(clamp((t - ft) / Math.max(1, D - ft))); ST.cam.position.set(EX + lerp(70, 40, u), lerp(70, 26, u), lerp(110, 70, u)); ST.cam.lookAt(EX, lerp(20, 14, u), 0); ST.cam.fov = 50; }
+    ST.cam.updateProjectionMatrix(); } };
+}
+// Scene 4 — TWIST "So who is under the blue dome? A scholar of genealogy writes… it is another sayyid of the same name. He lived in Karbala, and was buried on his own land.":
+// night push-in on the blue dome with a big ؟ (riser); the book chip on 'who'; CUT on 'other' (impact) to the old days on his estate: palms, a house, a canal, a man with a
+// staff walking (a dark silhouette); on 'land' a plain grave lights among the palms and, while the sky runs to dusk, the shrine rises over it as the camera cranes back.
+function scene4() {
+  const s = skyScene({ ...moodSky(NIGHT), sun: [-.4, .2, 1] }); const P = awnSet(s, { glow: .8, crowdN: 60, karbala: false });
+  const E = new THREE.Group(); E.position.x = NX2; s.add(E); const es = estateSet(E);
+  const gl = bigHalo(E, 0, 1, 0, 5, 3.4, 0); gl.material.fog = false;
+  const opt = { bloom: .28, exposure: .8, vig: .36 }; return { s, opt, update(t, D) { const ot = TW.other, lv = TW.lived, ld = TW.land; const inE = t >= ot;
+    if (!inE) { mood(s, NIGHT); s.fog.density = .0009; opt.exposure = .8; const u = easeOut(clamp(t / ot)); ST.cam.position.set(lerp(95, 46, u), lerp(9, 12, u), lerp(40, 22, u)); ST.cam.lookAt(0, lerp(10, 13, u), 0); ST.cam.fov = 50;
+      if (t > ot - .4) { const kk = Math.exp(-(t - ot + .4) * 6) * .0; } }
+    else { const dk = clamp((t - ld) / 2.2); mood(s, GOLDHR, DUSK, dk); s.fog.density = .0005; opt.exposure = .74;
+      es.sh.userData.grow(clamp((t - ld - .5) / 2.4)); es.sh.userData.glow(.4 * dk); es.sh.userData.grave.userData.light && es.sh.userData.grave.userData.light(clamp((t - ld) / .4) * (1 - clamp((t - ld - 1.2) / 1)));
+      gl.material.opacity = .5 * clamp((t - ld) / .4) * (1 - clamp((t - ld - 1.6) / 1));
+      const wu = clamp((t - ot) / Math.max(1, ld - ot)); es.man.position.set(NX2 * 0 + lerp(-18, -4, wu), Math.abs(Math.sin(t * 5)) * .03, lerp(16, 6, wu)); es.man.rotation.y = Math.atan2(14, -10) + Math.PI; es.man.visible = t < ld + .8;
+      if (t < ld) { const u = ease(clamp((t - ot) / Math.max(1, ld - ot))); ST.cam.position.set(NX2 + lerp(-2, 6, u), lerp(2.4, 3.2, u), lerp(30, 22, u)); ST.cam.lookAt(NX2 + es.man.position.x, 1.4, es.man.position.z); }
+      else { const u = easeOut(clamp((t - ld) / Math.max(1, D - ld))); ST.cam.position.set(NX2 + lerp(6, 40, u), lerp(3.2, 22, u), lerp(22, 56, u)); ST.cam.lookAt(NX2, lerp(1.4, 9, u), 0); }
+      ST.cam.fov = 50;
+      if (t > ot && t - ot < .5) { const kk = Math.exp(-(t - ot) * 7) * Math.sin((t - ot) * 48) * .05; ST.cam.position.x += kk; ST.cam.position.y += kk * .5; } }
+    ST.cam.updateProjectionMatrix(); } };
+}
+// Scene 5 — END: blue-hour orbit over the lit shrine on the road with pilgrims and a beam over the blue dome; the shrine pinned; then the question, chips and tomorrow.
+function scene5() {
+  const s = skyScene({ ...moodSky(FEST), sun: [.9, .03, -.4] }); const P = awnSet(s, { glow: .85, crowdN: 130, karbala: true });
+  const bm = K.domeBeam({ h: 130, r0: 1.6, r1: 7.5, seed: 98 }); bm.position.set(0, P.sh.userData.h + 14, 0); s.add(bm);
+  return { s, opt: { bloom: .3, exposure: .86 }, update(t, D) { mood(s, FEST); bm.userData.update(t, 1); P.sh.userData.band(1);
+    const k = ease(clamp(t / D)), a = lerp(.9, 1.6, k), R = lerp(88, 70, k);
+    ST.cam.position.set(Math.sin(a) * R, lerp(38, 28, k), Math.cos(a) * R); ST.cam.lookAt(0, lerp(6, 9, k), 0);
+    ST.cam.fov = 50; ST.cam.updateProjectionMatrix(); project('dome', P.aD, 0); } };
+}
+function overlay(si, t) {
+  const D = CFG.scenes[si].dur, cx = (60 + SAFE_R) / 2, ur = CFG.lang === 'ur';
+  if (si === 0) { const k = easeOut(t / .4); G.save(); const gr = G.createLinearGradient(0, 980, 0, 1480); gr.addColorStop(0, 'rgba(16,8,4,0)'); gr.addColorStop(.45, 'rgba(16,8,4,.6)'); gr.addColorStop(1, 'rgba(16,8,4,0)'); G.fillStyle = gr; G.fillRect(0, 980, W, 500); G.restore();
+    G.save(); G.translate(cx, 1240); const sc = 1.08 - .08 * k; G.scale(sc, sc); text(L.hook1, 0, -95, { px: ur ? 104 : 116, color: '#fff', sw: 18, glow: 30, maxW: 860 });
+    const kk = CFG.thumb ? 1 : clamp((t - TW.q - CFG.lead) / .3), pop = kk > 0 && kk < 1 ? .16 * Math.sin(Math.PI * kk) : 0; G.save(); G.scale(1 + pop, 1 + pop); text(L.hook2, 0, 105, { px: ur ? 100 : 112, color: GOLD, sw: 20, glow: 44, alpha: CFG.thumb ? 1 : clamp(.35 + kk), maxW: 880 }); G.restore(); G.restore(); }
+  if (si === 1) { pin('kb', L.karbala, { y: 430, px: ur ? 42 : 48, a: fadeIO(t, .2, TW.km + 1.2, .3) });
+    const n = Math.round(10 * clamp((t - .3) / Math.max(.8, TW.km + .3))); big('≈ ' + NUM(n) + ' ' + L.kmU, 600, clamp((t - .3) / .2) * clamp((TW.dome - t) / .25), { px: ur ? 96 : 104, sc: 1 + popK(t, TW.km + .3) });
+    chip(L.road, cx, 760, { px: ur ? 40 : 46, a: fadeIO(t, .6, TW.dome, .3) });
+    if (t > TW.dome - .1) pin('dome', L.blue, { y: 440, px: ur ? 46 : 52, a: clamp((t - TW.dome + .1) / .3) * clamp((D - t) / .2), gold: true }); }
+  if (si === 2) { if (t > TW.awn - .05) big(L.name, 470, clamp((t - TW.awn + .05) / .15) * clamp((TW.zainab - t + .2) / .25), { px: ur ? 120 : 124, sc: 1 + popK(t, TW.awn) });
+    lineage([{ s: L.jafar }, { s: L.abd }, { s: L.awnL, gold: true }], [clamp((t - TW.jafar) / .3), clamp((t - TW.zainab) / .3), clamp((t - TW.zainab - .3) / .3)].map(v => v * clamp((D - t) / .2)), { y0: 430, dy: 125, px: ur ? 40 : 46 }); }
+  if (si === 3) { if (t < TW.mufid) { chip(L.kb61, cx, 430, { px: ur ? 44 : 50, a: fadeIO(t, .2, TW.mufid, .25), ...goldChip }); }
+    else if (t < TW.feet) { chip(L.mufid, cx, 430, { px: ur ? 46 : 52, a: fadeIO(t, TW.mufid + .1, TW.feet, .25), ...goldChip }); chip(L.irshad, cx, 545, { px: ur ? 40 : 46, a: fadeIO(t, TW.mufid + .4, TW.feet, .25) }); }
+    else { chip(L.feet, cx, 470, { px: ur ? 44 : 50, a: clamp((t - TW.feet) / .3) * clamp((D - t) / .2), ...goldChip }); } }
+  if (si === 4) { if (t < TW.other) { const q = clamp((t - .2) / .2) * clamp((TW.other - t) / .15); big('؟', 560, q, { px: 230, sc: 1 + .06 * Math.sin(t * 5) }); if (t > TW.who) chip(L.book, cx, 760, { px: ur ? 40 : 46, a: clamp((t - TW.who) / .3) * clamp((TW.other - t) / .15) }); }
+    else { big(L.two, 500, clamp((t - TW.other) / .12) * clamp((TW.lived - t + .3) / .3), { px: ur ? 104 : 110, sc: 1 + popK(t, TW.other) }); chip(L.full, cx, 660, { px: ur ? 38 : 42, a: clamp((t - TW.other - .3) / .3) * clamp((D - t) / .2) });
+      if (t > TW.lived) chip(L.res, cx, 440, { px: ur ? 42 : 48, a: clamp((t - TW.lived) / .3) * clamp((D - t) / .2), ...goldChip }); } }
+  if (si === 5) { const e = D - 3.5; pin('dome', L.mz, { y: 440, px: ur ? 46 : 52, a: fadeIO(t, .3, e, .3), gold: true }); }
+}
+// ---------- API ----------
+window.setup = async cfg => {
+  CFG = cfg; L = cfg.labels;
+  await Promise.all(['74px NotoNastaliq', 'bold 80px Amiri', '80px Amiri', '34px Cinzel'].map(f => document.fonts.load(f, 'علم ABC ﷺ')));
+  if (!ST) { ST = K.makeStage(); ST.R.localClippingEnabled = true; OUT = document.createElement('canvas'); OUT.width = W; OUT.height = H; G = OUT.getContext('2d'); }
+  buildChunks();
+  if (cfg.beats) Object.assign(TW, cfg.beats);
+  STARTS = []; let acc = 0; cfg.scenes.forEach(s => { STARTS.push(acc); acc += s.dur; });
+  if (!SCN.length) { SCN = [scene0(), scene1(), scene2(), scene3(), scene4(), scene5()]; }
+  return { ok: document.fonts.check('74px NotoNastaliq'), beats: TW, chunks: CHUNKS.map(c => c.length) };
+};
+window.frame = (si, t, q = .9) => {
+  const S = SCN[si], D = CFG.scenes[si].dur; K.tick(S.s, t); S.update(t, D); if (window.CAMO) { window.CAMO(ST.cam); ST.cam.updateProjectionMatrix(); } for (const o of [S.s.userData.sky, S.s.userData.stars]) if (o) o.position.set(ST.cam.position.x, 0, ST.cam.position.z);
+  ST.render(S.s, t, S.opt || {});
+  G.clearRect(0, 0, W, H); G.drawImage(ST.canvas, 0, 0);
+  if (!CFG.thumb) { header(STARTS[si] + t); overlay(si, t); captions(si, t); endCard(si, t); }
+  else { overlay(0, 4); }
+  return OUT.toDataURL('image/jpeg', q);
+};
+window.__ready = true;
+</script>
+</body></html>
