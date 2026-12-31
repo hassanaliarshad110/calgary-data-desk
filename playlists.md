@@ -52,7 +52,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-27 · Why Was Calgary's King Eddy Hotel Taken Apart Brick by Brick? · YouTube: [Short](https://www.youtube.com/shorts/p7Og66JWGuM) / [film](https://www.youtube.com/watch?v=gJLHDRvCd5g) · Instagram: [reel](https://www.instagram.com/reel/Dhdk_Wlh4YB/) · Facebook: [reel](https://facebook.com/reel/4780112288913400)
 - [ ] 2026-12-29 · This Is Where Calgary's Streets Stop Being Straight (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/TB9Gn7vrEcE) / [film](https://www.youtube.com/watch?v=woAqdqyZMr8) (re-posted 2026-12-31 11:00 after the Dec 29 quota failure) · Facebook: [reel](https://facebook.com/reel/2075478313144951) · Instagram: [reel](https://www.instagram.com/reel/DhiusGIBlrD/)
 - [ ] 2026-12-30 · Macleod Trail: How a Freight Trail to a Fort Became a Calgary Highway (Calgary Insight Origins) · YouTube: [film](https://www.youtube.com/watch?v=0jkOa34hky8) / Part 1 Short failed (title over 100 characters) · Facebook: [Part 1 reel](https://facebook.com/reel/3694256504088224) · Instagram: [Part 1 reel](https://www.instagram.com/reel/DhlDSvMBkbo/) · (Parts 2-4 scheduled Thu-Sat 10:00)
-- [ ] 2026-12-31 · This Calgary Hill Got Its Name From a Billboard: Tom Campbell's Hill (Calgary Insight Origins) · YouTube: Short (scheduled 12:30, not published yet), film (scheduled 17:30, not published yet) · Facebook: reel (scheduled 12:30, not published yet)
+- [ ] 2026-12-31 · This Calgary Hill Got Its Name From a Billboard: Tom Campbell's Hill (Calgary Insight Origins) · YouTube: [Short](https://www.youtube.com/shorts/ns2CGvqDqQM) / [film](https://www.youtube.com/watch?v=U_AInuTiABc) · Facebook: [reel](https://facebook.com/reel/4588550378086334) · Instagram: [reel](https://www.instagram.com/reel/Dhn4OQEIHbI/)
 
 ## Calgary Fun Facts
 
@@ -116,6 +116,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
 - [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2027-01-01 11:00, Metricool 494805332) · Facebook: [reel](https://facebook.com/reel/1557304503164707) · Instagram: [reel](https://www.instagram.com/reel/DhjXvCYhEys/)
 - [ ] 2026-12-30 · Do Calgary's Bankers Hall Towers Look Like Cowboy Hats? · (scheduled, not published yet: Facebook Reel 2026-12-30 18:30, Metricool 495200761; Instagram Reel + YouTube Short 2026-12-30 18:30, Metricool 495200790)
+- [ ] 2026-12-31 · Garrison Woods Calgary: Some Homes Used to Be Military Housing · (scheduled, not published yet: Facebook Reel 2026-12-31 18:30, Metricool 497016865; Instagram Reel 2026-12-31 18:30, Metricool 497016878; YouTube Short 2027-01-02 14:00, Metricool 497016896)
 
 ## Calgary News Explained
 

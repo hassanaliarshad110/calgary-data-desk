@@ -22084,7 +22084,10 @@
     "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-short.mp4",
     "videoThumbnailUrl": "accepted",
     "first_comment": "utm_source=facebook",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2026-12-31 PM run)",
+    "publicUrls": {
+     "facebook": "https://facebook.com/reel/4588550378086334"
+    }
    },
    {
     "metricool_id": 496526489,
@@ -22098,7 +22101,11 @@
     "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-short.mp4",
     "videoThumbnailUrl": "accepted",
     "first_comment": "utm_source=instagram",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2026-12-31 PM run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/Dhn4OQEIHbI/",
+     "youtube": "https://www.youtube.com/shorts/ns2CGvqDqQM"
+    }
    },
    {
     "metricool_id": 496526541,
@@ -22110,7 +22117,10 @@
     "publish_at": "2026-12-31T17:30 America/Edmonton",
     "file": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-FLAGSHIP/tom-campbells-hill-youtube.mp4",
     "videoThumbnailUrl": "accepted",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2026-12-31 PM run)",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/watch?v=U_AInuTiABc"
+    }
    }
   ],
   "youtube_cap_check": "24 h around 17:30: 8 YouTube uploads published or scheduled (Dec 31 10:00, 11:00, 12:30, 14:00, 17:30; Jan 1 10:00, 11:00, 14:00), within the cap of 8 (the Dec 30 18:30 upload failed and is not counted)",
@@ -22246,6 +22256,92 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Garrison Woods Calgary: Some Homes Used to Be Military Housing (some homes in this Calgary neighbourhood used to be military housing)",
+  "topic_used": "Garrison Woods (SW Calgary, beside Crowchild Trail): part of Canadian Forces Base Calgary, private married quarters for military families; military vacated the base in 1998; most of the fifty-year-old homes renovated in place with new homes added; 14 battle honour monuments.",
+  "changed_from_calendar": "Narrowed from 'Garrison Woods and Currie' to Garrison Woods: Currie Barracks' base-to-neighbourhood twist was already told in the Nov 11 flagship 'Three Places, One Military Story'. Currie and Garrison Green appear only as a map label. Mount Royal airfield (Dec 19) kept out.",
+  "central_figure": "Military vacated the base in 1998; majority of the old homes renovated in their existing locations (Congress for the New Urbanism, 2002); 14 battle honour monuments (Veterans Affairs Canada, CREB)",
+  "sources": [
+   "https://www.veterans.gc.ca/en/node/158262",
+   "https://www.creb.com/News/CREBNow/2019/November/garrison_woods_garrison_green_and_currie_embody_calgarys_rich_military_history/",
+   "https://www.cnu.org/node/3964"
+  ],
+  "length_s": 26.2,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-PM/garrison-woods-military-homes.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2026-12-31-PM/garrison-woods-military-homes-thumb.jpg",
+  "package": "packages/2026-12-31-PM-garrison-woods-military-homes.md",
+  "production": "production/2026-12-31-PM/",
+  "identity": "Data Explainer lead (kinetic hook, street-sign plate, stamps, 0-14 counter) + Civic real map (Garrison Woods, Garrison Green, Currie outlines from City community boundaries, Crowchild Trail) + Storyteller drawn street (labelled illustration, grey to colour renovation)",
+  "facebook_topic_test": "PASS (known SW neighbourhood + one-sentence 'what it used to be' twist)",
+  "link": "https://calgaryinsight.ca/communities/garrison-woods/ (200, checked)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 12,
+   "verdict": "APPROVED",
+   "report": "audits/2026-12-31-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 7,
+   "check": 0,
+   "pauses_closed": [
+    0,
+    3,
+    5
+   ]
+  },
+  "qc": {
+   "stills": "pass after fixes (labels moved off the hook band, stronger push-in, base camera re-centred, S4 stamps clear of header)",
+   "final": "pass (contact sheet: full frame, hook at 0.0-1.5 s moving, closer card, no end card)",
+   "scores": {
+    "hook": 2,
+    "motion_explains": 2,
+    "type_size": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "audio": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.5
+  },
+  "status": "done",
+  "youtube_deferred": "YouTube Short scheduled 2027-01-02 14:00 (24-hour YouTube count around Dec 31 18:30 already at 8; daily upload quota errors Dec 29-30)",
+  "posted": [
+   {
+    "metricool_id": 497016865,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-42066390319542366",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2026-12-31T18:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 497016878,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=5928148062622662750",
+    "providers": [
+     "instagram REEL (feed)"
+    ],
+    "publish_at": "2026-12-31T18:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 497016896,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1632361829831164943",
+    "providers": [
+     "youtube short"
+    ],
+    "publish_at": "2027-01-02T14:00 America/Edmonton",
+    "status": "scheduled (youtube_deferred)"
+   }
   ]
  }
 ]
