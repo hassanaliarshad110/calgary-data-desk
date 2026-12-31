@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       max-parallel: 15
-      matrix: { c: ["e1 b8 0:22 0", "e1 b8 22:44 0", "e1 b8 44:66 0", "e1 b8 66:74 0", "e1 b4 0:22 0", "e1 b4 22:44 0", "e1 b4 44:66 0", "e1 b4 66:88 0", "e1 b4 88:98 0"] }
+      matrix: { c: ["e2 c0 0:17 0", "e2 c0 17:34 0", "e2 c0 34:51 0", "e2 c0 51:67 0"] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,5 +34,5 @@ jobs:
         with: { path: fr, pattern: "fix__*", merge-multiple: true }
       - run: |
           mkdir o; for s in $(ls fr | sed 's/_.*//' | sort -u); do (cd fr; ls ${s}_*.jpg | sed "s/.*/file '&'/" > $s.txt); ffmpeg -v error -r 24 -f concat -safe 0 -i fr/$s.txt -c:v libx264 -crf 13 -preset medium -pix_fmt yuv420p o/$s.mp4; done; ls fr/*.jpg > o/list.txt
-          cd o; git init -q -b susuman-3d-out-fix2; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm "3D render fix"
-          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-out-fix2
+          cd o; git init -q -b susuman-3d-out-fix3; git config user.name "Hassan Ali"; git config user.email "hassanaliarshad110@users.noreply.github.com"; git add -A; git commit -qm "3D render fix"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" susuman-3d-out-fix3
