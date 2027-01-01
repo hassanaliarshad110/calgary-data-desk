@@ -1,0 +1,291 @@
+{
+ "summary": {
+  "v": {
+   "lines": 8,
+   "check": [
+    2,
+    3
+   ],
+   "pauses_closed": [
+    2,
+    3,
+    6
+   ],
+   "mean_acc": 0.953
+  }
+ },
+ "lexicon_entries": 114,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "Your water bill goes up today. Here's why.",
+    "said": "Your water bill goes up today. Here's why.",
+    "heard": "Your water bill goes up today. Here's why.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.881,
+    "input_lufs": -21.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "From January first, Calgary's water, wastewater and stormwater rates are higher.",
+    "said": "From January first, Calgary's water, wastewater and stormwater rates are higher.",
+    "heard": "From January 1st, Calgary's water, wastewater, and stormwater rates are higher.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.565,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "In the City's example, a metered home pays fourteen dollars and fifty cents more a month.",
+    "said": "In the City's example, a metered home pays fourteen dollars and fifty cents more a month.",
+    "heard": "In the city's example, a metered home pays $14.50 more a month.",
+    "acc": 0.812,
+    "mismatches": [
+     "dollars->(missing)",
+     "and->(missing)",
+     "cents->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.812
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.812
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.812
+     }
+    ],
+    "dur": 4.897,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "and",
+      "before": "fifty",
+      "at": 3.44,
+      "was": 0.24,
+      "words": [
+       [
+        "fourteen",
+        2.42,
+        2.96
+       ],
+       [
+        "fifty",
+        2.96,
+        4.08
+       ],
+       [
+        "more",
+        4.08,
+        4.58
+       ],
+       [
+        "a",
+        4.58,
+        4.7
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 3,
+    "text": "That brings its monthly bill to one hundred and thirty-three dollars and seventy-one cents.",
+    "said": "That brings its monthly bill to one hundred and thirty-three dollars and seventy-one cents.",
+    "heard": "That brings its monthly bill to $133.71.",
+    "acc": 0.812,
+    "mismatches": [
+     "dollars->(missing)",
+     "and->(missing)",
+     "cents->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.812
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.812
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.812
+     }
+    ],
+    "dur": 4.627,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "seventy",
+      "before": "one",
+      "at": 3.29,
+      "was": 0.34,
+      "words": [
+       [
+        "seventy",
+        2.48,
+        4.42
+       ],
+       [
+        "one",
+        2.48,
+        4.42
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "The City points to aging infrastructure, population growth and higher costs.",
+    "said": "The City points to aging infrastructure, population growth and higher costs.",
+    "heard": "The city points to aging infrastructure, population growth, and higher costs.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.544,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "It says the rates help fund two new feeder mains, big drinking water pipes, and treatment plant upgrades.",
+    "said": "It says the rates help fund two new feeder mains, big drinking water pipes, and treatment plant upgrades.",
+    "heard": "It says the rates help fund two new feeder mains, big drinking water pipes, and treatment plant upgrades.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.867,
+    "input_lufs": -21.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "The City says saving water lowers the usage part of your bill.",
+    "said": "The City says saving water lowers the usage part of your bill.",
+    "heard": "The city says saving water lowers the usage part of your bill.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.326,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "says",
+      "before": "saving",
+      "at": 0.8,
+      "was": 0.19,
+      "words": [
+       [
+        "says",
+        0.32,
+        0.74
+       ],
+       [
+        "saving",
+        0.74,
+        1.28
+       ],
+       [
+        "water",
+        1.28,
+        1.62
+       ],
+       [
+        "lowers",
+        1.62,
+        1.96
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Is the increase fair, or too much? Drop your thoughts below.",
+    "said": "Is the increase fair, or too much? Drop your thoughts below.",
+    "heard": "Is the increase fair or too much? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.813,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

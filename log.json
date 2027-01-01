@@ -22326,7 +22326,7 @@
      "facebook REEL"
     ],
     "publish_at": "2026-12-31T18:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED https://facebook.com/reel/1043413034983143 (confirmed by 2027-01-01 CIVIC run)"
    },
    {
     "metricool_id": 497016878,
@@ -22335,7 +22335,7 @@
      "instagram REEL (feed)"
     ],
     "publish_at": "2026-12-31T18:30 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED https://www.instagram.com/reel/DhohPK8hcOX/ (confirmed by 2027-01-01 CIVIC run)"
    },
    {
     "metricool_id": 497016896,
@@ -22483,11 +22483,12 @@
      "instagram",
      "facebook"
     ],
-    "publish_at": "2027-01-01T11:00:00 America/Edmonton"
+    "publish_at": "2027-01-01T11:00:00 America/Edmonton",
+    "status": "PUBLISHED facebook https://facebook.com/reel/2365068037675086 ; instagram https://www.instagram.com/reel/DhqTTw2Bnzd/ (confirmed by 2027-01-01 CIVIC run)"
    }
   ],
   "publish_at": "2027-01-01T11:00",
-  "status": "scheduled"
+  "status": "done"
  },
  {
   "date": "2027-01-01",
@@ -22550,5 +22551,81 @@
   "status": "blocked-by-audit",
   "blocked_reason": "Fact audit not APPROVED after 3 rounds (PLAYBOOK 3b.4). All claims passed in rounds 2 and 3; the last blocker was the L7 on-screen chip's boundary (Connaught vs whole Beltline). Not narrated, rendered or posted; no Metricool posts created.",
   "posted": []
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "CIVIC",
+  "type": "civic",
+  "category": "Calgary news",
+  "title": "Why Is Calgary's Water Bill Going Up in 2027? | Calgary News Explained",
+  "topic_used": "News explained: City of Calgary water, wastewater and stormwater rates rise from Jan 1, 2027; City's example metered home (15 mm meter, 19 m3/month) pays $14.50 more a month, a $133.71 monthly bill (+12.2%); City points to aging infrastructure, rapid population growth and higher costs; rates help fund two new feeder mains and Bearspaw + Glenmore water treatment plant upgrades; saving water lowers the usage-based part of the bill.",
+  "changed_from_calendar": null,
+  "why_this_story": "Takes effect today (Jan 1) and touches every household; official City page + Calgary Citizen (Dec 31). Not in log.json (water restrictions, feeder main and budget were covered, the 2027 water rates were not). Passed over: Care-First auto insurance (provincial), photo radar (one source), Ranchman's last show and Saltlik/Sunterra (business), Ogden charge, dating-app robberies, gun seizure (crime), Flames record (sports; Right Now Dec 30), NYE (covered), transit fares (covered Dec 16).",
+  "facebook_topic_test": "FAIL (City bill / rates story): Instagram Reel + YouTube Short only",
+  "central_figure": "+$14.50 a month for the City's example metered home; $133.71 monthly bill (+12.2%), 2027",
+  "sources": [
+   "https://www.calgary.ca/water/water-utility/2027-water-rates-and-billing.html",
+   "https://calgarycitizen.com/p/calgary-whats-changing-jan-1-2027"
+  ],
+  "link": "https://calgaryinsight.ca/studies/calgary-sewers/ (HTTP 200 checked 2027-01-01; no Calgary News article on the water rates in news/index.json), utm_campaign=calgary-water-rates-2027",
+  "length_s": 37.3,
+  "video_path": "studio-videos/2027-01-01-CIVIC/calgary-water-rates-2027.mp4",
+  "thumbnail": "studio-videos/2027-01-01-CIVIC/calgary-water-rates-2027-thumb.jpg",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-CIVIC/calgary-water-rates-2027.mp4",
+  "package": "packages/2027-01-01-CIVIC-calgary-water-rates-2027.md",
+  "production": "production/2027-01-01-CIVIC/ (scene.js, cues.json, durs.json, asr_report.json, final_sheet.jpg)",
+  "identity": "civic-analyst lead (real map, evidence chips, stacked bar, pipe cutaway) + data-explainer counter + storyteller tap plate",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2027-01-01-CIVIC.md"
+  },
+  "narration": {
+   "lane": "studio-probe v2",
+   "voice": "af_heart",
+   "mean_acc": 0.953,
+   "check_lines": "L2, L3 flagged only for numerals in the listen-back text ($14.50, $133.71); words all present",
+   "pauses_closed": [
+    2,
+    3,
+    6
+   ]
+  },
+  "qc": {
+   "stills": "pass",
+   "final": "pass",
+   "scores": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "notes": [
+    "ending: question to last frame 4.9 s (spoken question 3.8 s + 1.1 s hold)"
+   ],
+   "loudness": "-14.4 LUFS, -3.8 dBFS peak"
+  },
+  "posted": [
+   {
+    "metricool_id": 498244151,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4893677363401213815",
+    "providers": [
+     "instagram REEL (feed)",
+     "youtube short"
+    ],
+    "publish_at": "2027-01-01T15:00 America/Edmonton",
+    "status": "scheduled"
+   }
+  ],
+  "status": "done"
  }
 ]

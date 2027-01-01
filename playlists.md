@@ -114,9 +114,9 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-26 · Walden Wasn't Part of Calgary Until 2005 · YouTube: [Short](https://www.youtube.com/shorts/zx6lPKPFeQY) · Instagram: [reel](https://www.instagram.com/reel/DhbpRDENSsq/) · Facebook: [reel](https://facebook.com/reel/1144845138170885)
 - [ ] 2026-12-27 · Riley Park Calgary Was a Family's Homestead · YouTube: [Short](https://www.youtube.com/shorts/fzqn_6oXOYo) · Instagram: [reel](https://www.instagram.com/reel/DheOEPXyOGV/) · Facebook: [reel](https://facebook.com/reel/1983849755914197)
 - [ ] 2026-12-28 · Pelicans in Calgary? Yes, on the Bow River in Summer · YouTube: [Short](https://www.youtube.com/shorts/_2AFoEU7f3c) · Facebook: [reel](https://facebook.com/reel/2760980344360591) · Instagram: [reel](https://www.instagram.com/reel/Dhgy2gWzN07/)
-- [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2027-01-01 11:00, Metricool 494805332) · Facebook: [reel](https://facebook.com/reel/1557304503164707) · Instagram: [reel](https://www.instagram.com/reel/DhjXvCYhEys/)
+- [ ] 2026-12-29 · Why Is Montgomery in Calgary Named After a British Military Leader? · YouTube: [Short](https://www.youtube.com/shorts/yePZbR5viac) (re-posted 2027-01-01 11:00) · Facebook: [reel](https://facebook.com/reel/1557304503164707) · Instagram: [reel](https://www.instagram.com/reel/DhjXvCYhEys/)
 - [ ] 2026-12-30 · Do Calgary's Bankers Hall Towers Look Like Cowboy Hats? · (scheduled, not published yet: Facebook Reel 2026-12-30 18:30, Metricool 495200761; Instagram Reel + YouTube Short 2026-12-30 18:30, Metricool 495200790)
-- [ ] 2026-12-31 · Garrison Woods Calgary: Some Homes Used to Be Military Housing · (scheduled, not published yet: Facebook Reel 2026-12-31 18:30, Metricool 497016865; Instagram Reel 2026-12-31 18:30, Metricool 497016878; YouTube Short 2027-01-02 14:00, Metricool 497016896)
+- [ ] 2026-12-31 · Garrison Woods Calgary: Some Homes Used to Be Military Housing · Facebook: [reel](https://facebook.com/reel/1043413034983143) · Instagram: [reel](https://www.instagram.com/reel/DhohPK8hcOX/) · YouTube: Short deferred (scheduled 2027-01-02 14:00, Metricool 497016896, not published yet)
 
 ## Calgary News Explained
 
@@ -148,6 +148,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-18 · Why Calgary Tap Water Could Look Cloudy Soon: New Feeder Main · YouTube: [Short](https://www.youtube.com/shorts/yQrXWqngeFQ) · Instagram: [reel](https://www.instagram.com/reel/DhGrFgtzyiK/) · no Facebook (0d topic test)
 - [ ] 2026-12-21 · The water pipe that broke twice has been replaced (Bearspaw South feeder main) · YouTube: [Short](https://www.youtube.com/shorts/4ztNvabXhaU) · Instagram: [reel](https://www.instagram.com/reel/DhOZvDJlfSq/) (not on Facebook, 0d topic test)
 - [ ] 2026-12-23 · Calgary Police Chief AI Voice Scam: What to Do If You Get the Call · YouTube: [Short](https://www.youtube.com/shorts/Cu4UkR-fsSI) · Instagram: [reel](https://www.instagram.com/reel/DhTjWHup-zN/)
+- [ ] 2027-01-01 · Why Is Calgary's Water Bill Going Up in 2027? · (scheduled, not published yet: Instagram Reel + YouTube Short 2027-01-01 15:00, Metricool 498244151) · no Facebook (0d topic test)
 
 ## Calgary Moments
 
@@ -183,8 +184,8 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
-- [ ] 2027-01-01 · On this day in Calgary, 1903: a rival town's paper dared Calgary's skaters to race · (scheduled, not published yet: Facebook Reel + Instagram Reel 2027-01-01 11:00, Metricool 497725615)
-- [ ] 2026-12-31 · On this day in Calgary, 1908: news that Calgary beat Edmonton for Alberta's bowling title by one pin · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-31 11:00, Metricool 496134978)
+- [ ] 2027-01-01 · On this day in Calgary, 1903: a rival town's paper dared Calgary's skaters to race · Facebook: [reel](https://facebook.com/reel/2365068037675086) · Instagram: [reel](https://www.instagram.com/reel/DhqTTw2Bnzd/)
+- [ ] 2026-12-31 · On this day in Calgary, 1908: news that Calgary beat Edmonton for Alberta's bowling title by one pin · Facebook: [reel](https://facebook.com/reel/4692040427608014) · Instagram: [reel](https://www.instagram.com/reel/DhnuURyi1dG/)
 - [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · Facebook: [reel](https://facebook.com/reel/4576354529246742) · Instagram: [reel](https://www.instagram.com/reel/DhgAFmBPABr/)
 - [ ] 2026-12-30 · On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary · Facebook: [reel](https://facebook.com/reel/1155184720651573) · Instagram: [reel](https://www.instagram.com/reel/DhlJyMwpMmQ/)
 - [ ] 2026-12-29 · On this day in Calgary, 1906: land southwest of the city sold for more than eight times what it cost · Facebook: [reel](https://facebook.com/reel/1150768894454061) · Instagram: [reel](https://www.instagram.com/reel/DhilbsMPfOm/)
@@ -253,7 +254,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-26 · Are Calgary's Outdoor Skating Rinks Open? 6 of 8 City Rinks Still Closed · YouTube: [Short](https://www.youtube.com/shorts/dWmZcs1dMYA) · Instagram: [reel](https://www.instagram.com/reel/Dhbxz62hSCu/)
 - [ ] 2026-12-27 · Calgary Flames Beat Canucks 2-1: Both Goals From Defencemen · YouTube: [Short](https://www.youtube.com/shorts/kEfANQIFk8Y) · Instagram: [reel](https://www.instagram.com/reel/DheWmwsxlF8/)
 - [ ] 2026-12-28 · Will It Snow on New Year's Eve in Calgary? The Forecast · YouTube: not uploaded (daily upload quota error; not re-posted Dec 29 because the forecast changed) · Instagram: [reel](https://www.instagram.com/reel/Dhg7Z7tTr4S/)
-- [ ] 2026-12-29 · Is There an Avalanche Warning in Kananaskis? Extended to January 4 · Instagram: [reel](https://www.instagram.com/reel/DhjgMrpATiC/) · YouTube: Short failed Dec 29 (upload quota; re-scheduled 2026-12-31 14:00, Metricool 494805309)
+- [ ] 2026-12-29 · Is There an Avalanche Warning in Kananaskis? Extended to January 4 · Instagram: [reel](https://www.instagram.com/reel/DhjgMrpATiC/) · YouTube: [Short](https://www.youtube.com/shorts/bDv_P3IPvuU) (re-posted 2026-12-31 14:00)
 - [ ] 2026-12-30 · Flames Set NHL Record: 66 Straight Wins When Scoring 4+ Goals · Instagram: [reel](https://www.instagram.com/reel/DhmE_jnSeKK/) · YouTube: Short deferred (upload quota; scheduled 2027-01-01 14:00, Metricool 495003420, not published yet)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
@@ -265,7 +266,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-16 · Calgary Sunrise at 9:34 AM: Why Mornings Are Still Getting Darker · YouTube: [Short](https://www.youtube.com/shorts/HKCs3QQ59VE) · Instagram: [reel](https://www.instagram.com/reel/DhCB3BmhrO0/)
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
 - [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · YouTube: [Short](https://www.youtube.com/shorts/0eyz2l1514Q) · Instagram: [reel](https://www.instagram.com/reel/DhHLfjdh6m8/)
-- [ ] 2026-12-31 · Can You Set Off Fireworks in Calgary on New Year's Eve? · Instagram: reel (scheduled 19:45, not published yet) · YouTube: deferred (daily cap; not rescheduled, tonight-only topic)
+- [ ] 2026-12-31 · Can You Set Off Fireworks in Calgary on New Year's Eve? · Instagram: [reel](https://www.instagram.com/reel/DhopyZpAWsG/) · YouTube: deferred (daily cap; not rescheduled, tonight-only topic)
 
 
 ## Calgary Insight Long Videos
