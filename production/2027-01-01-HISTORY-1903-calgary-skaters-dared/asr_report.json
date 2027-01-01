@@ -1,0 +1,303 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [
+    3
+   ],
+   "pauses_closed": [
+    2,
+    3,
+    5
+   ],
+   "mean_acc": 0.932
+  }
+ },
+ "lexicon_entries": 114,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "On this day in nineteen oh three, Calgary's skaters got a dare.",
+    "said": "On this day in nineteen oh three, Calgary's skaters got a dare.",
+    "heard": "On this day in 1903, Calgary skaters got a dare.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.945,
+    "takes": [
+     {
+      "speed": 0.945,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.983,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.907,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.117,
+    "input_lufs": -23.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "A hundred and twenty-four years ago today, the Wetaskiwin Times answered a Calgary paper, the Albertan.",
+    "said": "A hundred and twenty-four years ago today, the Wetaskewin Times answered a Calgary paper, the Albertan.",
+    "heard": "A hundred and twenty-four years ago today, the Wataskawa Times answered a Calgary paper, the Albertan.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.296,
+    "input_lufs": -23.9,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "An Edmonton skater had challenged Wetaskiwin's Mister Bick for a championship. The Albertan said skaters in Calgary could easily defeat these bombastic men.",
+    "said": "An Edmuntn skater had challenged Wetaskewins Mister Bick for a championship. The Albertan said skaters in Calgary could easily defeat these bombastic men.",
+    "heard": "And Edmond and Skater had challenged Wataskiwin's Mr. Bick for a championship. The Albertans said skaters in Calgary could easily defeat these bombastic men.",
+    "acc": 0.913,
+    "mismatches": [
+     "edmonton->edmond",
+     "mister->mr"
+    ],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.913
+     }
+    ],
+    "dur": 10.683,
+    "input_lufs": -23.4,
+    "flow_fixed": [
+     {
+      "after": "challenged",
+      "before": "wetaskiwins",
+      "at": 2.27,
+      "was": 0.2,
+      "words": [
+       [
+        "challenged",
+        1.54,
+        2.18
+       ],
+       [
+        "wataskiwins",
+        2.18,
+        3.38
+       ],
+       [
+        "mr",
+        3.38,
+        3.66
+       ],
+       [
+        "bick",
+        3.86,
+        3.96
+       ]
+      ]
+     },
+     {
+      "after": "calgary",
+      "before": "could",
+      "at": 8.02,
+      "was": 0.46,
+      "words": [
+       [
+        "calgary",
+        7.4,
+        7.88
+       ],
+       [
+        "could",
+        7.88,
+        8.6
+       ],
+       [
+        "easily",
+        8.6,
+        9.12
+       ],
+       [
+        "defeat",
+        9.12,
+        9.66
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "The reply: race Mister Bick at Wetaskiwin, any time. And bring the bombastic editor too.",
+    "said": "The reply: race Mister Bick at Wetaskewin, any time. And bring the bombastic editor too.",
+    "heard": "The reply, race Mr. Bickett with Tascowin anytime, and bring the bombastic editor to.",
+    "acc": 0.714,
+    "mismatches": [
+     "mister->mr",
+     "bick->bickett",
+     "at->with",
+     "wetaskiwin->tascowin"
+    ],
+    "speed": 0.954,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 0.643
+     },
+     {
+      "speed": 0.846,
+      "acc": 0.667
+     },
+     {
+      "speed": 0.954,
+      "acc": 0.714
+     }
+    ],
+    "dur": 5.866,
+    "input_lufs": -22.7,
+    "flow_fixed": [
+     {
+      "after": "any",
+      "before": "time",
+      "at": 3.66,
+      "was": 0.51,
+      "words": [
+       [
+        "tascowin",
+        2.32,
+        2.94
+       ],
+       [
+        "anytime",
+        2.94,
+        3.32
+       ],
+       [
+        "and",
+        4.02,
+        4.3
+       ],
+       [
+        "bring",
+        4.3,
+        4.46
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   },
+   {
+    "i": 4,
+    "text": "Then: trot along your men, or crawfish. In other words, back down.",
+    "said": "Then: trot along your men, or crawfish. In other words, back down.",
+    "heard": "then trot along your men or crawfish. In other words, back down.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.652,
+    "input_lufs": -23.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, Calgary's Olympic Oval calls its ice the fastest in the world.",
+    "said": "Today, Calgary's Olympic Oval calls its ice the fastest in the world.",
+    "heard": "Today, Calgary's Olympic Oval calls its ice the fastest in the world.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.9,
+    "takes": [
+     {
+      "speed": 0.9,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.817,
+    "input_lufs": -23.7,
+    "flow_fixed": [
+     {
+      "after": "ice",
+      "before": "the",
+      "at": 3.11,
+      "was": 0.32,
+      "words": [
+       [
+        "ice",
+        2.64,
+        2.98
+       ],
+       [
+        "the",
+        2.98,
+        3.5
+       ],
+       [
+        "fastest",
+        3.5,
+        3.92
+       ],
+       [
+        "in",
+        3.92,
+        4.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Would Calgary's skaters have beaten Mister Bick? Yes or no?",
+    "said": "Would Calgary's skaters have beaten Mister Bick? Yes or no?",
+    "heard": "Would Calgary's skaters have beaten Mr. Bick, yes or no?",
+    "acc": 0.9,
+    "mismatches": [
+     "mister->mr"
+    ],
+    "speed": 0.873,
+    "takes": [
+     {
+      "speed": 0.873,
+      "acc": 0.9
+     },
+     {
+      "speed": 0.908,
+      "acc": 0.9
+     },
+     {
+      "speed": 0.838,
+      "acc": 0.9
+     }
+    ],
+    "dur": 4.624,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

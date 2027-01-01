@@ -183,6 +183,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - Renamed from "Today in Calgary History" on Nov 30, 2026. Episodes 1-3 carry the old on-screen tag.
 
 ### To add
+- [ ] 2027-01-01 · On this day in Calgary, 1903: a rival town's paper dared Calgary's skaters to race · (scheduled, not published yet: Facebook Reel + Instagram Reel 2027-01-01 11:00, Metricool 497725615)
 - [ ] 2026-12-31 · On this day in Calgary, 1908: news that Calgary beat Edmonton for Alberta's bowling title by one pin · (scheduled, not published yet: Instagram Reel + Facebook Reel 2026-12-31 11:00, Metricool 496134978)
 - [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · Facebook: [reel](https://facebook.com/reel/4576354529246742) · Instagram: [reel](https://www.instagram.com/reel/DhgAFmBPABr/)
 - [ ] 2026-12-30 · On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary · Facebook: [reel](https://facebook.com/reel/1155184720651573) · Instagram: [reel](https://www.instagram.com/reel/DhlJyMwpMmQ/)

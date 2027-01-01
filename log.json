@@ -22371,5 +22371,118 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1903: a rival town's paper dared Calgary's skaters to race",
+  "topic_used": "The Wetaskiwin Times, Thu Jan 1, 1903, p. 2, 'SOMETHING ABOUT CHAMPIONSHIP.': reprints the Calgary Albertan's comment on K. A. Blatchford of Edmonton challenging M. E. Bick (Wetaskiwin) for 'the championship of the Territories' ('There are skaters in Calgary who can easily defeat any of these bombastic men who are talking of championships'), then dares 'the men referred to in the Albertan to skate against Mr. Bick at Wetaskiwin at any time', asks that 'the bombastic editor accompany his sprinters', and ends 'Now, Mr. Albertan trot along your men or crawfish.' Today beat: the Olympic Oval (University of Calgary) calls its ice 'The Fastest Ice in the World' (its trademark).",
+  "changed_from_calendar": null,
+  "paper": "The Wetaskiwin Times (Wetaskiwin, weekly, published Thursday mornings), Vol. II No. 41",
+  "page": 2,
+  "year": 1903,
+  "issue_date": "1903-01-01",
+  "archive_id": "WKT_1903010101",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (cropped above the column heads and the railway-disaster headline); p. 2 'SOMETHING ABOUT CHAMPIONSHIP.' + first paragraph; the Albertan's comment; the reply to 'or crawfish.' (each crop limited to the article's column; the neighbouring police story and the page-2 masthead box, which misprints 1902, are not shown)",
+  "scan_credit": "Wetaskiwin Times, Jan 1, 1903, p. 2 (and p. 1) · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "A Calgary paper said Calgary skaters could easily beat 'these bombastic men'; the Wetaskiwin Times dared them to race Mr. Bick at Wetaskiwin 'at any time' or 'crawfish' (as printed Jan 1, 1903)",
+  "sources": [
+   "https://archive.org/details/WKT_1903010101",
+   "https://archive.org/metadata/WKT_1903010101",
+   "https://archive.org/download/WKT_1903010101/page/n0.jpg",
+   "https://archive.org/download/WKT_1903010101/page/n1.jpg",
+   "https://archive.org/download/WKT_1903010101/WKT_1903010101_djvu.txt",
+   "https://www.merriam-webster.com/dictionary/crawfish",
+   "https://www.dictionary.com/browse/crawfish",
+   "https://en.wikipedia.org/wiki/Alberta",
+   "https://en.wikipedia.org/wiki/District_of_Alberta",
+   "https://oval.ucalgary.ca/about/38",
+   "https://en.wikipedia.org/wiki/Olympic_Oval",
+   "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/experience-calgarys-olympic-legacy",
+   "https://en.wikipedia.org/wiki/Wetaskiwin",
+   "https://en.wikipedia.org/wiki/Calgary",
+   "https://en.wikipedia.org/wiki/Edmonton",
+   "https://calgaryinsight.ca/visit/explore/"
+  ],
+  "stories_dropped": [
+   "1903 Wetaskiwin Times p. 2 'Sleep on Calgary' railway item (Calgary Herald urged citizens to stop lines to Wetaskiwin and Lacombe): needs railway background not sourced this run and sits beside a crime story; backup 1",
+   "1903 Wetaskiwin Times: personal notes; the Cashel item (crime, excluded)",
+   "1903 Eye Opener (Jan 2, next issue): satire and a comic murder letter (excluded); Calgary Brewery addition (thin)",
+   "1909 Didsbury Pioneer: personal notes and ads",
+   "1910 Eye Opener: satirical items; a planned new Calgary daily (thin). 1910 Strathmore Standard: Grain Growers Grain Co. office in Calgary (thin; backup 2)",
+   "1911 Bassano News: gas pipeline to Calgary (promotional special issue; Dec 23 episode was a gas-line story)",
+   "1900 Edmonton Bulletin, 1907/1908/1913 Jan 1 issues: years used in the last 7 days"
+  ],
+  "backups": [
+   "1903 Wetaskiwin Times 'Sleep on Calgary' railway item",
+   "1910 Strathmore Standard Grain Growers office",
+   "1914 Jan 1 issues (unread)"
+  ],
+  "package": "packages/2027-01-01-HISTORY-1903-calgary-skaters-dared.md",
+  "production": "production/2027-01-01-HISTORY-1903-calgary-skaters-dared/",
+  "identity": "storyteller (B&W drawn frozen river with two racing skate tracks carving at frame 0, hook on screen from frame 0 and a 'CHALLENGE!' stamp at 1.35 s; sepia desk with torn clippings and highlighted words; simplified central-Alberta map with Edmonton, Wetaskiwin and Calgary pins and a 'championship of the Territories' explainer; 'ANY TIME' stamp and quote cards; dictionary card for 'crawfish'; drawn long-track oval for the Olympic Oval today beat; kinetic closing question)",
+  "length_s": 42.3,
+  "video_path": "studio-videos/2027-01-01-HISTORY-1903-calgary-skaters-dared/calgary-on-this-day-2027-01-01.mp4",
+  "raw_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-HISTORY-1903-calgary-skaters-dared/calgary-on-this-day-2027-01-01.mp4",
+  "thumbnail_url": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-HISTORY-1903-calgary-skaters-dared/calgary-on-this-day-2027-01-01-thumb.jpg",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "lane": "studio-probe",
+   "asr_mean": 0.932,
+   "lines_checked": 7,
+   "check": [
+    3
+   ],
+   "pauses_closed": [
+    2,
+    3,
+    5
+   ],
+   "note": "Wetaskiwin added to probe/lexicon.json and PRONUNCIATION.md (IPA wətˈæskəwɪn; Kokoro's default stressed the first syllable, heard 'wet askew in'); re-voiced: listen-back now hears the stress on the second syllable (Wataskawa / Wataskiwin's). Title written out as 'Mister' (the first voicing paused ~0.5 s after the dot of 'Mr.'). Line 3 'check' (0.71): heard 'race Mr. Bickett with Tascowin anytime' = 'Bick at' run together and the forced-IPA name transcribed loosely; not a script error. The flow fixer wrongly closed the sentence pause after 'any time.' (aligned to 'anytime'); a 0.25 s pause was put back at 3.71 s before trimming. 'Edmonton' heard 'Edmond and' (three syllables). Line 0 is 3.9 s after trimming."
+  },
+  "qc": {
+   "stills": "hook 0/0.5/1/1.5/2.4/3.8 s checked (ice darkened and tracks thickened after the first stills so frame 0 shows them); mid-scene stills checked (map label, crawfish card and Oval quote moved clear of captions; oval resized to fit the frame)",
+   "final": "contact sheet checked; full frame edge to edge; nothing boxed; captions = approved script word for word (narration 'Mister', on-screen labels keep the printed 'Mr.')",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.1
+  },
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "report": "audits/2027-01-01-HISTORY.md",
+   "note": "R1 NOT APPROVED (audits/2027-01-01-HISTORY-round1.md): chip 'NO ALBERTA YET' false (the District of Alberta existed within the NWT; now 'championship of the Territories' / 'Alberta was still part of the North-West Territories'); closing 'If they had raced' implied no race (now 'Would Calgary's skaters have beaten Mister Bick? Yes or no?'); line 0 shortened; caption sentences added to claims. R2 APPROVED (all 16 claims). R3 post-approval wording check APPROVED ('Mr.' written out as 'Mister' in narration and captions)."
+  },
+  "spacing_note": "11:00 slot kept: other posts today are Origins Part 3 Instagram + YouTube 10:00 (60 min before), a YouTube-only post at 11:00 (different platform, as on Dec 31) and YouTube-only 14:00",
+  "posted": [
+   {
+    "metricool_id": 497725615,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-3551839059762852102",
+    "providers": [
+     "instagram",
+     "facebook"
+    ],
+    "publish_at": "2027-01-01T11:00:00 America/Edmonton"
+   }
+  ],
+  "publish_at": "2027-01-01T11:00",
+  "status": "scheduled"
  }
 ]

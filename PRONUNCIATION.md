@@ -10,11 +10,12 @@ The master list of Calgary names the narrator must say correctly: communities, l
 4. **After voicing,** read `sp_out/asr_report.json` (mismatches) and `sp_out/phonemes.json` → `script_names`. Any name heard wrong goes into `probe/lexicon.json` (`ipa`, `say` with no hyphens or spaces, `why`) AND into the first table here, in the same run, then re-voice. A word fixed once stays fixed for every later video.
 5. **Viewer complaints:** when a viewer flags a word, add it the same day, test it with a one-line studio-probe run, and note the date in "why".
 
-## Fixed in the voice list (101 words, exact phonemes in probe/lexicon.json)
+## Fixed in the voice list (103 words, exact phonemes in probe/lexicon.json)
 
 | Written | Say it like | Note |
 | --- | --- | --- |
 | stagecoach / Stagecoach / stagecoaches | STAYJ-kohch(-iz) | two syllables; Dec 29, 2026 (Macleod Trail Origins): the listen-back heard 'stage a coach' and 'Stasia coaches'; now IPA stˈeɪdʒkˌoʊtʃ |
+| Wetaskiwin / Wetaskiwin's | weh-TASS-kuh-win(z) | Alberta city south of Edmonton; Jan 1, 2027 (On This Day, 1903 skating dare): Kokoro stressed the first syllable and the listen-back heard 'wet askew in'; now IPA wətˈæskəwɪn |
 | Acheson | ATCH-uh-sun | Assistant Commissioner Acheson Irvine; Kokoro said 'Aixson' (QC Nov 17, 2026) |
 | Royal (Mount Royal) | ROY-ul (two syllables) | Upper/Lower Mount Royal; listen-back heard 'Rile' on Dec 13, 2026; fixed in the voice list |
 | Mount Royal University's | mownt ROY-ul yoo-nih-VUR-sih-teez | whole phrase in one piece; with the word-only 'Royal' entry the listen-back heard 'Mount Ryan University's' (QC Dec 19, 2026) |
