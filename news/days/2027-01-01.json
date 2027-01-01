@@ -1,0 +1,414 @@
+{
+ "date": "2027-01-01",
+ "published_at": "2027-01-01T23:43:49Z",
+ "articles": [
+  {
+   "title": "Water bills up $14.50 a month and power rate down on Jan. 1: what changes for Calgary households in 2027",
+   "dek": "A typical Calgary house now pays about $133.71 a month for water, wastewater and stormwater, while the default electricity rate falls and car insurance moves to a new system.",
+   "section": "City Hall",
+   "body": [
+    "Calgary households started 2027 with a new set of bills on Friday, as several city rates and provincial and federal rules changed on Jan. 1 [1].",
+    "The biggest monthly change for most homeowners is water. A typical house using 19 cubic metres of water a month now pays $133.71 a month for water, wastewater and stormwater, up $14.50 from 2026 [1]. For a building with 30 to 35 units, the increase works out to about $357 a month, or roughly $10 to $12 per unit [1].",
+    "The monthly charge for the black, blue and green carts rose from $20.51 to $21.96, and the natural gas franchise fee that the city collects through gas bills adds about $2.45 a month for a typical home [1].",
+    "Property tax bills do not arrive until May. The city's share of the bill rises 12.86 per cent in 2027, and the whole bill, including the provincial portion, rises about 6.1 per cent, or roughly $21 a month on a house assessed at $688,000 [1]. Homeowners on the monthly instalment plan, known as TIPP, see their payments change on Jan. 1 and again on July 1 [1]. Assessment notices are due on Jan. 13, with a March 22 deadline to ask for a review [1].",
+    "Some costs went down. The default electricity rate for customers who have not signed a retail contract, the Rate of Last Resort supplied by ENMAX in Calgary, dropped from 12.06 to 10.85 cents per kilowatt-hour on Jan. 1 and is set to stay there until the end of 2028 [1]. At 600 kilowatt-hours a month, that is about $7 a month less [1]. The Canada Pension Plan contribution rate also changes this year, and the annual TFSA contribution limit rises to $7,500 from $7,000 [1].",
+    "Transit riders pay more: an adult fare rose from $4 to $4.15 and an adult monthly pass from $126 to $131, while transfers are now good for two hours instead of 90 minutes [1]. Admission to Southland Leisure Centre rose from $15.30 to $15.77 for an adult [1].",
+    "Drivers are covered by Alberta's new Care-First auto insurance system for crashes on or after Jan. 1. Under the mostly no-fault model, insurers pay medical and income support to injured people regardless of who caused the crash, and most victims can no longer sue the at-fault driver, except in cases involving convictions for certain serious offences such as impaired or dangerous driving [2]. The provincial rate regulator puts the average saving at about $297 a year per private passenger vehicle [1][2].",
+    "The province's 13-cent-per-litre fuel tax, paused since Oct. 1, 2026, stays paused until the end of March [1][2]."
+   ],
+   "key_facts": [
+    "Typical house water, wastewater and stormwater: $133.71 a month, up $14.50",
+    "Cart program: $21.96 a month, up from $20.51",
+    "Default power rate: 10.85 cents/kWh, down from 12.06",
+    "Property tax bills arrive in May; assessment notices Jan. 13"
+   ],
+   "topics": [
+    "City services",
+    "Budget and taxes",
+    "Water",
+    "Energy",
+    "Provincial"
+   ],
+   "image_query": "Calgary Municipal Building",
+   "charts": [
+    {
+     "title": "Monthly city charges for a typical Calgary house",
+     "kind": "bar",
+     "labels": [
+      "Water, wastewater, stormwater",
+      "Garbage, recycling, compost carts"
+     ],
+     "series": [
+      {
+       "name": "2026",
+       "values": [
+        119.21,
+        20.51
+       ]
+      },
+      {
+       "name": "2027",
+       "values": [
+        133.71,
+        21.96
+       ]
+      }
+     ],
+     "unit": "$",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "What goes up and what comes down in Calgary on Jan. 1",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-whats-changing-jan-1-2027",
+     "published": "2026-12-31"
+    },
+    {
+     "title": "'Care-First' auto insurance amongst the many changes Alberta making in 2027",
+     "outlet": "Global News (The Canadian Press)",
+     "url": "https://globalnews.ca/news/12211325/alberta-government-2027-regulatory-changes-auto-insurance/",
+     "published": "2026-12-31"
+    }
+   ],
+   "id": "2027-01-01-water-bills-up-14-50-a-month-and-power-rate-down-on-jan-1-what-changes",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 441
+  },
+  {
+   "title": "Six Calgarians named to the Order of Canada, including two new Officers",
+   "dek": "Energy executive Harold Kvisle and Sun Ice founder Sylvia Rempel were made Officers, and four other Calgarians became Members, among 79 new appointments.",
+   "section": "Community and events",
+   "body": [
+    "Six Calgarians are among 79 people appointed to the Order of Canada in the list released on Dec. 31, 2026 [1][2].",
+    "The new list names 3 Companions, 21 Officers and 55 Members [1]. Two Calgarians were appointed Officers, the order's second level [1][3].",
+    "Harold Kvisle, an energy executive, corporate director and community leader, was recognized for leadership that transformed major energy companies and strengthened North American energy infrastructure, and for his work in business, governance, conservation and education [1].",
+    "Sylvia Rempel, the founder of the outerwear company Sun Ice, was recognized for building an internationally respected business that created jobs, and for helping women gain vocational, business and leadership skills through Sewing Seeds Canada [1][3].",
+    "Four other Calgarians were appointed Members [1][2]. Gary Mar, a former Progressive Conservative member of the legislature and cabinet minister, was recognized for work in law, business, diplomacy, politics and public service, including representing Alberta's economic interests in Washington and Hong Kong; he is president and CEO of the Canada West Foundation [1]. Business leader Stanley Alex Owerko was recognized for supporting health care, cancer care and research on children's brain health, as well as charitable causes and relief for Ukraine [1].",
+    "Adrian Burns was recognized for public service in communications regulation and copyright administration and for two decades of leadership at the National Arts Centre [1]. Chemist Tristram Chivers was recognized for research that advanced several branches of science and improved petrochemical processes, and for long service to Calgary's choral music community [1].",
+    "Two other Albertans were also appointed Members: Edmonton lawyer and educator Rose Marie Carter, for work in health law and legal ethics, and University of Lethbridge neuropsychologist Ian Quentin Whishaw, for research on motor control, brain plasticity and stroke recovery [1].",
+    "Gov. Gen. Louise Arbour announced the appointments, saying of the recipients, \"Through their example, they inspire others\" [2]."
+   ],
+   "key_facts": [
+    "79 new appointments: 3 Companions, 21 Officers, 55 Members",
+    "Six appointees are from Calgary, eight from Alberta",
+    "Harold Kvisle and Sylvia Rempel named Officers"
+   ],
+   "topics": [
+    "Community",
+    "Business",
+    "Federal"
+   ],
+   "image_query": "Rideau Hall Ottawa",
+   "charts": [
+    {
+     "title": "New Order of Canada appointments, Dec. 31, 2026",
+     "kind": "bar",
+     "labels": [
+      "Companions",
+      "Officers",
+      "Members"
+     ],
+     "series": [
+      {
+       "name": "Appointments",
+       "values": [
+        3,
+        21,
+        55
+       ]
+      }
+     ],
+     "unit": "people",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Order of Canada Appointees, December 2026",
+     "outlet": "Governor General of Canada",
+     "url": "https://www.gg.ca/en/citations/order-canada-appointees-december-2026",
+     "published": "2026-12-31"
+    },
+    {
+     "title": "Six Calgarians honoured with Order of Canada",
+     "outlet": "Calgary Herald (via Yahoo News Canada)",
+     "url": "https://ca.news.yahoo.com/six-calgarians-honoured-order-canada-220658616.html",
+     "published": "2026-12-31"
+    },
+    {
+     "title": "'I am just so overwhelmed': Calgary entrepreneur appointed Officer Order of Canada",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/i-am-just-so-overwhelmed-calgary-entrepreneur-appointed-officer-order-of-canada/",
+     "published": "2026-12-31"
+    }
+   ],
+   "id": "2027-01-01-six-calgarians-named-to-the-order-of-canada-including-two-new-officers",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 308
+  },
+  {
+   "title": "Alberta raises the collision-reporting threshold to $6,000 and changes impaired-driving reviews",
+   "dek": "Drivers in crashes with less than $6,000 in total damage no longer have to report them to police, and new rules for roadside impaired-driving penalties apply to notices issued from Jan. 1.",
+   "section": "Alberta and Canada",
+   "body": [
+    "Several changes to Alberta's driving rules took effect with the new year, including a higher damage threshold for reporting collisions to police [1][2].",
+    "Drivers now have to report a collision to police when the total damage to all vehicles and property reaches $6,000, up from $5,000 [1][2]. The province sets the figure through an annual review tied to the consumer price index for vehicle parts, maintenance and repairs [1].",
+    "Some crashes must still be reported no matter the cost: those with injuries or deaths, those that leave a vehicle unable to be driven, cases where a driver is missing a licence, registration or insurance, and any crash that damages public property such as traffic signals or roadside equipment [1]. Repair shops may not carry out collision repairs worth more than $6,000 without a police-issued sticker, unless another legal approval applies [1].",
+    "Changes from Bill 44, which received royal assent on Dec. 3, 2026, also affect drivers who receive an immediate roadside penalty for impaired driving [1]. The option to demand a second roadside test after such a penalty has ended, though drivers can still ask SafeRoads Alberta to review the penalty [1]. A new testing framework relies mainly on two qualifying tests taken at least 15 minutes apart, with exceptions that allow lab results or other evidence [1]. Penalty amounts and suspension lengths are unchanged [1].",
+    "SafeRoads Alberta now has 31 days instead of 21 from the date a notice is issued to hold a review, and 45 days instead of 30 to issue a written decision [1]. The changes apply only to notices issued on or after Jan. 1, 2027 [1].",
+    "Drivers still have seven days to file for a review, which costs a non-refundable $150 and can be held in writing or by video hearing [1]. Filing does not pause the penalty, so a licence suspension or vehicle seizure continues while the review is under way [1].",
+    "The driving changes arrive alongside the province's new Care-First auto insurance system, which applies to collisions on or after Jan. 1 [2]."
+   ],
+   "key_facts": [
+    "Collision reporting threshold: $6,000 in total damage, up from $5,000",
+    "Second roadside test option ends for immediate impaired-driving penalties",
+    "SafeRoads review window grows from 21 to 31 days",
+    "Review fee stays at $150, with a seven-day filing deadline"
+   ],
+   "topics": [
+    "Provincial",
+    "Roads and traffic",
+    "Public safety"
+   ],
+   "image_query": "Deerfoot Trail Calgary",
+   "charts": [
+    {
+     "title": "SafeRoads Alberta review time limits",
+     "kind": "bar",
+     "labels": [
+      "Days to hold review",
+      "Days to issue decision"
+     ],
+     "series": [
+      {
+       "name": "Before Jan. 1",
+       "values": [
+        21,
+        30
+       ]
+      },
+      {
+       "name": "From Jan. 1",
+       "values": [
+        31,
+        45
+       ]
+      }
+     ],
+     "unit": "days",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alberta to bring in five driving rule changes on Jan. 1, 2027",
+     "outlet": "Hala Canada",
+     "url": "https://halacanada.ca/en/104555",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "What goes up and what comes down in Calgary on Jan. 1",
+     "outlet": "Calgary Citizen",
+     "url": "https://calgarycitizen.com/p/calgary-whats-changing-jan-1-2027",
+     "published": "2026-12-31"
+    }
+   ],
+   "id": "2027-01-01-alberta-raises-the-collision-reporting-threshold-to-6-000-and-changes-",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 341
+  },
+  {
+   "title": "Home-building permits rebound in the last three months of 2026, but the year ends 15 per cent lower",
+   "dek": "Permits for 6,768 housing units were issued from October to December, up 31.5 per cent from the summer quarter, according to an analysis of the city's open building-permit data.",
+   "section": "Housing and development",
+   "body": [
+    "Permits for new homes in Calgary picked up in the final quarter of 2026, though the full year fell short of the record pace set in 2025, according to an analysis of the City of Calgary's open building-permit data published on Jan. 1 [1].",
+    "From Oct. 1 to Dec. 30, permits were issued for 6,768 housing units, up 31.5 per cent from 5,145 units in the July-to-September quarter and 1.6 per cent more than the 6,663 units in the last quarter of 2025 [1].",
+    "For the whole year, permits covered 21,979 units, down 15.2 per cent from 25,922 in 2025 [1]. That was still the third-highest total since 2019, behind 2025 and 2024, when 22,475 units were permitted [1]. Much of the drop came early in the year: the first quarter had 4,298 units, 45.6 per cent fewer than the 7,903 in the first quarter of 2025 [1].",
+    "Apartments drove the fourth-quarter rise, with 3,571 units compared with 3,219 in the third quarter, while single-family homes rose to 1,216 from 1,087 [1]. Two apartment permits in Bridgeland-Riverside, issued on Nov. 9 and Dec. 24, accounted for 580 units [1]. Secondary suites fell to 451 from 757, and townhouses to 645 from 735 [1].",
+    "Over the full year, every major housing type declined: apartments to 9,483 units, down 19.2 per cent; single-family homes to 4,119, down 11.3 per cent; secondary suites to 2,189, down 25.6 per cent; and townhouses to 2,737, down 6.6 per cent [1].",
+    "The communities with the most units permitted in 2026 were Rangeview with 924, Huxley with 842 and the Beltline with 794 [1].",
+    "The figures count units by the date a permit was issued and come from the city's building permits dataset, updated on Jan. 1 [1]. A permit is approval to build, not a finished home, so the numbers show what is in the pipeline rather than new homes ready to live in."
+   ],
+   "key_facts": [
+    "Q4 2026: 6,768 units permitted, up 31.5% from Q3",
+    "Full year 2026: 21,979 units, down 15.2% from 2025",
+    "Top communities: Rangeview, Huxley, Beltline"
+   ],
+   "topics": [
+    "Housing",
+    "Development"
+   ],
+   "communities": [
+    "Rangeview",
+    "Huxley",
+    "Beltline",
+    "Bridgeland-Riverside"
+   ],
+   "image_query": "Calgary residential construction",
+   "charts": [
+    {
+     "title": "Housing units permitted in Calgary, by year",
+     "kind": "bar",
+     "labels": [
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "series": [
+      {
+       "name": "Units",
+       "values": [
+        22475,
+        25922,
+        21979
+       ]
+      }
+     ],
+     "unit": "units",
+     "source": 1
+    },
+    {
+     "title": "Units permitted in 2026, by housing type",
+     "kind": "hbar",
+     "labels": [
+      "Apartments",
+      "Single-family",
+      "Townhouses",
+      "Secondary suites"
+     ],
+     "series": [
+      {
+       "name": "Units",
+       "values": [
+        9483,
+        4119,
+        2737,
+        2189
+       ]
+      }
+     ],
+     "unit": "units",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Calgary home permits rebounded in fourth quarter",
+     "outlet": "Canada News Media",
+     "url": "https://canadanewsmedia.ca/calgary-home-permits-rebounded-fourth-quarter",
+     "published": "2027-01-01"
+    }
+   ],
+   "id": "2027-01-01-home-building-permits-rebound-in-the-last-three-months-of-2026-but-the",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 318
+  },
+  {
+   "title": "Flames close out 2026 with a 5-2 win over the Jets for a third straight victory",
+   "dek": "Mikael Backlund had two goals and an assist and Yegor Sharangovich scored twice as Calgary finished December with its first winning month of the season.",
+   "section": "Community and events",
+   "body": [
+    "The Calgary Flames ended 2026 with a 5-2 win over the Winnipeg Jets at the Scotiabank Saddledome on New Year's Eve, their third straight victory, all of them at home [1][2].",
+    "Yegor Sharangovich scored 51 seconds into the game and Mikael Backlund made it 2-0 at 2:55 of the first period [2]. Martin Pospisil added a third goal early in the second period after taking the puck off a Winnipeg pass [1][2].",
+    "Morgan Barron scored for Winnipeg early in the third period before Backlund restored the three-goal lead at 11:52 [2]. Mark Scheifele scored for the Jets at 16:31, and Sharangovich sealed the game with an empty-net goal at 18:07 [2]. Backlund finished with two goals and an assist [1][2].",
+    "Sharangovich's two goals were the 125th and 126th of his NHL career, moving him past Mikhail Grabovski for the most by a Belarusian-born skater [1].",
+    "Dustin Wolf made 25 saves for Calgary, and his save percentage over the three-game winning streak was .944 [1]. Stuart Skinner stopped 23 shots for Winnipeg [1][2]. Calgary's penalty kill had not given up a power-play goal in 22 straight chances [1].",
+    "Flames forward Adam Klapka left early in the first period after a fight with Tyrel Bauer and did not return [2]. Matt Coronato extended his point streak to four games [2].",
+    "The win moved Calgary to 17-20-4, while Winnipeg fell to 20-17-5 [1]. The Flames went 6-5-2 in December, their first winning month of the season [1].",
+    "The teams meet again on Saturday in Winnipeg, and Calgary then plays the St. Louis Blues on Sunday [1]."
+   ],
+   "key_facts": [
+    "Flames 5, Jets 2 at the Saddledome on Dec. 31",
+    "Backlund: two goals and an assist; Sharangovich: two goals",
+    "Calgary now 17-20-4; December record 6-5-2",
+    "Rematch Saturday in Winnipeg"
+   ],
+   "topics": [
+    "Sports"
+   ],
+   "image_query": "Scotiabank Saddledome",
+   "location": {
+    "lat": 51.0374,
+    "lon": -114.0519,
+    "label": "Scotiabank Saddledome"
+   },
+   "sources": [
+    {
+     "title": "Calgary Flames ride three-game win streak into 2027, cool Winnipeg Jets 5-2",
+     "outlet": "The Canadian Press (via Lethbridge Herald)",
+     "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/31/calgary-flames-ride-three-game-win-streak-into-2027-cool-winnipeg-jets-5-2/",
+     "published": "2026-12-31"
+    },
+    {
+     "title": "Backlund has three points, Flames defeat Jets for third win in row",
+     "outlet": "NHL.com",
+     "url": "https://www.nhl.com/news/winnipeg-jets-calgary-flames-game-recap-december-31-2026",
+     "published": "2027-01-01"
+    }
+   ],
+   "id": "2027-01-01-flames-close-out-2026-with-a-5-2-win-over-the-jets-for-a-third-straigh",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 263
+  },
+  {
+   "title": "Polar dip at Bowness Park opens 2027 as the city runs on holiday hours",
+   "dek": "Dozens of people jumped into the 0.8 C Bow River on New Year's Day, while garbage pickup moves to Monday and Calgary's landfills stay closed for the statutory holiday.",
+   "section": "Community and events",
+   "body": [
+    "Dozens of Calgarians marked the first day of 2027 by plunging into the Bow River at Bowness Park for an annual New Year's Day polar bear dip [1]. The water was 0.8 C, and participants went in wearing swimsuits and other gear [1].",
+    "New Year's Day is a statutory holiday in Alberta, and many services ran on holiday schedules on Friday [2]. Banks, Canada Post and provincial and federal offices were closed, and Calgary's three landfills were closed for the day [2]. Government of Alberta non-urgent operations, closed since Dec. 24, reopen on Monday, Jan. 4 [2].",
+    "Residential garbage and recycling collection normally done on Friday moves to Monday, Jan. 4 [2]. Calgary Transit ran a Sunday schedule on Jan. 1, and on-street ParkPlus parking had no charge for the day [2].",
+    "Some shopping centres opened with shorter hours, including CF Chinook Centre and CF Market Mall from 10 a.m. to 6 p.m., and many grocery, pharmacy and liquor stores were also open for reduced hours [2].",
+    "Workers who have been with the same employer for at least 30 work days in the past 12 months qualify for holiday pay [2]. If New Year's Day is a normal workday and they have the day off, they receive their average daily wage; if they work it, the employer must pay either 1.5 times their wage for the hours worked plus their average daily wage, or their normal wage plus a paid day off at a later date [2].",
+    "Normal operations for most businesses and government offices return on Monday, Jan. 4, after the three-day weekend [2]."
+   ],
+   "key_facts": [
+    "Bow River was 0.8 C for the Bowness Park polar dip",
+    "Friday garbage and recycling pickup moves to Monday, Jan. 4",
+    "Calgary's three landfills closed on Jan. 1",
+    "Provincial non-urgent offices reopen Jan. 4"
+   ],
+   "topics": [
+    "Community",
+    "Events",
+    "City services",
+    "Parks and recreation"
+   ],
+   "communities": [
+    "Bowness"
+   ],
+   "image_query": "Bowness Park Calgary",
+   "location": {
+    "lat": 51.0955,
+    "lon": -114.2204,
+    "label": "Bowness Park"
+   },
+   "sources": [
+    {
+     "title": "Calgarians welcome 2027 with icy New Year's Day polar dip",
+     "outlet": "CTV News Calgary",
+     "url": "https://www.ctvnews.ca/calgary/article/calgarians-welcome-2027-with-icy-new-years-day-polar-dip/",
+     "published": "2027-01-01"
+    },
+    {
+     "title": "New Year's Day 2027 in Alberta: What's Open, What's Closed and Whether You Get Paid",
+     "outlet": "Culture Alberta",
+     "url": "https://www.culturealberta.com/articles/new-years-day-2027-in-alberta-whats-open-whats-closed-and-whether-you-get-paid",
+     "published": "2026-12-27"
+    }
+   ],
+   "id": "2027-01-01-polar-dip-at-bowness-park-opens-2027-as-the-city-runs-on-holiday-hours",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T23:43:49Z",
+   "words": 265
+  }
+ ]
+}
