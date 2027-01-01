@@ -22484,5 +22484,33 @@
   ],
   "publish_at": "2027-01-01T11:00",
   "status": "scheduled"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Jan 1 (10:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2027-01-01 10:41 Calgary (16:41 UTC); data fetched via studio-probe f38ec31 (tts.py restored 8a71e4d)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z-16Z Jan 1): high 0.4 C (max_air_temp_pst1hr 07Z-08Z, just after midnight), low -10.3 C (14Z-15Z); -7.8 C at 16Z; ECCC forecast high minus 2, low minus 11 tonight. Jan 1 history 1926-2026 (100 years; stn 2205 to 2012, 50430 after): top-5 high >= 8.9 (record 11.7 in 1962), bottom-5 low <= -29.6 (record -35.6 in 1950): none met or in reach.",
+   "chinook": "no 24 h rise: temperatures falling from 5.8 C (Dec 31 afternoon) to -10.3 C; winds calm to light (METAR 0-8 kt)",
+   "gust": "no gusts in SWOB/METAR to 16Z (Dec 31 max 19 kt): below 80 km/h; forecast gusts 40 km/h",
+   "snow": "none at CYYC (METAR no precipitation, virga only; snow depth 4 cm, not first snow)",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings: []",
+   "traffic": "4 incidents since 07Z (local midnight) at fetch time; last 365 days max 101, p99 53: not rare",
+   "news": "WebSearch 10:46: no Calgary record, closure, outage, AQHI or river story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds; nothing to watch (forecast high minus 2 vs top-5 threshold 8.9 C; forecast low minus 11 vs bottom-5 threshold -29.6 C); next check 16:41",
+  "evidence": "production/2027-01-01-MOMENT-watch/check-1041/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20270101/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=1926&Month=1&Day=1&timeframe=2&submit=Download+Data",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
