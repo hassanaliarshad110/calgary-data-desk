@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>C-Town Exterior · Unofficial design concept</title>
+<meta name="description" content="Unofficial design concept for C-Town Exterior, a locally owned siding, roofing and exterior contractor in NE Calgary. Made by Hassan Ali, Calgary Insight.">
+<meta property="og:title" content="C-Town Exterior · Unofficial design concept">
+<meta property="og:description" content="A concept website for C-Town Exterior in Calgary. Not the official site.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F1F1F'/%3E%3Cpath d='M7 16l9-7 9 7' fill='none' stroke='%23E2561B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11 17v7h10v-7' fill='none' stroke='%23F6F2EC' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1F1F1F; --ink-2:#272727; --ink-3:#313131; --muted:#5E5A55; --line:#E6E0D8;
+  --paper:#F6F2EC; --white:#FFFFFF; --ember:#E2561B; --ember-2:#C2440F; --sand:#EADFD2; --steel:#8A9096;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+a{color:inherit}
+h1,h2,h3,h4{text-wrap:balance}
+p,li{text-wrap:pretty}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;letter-spacing:-0.02em}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;letter-spacing:-0.02em}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;letter-spacing:-0.01em}
+.heading-4{font-size:30px;line-height:36px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-3{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+.muted{color:var(--muted)}
+.skip{position:absolute;left:16px;top:-64px;background:var(--ink);color:var(--white);padding:8px 12px;border-radius:8px;z-index:100;text-decoration:none}
+.skip:focus{top:48px}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:8px}
+
+/* concept banner */
+.concept{position:sticky;top:0;z-index:60;background:var(--ink);color:#F6F2EC;text-align:center;padding:8px 16px}
+.concept a{color:#FFB38F}
+
+/* nav */
+.nav-wrap{position:sticky;top:48px;z-index:50;display:flex;justify-content:center;padding:12px 16px 0}
+.nav{display:flex;align-items:center;gap:24px;padding:8px 8px 8px 16px;border-radius:16px;background:rgba(255,255,255,0.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(31,31,31,0.08);box-shadow:0 8px 32px rgba(31,31,31,0.08)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand b{font-weight:600}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 12px;border-radius:8px;text-decoration:none;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.nav-links a:hover{background:var(--paper)}
+.nav-links a[aria-current="true"]{background:var(--paper);color:var(--ember-2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;text-decoration:none;border:1px solid transparent;transition:transform .5s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(0.98)}
+.btn-primary{background:var(--ember);color:var(--white)}
+.btn-primary:hover{background:var(--ember-2)}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn-dark:hover{background:var(--ink-3)}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-lg{padding:12px 16px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--white);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:11px;width:16px;height:2px;background:var(--ink);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+.menu-btn span:nth-child(1){top:14px}.menu-btn span:nth-child(2){top:19px}.menu-btn span:nth-child(3){top:24px}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:rgba(246,242,236,0.96);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:160px 24px 40px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .5s var(--ease)}
+.menu-open .panel{opacity:1;pointer-events:auto}
+.panel a{font-size:30px;line-height:36px;font-weight:600;text-decoration:none;padding:8px 0;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.menu-open .panel a{opacity:1;transform:none}
+
+/* layout */
+main{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{color:var(--ember-2);margin-bottom:16px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head p{margin-top:16px}
+
+/* hero */
+.hero{padding:64px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:64px;align-items:center}
+.hero h1{max-width:680px;padding-bottom:8px;background:linear-gradient(90deg,#000000,#666666);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:680px;margin-top:24px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.proof{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px}
+.proof div{display:flex;align-items:center;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:9999px;background:var(--paper);margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:9999px;background:var(--ember)}
+
+/* material board */
+.board{background:var(--ink);border-radius:24px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px;box-shadow:0 24px 64px rgba(31,31,31,0.18)}
+.swatch{border-radius:8px;overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column}
+.swatch svg{width:100%;height:136px}
+.swatch .lab{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;color:#F6F2EC}
+.swatch .lab span:last-child{color:#B9B3AC}
+.board-foot{grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 4px;color:#F6F2EC;flex-wrap:wrap}
+
+/* services */
+.svc-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.group{background:var(--paper);border-radius:24px;padding:32px}
+.group h3{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--white);display:grid;place-items:center;flex:none}
+.ico svg{width:24px;height:24px}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:16px}
+.svc-list li{display:grid;grid-template-columns:24px 1fr;gap:12px}
+.svc-list svg{width:20px;height:20px;margin-top:2px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--line);border-radius:24px;padding:40px;background:var(--white)}
+.card .ico{background:var(--paper);margin-bottom:24px}
+.card p{margin-top:12px}
+
+/* hail */
+.dark{background:var(--ink);color:#F6F2EC}
+.dark .muted{color:#B9B3AC}
+.dark .eyebrow{color:#FF9A6B}
+.hail-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.quote-box{border:1px solid var(--ink-3);border-radius:24px;padding:32px;background:var(--ink-2)}
+.quote-box p+p{margin-top:16px}
+.check{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.check li{display:grid;grid-template-columns:24px 1fr;gap:12px}
+.check svg{width:20px;height:20px;margin-top:2px}
+
+/* tagline */
+.tagline{padding:128px 0}
+.tagline p{max-width:860px;margin:0 auto;text-align:center}
+.w{color:rgba(31,31,31,0.28);transition:color .6s var(--ease)}
+.w.on{color:var(--ink)}
+.w.em.on{color:var(--ember-2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{border-radius:24px;padding:32px;background:var(--paper)}
+.num{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--white);display:grid;place-items:center;margin-bottom:24px}
+.step p{margin-top:12px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why div{border-top:0;padding:24px;border:1px solid var(--line);border-radius:16px}
+.why h3{margin:16px 0 8px}
+
+/* faq */
+.faq{max-width:800px;display:flex;flex-direction:column;gap:12px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--white);transition:border-color .3s var(--ease)}
+details[open]{border-color:var(--ink)}
+summary{list-style:none;cursor:pointer;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:24px;height:24px;flex:none;transition:transform .5s var(--ease)}
+details[open] summary .pm{transform:rotate(45deg)}
+details .ans{padding:0 24px 24px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:24px}
+.phones{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+.phone-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 24px;border-radius:16px;background:var(--ink-2);text-decoration:none;color:#F6F2EC;transition:transform .5s var(--ease),background-color .3s var(--ease)}
+.phone-row:hover{transform:translateY(-2px);background:var(--ink-3)}
+.phone-row:active{transform:scale(0.98)}
+.phone-row .r{display:flex;align-items:center;gap:12px}
+.info{border-radius:24px;padding:32px;background:var(--ink-2)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:16px 24px;margin-top:24px}
+.info dt{color:#B9B3AC}
+.info a{color:#FFB38F}
+
+footer{padding:48px 0 120px;background:var(--ink);color:#F6F2EC;border-top:1px solid var(--ink-3)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer a{color:#FFB38F}
+
+/* mobile call bar */
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;gap:8px;padding:8px;border-radius:16px;background:rgba(31,31,31,0.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.callbar .btn{flex:1;justify-content:center}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{transform:none;transition:opacity .3s linear}
+  .w{transition:none}
+  .btn,.phone-row,.panel a{transition:none}
+}
+
+@media (max-width:1024px){
+  .hero-grid,.hail-grid,.contact-grid{grid-template-columns:1fr}
+  .svc-groups{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-links,.nav .btn{display:none}
+  .menu-btn{display:block}
+  .nav{width:100%;justify-content:space-between}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:30px;line-height:36px}
+  section{padding:64px 0}
+  .hero{padding:40px 0 64px}
+  .svc-groups,.split,.steps,.why{grid-template-columns:1fr}
+  .card,.group{padding:24px}
+  .tagline{padding:80px 0}
+  .callbar{display:flex}
+  .board .swatch svg{height:96px}
+  .swatch .lab span:last-child{display:none}
+  .menu-open .callbar{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<div class="concept body-6" role="note">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official C-Town Exterior website.</div>
+
+<div class="nav-wrap" id="navwrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="C-Town Exterior, back to top">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1F1F1F"/><path d="M7 16l9-7 9 7" fill="none" stroke="#E2561B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 17v7h10v-7" fill="none" stroke="#F6F2EC" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <span class="title-3"><b>C-Town</b> Exterior</span>
+    </a>
+    <ul class="nav-links body-5">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#hail">Hail and insurance</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary button-sm" href="tel:+14034781436">
+      <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+      Call 403 478 1436</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+<div class="panel" id="panel" aria-label="Mobile menu">
+  <a href="#services">Services</a>
+  <a href="#hail">Hail and insurance</a>
+  <a href="#process">How it works</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="main">
+<span id="top"></span>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill caption-3"><span class="dot"></span>Locally owned · NE Calgary</span>
+      <h1 class="heading-1">Siding and roofing<br>done right on<br>Calgary homes</h1>
+      <p class="sub title-2 muted">C-Town Exterior installs and repairs vinyl siding, Smart Board, board and batten, roofing, eavestroughs and windows for homes and commercial properties across the Calgary area.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14034781436">
+          <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg>
+          Call for a quote</a>
+        <a class="btn btn-ghost btn-lg button-md" href="mailto:ctownexterior@gmail.com?subject=Quote%20request%20for%20my%20home">Email photos of your home</a>
+      </div>
+      <div class="proof body-5">
+        <div><svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm-34.34 69.66-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32Z"/></svg>Warranty on completed work</div>
+        <div><svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M128 24a104 104 0 1 0 104 104A104.11 104.11 0 0 0 128 24Zm45.66 85.66-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32Z"/></svg>Approved contractor with many insurers</div>
+      </div>
+    </div>
+
+    <div class="board" aria-label="Exterior materials C-Town Exterior works with">
+      <div class="swatch">
+        <svg viewBox="0 0 200 136" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="136" fill="#D8D2C8"/><g stroke="#B7AFA3" stroke-width="2"><path d="M0 17h200M0 34h200M0 51h200M0 68h200M0 85h200M0 102h200M0 119h200"/></g><g stroke="#EEE9E1" stroke-width="1"><path d="M0 19h200M0 36h200M0 53h200M0 70h200M0 87h200M0 104h200M0 121h200"/></g></svg>
+        <div class="lab caption-5"><span class="title-4">Vinyl siding</span><span>Lap profile</span></div>
+      </div>
+      <div class="swatch">
+        <svg viewBox="0 0 200 136" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="136" fill="#2F3337"/><g fill="#3B4045"><rect x="0" width="6" height="136"/><rect x="40" width="6" height="136"/><rect x="80" width="6" height="136"/><rect x="120" width="6" height="136"/><rect x="160" width="6" height="136"/></g></svg>
+        <div class="lab caption-5"><span class="title-4">Board and batten</span><span>Vertical</span></div>
+      </div>
+      <div class="swatch">
+        <svg viewBox="0 0 200 136" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="136" fill="#3A3633"/><g fill="none" stroke="#2A2724" stroke-width="2"><path d="M0 22h200M0 46h200M0 70h200M0 94h200M0 118h200"/><path d="M20 0v22M60 0v22M100 0v22M140 0v22M180 0v22M40 22v24M80 22v24M120 22v24M160 22v24M20 46v24M60 46v24M100 46v24M140 46v24M180 46v24M40 70v24M80 70v24M120 70v24M160 70v24M20 94v24M60 94v24M100 94v24M140 94v24M180 94v24"/></g></svg>
+        <div class="lab caption-5"><span class="title-4">Roofing</span><span>Shingles</span></div>
+      </div>
+      <div class="swatch">
+        <svg viewBox="0 0 200 136" preserveAspectRatio="none" aria-hidden="true"><rect width="200" height="136" fill="#B59E86"/><g fill="#A48C73" stroke="#8C765F" stroke-width="1.5"><rect x="4" y="6" width="58" height="26" rx="3"/><rect x="68" y="4" width="70" height="30" rx="3"/><rect x="144" y="8" width="52" height="24" rx="3"/><rect x="10" y="40" width="74" height="28" rx="3"/><rect x="90" y="42" width="48" height="26" rx="3"/><rect x="144" y="38" width="52" height="32" rx="3"/><rect x="4" y="76" width="50" height="26" rx="3"/><rect x="60" y="74" width="66" height="30" rx="3"/><rect x="132" y="78" width="64" height="24" rx="3"/><rect x="14" y="110" width="62" height="22" rx="3"/><rect x="82" y="110" width="56" height="24" rx="3"/><rect x="144" y="108" width="52" height="26" rx="3"/></g></svg>
+        <div class="lab caption-5"><span class="title-4">Stone and tile</span><span>Accents</span></div>
+      </div>
+      <div class="board-foot">
+        <span class="body-5">13 exterior services, one crew to call</span>
+        <a class="btn btn-primary button-sm" href="#services">See all services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--white);padding-top:64px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Services</p>
+      <h2 class="heading-2">Everything on the outside of your home</h2>
+      <p class="title-2 muted">From the roofline to the deck, C-Town handles the whole exterior, and the same team can take on interior and renovation work of any size.</p>
+    </div>
+    <div class="svc-groups">
+      <div class="group rv">
+        <h3 class="heading-6"><span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M240 208h-16v-72l2.34 2.34A8 8 0 0 0 237.66 127L139.31 28.68a16 16 0 0 0-22.62 0L18.34 127a8 8 0 0 0 11.32 11.31L32 136v72H16a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16ZM48 120l80-80 80 80v88h-40v-56a8 8 0 0 0-8-8h-64a8 8 0 0 0-8 8v56H48Zm104 88h-48v-48h48Z"/></svg></span>Siding and cladding</h3>
+        <ul class="svc-list body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Vinyl siding</b><br>New installs and replacement on homes of any size.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Smart Board</b><br>Engineered wood siding for a painted, solid look.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Board and batten</b><br>Vertical siding for modern farmhouse and infill styles.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Long Board</b><br>Wood look panels for feature walls and soffits.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Cedar wood</b><br>Natural wood siding and trim.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Metal cladding</b><br>Durable panels for homes and commercial buildings.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Stone and tile</b><br>Stone and tile accents on fronts and columns.</span></li>
+        </ul>
+      </div>
+      <div class="group rv">
+        <h3 class="heading-6"><span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M158.66 196.44l-16 24a8 8 0 0 1-13.32-8.88l16-24a8 8 0 0 1 13.32 8.88ZM232 92a72.08 72.08 0 0 1-72 72h-76a52 52 0 1 1 11.29-102.75A72.18 72.18 0 0 1 232 92Zm-16 0a56.06 56.06 0 0 0-112 0 8 8 0 0 1-16 0 71.58 71.58 0 0 1 3.07-20.74A36 36 0 1 0 84 148h76a56.06 56.06 0 0 0 56-56Zm-93.34 96.44a8 8 0 0 0-11.1 2.22l-16 24a8 8 0 0 0 13.32 8.88l16-24a8 8 0 0 0-2.22-11.1Z"/></svg></span>Roof and water</h3>
+        <ul class="svc-list body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Roofing</b><br>Roof replacement and repair, including after hail.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Eavestrough</b><br>Gutters and downspouts that move water away from the house.</span></li>
+        </ul>
+        <h3 class="heading-6" style="margin-top:40px"><span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M208 32H48a16 16 0 0 0-16 16v160a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V48a16 16 0 0 0-16-16Zm0 80h-72V48h72ZM120 48v64H48V48Zm-72 80h72v80H48Zm88 80v-80h72v80Z"/></svg></span>Windows and outdoor</h3>
+        <ul class="svc-list body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Windows</b><br>Window replacement as part of an exterior refresh.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Decks and fences</b><br>New builds and repairs for the yard.</span></li>
+        </ul>
+      </div>
+      <div class="group rv">
+        <h3 class="heading-6"><span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M235.32 73.37l-52.69-52.68a16 16 0 0 0-22.63 0L20.68 160a16 16 0 0 0 0 22.63l52.69 52.68a16 16 0 0 0 22.63 0L235.32 96a16 16 0 0 0 0-22.63ZM84.68 224 32 171.31l32-32 26.34 26.35a8 8 0 0 0 11.32-11.32L75.31 128 96 107.31l26.34 26.35a8 8 0 0 0 11.32-11.32L107.31 96 128 75.31l26.34 26.35a8 8 0 0 0 11.32-11.32L139.31 64l32-32L224 84.69Z"/></svg></span>Renovation</h3>
+        <ul class="svc-list body-6">
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">Renovation</b><br>Interior and exterior renovations of all sizes.</span></li>
+          <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span><b class="title-4">General exterior work</b><br>The jobs that do not fit a category: ask and C-Town will tell you straight.</span></li>
+        </ul>
+        <a class="btn btn-dark button-sm" style="margin-top:32px" href="tel:+14034781436">Ask about your project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESIDENTIAL / COMMERCIAL -->
+<section style="background:var(--paper)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Who we work for</p>
+      <h2 class="heading-2">Homes and commercial properties</h2>
+    </div>
+    <div class="split">
+      <article class="card rv">
+        <span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M240 208h-16v-72l2.34 2.34A8 8 0 0 0 237.66 127L139.31 28.68a16 16 0 0 0-22.62 0L18.34 127a8 8 0 0 0 11.32 11.31L32 136v72H16a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16ZM48 120l80-80 80 80v88h-40v-56a8 8 0 0 0-8-8h-64a8 8 0 0 0-8 8v56H48Zm104 88h-48v-48h48Z"/></svg></span>
+        <h3 class="heading-5">Residential</h3>
+        <p class="body-3 muted">Complete interior, exterior and renovation services for homes of all sizes. Experienced in every exterior area of the home: roof, siding, stone, tile and much more.</p>
+      </article>
+      <article class="card rv">
+        <span class="ico"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M248 208h-16V96a8 8 0 0 0 0-16h-48V48a8 8 0 0 0 0-16H40a8 8 0 0 0 0 16v160H24a8 8 0 0 0 0 16h224a8 8 0 0 0 0-16ZM216 96v112h-32V96ZM56 48h112v160h-24v-48a8 8 0 0 0-8-8H88a8 8 0 0 0-8 8v48H56Zm72 160H96v-40h32ZM72 96a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H80a8 8 0 0 1-8-8Zm48 0a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16h-16a8 8 0 0 1-8-8Zm-48 40a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16H80a8 8 0 0 1-8-8Zm48 0a8 8 0 0 1 8-8h16a8 8 0 0 1 0 16h-16a8 8 0 0 1-8-8Z"/></svg></span>
+        <h3 class="heading-5">Commercial</h3>
+        <p class="body-3 muted">New construction, renovations and repairs for offices, retail spaces, rental properties and apartment buildings, plus leasehold improvements, so your business gets back to normal quickly.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HAIL -->
+<section id="hail" class="dark">
+  <div class="wrap hail-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Hail and insurance</p>
+      <h2 class="heading-2">Hail damage? Call a contractor your insurer knows</h2>
+      <p class="title-2 muted" style="margin-top:24px">C-Town Exterior holds Approved Contractor status with many insurance companies. Insurers look for contractors who are still there after the claim is closed, and that is how C-Town works.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg button-md" href="tel:+14034781436">Call about hail damage</a>
+      </div>
+    </div>
+    <div class="quote-box rv">
+      <h3 class="heading-6">Have these ready when you call</h3>
+      <ul class="check body-3">
+        <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#FF9A6B" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span>Your address and the areas that were hit: roof, siding, eavestroughs, windows</span></li>
+        <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#FF9A6B" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span>A few photos taken from the ground, which you can email</span></li>
+        <li><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#FF9A6B" d="M229.66 77.66l-128 128a8 8 0 0 1-11.32 0l-56-56a8 8 0 0 1 11.32-11.32L96 188.69 218.34 66.34a8 8 0 0 1 11.32 11.32Z"/></svg><span>Your insurer's name and claim number, if you have opened a claim</span></li>
+      </ul>
+      <p class="caption-5 muted" style="margin-top:24px">Staying off a damaged roof is safest. Leave the close inspection to the crew.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TAGLINE -->
+<section class="tagline" aria-label="Our promise">
+  <div class="wrap">
+    <p class="heading-2" id="tag">From siding to roofing, we've got you covered. Your home, treated like the valuable asset it is.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">How it works</p>
+      <h2 class="heading-2">Three steps from call to finished exterior</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="num title-3">1</span><h3 class="heading-6">Call or email</h3><p class="body-3 muted">Tell us what you need. Photos by email help us understand the job before we visit.</p></div>
+      <div class="step rv"><span class="num title-3">2</span><h3 class="heading-6">Clear, transparent quote</h3><p class="body-3 muted">You know the scope of the work before it starts, and you get support from the first visit to the last nail.</p></div>
+      <div class="step rv"><span class="num title-3">3</span><h3 class="heading-6">Work done, warranty in hand</h3><p class="body-3 muted">Professional work with clear updates at every step, backed by a warranty you can count on.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">Why C-Town</p>
+      <h2 class="heading-2">A local crew that stays accountable</h2>
+    </div>
+    <div class="why">
+      <div class="rv"><span class="ico" style="background:var(--paper)"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M128 64a40 40 0 1 0 40 40 40 40 0 0 0-40-40Zm0 64a24 24 0 1 1 24-24 24 24 0 0 1-24 24Zm0-112a88.1 88.1 0 0 0-88 88c0 31.4 14.51 64.68 42 96.25a254.19 254.19 0 0 0 41.45 38.3 8 8 0 0 0 9.18 0 254.19 254.19 0 0 0 41.37-38.3c27.45-31.57 42-64.85 42-96.25a88.1 88.1 0 0 0-88-88Z"/></svg></span><h3 class="title-2">Locally owned</h3><p class="body-6 muted">Owned and operated in Calgary, based in the northeast.</p></div>
+      <div class="rv"><span class="ico" style="background:var(--paper)"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M208 40H48a16 16 0 0 0-16 16v56c0 52.72 25.52 84.67 46.93 102.19 23.06 18.86 46 25.26 47 25.53a8 8 0 0 0 4.2 0c1-.27 23.91-6.67 47-25.53C198.48 196.67 224 164.72 224 112V56a16 16 0 0 0-16-16Zm0 72c0 37.07-13.66 67.16-40.6 89.42a129.3 129.3 0 0 1-39.4 22.2 128.25 128.25 0 0 1-38.92-21.81C61.82 179.51 48 149.3 48 112V56h160Z"/></svg></span><h3 class="title-2">Warranty</h3><p class="body-6 muted">Completed work is backed by a warranty you can count on.</p></div>
+      <div class="rv"><span class="ico" style="background:var(--paper)"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M225.86 102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28 23.51 138.44 16 128 16s-18.27 7.51-25.18 14.14c-3.94 3.77-8 7.67-11.57 9.14-3.25 1.36-8.69 1.44-13.94 1.52-9.76.15-20.82.31-28.51 8s-7.8 18.75-8 28.51c-.08 5.25-.16 10.67-1.52 13.94-1.47 3.56-5.37 7.63-9.14 11.57C23.51 109.72 16 117.56 16 128s7.51 18.27 14.14 25.18c3.77 3.94 7.67 8 9.14 11.57 1.36 3.27 1.44 8.69 1.52 13.94.15 9.76.31 20.82 8 28.51s18.75 7.85 28.51 8c5.25.08 10.67.16 13.94 1.52 3.56 1.47 7.63 5.37 11.57 9.14C109.72 232.49 117.56 240 128 240s18.27-7.51 25.18-14.14c3.94-3.77 8-7.67 11.57-9.14 3.27-1.36 8.69-1.44 13.94-1.52 9.76-.15 20.82-.31 28.51-8s7.85-18.75 8-28.51c.08-5.25.16-10.67 1.52-13.94 1.47-3.56 5.37-7.63 9.14-11.57C232.49 146.28 240 138.44 240 128s-7.51-18.27-14.14-25.18Zm-52.2 6.84-56 56a8 8 0 0 1-11.32 0l-24-24a8 8 0 0 1 11.32-11.32L112 148.69l50.34-50.35a8 8 0 0 1 11.32 11.32Z"/></svg></span><h3 class="title-2">Insurer approved</h3><p class="body-6 muted">Approved Contractor status with many insurance companies.</p></div>
+      <div class="rv"><span class="ico" style="background:var(--paper)"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#E2561B" d="M216 48H40a16 16 0 0 0-16 16v128a16 16 0 0 0 16 16h176a16 16 0 0 0 16-16V64a16 16 0 0 0-16-16Zm0 144H40V64h176ZM56 96a8 8 0 0 1 8-8h128a8 8 0 0 1 0 16H64a8 8 0 0 1-8-8Zm0 32a8 8 0 0 1 8-8h128a8 8 0 0 1 0 16H64a8 8 0 0 1-8-8Zm0 32a8 8 0 0 1 8-8h64a8 8 0 0 1 0 16H64a8 8 0 0 1-8-8Z"/></svg></span><h3 class="title-2">Licensed in Calgary</h3><p class="body-6 muted">Holds a current City of Calgary contractor business licence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow caption-3">FAQ</p>
+      <h2 class="heading-2">Questions homeowners ask first</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary class="title-3">Which number should I call?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Start with 403 478 1436, the number on the Contact page. 403 477 6266 and 403 921 0147 are also listed for the team. Every number on this page is tap to call on a phone.</div></details>
+      <details><summary class="title-3">Do you handle hail damage with my insurance company?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Yes. C-Town Exterior has Approved Contractor status with many insurance companies and repairs hail damage to roofs and siding. Call with your insurer's name and claim number.</div></details>
+      <details><summary class="title-3">What kinds of siding do you install?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Vinyl siding, Smart Board, board and batten, Long Board, cedar wood, metal cladding, and stone or tile accents.</div></details>
+      <details><summary class="title-3">Do you work on commercial buildings?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Yes: offices, retail spaces, rental properties and apartment buildings, for new construction, renovations, repairs and leasehold improvements.</div></details>
+      <details><summary class="title-3">Is your work covered by a warranty?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Yes. Ask for the warranty terms that apply to your job when you get your quote. {{warranty length to confirm with C-Town}}</div></details>
+      <details><summary class="title-3">Do you also do interior renovations?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Yes. C-Town offers residential interior and exterior renovation services of all sizes.</div></details>
+      <details><summary class="title-3">Where do you work?<svg class="pm" viewBox="0 0 256 256" aria-hidden="true"><path fill="#1F1F1F" d="M224 128a8 8 0 0 1-8 8h-80v80a8 8 0 0 1-16 0v-80H40a8 8 0 0 1 0-16h80V40a8 8 0 0 1 16 0v80h80a8 8 0 0 1 8 8Z"/></svg></summary><div class="ans body-3 muted">Across the Calgary area. The business is based in northeast Calgary.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <p class="eyebrow caption-3">Contact</p>
+      <h2 class="heading-2">Get a quote for your exterior</h2>
+      <p class="title-2 muted" style="margin-top:16px">Tap a number to call, or email photos of the job.</p>
+      <div class="phones">
+        <a class="phone-row" href="tel:+14034781436"><span class="r"><svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="#FF9A6B" d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg><span class="heading-6">403 478 1436</span></span><span class="caption-3" style="color:#FF9A6B">Call first</span></a>
+        <a class="phone-row" href="tel:+14034776266"><span class="r"><svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="#B9B3AC" d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg><span class="title-2">403 477 6266</span></span><span class="caption-5 muted">Also listed</span></a>
+        <a class="phone-row" href="tel:+14039210147"><span class="r"><svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="#B9B3AC" d="M222.37 158.46l-47.11-21.11-.13-.06a16 16 0 0 0-15.17 1.4 8.12 8.12 0 0 0-.75.56L134.87 160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16 16 0 0 0 1.32-15.06v-.12L97.54 33.64a16 16 0 0 0-16.62-9.52A56.26 56.26 0 0 0 32 80c0 79.4 64.6 144 144 144a56.26 56.26 0 0 0 55.88-48.92 16 16 0 0 0-9.51-16.62Z"/></svg><span class="title-2">403 921 0147</span></span><span class="caption-5 muted">Also listed</span></a>
+      </div>
+    </div>
+    <div class="info rv">
+      <h3 class="heading-6">C-Town Exterior Ltd.</h3>
+      <dl class="body-6">
+        <dt>Email</dt><dd><a href="mailto:ctownexterior@gmail.com">ctownexterior@gmail.com</a></dd>
+        <dt>Based in</dt><dd>Westwinds, NE Calgary</dd>
+        <dt>Serving</dt><dd>Calgary and area, homes and commercial</dd>
+        <dt>Hours</dt><dd>{{hours to confirm with C-Town}}</dd>
+        <dt>Social</dt><dd><a href="https://www.facebook.com/C-Town-Exterior-Ltd-123021929493412/" rel="noopener" target="_blank">Facebook page</a></dd>
+      </dl>
+      <a class="btn btn-primary btn-lg button-md" style="margin-top:32px" href="mailto:ctownexterior@gmail.com?subject=Quote%20request%20for%20my%20home">Email photos for a quote</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p class="title-3">C-Town Exterior</p>
+      <p class="body-6" style="margin-top:8px;color:#B9B3AC">Siding, roofing and exteriors for Calgary homes and businesses.</p>
+    </div>
+    <p class="caption-5" style="max-width:560px;color:#B9B3AC">Unofficial design concept by Hassan Ali · <a href="https://calgaryinsight.ca">Calgary Insight</a>. Not the official C-Town Exterior website. Written in our own words from the business's public information; the mark and material drawings are our own, not the business's logo or photos. Items in {{braces}} are details to confirm with the business.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-primary button-md" href="tel:+14034781436">Call now</a>
+  <a class="btn btn-ghost button-md" href="mailto:ctownexterior@gmail.com?subject=Quote%20request%20for%20my%20home">Email</a>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // menu
+  var body=document.body, btn=document.getElementById('menuBtn'), panel=document.getElementById('panel');
+  function setMenu(open){
+    body.classList.toggle('menu-open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    var links=panel.querySelectorAll('a');
+    links.forEach(function(a,i){a.style.transitionDelay=open?Math.min(i*60,400)+'ms':'0ms';});
+  }
+  btn.addEventListener('click',function(){setMenu(!body.classList.contains('menu-open'));});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false);});
+
+  // reveals
+  var rv=document.querySelectorAll('.rv');
+  if(reduce || !('IntersectionObserver' in window)){rv.forEach(function(el){el.classList.add('in');});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  }
+
+  // tagline words
+  var tag=document.getElementById('tag');
+  var words=tag.textContent.trim().split(/\s+/);
+  tag.innerHTML=words.map(function(w){var em=/covered|asset/.test(w)?' em':'';return '<span class="w'+em+'">'+w+'</span>';}).join(' ');
+  var ws=tag.querySelectorAll('.w');
+  if(reduce || !('IntersectionObserver' in window)){ws.forEach(function(w){w.classList.add('on');});}
+  else{
+    var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');wo.unobserve(e.target);}});},{rootMargin:'0px 0px -35% 0px'});
+    ws.forEach(function(w){wo.observe(w);});
+  }
+
+  // current nav item
+  var links=document.querySelectorAll('.nav-links a');
+  var secs=Array.prototype.map.call(links,function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current');});var i=secs.indexOf(e.target);if(i>-1)links[i].setAttribute('aria-current','true');}});},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){if(s)so.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
