@@ -22741,5 +22741,32 @@
   "youtube_cap": "6 YouTube posts in the 24 h either side of 19:45 (Jan 1 10:00, 11:00, 14:00, 15:00; Jan 2 10:00, 14:00) before this one: 7 with it, 8 if tonight's 18:30 fun fact includes YouTube",
   "instagram_skip_rate": null,
   "instagram_shares": null
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Jan 1 (16:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2027-01-01 16:41 Calgary (22:41 UTC); data fetched via studio-probe a9a3668 (tts.py restored 44c0dba)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z-22Z Jan 1): high 2.2 C (max_air_temp_pst1hr 22Z), low -10.3 C (15Z); 1.1 C at 22Z. Jan 1 top-5 high threshold 8.9 C, bottom-5 low -29.6 C (from check-1041 hist_jan01.json): not met.",
+   "chinook": "largest rise today 12.5 C (-10.3 C at 15Z to 2.2 C at 22Z): below the 15 C threshold; winds light (METAR calm to 6 kt), no gusts",
+   "gust": "no gusts reported in SWOB/METAR: below 80 km/h",
+   "snow": "no precipitation in METAR (virga only); snow depth 4 cm, not first snow",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings: []",
+   "traffic": "11 incidents since 07Z (latest 22:12Z); last 365 days max 101, p99 53: not rare",
+   "news": "WebSearch 16:45: no Calgary record, closure, outage, AQHI or river story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds (afternoon rise 12.5 C under the 15 C chinook bar, temperature falling after sunset); nothing to watch; next check 19:41",
+  "evidence": "production/2027-01-01-MOMENT-watch/check-1641/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20270101/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
