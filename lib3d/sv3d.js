@@ -4041,3 +4041,50 @@ export function festiveCourt({ seed = 99, lamps = 10, floor = '#c8ab84' } = {}) 
     update: t => { gl.forEach(l => l.userData.update(t)); lan.forEach(l => l.userData.update && l.userData.update(t)); } };
   g.userData.light(1); return g;
 }
+// road (ep100, from ep98's page-level road()): a straight asphalt strip along z with centre dashes and sandy verges. x, z0..z1, width w; origin = world.
+// old:true gives an unpaved caravan track instead (packed earth, no dashes, wheel ruts), for roads before modern times.
+export function road({ x = 0, z0 = -200, z1 = 900, w = 13, old = false } = {}) {
+  const g = new THREE.Group(); const L = z1 - z0;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, L), new THREE.MeshStandardMaterial({ color: old ? '#9c7e58' : '#3a3532', roughness: .95 })); m.rotation.x = -Math.PI / 2; m.position.set(x, .06, (z0 + z1) / 2); g.add(m);
+  if (!old) { const dash = new THREE.PlaneGeometry(.25, 4); const n = Math.floor(L / 12); const im = new THREE.InstancedMesh(dash, new THREE.MeshBasicMaterial({ color: '#e8dcc0' }), n); const M4 = new THREE.Matrix4();
+    for (let i = 0; i < n; i++) { M4.makeRotationX(-Math.PI / 2); M4.setPosition(x, .08, z0 + i * 12 + 6); im.setMatrixAt(i, M4); } g.add(im); }
+  else [-1, 1].forEach(sd => { const rt = new THREE.Mesh(new THREE.PlaneGeometry(.45, L), new THREE.MeshStandardMaterial({ color: '#7a6042', roughness: 1 })); rt.rotation.x = -Math.PI / 2; rt.position.set(x + sd * w * .22, .07, (z0 + z1) / 2); g.add(rt); });
+  [-1, 1].forEach(sd => { const e = new THREE.Mesh(new THREE.PlaneGeometry(1.2, L), new THREE.MeshStandardMaterial({ color: '#a8916c', roughness: 1 })); e.rotation.x = -Math.PI / 2; e.position.set(x + sd * (w / 2 + .6), .05, (z0 + z1) / 2); g.add(e); });
+  g.userData = { x, z0, z1, w }; return g;
+}
+// mountainVillage (ep100): an ORIGINAL mountain hamlet (e.g. Kahak near Qom): a broad rocky hill (height y(x, z), peak at the origin, radius r, height h) with a ring of far
+// ridges behind, flat-roofed mud-brick houses stepped up its front (+z) slope, small lit windows, and a winding footpath from the plain (z ≈ 1.9 r) up into the houses.
+// userData.y(x, z) ground height, pathPt(u) a point on the path (u 0 = plain, 1 = village), lamps(v) lights the windows, anchors {village, top}. Origin = ground under the peak.
+export function mountainVillage({ n = 70, r = 80, h = 30, seed = 100, col = '#b08a62', rock = '#8a7458', ridges = true } = {}) {
+  const g = new THREE.Group(); const R = rng(seed);
+  const y = (x, z) => { const d = Math.hypot(x, z) / r; return h * Math.exp(-d * d * 1.6) + 1.4 * Math.sin(x * .07 + seed) * Math.cos(z * .06) * Math.min(1, d); };
+  const S = r * 5, seg = 140, geo = new THREE.PlaneGeometry(S, S, seg, seg).rotateX(-Math.PI / 2); const P = geo.attributes.position; const C = new THREE.Color(), cols = [];
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i), yy = y(x, z); P.setY(i, yy); C.set(rock).offsetHSL(0, 0, (yy / h) * .08 - .04 + (R() - .5) * .03); cols.push(C.r, C.g, C.b); }
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3)); geo.computeVertexNormals();
+  g.add(new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 })));
+  if (ridges) for (let i = 0; i < 9; i++) { const a = Math.PI + (i - 4) * .34 + (R() - .5) * .15, d = r * (3.2 + R() * 1.6); const hl = hill({ r: r * (1.3 + R() * .9), h: h * (1.2 + R() * 1.4), seed: seed + 10 + i, color: rock, flat: .05 });
+    hl.position.set(Math.sin(a) * d, -1, Math.cos(a) * d); g.add(hl); }
+  // houses on the front slope
+  const mat = new THREE.MeshStandardMaterial({ color: col, roughness: 1 }); const walls = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, n * 2);
+  const winM = new THREE.MeshStandardMaterial({ color: '#2a1a0c', emissive: '#ffb050', emissiveIntensity: 0 }); const wins = new THREE.InstancedMesh(new THREE.PlaneGeometry(.55, .75), winM, n * 2);
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), lots = []; let kw = 0, kn = 0;
+  for (let i = 0; i < n * 6 && lots.length < n; i++) { const a = (R() - .5) * 1.9, d = r * (.32 + R() * .62), x = Math.sin(a) * d, z = Math.cos(a) * d;
+    if (lots.some(l => Math.hypot(x - l[0], z - l[1]) < 7.2)) continue; const sx = 5 + R() * 3, sz = 4.5 + R() * 2.5, hh = 2.8 + R() * 1.2, ry = a + (R() - .5) * .3;
+    const y0 = Math.min(y(x - sx / 2, z - sz / 2), y(x + sx / 2, z + sz / 2), y(x, z)) - .4, y1 = Math.max(y(x - sx / 2, z - sz / 2), y(x + sx / 2, z + sz / 2), y(x, z)); lots.push([x, z]);
+    Q.setFromEuler(new THREE.Euler(0, ry, 0)); const hb = y1 - y0 + hh; M.compose(new THREE.Vector3(x, y0 + hb / 2, z), Q, new THREE.Vector3(sx, hb, sz)); walls.setMatrixAt(kw, M); walls.setColorAt(kw++, C.set(col).offsetHSL(0, (R() - .5) * .06, (R() - .5) * .08));
+    if (R() < .55) { const v = new THREE.Vector3(sx * .3, 0, -sz * .2).applyQuaternion(Q); M.compose(new THREE.Vector3(x + v.x, y1 + hh + .7, z + v.z), Q, new THREE.Vector3(sx * .4, 1.4, sz * .5)); walls.setMatrixAt(kw, M); walls.setColorAt(kw++, C.set(col).offsetHSL(0, 0, -.04)); }
+    for (let k = 0; k < 2; k++) { const v = new THREE.Vector3((k - .5) * sx * .45, 0, sz / 2 + .02).applyQuaternion(Q); M.compose(new THREE.Vector3(x + v.x, y1 + hh * .55, z + v.z), Q, new THREE.Vector3(1, 1, 1)); wins.setMatrixAt(kn++, M); } }
+  walls.count = kw; wins.count = kn; g.add(walls); g.add(wins);
+  // footpath: a winding ribbon from the plain up to the houses
+  const pts = []; for (let i = 0; i <= 40; i++) { const u = i / 40, z = lerp(r * 1.9, r * .45, u), x = Math.sin(u * 7) * r * .12 * (1 - u * .5); pts.push(new THREE.Vector3(x, y(x, z) + .08, z)); }
+  const cv = new THREE.CatmullRomCurve3(pts); const pg = [], up = new THREE.Vector3(0, 1, 0);
+  for (let i = 0; i <= 160; i++) { const u = i / 160, p = cv.getPoint(u), tg = cv.getTangent(u), sd = new THREE.Vector3().crossVectors(tg, up).normalize().multiplyScalar(.9);
+    pg.push(p.x - sd.x, y(p.x - sd.x, p.z - sd.z) + .1, p.z - sd.z, p.x + sd.x, y(p.x + sd.x, p.z + sd.z) + .1, p.z + sd.z); }
+  const idx = []; for (let i = 0; i < 160; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+  const pgeo = new THREE.BufferGeometry(); pgeo.setAttribute('position', new THREE.Float32BufferAttribute(pg, 3)); pgeo.setIndex(idx); pgeo.computeVertexNormals();
+  g.add(new THREE.Mesh(pgeo, new THREE.MeshStandardMaterial({ color: '#c9ad82', roughness: 1, side: THREE.DoubleSide })));
+  const A = (x, yy, z) => { const o = new THREE.Object3D(); o.position.set(x, yy, z); g.add(o); return o; };
+  const vz = r * .55; g.userData = { y, lots, curve: cv, pathPt: u => cv.getPoint(clamp(u)), village: A(0, y(0, vz) + 5, vz), top: A(0, h + 2, 0), anchors: null,
+    lamps: v => { winM.emissiveIntensity = 2.2 * clamp(v); } };
+  g.userData.anchors = { village: g.userData.village, top: g.userData.top }; g.userData.lamps(0); return g;
+}
