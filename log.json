@@ -22343,5 +22343,33 @@
     "status": "scheduled (youtube_deferred)"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "MOMENT",
+  "type": "moment",
+  "category": "Same-day moment (watch)",
+  "title": "Watched: Dec 31 (19:41 check, nothing rare)",
+  "status": "none",
+  "checked_at": "2026-12-31 19:41 Calgary (01:41 UTC Jan 1); data fetched via studio-probe 708f067 (tts.py restored e10d15e)",
+  "detection": {
+   "temp": "CYYC SWOB local day so far (hours ending 08Z Dec 31 to 01Z Jan 1): high 5.8 C (max_air_temp_pst1hr 20Z), low -4.8 C (09Z); 1.0 C at 01Z and falling. Dec 31 top-5 high threshold 10.0 C, bottom-5 low -31.7 C: not met.",
+   "chinook": "largest 24 h rise still 14.0 C (from check-1641): below 15 C; westerly winds 7-12 kt",
+   "gust": "max gust 19 kt (35 km/h) in METAR: below 80 km/h",
+   "snow": "no precipitation in METAR/SWOB; not first snow",
+   "alerts": "api.weather.gc.ca bbox: 0 alerts; citypage ab-52 warnings: []",
+   "traffic": "14 incidents since 07Z (latest 00:37Z); last 365 days max 101, p99 53: not rare",
+   "news": "WebSearch 19:50: no Calgary record, closure, outage, AQHI or river story for today found"
+  },
+  "verdict": "nothing meets PLAYBOOK section 9 thresholds; day closed with no moment",
+  "evidence": "production/2026-12-31-MOMENT-watch/check-1941/",
+  "sources": [
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20261231/CYYC/",
+   "https://dd.weather.gc.ca/today/observations/swob-ml/20270101/CYYC/",
+   "https://aviationweather.gov/api/data/metar?ids=CYYC&hours=48&format=raw",
+   "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
+   "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
+   "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
  }
 ]
