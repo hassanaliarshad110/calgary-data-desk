@@ -559,5 +559,15 @@
   "say": "Stayjkohchiz",
   "why": "Dec 29, 2026 (Macleod Trail Origins): listen-back heard 'stage a coach' / 'Stasia coaches', an extra syllable; fixed as two syllables STAYJ-kohch",
   "ipa": "stˈeɪdʒkˌoʊtʃᵻz"
+ },
+ "Wetaskiwin": {
+  "say": "Wetaskewin",
+  "why": "Alberta city south of Edmonton, said weh-TASS-kuh-win (stress on the second syllable); Kokoro's default stressed the first syllable and the listen-back heard 'wet askew in' / 'Wedeskewin' (Jan 1, 2027)",
+  "ipa": "wətˈæskəwɪn"
+ },
+ "Wetaskiwin's": {
+  "say": "Wetaskewins",
+  "why": "possessive of Wetaskiwin (Jan 1, 2027)",
+  "ipa": "wətˈæskəwɪnz"
  }
 }
