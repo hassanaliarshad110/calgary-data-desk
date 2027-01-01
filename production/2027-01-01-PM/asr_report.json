@@ -1,0 +1,225 @@
+{
+ "summary": {
+  "v": {
+   "lines": 7,
+   "check": [],
+   "pauses_closed": [
+    0,
+    2
+   ],
+   "mean_acc": 1.0
+  }
+ },
+ "lexicon_entries": 115,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This Calgary theatre used to pump the city's water.",
+    "said": "This Calgary theatre used to pump the city's water.",
+    "heard": "This Calgary theater used to pump the city's water.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.552,
+    "input_lufs": -21.6,
+    "flow_fixed": [
+     {
+      "after": "theatre",
+      "before": "used",
+      "at": 1.03,
+      "was": 0.26,
+      "words": [
+       [
+        "theater",
+        0.52,
+        0.96
+       ],
+       [
+        "used",
+        0.96,
+        1.46
+       ],
+       [
+        "to",
+        1.46,
+        1.64
+       ],
+       [
+        "pump",
+        1.64,
+        1.8
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "This is the Pumphouse Theatre, beside the Bow River in Sunalta.",
+    "said": "This is the Pumphouse Theatre, beside the Boe River in Sunaltuh.",
+    "heard": "This is the Pumphouse Theater, beside the Bow River in Sunalta.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.499,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "It was built in nineteen thirteen as a City water pumping station.",
+    "said": "It was built in nineteen thirteen as a City water pumping station.",
+    "heard": "It was built in 1913 as a city water pumping station.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.485,
+    "input_lufs": -21.9,
+    "flow_fixed": [
+     {
+      "after": "thirteen",
+      "before": "as",
+      "at": 1.72,
+      "was": 0.33,
+      "words": [
+       [
+        "thirteen",
+        0.7,
+        1.5
+       ],
+       [
+        "as",
+        1.5,
+        2.16
+       ],
+       [
+        "a",
+        2.16,
+        2.28
+       ],
+       [
+        "city",
+        2.28,
+        2.44
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It pumped water from the river into the city's pipes.",
+    "said": "It pumped water from the river into the city's pipes.",
+    "heard": "It pumped water from the river into the city's pipes.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.496,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "Until the Glenmore water plant opened, it was Calgary's main pumping station.",
+    "said": "Until the Glenmore water plant opened, it was Calgary's main pumping station.",
+    "heard": "Until the Glenmore water plant opened, it was Calgary's main pumping station.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.352,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Today, its old pump room is a stage, the Joyce Doolittle Theatre.",
+    "said": "Today, its old pump room is a stage, the Joyce Doolittle Theatre.",
+    "heard": "Today, its old pump room is a stage, the Joyce Doolittle Theater.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.84,
+    "input_lufs": -22.7,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "Did you know this? Yes or no?",
+    "said": "Did you know this? Yes or no?",
+    "heard": "Did you know this? Yes or no?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.469,
+    "input_lufs": -21.1,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

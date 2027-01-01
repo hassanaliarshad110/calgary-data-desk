@@ -22626,7 +22626,11 @@
      "youtube short"
     ],
     "publish_at": "2027-01-01T15:00 America/Edmonton",
-    "status": "scheduled"
+    "status": "PUBLISHED (confirmed by 2027-01-01 PM run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhquRXhPHsR/",
+     "youtube": "https://www.youtube.com/shorts/sfnnO1B1S_Y"
+    }
    }
   ],
   "status": "done"
@@ -22767,6 +22771,84 @@
    "https://api.weather.gc.ca/collections/weather-alerts/items?f=json&bbox=-114.4,50.8,-113.8,51.25&limit=50",
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "PM",
+  "type": "quick-insight",
+  "category": "Fun fact",
+  "title": "Why Is It Called the Pumphouse Theatre? It Pumped Calgary's Water (this Calgary theatre used to pump the city's water)",
+  "topic_used": "Pumphouse Theatre, 2140 Pumphouse Ave SW, Sunalta, south bank of the Bow: built 1913 as Bow River Pumphouse No. 2, a City water pumping station that drew river water and pumped it into a trunk main; the city's main intake and pumping station 1913-1933 until the Glenmore Dam and water treatment plant; pump room converted to the Joyce Doolittle Theatre.",
+  "changed_from_calendar": null,
+  "calendar_pick_note": "Open pick 'What it used to be'. Rejected: Carburn Park gravel pit (Quarry Park Jan 7), Sikome Lake (Fish Creek Jan 3), Reader Rock Garden (estate, Inglewood Bird Sanctuary Jan 2), Deane House (Heritage Park Dec 23).",
+  "central_figure": "Built 1913; main pumping station until the Glenmore plant (1933) (Canadian Register of Historic Places, CBC, City of Calgary Archives)",
+  "sources": [
+   "https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=9287",
+   "https://pumphousetheatre.ca/history/",
+   "https://www.calgary.ca/ca/city-clerks/archives/clean-cool-running-water.html",
+   "https://www.cbc.ca/1.6386934"
+  ],
+  "length_s": 25.1,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-PM/pumphouse-theatre-water.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-PM/pumphouse-theatre-water-thumb.jpg",
+  "package": "packages/2027-01-01-PM-pumphouse-theatre-water.md",
+  "production": "production/2027-01-01-PM/",
+  "identity": "Data Explainer lead (kinetic hook, name plate, stamps, chips) + Civic real map (Sunalta outline, Bow, pipe line toward downtown, Glenmore Reservoir reveal) + Storyteller drawn plate (labelled illustration of the pumphouse with a water-flow cutaway and the pump room turning into a stage)",
+  "facebook_topic_test": "PASS (landmark building beside the Bow + one-sentence 'what it used to be' twist)",
+  "link": "https://calgaryinsight.ca/communities/sunalta/ (200, checked 17:29)",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 10,
+   "verdict": "APPROVED",
+   "report": "audits/2027-01-01-PM.md"
+  },
+  "narration": {
+   "lane": "studio-probe",
+   "voice": "af_heart",
+   "asr_mean_acc": 1.0,
+   "lines": 7,
+   "check": 0,
+   "pauses_closed": [
+    0,
+    2
+   ]
+  },
+  "qc": {
+   "stills": "pass after fixes (hook chip off the roof, BOW RIVER label off the chip, source band below captions)",
+   "final": "pass (contact sheet: full frame, building + hook moving at 0.0-1.5 s, question card, no end card)",
+   "scores": {
+    "hook": 2,
+    "motion_explains": 2,
+    "type_size": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "audio": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.4
+  },
+  "status": "done",
+  "posted": [
+   {
+    "metricool_id": 498575008,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=8235789842177805675",
+    "providers": [
+     "facebook REEL"
+    ],
+    "publish_at": "2027-01-01T18:30 America/Edmonton",
+    "status": "scheduled"
+   },
+   {
+    "metricool_id": 498575034,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=-4788614454012657041",
+    "providers": [
+     "instagram REEL (feed)",
+     "youtube short"
+    ],
+    "publish_at": "2027-01-01T18:30 America/Edmonton",
+    "status": "scheduled"
+   }
   ]
  }
 ]
