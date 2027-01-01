@@ -1,0 +1,139 @@
+# Audit input r1: 2027-01-01 FLAGSHIP (Calgary Insight Origins)
+
+Two cuts from one narration: widescreen film (all lines) and vertical Short (all lines except L3, L5, L10). Both under 2:00 (no end card by house rule).
+
+## 3. Narration (Canadian English, numbers in words). Wide = all lines; Short = all except L3, L5, L10.
+| id | line | cut |
+|---|---|---|
+| L0 | Watch this part of Calgary go from houses and warehouses to towers. | both |
+| L1 | This is the Beltline, just south of downtown, across the railway tracks. | both |
+| L2 | Its name comes from a streetcar. In nineteen oh nine, Calgary's new municipal railway opened the belt line, a loop around part of the neighbourhood. | both |
+| L3 | Before the First World War, a building boom filled its streets with homes and small apartment buildings. | wide |
+| L4 | Along the tracks, a warehouse district grew, with rail spurs running to the loading docks. | both |
+| L5 | After the Second World War, trucks took over from rail freight, and the warehouses lost their purpose. | wide |
+| L6 | Then, from the nineteen sixties, family homes in the western part, called Connaught, were replaced by large apartment buildings. | both |
+| L7 | Condo towers followed in the seventies, and the City says Connaught became Calgary's first high-rise neighbourhood. | both |
+| L8 | Yet the Beltline only became one community in two thousand and three, when Connaught and Victoria Park were merged. | both |
+| L9 | And the towers kept coming. In the twenty twenty-one census, one in five homes here had been built since twenty sixteen. | both |
+| L10 | In that census, about twenty-six thousand people lived here, and more than eight in ten homes were in apartment buildings with more than five storeys. Across Calgary, it was fewer than one in ten. | wide |
+| L11 | Yet between the towers, some of the old apartment blocks and warehouses are still standing. | both |
+| Q | So which Beltline do you like better: the old buildings, or the new towers? | both |
+| C | Old or new? Drop your thoughts below. | both |
+
+Opening hook: L0 (spoken by 0.3 s, on screen at frame 0). Closing viewer question: Q + C. No end card (both cuts under 2:00). Site spoken nowhere; captions and the closing frame show calgaryinsight.ca.
+
+## 4. On-screen text (both cuts unless marked)
+- L0 kinetic hook: "WATCH THE BELTLINE RISE" · year counter (visual time-lapse, 1890s→2020s) · note "Buildings standing today, by year built · City of Calgary 3D Buildings + 2026 assessment" · map credit.
+- L1 label "BELTLINE" on its boundary · pin "DOWNTOWN" · line label "RAILWAY TRACKS".
+- L2 stamp "1909" · chip "THE BELT LINE STREETCAR" · route drawn along 12 Ave, 14 St, 17 Ave, 1 St SW with a moving streetcar dot · note "Route roads per City of Calgary: 12 Ave, 17 Ave, 1 St and 14 St SW (schematic)".
+- L3 (wide) chip "PRE-WAR BOOM" · stamp "1906–1914" · buildings of 1905-1914 still standing glow warm.
+- L4 chip "WAREHOUSE DISTRICT" · chip "RAIL SPURS TO THE DOCKS" · lane between 10 and 11 Ave highlighted · note "Spurs: schematic".
+- L5 (wide) chip "AFTER THE SECOND WORLD WAR" · chip "TRUCKS TAKE OVER".
+- L6 stamp "1960s" · name "CONNAUGHT" (west of 4 St SW) · chip "APARTMENTS REPLACE HOUSES".
+- L7 stamp "1970s" · chip "CALGARY'S FIRST HIGH-RISE NEIGHBOURHOOD" · note "City of Calgary, Beltline ARP".
+- L8 names "CONNAUGHT" + "VICTORIA PARK" slide together → stamp "2003" → "BELTLINE".
+- L9 counter slam "1 IN 5" · chip "HOMES BUILT 2016–2021" · note "2021 Census of Canada (City of Calgary Community Profile)".
+- L10 (wide) "ABOUT 26,000 PEOPLE (2021)" · bars "BELTLINE 86%" vs "CALGARY 8%" · label "Homes in apartment buildings with more than 5 storeys".
+- L11 chip "STILL STANDING" · older buildings glow between dimmed towers.
+- Q: "Old buildings or new towers?" · C closer: "Old or new?" + "Drop your thoughts below 👇" + "calgaryinsight.ca".
+- Legend (time-lapse scenes): "Before 1915 · 1915–1959 · 1960–1989 · 1990 on · grey: year not recorded". Note "Only buildings standing today are shown".
+- Header from 3 s: logo + "Calgary Insight" + "ORIGINS" (orange). Follow pill at mid-video. Burned-in captions = narration.
+
+## Storyboard (visual hook and scene plan)
+**Beat list (technique per beat).** L0 3D time-lapse: buildings rise in year order under a big year counter (cumulative reveal + counter, Storyteller + Explainer) · L1 cut to top-down map: boundary draws on, tracks glow, downtown pin (map reveal) · L2 route draw-on along the four real streets, streetcar dot circling, 1909 stamp (route animation) · L3 map, pre-1915 survivors light warm (cumulative reveal) · L4 map zoom to the eastern lane between 10 and 11 Ave, schematic spurs draw from the track into the lane, warehouses highlighted (schematic overlay, Civic) · L5 spurs fade, truck dots move along roads (traffic) · L6 3D: 1960s apartment buildings rise in blue inside Connaught, 4 St SW divide line (cumulative reveal) · L7 3D orbit: 1970s towers rise, chip with City attribution (orbit + attributed label, Civic) · L8 map: Connaught / Victoria Park halves labelled, the 4 St line dissolves, BELTLINE stamp (merge animation) · L9 3D: 2010s towers rise fast, "1 IN 5" counter slam (counter, Explainer) · L10 bars 86% vs 8% over the dimmed map, population counter (bar comparison, Explainer) · L11 3D: towers dim to glass, the pre-1930 buildings glow between them (focus highlight) · Q/C slow 3D orbit of today's Beltline, closing question.
+**Storyboard cards** (vertical and wide share the scene file; vertical keeps text between y 300-1420, clear of the right 120 px):
+| scene | picture | motion | text |
+|---|---|---|---|
+| L0 | 3D Beltline from SW at dusk-night | slow orbit 12°, buildings rise by year | hook kinetic at frame 0, year counter |
+| L1 | top-down map | push-in, boundary draws on, tracks glow | BELTLINE, DOWNTOWN, RAILWAY TRACKS |
+| L2 | map | route draws on, streetcar dot loops | 1909, THE BELT LINE STREETCAR |
+| L3 | map | pre-1915 buildings light warm | PRE-WAR BOOM, 1906–1914 |
+| L4 | map, east end zoom | spurs draw into the lane | WAREHOUSE DISTRICT, RAIL SPURS |
+| L5 | map, east end | spurs fade, truck dots | AFTER THE SECOND WORLD WAR, TRUCKS TAKE OVER |
+| L6 | 3D, west (Connaught) | 1960s blocks rise | 1960s, CONNAUGHT, APARTMENTS REPLACE HOUSES |
+| L7 | 3D orbit | 1970s towers rise | 1970s, FIRST HIGH-RISE NEIGHBOURHOOD |
+| L8 | map | two halves merge | CONNAUGHT + VICTORIA PARK → 2003 BELTLINE |
+| L9 | 3D | 2010s towers rise | 1 IN 5, HOMES BUILT 2016–2021 |
+| L10 | dim map + bars | bars grow | ABOUT 26,000 PEOPLE, 86% vs 8% |
+| L11 | 3D | towers dim, old buildings glow | STILL STANDING |
+| Q | 3D | slow orbit | question |
+| C | darkened 3D | — | closer |
+## 6. Captions (short, no numbers)
+**Facebook (post A, Reel):**
+```
+Watch this part of Calgary go from houses and warehouses to towers 🏙️
+The Beltline is named after an old streetcar loop. Warehouses lined the tracks, apartment buildings replaced family homes, and towers now rise between the old buildings.
+Old or new: which Beltline do you like better? Drop your thoughts below 👇
+🔗 Link in the first comment
+🔔 Follow @calgaryinsight for more Calgary Insight Origins stories
+More Calgary stories, studies and analysis:
+calgaryinsight.ca
+
+#Calgary #yyc #CalgaryInsightOrigins #Beltline #CalgaryHistory
+```
+First comment (Facebook): `🔗 See the Beltline's numbers today: https://calgaryinsight.ca/communities/beltline/?utm_source=facebook&utm_medium=social&utm_campaign=beltline-houses-to-towers`
+
+**Instagram + YouTube Short (post A):**
+```
+Live, work or eat out in the Beltline? It's named after a streetcar loop that's long gone 🏙️
+Warehouses lined the tracks, apartment buildings replaced family homes, and towers now rise between the old buildings.
+Old or new: which Beltline do you like better? Drop your thoughts below 👇
+🔗 Link in the first comment (and in bio)
+🔔 Follow @calgaryinsight for more Calgary Insight Origins stories
+More Calgary stories, studies and analysis:
+calgaryinsight.ca
+
+#yyc #calgary #CalgaryInsightOrigins #Beltline #yycliving
+```
+First comment (Instagram): same line with utm_source=instagram. YouTube Short description = the same text (Metricool single text field).
+
+**YouTube Short title:** `Why Is It Called the Beltline? Calgary's First High-Rise Neighbourhood | Calgary Insight Origins #shorts`
+**YouTube film title (post B):** `How Calgary's Beltline Went From Houses and Warehouses to Towers | Calgary Insight Origins`
+**YouTube film description (post B):**
+```
+How did Calgary's Beltline go from houses and warehouses to towers? Named after an old streetcar loop, it grew a warehouse district beside the railway tracks, then apartment buildings and condo towers, and only became one community when Connaught and Victoria Park were merged.
+Old or new: which Beltline do you like better? Drop your thoughts below 👇
+🔗 See the Beltline's numbers: https://calgaryinsight.ca/communities/beltline/?utm_source=youtube&utm_medium=social&utm_campaign=beltline-houses-to-towers
+More Calgary stories, studies and analysis: calgaryinsight.ca
+
+Chapters
+(filled from the measured edl_wide.txt)
+
+#CalgaryInsightOrigins
+```
+Tags (≤15): Calgary, Beltline, Beltline Calgary, Calgary history, Connaught, Victoria Park Calgary, Calgary streetcar, Calgary neighbourhoods, Calgary towers, urban growth, yyc, CalgaryInsightOrigins.
+
+## 7. Thumbnail concept
+Vertical 1080x1920 (cover inside the centre 1080x1350) and 1280x720: the 3D Beltline at night, full bleed, towers in white-teal and blue with the old buildings glowing warm among them; hook "THE BELTLINE: HOUSES TO TOWERS" (vertical: "HOUSES / TO / TOWERS" with "THE BELTLINE" above, TOWERS in teal), small Calgary Insight ORIGINS logo bottom-left. Same 3D picture as frame 0.
+
+## 8. Sources (clickable)
+1. City of Calgary, Beltline Area Redevelopment Plan: Part 1 (draft), section 3.1 and Appendix A: Beltline History: https://www.calgary.ca/content/dam/www/engage/documents/beltline-arp/beltline-arp-part-1-draft.pdf
+2. Heritage Inspires YYC, Communities: Beltline (1884 - ): https://www.heritageinspiresyyc.org/heritage-places/communities-beltline/
+3. City of Calgary, The Connaught-Beltline District: A Heritage Walking Tour (c1986, reprinted 2003): https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-walking-tours/heritage-connaught-beltline-heritage-walk-tour.pdf
+4. City of Calgary, Community Profiles: Beltline (2021 Census of Canada): https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/beltline.pdf (page: https://www.calgary.ca/communities/profiles/beltline.html)
+5. City of Calgary Open Data, 3D Buildings - Citywide (cchr-krqg): https://data.calgary.ca/d/cchr-krqg
+6. City of Calgary Open Data, Current Year Property Assessments (Parcel) (4bsw-nn7w): https://data.calgary.ca/d/4bsw-nn7w
+7. City of Calgary Open Data, Tracks - Non LRT Centre Line (b7du-6647): https://data.calgary.ca/d/b7du-6647 · Street Centreline (4dx8-rtm5): https://data.calgary.ca/d/4dx8-rtm5 · Community District Boundaries (surr-xmvs): https://data.calgary.ca/d/surr-xmvs
+
+## 9. Claims table
+| # | claim as worded | figure / unit / period / boundary | label | source URL | where |
+|---|---|---|---|---|---|
+| C1 | "Watch this part of Calgary go from houses and warehouses to towers." (hook over the 3D time-lapse) / "WATCH THE BELTLINE RISE" | Beltline: pre-WWI homes and apartment buildings; warehouse district; 1960s apartment buildings; 1970s condo towers; recent high-rises | fact (summary of the source history) | https://www.calgary.ca/content/dam/www/engage/documents/beltline-arp/beltline-arp-part-1-draft.pdf | Appendix A pp. 84 ("single-family homes, duplexes, and small apartment buildings"; "a new warehouse district emerged"), 96 ("large apartment buildings. Condominium towers followed in the 1970s"; "high-rise developments"; "highrise construction on former longtime parking lots") |
+| C2 | "This is the Beltline, just south of downtown, across the railway tracks." / labels BELTLINE, DOWNTOWN, RAILWAY TRACKS | northern boundary = CPR tracks; streets connect to Downtown via underpasses | fact | same ARP PDF ; https://data.calgary.ca/d/surr-xmvs | ARP 3.1 p. 15: "The northern boundary is the CPR tracks"; "connections or 'bridges' into Downtown as they physically breach the CPR tracks via the railway underpasses"; community boundary polygon BELTLINE |
+| C3 | "Its name comes from a streetcar. In nineteen oh nine, Calgary's new municipal railway opened the belt line, a loop around part of the neighbourhood." / stamp "1909" · chip "THE BELT LINE STREETCAR" | 1909; Calgary Municipal Railway; belt line = circle streetcar route around a portion of the neighbourhood | fact | same ARP PDF ; https://www.heritageinspiresyyc.org/heritage-places/communities-beltline/ | ARP App. A p. 80: "Beltline's name and distinctive identity derive from the establishment in 1909 of the Calgary Municipal Railway ... and its belt line, a circle streetcar route around a portion of the neighbourhood, that year"; Heritage Inspires: "The name Beltline comes from Calgary Municipal Railway's Route No. 5, the 'belt line', a streetcar line" |
+| C4 | route drawn on the map along 12 Ave SW, 14 St SW, 17 Ave SW, 1 St SW; note "Route roads per City of Calgary ... (schematic)" | the roads that lined the original Beltline route | fact (route roads) / schematic (exact track path) | same ARP PDF ; https://data.calgary.ca/d/4dx8-rtm5 | App. A p. 85: "the roads that lined the original Beltline route (12 Avenue SW, 17 Avenue SW, 1 Street SW and 14 Street SW)"; street geometry from Street Centreline |
+| C5 | "Before the First World War, a building boom filled its streets with homes and small apartment buildings." / chip "PRE-WAR BOOM" · stamp "1906–1914" | boom beginning around 1906, to WWI (1914) | fact | same ARP PDF ; https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-walking-tours/heritage-connaught-beltline-heritage-walk-tour.pdf | ARP App. A p. 84: "Extensive construction of single-family homes, duplexes, and small apartment buildings followed during the pre-First World War boom beginning around 1906"; Walking Tour Introduction: "intense development from 1905 to 1914. Most of the older buildings in Connaught-Beltline were built during this pre-World War One boom" |
+| C6 | "Along the tracks, a warehouse district grew, with rail spurs running to the loading docks." / chips "WAREHOUSE DISTRICT", "RAIL SPURS TO THE DOCKS"; lane between 10 and 11 Ave highlighted (spurs schematic) | northern edge of the eastern Beltline; spurs to platforms in the lane between 10 and 11 avenues | fact | same ARP PDF ; https://www.heritageinspiresyyc.org/heritage-places/communities-beltline/ | ARP App. A p. 84: "a new warehouse district emerged along the northern edge of the eastern Beltline. Railway spurs and leads connected the CPR tracks to warehouse shipping and receiving platforms in the lane between 10 and 11 avenues"; Heritage Inspires: "warehouses sprang up south of the ... CPR tracks along 10th and 11th Avenues to support the goods coming in by train" |
+| C7 | "After the Second World War, trucks took over from rail freight, and the warehouses lost their purpose." (wide) / chips "AFTER THE SECOND WORLD WAR", "TRUCKS TAKE OVER" | post-WWII | fact | same ARP PDF | App. A p. 96: "Beltline began to change after the Second World War. The eclipse of railway freight services by trucking made the warehouse district redundant." |
+| C8 | "Then, from the nineteen sixties, family homes in the western part, called Connaught, were replaced by large apartment buildings." / stamp "1960s" · name "CONNAUGHT" · chip "APARTMENTS REPLACE HOUSES" | beginning in the 1960s; Connaught = west (14 St SW to 4 St SW); Victoria Park east of 4 St SW | fact | same ARP PDF | App. A p. 96: "In Connaught, this trend reversed beginning in the 1960s when family homes were replaced on a wide scale by large apartment buildings"; 3.1 p. 15: "Connaught: located between 14 Street SW and 4 Street SW", "Victoria Park: located between 4 Street SW and the Elbow River"; App. A p. 84: "West of 4 Street SW, Beltline lies within Section 16 and became known as Connaught" |
+| C9 | "Condo towers followed in the seventies, and the City says Connaught became Calgary's first high-rise neighbourhood." / stamp "1970s" · chip "CALGARY'S FIRST HIGH-RISE NEIGHBOURHOOD" · note "City of Calgary, Beltline ARP" | 1970s | fact (attributed to the City) | same ARP PDF | App. A p. 96: "Condominium towers followed in the 1970s, and Connaught became Calgary's first high-rise neighbourhood." |
+| C10 | "Yet the Beltline only became one community in two thousand and three, when Connaught and Victoria Park were merged." / "CONNAUGHT + VICTORIA PARK" → "2003" → "BELTLINE" | 2003 | fact | same ARP PDF ; https://www.heritageinspiresyyc.org/heritage-places/communities-beltline/ | ARP 3.1 p. 15: "The Beltline Community District was officially formed in 2003 when the former communities of Connaught and Victoria Park were amalgamated."; Heritage Inspires: "created in 2003 after the amalgamation of the Connaught and Victoria Park districts" |
+| C11 | "And the towers kept coming. In the twenty twenty-one census, one in five homes here had been built since twenty sixteen." / counter "1 IN 5" · chip "HOMES BUILT 2016–2021" | 3,345 of 16,985 occupied private dwellings (20%), period of construction 2016 to 2021; 2021 Census; Beltline community | fact | https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/beltline.pdf | Housing and Mobility, "Dwellings by Period of Construction": 2016 to 2021 3,345, 20% |
+| C12 | "In that census, about twenty-six thousand people lived here" / "ABOUT 26,000 PEOPLE (2021)" (wide) | 25,880 population in private households, 2021 | fact (rounded) | same profile PDF | Snapshot p. 1 and "Population and Dwellings" p. 2: 25,880 |
+| C13 | "more than eight in ten homes were in apartment buildings with more than five storeys. Across Calgary, it was fewer than one in ten." / bars "BELTLINE 86%" vs "CALGARY 8%" (wide) | 14,660 = 86% (Beltline); 40,700 = 8% (Calgary); 2021 | fact | same profile PDF | Housing, "Apartment in a building that has more than 5 storeys": Beltline 14,660, 86%; Calgary 40,700, 8% |
+| C14 | "Yet between the towers, some of the old apartment blocks and warehouses are still standing." / chip "STILL STANDING" | Hester, Lorraine, Moxam apartments extant; Kipling Square in a converted 1914 warehouse extant; warehouses restored late 1980s-early 1990s | fact | same ARP PDF | App. A p. 84: "the Hester, Lorraine, and Moxam apartment buildings remain extant"; "Kipling Square (601–10 Avenue SW), an extant retail complex in a converted 1914 warehouse"; p. 96: "the late 1980s and early 1990s saw a rejuvenation of the warehouse district as old warehouse buildings were restored and adapted to new uses" |
+| C15 | 3D buildings and map colours by era; year counter; notes "Buildings standing today, by year built · City of Calgary 3D Buildings + 2026 assessment", "Only buildings standing today are shown", "grey: year not recorded"; today's CPR tracks | 901 buildings in the Beltline boundary; heights = HEIGHT_MAX; year = MIN_SPACE_AYOC, else the lot's year of construction (2026 roll); 1900 treated as not recorded | fact (data) + method note | https://data.calgary.ca/d/cchr-krqg ; https://data.calgary.ca/d/4bsw-nn7w ; https://data.calgary.ca/d/b7du-6647 ; https://data.calgary.ca/d/surr-xmvs | datasets downloaded Jan 1, 2027 |
+| C16 | Closing question "So which Beltline do you like better: the old buildings, or the new towers?" / "Old or new?" | — | question (neutral) | — | — |
+
+Schematics labelled on screen: L2 route path ("schematic"), L4 rail spurs ("schematic"), L8 merge animation (labels only).
+

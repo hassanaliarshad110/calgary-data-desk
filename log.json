@@ -22203,7 +22203,7 @@
     "thumbnail": 2
    }
   },
-  "status": "scheduled",
+  "status": "done",
   "publish_at": "2026-12-31T19:45",
   "metricool_id": 496887979,
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=1962424993273564592",
@@ -22219,7 +22219,11 @@
     "showReelOnFeed": true,
     "publish_at": "2026-12-31T19:45",
     "thumbnail": "accepted",
-    "first_comment": "set"
+    "first_comment": "set",
+    "status": "PUBLISHED (confirmed by 2027-01-01 FLAGSHIP run)",
+    "publicUrls": {
+     "instagram": "https://www.instagram.com/reel/DhopyZpAWsG/"
+    }
    }
   ],
   "youtube_deferred": {
@@ -22512,5 +22516,39 @@
    "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2205&Year=1926&Month=1&Day=1&timeframe=2&submit=Download+Data",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "FLAGSHIP",
+  "type": "flagship",
+  "category": "Calgary story",
+  "title": "Watch the Beltline Rise: From Houses and Warehouses to Towers (Calgary Insight Origins)",
+  "topic_used": "The Beltline: named after the 1909 Calgary Municipal Railway belt line streetcar loop (12 Ave, 14 St, 17 Ave, 1 St SW); pre-WWI boom of homes and small apartment buildings; warehouse district with rail spurs to platforms in the lane between 10 and 11 Ave; trucking made it redundant after WWII; from the 1960s Connaught's family homes replaced by large apartment buildings, condo towers in the 1970s, 'Calgary's first high-rise neighbourhood' (City); one community only since 2003 (Connaught + Victoria Park); 2021 census: 1 in 5 homes built 2016-2021, 25,880 people, 86% in apartment buildings of 5+ storeys vs 8% citywide; 3D time-lapse of every building standing today (City 3D Buildings + 2026 assessment).",
+  "changed_from_calendar": "Wording only: 'rail yards' -> houses and warehouses beside the tracks; 'busiest neighbourhood' -> verified census figures and the City's 'first high-rise neighbourhood' (sources do not support the calendar wording).",
+  "central_figure": "One in five Beltline homes built 2016-2021 (2021 Census, City of Calgary Community Profile)",
+  "sources": [
+   "https://www.calgary.ca/content/dam/www/engage/documents/beltline-arp/beltline-arp-part-1-draft.pdf",
+   "https://www.heritageinspiresyyc.org/heritage-places/communities-beltline/",
+   "https://www.calgary.ca/PDA/pd/Documents/Heritage-planning/heritage-walking-tours/heritage-connaught-beltline-heritage-walk-tour.pdf",
+   "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/beltline.pdf",
+   "https://data.calgary.ca/d/cchr-krqg",
+   "https://data.calgary.ca/d/4bsw-nn7w",
+   "https://data.calgary.ca/d/b7du-6647"
+  ],
+  "link": "https://calgaryinsight.ca/communities/beltline/?utm_source=<facebook|instagram|youtube>&utm_medium=social&utm_campaign=beltline-houses-to-towers",
+  "link_check": "curl 200 on Jan 1, 2027 (title 'Beltline, Calgary: population, 311 requests and crime | Calgary Insight')",
+  "facebook_topic_test": "PASS (a neighbourhood most Calgarians know; 'watch it change' time-lapse on today's real map)",
+  "package": "packages/2027-01-01-FLAGSHIP-beltline-houses-to-towers.md",
+  "production": "production/2027-01-01-FLAGSHIP/",
+  "audit": {
+   "rounds": 3,
+   "claims_checked": 17,
+   "verdict": "NOT APPROVED",
+   "report": "audits/2027-01-01-FLAGSHIP.md",
+   "note": "r1: C13 wording + 6 flags, fixed; r2: 17/17 PASS, L3 storyboard range inconsistency, fixed; r3: 17/17 PASS, L7 chip 'Calgary's first high-rise neighbourhood' shown over the whole Beltline (City says Connaught). Fix prepared in the package but unaudited."
+  },
+  "status": "blocked-by-audit",
+  "blocked_reason": "Fact audit not APPROVED after 3 rounds (PLAYBOOK 3b.4). All claims passed in rounds 2 and 3; the last blocker was the L7 on-screen chip's boundary (Connaught vs whole Beltline). Not narrated, rendered or posted; no Metricool posts created.",
+  "posted": []
  }
 ]
