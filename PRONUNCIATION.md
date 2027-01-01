@@ -14,6 +14,7 @@ The master list of Calgary names the narrator must say correctly: communities, l
 
 | Written | Say it like | Note |
 | --- | --- | --- |
+| Mikael (Mikael Backlund) | MEE-kah-el (three syllables) | Flames centre, Swedish; Jan 1, 2027 (Right Now, Saddledome's last New Year's Eve game): the listen-back heard 'Michiel'; now IPA mˈiːkəˌɛl |
 | stagecoach / Stagecoach / stagecoaches | STAYJ-kohch(-iz) | two syllables; Dec 29, 2026 (Macleod Trail Origins): the listen-back heard 'stage a coach' and 'Stasia coaches'; now IPA stˈeɪdʒkˌoʊtʃ |
 | Wetaskiwin / Wetaskiwin's | weh-TASS-kuh-win(z) | Alberta city south of Edmonton; Jan 1, 2027 (On This Day, 1903 skating dare): Kokoro stressed the first syllable and the listen-back heard 'wet askew in'; now IPA wətˈæskəwɪn |
 | Acheson | ATCH-uh-sun | Assistant Commissioner Acheson Irvine; Kokoro said 'Aixson' (QC Nov 17, 2026) |

@@ -1,0 +1,188 @@
+{
+ "summary": {
+  "v": {
+   "lines": 6,
+   "check": [
+    1
+   ],
+   "pauses_closed": [
+    0
+   ],
+   "mean_acc": 0.982
+  }
+ },
+ "lexicon_entries": 115,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "The Saddledome just hosted what's set to be its last New Year's Eve game.",
+    "said": "The Saddledome just hosted what's set to be its last New Year's Eve game.",
+    "heard": "The Saddledome just hosted what's set to be its last New Year's Eve game.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.935,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "to",
+      "before": "be",
+      "at": 2.26,
+      "was": 0.2,
+      "words": [
+       [
+        "to",
+        1.94,
+        2.06
+       ],
+       [
+        "be",
+        2.06,
+        2.3
+       ],
+       [
+        "its",
+        2.3,
+        2.58
+       ],
+       [
+        "last",
+        2.58,
+        2.86
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "The Flames beat the Winnipeg Jets five to two.",
+    "said": "The Flames beat the Winnipeg Jets five to two.",
+    "heard": "The Flames beat the Winnipeg Jets 5-2.",
+    "acc": 0.889,
+    "mismatches": [
+     "to->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.889
+     },
+     {
+      "speed": 0.94,
+      "acc": 0.889
+     },
+     {
+      "speed": 1.06,
+      "acc": 0.889
+     }
+    ],
+    "dur": 2.688,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "check"
+   },
+   {
+    "i": 2,
+    "text": "Mikael Backlund scored twice.",
+    "said": "Meekahel Backlund scored twice.",
+    "heard": "Mikael Backlund scored twice.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 1.856,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "It was their third straight win, all at home.",
+    "said": "It was their third straight win, all at home.",
+    "heard": "It was their third straight win, all at home.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.261,
+    "input_lufs": -21.8,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "This fall, the Flames are set to move into their new arena, Scotia Place.",
+    "said": "This fall, the Flames are set to move into their new arena, Scotia Place.",
+    "heard": "This fall, the flames are set to move into their new arena, Scotia Place.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.16,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Will you miss the Saddledome? Yes or no? Drop your thoughts below.",
+    "said": "Will you miss the Saddledome? Yes or no? Drop your thoughts below.",
+    "heard": "Will you miss the saddle dome? Yes or no? Drop your thoughts below.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.009,
+      "acc": 1.0
+     },
+     {
+      "speed": 0.931,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.747,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   }
+  ]
+ }
+}

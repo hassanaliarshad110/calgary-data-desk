@@ -21692,7 +21692,10 @@
     "youtube_type": "short (SPORTS)",
     "publish_at": "2027-01-01T14:00 America/Edmonton",
     "videoThumbnailUrl": "accepted",
-    "status": "scheduled (youtube_deferred)"
+    "status": "PUBLISHED (confirmed by 2027-01-01 RIGHTNOW run)",
+    "publicUrls": {
+     "youtube": "https://www.youtube.com/shorts/jXq68gAYiBk"
+    }
    }
   ]
  },
@@ -22627,5 +22630,116 @@
    }
   ],
   "status": "done"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "RIGHTNOW",
+  "type": "right-now",
+  "kind": 2,
+  "category": "Calgary Right Now",
+  "title": "Flames Beat Jets 5-2 in Saddledome's Expected Last New Year's Eve Game | Calgary Right Now",
+  "topic": "Flames 5, Jets 2 (Thu Dec 31, 2026, Scotiabank Saddledome), reported by the Calgary Herald, The Canadian Press and FlamesNation as the final New Year's Eve game at the Saddledome; Mikael Backlund two goals; third straight win, all at home (NHL.com); the Flames are set to move into Scotia Place, which the City says opens fall 2027 (LiveWire: in time for the Flames' 2027/28 season).",
+  "hook": "The Saddledome just hosted what's set to be its last New Year's Eve game. (on screen: gold 5–2 + SADDLEDOME'S EXPECTED LAST NYE GAME + chips FLAMES 5 · JETS 2 / DEC 31, 2026 · SADDLEDOME)",
+  "why_this_story": "Kind 2 (last RIGHTNOW Dec 31 was kind 3). Last night's Calgary result with a 'last time' angle people feel (Saddledome farewell season) and a one-word question. Different game and angle from the Dec 27 and Dec 30 Flames reels; the 67-wins note deliberately left out. No MOMENT today.",
+  "candidates_considered": [
+   "today's weather (quiet and sunny, about minus one; ECCC location page unreadable in the reader; no Calgary alert found)",
+   "Sharangovich's Belarusian-born goals record (not a Calgary-feel story)"
+  ],
+  "central_figure": "Flames 5, Jets 2 on New Year's Eve at the Saddledome (NHL.com recap, Jan 1, 2027)",
+  "sources": [
+   "https://www.nhl.com/news/winnipeg-jets-calgary-flames-game-recap-december-31-2026",
+   "https://ca.news.yahoo.com/three-takeaways-backlund-leads-way-045852929.html",
+   "https://lethbridgeherald.com/sports/national-sports/2026/12/31/calgary-flames-ride-three-game-win-streak-into-2027-cool-winnipeg-jets-5-2/",
+   "https://flamesnation.ca/news/calgary-flames-beat-winnipeg-jets-5-2-final-saddledome-nye-game",
+   "https://www.calgary.ca/major-projects/scotia-place.html",
+   "https://livewirecalgary.com/2026/12/22/scotia-place-arena-construction-closes-in-on-a-2027-finish/",
+   "https://www.nhl.com/flames/arena/scotia-place"
+  ],
+  "package": "packages/2027-01-01-RIGHTNOW-saddledome-last-nye.md",
+  "production": "production/2027-01-01-RIGHTNOW-saddledome-last-nye/",
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 7,
+   "verdict": "APPROVED",
+   "report": "audits/2027-01-01-RIGHTNOW.md",
+   "round_notes": [
+    "round 1: NOT APPROVED (all 7 claims PASS on sourcing; forward-looking 'last New Year's Eve game' stated flatly; C5 needed the CP quote for the Flames' move). Fixed: 'what's set to be its last', hook 'expected', caption 'It's set to be', title 'Expected', description attributed to the Herald and CP.",
+    "round 2: APPROVED (7/7 PASS, new auditor re-opened every source)"
+   ]
+  },
+  "length_s": 22.4,
+  "video_path": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-RIGHTNOW-saddledome-last-nye/saddledome-last-nye.mp4",
+  "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/studio-videos/2027-01-01-RIGHTNOW-saddledome-last-nye/saddledome-last-nye-thumb.jpg",
+  "identity": "explainer",
+  "narration_qc": {
+   "lines": 6,
+   "mean_acc": 0.982,
+   "check_lines": [
+    1
+   ],
+   "check_reason": "line 1 ASR formatting only (heard '5-2' for 'five to two')",
+   "pauses_closed": [
+    0
+   ],
+   "voice_list_added": [
+    "Mikael (first voicing heard 'Michiel'; now IPA mˈiːkəˌɛl, heard 'Mikael')"
+   ],
+   "names_heard": [
+    "Saddledome",
+    "Flames",
+    "Winnipeg Jets",
+    "Mikael Backlund",
+    "Scotia Place"
+   ]
+  },
+  "qc": {
+   "stills": "hook_sheet.jpg (0/0.5/1/1.5/3.6 s): gold 5–2 + SADDLEDOME'S EXPECTED at frame 0, full hook + chips by 0.5-1.0 s, voice from 0.25 s, full bleed, header from 3 s clear of the hook",
+   "final": "final_sheet.jpg (8 frames): every string matches the approved on-screen list; captions = approved narration word for word; S4 stamp moved clear of the caption band; closer with Drop your thoughts below + calgaryinsight.ca held 1.5 s; no end card",
+   "loudness_lufs": -14.6,
+   "size_mb": 6.5,
+   "scores": {
+    "hook": 2,
+    "text": 2,
+    "explains": 2,
+    "captions": 2,
+    "safe_areas": 2,
+    "sound": 2,
+    "ending": 2,
+    "neutrality": 2,
+    "thumbnail": 2
+   }
+  },
+  "same_day_recheck": "no same-day figures (final score; scheduled opening)",
+  "status": "scheduled",
+  "publish_at": "2027-01-01T19:45",
+  "metricool_id": 498411877,
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2845351388941599333",
+  "posted": [
+   {
+    "metricool_id": 498411877,
+    "uuid": "2845351388941599333",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=2845351388941599333",
+    "providers": [
+     "instagram",
+     "youtube"
+    ],
+    "instagram_type": "REEL",
+    "showReelOnFeed": true,
+    "youtube": {
+     "type": "short",
+     "category": "SPORTS",
+     "tags": 11,
+     "note": "YouTube description = the audited Instagram caption (one Metricool post)"
+    },
+    "publish_at": "2027-01-01T19:45",
+    "thumbnail": "accepted",
+    "first_comment": "set",
+    "status": "PENDING (scheduled)"
+   }
+  ],
+  "spacing": "after 15:00 CIVIC (4 h 45 min); no other Calgary Insight post scheduled after 15:00 today at 15:38 check; 18:30 fun-fact slot would be 75 min earlier",
+  "youtube_cap": "6 YouTube posts in the 24 h either side of 19:45 (Jan 1 10:00, 11:00, 14:00, 15:00; Jan 2 10:00, 14:00) before this one: 7 with it, 8 if tonight's 18:30 fun fact includes YouTube",
+  "instagram_skip_rate": null,
+  "instagram_shares": null
  }
 ]

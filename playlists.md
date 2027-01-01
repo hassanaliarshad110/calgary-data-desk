@@ -255,7 +255,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-27 · Calgary Flames Beat Canucks 2-1: Both Goals From Defencemen · YouTube: [Short](https://www.youtube.com/shorts/kEfANQIFk8Y) · Instagram: [reel](https://www.instagram.com/reel/DheWmwsxlF8/)
 - [ ] 2026-12-28 · Will It Snow on New Year's Eve in Calgary? The Forecast · YouTube: not uploaded (daily upload quota error; not re-posted Dec 29 because the forecast changed) · Instagram: [reel](https://www.instagram.com/reel/Dhg7Z7tTr4S/)
 - [ ] 2026-12-29 · Is There an Avalanche Warning in Kananaskis? Extended to January 4 · Instagram: [reel](https://www.instagram.com/reel/DhjgMrpATiC/) · YouTube: [Short](https://www.youtube.com/shorts/bDv_P3IPvuU) (re-posted 2026-12-31 14:00)
-- [ ] 2026-12-30 · Flames Set NHL Record: 66 Straight Wins When Scoring 4+ Goals · Instagram: [reel](https://www.instagram.com/reel/DhmE_jnSeKK/) · YouTube: Short deferred (upload quota; scheduled 2027-01-01 14:00, Metricool 495003420, not published yet)
+- [ ] 2026-12-30 · Flames Set NHL Record: 66 Straight Wins When Scoring 4+ Goals · Instagram: [reel](https://www.instagram.com/reel/DhmE_jnSeKK/) · YouTube: [Short](https://www.youtube.com/shorts/jXq68gAYiBk) (deferred, published 2027-01-01 14:00)
 - [ ] 2026-12-09 · Mikael Backlund Passes Joe Nieuwendyk for 4th in Flames All-Time Points · YouTube: [Short](https://www.youtube.com/shorts/EiQixJR6_fQ) · Instagram: [reel](https://www.instagram.com/reel/DgwASuGykNP/)
 - [ ] 2026-12-10 · Calgary Weather Whiplash: Warm Today, Winter Storm Friday · YouTube: [Short](https://www.youtube.com/shorts/-AF0W6mh5qw) · Instagram: [reel](https://www.instagram.com/reel/DgylF_7Th71/)
 - [ ] 2026-12-11 · CPKC Holiday Train 2026: Airdrie, Cochrane, Canmore, Banff Stops · YouTube: [Short](https://www.youtube.com/shorts/5bO28tHdfEc) · Instagram: [reel](https://www.instagram.com/reel/Dg1J4mFh850/)
@@ -267,6 +267,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 - [ ] 2026-12-17 · Calgary Weather Forecast: +6°C Friday, Then Snow · YouTube: [Short](https://www.youtube.com/shorts/wiurespAWZo) · Instagram: [reel](https://www.instagram.com/reel/DhEmpzshqzE/)
 - [ ] 2026-12-18 · Calgary Garbage Pickup at Christmas 2026: Friday Moves to Monday · YouTube: [Short](https://www.youtube.com/shorts/0eyz2l1514Q) · Instagram: [reel](https://www.instagram.com/reel/DhHLfjdh6m8/)
 - [ ] 2026-12-31 · Can You Set Off Fireworks in Calgary on New Year's Eve? · Instagram: [reel](https://www.instagram.com/reel/DhopyZpAWsG/) · YouTube: deferred (daily cap; not rescheduled, tonight-only topic)
+- [ ] 2027-01-01 · Flames Beat Jets 5-2 in Saddledome's Expected Last New Year's Eve Game · Instagram: reel (scheduled 19:45, not published yet) · YouTube: Short (scheduled 19:45, not published yet)
 
 
 ## Calgary Insight Long Videos
