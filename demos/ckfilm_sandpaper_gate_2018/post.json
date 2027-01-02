@@ -1,0 +1,23 @@
+{
+ "date": "2027-01-03",
+ "post_at": "2027-01-03T11:00:00 Asia/Kolkata",
+ "post_at_regina": "2027-01-02T23:30:00 America/Regina",
+ "format": "Long-form film, 1920x1080, 11 min 35 s",
+ "title": "Sandpaper-gate: woh scandal jisne Australian cricket ko hila diya | Kaala Sach Ep 1 🏏",
+ "facebook_title": "Sandpaper-gate: the scandal that shook Australian cricket | Kaala Sach Ep 1",
+ "calendar_note": "Calendar title was 'Kaala Sach Ep 1: Sandpaper-gate — Australia ka sabse bada scandal'; the ranking was dropped after the fact gate flagged it as unsourced.",
+ "chapters": ["0:00 29 March 2018, Sydney airport", "1:04 Garam series", "1:43 Peeli cheez", "2:54 Qaboolnama", "4:11 Jaanch aur saza", "6:03 Aansu", "7:20 Asar", "8:13 Wapsi", "9:59 Aaj", "10:55 Aapka jawaab aur agla episode"],
+ "tags": ["cricket kahani", "sandpaper gate", "sandpaper gate hindi", "steve smith ban", "ball tampering 2018", "newlands 2018", "cameron bancroft", "david warner ban", "darren lehmann", "steve smith press conference", "steve smith ashes 2019", "kaala sach", "cricket history hindi", "australia ball tampering", "south africa vs australia 2018"],
+ "hashtags": ["#SandpaperGate", "#SteveSmith", "#CricketKahani", "#KaalaSach", "#CricketHistory"],
+ "video": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2027-01-03-sandpaper-gate/CricketKahani_Film_Sandpaper_Gate.mp4",
+ "thumbnail": "https://raw.githubusercontent.com/hassanaliarshad110/calgary-data-desk/animation-studio-media/cricketkahani/2027-01-03-sandpaper-gate/thumbnail.jpg",
+ "audio": "narration hi-IN-MadhurNeural +18% (edge-tts on the budget-probe lane); mix -14.0 LUFS integrated, true peak -1.8 dBTP; music 0.14 ducked to 0.18 under the voice, effects at 0.35, crowd bed 0.06 on match scenes only",
+ "follow_up": "s32 is date-stamped 2 January 2027 (Australia's squad for India not yet named). When the squad is named, add a pinned comment.",
+ "metricool": {
+  "blogId": 8137061,
+  "id": 499551270,
+  "uuid": "-6792342552302238602",
+  "networks": ["youtube (video, public, SPORTS, madeForKids false, isAiGeneratedContent false)", "facebook (video post)"],
+  "planner": "https://app.metricool.com/planner/calendar?blogId=8137061&openWithPostUuid=-6792342552302238602"
+ }
+}
