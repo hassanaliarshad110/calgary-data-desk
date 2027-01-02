@@ -1,11 +1,19 @@
 {
  "v": [
-  "This Calgary theatre used to pump the city's water.",
-  "This is the Pumphouse Theatre, beside the Bow River in Sunalta.",
-  "It was built in nineteen thirteen as a City water pumping station.",
-  "It pumped water from the river into the city's pipes.",
-  "Until the Glenmore water plant opened, it was Calgary's main pumping station.",
-  "Today, its old pump room is a stage, the Joyce Doolittle Theatre.",
-  "Did you know this? Yes or no?"
- ]
+  "On this day in nineteen twelve, Calgary's streetcars were reported to be making money.",
+  "A hundred and fifteen years ago today, the Edmonton Bulletin printed this news from Calgary.",
+  "The street railway, owned by the city, made a profit of a hundred and twenty-five thousand dollars.",
+  "That was after paying interest, and every other charge. And the full returns weren't in yet.",
+  "The streetcars had only started in nineteen oh nine. The last one ran in nineteen fifty.",
+  "Today, that city system is Calgary Transit. The Calgary Herald reports fares earn back about twenty-seven cents of every transit dollar.",
+  "Should transit pay for itself? Yes or no?"
+ ],
+ "_cfg": {
+  "voice": {
+   "v": "am_michael"
+  },
+  "speed": {
+   "v": 0.9
+  }
+ }
 }
