@@ -1,0 +1,1328 @@
+{
+ "summary": {
+  "v": {
+   "lines": 43,
+   "check": [
+    42
+   ],
+   "pauses_closed": [
+    0,
+    1,
+    4,
+    6,
+    13,
+    16,
+    29,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    42
+   ],
+   "mean_acc": 0.991
+  }
+ },
+ "lexicon_entries": 115,
+ "lines": {
+  "v": [
+   {
+    "i": 0,
+    "text": "This part of Calgary used to be the bottom of a lake.",
+    "said": "This part of Calgary used to be the bottom of a lake.",
+    "heard": "This part of Calgary used to be the bottom of a lake.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.05,
+    "takes": [
+     {
+      "speed": 1.05,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.092,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.008,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.606,
+    "input_lufs": -21.5,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "used",
+      "at": 1.01,
+      "was": 0.27,
+      "words": [
+       [
+        "calgary",
+        0.52,
+        0.88
+       ],
+       [
+        "used",
+        0.88,
+        1.48
+       ],
+       [
+        "to",
+        1.48,
+        1.66
+       ],
+       [
+        "be",
+        1.66,
+        1.76
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 1,
+    "text": "It's the first of eight Calgary places that used to be something else. Keep count of how many you already knew.",
+    "said": "It's the first of eight Calgary places that used to be something else. Keep count of how many you already knew.",
+    "heard": "It's the first of eight Calgary, places that used to be something else. Keep count of how many you already knew.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.787,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "calgary",
+      "before": "places",
+      "at": 1.61,
+      "was": 0.29,
+      "words": [
+       [
+        "eight",
+        0.8,
+        1.06
+       ],
+       [
+        "calgary",
+        1.06,
+        1.46
+       ],
+       [
+        "places",
+        1.94,
+        2.12
+       ],
+       [
+        "that",
+        2.12,
+        2.46
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 2,
+    "text": "Number one. The lake under northwest Calgary.",
+    "said": "Number one. The lake under northwest Calgary.",
+    "heard": "Number 1. The lake under northwest Calgary.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.095,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 3,
+    "text": "If you live in Brentwood, Varsity or Silver Springs, your neighbourhood sits on the old lake bed. So do the Foothills hospital, and the Children's.",
+    "said": "If you live in Brentwood, Varsity or Silver Springs, your neighbourhood sits on the old lake bed. So do the Foothills hospital, and the Children's.",
+    "heard": "If you live in Brentwood, Varsity, or Silver Springs, your neighborhood sits on the Old Lake bed. So do the Foothills Hospital and the Children's.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.321,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 4,
+    "text": "It was called Glacial Lake Calgary. Near the end of the Ice Age, a giant ice sheet acted as a dam across the Bow and Elbow valleys.",
+    "said": "It was called Glacial Lake Calgary. Near the end of the Ice Age, a giant ice sheet acted as a dam across the Boe and Elbow valleys.",
+    "heard": "It was called Glacial Lake Calgary. Near the end of the Ice Age, a giant ice sheet acted as a dam across the bow and elbow valleys.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.904,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "sheet",
+      "before": "acted",
+      "at": 5.09,
+      "was": 0.2,
+      "words": [
+       [
+        "sheet",
+        4.72,
+        5.04
+       ],
+       [
+        "acted",
+        5.04,
+        5.5
+       ],
+       [
+        "as",
+        5.5,
+        5.74
+       ],
+       [
+        "a",
+        5.74,
+        5.84
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 5,
+    "text": "Meltwater from the retreating ice was trapped behind it, and the lake reached at least as far west as Cochrane.",
+    "said": "Meltwater from the retreating ice was trapped behind it, and the lake reached at least as far west as Cockrun.",
+    "heard": "Melt water from the retreating ice was trapped behind it, and the lake reached at least as far west as Cochrane.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.187,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 6,
+    "text": "How high did it get? Geologist Dale Leckie says it was nearly as high as John Laurie Boulevard is today.",
+    "said": "How high did it get? Geologist Dale Leckie says it was nearly as high as John Laurie Boulevard is today.",
+    "heard": "How high did it get? Geologist Dale Leckie says it was nearly as high as John Laurie Boulevard is today.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.629,
+    "input_lufs": -22.5,
+    "flow_fixed": [
+     {
+      "after": "high",
+      "before": "as",
+      "at": 4.56,
+      "was": 0.38,
+      "words": [
+       [
+        "high",
+        4.12,
+        4.48
+       ],
+       [
+        "as",
+        4.48,
+        5.08
+       ],
+       [
+        "john",
+        5.08,
+        5.4
+       ],
+       [
+        "laurie",
+        5.4,
+        5.76
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 7,
+    "text": "Eventually the lake dried up, but it left its floor behind: fine silt and clay. Thousands of years later, the Bow River came back, and cut down into it.",
+    "said": "Eventually the lake dried up, but it left its floor behind: fine silt and clay. Thousands of years later, the Boe River came back, and cut down into it.",
+    "heard": "Eventually the lake dried up, but it left its floor behind, fine silt and clay. Thousands of years later, the Bow River came back and cut down into it.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.684,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 8,
+    "text": "In Bowmont Park, much of that tall escarpment is ancient lake bottom. And the City says those slopes are very prone to erosion.",
+    "said": "In Bowmont Park, much of that tall escarpment is ancient lake bottom. And the City says those slopes are very prone to erosion.",
+    "heard": "In Beaumont Park, much of that tall escarpment is ancient Lake Bottom, and the city says those slopes are very prone to erosion.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.233,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 9,
+    "text": "Number two. A brick factory once stood in Edworthy Park.",
+    "said": "Number two. A brick factory once stood in Edworthy Park.",
+    "heard": "Number 2. A brick factory once stood in Edworthy Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.692,
+    "input_lufs": -21.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 10,
+    "text": "It was at a little village called Brickburn, with a post office, a church and its own siding on the rail line.",
+    "said": "It was at a little village called Brickburn, with a post office, a church and its own siding on the rail line.",
+    "heard": "It was at a little village called Brickburn with a post office, a church and its own siding on the rail line.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.101,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 11,
+    "text": "At its peak, the brick plants made about eighty thousand bricks a day, in fifteen kilns.",
+    "said": "At its peak, the brick plants made about eighty thousand bricks a day, in fifteen kilns.",
+    "heard": "At its peak, the brick plants made about 80,000 bricks a day, in 15 kilns.",
+    "acc": 0.938,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.938
+     }
+    ],
+    "dur": 4.8,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 12,
+    "text": "It shut down at the start of the Great Depression. In nineteen sixty-two, the City bought the land and turned it into a park. Small piles of old bricks are still there.",
+    "said": "It shut down at the start of the Great Depression. In nineteen sixty-two, the City bought the land and turned it into a park. Small piles of old bricks are still there.",
+    "heard": "It shut down at the start of the Great Depression. In 1962, the city bought the land and turned it into a park. Small piles of old bricks are still there.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.133,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 13,
+    "text": "Number three. Confederation Park was once an informal dump.",
+    "said": "Number three. Confederation Park was once an informal dump.",
+    "heard": "Number 3. Confederation Park was once an informal dump.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.0,
+    "input_lufs": -21.5,
+    "flow_fixed": [
+     {
+      "after": "park",
+      "before": "was",
+      "at": 2.29,
+      "was": 0.2,
+      "words": [
+       [
+        "park",
+        1.68,
+        2.2
+       ],
+       [
+        "was",
+        2.2,
+        2.58
+       ],
+       [
+        "once",
+        2.58,
+        2.86
+       ],
+       [
+        "an",
+        2.86,
+        3.12
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 14,
+    "text": "Before nineteen sixty-seven, this was the North Hill Coulee: a rough, steep ravine. People used it as an informal dump, for grazing cattle, and as a water source.",
+    "said": "Before nineteen sixty-seven, this was the North Hill Coulee: a rough, steep ravine. People used it as an informal dump, for grazing cattle, and as a water source.",
+    "heard": "Before 1967, this was the North Hill Cooley, a rough, steep ravine. People used it as an informal dump, for grazing cattle and as a water source.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.751,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 15,
+    "text": "By nineteen sixty-one, City planners had recommended turning it into a regional park. And neighbours saw a deadline coming: Canada's hundredth birthday.",
+    "said": "By nineteen sixty-one, City planners had recommended turning it into a regional park. And neighbours saw a deadline coming: Canada's hundredth birthday.",
+    "heard": "By 1961, city planners had recommended turning it into a regional park. And neighbors saw a deadline coming, Canada's hundredth birthday.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.897,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 16,
+    "text": "They formed a society, and raised money to build it. Crews reshaped the jagged walls into gently sloped hills.",
+    "said": "They formed a society, and raised money to build it. Crews reshaped the jagged walls into gently sloped hills.",
+    "heard": "They formed a society and raised money to build it. Crews reshaped the jagged walls into gently sloped hills.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 0.94,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.526
+     },
+     {
+      "speed": 0.94,
+      "acc": 1.0
+     },
+     {
+      "speed": 1.06,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.595,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "walls",
+      "before": "into",
+      "at": 5.02,
+      "was": 0.25,
+      "words": [
+       [
+        "walls",
+        4.54,
+        4.94
+       ],
+       [
+        "into",
+        4.94,
+        5.42
+       ],
+       [
+        "gently",
+        5.42,
+        5.82
+       ],
+       [
+        "sloped",
+        5.82,
+        6.24
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 17,
+    "text": "Nine hundred and thirty-eight trees were planted, for a hundred years of Confederation. And on August seventh, nineteen sixty-seven, the old coulee opened as Confederation Park.",
+    "said": "Nine hundred and thirty-eight trees were planted, for a hundred years of Confederation. And on August seventh, nineteen sixty-seven, the old coulee opened as Confederation Park.",
+    "heard": "938 trees were planted for a hundred years of Confederation, and on August 7, 1967, the old Cooley opened as Confederation Park.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 10.54,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 18,
+    "text": "Number four. Riley Park was a family's homestead.",
+    "said": "Number four. Riley Park was a family's homestead.",
+    "heard": "Number 4. Riley Park was a family's homestead.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 3.415,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 19,
+    "text": "It was once part of the giant Cochrane Ranch. Then, in eighteen eighty-eight, Thomas and Georgina Riley homesteaded the land, with their ten children.",
+    "said": "It was once part of the giant Cockrun Ranch. Then, in eighteen eighty-eight, Thomas and Georgina Riley homesteaded the land, with their ten children.",
+    "heard": "It was once part of the giant Cochrane Ranch. Then in 1888, Thomas and Georgina Riley homesteaded the land with their 10 children.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.62,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 20,
+    "text": "The City says that in nineteen oh nine, after Thomas died, the family left land to the City.",
+    "said": "The City says that in nineteen oh nine, after Thomas died, the family left land to the City.",
+    "heard": "The city says that in 1909, after Thomas died, the family left land to the city.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.419,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 21,
+    "text": "And the park's rock garden was built with more than twenty thousand pieces of flagstone, from Senator Patrick Burns's demolished mansion.",
+    "said": "And the park's rock garden was built with more than twenty thousand pieces of flagstone, from Senator Patrick Burns's demolished mansion.",
+    "heard": "And the park's rock garden was built with more than 20,000 pieces of flagstone from Senator Patrick Burns's demolished mansion.",
+    "acc": 0.952,
+    "mismatches": [
+     "thousand->zero"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.952
+     }
+    ],
+    "dur": 7.509,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 22,
+    "text": "That's four. How many have you known so far?",
+    "said": "That's four. How many have you known so far?",
+    "heard": "That's four. How many have you known so far?",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 2.86,
+    "input_lufs": -21.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 23,
+    "text": "Number five. The King Eddy was a hotel that was taken apart, brick by brick.",
+    "said": "Number five. The King Eddy was a hotel that was taken apart, brick by brick.",
+    "heard": "Number 5. The King Eddie was a hotel that was taken apart, brick by brick.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.951,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 24,
+    "text": "The King Edward Hotel, in the East Village, dates back to nineteen oh five. Later, it became a legendary blues bar, known as the Home of the Blues.",
+    "said": "The King Edward Hotel, in the East Village, dates back to nineteen oh five. Later, it became a legendary blues bar, known as the Home of the Blues.",
+    "heard": "The King Edward Hotel in the East Village dates back to 1905. Later, it became a legendary blues bar known as the Home of the Blues.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.727,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 25,
+    "text": "Blues greats like Buddy Guy, John Hammond and Pinetop Perkins played there. Then, in two thousand four, it closed.",
+    "said": "Blues greats like Buddy Guy, John Hammond and Pinetop Perkins played there. Then, in two thousand four, it closed.",
+    "heard": "Blues greats like Buddy Guy, John Hammond and Pine Top Perkins played there. Then, in 2004, it closed.",
+    "acc": 0.947,
+    "mismatches": [
+     "(extra)->and"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.947
+     }
+    ],
+    "dur": 6.679,
+    "input_lufs": -22.0,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 26,
+    "text": "The old building wasn't safe. So in twenty thirteen, crews took it apart, brick by brick. Each brick was cleaned, stored and placed on numbered pallets.",
+    "said": "The old building wasn't safe. So in twenty thirteen, crews took it apart, brick by brick. Each brick was cleaned, stored and placed on numbered pallets.",
+    "heard": "The old building wasn't safe, so in 2013, crews took it apart brick by brick. Each brick was cleaned, stored, and placed on numbered pallets.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.091,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 27,
+    "text": "Then it was rebuilt, with its original bricks, as part of Studio Bell, the National Music Centre. It's now the largest artifact in Studio Bell's collection.",
+    "said": "Then it was rebuilt, with its original bricks, as part of Studio Bell, the National Music Centre. It's now the largest artifact in Studio Bell's collection.",
+    "heard": "Then it was rebuilt with its original bricks as part of Studio Bell, the National Music Center. It's now the largest artifact in Studio Bell's collection.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.919,
+    "input_lufs": -22.6,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 28,
+    "text": "And in twenty eighteen, the King Eddy reopened as a live music venue.",
+    "said": "And in twenty eighteen, the King Eddy reopened as a live music venue.",
+    "heard": "And in 2018, the King Eddie re-opened as a live music venue.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.117,
+    "input_lufs": -22.1,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 29,
+    "text": "Number six. Planes used to land where Mount Royal University stands.",
+    "said": "Number six. Planes used to land where Mount Roiyal University stands.",
+    "heard": "Number 6. Planes used to land where Mount Royal University stands.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.516,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "land",
+      "before": "where",
+      "at": 2.32,
+      "was": 0.26,
+      "words": [
+       [
+        "land",
+        1.96,
+        2.26
+       ],
+       [
+        "where",
+        2.26,
+        2.68
+       ],
+       [
+        "mount",
+        2.68,
+        3.0
+       ],
+       [
+        "royal",
+        3.0,
+        3.38
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 30,
+    "text": "In nineteen forty, an air force airfield opened here. It was home to the Number Three Service Flying Training School, where pilots trained for the Second World War.",
+    "said": "In nineteen forty, an air force airfield opened here. It was home to the Number Three Service Flying Training School, where pilots trained for the Second World War.",
+    "heard": "In 1940, an Air Force airfield opened here. It was home to the number three service flying training school, where pilots trained for the Second World War.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.855,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 31,
+    "text": "Parts of the airfield stayed open until nineteen sixty-four. Then, sports cars and motorcycles took over an old runway.",
+    "said": "Parts of the airfield stayed open until nineteen sixty-four. Then, sports cars and motorcycles took over an old runway.",
+    "heard": "parts of the airfield stayed open until 1964. Then, sports cars and motorcycles took over an old runway.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.089,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "open",
+      "before": "until",
+      "at": 1.76,
+      "was": 0.29,
+      "words": [
+       [
+        "open",
+        1.24,
+        1.66
+       ],
+       [
+        "until",
+        1.66,
+        2.26
+       ],
+       [
+        "nineteen",
+        2.26,
+        3.16
+       ],
+       [
+        "sixty",
+        2.26,
+        3.16
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 32,
+    "text": "In nineteen seventy-two, Mount Royal College moved onto the old airfield. And the racing carried on into the early nineteen eighties.",
+    "said": "In nineteen seventy-two, Mount Roiyal College moved onto the old airfield. And the racing carried on into the early nineteen eighties.",
+    "heard": "In 1972, Mount Royal College moved onto the old airfield, and the racing carried on into the early 1980s.",
+    "acc": 0.909,
+    "mismatches": [
+     "nineteen->1980s",
+     "eighties->(missing)"
+    ],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 0.909
+     }
+    ],
+    "dur": 7.816,
+    "input_lufs": -22.2,
+    "flow_fixed": [
+     {
+      "after": "on",
+      "before": "into",
+      "at": 6.23,
+      "was": 0.16,
+      "words": [
+       [
+        "on",
+        5.82,
+        6.18
+       ],
+       [
+        "into",
+        6.18,
+        6.52
+       ],
+       [
+        "the",
+        6.52,
+        6.64
+       ],
+       [
+        "early",
+        6.64,
+        6.94
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 33,
+    "text": "Number seven. Some homes in Garrison Woods used to be military housing.",
+    "said": "Number seven. Some homes in Garrison Woods used to be military housing.",
+    "heard": "Number 7. Some homes in Garrison Woods used to be military housing.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.551,
+    "input_lufs": -22.1,
+    "flow_fixed": [
+     {
+      "after": "woods",
+      "before": "used",
+      "at": 3.02,
+      "was": 0.31,
+      "words": [
+       [
+        "woods",
+        2.44,
+        2.96
+       ],
+       [
+        "used",
+        2.96,
+        3.46
+       ],
+       [
+        "to",
+        3.46,
+        3.6
+       ],
+       [
+        "be",
+        3.6,
+        3.7
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 34,
+    "text": "The neighbourhood, beside Crowchild Trail, was part of Canadian Forces Base Calgary, where military families lived.",
+    "said": "The neighbourhood, beside Crowchild Trail, was part of Canadian Forces Base Calgary, where military families lived.",
+    "heard": "The neighborhood, beside Croatchild Trail, was part of Canadian Forces Base Calgary, where military families lived.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.104,
+    "input_lufs": -22.4,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 35,
+    "text": "The military moved out in nineteen ninety-eight. Instead of tearing the old houses down, most of them were fixed up, right where they stood.",
+    "said": "The military moved out in nineteen ninety-eight. Instead of tearing the old houses down, most of them were fixed up, right where they stood.",
+    "heard": "The military moved out in 1998. Instead of tearing the old houses down, most of them were fixed up, right where they stood.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 7.624,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "military",
+      "before": "moved",
+      "at": 0.67,
+      "was": 0.16,
+      "words": [
+       [
+        "military",
+        0.12,
+        0.58
+       ],
+       [
+        "moved",
+        0.58,
+        1.0
+       ],
+       [
+        "out",
+        1.0,
+        1.32
+       ],
+       [
+        "in",
+        1.32,
+        1.48
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 36,
+    "text": "Garrison Green and Currie were built on the old base too. And Garrison Woods is home to fourteen battle honour monuments.",
+    "said": "Garrison Green and Currie were built on the old base too. And Garrison Woods is home to fourteen battle honour monuments.",
+    "heard": "Garrison Green and Curry were built on the old base, too, and Garrison Woods is home to 14 Battle Honor monuments.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.664,
+    "input_lufs": -22.4,
+    "flow_fixed": [
+     {
+      "after": "currie",
+      "before": "were",
+      "at": 1.31,
+      "was": 0.27,
+      "words": [
+       [
+        "curry",
+        0.9,
+        1.2
+       ],
+       [
+        "were",
+        1.2,
+        1.66
+       ],
+       [
+        "built",
+        1.66,
+        1.84
+       ],
+       [
+        "on",
+        1.84,
+        2.04
+       ]
+      ]
+     },
+     {
+      "after": "woods",
+      "before": "is",
+      "at": 4.46,
+      "was": 0.27,
+      "words": [
+       [
+        "woods",
+        3.94,
+        4.36
+       ],
+       [
+        "is",
+        4.36,
+        4.82
+       ],
+       [
+        "home",
+        4.82,
+        5.06
+       ],
+       [
+        "to",
+        5.06,
+        5.3
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 37,
+    "text": "Number eight. This downtown skatepark used to be a football stadium.",
+    "said": "Number eight. This downtown skatepark used to be a football stadium.",
+    "heard": "Number 8. This downtown skate park used to be a football stadium.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 4.186,
+    "input_lufs": -21.7,
+    "flow_fixed": [
+     {
+      "after": "skatepark",
+      "before": "used",
+      "at": 2.67,
+      "was": 0.27,
+      "words": [
+       [
+        "park",
+        2.24,
+        2.62
+       ],
+       [
+        "used",
+        2.62,
+        3.12
+       ],
+       [
+        "to",
+        3.12,
+        3.28
+       ],
+       [
+        "be",
+        3.28,
+        3.36
+       ]
+      ]
+     }
+    ],
+    "status": "ok"
+   },
+   {
+    "i": 38,
+    "text": "This was Mewata Stadium, beside the Mewata Armoury. The Stampeders played their home games here, until they moved to McMahon Stadium in nineteen sixty.",
+    "said": "This was Muhwahtuh Stadium, beside the Muhwahtuh Armoury. The Stampeeders played their home games here, until they moved to Mickman Stadium in nineteen sixty.",
+    "heard": "This was Miwata Stadium beside the Miwata Armory. The Stampeders played their home games here until they moved to McMahon Stadium in 1960.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 8.961,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 39,
+    "text": "The stadium was torn down in nineteen ninety-nine. In two thousand, a skatepark was built on the site. It's free, with a big cloverleaf bowl, rails and a full pipe.",
+    "said": "The stadium was torn down in nineteen ninety-nine. In two thousand, a skatepark was built on the site. It's free, with a big cloverleaf bowl, rails and a full pipe.",
+    "heard": "The stadium was torn down in 1999. In 2000, a skate park was built on the site. It's free with a big cloverleaf bowl, rails, and a full pipe.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 9.773,
+    "input_lufs": -22.5,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 40,
+    "text": "It was built as part of what was then Shaw Millennium Park, and the skatepark is still there today.",
+    "said": "It was built as part of what was then Shaw Millennium Park, and the skatepark is still there today.",
+    "heard": "It was built as part of what was then Shaw Millennium Park, and the skate park is still there today.",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 5.205,
+    "input_lufs": -22.3,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 41,
+    "text": "So, how many of these eight did you already know? And which one surprised you most? Tell us in the comments.",
+    "said": "So, how many of these eight did you already know? And which one surprised you most? Tell us in the comments.",
+    "heard": "So, how many of these eight did you already know? And which one surprised you most? Tell us in the comments!",
+    "acc": 1.0,
+    "mismatches": [],
+    "speed": 1.0,
+    "takes": [
+     {
+      "speed": 1.0,
+      "acc": 1.0
+     }
+    ],
+    "dur": 6.325,
+    "input_lufs": -22.2,
+    "flow_fixed": [],
+    "status": "ok"
+   },
+   {
+    "i": 42,
+    "text": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit calgary insight dot c a.",
+    "said": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit calgary insight dot c a.",
+    "heard": "Subscribe to Calgary Insight for more stories like these. And for more Calgary stories, studies and analysis, visit CalgaryInsight.ca.",
+    "acc": 0.864,
+    "mismatches": [
+     "calgary->calgaryinsight",
+     "insight->(missing)",
+     "dot->(missing)"
+    ],
+    "speed": 0.97,
+    "takes": [
+     {
+      "speed": 0.97,
+      "acc": 0.864
+     },
+     {
+      "speed": 1.009,
+      "acc": 0.864
+     },
+     {
+      "speed": 0.931,
+      "acc": 0.864
+     },
+     {
+      "speed": 0.912,
+      "acc": 0.864
+     },
+     {
+      "speed": 1.028,
+      "acc": 0.864
+     }
+    ],
+    "dur": 8.933,
+    "input_lufs": -22.3,
+    "flow_fixed": [
+     {
+      "after": "insight",
+      "before": "for",
+      "at": 1.65,
+      "was": 0.28,
+      "words": [
+       [
+        "insight",
+        1.1,
+        1.56
+       ],
+       [
+        "for",
+        1.56,
+        2.02
+       ],
+       [
+        "more",
+        2.02,
+        2.22
+       ],
+       [
+        "stories",
+        2.22,
+        2.62
+       ]
+      ]
+     }
+    ],
+    "status": "check"
+   }
+  ]
+ }
+}
