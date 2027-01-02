@@ -186,6 +186,7 @@ Built Nov 26, 2026 from log.json and Metricool.
 
 ### To add
 - [ ] 2027-01-01 · On this day in Calgary, 1903: a rival town's paper dared Calgary's skaters to race · Facebook: [reel](https://facebook.com/reel/2365068037675086) · Instagram: [reel](https://www.instagram.com/reel/DhqTTw2Bnzd/)
+- [ ] 2027-01-02 · On this day in Calgary, 1912: a paper reported the city's own streetcars had made a $125,000 profit · (scheduled, not published yet: Instagram Reel + Facebook Reel 2027-01-02 11:00, Metricool 499443140)
 - [ ] 2026-12-31 · On this day in Calgary, 1908: news that Calgary beat Edmonton for Alberta's bowling title by one pin · Facebook: [reel](https://facebook.com/reel/4692040427608014) · Instagram: [reel](https://www.instagram.com/reel/DhnuURyi1dG/)
 - [ ] 2026-12-28 · On this day in Calgary, 1900: a Christmas-morning fire on Stephen Avenue · Facebook: [reel](https://facebook.com/reel/4576354529246742) · Instagram: [reel](https://www.instagram.com/reel/DhgAFmBPABr/)
 - [ ] 2026-12-30 · On this day in Calgary, 1904: a ditch the size of a small river was being dug at Calgary · Facebook: [reel](https://facebook.com/reel/1155184720651573) · Instagram: [reel](https://www.instagram.com/reel/DhlJyMwpMmQ/)

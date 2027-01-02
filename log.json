@@ -22878,5 +22878,105 @@
    "https://api.weather.gc.ca/collections/citypageweather-realtime/items/ab-52?f=json&lang=en",
    "https://data.calgary.ca/resource/35ra-9556.json"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "HISTORY",
+  "type": "on-this-day",
+  "series": "Calgary, On This Day",
+  "category": "history",
+  "title": "On this day in Calgary, 1912: a paper reported the city's own streetcars had made a $125,000 profit",
+  "topic_used": "Edmonton Daily Bulletin (Morning Edition), Tue Jan 2, 1912, p. 1, col. 7, 'Calgary Street Railway Profit.': 'Calgary, Jan. 1—Though complete returns are not in yet, nevertheless it is known that the Calgary street railway owned by the city, made a profit over everything of $125,000. The street railway pays interest on investment, sinking fund taxes and every other charge.' Background: streetcars from 1909, last streetcar 1950, system now Calgary Transit (Calgary Transit history page; Wikipedia). Today beat: Calgary Herald (Dec 3, 2026) reports fares earn back about 27 cents of every transit dollar.",
+  "changed_from_calendar": null,
+  "paper": "The Edmonton Daily Bulletin (Edmonton, Alta., daily), Morning Edition, Vol. II No. 211",
+  "page": 1,
+  "year": 1912,
+  "issue_date": "1912-01-02",
+  "archive_id": "EDH_1912010201",
+  "scan_shown": "real page-image crops only: p. 1 nameplate and date line (cropped above the headlines, which include unrelated deaths and a robbery); the item itself, headline plus its eight lines (the fire report above and the robbery headline below are not shown)",
+  "scan_credit": "Edmonton Daily Bulletin, Jan 2, 1912, p. 1 · Peel's Prairie Provinces, U of A / Internet Archive",
+  "central_figure": "Calgary's city-owned street railway 'made a profit over everything of $125,000' (as printed Jan 2, 1912; preliminary, 'complete returns are not in yet')",
+  "sources": [
+   "https://archive.org/details/EDH_1912010201",
+   "https://archive.org/metadata/EDH_1912010201",
+   "https://archive.org/download/EDH_1912010201/page/n0_w2400.jpg",
+   "https://archive.org/download/EDH_1912010201/EDH_1912010201_djvu.txt",
+   "https://www.calgarytransit.com/about-calgary-transit/corporate-information/history.html",
+   "https://en.wikipedia.org/wiki/Calgary_municipal_railway",
+   "https://ca.news.yahoo.com/city-council-grapples-calgary-transit-212303746.html",
+   "https://calgaryinsight.ca/?view=infra"
+  ],
+  "stories_dropped": [
+   "1902 Wetaskiwin Times (Jan 2): only personal notes about Calgary and a death notice quoted from the Calgary Herald (tragedy, excluded)",
+   "1902 The Outcrop (B.C.): no Calgary items",
+   "1905: no Jan 2 issue (New Year holiday)",
+   "1909 Saturday News: Herald road race in Calgary on Christmas Day (repeats the Dec 26 episode's subject); C.N.R. takeover of the Calgary and Edmonton line denied (thin); shipping wheat west via Calgary (letter, thin)",
+   "1909 Edmonton Bulletin: embezzlement charge (crime) and a lawsuit over a worker's injury (excluded)",
+   "1910, 1911: no Jan 2 issues (Sunday / holiday Monday)",
+   "1912 Claresholm Review: deputy receiver general's office to open at Calgary (backup 1); Calgary Herald note on the bank act (thin)"
+  ],
+  "backups": [
+   "1912 Claresholm Review: federal deputy receiver general's office at Calgary",
+   "1913 Edmonton Bulletin Jan 2 (not read)",
+   "1914 Jan 2 issues (not read)"
+  ],
+  "audit": {
+   "rounds": 2,
+   "claims_checked": 16,
+   "verdict": "APPROVED",
+   "round1": "NOT APPROVED: line 0 and caption line 1 dated the profit to Jan 2 as plain fact (now 'were reported to be making money' / 'a paper reported ... had made a profit'); 'only' dropped from the caption (neutrality); line 3 'weren't even in yet' softened",
+   "report": "audits/2027-01-02-HISTORY.md"
+  },
+  "identity": "storyteller (series look)",
+  "length_s": 43.5,
+  "video_path": "studio-videos/2027-01-02-HISTORY-1912-calgary-streetcar-profit/calgary-on-this-day-2027-01-02.mp4",
+  "thumbnail": "studio-videos/2027-01-02-HISTORY-1912-calgary-streetcar-profit/calgary-on-this-day-2027-01-02-thumb.jpg",
+  "narration": {
+   "voice": "am_michael",
+   "speed": 0.9,
+   "asr_mean_acc": 0.954,
+   "lines": 7,
+   "check": [
+    2
+   ],
+   "check_note": "line 2 only number formatting ('$125,000' for the spoken words)",
+   "pauses_closed": [
+    4
+   ],
+   "pauses_closed_note": "line 4: 0.18 s after 'one' in 'the last one ran', closed; listened/checked: no gap left",
+   "first_line_s": 5.31
+  },
+  "qc": {
+   "stills": "0.0/0.5/1.0/1.5 s hook frames pass (series tag, date, hook and date chip at frame 0, streetcar rolling, stamp ~1.4 s; full frame)",
+   "final": "contact sheet checked; counter, timeline and coin box moved clear of captions; today scene re-rendered with the train in frame from its first frame",
+   "scores": {
+    "opening": 2,
+    "information": 2,
+    "honest": 2,
+    "transitions": 2,
+    "style": 2,
+    "accuracy": 2,
+    "documentary_feel": 2,
+    "type_sizes": 2,
+    "safe_areas": 2,
+    "captions": 2,
+    "sound": 2,
+    "ending": 2
+   },
+   "loudness_lufs": -14.0
+  },
+  "posted": [
+   {
+    "metricool_id": 499443140,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7089421&openWithPostUuid=4447697868760763957",
+    "providers": [
+     "instagram REEL (showReelOnFeed)",
+     "facebook REEL"
+    ],
+    "publish_at": "2027-01-02T11:00 America/Edmonton"
+   }
+  ],
+  "publish_at": "2027-01-02T11:00",
+  "status": "scheduled"
  }
 ]
